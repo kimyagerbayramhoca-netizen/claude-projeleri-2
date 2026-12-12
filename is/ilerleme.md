@@ -1,0 +1,20 @@
+# İlerleme — İlk Bahar (Wadah Khanfar) Geniş Özet
+Kaynak: is/kaynak_temiz.txt (bölümler is/bol/NN.txt). Özet: is/icerik/ozet_NN.txt (NN = bol numarası).
+Hedef oran: bölüm başına ~%60-70.
+## Biten bölümler
+- 00 (Son Sahne+Önsöz, bol 00-01) bitti → ozet_00.txt
+- 02 Giriş bitti → ozet_02.txt  (BEKLEYEN: @@HENDEK@@ = Hendek'te Gatafan'a hasat teklifi sözü "إني رأيت العرب قد رمتكم عن قوس واحدة" — İbn Hişâm indirilince doldur, HADIS kutusu)
+Araçlar: scratchpad/ayet.py (âyet), hd/*.json + hgrep.py/hget.py (Kütüb-i Sitte Arapça), ih/*.txt (İbn Hişâm, shamela 23833 sayfaları; dl.py ile indirildi)
+Bakılan kaynaklar: İbn Hişâm II,412 (Şâmile 23833/1149); Zâdü'l-meâd III,497 (Şâmile 197/1873); Taberî III,61; Buhârî 3231, 3477, 4905; Müslim 2449
+- 03 Bölüm 1 bitti → ozet_03.txt
+- 04 Bölüm 2 bitti → ozet_04.txt (BEKLEYEN @@UMMUEYMEN@@: 'Ümmü Eymen annemden sonra annemdir / O, ailemin bana yadigârıdır' — İsâbe XIII,198)
+- 02 @@HENDEK@@ dolduruldu (İbn Hişâm Şâmile 23833/960); 03: 6.000 km düzeltildi, 6/124 ve 14/37 kesitleri düzeltildi; 04: Bâzân (İH I,69 = Şâmile 23833/92), Ümmü Eymen (İsâbe VIII,359 = Şâmile 9767/4272) kutuları eklendi
+- 05 Bölüm 3 bitti → ozet_05.txt (3037 kelime)
+- 06 Bölüm 4 bitti → ozet_06.txt (Müsned 1655 = Şâmile 25794/1198; İH Şâmile 157, 1049)
+07 Bölüm 5 bitti → ozet_07.txt (11349 kelime; İH Şâmile 289, 315, 317, 344-345, 1099; el-İsâbe 9767/681; Beğavî 41/3370; Taberî II, 250 = 9783/875 erkâh notu)
+07 Bölüm 5 + 08 Bölüm 6 bitti → ozet_08.txt (7142 kelime; İH Şâmile 465, 469, 524-527, 638; ✎ Ebü'l-Heysem sorusu; ozet_04'e Buhârî 2939 râvi notu)
+- 09 Bölüm 7 bitti → ozet_09.txt (check.py oranı %77; Sübülü'l-hüdâ VI, 11 = Şâmile 1693/2393 Mecdî hakkındaki söz; ✎ Uşeyre tarihi notu)
+- 10 Bölüm 8 bitti → ozet_10.txt (oran %80; İbn Habîb, el-Münemmak; OCR Abdümenat→Abdümenâf, Sakit/Sakine→Sakîf)
+- 11 Bölüm 9 "Furkan" bitti → ozet_11.txt (oran %80; Vâkıdî I, 49 ve I, 51 lafızları; İH 525, 527, 638, 643, 784; ✎ Sa'd b. Muâz sözünün bozuk son cümlesi Vâkıdî'ye göre kuruldu)
+- 12 Bölüm 10 "Ebû Süfyân Dönemi" bitti → ozet_12.txt (oran %85, uzun alıntılar nedeniyle; ✎ Ebû Za'me → Ebû Zem'a, Vâkıdî I, 197-198 = Şâmile 23680/238-239)
+- 13 Bölüm 11 "Uhud: Kriz Yönetimi Dersleri" bitti → ozet_13.txt (oran %85; Vâkıdî I, 208, 298, 386-387; İH 23833/527, 798, 830-831; ✎ Tuayme "amcası", ✎ Uhud tarihi "Şevvâl ayının")

@@ -1,0 +1,526 @@
+H1|MEKKE GELECEKLE MÜCADELE EDİYOR
+H2|Nübüvvetin Başında İleri Gelenler Hükümeti
+INTRO|Bölüm, Sâd sûresinin bir âyetiyle açılır ve vahyin geldiği yıl Mekke'yi yöneten ileri gelenler hükümetini tanıtır.
+KURAN|📖 KUR'ÂN-I KERÎM · SÂD 38/6|وَٱنطَلَقَ ٱلۡمَلَأُ مِنۡهُمۡ أَنِ ٱمۡشُواْ وَٱصۡبِرُواْ عَلَىٰٓ ءَالِهَتِكُمۡۖ إِنَّ هَٰذَا لَشَيۡءٞ يُرَادُ|"Onlardan ileri gelenler: 'Yürüyün, tanrılarınıza bağlılıkta direnin, sizden istenen şüphesiz budur.' dediler…"|38/Sâd, 6
+B1|Hz. Peygamber vahye muhatap olduğunda takvimler 611 yılının 17 Ramazan (8 Mart) Pazartesi gününü gösteriyordu.
+B1|O sırada ileri gelenlerin oluşturduğu hükümetin mensupları Kureyş'tendi; Nedve meclisi de Kureyş hanelerinin temsilcilerinden oluşuyordu.
+B1|Temsil yetkisi her kabile kolu için tek kişiyle sınırlı değildi; ağırlığı olan ya da görüş belirtebilecek herkes bu hakka sahipti.
+B1|Rivayetler ve Darünnedve'nin karar ve toplantılarıyla müdahil olduğu hadiseler incelendiğinde, nübüvvetin başında Kureyş hükümetinin daimi üyeleri aşağıdaki listede görülür.
+TABLE|Kabile kolu|Daimi üyeler
+ROW|Abdüşems b. Abdümenâfoğulları|Rebîa b. Abdüşems'in iki oğlu Utbe ve Şeybe, Ebû Süfyân b. Harb, Ukbe b. Ebû Muayt, Saîd b. Ebü'l-Âs b. Ümeyye
+ROW|Hâşim b. Abdümenâfoğulları|Ebû Tâlib b. Abdülmuttalib
+ROW|Abdüddâr b. Abdümenâfoğulları|Nadr b. Hâris
+ROW|Nevfel b. Abdümenâfoğulları|Mut'im b. Adî ve kardeşi Tuayme
+ROW|Esed b. Abdüluzzâoğulları|Ebü'l-Bahterî, Âs b. Hişâm b. Hâris, Esved b. Muttalib, Nevfel b. Huveylid ve Hizâm b. Huveylid
+ROW|Mahzûmoğulları|Velîd b. Muğîre, Âs b. Hişâm b. Muğîre, Ebû Cehil Amr b. Hişâm b. Muğîre b. Abdullah, Abdullah b. Ebû Ümeyye b. Müheşşim b. Muğîre ve annesi Âtike
+ROW|Sehmoğulları|Haccâc'ın iki oğlu Nebîh ve Münebbih, Âs b. Vâil es-Sehmî
+ROW|Cumahoğulları|Ümeyye b. Halef b. Vehb b. Huzâfe ve kardeşi Übey b. Halef
+ROW|Zühreoğulları|Esved b. Abdüyeğûs
+ROW|Âmir b. Lüeyoğulları|Süheyl b. Amr
+ROW|Teymoğulları|Abdullah b. Cüd'ân
+ENDTABLE
+H2|Dünya Çalkalanırken Mekke'nin Serveti
+INTRO|O yıl Darünnedve'de tartışılacak çok konu vardı, ama Roma ile Pers arasındaki savaş Mekke liderlerini endişelendirmiyordu.
+B1|Persler ile Romalılar arasında savaş patlak vermiş, II. Kisrâ Fırat adasına ve Anadolu'ya saldırarak Romalıların zihnini meşgul etmeye başlamıştı.
+B1|Aynı yıl Bizans komutanı Herakleios, kötülüğüyle nam salmış İmparator Phocas'ı devirip Konstantinopolis yönetimini ele geçirmişti.
+B1|Etraflarındaki dünya çalkalansa da Mekke liderleri ticaretleri için kaygılanmıyordu; Roma ile Pers arasındaki sorunlar arttıkça uluslararası ticaret yolları tıkanıyor ve alternatif ticaret aracı olarak Mekkelilere ihtiyaç artıyordu.
+B1|Onlar Mekke'deki güvenli bölgelerinde kalır, savaş şiddetlendikçe kervanları büyürdü; bir kervanın büyüklüğü iki bin deveye ulaşıyordu.
+B1|Mekke halkının çoğu bu kervanlara ortak olur ve sermayesinin yüzde yüzü oranında kâr elde ederdi.
+H2|Övünme Yarışı ve Lüks
+INTRO|Servetleri çoğaldıkça Kureyş liderleri arasındaki övünme ve rekabet yarışı da arttı.
+B1|Bazıları adını duyurmak için Pers yurdundan ve Yemen'den aşçılar getirip o güne dek görülmemiş yemekler hazırlatır, bununla başkalarına üstünlük taslardı.
+B1|Bazen de karnı doyurulup cebi doldurulan bir şairin beyitleri bu kişilerin şöhretini Araplar arasında yayardı.
+B1|Kureyşliler zor günlerde ve fiyatların yükseldiği yoksulluk zamanlarında un ve hurmadan yapılan basit bir yemek olan "sehîne" yerdi (Cevâd Ali, *el-Mufassal fî târîhi'l-Arab kable'l-İslâm*).
+B1|Araplar Kureyş'i hâlâ bu yemeği yediği için ayıplayınca Mekke'ye un ve baldan yapılan "fâlûzec" adlı Pers tatlısı girdi.
+B2|Bu tatlının Mekke'de üretimi "hâsi'z-zeheb" (altın kadehten içen) lakaplı Abdullah b. Cüd'ân ile başladı; Pers yurdundan fâlûzec yapmakta mahir bir genç getirip misafirlerine ikram etti.
+B2|Kâbe'nin önüne sofralar kurdurur, tellalı "Fâlûzec yemek isteyen buyursun." diye seslenirdi.
+B1|Velîd b. Muğîre gibi zengin tüccarlar da vardı; Kâbe'nin inşasında bir rüknün maliyetini tek başına üstlenmiş, geri kalanını bütün Kureyş paylaşmıştı.
+B2|Kâbe örtüsünün masrafını bir yıl tek başına, ertesi yıl Kureyş birlikte karşılardı; bu yüzden ona "Vahîdü Mekke" (Mekke'de benzeri olmayan) denirdi.
+B1|Kimileri yeme içmede aşırıya kaçar, altın ve gümüş kaplarda yer, billur kadehlerden içerdi.
+B1|Başına Yemen limanlarından gelen Çin ipeğinden sarıklar sarar, Irak dokuması pamuklu kadifeler ve Yemen yapımı renkli gömlekler giyer, mührüne Hindistan'dan getirilen değerli taşlar taktırırdı.
+B1|Yürürken ardından gelen Habeş köleler başının üzerine gölgelik tutar, yelpazelerle onu börtü böcekten korurdu.
+B1|Ticari işlerini Şam ve Irak pazarlarından satın alınmış Roma ve Pers kökenli beyaz köleler yürütürdü.
+B1|Kureyş'in efendilerinin yazı geçirmek için iklimi ılıman, suyu bol, meyveleri lezzetli Tâif'te arazi ve bahçeleri vardı; bazılarının Şam'da, Ebû Süfyân'ın da Belkâ'da arazileri vardı.
+H2|Darünnedve ve Liderlik Katmanları
+INTRO|Kureyş ileri gelenleri toplantılarını siyasal ve sosyal yaşantılarının merkezi olan Darünnedve'de yapardı.
+B1|Nikâhlar burada kıyılır, çocuklar burada sünnet edilir, sözleşmeler pekiştirilir, savaş bayrakları açılır, ittifaklar müzakere edilir ve husumetler çözüme bağlanırdı.
+B1|İşler aralarında şûrâ ile yürütülür, ama meclistekilerin yaş ve statüsü dikkate alınırdı.
+B1|Utbe b. Rebîa, Ebû Tâlib b. Abdülmuttalib, Velîd b. Muğîre ve Abdullah b. Cüd'ân Kureyş'in yaş ve konumca birbirine yakın büyükleriydi.
+B2|Ebû Tâlib servet ve ticarette ötekilerin gerisinde olsa da Hâşimoğullarının lideri ve sikâye ile rifâde işlerinin yürütücüsüydü; güzel ahlakı ve zekâsıyla bilinir, bu özellikleri onu büyük servet sahibi liderlerle aynı konuma yükseltirdi.
+B1|Ebû Cehil, Ebû Süfyân, Ümeyye b. Halef, Süheyl b. Amr ve Hakîm b. Hizâm gibi daha genç efendiler ikinci bir liderlik sınıfı oluşturur, büyüklerin statüsünü tanır ve emirlerine aykırı davranmazdı.
+B1|Bu ileri gelenlerin her biri kendi kabilesinde ya da kolunda başı çekerdi; fertler ihtiyaçlarını onlara arz eder, mesele kolun içinde çözülürdü.
+B1|Kureyş'in genel işleri Nedve meclisinde şûrâ ile sonuca bağlanır, kararlar bütün üyelerin oybirliğiyle alınırdı.
+B1|İki ileri gelen arasında anlaşmazlık çıkınca bir Arap kâhininin arabuluculuğuna başvurulur, onun hükmü taraflarca bağlayıcı sayılırdı; bu işleme "münâfere" denirdi.
+B1|Zenginlik erkeklere özgü değildi; Hatice bint Huveylid gibi ticaretle uğraşan zengin kadınlar da vardı.
+B2|Kadınların Mekke'de belli bir statüsü vardı; evlenme konusunda kendileri karar verir, kiminle evleneceklerini kendileri seçerlerdi.
+H2|Kâbe, Putlar ve Ruhsal Boşluk
+INTRO|Yedinci yüzyılın ilk on yılında Mekke canlılık ve servete tanık oldu, ama Kureyş dinle ancak çıkar sağladığı ölçüde ilgileniyordu.
+B1|Ukâz ve Mecenne'deki pazarlar mallarla dolup taşıyordu.
+B1|Harem'e zarar veren bir selin ardından yeniden yapılan Kâbe'nin inşası tamamlanıp üzerine ibrişimden örtüler serilince Kâbe hacıların gözünde kıymetli bir bina oldu ve Mekkelilerin yıldızı parladı.
+B1|Kureyş çıkar ve statü sağlamadıkça dinî işlerle ilgilenmezdi; dinî işlerden Kâbe'nin yüceltilmesi ve hums sisteminin pekişmesi gibi çıkarlar ile hicâbe, rifâde ve sikâye gibi konumlar kazanırdı.
+B1|Tanrılarının en büyüğü Kâbe'nin içine dikilen Hübel'di; onun yanında fal oklarıyla kısmet aranırdı.
+KAVRAM|💡 KAVRAM · FAL OKLARI (EZLÂM)|Fal okları cahiliye âdetlerinden biriydi. Her okun üzerinde belli bir davranış biçimi yazılı olurdu. Kısmet arayan kişi bu işi yapanlara bir miktar para verir, o da ok torbasından bazı oklar çıkarıp fırlatırdı. Ok bir şekilde çıkarsa kişi arzuladığı şeyi yapar, başka bir şekilde çıkarsa yapmazdı. İslam'ın haram kıldığı geleneklerden biridir.
+B1|Kâbe'nin önünde İsâf ve Nâile putları, çevresinde Arap kabilelerinin tapındığı üç yüzden fazla put bulunurdu.
+B1|Kureyş, Kâbe'yi tanrılar için bir toplantı yeri yapmak istedi ve putunu Kâbe'ye bırakmak isteyen herkese izin verdi; böylece Kâbe bütün Arap kabilelerini temsil etti ve istisnasız herkes onu ziyaret etti.
+B1|Kureyş'te ruhsal yaşama bir boşluk hâkimdi; kayda değer olan yalnızca Varaka b. Nevfel ve başkalarının Hz. İbrahim'in hanîf dininden kalan öğretilerle verdikleri vaazlar, Kus b. Sâide'nin hikmetli sözleri ve ziyarete gelen Hristiyan ve Yahudilerin sohbetleriydi.
+B2|Bazıları onlara geçici bir hevesle kulak verir, sonra maddi âleme dalmış yaşantılarına ve soylarıyla böbürlenmeye dönerdi.
+B1|Esnaf, çoban, işçi ve hizmetçilerden oluşan sıradan insanlar ihtiyaçların ve sömürünün yükü altında inliyordu.
+B2|Paraya ihtiyaç duyan fahiş faizle zenginlerden borç alır, kendini sömürü kapanında bulur ve çoğu kez alacaklısının kölesi olurdu.
+B1|Köleler sahiplerinin mülkiyetindeki birer metaydı; bazı sahipler genç cariyelerini kazanç için fuhşa zorlar, doğan çocuklarını dileyenlere satardı.
+B1|Materyalist bakış en derine kök salmış, tevarüs edilen değerlere sırt çevrilmişti; Mekkeliler kâr, ticaret ve prestij için Kâbe'nin örtüsüne sıkıca sarılır, sıra din, yaşantı ve bağlılığa gelince oralı olmazdı.
+B1|Mekke eşrafı uğraşların ve ticaretin bataklığında yüzerken odalarına kadar sirayet eden yeni bir ruhun farkına vardı; önce fısıltıyla başlayan bu ruhu Varaka b. Nevfel'in vaazları gibi bir kulaktan girip öbüründen çıkacak bir vaaz sandılar.
+B1|Zamanla bu ruhun hayatlarının en derinine işlediğini ve bütün ticari ve toplumsal çıkarlarını tersyüz ettiğini anladılar.
+B1|Muhammed b. Abdullah'ın yaydığı sözde boyun eğmek nedir bilmeyen asi bir ruh, girişimci bir yöntem ve yeni bir gelecek vaadi gizliydi.
+H2|"Yaratan Rabbinin Adıyla Oku!"
+INTRO|Yirmi üç yıl sürecek yolculuk, Mekke'ye bakan bir dağın tepesindeki küçük Hira mağarasında başladı.
+B1|Hikâye yüce bir hitabın "Oku!" çağrısıyla başladı ve Hz. Peygamber ona okuma bilmediğini söyleyerek karşılık verdi.
+HADIS|📜 HADİS-İ ŞERÎF · İLK VAHİY|فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَا أَنَا بِقَارِئٍ|"Oku!" — "Ben okuma bilmem."|Arapça lafız: Buhârî, 4953 · Türkçe: kitaptaki tercüme
+KURAN|📖 KUR'ÂN-I KERÎM · ALAK 96/1-5|ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ ۝١ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ۝٢ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ۝٣ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ ۝٤ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ ۝٥|"Yaratan Rabbinin adıyla oku! O, insanı pıhtılaşmış kandan (alak) yarattı. Oku! İnsana bilmediklerini belleten, kalemle (yazmayı) öğreten Rabbin, en büyük kerem sahibidir."|96/Alak, 1-5
+B1|Bu birkaç kelime, vadinin aşağısında hüküm süren söylemden çok farklı, benzersiz bir söylem taşıyordu.
+B1|Okumayı emrediyordu, ama bu Hz. Peygamber'in ilk başta anladığından farklı bir okumaydı; yazılmış bir metnin ya da satırlara dizilmiş bir nutkun okunması istenmiyordu.
+B1|Bu kozmik bir okumaydı; önce yaratan Rabbe ilişkindi, sonra bütün yaratıkları kapsayacak biçimde genişliyordu.
+B2|Evren, insan ve hayat için yeni çıkarımlar taşıyan ve hepsinin ilahî bir iradeden doğduğuna işaret eden yeni bir okumaydı.
+B1|Bu geniş kozmik okuma Rabbin bir ismiyle, "en büyük kerem sahibi" (Ekrem) ismiyle tamamlanıyordu.
+B2|Kerem sürekli yeniden verilen armağan demektir; demek ki yaratılmışlar âleminde okuma çok zengin ve sınırsızdı.
+B1|Bu âyetler, Allah'ın kavmine karşı Hz. İbrahim'e verdiği delili hatırlatır; o delil Hz. İbrahim'e göklerin ve yerin hükümranlığı ve düzeni gösterildiğinde verilmişti.
+B2|Hz. İbrahim, Allah'ın açık duran kitabını kavmine okumaya başlamış; yıldızların, ayın ve güneşin kendi başlarına ayakta durmadığını, tek bir hükümranlığın parçaları olduğunu ve ibadeti yalnızca bu hükümranlığın sahibinin hak ettiğini hatırlatmıştı.
+B1|Siyer tarihçilerine göre bu âyetler inince Hz. Peygamber çok korkup dehşete kapıldı; bu korku doğaldı, çünkü Rûhulkudüs ile beşerin karşılaşması gök ve yer âlemlerinin iletişime geçmesi demekti.
+B2|Bu alelade bir olay değildir; yüksek bir psikolojik hazırlık ve üst düzey bir deneyim gerektirir, ağır bir iletişimdir.
+B2|Ardında "Acaba gerçek miydi, yoksa bir evham mı?", "Yüce ve münezzeh bir iletişim miydi, yoksa cinlerin bir vesvesesi mi?" gibi sorular bırakır.
+B1|Hz. Peygamber aklıselim ve huzurlu bir ruh hâline sahip eşi Hatice'ye sığındı; Hatice kocasının korkularını hafifletti ve kulağına fısıldadı.
+HADIS|📜 HADİS-İ ŞERÎF · HZ. HATİCE'NİN TESELLİSİ|كَلاَّ أَبْشِرْ، فَوَاللَّهِ لاَ يُخْزِيكَ اللَّهُ أَبَدًا، فَوَاللَّهِ إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَصْدُقُ الْحَدِيثَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ|"Müjdeler olsun! Allah'a yemin olsun ki O, seni asla utandırmaz. Şüphesiz sen akrabayı ziyaret edersin, doğruyu konuşursun, zorda kalanın yardımına koşarsın, fakire ihsanda bulunursun, misafiri ağırlarsın ve musibete uğrayanların yaralarını sararsın."|Arapça lafız: Buhârî, 4953 · Türkçe: kitaptaki tercüme
+B2|Kitaba göre hadis sahihtir (Buhârî, I, 1263, no. 4953; Müslim, I, 139, no. 252; Hz. Âişe'den).
+B1|Hz. Hatice büyük bir bilgelik ve vakarla araştırmaya başladı ve izlenecek en uygun yolu belirledi; Varaka b. Nevfel'e danıştı.
+B1|Varaka ona ve Hz. Peygamber'e güven verdi ve vahiy mefhumunu önlerine koydu.
+HADIS|📜 HADİS-İ ŞERÎF · VARAKA B. NEVFEL'İN SÖZLERİ|هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى صلى الله عليه وسلم يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَوَمُخْرِجِيَّ هُمْ. قَالَ نَعَمْ، لَمْ يَأْتِ رَجُلٌ قَطُّ بِمِثْلِ مَا جِئْتَ بِهِ إِلاَّ عُودِيَ، وَإِنْ يُدْرِكْنِي يَوْمُكَ أَنْصُرْكَ نَصْرًا مُؤَزَّرًا|"Bu, Hz. Musa'ya da inmiş olan Nâmûs'tur. Keşke, ah keşke senin davet zamanlarında ben de genç olsaydım. Ne olurdu kavmin seni yurdundan çıkaracağı günlerde ben de sağ olsaydım?" — "Kavmim beni yurdumdan mı çıkaracak?" — "Evet. Senin getirdiğin mesajı getirip de düşmanlık görmeyen hiç kimse yoktur. Olur da senin davet günlerine yetişirsem var gücümle sana yardım edeceğim."|Arapça lafız: Buhârî, 3 · Türkçe: kitaptaki tercüme
+B1|Bundan sonra Hz. Peygamber'in vizyonu netlik kazandı, kalbi dinginleşti ve insanoğlunun mesul tutulduğu en önemli görevi üstlenmeye kendini hazırladı.
+H2|Gizli Davet ve Küçük Ekip
+INTRO|Nübüvvetin ilk üç yılına dair rivayetler çok azdır; tarihçiler bu dönemi genelde gizli davet evresi diye niteler.
+B1|Hz. Peygamber işe kendisine en yakın insanlardan başladı; küçük hane halkını oluşturan Hz. Hatice, on yaşındaki Ali b. Ebû Tâlib ve "Muhammed'in oğlu Zeyd" diye anılan Zeyd b. Hârise onu doğrulayıp iman etti.
+B1|Ardından arkadaşı Ebû Bekir b. Kuhâfe et-Teymî'ye açıldı; o da ikircik göstermeden ve işi yokuşa sürmeden derhal kabul etti.
+B1|Sonra kızı Rukıyye'nin kocası olan Emevî kökenli Osman b. Affân'a, dayılarının aşireti Zühreoğullarından Abdurrahman b. Avf'a ve peşi sıra Sa'd b. Ebû Vakkâs'a teklifte bulundu.
+B1|Güvenilir ve yakın çevreden oluşan bu küçük topluluk, mesajın başında ihtiyaç duyulan psikolojik desteği sağladı ve şefkatli bir arkadaşlık zemini oluşturdu.
+B2|Risâlet ağır bir yüktü, psikolojik direnç ve ruhsal hazırlık isterdi; kişiye gereken desteği sağlamak için ailesinin ve yakın arkadaşlarının onunla omuz omuza vermesinden daha güzel ne olabilirdi?
+B1|Büyük planlar iki ana bileşene ihtiyaç duyar; tutarlı ve net bir vizyona ve onu uygulayacak özverili, etkileşimli ve kabiliyetli bir ekibe.
+B1|İlk üç yıl, Hz. Peygamber ve küçük ekibi için üst düzey bir eğitim ve öğretim kursuydu.
+H2|Varlıkla Büyük Uzlaşma
+INTRO|İlk dönemde inen sûreler, insan aklını evren, ruh ve varoluşun gayeleri hakkında daha önce tanık olmadığı bir düzeye taşıyan yeni bir söylem getirdi.
+B1|İlk dönemde inen sûrelerin listesinde Alak sûresinin ilk beş ve Müddessir sûresinin ilk yedi âyeti ile Kureyş, Duhâ, İnşirâh, Asr, Şems, Mâûn, Târık, Tîn, Zilzâl, Kâria, Âdiyât ve Leyl sûreleri vardı (Hüseyin Mûnis, *Târîhu Kureyş*).
+NOTE|Kitabın bu dipnotunda müellif adı "Hasan Munis" diye geçer; *Târîhu Kureyş* önceki bölümlerde de anıldığı gibi Hüseyin Mûnis'in eseridir, bu yüzden özette Hüseyin Mûnis yazıldı.
+B1|Vahiy bu dönemde bilgiye dair yeni bir yöntem oluşturan kavramlar indirdi; Hz. Peygamber'i ve küçük Müslüman topluluğunu hayat ve varlıkla uyumlu ilişkiler kurmaya yöneltti.
+B1|Göklerin ve yerin hükümranlığı boyunca uzanan bir ufuk kurdu, fezadaki uzak dünyaları insan ruhunun iç yönüyle birleştirdi ve beşerin sınırlı aklının kopardığı bağları yeniden bağladı.
+B1|İnsan zihni varlık hakkında parçacı bir akıl yürütme izliyordu; güneşi kendi başına ayakta duran, hayat ve irade sahibi, doğaüstü güçleri olan bir varlık sanıp umutla ya da korkuyla ona tapıyordu.
+B2|Ayın da kendinden kaynaklanan bir hayatı olduğunu sanıp ona secde ediyordu.
+B1|Olgular arasındaki bağı ve varlıkların görevlerini kavrayamayınca hayatın her alanı için taştan, ağaçtan ya da hayvandan bir put dikiyordu.
+B2|Ekin ve yağmurun bir ilahı varken rüzgârların başka bir ilahı vardı; denizin, savaşın, zenginliğin ve sevginin de ayrı ilahları vardı.
+B1|Evren ilahlarla tıkış tıkış doluydu, çünkü insan zihni soyutu somutlaştırma eğilimindeydi; ilahları kendi suret ve mizacına göre kurgulamıştı ve ilahlar savaşır, barışır, ittifak kurardı.
+B1|İnsan bu ilahlar karşısında zayıf ve itaatkârdı; gizemlerle dolu acımasız evrende tek çaresi onlara boyun eğip sığınmaktı.
+B1|İlahlar kendilerine tapanlarla konuşamadığı için kâhinler, müneccimler ve falcılar türedi.
+B2|Bunlar ilahların iradesini açıklar, uğursuzlukları def eder, yıldızlara bakar, fal okları çeker ve kötülükten korunma umuduna sarılan insanlardan bağış ve kurbanlar toplardı.
+B2|İnsanlar tanrıların ne zaman öfkelenip nasıl hoşnut olduğunu ancak kâhinlerin, tapınak bekçilerinin ve müneccimlerin açıklamasıyla bilebilirdi.
+B1|Yolunu kaybetmiş parçacı zihin buraya varıyordu; bu yüzden ilk âyetler büyük bir varlıksal uzlaşma kurmak, bu kargaşayı kaldırmak ve varlığa düzenini, akledilebilirliğini ve dengesini geri vermek için indi.
+B1|Güneş, ay, gece, gündüz ve insanın kendisi mükemmel bir yaratılış ve sanat eserinin parçalarıdır; tek bir yaratıcıları vardır, gayelerini o belirlemiş, içinde döndükleri düzeni o kurmuştur ve kendileri ne fayda ne zarar verebilir.
+KURAN|📖 KUR'ÂN-I KERÎM · YÂSÎN 36/37-40|وَءَايَةٞ لَّهُمُ ٱلَّيۡلُ نَسۡلَخُ مِنۡهُ ٱلنَّهَارَ فَإِذَا هُم مُّظۡلِمُونَ ۝٣٧ وَٱلشَّمۡسُ تَجۡرِي لِمُسۡتَقَرّٖ لَّهَاۚ ذَٰلِكَ تَقۡدِيرُ ٱلۡعَزِيزِ ٱلۡعَلِيمِ ۝٣٨ وَٱلۡقَمَرَ قَدَّرۡنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ ۝٣٩ لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ ۝٤٠|"Gece de onlar için bir delildir. Gündüzü ondan çıkarırız, bir de bakarsın karanlık içinde kalmışlardır. Güneş, kendisi için belirlenen yerde akar (döner). İşte bu, azîz ve alîm olan Allah'ın takdiridir. Ay için de birtakım menziller (yörüngeler) tayin ettik. Nihayet o, eğri hurma dalı gibi (hilal) olur da geri döner. Ne güneş aya yetişebilir ne de gece gündüzü geçebilir. Her biri bir yörüngede yüzerler."|36/Yâsîn, 37-40
+B1|İlk âyetler, insanın kendisinin de yaratılıştaki bu uyumun ve varoluş gayesinin dışında olmadığına dikkat çeker; tek istisna yaratıcının insana bahşettiği irade hürriyetidir.
+KURAN|📖 KUR'ÂN-I KERÎM · ŞEMS 91/1-10|وَٱلشَّمۡسِ وَضُحَىٰهَا ۝١ وَٱلۡقَمَرِ إِذَا تَلَىٰهَا ۝٢ وَٱلنَّهَارِ إِذَا جَلَّىٰهَا ۝٣ وَٱلَّيۡلِ إِذَا يَغۡشَىٰهَا ۝٤ وَٱلسَّمَآءِ وَمَا بَنَىٰهَا ۝٥ وَٱلۡأَرۡضِ وَمَا طَحَىٰهَا ۝٦ وَنَفۡسٖ وَمَا سَوَّىٰهَا ۝٧ فَأَلۡهَمَهَا فُجُورَهَا وَتَقۡوَىٰهَا ۝٨ قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا ۝٩ وَقَدۡ خَابَ مَن دَسَّىٰهَا ۝١٠|"Güneşe ve kuşluk vaktindeki aydınlığına, güneşi takip ettiğinde aya, onu açığa çıkarttığında gündüze, onu örttüğünde geceye, gökyüzüne ve onu bina edene, yere ve onu yapıp döşeyene, nefse ve ona birtakım kabiliyetler verip de iyilik ve kötülüklerini ilham edene yemin ederim ki, nefsini kötülüklerden arındıran kurtuluşa ermiş, onu kötülüklere gömen de ziyan etmiştir."|91/Şems, 1-10
+B1|Ardından evrenin tevhit çerçevesinden okunuşu sürer ve insanların önüne karşılıklı ikili bir sistem konur.
+KURAN|📖 KUR'ÂN-I KERÎM · LEYL 92/1-11|وَٱلَّيۡلِ إِذَا يَغۡشَىٰ ۝١ وَٱلنَّهَارِ إِذَا تَجَلَّىٰ ۝٢ وَمَا خَلَقَ ٱلذَّكَرَ وَٱلۡأُنثَىٰٓ ۝٣ إِنَّ سَعۡيَكُمۡ لَشَتَّىٰ ۝٤ فَأَمَّا مَنۡ أَعۡطَىٰ وَٱتَّقَىٰ ۝٥ وَصَدَّقَ بِٱلۡحُسۡنَىٰ ۝٦ فَسَنُيَسِّرُهُۥ لِلۡيُسۡرَىٰ ۝٧ وَأَمَّا مَنۢ بَخِلَ وَٱسۡتَغۡنَىٰ ۝٨ وَكَذَّبَ بِٱلۡحُسۡنَىٰ ۝٩ فَسَنُيَسِّرُهُۥ لِلۡعُسۡرَىٰ ۝١٠ وَمَا يُغۡنِي عَنۡهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ ۝١١|"Ortalığı bürüdüğü zaman geceye, açılıp aydınlandığı zaman gündüze, erkeği ve dişiyi yaratana and olsun ki, şüphesiz sizin çabalarınız elbette çeşit çeşittir. Onun için kim verir, Allah'a karşı gelmekten sakınır ve en güzel sözü (kelime-i tevhidi) tasdik ederse, biz onu en kolay olana kolayca iletiriz. Fakat, kim cimrilik eder, kendini Allah'a muhtaç görmez ve en güzel sözü (kelime-i tevhidi) yalanlarsa biz de onu en zor olana kolayca iletiriz. Cehenneme yuvarlandığı zaman, malı ona fayda vermez."|92/Leyl, 1-11
+B1|Hikmetle dolu ilk âyetler, Hz. Peygamber'in etrafını saran sert çekirdeğin zihniyetini inşa ediyor, eğitiyor ve kalıba döküyordu.
+B1|Bu yüzden içerikleri Kureyş toplumunun gündemini işgal eden konulardan farklıydı; mal toplama yarışına, nesepçe üstün olmaya ve putlara yaklaşmaya hiç değinmiyordu.
+B1|İlk mümin çekirdeği var eden yöntem, Kureyş'in tekrarlanıp duran diyalektiğinden, gailesiz ilgi alanlarından ve tekdüzeleşmiş kalıtsal mefhumlarından uzak kavramlar yayıyordu.
+B1|Bu, insanların hiç alışık olmadığı bir söylemdi; ne şiir muallakalarında ne de nutuklarında benzeri görülmüştü.
+H2|Kurucu Grup
+INTRO|Öncü topluluğun ilk özelliği, üyelerinin Hz. Peygamber'e sıkıca bağlı ve insanlar içinde ona en yakın kişiler olmasıydı.
+B1|İlk dairede hane halkı Hatice, Ali ve Zeyd; en yakın arkadaşı Ebû Bekir; damadı Osman; Abdurrahman b. Avf, Sa'd b. Ebû Vakkâs ve Talha b. Ubeydullah vardı.
+B1|Bu daire, ilk daireye yakın güvenilir kişilerden oluşan daha geniş bir halkaya büyüdü.
+B2|Bu halkada Ebû Ubeyde Âmir b. Cerrâh, Ebû Seleme el-Mahzûmî, Erkam b. Ebü'l-Erkam, Osman b. Maz'ûn, Ubeyde b. Hâris b. Muttalib, Saîd b. Zeyd ve eşi Fâtıma bint Hattâb, Ebû Bekir'in iki kızı Esmâ ve Âişe ve Habbâb b. Eret vardı.
+B1|Siyer kitaplarına göre ilk üç yılın sonunda Müslümanların sayısı altmışa ulaşmıştı; isim ve nesepleri okunduğunda içlerinde Mekke toplumunu oluşturan her gruptan kişiler görülür.
+B2|Kureyş'in ana kollarından kişilerin yanında bir kabileyle anlaşması bulunanlar (mevâlî) ve köleler de vardı; kadınlı erkekliydiler ve çoğunluğu genç kuşaktandı.
+B2|Yiğitliğiyle öne çıkanlardan ve kabilenin büyük kollarının liderlerinden Müslüman olan henüz yoktu.
+B1|İlk grup, uzmanlık ve toplumda üstlenilen görev bakımından da çeşitlilik gösteriyordu.
+B2|Ebû Bekir Kureyş'in soy bilginiydi, kabilelerin nesebini ondan iyi bilen yoktu; bu, Mekke toplumuyla iletişimde çok önemliydi.
+KAVRAM|💡 KAVRAM · NESEP|Nesep tabiri akrabalık bağı anlamına geldiği gibi hem kan bağıyla hem de hısımlık yoluyla oluşan toplumsal irtibatları da ifade ederdi. Sayı, miktar ve ittifaklara dair önemli bilgiler de soy ilminin içinde bulunurdu. Bu yüzden soy ilmi çağdaş dildeki "kamusal istatistik" bölümünden daha genişti.
+B2|Bu sebeple Ebû Bekir, kollar ve kabileler arasında irtibatın sağlanmasında, onlar hakkında genel bilgilerin ve yeni dinin hamiliğini üstlenme kabiliyetlerine dair ayrıntıların temininde Hz. Peygamber'in en önemli yardımcısı olacaktı.
+B2|Grupta Osman b. Affân ve Abdurrahman b. Avf gibi iş dünyasıyla bağlantısı olanlar ile Erkam b. Ebü'l-Erkam el-Mahzûmî ve Osman b. Maz'ûn el-Cumahî gibi Yeminliler İttifakı'yla bağlantılı olanlar vardı.
+B2|Zühreoğullarının müttefiki Habbâb b. Eret, Suheyb er-Rûmî, Ammâr b. Yâsir ve anne babası gibi mevlâlarla bağlantılı olanlar ve Bilâl b. Rebâh gibi köleler de vardı.
+B1|Bu, Mekke'deki sosyal yapıdan ve istikrarlı hiyerarşiden ayrılma bakımından benzeri görülmemiş bir gruptu; insanların eşit olduğu bir oluşumda dikey ve yatay çeşitliliğin bir araya gelmesi hiç alışılmış değildi.
+B2|Olağanüstü bir sosyal hadiseydi, olağanüstü bir zümre ve olağanüstü bir söylem; Kureyş bu durumu alışılmış ölçülerine göre nasıl okuyacağını bir türlü kestiremiyordu.
+B1|Kureyş hareketi sezmişti, ama ilk üç yıl onu önemli bir sorun saymadı; önce Varaka b. Nevfel ve arkadaşları gibi hanîflerin ve münzevîlerin söylemlerinden biri olarak değerlendirdi.
+B2|Dinginliği ve kabile barışını sürdürmek isteyen Kureyş, sayıları onlarla ifade edilen bir avuç Mekkelinin meselesini bu aşamada müdahale gerektiren kamusal bir sorun yapmak istemiyordu.
+B2|Bu dönemin âyetleri de Kureyş için pek bir anlam taşımıyordu; Muhammed güneş, ay, gece ve gündüz hakkında bir şeyler söylese de söylemese de ne fark ederdi?
+B1|Kureyş'in yeni dini yeterince önemsememesi, Hz. Peygamber'e ilk zümreyi büyük bir özenle hazırlamak için mükemmel bir fırsat sundu.
+B1|Zümre toplantı ve buluşmaları için Erkam b. Ebü'l-Erkam'ın evini karargâh seçti; Mahzûmoğullarından olan Erkam'ın gerçek adı Abdümenâf b. Esed'di.
+B2|Erkam, Safâ ile Merve arasındaki geniş evde yalnızca gözleri görmeyen yaşlı babasıyla yaşardı.
+B2|Hz. Peygamber ve ashabı bu evi muhtemelen nübüvvetin 2. yılında karargâh edindi ve bu durum üç yıl, yani nübüvvetin beşinci yılına kadar sürdü.
+B1|Kureyş önderlerini rahatsız eden, yeni zümrenin kendi içinde topluma hâkim sınıf geleneğinin dışına çıkması, kabileci sınıf ruhundan uzak ilişkiler kurması ve köle ve mevlâlara karşı sade tutumuyla hâkim geleneği delmesi olabilir.
+B2|Bu büyük liderlerin hoşuna gitmese de ortada henüz aşırı endişe gerektiren bir durum yoktu.
+H2|Yüzleşmenin Başlangıcı
+INTRO|Davetin Hâşimoğulları ve Muttaliboğullarına özel bir söylemden Kureyş'e yönelik genel bir söyleme dönüşmesini anlatan rivayetler birbirinden farklıdır.
+B1|Bazı rivayetler bu dönüşümü Şuarâ sûresindeki âyetin inişiyle başlatır, bazıları Hicr sûresindeki âyetin inişini başlangıç kabul eder.
+KURAN|📖 KUR'ÂN-I KERÎM · ŞUARÂ 26/214|وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ|"Yakın akrabanı da uyar."|26/Şuarâ, 214
+KURAN|📖 KUR'ÂN-I KERÎM · HİCR 15/94|فَٱصۡدَعۡ بِمَا تُؤۡمَرُ وَأَعۡرِضۡ عَنِ ٱلۡمُشۡرِكِينَ|"Sana emrolunanı açıkça söyle ve ortak koşanlardan yüz çevir!"|15/Hicr, 94
+B1|İbn Kesîr'in İbn Abbas'tan naklettiğine göre Allah Teâlâ Şuarâ sûresindeki âyeti indirince Hz. Peygamber Safâ tepesine çıkıp "Yâ sabâhâh!" diye seslendi.
+B2|İnsanlar bu ifadeyi genelde sabah vakti gerçekleşen düşman baskınlarını haber vermek için kullanırdı (Mütercim notu).
+B1|İnsanların kimi bizzat gelerek, kimi elçi göndererek onun etrafında toplandı ve Hz. Peygamber sözlerini sürdürdü.
+HADIS|📜 HADİS-İ ŞERÎF · SAFÂ TEPESİNDEKİ ÇAĞRI|يَا صَبَاحَاهْ ... يَا بَنِي فُلاَنٍ يَا بَنِي فُلاَنٍ يَا بَنِي فُلاَنٍ يَا بَنِي عَبْدِ مَنَافٍ يَا بَنِي عَبْدِ الْمُطَّلِبِ ... أَرَأَيْتَكُمْ لَوْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً تَخْرُجُ بِسَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ ... فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ ... فَقَالَ أَبُو لَهَبٍ تَبًّا لَكَ أَمَا جَمَعْتَنَا إِلاَّ لِهَذَا|"Ey Abdülmuttaliboğulları! Ey Fihroğulları! Ey Ka'boğulları! Söyleyin! Eğer size düşmanın hemen şu dağın ardında olduğunu ve size saldıracağını haber versem bana inanır mısınız?" — "Evet." — "Elem veren bir azap gelip çatmadan önce ben sizin için bir uyarıcıyım." Ebû Leheb: "Ömrün tükensin! Bizi buraya bunun için mi topladın."|Arapça lafız (yakın lafız): Müslim, 208; Buhârî, 4971 · Türkçe: kitaptaki tercüme (İbn Kesîr, el-Bidâye ve'n-nihâye)
+B1|Bunun üzerine yüce Allah Tebbet sûresinin ilk âyetini indirdi (İbn Kesîr, *el-Bidâye ve'n-nihâye*).
+KURAN|📖 KUR'ÂN-I KERÎM · TEBBET 111/1|تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ|"Ebû Leheb'in elleri kurusun! Kurudu zaten."|111/Tebbet, 1
+B1|Müslim'in *Sahîh*'inde geçtiğine göre Şuarâ sûresindeki âyet inince Hz. Peygamber Kureyş'in kimine genel, kimine özel olarak hitap etti.
+HADIS|📜 HADİS-İ ŞERÎF · KUREYŞ'E GENEL VE ÖZEL UYARI|يَا بَنِي كَعْبِ بْنِ لُؤَىٍّ أَنْقِذُوا أَنْفُسَكُمْ مِنَ النَّارِ ... يَا بَنِي هَاشِمٍ أَنْقِذُوا أَنْفُسَكُمْ مِنَ النَّارِ يَا بَنِي عَبْدِ الْمُطَّلِبِ أَنْقِذُوا أَنْفُسَكُمْ مِنَ النَّارِ يَا فَاطِمَةُ أَنْقِذِي نَفْسَكِ مِنَ النَّارِ فَإِنِّي لاَ أَمْلِكُ لَكُمْ مِنَ اللَّهِ شَيْئًا غَيْرَ أَنَّ لَكُمْ رَحِمًا سَأَبُلُّهَا بِبَلاَلِهَا|"Ey Kureyşliler! Kendinizi ateşten sakınınız. Ey Ka'boğulları! Kendinizi cehennemden kurtarınız! Ey Hâşimoğulları! Kendinizi cehennemden kurtarınız! Ey Abdülmuttaliboğulları! Kendinizi cehennemden kurtarınız! Ey Muhammed'in kızı Fâtıma! Kendini cehennemden kurtar! Çünkü sizi Allah'ın azabından kurtarmaya benim gücüm yetmez. Ama aramızdaki akrabalık bağı sebebiyle sizinle bağımı koparmayacağım."|Arapça lafız (kısaltılarak): Müslim, 204 · Türkçe: kitaptaki tercüme
+B2|Kitaba göre hadis sahihtir ve Buhârî ile Müslim'in şartlarına uygundur (Müslim, Îmân 89, no. 204); Tirmizî, Nesâî ve Ahmed de (*Müsned*) rivayet etmiştir.
+B1|Müslim'in başka bir rivayetinde Hz. Âişe, aynı âyet inince Hz. Peygamber'in ayağa kalkıp seslendiğini anlatır (Müslim, *Sahîh*, I, 192, no. 205).
+HADIS|📜 HADİS-İ ŞERÎF · EN YAKINLARA UYARI|يَا فَاطِمَةَ بِنْتَ مُحَمَّدٍ يَا صَفِيَّةُ بِنْتَ عَبْدِ الْمُطَّلِبِ يَا بَنِي عَبْدِ الْمُطَّلِبِ لاَ أَمْلِكُ لَكُمْ مِنَ اللَّهِ شَيْئًا سَلُونِي مِنْ مَالِي مَا شِئْتُمْ|"Ey Muhammed'in kızı Fâtıma! Ey Safiyye bint Abdülmuttalib! Ey Abdülmuttaliboğulları! Sizi Allah'ın azabından kurtarmaya benim gücüm yetmez. Ama mallarımdan dilediğinizi benden isteyebilirsiniz."|Arapça lafız: Müslim, 205 · Türkçe: kitaptaki tercüme
+B1|Rivayetleri uzlaştırmak için, Hâşimoğulları ve Muttaliboğullarının davet edildiği toplantı yemeği ile Kureyş kollarının geneline yönelik hitap arasında uzun bir zaman bulunmadığı söylenebilir.
+B2|Yakın akrabanın davet edilmesine izin verilmesi ile Hz. Peygamber'den emrolunanı ortaya koymasının istenmesi aynı ya da birbirine yakın zaman dilimlerinde gerçekleşmişti.
+B1|İbn İshak ise bu bağlamda önemli bir metin nakleder; buna göre Kureyş'le yol ayrımı genel davetin hemen ardından değil, Hz. Peygamber Kureyş'in bozuk düzenine kafa tuttuktan sonra yaşandı.
+SOZ|💬 İBN İSHAK (KUREYŞ'LE YOL AYRIMI)|"Hz. Peygamber, kavmine seslenip İslam'ı Allah'ın emrine uygun şekilde ortaya çıkardığında kavmi ondan uzaklaşmadı, bana ulaştığı kadarıyla karşı da çıkmadılar. Ancak onların ilahlarından söz açıp da ayıplayınca işin rengi değişti, derhal ona tahammül etmeye son vererek karşı çıktılar. Onun karşısında durmak ve düşmanca tavır almak için tek saf oldular. Bunun tek istisnasını Allah'ın İslam'la şereflendirdiği kimseler oluşturuyordu. Onların da sayıları azdı ve kendilerini gizlemekteydiler. Hz. Peygamber'in amcası Ebû Tâlib ona karşı şefkat göstermiş, vazgeçirmeye çalışmış ve siper olmuştu. Hz. Peygamber, Allah'ın emrini yerine getirdi, dinini açıkladı ve asla taviz vermedi."|İbn Hişâm, es-Sîretü'n-nebeviyye
+H2|İnisiyatifi Ele Almak
+INTRO|Hz. Peygamber'in ilahlara dil uzatması ani bir kararla gelişti, ama sonuçları çok iyi hesaplanmıştı.
+B1|Kureyş açısından en güvenli yöntem daveti görmezden gelmek, cevap vermeye değer bulmamak ve böylece değerini düşürmekti.
+B1|Hz. Peygamber ise Kureyş'in beklediği bu durumdan uzaklaşıp kilometre taşlarını kendisinin belirlediği bir stratejiye geçmek istedi.
+B2|Bunun için Kureyş'i bir tepki çemberinin içine çekecek anlık bir girişim gerekiyordu ve Hz. Peygamber tam olarak bunu yaptı.
+B1|İnisiyatif kullanmak ve rakibin çizdiği çerçeveyle kendini sınırlamamak, nübüvvet dönemi boyunca belirgin olan stratejik ilkelerdendi.
+B2|Düşmanın onu belli bir rotaya mecbur etmesi kabul edilemezdi; art arda teşebbüslerle hasmını şaşkına çevirir, karşı taraf kendini bir aksülamelin (tepkinin) içinde bulurdu.
+B1|Hz. Peygamber harekete geçeceği zamanı özel olarak seçti ve Kureyş'i bir aksülamele itmek için ilahlarından söz açıp onları hicvetti.
+H2|İşlevsel Bir Dindarlık
+INTRO|Kureyş manevi dindarlığıyla öne çıkan bir topluluk değildi; dini, çıkar, denge ve menfaat üzerine kurulu işlevsel bir sistemdi.
+B1|Dinden devşirilen çıkarlar ve ayrıcalıklar dinin kendisiyle özdeşleşmişti; bu yüzden Kureyş'i asıl galeyana getiren inanç esaslarına hakaret edilmesi değildi.
+B2|Hz. İbrahim'in dinine mensup hanîfler, Kureyş'in fayda ya da zarar vermeyen putlara tapmasını zaten ayıplıyordu; Kureyş de kendi içinde Allah'ın ibadete layık tek ilah olduğunun farkındaydı.
+B1|Kureyş putları kendi kimliğini oluşturmak için iyi bir araç olarak kullanıyordu; Kur'an'da geçen Hz. İbrahim'in sözleri bu durumu tasvir eder.
+KURAN|📖 KUR'ÂN-I KERÎM · ANKEBÛT 29/25|إِنَّمَا ٱتَّخَذۡتُم مِّن دُونِ ٱللَّهِ أَوۡثَٰنٗا مَّوَدَّةَ بَيۡنِكُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا|"Siz, sırf aranızdaki dünya hayatına has muhabbet uğruna Allah'ı bırakıp birtakım putlar edindiniz…"|29/Ankebût, 25
+B1|Yani putlar, dünyevi çıkar elde etmeye yarayan birer bağ ve Mekke'nin dinî merkeziyetçiliği etrafındaki farklı kabileleri ortak bir söyleme bağlamanın birer vesilesiydi.
+B2|Aksi hâlde üç yüz altmıştan fazla putun Kâbe'nin çevresine yerleştirilmesinin ne anlamı olabilirdi?
+B1|Kureyş yalnızca Hübel, İsâf ve Nâile gibi tanınmış putlara tapardı; geri kalanlar Arap kabilelerinin getirip Kâbe'nin çevresine diktiği putlardı.
+B2|Kureyş, Arapların putlarının bu varlığını Mekke'nin herkes için dinî bir odak olma konumunu pekiştirmek için kullanıyordu; bu tutumun altında derin ticari ve siyasi menfaatler de yatıyordu.
+B1|Putlar, hac mevsimleri, Kâbe'nin saygınlığı ve hums sistemiyle Kureyş'in dini bütünüyle dünyevi çıkarlar uğruna kullanılan bir araç olmuştu.
+B1|Hz. Peygamber bu ilahları hicvedince Kureyş sisteminin temeli olan kabile üstünlüğünü, maddi sömürüyü ve dünyevi ihtiraslar uğruna kutsal sayılan her şeye el koyma tutumunu hicvetmiş oluyordu; Kureyş bunu asla görmezden gelemezdi.
+H2|Kureyş Stratejisi
+INTRO|Mekke kabileci bir ticaret topluluğuydu; ticari sermaye her zaman istikrar ister ve sürprizlerden hoşlanmaz.
+B1|Bu yüzden Kureyş her zaman mevcut durumu koruma eğiliminde oldu, ama tepki vermek zorunda kalınca bundan geri durmadı.
+B1|Tepkisinde kademeli bir strateji izlerdi; önce müzakereci ve diplomatik bir tavır takınır, ardından sonuçları hesaplanmış tehditlere geçer, en sonunda giderek artan icraatlara başvururdu.
+B1|Kureyş'te stratejik kararlar normalde Darünnedve'de bütün kolların liderlerinin katılımıyla oybirliğiyle alınırdı.
+B2|Ama rakip Kureyş'in içinden olup Hâşim ve Abdülmuttalib gibi iki ana kola birden dayanınca karar merkezi Darünnedve'nin dışına taşar, taraflar kendilerine yakın ittifak gruplarıyla meşveret ederdi.
+B2|Hz. Peygamber Erdemliler İttifakı'na mensup bir haneden geldiği için karşı kampı doğal olarak Yeminliler İttifakı üyeleri oluşturacak ve nasıl tepki verileceği onların kendi aralarında danışmasıyla kararlaştırılacaktı.
+B2|Hâşim ile Ümeyye b. Abdüşems arasındaki anlaşmazlık yüzünden Erdemliler İttifakı'na girmemiş olan Abdüşemsoğulları da bu istişarede etkin rol oynayacaktı.
+B1|Bu aşamada Kureyş'in liderlik yapısı iki katmanlıydı.
+TABLE|Katman|Önde gelenler|Özellikleri
+ROW|Birinci sınıf ("onursal" liderlik)|Mahzûmoğullarının büyüğü Velîd b. Muğîre, Ebû Uhayha b. Âs b. Ümeyye b. Abdüşems, Rebîa'nın iki oğlu Utbe ve Şeybe|Yaş ve konumca öne çıkar; Kureyş'in birliğini korumak için müzakereyle çekişmeleri önlemeye çalışır; yerine göre belirleyici rolü vardır
+ROW|İkinci tabaka ("yönetici" liderlik)|Velîd'in yeğeni Ebü'l-Hakem Amr b. Hişâm (Ebû Cehil), Utbe'nin damadı ve yeğeni Ebû Süfyân b. Harb b. Sahr, Nadr b. Hâris, Ukbe b. Ebû Muayt, Esved b. Abdüyeğûs, Hâris b. Kays b. Adî|Çoğu Hz. Peygamber'in akranı olan genç kuşaktır; sonunu düşünmeden hareket eden atılgan tiplerdir; günlük işleri yürütür
+ENDTABLE
+B1|Yüzleşmenin tırmanışı izole olaylarla başladı; İslam'da ilk kan, Sa'd b. Ebû Vakkâs ve beraberindeki bazı Müslümanlar Mekke'nin geçitlerinden birinde namaz kılmaya çıktıklarında döküldü.
+B2|Bir grup müşrik onlara saldırıp yaptıklarını kınayınca Sa'd bir deve kemiğiyle onlardan birinin başını yardı.
+B2|İbn Hacer, İbnü'l-Kelbî ve İbn Hazm'ın rivayetlerine dayanarak Rükn-i Yemânî'nin altında öldürülen ilk Müslümanın Hz. Peygamber'in üvey oğlu Hâris b. Ebû Hâle olduğunu belirtir (*el-İsâbe fî temyîzi's-sahâbe*, I, 696).
+B2|Anlatıma göre Allah kendisine emrettiği hakikati ortaya koymasını buyurunca Hz. Peygamber Mescid-i Harâm'da ayağa kalkıp insanları tevhide çağırdı.
+HADIS|📜 HADİS-İ ŞERÎF · MESCİD-İ HARÂM'DA TEVHİD ÇAĞRISI|قُولُوا لَا إِلَهَ إِلَّا اللَّهُ تُفْلِحُوا|"Lâ ilâhe illallah deyin, kurtuluşa erin!"|Arapça lafız: İbn Hacer, el-İsâbe, I, 696 (Şâmile 9767/681) · Türkçe: kitaptaki tercüme
+B2|İnsanlar ona karşı ayaklandı ve bağırtılar Hz. Peygamber'in evine ulaştı; Hâris yardımına yetişti, arbedede darp edilerek can verdi ve İslam'ın ilk şehidi oldu.
+NOTE|el-İsâbe'de İbnü'l-Kelbî ile İbn Hazm'a dayanan kısım, Hâris b. Ebû Hâle'nin Rükn-i Yemânî'nin altında öldürülen ilk kişi olduğu bilgisidir; Mescid-i Harâm'daki çağrıyı ve Hâris'in şehid edilişini anlatan metni İbn Hacer el-Askerî'nin *el-Evâil* adlı eserinden nakleder.||وقال العسكريّ في «الأوائل»: لما أمر اللَّه نبيه صلّى اللَّه عليه وسلم أن يصدع بما أمره قام في المسجد الحرام
+B1|En önemli tırmanış, Ebû Cehil ile ileriyi göremeyen bazı Kureyş liderlerinin Hz. Peygamber'e ve Müslümanlara sataşmasıyla yaşandı; gerginlik görülmemiş bir düzeye çıktı ve Kureyş içinde geniş bir çatışmanın işaretleri belirdi.
+B1|Bu durum yaşlı liderlerin hoşuna gitmedi; böyle giderse kabile bağları ve onlara bağlı ittifaklar seferber olacak, iş çığırından çıkacaktı.
+B1|Velîd b. Muğîre ve Utbe b. Rebîa, varlıklı Mekke önderlerinin âdeti üzere kavurucu yaz sıcağından kaçıp Tâif'teki bahçe ve evlerinde dinleniyordu; olayı işitince istirahatlerini bölüp gerginliği kontrol altına almak için Mekke'ye döndüler.
+B1|Kureyş'in yaşlıları Muhammed meselesini bizzat çözmeleri gerektiğini anladı ve bir dizi eylem planı içinde en önemlisi olarak doğrudan Hz. Peygamber'le konuşmaya karar verdi.
+H2|Utbe b. Rebîa'nın Teklifleri
+INTRO|İbn İshak'ın bu görüşmelere dair naklettiği haberlerden birine göre girişimi Utbe b. Rebîa yaptı.
+B1|Utbe bir süre ayakta bekledikten sonra Hz. Peygamber'in yanına oturdu ve aralarında uzun bir konuşma geçti.
+SOZ|💬 UTBE B. REBÎA'NIN TEKLİFLERİ (İBN İSHAK'IN RİVAYETİ)|"Ey kardeşimin oğlu! Sen de bilirsin ki; aramızda şeref ve soyca üstün birisin. Fakat kavminin başına öyle büyük bir iş getirdin ki; onların birliğini bozdun, akıllarını akılsızlık saydın, dinlerini ve ilahlarını yerdin, atalarını dinsiz saydın. Şimdi sana diyeceklerime kulak ver… Eğer bu getirdiğin dava ile servet elde etmeyi amaçlıyorsan kendi aramızda mal toplayalım ve seni içimizde en zenginimiz yapalım. Eğer amacın saygınlık ve onur sahibi olmaksa seni başımıza önder yapalım ve onayın olmaksızın hiçbir işin altına imza atmayalım. Şayet saltanat sahibi olmayı istiyorsan seni başımıza kral belleyelim. Yok, bu sana gelen şey, sana görünüp de kendinden uzaklaştırmaya güç yetiremediğin bir cin işi ise seni tedavi ettirelim. İyileşmen için neyimiz varsa harcayalım…"|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Hz. Peygamber, ona "Ebü'l-Velîd" diye hitap ederek önce dinlediğini söyledi; Utbe sözünü bitirince Hz. Peygamber de onun kendisini dinlemesini istedi ve Fussilet sûresinin başını okudu.
+HADIS|📜 HADİS-İ ŞERÎF · HZ. PEYGAMBER'İN UTBE'YE CEVABI|أَقَدْ فَرَغْتَ يَا أَبَا الْوَلِيدِ؟ ... فَاسْمَعْ مِنِّي ... قَدْ سَمِعْتَ يَا أَبَا الْوَلِيدِ مَا سَمِعْتَ، فَأَنْتَ وَذَاكَ|"Ey Ebû Velîd! Söyleyeceklerini bitirdin mi?" … "Şimdi sen de beni iyi dinle." … "Ey Ebü'l-Velîd! İşittin mi?" … "O hâlde işte sen, işte o!"|Arapça lafız: İbn Hişâm, es-Sîre (Şâmile 23833/317) · Türkçe: kitaptaki tercüme
+KURAN|📖 KUR'ÂN-I KERÎM · FUSSİLET 41/1-3|حمٓ ۝١ تَنزِيلٞ مِّنَ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ۝٢ كِتَٰبٞ فُصِّلَتۡ ءَايَٰتُهُۥ قُرۡءَانًا عَرَبِيّٗا لِّقَوۡمٖ يَعۡلَمُونَ ۝٣|"Hâ, mîm. Bu Kur'an, rahman ve rahîm olan Allah katından indirilmiştir. Bu, bilen bir toplum için Arapça bir Kur'an olarak âyetleri genişçe açıklanmış bir kitaptır."|41/Fussilet, 1-3
+B1|Hz. Peygamber okumayı sürdürdü; Utbe iyice kulak kesildi, ellerini sırtının arkasına koyup onlara dayanarak dinledi.
+B1|Hz. Peygamber secde âyetine gelince secde etti; ardından Utbe'ye işitip işitmediğini sordu, Utbe işittiğini söyleyince kararı ona bıraktı.
+B1|Utbe arkadaşlarının yanına dönünce onlar birbirlerine onun giderken olduğundan çok farklı bir yüzle geldiğini söylediler ve ne olup bittiğini sordular.
+SOZ|💬 UTBE'NİN KUREYŞ'E DEDİKLERİ (İBN İSHAK'IN RİVAYETİ)|"Ne mi olup bitti? Ben öyle bir söz işittim ki daha önce kulaklarım benzerini işitmedi. Allah'a yemin olsun ki, bu ne bir şiir ne de kehanettir. Ey Kureyşliler! Bana itaat edin ve dinlediklerim de bırakın bende kalsın. Bu adamla ve içinde olduğu şeyin arasından çekilin ve onu rahat bırakın. Allah'a yemin olsun ki, onun işitmiş olduğum söz büyük bir haber olacak. Eğer Araplardan ona bir zarar ilişirse ondan başkaları aracılığıyla kurtulmuş olacaksınız. Eğer o Araplara galip gelirse bu kez onun saltanat ve izzeti sizin de saltanatınız ve izzetiniz olacak ve insanların en bahtiyarı olacaksınız."|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Kureyşliler "Ey Ebû Velîd! Allah'a yemin olsun ki, diliyle seni büyülemiş." deyince Utbe "Bu benim kanaatimdir. Siz gene bildiğinizi okuyun." diye karşılık verdi.
+H2|Velîd b. Muğîre ve Ebû Uhayha
+INTRO|Başka bir rivayete göre Hz. Peygamber'le konuşan Velîd b. Muğîre'ydi; hâkim görüşe göre ise Velîd, Utbe'ninkine yakın sonuçlar doğuran ayrı bir teşebbüste bulunmuştu.
+B1|Velîd Hz. Peygamber'i dinledikten sonra onun hakkında kesin bir tavır almaktan kaçındı; İbn İshak'a göre onu daha tavizsiz bir duruşa iten Ebû Cehil oldu.
+SOZ|💬 EBÛ CEHİL İLE VELÎD ARASINDAKİ KONUŞMA (İBN İSHAK'IN RİVAYETİ)|"Ey Amcam! Kavmin senin için mal toplamayı arzuluyor." — "Neden?" — "Sana vermek için. Sen, Muhammed'in inandığını reddetmek için ona gittin." — "Kureyş de bilir ki ben içlerinde en zenginlerindenim." — "O hâlde Muhammed hakkında öyle bir söz söyle ki, ona karşı geldiğin kavmine aşikâr olsun."|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Velîd kavmine dönünce Hz. Peygamber'in kişi ile kavminin arasını ayırdığı için ona şair demelerini önerdi.
+B1|Metnin bağlamından, birinci sınıf liderlerin başlangıçta Hz. Peygamber hakkında kesin bir kanaate varmakta ikircikli davrandığı anlaşılır.
+B2|Kesin bir yargı çatışmayı hızlandırırdı; böyle bir kararın Kureyş'te iç çatışmaya zemin hazırlayacağının farkındaydılar ve o aşamada bu tür bir ortamdan uzak durmak istiyorlardı.
+B1|Benzer bir olayda yaş ve konumca Velîd ve Utbe'ye denk olan Ebû Uhayha da çıkar odaklı bir dil kullandı.
+SOZ|💬 EBÛ UHAYHA|"Muhammed'i kendi hâline bırakın ve karşı çıkmayın. Eğer söyledikleri doğruysa bu hakikat Kureyş'teki başka bir topluluğun içerisinden değil, bizim içimizden çıkmış olacaktır. Eğer yalancının biriyse bu kez Kureyş onun icabına sizden önce bakacaktır."|Belâzürî, Ensâbü'l-eşrâf, I, 141
+B1|Hz. Peygamber Ebû Uhayha'ya uğrardı; o da Hz. Peygamber hakkında "Şüphesiz ki onun söyledikleri semadan gelmektedir." derdi.
+B1|Nadr b. Hâris ona gelip serzenişte bulundu.
+SOZ|💬 NADR B. HÂRİS'İN EBÛ UHAYHA'YA SERZENİŞİ|"Bana ulaştığı kadarıyla sen Muhammed hakkında methiyeler diziyormuşsun. Bu nasıl iştir? İlahlara sövüp duran, babalarımızın ateşte olduğunu iddia eden, kendisine uymayanları azapla tehdit eden o değil midir?"|Belâzürî, Ensâbü'l-eşrâf, I, 141
+B1|Nadr'ın tepkisi üzerine Ebû Uhayha Hz. Peygamber'e düşmanlığını ve yergilerini açığa vurdu, getirdiği dini kınadı ve "Muhammed'in söylediklerinin benzerini bugüne kadar ne Yahudilikte ne de Hristiyanlıkta duymuş değiliz." dedi.
+B1|Her iki örnekte de ikinci sınıftan iki adam fikir değiştirtmek için baskı yaptı; Velîd'in kanaatini değiştirmek için Ebû Cehil, Ebû Uhayha'nınkini değiştirmek için Nadr b. Hâris seferber oldu.
+H2|İlkesel Söylem Karşısında Çıkar Söylemi
+INTRO|Kureyş liderleri Hz. Peygamber'i mesajını tebliğden vazgeçirmeye ikna edemedi ve bu zaten beklenen bir sonuçtu.
+B1|Kureyş kendi içinde tutarlıydı; bütün meseleleri çıkar sorunu olarak görüyor ve mal, başkanlık ve saygınlık vaadiyle çözebileceğini düşünüyordu.
+B1|Hz. Peygamber ise ilkesel bir söylem kullanıyordu ve bu söylem Kureyş'inkinden üstündü; bu yüzden onu yok etmek ya da görmezden gelmek mümkün değildi.
+B1|Kureyş istisnai meşruiyetinin temelinde Kâbe ve Harem'in yattığını biliyordu ve Kâbe'nin İbrahimî mirası temsil ettiği inkâr edilemezdi.
+B2|Bu peygamber de yalnızca Allah'a ibadet eden İbrahim'in hanîf dinine uyduğunu söylüyor, Kureyşlileri Kâbe'nin, Harem'in, haram ayların ve hac aylarının temelini atan İbrahim'in saf inanç esaslarına dönmeye çağırıyordu.
+B2|Kâbe, Harem, haram aylar ve hac mevsimi Kureyş'in istisnai konumunu oluşturan bileşenlerdi.
+B1|Bu peygamber onları hakkaniyete, adalete ve eşitliğe çağırıyor; açgözlülüğü, tartıda hileyi ve akrabayla ilişkiyi kesmeyi bırakmalarını öğütlüyordu; hangi delille onun davetini kötüleyebilirlerdi?
+B1|Doğrudan müzakere sonuç vermedi, aksine onları daha da kızdırdı; davanın çok ciddi ve riskli olduğunu, yalnız ilahları değil bütün Kureyş değerler sistemini yerle bir edeceğini fark etmişlerdi.
+B1|Emin diye tanıdıkları Muhammed geçici bir saltanata ya da dünyevi servete tamah edecek biri değildi; hem mesaj hem elçi yetkinlik ve meşruiyet bakımından her türlü noksanlıktan uzaktı.
+B1|Bu yüzden müzakerenin seviyesini yükseltip Hz. Peygamber'in amcası ve hamisi olan Hâşimoğulları lideriyle görüşmek zorunda kaldılar.
+H2|Ebû Tâlib ile Müzakereler
+INTRO|Ebû Tâlib, Kureyş içinde kadri yüce bir ihtiyar ve Hâşimoğullarının sembol hâline gelmiş lideriydi.
+B1|Sikâye ve rifâde görevlerinin sorumlusuydu; kederlilere yardım eli uzatmak, zulme engel olmak ve hakkın yerine getirilmesini sağlamak gibi değerleri yaşatırdı.
+B2|Ancak kendisiyle aynı sınıftan olan diğer Kureyş liderleri gibi zengin değildi.
+B1|Ebû Tâlib'i ziyaret eden ilk müzakere heyeti on kişiydi.
+TABLE|Kabile kolu|Heyetteki kişiler
+ROW|Beni Mahzûm|Velîd b. Muğîre ve Ebû Cehil
+ROW|Beni Abdüşems|Rebîa'nın iki oğlu Utbe ve Şeybe ile Ebû Süfyân b. Harb
+ROW|Beni Esed b. Abdüluzzâ|Ebü'l-Bahterî Âs b. Hişâm ve Esved b. Abdülmuttalib
+ROW|Beni Sehm|Haccâc'ın iki oğlu Nebîh ve Münebbih ile Âs b. Vâil
+ENDTABLE
+B1|İlk müzakere turu sakin geçti; heyet ona nazikçe hitap edip Muhammed'i durdurmasını istedi.
+B2|Onun ilahlarını yerdiğinden, akıl sahiplerini akılsız saydığından, çarşı pazarda ve oturumlarda kendilerine muhalefet ettiğinden yakındılar.
+B2|Ebû Tâlib de nezaketle ve güven verici sözlerle karşılık verdi ve iyi bir sonuca varılacağını vaat etti.
+B1|Heyettekilerin çoğunun Erdemliler İttifakı'na mensup olmaması dikkat çekicidir; Beni Esed b. Abdüluzzâ'dan Ebü'l-Bahterî ve Esved bulunsa da Beni Hâşim, Beni Muttalib, Zühre ve Teym'den kimse yoktu.
+B1|Ebû Tâlib ziyareti ve heyetin, ilahlar hakkında ileri geri konuşmayı ve çarşıda, toplum içinde itiraz etmeyi bırakması yönündeki taleplerini Hz. Peygamber'e iletti.
+B2|Amaç genele yönelik davete son verilmesiydi; ama Hz. Peygamber tebliği sürdüreceğini kesin bir dille açıkladı, Ebû Tâlib de onu engellemeyip sükût etti.
+B1|İkinci turda tehlikeli bir yükseliş yaşandı; heyet Ebû Tâlib'i açıkça tehdit etti, yeğeninin üzerindeki himayesini kaldırmasını ve aralarından çekilmesini istedi, yoksa silahların hakemliğine başvuracaklarını söyledi.
+SOZ|💬 KUREYŞ HEYETİNİN EBÛ TÂLİB'E TEHDİDİ|"Ey Ebû Tâlib! İçimizde yaş, saygınlık ve statü sahibi birisin. Senden yeğenine engel olmanı istemiştik ama kulak asmadın. Allah'a yemin olsun ki atalarımıza sövülmesine, akıl sahiplerimizin akılsız sayılmasına, ilahlarımıza hakaret edilmesine daha fazla sabredemeyiz bilesin! Ya yeğenini durdurursun ya da sadece onu değil, seni de karşımıza alır ya siz ya biz ölüp gidinceye kadar savaşırız!"|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Ebû Tâlib, Hz. Peygamber'i çağırıp kavminin söylediklerini aktardı.
+SOZ|💬 EBÛ TÂLİB'İN YEĞENİNE SÖZLERİ|"Ey yeğenim! Senin bu kavmin bana geldiler ve belirttikleri gerekçelerden dolayı bunları söylediler. Allah hakkı için, bana da kendine de yazık etme! Beni kaldıramayacağım bir yükün altına sokma."|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Hz. Peygamber bu sözler üzerine amcasının fikrini değiştirdiğini, yardımını çekip onu teslim edeceğini ve artık yanında durmaya güç yetiremeyeceğini sandı ve cevap verdi.
+HADIS|📜 HADİS-İ ŞERÎF · DAVADAN VAZGEÇMEMEK|يَا عَمُّ، وَاَللَّهِ لَوْ وَضَعُوا الشَّمْسَ فِي يَمِينِي، وَالْقَمَرَ فِي يَسَارِي عَلَى أَنْ أَتْرُكَ هَذَا الْأَمْرَ حَتَّى يُظْهِرَهُ اللَّهُ، أَوْ أَهْلِكَ فِيهِ، مَا تَرَكْتُهُ|"Ey amcam! Güneşi sağ elime, ayı da sol elime koysalar ve karşılığında bu davadan vazgeçmemi isteseler Allah bu dini galip kılasıya ya da bu uğurda can veresiye kadar yolumdan dönmem."|Arapça lafız: İbn Hişâm, es-Sîre (Şâmile 23833/289) · Türkçe: kitaptaki tercüme
+B1|Sonra Hz. Peygamber'in gözlerinden yaşlar döküldü ve ayağa kalktı; yüzünü çevirince Ebû Tâlib "Bana dön yeğenim!" diye seslendi.
+SOZ|💬 EBÛ TÂLİB'İN HİMAYE SÖZÜ|"Var git! Git ve onlara içinden ne geliyorsa onu söyle. Allah'a yemin olsun ki, seni kimselere teslim etmem."|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Üçüncü turda Kureyş alçakça bir teklifle geldi ve bu, yolun sonuna geldiklerini gösteriyordu.
+B2|Ebû Tâlib'den öldürmek üzere Muhammed'i kendilerine teslim etmesini istiyor, yerine evlat edinsin diye Kureyş gençlerinin en yakışıklısı Umâre b. Velîd'i vereceklerini vaat ediyorlardı; bu son derece budalaca bir teklifti.
+NOTE|Kitapta bu genç "İmare b. Velid" diye yazılır; İbn Hişâm'daki rivayette adı Umâre b. Velîd b. Muğîre olarak geçer.||مَشَوْا إلَيْهِ بِعُمَارَةَ بْنِ الْوَلِيدِ بْنِ الْمُغِيرَةِ
+SOZ|💬 EBÛ TÂLİB'İN ÜÇÜNCÜ TEKLİFE CEVABI|"Benimle ne kadar da iğrenç bir konuda pazarlığa girişiyorsunuz? Ben size oğlumu öldüresiniz diye vereceğim, siz ise oğlunuzu besleyeyim diye bana vereceksiniz ha! Allah'a yemin olsun bu olur şey değil."|İbn Hişâm, es-Sîretü'n-nebeviyye (rivayetin tamamı için)
+H2|Liderlerin Hanelerine Nüfuz Ediliyor
+INTRO|Müzakere ufku kararınca Kureyş'in Hz. Peygamber'i sindirme çabalarının boşa çıktığı açıkça anlaşıldı ve her şey kontrolden çıktı.
+B1|İleri gelenlerin ortak ağızla dillendirdiği "büyücü" yaftası, yeni dine girenleri vazgeçirmede beklenen sonucu vermemiş, başkalarının bu dini benimsemesini de engelleyememişti.
+B1|Ebû Tâlib ve Hâşimoğullarıyla yapılan müzakereler de tamamen çıkmaza girmişti.
+B1|Kureyş, Hz. Peygamber'in defterini dürmek için acele ediyordu, çünkü mesajının Arap kabileleri arasında yayılmasının statüsünü etkilemesinden korkuyordu.
+B2|Hac mevsimi ile Ukâz, Mecenne ve Zülmecâz panayırları, Mekke'de bir aksilik çıktığı söylentisini yarımadanın dört bir yanına yayıyordu.
+B2|Kureyş prestij ve itibarla yaşıyordu; bir ticaret şehri olan Mekke'nin başlıca sermayesi itibar ve istikrardı ve Hz. Peygamber'in haberinin yayılması Kureyş hanesinin bütünlüğü hakkında olumsuz bir izlenim doğuracaktı.
+B2|Mekke'de bir çatlak, çoğu Arap kabilesinin rüyasını süslüyordu; Huzâa Kureyş'in kendisini Mekke'den nasıl çıkardığını unutmamıştı, Kays Aylân kabileleri de otuz yıl Ficâr Savaşlarında Kureyş'le çatışmıştı.
+B1|İkinci sorun, yeni dinin takipçilerinin sürekli artmasıydı; dine girenler yalnızca zayıflar, mevâlî ve kölelerden oluşmuyor, Müslümanların çoğu Kureyş kollarından, hatta bizzat Kureyş liderlerinin hanelerinden geliyordu.
+B1|Kureyş'i afallatan bir başka şey, İslam'ın daha ilk dönemlerinde liderlerin hanelerine, hile ve entrikaların yuvasına kadar sirayet etmesiydi.
+B2|Kureyş önderlerinden birçoğunun oğlu ve kızı İslam'a girmiş; ilk beş yıl içinde Kureyş eşrafına ait olup İslam'ın girmediği hiçbir ev kalmamıştı.
+B1|Nesep bağını ölçü kabul eden, atalar mirasını kutsal sayan ve babaların yolunu özümseyen bir toplumda gençlerin babalarının dinini bırakıp yeni bir din benimsemesi güç bir işti.
+B2|Müslüman olan lider çocukları yalnızca Hâşimoğullarından, Abdümenâfoğullarından ya da Güzel Kokulular İttifakı'ndan değil, Beni Mahzûm, Beni Sehm, Beni Cumah, Beni Âmir, Beni Adî, Beni Teym, Beni Zühre ve Beni Abdüşems'tendi; bu da durumun ciddiyetini artırıyordu (İbn Hişâm, *es-Sîretü'n-nebeviyye*).
+H2|Beni Mahzûm Örneği
+INTRO|Hz. Peygamber'e karşı yürütülen faaliyetlere en vahşi katkıyı sunan Kureyş kolu Beni Mahzûm'du.
+B1|Velîd b. Muğîre söz ve siyaset savaşına öncülük etmiş, Amr b. Hişâm ise yıldırma ve şiddette başı çekmiş, bu yüzden Ebû Cehil lakabını hak etmişti.
+B2|Müslümanlara karşı kaba ve mantık dışı davranışlarını gördüğü için bu lakapla ona ilk seslenenin amcası Velîd olduğu söylenir, ama lakabı Müslümanların vermiş olması da muhtemeldir.
+B1|İleride görüleceği gibi bu iki hane savaş açtıkları davetin nüfuzuna boyun eğecekti; Ebû Cehil'i çileden çıkaran belki de buydu.
+B2|Bir kimseyi ailesinin onu bırakıp düşman safına geçmesinden ve dinini terk edip görüşünü küçümsemesinden daha çok ne kızdırabilirdi? Erkek evlatların babalarına karşı gelmesi bir şekilde açıklansa bile kızların yaptığı nasıl izah edilecekti?
+B1|Habeşistan muhacirleri de dahil ilk Müslümanların isimlerine bakıldığında, Beni Mahzûm'un erkek ve kız gençlerinin Müslüman olması şaşırtıcıdır.
+B2|Ebû Cehil'in ana baba bir kardeşi ve Velîd b. Muğîre'nin yeğeni Seleme b. Hişâm b. Muğîre, Mekke'deki ilk Müslümanlardandı ve nübüvvetin beşinci yılında Habeşistan'a hicret etti.
+B2|Bu hicrette Ebû Cehil'in amca oğlu Hişâm b. Ebû Huzeyfe b. Muğîre ve anne bir kardeşi Ayyâş b. Ebû Rebîa da vardı.
+B2|Abdullah b. Ebû Ümeyye'nin kız kardeşi Ümmü Seleme bint Ebû Ümeyye (Huzeyfe) b. Muğîre de anılmalıdır; babası Ebû Cehil'in amcasıydı ve kocasıyla birlikte Habeşistan'a hicret etti.
+H2|Diğer Kureyş Evleri
+INTRO|Diğer Kureyş evleri de bu nüfuzdan nasibini aldı.
+B1|Beni Adî'den Zeyd b. Hattâb ve kız kardeşi Fâtıma İslam'a girdi; Ömer b. Hattâb'ın Müslüman olmasıyla İslam daha da güçlendi.
+B2|Ömer, Ebû Cehil'in kız kardeşinin oğluydu; annesi Hanteme bint Hâşim b. Muğîre'ydi.
+B1|Ebû Cehil'in kız kardeşinin bir başka oğlu, annesi Harmele bint Hişâm olan Beni Sehm lideri Hişâm b. Âs b. Vâil de Müslüman oldu.
+B1|Beni Sehm'in başı Münebbih b. Haccâc'ın oğlu Münebbih Müslüman oldu.
+B1|Beni Cumah reisi Ümeyye b. Halef'in amca oğlu Osman b. Maz'ûn İslam'a girdi.
+B1|Âmir b. Lüey kolunun lideri Süheyl b. Amr'ın iki oğlu Abdullah ve Ebû Cendel ile kardeşi Selît b. Amr Müslüman oldu.
+B2|Süheyl'in kızı Sehle bint Süheyl, kocası Ebû Huzeyfe ile birlikte ilk Habeşistan muhacirleri arasındaydı.
+B2|Ebû Huzeyfe, Beni Abdüşems'in lideri Utbe b. Rebîa'nın oğluydu; Utbe Bedir Savaşı'nda Kureyş'e önderlik etmiş ve Mekke'nin en zeki lideri sayılmıştı.
+B1|Beni Abdüşems'in öne çıkanlarından Saîd b. Âs'ın iki oğlu Amr ve Hâlid İslam'ı benimsedi.
+B2|Ebû Süfyân'ın amca oğlu Osman b. Affân daha önce Müslüman olmuştu; Ebû Süfyân'ın hanesinden kızı Habîbe de Habeşistan muhacirleri arasındaydı.
+B1|Beni Esed b. Abdüluzzâ'dan Hatice bint Huveylid'in İslam'a girmesi bu koldan pek çok kişinin Müslüman olmasına zemin hazırladı.
+B2|Bunlar arasında Hatice'nin yeğeni Zübeyr b. Avvâm b. Huveylid, Hatice'nin erkek kardeşinin oğlu Hâlid b. Hizâm, Beni Esed liderinin oğlu Hizâm b. Huveylid ve başka bir liderin kardeşi Hakîm b. Hizâm vardı.
+NOTE|Kitapta Zübeyr b. Avvâm "Hatice'nin kardeşi" diye anılır; kitabın verdiği nesep (Zübeyr b. Avvâm b. Huveylid) onun Hatice bint Huveylid'in kardeşinin oğlu, yani yeğeni olduğunu gösterir.
+B1|Beni Abdüddâr'ın lideri, "Kureyş'in şeytanı" Nadr b. Hâris'in oğlu Firâs Müslüman olup Habeşistan'a hicret etti; ona Mus'ab b. Umeyr ve kardeşi Ebü'r-Rûm eşlik etti.
+B1|Kureyş'in gerginliğini artıran bir başka şey, Beni Hâşim ve Beni Muttalib'i Hz. Peygamber'i himayeden vazgeçirememesiydi.
+B1|Üstelik Ebû Cehil'in ahmakça tavırları, Hz. Peygamber'in cesaretiyle meşhur amcası Hamza b. Abdülmuttalib'in Müslüman olduğunu ilan etmesine yol açtı.
+B2|Hamza, Ebû Cehil'in Hz. Peygamber'e eziyet edip kötü sözler söylediğini işitince yanına gelip elindeki yayla öyle bir darbe indirdi ki Ebû Cehil'in başı yarıldı.
+SOZ|💬 HAMZA B. ABDÜLMUTTALİB'İN EBÛ CEHİL'E SÖZLERİ|"Sen misin ona sövüp sayan? İşte, ben de onun dinindenim. Onun söylediğini söylüyorum. Gücün yetiyorsa, ona yaptıklarını bana da yap da göreyim!"|
+H2|Lider Çocuklarına Hapis ve İşkence
+INTRO|İslam liderlerin hanelerine girince bu onlara çok ağır geldi ve tepkinin dozunu abarttılar.
+B1|Evlatlarını yumuşaklıkla ikna edemeyince her biri tahakkümü altındakilere zorbalık, hapis ve işkence uygulamaya başladı.
+B1|Bu seçkin Müslümanların kabile statüsü onlara koruma sağlamadı; aksine Kureyş'e liderlik eden babalarının zulmüne uğramalarına yol açtı.
+B1|En çok başvurulan ceza Müslümanları hapsetmekti.
+B2|Ebû Cehil, kardeşinin oğlu Hişâm'ı Habeşistan'dan döndükten sonra hapsetti; Hişâm Medine'ye ancak Hendek Savaşı'ndan sonra gelebildi.
+B2|Ebû Cehil kardeşi Seleme b. Hişâm'ı da hapsetti; Seleme anne bir kardeşi Ayyâş b. Ebû Rebîa ile Medine'ye gitti, ama Ebû Cehil onu elleri bağlı olarak Mekke'ye geri getirdi ve Hendek sonrasına kadar Mekke'de kaldı.
+B2|Mus'ab b. Umeyr annesi tarafından hapsedilip işkence gördü; Hişâm b. Âs b. Vâil de hapsedilenler arasındaydı.
+B2|Süheyl b. Amr iki oğlu Abdullah ve Ebû Cendel'i hapsetti; Abdullah Bedir Savaşı'nın hemen öncesinde kaçıp Medine'deki Müslümanlara katıldı, Ebû Cendel'in hapsi ise Hudeybiye Barışı sonrasına kadar sürdü.
+B1|Genel olarak Kureyş, kendi çocuklarına ve Müslüman olan lider çocuklarına zarar vermede belli bir sınırın ötesine geçmedi; en yaygın ceza hapisti, zaman zaman Osman b. Affân ve Ebû Bekir'e yapıldığı gibi dövme teşebbüsleri de oldu.
+B2|Kabilecilik duygusu, kabile kolları arasındaki ittifak örgüsü ve komşuluk sistemi Kureyş'in bu Müslümanlara eziyette belli bir sınırı aşmasını engelliyordu.
+H2|Gruptan Topluma
+INTRO|Nübüvvetin beşinci yılının başında Müslüman toplum kendi sosyal yapısını tamamlamıştı.
+B1|Sayıları üç yüze yaklaşmıştı ve Mekke toplumunun her kesiminde yer edinmişlerdi; kabile mensubiyetleri ve sosyal kökenleri eşi görülmemiş bir çeşitlilik gösteriyordu.
+B1|Soy ve şeref sahiplerinin yanında mevlâ, köle ve zayıf kesimden pek çok kişi de İslam'ı benimsemişti.
+B2|Bunlar arasında Hz. Peygamber'in azatlısı Zeyd b. Hârise, Beni Mahzûm'un anlaşmalısı Yâsir ailesi, Ümeyye b. Halef'in kölesi Bilâl b. Rebâh, Abdullah b. Cüd'ân'ın azatlısı Suheyb er-Rûmî, Ümmü Enmâr adlı kadının kölesi Habbâb b. Eret ve Abdullah b. Ümmü Mektûm vardı.
+B1|Hz. Peygamber, Müslüman olurlar düşüncesiyle bazı Kureyş liderleriyle görüşürken Abdullah b. Ümmü Mektûm ısrarla ona sorular soruyordu; bu yüzden Allah peygamberini ikaz etti (İbn Kesîr, *Tefsîrü'l-Kur'âni'l-azîm*, VIII, 320).
+B1|Hz. Peygamber ona her rastladığında gülümser ve şöyle derdi.
+HADIS|📜 HADİS-İ ŞERÎF · ABDULLAH B. ÜMMÜ MEKTÛM'A İLTİFAT|مَرْحَبًا بِمَنْ عَاتَبَنِي فِيهِ رَبِّي|"Merhaba! Ey kendisi için Rabbimin beni ikaz edip uyardığı kişi!"|Arapça lafız: Beğavî, Meâlimü't-tenzîl, VIII, 332 (Şâmile 41/3370) · Türkçe: kitaptaki tercüme
+B1|Ukbe b. Ebû Muayt'ın yanında koyun otlatan Abdullah b. Mes'ûd ve Ebû Huzeyfe'nin azatlısı Sâlim de bunlar arasındaydı.
+B1|Bilâl b. Rebâh dışında Hz. Ebû Bekir'in özgürlüğüne kavuşturduğu, daha az meşhur başka isimler de vardır.
+B2|Bunlar arasında Âmir b. Füheyre, Fekih el-Ezdî, Ümmü Şümeys, Zü neyyira, Nehdiyye ve kızı, Beni Mü'mel'in Beni Adî yanındaki cariyesi ve Beni Teym yanındaki Beni Umeys'in cariyesi sayılabilir.
+B1|Kureyş bu zayıf kimseleri âdeta işkence yağmuruna tuttu; onlara lider çocuklarının başına gelenden çok daha kötüsü reva görüldü.
+B2|Kimileri, İslam'ın ilk şehidi Sümeyye bint Hayyât ve kocası gibi işkence altında öldürüldü; onların kanına giren Ebû Cehil'di.
+B2|Yâsir'in oğlu Ammâr canını ancak görünürde Hz. Peygamber'e hakaret ederek kurtarabildi.
+B2|Bazıları Habbâb b. Eret gibi ateşle dağlandı, bir kısmı Bilâl b. Rebâh gibi Mekke'nin kızgın sıcağında üzerine ağır kayalar konularak işkence gördü.
+B2|Mevlâ sınıfından Suheyb er-Rûmî de bilincini yitirene kadar işkence gördü ve Medine'ye hicret etmesine izin vermeleri için bütün malvarlığından müşrikler lehine vazgeçti (İbn Hişâm).
+H2|Yeni Kureyş ve Eski Kureyş
+INTRO|Bu aşamada Kureyş'in iyiden iyiye bölündüğü ve olayların gidişatı üzerindeki kontrolünü tamamen yitirdiği söylenebilir.
+B1|Bu durum, Kureyş'in Müslümanlara fenalık yapmadaki ve onları cezalandırmadaki vahşiliğini de açıklar.
+B1|Kureyş'in canını en çok acıtan, Hz. Peygamber'e uyanların çoğunun Kureyşli olmasıydı; Hz. Peygamber'in stratejisi "eski Kureyş" karşısında "yeni Kureyş" kavramını kurmayı başarmıştı.
+TABLE|Yeni Kureyş|Eski Kureyş
+ROW|Yüzü geleceğe dönük, Müslüman ve çevik gençlerden oluşur|Müşriktir; yaşını tamamlamış, değer ve kültür bakımından miadını doldurmuştur
+ROW|Tevhit temelli bir yöntemi ve onun sonucu olan özgürlük, eşitlik ve adalet ilkelerini benimser|Atalarından öğrendiklerini kutsamakla meşguldür, geçmişte yaşar ve soy sopa dayanan sınıf ayrımcılığı kabuğundan çıkamaz
+ENDTABLE
+H2|İlk Elçilik
+INTRO|Hz. Peygamber'in ashabının hicreti için Habeşistan'ı (Aksum Krallığı) seçmesi stratejik, isabetli ve ileriyi gören bir tercihti.
+B1|Habeşliler ehl-i kitap oldukları için vahyin dilinden anlarlardı; Mekke halkı ve Arap kabileleriyle sürekli ticari ilişki içinde oldukları için Arapların putperestliğinin bilincindeydiler.
+B2|Araplar arasından çıkıp Hristiyanlarınkine yakın bir söylemi dile getiren biri, puta tapanlara kıyasla elbette anlaşılmaya ve saygı gösterilmeye daha layık olacaktı.
+B1|Müslümanların Habeşistan'daki varlığı onlara Kureyş karşısında da stratejik bir avantaj sağlayacaktı, çünkü Habeşistan'ın Kureyş ticareti için önemi büyüktü.
+B2|Necâşî Müslümanları misafir etmeyi kabul ederse Kureyş artık onların kılına dokunamaz, ülkesiyle ticaret yaptığı kralı öfkelendirmemek için ne gerekiyorsa yapardı.
+B1|Hz. Peygamber o dönemde Habeşistan'daki siyasi çevreye aşinaydı; ashabını Habeşistan'a yönlendirirken söylediği sözler de bunu gösterir.
+HADIS|📜 HADİS-İ ŞERÎF · HABEŞİSTAN'A HİCRET TAVSİYESİ|لَوْ خَرَجْتُمْ إلَى أَرْضِ الْحَبَشَةِ فَإِنَّ بِهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ، وَهِيَ أَرْضُ صِدْقٍ، حَتَّى يَجْعَلَ اللَّهُ لَكُمْ فَرَجًا مِمَّا أَنْتُمْ فِيهِ|"Şayet dilerseniz Habeşistan'a gidin. Şüphesiz orada, ülkesinde kimseye zulmedilmeyen bir kral var. Orası doğruluk ve dürüstlüğün hüküm sürdüğü bir yerdir. Allah bir kolaylık verinceye kadar orada kalın."|Arapça lafız: İbn Hişâm, es-Sîre (Şâmile 23833/344-345) · Türkçe: kitaptaki tercüme
+B1|Ashaptan ilk grup nübüvvetin beşinci yılında yola çıktı; toplam on iki kişiydiler, başlarında Osman b. Affân vardı ve yanında Hz. Peygamber'in kızı Rukıyye bulunuyordu.
+B1|Kaynaklar bu hicreti Kureyş zulmüne karşı Habeşistan'a sığınma olarak anlatır; bu tespit bir açıdan doğruysa da yeterli değildir, çünkü hicret ilticanın çok ötesinde anlamlar taşır.
+B1|Muhacirlerin isimleri incelendiğinde nesep ve statü bakımından imtiyazlı oldukları ve Kureyş baskısından kaçmak zorunda olmadıkları görülür.
+B2|Listede Emevî Osman b. Affân ve Hâşimî eşi Rukıyye'nin yanında Ebû Huzeyfe b. Utbe b. Rebîa ve eşi Sehle bint Süheyl b. Amr, Zübeyr b. Avvâm b. Huveylid b. Esed, Beni Zühre'den Abdurrahman b. Avf, Beni Esed'den Abdullah b. Cahş ve eşi Ümmü Habîbe bint Ebû Süfyân gibi lider çocukları vardı.
+NOTE|Kitap burada Sehle'yi "bint Sehl b. Amr" diye anar; aynı bölümün önceki kısmında Süheyl b. Amr'ın kızı Sehle bint Süheyl olarak geçtiği için özette böyle yazıldı. Ayrıca İbn Hişâm'ın muhacir listesinde Ümmü Habîbe bint Ebû Süfyân'ın Habeşistan'daki kocası Ubeydullah b. Cahş olarak geçer.||عُبَيْدُ اللَّهِ بْنُ جَحْشِ بْنِ رِئَابٍ الْأُسْدِيُّ ... مَعَهُ امْرَأَتُهُ أُمُّ حَبِيبَةَ بِنْتُ أَبِي سُفْيَانَ
+B2|Heyettekilerin hepsi Mekke'nin bilinen kabile kollarındandı ve zayıf kimseler değildi; tek istisna Beni Zühre'nin anlaşmalısı ve Ukbe b. Ebû Muayt'ın çobanı Abdullah b. Mes'ûd'du.
+B1|Kureyş'in bu merhalede Müslümanları hedef alması çok şiddetliydi, ama en kötüsü mevâlî, köleler ve azatlıların başına geldi.
+B2|Osman b. Affân, Abdurrahman b. Avf ve Ebû Huzeyfe b. Utbe gibileri halkın zayıf kesiminden değildi; kabilecilik örfü onlara hicreti zorunlu kılmayacak makul bir himaye sağlıyordu.
+B1|Büyük olasılıkla bu hicret keşif yapmak, mevcut durumu izah etmek ve Habeşistan kralıyla ilişki başlatmak için bir görevdi.
+B2|Heyetin kısa süre sonra dönmesi ve ardından çoğunluğu halkın zayıf kesiminden oluşan seksenden fazla kişiyle ikinci bir hicret yapılması da bunu gösterir.
+B1|İlk hicret ilişkiler kurmak ve diğer göçmenlerin kabulüne zemin hazırlamak için yapılan bir elçilik göreviydi; ikinci hicrette ise sığınma isteyen daha çok kişi vardı.
+H2|Habeşistan'daki Daimi Elçilik
+INTRO|Habeşistan hicretini anlatan rivayetlerin bağlamı, Müslümanların oradaki siyasal yapıyla ilişkilerinin zamanla geliştiğini gösterir.
+B1|Habeşistan'da Hz. Peygamber'in amca oğlu Ca'fer b. Ebû Tâlib'in başkanlık ettiği daimi bir elçilik vücuda geldi.
+B1|Necâşî İslam'ın mesajından şahsen etkilenerek Müslüman olacak, Kureyş elçisi Amr b. Âs'ın Müslümanları teslim ettirme girişimlerini cevapsız bırakacak ve muhacirlere tam destek ve koruma sağlayacaktı.
+B1|Bazı muhacirlerin orada kalma süresinin uzaması ve son grubun Hudeybiye Barışı ile Hayber'in fethinden sonra Ca'fer b. Ebû Tâlib'in önderliğinde dönmesi de bu görüşü destekler.
+B2|Habeşistan'daki varlığın tek amacı dinlerini yaşamak için kaçmak olsaydı, Medine'ye hicretten sonra Hz. Peygamber'in yanına dönerlerdi.
+B2|Bu kadar uzun kalmaları, daveti yaymak, dostane politikalar izleyen siyasi yapıyla bağlantı kurmak ve ilişkileri diri tutmak gibi başka vazifeleri olduğunu gösterir.
+B1|Medine'deki İslam Devleti'nin sağlam temellere oturması için bu yöntem zorunluydu; Habeşliler düşmanca bir politika izleseydi, Müslümanlar yarımadanın her yanından gelen tehlikelere bu riski de eklemiş olacaktı.
+B1|Bu yüzden Ca'fer'in elçiliği Medine'ye hicretten önce başladı ve hicretten sonra Hayber'in fethine kadar sürdü.
+B2|Hayber'den sonra Müslümanları Habeşistan'da temsil eden bir yapının kalıp kalmadığı bilinmiyor; İslam'ı benimseyen bazı Habeşlilerin Ca'fer ve arkadaşları ayrıldıktan sonra davetin yayılmasını sağlamış olması muhtemeldir.
+B1|Necâşî'nin Müslüman olması bütün devlet yapısının İslam'ı benimsediği anlamına gelmez; kral gizlice Müslüman olmuş, krallık Hristiyanlık üzere devam etmiştir.
+B2|Hristiyanlık Habeşistan'da yönetimin meşruiyetinin ana omurgasıydı; Necâşî Müslümanlığını açıklasaydı siyasi egemenliği zarar görürdü, bu yüzden açığa vurmadı ama Müslümanların dinlerini yaşamasına ve yaymasına göz yumdu.
+H2|Habeşistan'dan Gelen Hristiyan Heyeti
+INTRO|İbn İshak'ın eserine göre Habeşlilerden Hz. Peygamber'i işiten bir Hristiyan heyeti Mekke'ye gelip Müslüman oldu.
+SOZ|💬 İBN İSHAK (HRİSTİYAN HEYETİNİN MÜSLÜMAN OLUŞU)|"…Sonra Hz. Peygamber Mekke'deyken yanına Hristiyanlardan oluşan yirmi veya yirmiye yakın sayıda kişi geldi. Onun haberini Habeşlilerden işitmişlerdi. Hz. Peygamber'in yanına oturup konuştular ve sorular sordular… Hz. Peygamber onları Allah'a davet etti ve Kur'an okudu. Kur'an'ı işittiklerinde gözlerinden yaşlar boşandı. Allah'a yöneldiler, Hz. Peygamber'e iman edip onu tasdik ettiler ve kendi kitaplarında Hz. Peygamber'in durumu hakkında anlatılanı ondan öğrendiler. Onun yanından kalktıklarında Ebû Cehil b. Hişâm, Kureyş'ten bir toplulukla birlikte önlerine çıktı ve şöyle seslendi: 'Allah sizin gibi kervanı başarıya ulaştırmasın! Sizi buraya gönderen dindaşlarınız kendileri için bu adamın durumunu öğrenmenizi amaçlamışlardı. Siz ise kendi dininizden dönüp de onun söylediklerini tasdik edinceye kadar onun yanında oturmaya doyamadınız. Sizden daha ahmak bir topluluk görmedik.' … Müslüman olan grup bu sözlere 'Sizinle cahilce tartışmayacağız. Bizim dinimiz bize sizinki sizedir. Kendimizi hayra ulaşmaktan alıkoymadık.' şeklinde karşılık verdi."|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Rivayetin bağlamından, Ebû Cehil ve beraberindeki Kureyşli liderlerin heyetin keşif için geldiğini ve yeni peygamberin durumunu araştırmakla görevlendirildiğini bildikleri anlaşılır.
+B1|Bazı rivayetlere göre bu heyet Necrân'dan gelmiş olabilir, ama Habeşistan'dan gelmesi daha olasıdır.
+B2|Onları yeni dinin gerçeklerini öğrenmek için Necâşî göndermiş olmalıdır; Müslüman olarak dönmeleri de onu Müslüman olmaya iten ek bir etken olmuştur.
+H2|Necâşî Kimdi ve Nerede Bulunuyordu?
+INTRO|Tablonun netleşmesi için Habeşistan hicretiyle ilgili yer ve isimlerin ayrıntılı incelenmesi gerekir; bu inceleme dönemin siyasi haritasını ve stratejik ilişkilerini anlamaya katkı sağlar.
+B1|Bu konu seksenlerde ve doksanların başında ortaya çıkıp hâlâ süren bir tartışmanın konusudur.
+B2|Yazar bu tartışmalara, doksanlı yılların başında Hartum'daki Uluslararası Afrika Üniversitesi'nde Afrika Araştırmaları Bölümü'nde öğrenciyken tanık olmuştur; fakültede bu konuda birçok diyalog ve telif vardı.
+B1|Tartışmalar iki problemin etrafında dönüyordu; hicretin yeri ve Müslümanların ülkesine hicret ettikleri kralın kimliği.
+B1|Hicretin yeri hakkında her biri kendince bir delile dayanan farklı görüşler vardır.
+TABLE|Görüş|Hicret edilen yer
+ROW|Birinci görüş|Bugünkü Etiyopya'da bulunan Aksum Krallığı
+ROW|İkinci görüş|Günümüzde Eritre'de bulunan Massava; Kızıldeniz'e bakan bir Eritre şehri
+ROW|Abdullah Tayyib öncülüğündeki Sudanlı bilginler|Mekkelilerin Habeşistan yolculuklarında hareket noktası olan Şuaybe Limanı'nın tam karşısındaki Sudan'ın Sevâkin Limanı; Sudan'ın kuzeydoğusunda, daha önce ülkenin ana limanı olan bir şehir
+ENDTABLE
+B1|Tartışmanın bir kısmı yolculuğun rotası hakkındaki haklı soru işaretlerinden, bir kısmı da Etiyopya, Eritre ve Sudan'ın ulusal kimlikleriyle ilgili saiklerden doğmuştur; üç ülke de Müslümanların ilk hicret ettiği ülke olma şerefi için yarışmıştır.
+B1|Böyle bir tartışma kolay çözülmez; araştırmacıların konuya zaman ayırması ve araştırmanın İslami metinlerin dışına taşınması gerekir.
+B2|Diğer milletlerin tarih kitapları, kazı çalışmaları, dilbilimsel çalışmalar, DNA araştırmaları ve modern bilimin diğer yöntemleri bu meseleyi ve diğer siyer problemlerini aydınlatmada kullanılmalıdır.
+B2|Hz. Peygamber'in hayatı, zamanın bilimlerini tarih metinleriyle birleştiren ayrıntılı ve modern bir araştırmaya henüz konu olmamıştır; bu görev siyer ilmine en iyi vasıtalarla hizmet etmek için çeşitli disiplinlerden bilim adamlarınca yerine getirilmelidir.
+B1|Bu kitabın stratejik amacı açısından, Arapların "Habeşistan" terimini Kızıldeniz'in karşı kıyısındaki alanlar için kullandığını ve Aksum Krallığı'nın miladi yedinci yüzyılda bugünkü Etiyopya topraklarını kapsamadığını bilmek yeterlidir.
+B2|Çağdaş Etiyopya on beş ve on altıncı yüzyıllarda kurulmuştur; Aksum dönemi Habeşistan'ı çağdaş Etiyopya'nın kuzeybatısında, bugünkü Eritre'yi, Somali'nin bir kısmını, Adwa Vadisi'ni ve Kızıldeniz'deki Beja Dağlarını kapsayan bir bölgedeydi.
+B2|Tana Gölü'nün, Addis Ababa şehrinin ve Etiyopya platosunun yükseklerinin sahabilerin hicretiyle bir ilgisi yoktu (Abdullah Tayyib, *Mecelletü dirâsât İfrîkıyye*, Câmiatü İfrîkıyye el-Âlemiyye, Aralık 1998).
+B1|Müslümanların himayesine sığındığı kral için İslami kaynaklar Ashame b. Ebcer, Ashame b. Ebher, Sehm b. Ebher gibi isimler verir; Aksum hükümdarları listesinde bu ya da benzeri bir isim yoktur.
+B1|En doğru görüş, Müslümanların hicret ettiği Necâşî'nin Aksum kralı değil, Aksum'a bağlı özerk deniz bölgesinin kralı olduğudur.
+B2|Aksum Krallığı her biri kendi kralına, Geez dilindeki ifadeyle "Negas"ına sahip bir dizi bölgeden oluşuyordu; Araplar negas kelimesini "Necâşî" diye telaffuz etti.
+B2|Aksum'u başkent edinen imparator ise "Negüsa Negaset" yani krallar kralıydı.
+B1|Rivayetlere göre Müslümanların Şuaybe Limanı'ndan sonra kat ettikleri mesafe iki gece sürmüştü; bu, çok daha uzaktaki Aksum'un ana limanı Adolis'e ulaşmadıkları anlamına gelir.
+B2|Büyük olasılıkla Eritre sahilindeki Badi'ye, bugünkü adıyla Massava Limanı'na inmişlerdi; bu liman "bahr negas" yani deniz kralının hüküm sürdüğü bölgedeydi.
+B2|Bölgenin başkenti Eritre'nin bugünkü başkenti Asmara'ya yirmi beş kilometre uzaklıktaki Deberva'ydı; siyer kitaplarında adı geçen Necâşî muhtemelen bu kişiydi.
+B1|Ümmü Seleme'den rivayet edilen uzun bir hadiste Necâşî ile yönetimine başkaldırmak isteyen biri arasındaki savaştan söz edilir ve bu hadis tartışmaya ışık tutar (İbn Hişâm).
+B2|Ümmü Seleme'nin bildirdiğine göre Zübeyr b. Avvâm Müslümanlar için olay hakkında bilgi topluyordu; bir su tulumunu şişirip göğsüne astılar, o da Nil'i yüzerek geçip orduların karşılaştığı yere ulaştı.
+B2|Ümmü Seleme, Necâşî düşmanına galip gelsin ve saltanatı sarsılmasın diye Allah'a dua ettiklerini anlatır.
+B1|Bahsi geçen nehir büyük olasılıkla bugün Eritre ile Etiyopya'yı ayıran Me'rib nehridir; nehir tarihte de kuzeydeki deniz bölgesini güneydeki ticaret bölgesinden ayırıyordu.
+B1|Bugün Eritre'de bulunan Deberva şehri Müslüman ve Hristiyan yerleşimcileri barındırıyordu; Hristiyanlar "Tewahe" adlı muvahhit Ortodoks gruba mensuptu.
+B2|Tewahe Geez diline ait bir kelime olsa da köken itibarıyla Arapça "tevhit" sözcüğünden gelir.
+H2|Abluka
+INTRO|Nübüvvetin yedinci yılının başında (618) Kureyş durumu kontrol etmekten umudu kesince ve Müslümanların Habeşistan'a açıldığını görünce eşi görülmemiş bir tırmanışa girişti.
+B1|Hâşimoğulları ve Muttaliboğullarını ablukaya almaya ve onlara sosyal ve ekonomik boykot uygulamaya başladı.
+B1|Boykot kararı Kureyş ileri gelenlerinin müzakerelerinden sonra alındı; bazıları Muhammed'in öldürülmesini önerdiyse de bu öneri ortak kabul görmedi, çünkü Kureyş'in şiddetle kaçındığı iç savaşa kapı aralardı.
+B1|Sonunda abluka kararı kabul gördü; onlarla alışveriş yapılmayacak, kız alınıp verilmeyecek, uzlaşma teklifleri reddedilecek ve asla merhamet gösterilmeyecekti.
+B2|Boykot, Hâşimoğulları Hz. Peygamber'i öldürülmek üzere teslim edene kadar sürecekti; kararın uygulanmasını teyit etmek için onu bir kâğıda yazıp Kâbe'nin duvarına astılar.
+B1|Hâşimoğulları ve Muttaliboğulları Ebû Tâlib'in yanında yer alıp onun mahallesinde toplandılar; çoğu zaten yakın evlerde oturuyordu, uzakta olanlar da bu mahalleye yerleşti.
+B1|Hepsinin aynı mahallede toplanması muhtemelen Kureyş'in baskısıyla olmuştu.
+B2|İbn Seyyidünnâs'ın naklettiği rivayet de bunu destekler; buna göre müşrikler, Hâşimoğulları ve Muttaliboğullarıyla ilişkilerin kesilmesi, Mekke'den çıkarılmaları ve belli bir mahalleye hapsedilmeleri üzerinde söz birliği etmişlerdi (İbn Seyyidünnâs, *Uyûnü'l-eser fî fünûni'l-meğâzî ve'ş-şemâil ve's-siyer*, Beyrut, Dârü'l-kalem, 1. baskı, 1993, I, 147).
+B1|Kureyş bu ablukayla onların dış dünyayla temaslarını kontrol etmeyi ve Kâbe'ye asılan hükmün uygulanmasını kolaylaştırmayı istiyordu.
+B1|Ancak abluka insanların mahalleye hapsedilmesi anlamına gelmiyordu; Hz. Peygamber Kureyş meclislerini sürekli ziyaret edip onlarla tartışıyor ve dine davet ediyor, Hâşimoğulları ve Muttaliboğulları da Mekke'de dolaşıp toplantı yerlerinde oturuyordu.
+B1|Büyük olasılıkla mahallede birlikte yaşama dayatması yalnızca konaklamayı kapsıyordu; Kureyş bu kararla fenalık istese de karar bazı hayırlı sonuçlar da doğurdu.
+B2|Bitişik ve sınırlı bir alanda birlikte yaşamak mahalle sakinlerine güven aşılıyor, birliklerini güçlendiriyor ve zor zamanların gerektirdiği dayanışma ruhunu harekete geçiriyordu.
+B1|Mahalleye dair haberlerden, Hâşimoğulları ve Muttaliboğulları arasında Hz. Peygamber'i teslim etmemek ve Ebû Tâlib'in başkanlığında kenetlenmek üzere ortak bir mutabakat oluştuğu anlaşılır; bunun dışında kalan tek kişi Ebû Leheb'di.
+B1|İki kol arasındaki kabile dayanışması, yaklaşık üç yıl süren ablukanın fiyaskoyla bitmesinin en önemli etkenlerinden biri olacaktı.
+B2|Müslümanıyla kâfiriyle aynı duruşu sergilemeleri, Kureyş'in Hz. Peygamber'in sosyal sığınağını kontrol etme ya da dağıtma planını başarısızlığa mahkûm etti; bu durum özellikle onlarla nesep ya da hısımlık bağı olan diğer Kureyş kolları için farklı sonuçlar doğuracaktı.
+H2|Ablukanın Başarısızlığa Mahkûm Olması
+INTRO|Abluka kendi içinde iki sebepten ötürü sonuçsuz kalmaya mahkûmdu.
+B1|Birinci sebep, Hz. Peygamber'in öldürülmek üzere teslimini şart koşmanın dönemin kabilecilik örfünde mümkün olmamasıydı.
+B2|Bu şartı kabul etmek onlar için sonsuza dek sürecek bir alçaklık ve yüz karası olurdu; Mekke'deki Kureyş egemenliğinin kurucusu Kusay ile asil bağları sebebiyle Kureyş'in en onurlu hanesi olan Hâşimoğulları ve Muttaliboğullarının bunu kabul etmesi düşünülemezdi.
+B1|İkinci sebep, abluka kararının Mekke'deki kabilece birlikte yaşama anlayışının benzersiz bir ihlali olması ve Kureyş toplumunun iç krizlere rağmen uyum içinde yaşamasının en önemli dayanağını yıkmasıydı.
+B2|Kureyş politik bir yapı olmadan önce sosyal bir yapıydı; nesep, hısımlık ve anlaşmalar yoluyla derin bağlantıları vardı ve Kureyş kabileleri genelde kuzenleriyle evlenirdi.
+B2|Abluka altındaki kesimin de amcaları ve dayıları vardı; nesep bağları ve eski anlaşmalar onları Kureyş'in diğer kabilelerine bağlıyordu.
+B1|Abluka ilk aylarında Hâşimoğullarına zarar vermeyi başardı.
+B2|Gelirlerinin çoğu ticaretten geliyordu; Ebû Cehil ve bazı Kureyş önderleri Kâbe'ye asılan Sahîfe'yi uygularken mahalleye yiyecek sokanlara şiddet uygulayacak kadar katıydı.
+B2|Bu yüzden kuşatılanlar temel gıda maddelerinden mahrum kaldı, şiddetli açlıkla yüz yüze geldi ve epey örselendi.
+H2|Nesep Bağları Ablukayı Deliyor
+INTRO|Burada Kureyş'in sosyal varlığı siyasi varlığına karşı harekete geçti.
+B1|Hâşimoğulları ve Muttaliboğullarının diğer Kureyş kollarıyla sıkı ilişkileri vardı.
+B2|Hz. Peygamber'in dayıları olan Beni Zühre ile evlilik bağıyla birleşiyorlardı; Hz. Hatice Beni Esed b. Abdüluzzâ'dandı; Hamza b. Abdülmuttalib'in dayıları da Beni Vehb kolundandı.
+B2|Abluka altındaki herkesin Kureyş'in farklı kollarıyla nesep ya da hısımlık bağı vardı ve bu bağların sahnenin arka planında durduğu herkesçe biliniyordu.
+B1|Bu bağlar başta gençler olmak üzere bazı Kureyşlileri gizlice Sahîfe'nin kurallarını çiğnemeye sevk ediyordu.
+B1|Siyer kitaplarına göre Beni Âmir b. Lüey'den Hişâm b. Amr b. Rebîa ile Beni Hâşim'den olan annesi Kureyş'i umursamayıp mahalleye yüklerle yiyecek getiriyordu.
+B2|Yazar, kabilecilik örfüne ve nesep bağına dayanan bir toplumda ablukanın yarattığı çalkantılı psikolojik atmosferi gösterdiği için rivayeti Muhammed b. Amr, Ebû Bekir b. Abdullah b. Ebû Sebre ve İshak b. Abdullah b. Ebî Seleme el-Hadramî kanalıyla aktarır.
+SOZ|💬 HİŞÂM B. AMR'IN YARDIMI (İBN SA'D'IN RİVAYETİ)|"Hişâm b. Amr el-Âmirî, muhasara altına alındıkları esnada Hâşimoğullarıyla akrabalık ilişkilerini Kureyş içerisinde en fazla gözeten kişiydi. Bir gece onlara üç yük yemek getirmiş ve Kureyş bunu öğrenmişti. Sabah olduğunda doğruca onun yanına giderek bu konuyu açtılar. Hişâm da 'Ben size muhalefet edecek bir şey için ziyaret etmedim.' dedi ve bunun üzerine yanından ayrıldılar. İkinci gece Hişâm aynı davranışı tekrarladı ve bir veya iki yük gıda götürdü. Kureyş bu kez ona kabaca davrandı ve hırpaladı. Bunun üzerine Ebû Süfyân'ın sesi duyuldu: 'Onu bırakın! Akrabalarını gözeten bir adam işte. Eğer onun yaptığı davranışı sergileyebilseydik kanaatimce bu bize daha yakışık alırdı. Bari onları bıraksaydık da kendi mallarıyla bir şeyler satın alsaydılar. Açıkçası ben Kureyş'in onlara reva gördüğü bu durumdan hoşnut değildim. Düşmanlık edeceksek bile elbette bunun daha iyi bir yolu vardır.' dedi. Herkesi susturdu ve dağıldılar."|İbn Sa'd, et-Tabakâtü'l-kübrâ
+B1|İbn İshak'ın naklettiği, Hakîm b. Hizâm'ın halası Hatice için mahalleye buğday sokma girişimi de bu bağlamda önemli bir olaydır.
+SOZ|💬 HAKÎM B. HİZÂM'IN BUĞDAYI (İBN İSHAK'IN RİVAYETİ)|"Ebû Cehil b. Hişâm -belirttiklerine göre- Hakîm b. Hizâm b. Huveylid b. Esed'e rastladı. Hakîm, yanındaki kölesiyle halası Hatice bint Huveylid'e vermek üzere buğday taşıyordu. O sırada Hz. Hatice, abluka mahallesinde, Hz. Peygamber'in yanındaydı. Ebû Cehil, hemen Hakîm'in yakasına yapıştı. 'Demek Hâşimoğullarına yemek taşırsın ha! Vallahi seni şu Mekke'de rezil etmedikçe ne sen ne de yemeğin buradan ayrılmayacak.' dedi. Bu sırada Ebü'l-Bahterî b. Hişâm b. Hâris b. Esed onun yanına geldi ve 'Bu adamla ne derdin var?' diye sordu. Ebû Cehil, 'Hâşimoğullarına yemek taşıyor.' şeklinde cevap verdi. Ebü'l-Bahterî, 'Halasına ait olan, daha önceden Hakîm'e gönderdiği bir yemeği şimdi gidip kendisine vermesine engel mi olacaksın? Çekil adamın yolundan.' dedi. Ebû Cehil ise diretti ve en sonunda biri diğerine zarar verdi; Ebü'l-Bahterî eline geçirdiği bir deve çenesi kemiğiyle vurarak Ebû Cehil'in başını yardı, onu yere yatırıp tepeledi. Yakınlarda duran Hamza b. Abdülmuttalib ise tüm bunları seyrediyordu. Oysaki kendilerine gülüp alay ederler endişesiyle Hz. Peygamber'in ve ashabının bu tarz davranışlarını bilmelerini hiç istemezlerdi. Bu dönemde Hz. Peygamber, ashabını gece gündüz, gizli ve açık şekilde davet ediyor, Allah'ın emrini açıklıyor ve bu hususta kimseden çekinmiyordu."|İbn Hişâm, es-Sîretü'n-nebeviyye, I, 354
+B1|Dikkat çeken, Ebû Cehil'in akranlarından ve önde gelenlerden olan Ebû Süfyân ile Ebü'l-Bahterî'nin duruşudur; kabileciliğin doğası ve tutuculuk ruhu düşünülürse bu şaşırtıcı değildir.
+B2|Ebû Süfyân Beni Abdüşems b. Abdümenâf'tandı, dolayısıyla hem Hâşimoğullarına hem Muttaliboğullarına akrabalık bağıyla bağlıydı.
+B2|Ebü'l-Bahterî, Hz. Hatice'nin mensup olduğu Beni Esed b. Abdüluzzâ'dandı; Hz. Hatice babasının amca çocuğu, Hakîm b. Hizâm da amca oğluydu, bu yüzden Ebû Cehil'in davranışı karşısında susamazdı.
+B1|Nesep ve hısımlık, sözde Kureyş birliğine karşı böyle etkin bir rol oynuyor, boykot kararının uygulanmasını geciktiriyor ve sonunda kararın bozulmasına yol açacaktı.
+B1|İleride Hz. Peygamber, müşrik ordusunda olmalarına rağmen Bedir'de Zem'a b. Esved ve Ebü'l-Bahterî'nin öldürülmemesini emredecektir.
+SOZ|💬 İBN İSHAK (EBÜ'L-BAHTERÎ HAKKINDAKİ EMİR)|"Hz. Peygamber, Ebü'l-Bahterî'nin öldürülmemesini emretmişti, çünkü Mekke dönemindeyken Hz. Peygamber ondan yana ne bir cefa görmüş ne de incitici bir söz işitmişti. Üstelik Kureyş'in hem Hâşimoğulları hem de Muttaliboğullarına karşı astığı Sahîfe'nin hükmünün ilgasında da onun payı olmuştu."|İbn Hişâm, es-Sîretü'n-nebeviyye
+H2|Sahîfe'nin Ortadan Kalkması
+INTRO|Zaman ilerledikçe bazı erdemli Kureyşliler kuşatılanların sıkıntısına son vermek için harekete geçti ve Mekke'de ablukanın kaldırılmasını açıkça isteyen bir akım doğdu.
+B1|Bu akımın en ateşli savunucuları Hişâm b. Amr, Mut'im b. Adî, Ebü'l-Bahterî Âs b. Hişâm, Hakîm b. Hizâm, Züheyr b. Ebû Ümeyye el-Mahzûmî, Zem'a b. Esved b. Muttalib ve bazı başka kişilerdi.
+B1|Kureyş'in çeşitli ortamlarında işe koyulup toplantılarda ablukanın bir yüz karası olduğunu ve Kureyş'in adını lekeleyeceğini söylediler.
+B2|Ablukanın üç yıldır sürdüğünü ve beklenen sonucu vermediğini belirterek "Neden bunu devam ettirelim ve akrabalık bağlarını kestiğimiz için Arapların diline düşelim." diye konuştular.
+B1|Siyer tarihçilerine göre önce farklı bir görüş olarak beliren bu eğilimi bir isyan hareketine dönüştüren, annesi de Hâşimoğullarından olan Hişâm b. Amr b. Rebîa'ydı.
+B2|Hişâm, Hâşimoğullarıyla nesep ya da hısımlık bağı olan ve ablukadan şikâyetçi Kureyşlilerle temas kurdu; başlarında annesi Âtike bint Abdülmuttalib olan Züheyr b. Ebû Ümeyye b. Muğîre el-Mahzûmî geliyordu.
+B2|Mut'im b. Adî b. Nevfel b. Abdümenâf; babası Hz. Hatice'nin amca oğlu olan Ebü'l-Bahterî b. Hişâm b. Hâris b. Esed b. Abdüluzzâ; babası Hz. Hatice'nin bir başka amca oğlu olan Zem'a b. Esved b. Muttalib b. Esed b. Abdüluzzâ da Hişâm'ın irtibat kurduğu kişilerdendi.
+B1|Sahîfe'ye karşı kamuoyu oluşturan bu grup, görüşünü açıklamaktan çekinen başka bir kesimi de temsil ediyordu ve kampanya fiilî bir ayaklanmaya dönüştü.
+B1|İbn İshak, Sahîfe'nin kaldırıldığı günün olaylarını ve grubun önceden uygulamaya koyduğu planı anlatan önemli bir rivayet aktarır.
+SOZ|💬 İBN İSHAK (SAHÎFE'NİN YIRTILMASI)|"…Derken geceleyin Mekke'nin en yüksek yeri olan Hatmelhacun'da buluşmak üzere sözleştiler. Aralarında ortak karar alarak Sahîfe'nin hükmünü ortadan kaldıracak bir kıyam başlatmak üzere söz verdiler. Züheyr, 'Söze ben başlayayım! Böylece ilk ben konuşurum.' dedi. Sabah olduğunda toplantı yerlerine gittiler. Züheyr b. Ebî Ümeyye de üzerinde bir cübbe olduğu hâlde belirdi. Kâbe'yi yedi kez (şavt) tavaf etti ve insanlara dönerek seslendi: 'Ey Mekkeliler! Biz yiyip, giyinip yaşarken Beni Hâşim bir şey alıp satamayıp helak olacak öyle mi? Vallahi, bağlarımızı kesen şu zalim Sahîfe sökülüp atılmadıkça yerime oturmayacağım.' dedi. Bu sırada mescidin bir köşesinde bulunan Ebû Cehil, 'Yalan söyledin! Vallahi o yerinden sökülmeyecek.' dedi. Söze giren Zem'a b. Esved 'Allah'a yemin olsun ki, asıl yalancı sensin! Daha ilk yazılırken bile bizim bu işe rızamız yoktu.' dedi. Ebü'l-Bahterî, 'Zem'a doğru söylüyor. Sahîfe'de yazanlara rızamız yoktur, kabul de etmeyiz.' dedi. Mut'im b. Adî de 'Doğru söylediniz. Bunun aksini iddia eden yalancıdır. O Sahîfe'den de onda yazandan da beri olup Allah'a yönelmişiz.' dedi. Hişâm b. Amr da buna benzer şeyler söyledi. Bunun üzerine Ebû Cehil, 'Bu, geceden alınmış bir karardır, bu mekânın dışında görüşülmüştür.' dedi. Bu sırada Ebû Tâlib mescidin bir köşesinde oturuyordu. Mut'im, sökmek amacıyla Sahîfe'ye yöneldi fakat 'Bismike Allahümme / Allah'ım senin adınla başlarım' yazan kısmın dışındaki bölümleri ağaç kurtlarının yemiş olduğunu gördü."|İbn Hişâm, es-Sîretü'n-nebeviyye
+B1|Böylece Sahîfe ortadan kalktı, boykot hükümsüz kaldı ve Müslümanlar bu işten zaferle çıktı.
+B1|Hâşimoğulları ve Muttaliboğullarının Hz. Peygamber'i himayedeki birliği ve direnci karşısında Kureyş'in acziyeti açıkça görüldü; risâleti kontrol altında tutacak yeni bir strateji aramanın kaçınılmaz olduğu anlaşıldı.
+B1|Kureyş başlangıçta Hz. Peygamber'le bir eşitlik anlaşması yapmayı denemiş; bir gün Kureyş'in Muhammed'in ilahına, ertesi gün Muhammed'in onların ilahlarına ibadet etmesini teklif etmişti.
+B1|Ya da tartışmayı önlemek için Ebû Tâlib ile yeni bir anlaşma imzalamayı önermişlerdi; bu anlaşma Muhammed'in öldürülmek üzere teslimini öngörmüyordu, çünkü bunun mümkün olmadığını biliyorlardı; aksine bazı tavizler öngören uzlaşmacı bir çözümdü.
+H2|Tâif Ziyareti
+INTRO|Rivayetler, Hz. Peygamber'in Tâif ziyaretinin onuncu yılda, amcası Ebû Tâlib'in vefatından ve onun sağladığı kabile himayesinin sona ermesinden sonra gerçekleştiği ihtimalini güçlendirir.
+B1|Hz. Peygamber davetin yayılacağı yeni ufuklar ve İslam'ı kabul edecek yeni zeminler arıyordu; Tâif Mekke'ye en yakın şehirdi ve doğal olarak aklına bir seçenek olarak geldi.
+B1|Yanına Zeyd b. Hârise'yi alarak Tâif'e gitti ve şehrin ileri gelenleriyle görüşerek on gün geçirdi.
+B1|Tâifliler çağrısına cevap vermediği gibi çok sert tepki gösterdi ve ona zarar vermek için toplumun ayaktakımını peşine taktı.
+B1|Tâif'in Kureyş ile sıkı ticaret ve turizm bağları vardı; Kureyş liderlerinin orada tarlaları ve evleri bulunuyor, ılıman iklimi sebebiyle yazı orada geçiriyorlardı.
+B2|Hz. Peygamber'in ziyareti bu liderlerin Tâif'te bulunduğu bir zamana denk geldi.
+B1|Sakîf'in ileri gelenleri Kureyş liderlerine, onların zararına olan her şeye kararlılıkla karşı duracakları mesajını vermek istedi; iki taraf arasındaki ilişkilerin istikrarlı sürmesi için bu zorunluydu.
+B2|Hz. Peygamber'e karşı alenen takındıkları ahmakça tavrın ardında belki de bu yatıyordu; yaptıklarının haberinin Kureyş'e en kısa sürede ulaşmasını istemişlerdi.
+B1|Kaynaklara göre en az iki Kureyş lideri bu olaya tanık oldu; yazı Tâif'teki bahçelerinde geçiren Rebîa'nın iki oğlu Utbe ve Şeybe.
+H2|Tarih Bilinciyle Güçlendirilmiş Mekke'ye Dönüş
+INTRO|Hz. Peygamber Tâif'ten dönünce doğrudan Mekke'ye girmedi, çünkü Tâif'teki olayları duyan Kureyş'in düşmanlığının ve şiddetinin artacağını biliyordu.
+B1|Gerekli güvenlik tedbirlerini almak için Mekke yakınlarındaki bir hurma bahçesinde bir süre kaldı.
+B1|Rivayete göre Hira'ya varınca Huzâa'dan bir adamı Mut'im b. Adî'ye göndererek onun himayesinde Mekke'ye girmek istedi ve Mut'im'in sağladığı korumayla Mekke'ye güven içinde girdi.
+B1|Hz. Peygamber'in Huzâa'dan bir adam seçmesi öğretici bir ayrıntıdır; Huzâa meşhur bir olayda Abdülmuttalib ile müttefik olmuştu.
+B2|Bu olay hem Mut'im'in himayesiyle hem de Hz. Peygamber ile Huzâa arasındaki, Mekke'nin fethine kadar uzanacak ittifakın geleceğiyle ilgilidir.
+B1|Hikâye, Nevfel b. Abdümenâf'ın yeğeni Abdülmuttalib'e düşmanlık edip babası Hâşim b. Abdümenâf'ın ona vasiyet ettiği hakkını zorla almasıyla başlar.
+B2|Denildiğine göre çekişmenin konusu sikâye için ayrılmış "erkâh" adlı arazilerdi.
+NOTE|Kitapta "erkiı.h" diye bozuk basılan kelime, Taberî'nin rivayetindeki Arapça aslına göre "erkâh" (avlular, meydanlar) olarak okundu (Taberî, *Târîh*, II, 250).||ظلم عبد المطلب بن هاشم بن عبد مناف على أركاح له - وهي الساحات
+B1|Nevfel bu arazileri gasp edince Abdülmuttalib kavminden yardım istedi ama kimseden destek göremedi.
+B1|Bunun üzerine annesi Neccâroğullarından olduğu için Yesrib'deki Neccâroğulları dayılarından yardım istedi; yetmiş ya da seksen kişi gelip yeğenlerine yardım etti ve Nevfel'i hakkını vermeye zorladı.
+B1|Kureyş'le eskiye dayanan düşmanlığı olan Huzâa Mekke'deki gelişmeleri izliyordu; Abdülmuttalib'in dayılarının yardımıyla güçlendiğini görünce onunla ittifak kurmaya karar verdi, Abdülmuttalib de buna sıcak baktı.
+B2|Huzâa adına anlaşmayı imzalayanlar arasında, Hudeybiye'de rol oynayan Büdeyl b. Verkâ'nın babası Verkâ b. Abdüluzzâ vardı.
+B2|Anlaşma Darünnedve'de tamamlanıp yazıya geçirildi; Huzâa Hâşimoğulları için yardımlaşmada ve yaraları sarmada bir müttefik oldu.
+B2|Ayrım gözetmeyen, kuşatıcı bir anlaşmaydı; yaşlıyı yaşlıdan, küçüğü büyükten, hazır olanı gaipten ayırmayacak ve sonsuza dek sürecekti (Ebû Ca'fer el-Bağdâdî, *el-Münemmak fî ahbâri Kureyş*).
+B1|Bu ittifak Abdülmuttalib'in oğullarını ve Hz. Peygamber de dahil torunlarını kapsadığı için siyer ilminde önemli bir konu olacaktı; Huzâa Müslümanıyla kâfiriyle bu ittifaka hep bağlı kaldı.
+B1|Huzâa'nın Hâşimoğullarıyla ittifakı düşünülünce Huzâalı bir elçi seçilmesi anlaşılırdır; peki koruma istemek için neden Mut'im b. Adî seçilmişti?
+B2|Mut'im, Nevfel b. Abdümenâf'ın torunuydu ve dedesinin Abdülmuttalib'in hakkını gasp etmesinin felaketle sonuçlandığını biliyordu; Abdülmuttalib yüzünü kabilesinin dışına çevirmiş, Yesrib'de yardımcılar ve Huzâa'dan müttefikler bulmuştu.
+B2|Bu durum Nevfeloğulları için kötü sonuçlar doğurmuş ve babadan oğula anlatılıp durmuştu.
+B1|Şimdi Abdülmuttalib'in torunu, Huzâalı bir adamın taşıdığı mektupla Nevfel'in torunundan himaye istiyordu; Mut'im reddederse Muhammed dedesinin yardımcılarından ya da müttefiklerinden destek bulabilirdi.
+B1|Zeki ve ileri görüşlü bir adam olan Mut'im dedesi Nevfel'in hatasına düşmedi; talebi olumlu karşıladı, oğullarını çağırdı, silahlarını kuşandılar ve Kureyş'in önünde Muhammed'i himayesine aldığını ilan etti.
+B2|Hz. Peygamber de Allah'a daveti sürdürerek Mekke'ye döndü.
+B1|Bu olay ve kökleri, Hz. Peygamber'in Kureyş toplumundaki kabile ve siyaset ayrılıklarına dair derin vukufunun yeni bir tanığıdır; bu vukufu mesajına hizmet edecek biçimde kullandı ve ileriki yıllarda bunun nasıl yapıldığına çok kez tanık olunacaktır.
+B1|Mut'im b. Adî, Mekke liderleri içinde Müslümanlara karşı en yumuşak, itidalli ve insaflı tutuma sahip kişiydi.
+B2|Amca oğullarından ablukanın kaldırılması için koşturanlar arasında yer almıştı ve Müslümanların hicrete başladığı sırada da olumlu tutumları olacaktı.
+B2|Sahâbî Cübeyr b. Mut'im'in babasıydı; Bedir Savaşı'ndan önce doksanlı yaşlarında vefat etti, vefatı Müslümanları hüzne boğdu ve Hz. Peygamber'in şairi Hassân b. Sâbit ona meşhur bir kasideyle mersiye yazdı.

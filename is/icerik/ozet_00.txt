@@ -1,0 +1,115 @@
+OUT|Ilk_Bahar_GENIS_OZET.docx
+HEADER|GENİŞ ÖZET · İlk Bahar — Wadah Khanfar
+COVER|GENİŞ ÖZET|İLK BAHAR|Hz. Peygamber'in Hayatına Dair Stratejik ve Siyasi Bir Okuma|Wadah Khanfar|Arapçadan çev. Mehmet Yuşa Solak, Hasan Hacak · Vadi Yayınları, 3. Basım, 2021 (s. 9–502)
+LEGEND
+H1|SON SAHNE
+H2|Mekke'nin Teslim Olduğu Sabah
+INTRO|Kitap, Mekke'nin fethedildiği günün sabahını bir sahne olarak canlandırarak açılır.
+B1|Sahnenin zamanı hicretin sekizinci yılı, Ramazan ayının on üçüncü gününün sabahıdır; miladi takvimde bu gün **4 Aralık 629**'a denk gelir.
+B2|Yazar, kitaptaki bütün siyer olaylarının tarihlerinde Türk araştırmacı **Mehmet Apaydın**'ın *Siyer Kronolojisi* adlı eserini esas aldığını belirtir.
+B2|Apaydın'ın çalışması tarihleri hesaplamada farklı bir bilimsel yönteme dayanır.
+B2|Bu çalışma, yazarın Arap ve diğer kaynaklardan yaptığı okumalarda benimsediği tarihlerle de yakın sonuçlar verdiği için daha güvenilir kabul edilir.
+B1|Sahnenin yeri Mekke'dir; Kureyş halkı şehir meclisinin, yani Darünnedve'nin önünde toplanmıştır.
+KAVRAM|💡 KAVRAM · DARÜNNEDVE|"Şehir meclisi" diye karşılanabilecek Darünnedve esasen bir asiller meclisiydi. Savaş ve barış kararları burada alınır, görüşler burada belirlenir, nikâh merasimleri ve ergenlik çağına gelen kızların gömlek giyme törenleri burada yapılırdı. Meclise Kusayoğulları dışında Kureyş kollarının kırk yaşını aşmış başkanları katılabilirdi (Mütercim notu, TDV İslâm Ansiklopedisi).
+B1|Soğuk bir sabahta halk ağır adımlarla gelip Kureyş ve Kinâne'nin efendisi **Ebû Süfyân**'ın önünde kümelenir.
+B1|Ebû Süfyân Şam yapımı kalın bir cübbeye bürünmüş, aceleyle sardığı belli olan siyah ipek bir sarık takmıştır.
+B1|Sırtı iki büklüm, asasına dayanmış, bitkin ve dalgın bir hâlde gözlerini yere dikmiştir.
+B1|Ebû Süfyân başını kaldırır, boğazını temizler ve titrek bir sesle on bin kişilik silahlı birliğin başındaki kişinin Muhammed olduğunu, ona karşı yapılabilecek hiçbir şey kalmadığını söyler.
+B1|Halk Müslümanların gelişinden haberdardır; ancak bir gece önce Müslüman karargâhına giden Kureyş elçilerinin bir çözüm bulacağını ummaktadır.
+B1|Ebû Süfyân'ın sözleriyle Mekke'nin ellerinden çıkmasına engel olamayacaklarını ve teslim olmaktan başka yolları kalmadığını idrak ederler.
+H2|Hind'in Çığlığı ve Ebû Süfyân'ın Emân İlanı
+INTRO|Ebû Süfyân'ın konuşması karısı Hind'in ve kalabalığın tepkileriyle bölünür, fakat o sonuna kadar emânı ilan eder.
+B1|Ürkütücü sessizliği **Hind bint Utbe**'nin çığlığı bozar.
+SOZ|💬 HİND BİNT UTBE|"Ey Mekkeliler! O şişmiş yağ tulumunu öldürün! Önderimiz şu adama yazıklar olsun!"|
+B1|Ebû Süfyân karısının hakaretine yüksek sesle karşılık verir ve halka bu kadının sözüne aldanmamalarını söyler.
+B1|Kalabalıktan alaycı bir ses "Bahtın kararsın ey kavmin önderi!" diyerek sözünü keser; Ebû Süfyân bunu dikkate almadan devam eder.
+SOZ|💬 EBÛ SÜFYÂN|"Ey Kureyş topluluğu! Bugünleri de mi görecektiniz! Ben sizin görmediklerinizi gördüm. Askerleri, atları, silahları gördüm. Bunlara direnmeye kimsenin gücü yetmez… Bilin ki, Ebû Süfyân'ın evine giren güvendedir."|
+B1|Öfkeli bir ses, Ebû Süfyân'ın evinin kendilerine ne faydası olacağını sorar.
+B1|Ebû Süfyân aldırmadan emânın kapsamını tamamlar: Kapısını kapatıp evinde duran, Mescid-i Haram'a giren ve silahını bırakan güvendedir.
+B1|Sonra mırıldanarak, elbisesinin eteğini sürüyerek kalabalığı yarar ve kimseyle göz göze gelmeden evine yönelir.
+B1|Kalabalıkta anlaşılmaz bir uğultu yükselir; kimi Ebû Süfyân'ı tasdik eder, kimi kabullenmez.
+B1|Bazıları şaşkınlıkla bocalar, bazıları temennilerle oyalanır, bazılarının içi üzüntüden parçalanır, bazıları da susmayı tercih eder.
+B1|Ahali, Muhammed'in ordusunun Zî Tuvâ Vadisi'ne ulaşıp Mekke'ye girmek üzere olduğunu haber veren çığlıkla kendine gelir.
+B1|İnsanlar toplandıklarından çok daha hızlı dağılır: Çoğu evine girip kapısını kapatır, liderler dağların tepelerine çıkar, geri kalanlar Kâbe'nin yanına oturur.
+B1|Bu sırada **Safvân b. Ümeyye**, **İkrime b. Ebû Cehil** ve **Süheyl b. Amr**'ın etrafındaki küçük bir grup, Muhammed'in Kâbe'ye güç kullanarak girmesine izin vermeyeceklerine dair ant içer.
+H2|Kâbe'nin Kapısındaki Hitap
+INTRO|Sahnenin doruğunda Hz. Peygamber Kâbe'nin kapısında durur ve dizleri üzerine çökmüş Kureyş'e hitap eder.
+B1|Saatler geçer, olaylar birbiri ardından gün yüzüne çıkar ve Hz. Peygamber Kâbe'nin kapısında durup Beytullah'ın önündeki insan yığınını seyreder.
+B1|Herkes dizleri üzerine çökmüş, "Bize ne yapacak?" sorusuyla akıbetini beklemektedir.
+B1|Hz. Peygamber söze tevhidle başlar ve bütün başarıyı Rabbine bağlar.
+HADIS|📜 HADİS-İ ŞERÎF · FETİH HUTBESİ|لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، صَدَقَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ، أَلَا كُلُّ مَأْثُرَةٍ أَوْ دَمٍ أَوْ مَالٍ يُدَّعَى فَهُوَ تَحْتَ قَدَمَيَّ هَاتَيْنِ إِلَّا سَدَانَةَ الْبَيْتِ وَسِقَايَةَ الْحَاجِّ|"Allah'tan başka ilah yoktur! O'nun ortağı yoktur! O, vaadini yerine getirdi, kuluna yardım etti ve tek başına tüm grupları bozguna uğrattı… İyi dinleyin! Güdülen her intikam, kan ve mal davası işte şu ayaklarımın altındadır. Kâbe'nin hizmetkârlığı ve hacıların su ihtiyacının karşılanması hizmetleri müstesna!"|Arapça lafız: İbn Hişâm, es-Sîre, II, 412 · Türkçe: kitaptaki tercüme
+B1|Kalabalığın zihninden geçen sorular aktarılır: Muhammed kendisine reva görülenleri onlara da yapacak mı, mallarını yağmalayacak mı, hükümranlığını onların mirasının enkazı üzerine mi kuracak?
+B1|Kimsenin boyunduruğuna girmemiş Mekke'nin muzaffer bir hükümdara boyun eğip eğmeyeceği, Kâbe hizmetkârlığı ve hacılara su verme gibi şerefli görevlerin fatihin kavmine tahsis edilip edilmeyeceği de merak edilmektedir.
+B1|Kan ve mal davalarının kaldırılması, Kâbe ve hac hizmetlerinin ise yerinde bırakılması dinleyenlere zorba bir kralın konuşmasına hiç benzemez.
+B1|Hz. Peygamber ardından câhiliye kibrinin ve atalarla övünmenin kaldırıldığını, insanların Âdem'den, Âdem'in de topraktan olduğunu söyleyip şu âyeti okur.
+KURAN|📖 KUR'ÂN-I KERÎM · HUCURÂT 49/13|يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ|"Ey insanlar! Doğrusu biz sizi bir erkekle bir dişiden yarattık ve birbirinizle tanışmanız için sizi kavimlere ve kabilelere ayırdık. Muhakkak ki Allah katında en değerli olanınız, O'ndan en çok korkanınızdır. Şüphesiz Allah bilendir, her şeyden haberdardır."|49/Hucurât, 13
+B1|Dinleyenler, yurtlarından çıkardıkları ve düşman bildikleri kişilerle kendilerinin aynı topraktan olduğu fikri karşısında şaşırır.
+B1|Kendisini Mescid-i Haram'dan çıkarıp ona karşı savaşanların bu hükümden müstesna tutulup tutulmayacağını merak ederler.
+H2|"Bugün Sizi Kınamak Yok"
+INTRO|Beklenen soru sorulur ve cevabı Mekke'nin yeni döneminin müjdesi olur.
+B1|Hz. Peygamber Kureyş'e "Şimdi size ne yapayım?" diye sorar.
+B1|Eğik başlar doğrulur; kırgın gözler Kâbe'nin kapı pervazlarından tutarak ayakta duran fatihi inceler.
+B1|Yazara göre fatih, pervazlarla birlikte Kureyş'in kaderini, Mekke'nin ve Arapların istikbalini de elinde tutmaktadır.
+B1|Halk merhamet diler; kimisi ikircikli bir sesle "Yüce gönüllü kardeş! Asil kardeşin oğlu!" diye tekrarlar.
+B1|Hz. Peygamber'in yüzünde rıza belirtileri belirir ve müjdeyi verir.
+HADIS|📜 HADİS-İ ŞERÎF · TALAKÂ|يَا مَعْشَرَ قُرَيْشٍ، مَا تَرَوْنَ أَنِّي فَاعِلٌ بِكُمْ؟ قَالُوا: خَيْرًا، أَخٌ كَرِيمٌ وَابْنُ أَخٍ كَرِيمٍ، قَالَ: فَإِنِّي أَقُولُ لَكُمْ كَمَا قَالَ يُوسُفُ لِإِخْوَتِهِ: لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ، اذْهَبُوا فَأَنْتُمُ الطُّلَقَاءُ|"Ey Kureyş topluluğu! Ne dersiniz? Şimdi size ne yapayım?… Size, kardeşim Yûsuf'un sözlerini söylüyorum: Bugün sizi kınamak yok. Haydi, hepiniz özgürsünüz!"|Arapça lafız: İbnü'l-Kayyim, Zâdü'l-meâd, III, 497 (Taberî, Târîh, III, 61) · Türkçe: kitaptaki tercüme
+KURAN|📖 KUR'ÂN-I KERÎM · YÛSUF 12/92|قَالَ لَا تَثۡرِيبَ عَلَيۡكُمُ ٱلۡيَوۡمَۖ يَغۡفِرُ ٱللَّهُ لَكُمۡۖ وَهُوَ أَرۡحَمُ ٱلرَّٰحِمِينَ|"Bugün sizi kınamak yok."|12/Yûsuf, 92
+H1|ÖNSÖZ
+H2|Tarihî Semboller ve Milletler
+INTRO|Yazar, tarihin büyük şahsiyetlerinin milletler için nasıl birer kimlik sembolüne dönüştüğünü anlatarak söze başlar.
+B1|Tarih, dünya haritasını yeniden çizen ve stratejik güç dengelerini değiştiren sıra dışı şahsiyetlerin hayat hikâyeleriyle doludur.
+B1|Bu şahsiyetler arasında imparatorlar, fatihler, liderler ve devrimciler vardır; bazı vasıflarda ortak, gaye ve hedeflerde farklıdırlar.
+B1|Kendi toplumlarını, bazen de bütün dünyayı değiştirdikleri için tarih isimlerini ölümsüz kılmıştır.
+B1|Bu şahsiyetler mensup oldukları ulusların ulusal kimliğinin ve ortak mirasının odak noktası hâline gelir.
+B1|Siyasi ve kültürel söylemde hayat hikâyelerine yer verilir, heykelleri dikilir, kurumlara isimleri verilir, biyografileri milli eğitim müfredatına girer.
+B1|Milletler kendi benliklerini tanımaya daima muhtaç olduğundan, sembol şahsiyetler ulusal benliğin tanınmasında önemli bir araç olur.
+H2|Yunanistan–Makedonya Krizi Örneği
+INTRO|Yazar, bu satırları Büyük İskender'in sahiplenilmesi üzerine çıkan krizi izlerken yazdığını belirtir.
+B1|Yunanistan ile Makedonya arasındaki tarih tartışması politik bir mücadeleye dönüşmüştür.
+B1|Tartışmanın merkezinde Yunanların gurur kaynağı ve milli sembolü olan **Makedonyalı Büyük İskender** vardır; Yunanlılar onun başka bir devletçe sahiplenilmesini şiddetle reddeder.
+B1|Tarihî Makedonya bugünkü sınırlarıyla Kuzey Yunanistan'dadır; Yugoslavya'nın yıkılmasından sonra bağımsızlığını ilan eden Makedonya Cumhuriyeti ise onun yalnızca bir kısmıdır.
+B1|Yunanistan bu devlete "Makedonya" adının verilmesini, Büyük İskender başta olmak üzere Yunan tarihinin ve mirasının aşındırılması olarak görür.
+B1|Makedonya ise İskender'i sahiplenerek başkenti Üsküp'ün ortasına onun büyük bir anıt heykelini diker.
+B1|Bunun üzerine Yunan Parlamentosu, isim değişinceye kadar Makedon pasaportlarını geçersiz sayan bir yasa çıkarır ve Makedonya'nın Avrupa Birliği ile NATO'ya katılmasının önünü keser.
+B1|Kriz, iki tarafın uluslararası arabuluculukla "Kuzey Makedonya Cumhuriyeti" adında uzlaşmasına kadar tırmanır.
+B1|Yazara göre uluslar milli ülkülerini ortaya koymak için tarihî sembollere muhtaçtır ve başkaları bu sembollere ortak olmaya kalkınca kışkırtılmış olurlar.
+B1|Bu yüzden birçok tarihî şahsiyet toplumuna nispetle anılır: Pers Darius, Makedonyalı Büyük İskender, Romalı Jül Sezar, Bizanslı Justinian.
+H2|Askerî Fetihle Büyüyen Dört Şahsiyet
+INTRO|Bu sembol şahsiyetlerin ortak özelliği, tarihteki yerlerini askerî başarılarla kazanmış olmalarıdır.
+B1|Bazılarının mimari, yasama ve ekonomi alanında başarıları vardır; ancak bunlar liderin meşruiyetini ve mali imkânlarını sağlayan askerî fetihlerin sonucudur.
+B1|Yazara göre tarihteki stratejik dönüşümlerin çoğu güç ve servet mücadelesinden doğmuştur.
+TABLE|Şahsiyet|Askerî ve siyasi başarısı
+ROW|I. Darius (Büyük Dara)|Ahameniş-Pers İmparatorluğu'nun en büyük kralıdır; mimari, bayındırlık ve devlet teşkilatında başarılıdır, ancak iktidarının asıl özelliği Mısır, Atina, Makedonya ve Orta Asya'ya karşı kazandığı zaferlerdir.
+ROW|Makedonyalı İskender|"En Büyük" lakabıyla anılır; Perslere karşı zaferler, Hindistan, Orta Asya ve Mısır fetihleriyle daha otuz yaşında antik dünyanın en büyük imparatorluğunu kurmuştur.
+ROW|Julius Sezar|Galya'daki geniş zaferlerle Roma topraklarını genişletmiş, şartlarını Senato'ya dikte ederek kendini diktatör olarak dayatmıştır; öldürülmesinden sonra cumhuriyet devri sona erip imparatorluk dönemi doğmuştur.
+ROW|I. Justinian ("Büyük Justinian")|Batı Roma'nın Cermenlere kaptırdığı toprakların çoğunu geri almış, 532'de İstanbul'da 30.000 kişinin öldürüldüğü halk ayaklanmasını bastırmış, Bizans'taki birçok hukuki reformu gerçekleştirmiştir.
+ENDTABLE
+B1|Bu dört figür dünyanın stratejik haritasını ve güç dengelerini gerçekten değiştirmiştir.
+B1|Hepsi, belli bir ulusa ya da imparatorluğa aidiyet ile otoriteyi güçlendiren ve serveti büyüten askerî girişim yöntemini kullanmıştır.
+H2|Hz. Peygamber'in Farklı Stratejik Devrimi
+INTRO|Stratejik açıdan Hz. Muhammed de küresel, hızlı ve köklü bir devrim yapmıştır; ancak devrimi özü itibarıyla farklıdır.
+B1|Hz. Peygamber'in stratejik yöntemi otoritenin merkezileşmesi ve servet birikimi esasına dayanmaz.
+B1|Devrimi milliyetçi bir çıkış noktasından ya da emperyalist emellerle yapılmamıştır.
+B1|Yazara göre Hz. Peygamber'in eylemlerini stratejik olarak benzersiz ve orijinal kılan bu boyuttur.
+KAVRAM|💡 KAVRAM · STRATEJİK DAVRANIŞ|Yazar bu terimle Hz. Peygamber'in farklı kuvvetler, kabileler ve fertlerle kurduğu ilişkiler çerçevesindeki bütün eylem ve sözlerini kasteder: bağlantıları, yazışmaları, antlaşmaları, seriyye ve gazveleri, Medine'nin küresel ve yerel aktörlerle ilişkileri, kabilelere karşı dostça ya da hasmane tutumları; Hz. Peygamber'in, elçilerinin ve komutanlarının resmî konuşmaları; Hassân b. Sâbit, Abdullah b. Revâha ve Ka'b b. Mâlik gibi Medine sözcülerinin şiirle ortaya koyduğu resmî tavır.
+B1|Kitap, Hz. Peygamber'in Mekke'nin fethine kadar geçen süredeki stratejik davranışları üzerinden onun stratejik metodolojisini incelemeyi amaçlar.
+H2|Kitabın Planı
+INTRO|Yazar, kitabın bölümlerinde izleyeceği yolu adım adım tanıtır.
+B1|İlk olarak Mekke'nin konumu, statüsü, siyasi ve iktisadi özellikleri incelenip stratejik portresi çizilecek; sınırları aşan "ticari güvenliği" (îlâf), kabile yapısı ve iç çatışmaları gözlemlenecektir.
+KAVRAM|💡 KAVRAM · ÎLÂF|Haşim b. Abdümenâf'ın İslam öncesinde Kureyş adına bazı kabile ve ülkelerle yaptığı ticaret antlaşmalarını ve bu amaçla verilen serbest dolaşım iznini ifade eden özel bir terimdir. Uluslararası antlaşmalarla kurulmuş bir "ticari güvenlik paktı" olarak görülebilir (Mütercim notu).
+B1|Ardından Mekke'yi çevreleyen dünyanın stratejik ve iktisadi haritası, bi'setten hemen önceki bölgesel ve uluslararası güç dengeleri ve altıncı yüzyıl sonunda Arap yarımadasının sosyal ve dinî yapısı ele alınacaktır.
+B1|Sonraki adımda Hz. Peygamber'in nübüvvetin ilk yıllarında kendisini destekleyecek bir güç arayışı ve Yesrib'e hicreti incelenecektir.
+B1|Yesrib'in çatışmalarla parçalanmış bir "köy"den düzenin ve girişimin hâkim olduğu gerçek bir şehre, Medine'ye dönüşmesi stratejik yöntemin ilk oluşum evresi olarak irdelenecektir.
+B1|Hicretten birkaç yıl sonra, yok olmaya yüz tutmuş Mekke ticari güveninin karşısına rakip yeni bir ticari güven ortamının nasıl kurulduğu gösterilecektir.
+B1|Askerî karşılaşmalar, siyasi ittifaklar ve bunlara eşlik eden psikolojik yapı bağlamında stratejik metodun özgünlüğü teorik ve pratik düzlemde açıklanacaktır.
+B1|Bu metodun net önceliklere ve tümel bir düzenleyici sisteme sahip olduğu, güç dengelerini yönetmede hassas ayar ve yüksek öngörü taşıdığı ortaya konacaktır.
+B1|Peygamberlik mesajının Hz. Peygamber'in her davranışının odağı olduğu ve dönemin stratejik ve politik gerçekliğiyle etkileşerek bambaşka bir metot ortaya koyduğu ifade edilecektir.
+B1|Bu benzersiz metodun çatışma, çözülme ve amaçsızlığın hüküm sürdüğü bir dünyada olağanüstü başarılar kaydettiği anlatılacaktır.
+B1|Mesajın İslami bir evrensel anlayış sunmak, insanı özgür kılan yeni bir çağı başlatmak ve despotizmi, otoriterliği ve tekelciliği yıkmak üzere geldiği vurgulanacaktır.
+H2|Kitabın Amacı ve Teşekkür
+INTRO|Yazar, eseri bugünün büyük dönüşümleri içinde arzu edilen geleceğe ulaştıracak yöntemi arayanlara sunar.
+B1|Bugün dünya, başta politik ve stratejik olanlar olmak üzere hayatın bütün yönlerine dokunan büyük dönüşümlere tanık olmaktadır.
+B1|Eser, Hz. Peygamber'in hayatının siyasi ve stratejik açıdan dikkatle incelenmesinin ürünüdür.
+B1|Yazar bu çabayı mütevazı bir başlangıç olarak görür ve araştırmacıların yolculuğu kaldığı yerden sürdürmesini ümit eder.
+B1|Taslağı inceleyip görüş, yorum ve düzeltileriyle zenginleştiren dostlarına şükranlarını sunar.
+B1|Önsöz Allah'a hamd ile ve doğru yola ulaştıranın ancak O olduğu hatırlatmasıyla, **23 Ramazan 1440 / 28 Mayıs 2019** tarihiyle biter.

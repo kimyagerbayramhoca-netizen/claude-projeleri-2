@@ -1,0 +1,273 @@
+H1|FURKAN
+H2|Kureyş Merkezli Strateji ve Bütüncül Bir Zincir
+INTRO|Devletin kurulması ve davetin yayılması için izlenen nebevî strateji, Kureyş sorununu kendisi için merkez noktası haline getirmişti.
+B1|Bölüm, Bedir'de Müslümanlara iki topluluktan birinin vaat edildiğini bildiren âyetle açılır.
+KURAN|📖 KUR'ÂN-I KERÎM · ENFÂL 8/7|وَإِذۡ يَعِدُكُمُ ٱللَّهُ إِحۡدَى ٱلطَّآئِفَتَيۡنِ أَنَّهَا لَكُمۡ وَتَوَدُّونَ أَنَّ غَيۡرَ ذَاتِ ٱلشَّوۡكَةِ تَكُونُ لَكُمۡ وَيُرِيدُ ٱللَّهُ أَن يُحِقَّ ٱلۡحَقَّ بِكَلِمَٰتِهِۦ وَيَقۡطَعَ دَابِرَ ٱلۡكَٰفِرِينَ|"Hatırlayın ki, Allah size, iki taifeden (kervan veya Kureyş ordusundan) birinin sizin olacağını vadediyordu; siz de kuvvetsiz olanın (kervanın) sizin olmasını istiyordunuz. Oysa Allah, sözleriyle hakkı gerçekleştirmek ve (Kureyş ordusunu yok ederek) kâfirlerin ardını kesmek istiyordu."|8/Enfâl, 7
+B1|Arap yarımadasının topyekûn İslam'ı benimsemesi, Kureyş'in Müslüman olmasına ve Mekke'nin fethine bağlıydı.
+B2|Medine'ye varışın ilk aylarından hicretin sekizinci yılındaki fetih gününe kadar Hz. Peygamber'in stratejik eylemleri birbiriyle bağlantılıdır ve bu merkezî önceliği destekler.
+B1|Stratejik eylemlerden kasıt, Medine ile çevresi arasındaki siyasi ve askerî ilişkiler bağlamında ortaya çıkan her söz ve davranıştır.
+B2|Seriyye ve gazveler ile Medine'nin diğer siyasi oluşumlar ve kabilelerle ittifak ve çekişmeleri bu kapsamdadır.
+B2|Hz. Peygamber'in, elçilerinin ve komutanlarının söylemleri ile Medine adına şiirle beyanat veren **Hassân b. Sâbit, Abdullah b. Revâha ve Ka'b b. Mâlik**'in tutumları da bu eylemlere dahildir.
+B1|Bu yüzden hicretten Mekke'nin fethine kadarki olaylar tek bir birim, bütüncül bir zincirin halkaları olarak görülür; seriyye ve gazveler fevrî tepkiler değil, merkezî önceliğe hizmet eden ve baştan hassasça hesaplanmış harekâtlardı.
+B1|Bu bakışla dönemin farklı adımları aynı önceliğe hizmet eder.
+TABLE|Adım|Merkezî önceliğe hizmeti
+ROW|Cüheyne, Damre ve Huzâa gibi Kureyş ticaret yolu üzerindeki kabilelerle ittifaklar|Medine'nin güvenlik çerçevesini genişletmek ve Mekke üzerindeki ablukayı güçlendirmek
+ROW|Şairlerin Devs'i, öldürülen liderinin intikamı için Kureyş'e karşı kışkırtması|Kureyş'i itham etmek ve Devs'in gönlünü kazanıp onu Hz. Peygamber'in müttefiki yapmak
+ROW|Necd Araplarına, Gatafân, Temîm ve Süleym gibi çöl kabilelerine sınırlı hedefli harekâtlar|Güvenlik tehditlerinden sakınmak ve Müslümanlar merkezî önceliğe odaklanırken şerlerini Medine'den uzak tutmak
+ROW|Seçkin bir sahabe grubunun, Medine'de güvenli bir hicret yurdu varken Habeşistan'da tutulması|Bölgesel ilişkileri pekiştirerek Kureyş üzerindeki baskıyı ve ablukayı güçlendirmek
+ROW|Saf birliği ve iç uyumun dışa vurulması esasına dayanan iç strateji|Medine'nin iç işlerini de aynı merkezî önceliğe bağlamak
+ENDTABLE
+B1|Müslümanlar, sırf insanların "Muhammed ashabını öldürüyor." demesine fırsat vermemek ve iç uyum sözleşmesini koruyup kendi aralarında yan savaşlara girmemek için münafıkların eziyetlerine katlanmıştı.
+B1|Yahudilerle Medine içindeki ve onların büyük ticaret merkezi Hayber'deki ilişkiler de aşamalı, hesaplanmış ve merkezî öncelikle bağlantılı güç dengeleri içinde yürüyordu.
+H2|Büyük Bedir'e Giden Yol
+INTRO|Bedir'e giden yol, hicretten yaklaşık bir yıl sonra Hamza b. Abdülmuttalib komutasındaki otuz kişilik muhacir grubunun Sîfülbahr seriyyesiyle başlamıştı.
+B1|Bu seriyyenin amacı, Mekke ile Şam'ı bağlayan kıyı ticaret yolundaki bir Kureyş kervanına müdahale etmekti.
+B1|Ardından birlikler Kureyş kervanlarını hedef almayı ve kıyı kabileleriyle anlaşmalar yapmayı sürdürdü; bu, Mekke yakınlarında Abdullah b. Cahş komutasındaki **Nahle seriyyesi**ne kadar devam etti.
+B2|Nahle seriyyesi Kureyş'in korkularını özellikle harekete geçirmişti; Mekke'nin kapılarında Tâif'ten dönen küçük bir kervana yönelmiş, İbnü'l-Hadremî öldürülmüş ve iki Kureyşli esir alınmıştı.
+B2|Olay haram aylardan Receb'in son gününde yaşanmıştı.
+B1|Hicretin 1. yılının Ramazan ayından 2. yılının Receb ayına kadar, açık ve net görevli **sekiz askerî harekât** kademeli bir yükseliş sağladı.
+B2|Amaç savaşmak değildi; ancak en önemlisi Kureyş ticaretinin baltalanması olmak üzere önemli başarılar elde edildi.
+B2|Ticaret riskten hoşlanmazdı; kervanların art arda yolunun kesilmesi Kureyş tacirlerinin sahra ötesi ekonomiye güvenini sarsıyor ve onları paniğe sürüklüyordu.
+B2|Sahil kabilelerine de Medine'nin artık bu bölgelerde güvenlik kararlarının mercii olduğu mesajı veriliyordu; Kureyş'le ilişki Müslümanların öfkesini çekeceğinden onlarla anlaşmak daha uygundu.
+B2|Kureyş ticareti, ahalisine güvenemediği ve himayesinden emin olamadığı güzergâhları kullanmak zorunda kaldı; Kureyş îlâfı sarsıldı ve ona alternatif olan **Medine îlâfı** oluşumunu tamamlamaya başladı.
+B1|Sekiz seriyye Müslümanların bir başka hedefini de gerçekleştirdi; yeni Medine toplumunun stratejik yapısı oluşmaya başladı.
+B2|Hareket halindeki tugaylar, hazırlıktaki seriyyeler, planlanmış askerî görevler ve bunların gerektirdiği eğitim, disiplin, planlama, yol incelemesi, sonuç analizi ve doğru karar verme yeteneği şekillendi.
+B2|Medine'ye ekilen tohum, iç çatlaklar ve dış ufuklar hakkındaki farklı yaklaşımlara rağmen şehir halkının ilgi ve özenini bu farklılıkların üstüne taşıdı.
+B1|Medine'deki yeni çevre, Buâs Savaşı'nın ve intikamlarının yol açtığı zihniyeti geride bırakmıştı.
+B2|Mesele artık Evs ile Hazrec arasındaki bir çatışma, kabile liderleri arasında dönen bir entrika ya da bedevi baskınlarından duyulan korku değildi.
+B2|Medine yeni bir yöntem ve kendine güvenen bir kişilikle yeniden doğmuştu; nüfuzu ve saygınlığı geniş alanlara uzanıyor, çölü dolaşıp hasımlarına korku salan ve her an harekete hazır bir gücün temelleri atılıyordu.
+B1|Yeni Medine, içe kapanık ve dünyadan yalıtılmış eski Yesrib'e benzemiyordu; bir başlangıç noktası, iletişim merkezi, eğitim ve disiplin noktasıydı.
+B2|Bedir'den önceki yıl askerî ve psikolojik hazırlıklarla doluydu; İslam ordusu bir yılda farklı hedefli sekiz askerî eğitimden geçmiş, savaşma becerisi ile manevra ve keşif uzmanlığı kazanmıştı.
+B2|Bu yüzden müşriklerin Bedir'de tek bir uyumlu blok halinde hareket eden son derece disiplinli bir ordu karşısında şaşırıp kalması şaşılacak bir durum değildi.
+B2|Kureyş ordusu ise hâlâ eskisi gibi, kendini beğenmiş komutanların etrafında saf tutan, kibir ve zorbalığı kuşanmış dağınık gruplar halinde aceleci ve disiplinsiz savaşıyordu.
+H2|Kafile! Kafile!
+INTRO|Siyer kitaplarının tamamı Bedir'in sebebi olarak Ebû Süfyân'ın, Şam'dan dönen kafilesine saldırılacağı endişesiyle yazdığı kışkırtıcı yardım mektubunu gösterir.
+B1|Ebû Süfyân, Hz. Peygamber'in kafile Şam'a giderken iki yüz savaşçıyla önünü kesmek için çıktığı ama yetişemediği **Zül'uşeyre Gazvesi**ni hatırlıyor ve dönüşte Müslümanların şanslarını yeniden deneyeceğini tahmin ediyordu.
+B2|Bilgi toplamaya başladı ve korkusunu artıran tanıklar buldu; Medine'yle iyi ilişkiler içindeki Cüheyne'nin çadırlarına varınca şüpheleri iyice pekişti.
+B1|Sezgisinde haklıydı; Hz. Peygamber **Talha b. Ubeydullah** ile **Saîd b. Zeyd**'i Nahbar'da Keşd el-Cühenî'nin yanında konaklamak üzere göndermişti ve onlar kafile hakkında bilgi topluyordu.
+B2|Varlıklarını sezen Ebû Süfyân, Keşd'e Muhammed'in casuslarını görüp görmediğini sordu; Keşd "Allah'a sığınırım! Nahbar'da Muhammed'in casuslarının ne işi olur?" diye cevap verdi.
+B2|Bu cevap Ebû Süfyân'ı tatmin etmedi; kafile Şam'a giderken yolunun kesilmeye çalışıldığına dair duyduklarıyla şüphesi arttı.
+B2|Vâkıdî'nin Mahreme b. Nevfel'den aktardığı rivayette Cüzâmlı adamın getirdiği haberlerin, henüz Şam'dan ayrılmamış kafilenin saflarına nasıl korku saldığı daha önce anlatılmıştı.
+B1|Bu durum Ebû Süfyân'ı dikkatli ve tedbirli olmaya itti; Kureyş'i savaşa çağırmanın gerektireceği süreyi hesaplayıp derhal yardım isteyen bir mektup göndermesi gerektiğini anladı.
+B2|Böylece kaçışa yer bırakmayacak şekilde Müslüman ordusunu aniden karşısında bulma açmazından da korunmuş olacaktı.
+B1|Yardım istemek için **Damdam b. Amr**'ı Mekke'ye gönderdi; Damdam şehre gömleğini önünden ve arkasından yırtmış, devesinin iki kulağını kesmiş halde feryat ederek dramatik biçimde girdi.
+SOZ|💬 DAMDAM B. AMR|"Ey Kureyşliler! Ey Lüey b. Gâlib'in zürriyeti! Kafile! Kafile! Muhammed ashabıyla birlikte kafileye saldırdı! Yardım edin, yardım! Vallahi yetişemeyeceğinizden endişeliyim!"|İbn Hişâm, *es-Sîretü'n-nebeviyye*
+B1|Nahle seriyyesi ve geçen yıl boyunca bir dizi kervanın yolunun kesilmesi yüzünden Mekke'deki psikolojik atmosfer tıkanmıştı.
+B2|Ebû Süfyân'ın kervanı Kureyş'in en önemli yıllık kafilesiydi; değeri **elli bin altın dinar**dı ve Kureyşlilerin çoğunun içinde hissesi vardı.
+B2|Damdam'ın yakarışları ve sergilediği tiyatro performansı da eklenince Kureyş topyekûn seferber olup silaha sarıldı ve kervanı kurtarmak için harekete geçti.
+B1|Ebû Süfyân Müslümanların eline düşmeyi beklemedi; alışılmış güzergâhı değiştirip Müslümanların bulunabileceği yerlere uğramayan bir rota izledi, kafileye hızla ilerlemesini emretti ve yakalanmadan kurtuldu.
+B1|Kureyş üç günde seferberliğini tamamlayıp **bin ya da daha fazla** kişiyle yola çıktı; tehlikeli bölgeyi geçen Ebû Süfyân, kervanın kurtulduğunu bildirip dönmelerini isteyen bir mektup daha gönderdi.
+SOZ|💬 EBÛ SÜFYÂN'IN İKİNCİ MEKTUBU|"Kafile kurtuldu! Kendinizi boşuna Yesriblilere kurban vermeyin. Artık size ihtiyaç kalmadı. Kervanınızı ve mallarınızı sakınmak için harekete geçmiştiniz, Allah onları kurtardı."|
+H2|Ebû Cehil'in Israrı ve Ordudaki Liderlik Çekişmesi
+INTRO|Ebû Süfyân'ın mesajı müşrikleri Mekke'ye dönmeye ikna edemedi; bu, Ebû Cehil'in kişiliğinin, psikolojik buhranının ve içine düştüğü liderlik krizinin bir tezahürüydü.
+B1|Amcası Velîd'in ölümünden sonra kendini Kureyş'in lideri olarak konumlandıran Ebû Cehil, azmini, kararlılığını ve cesaretini ispat için uygun bir fırsat bulmuştu.
+B2|Gurur ve kararlılıkla sert bir duruş benimsedi; insanları toplamayı ve kızıştırmayı sürdürdü.
+B1|Ordunun liderliği konusunda Ebû Cehil ile **Utbe b. Rebîa** arasında çekişme yaşandı.
+B2|Benî Şems'in reisi Utbe, Velîd b. Muğîre'nin ölümünden sonra yaş ve konum itibarıyla Kureyş'in en büyüğü olmuştu ve Kureyş'in başı olmayı hak ediyordu.
+B2|Benî Muğîre'nin reisi Ebû Cehil ise Utbe'ye kulak asmıyor, katı tutumunu sürdürüyordu.
+B1|Ebû Süfyân'ın amcası ve kayınpederi olan Utbe, onun mesajına uyarak Kureyş'i Mekke'ye döndürmek istedi.
+B2|Kureyş Mekke'de hiç savaşçı bırakmamıştı; aralarında intikam davası bulunan Benî Bekr, yalnızca kadın ve çocukların kaldığı şehre saldırabilirdi ve bunlar Utbe'nin dönüş gerekçeleriydi.
+B1|Ebû Cehil bu teklifi elinin tersiyle itip Utbe'yi korkaklık ve acizlikle itham etti; sırf oğlu Müslüman olup Müslümanların safına geçti diye Muhammed'in ordusuyla savaşmaktan kaçtığını öne sürdü.
+B2|Bu ithamlar Utbe'nin gazabını uyandırdı; Ebû Cehil'in iftiralarının haksızlığını göstermek için yola devam edilmesine karar verdi.
+B1|Kaynaklara göre Rebîa'nın iki oğlu Utbe ve Şeybe başta olmak üzere birçok Kureyş lideri Müslümanlarla savaşmak için Mekke'den çıkmaya sıcak bakmıyordu.
+B2|Savaş karşıtlarının listesinde Ümeyye b. Halef, Hakîm b. Hizâm, Ebü'l-Bahterî, Ali b. Ümeyye b. Halef, Âs b. Münebbih ve Ebû Leheb de vardı.
+B2|Ancak hepsi Ebû Cehil'in ve ona eşlik eden Nadr b. Hâris ile Ukbe b. Ebû Muayt gibi Kureyş'in haşin ve şerirlerinin tahrikine kapıldı.
+B1|Müşrik ordusu tereddüt içindeydi ve liderlik yapısındaki sarsıntı yüzünden hedefe dair net vizyonunu yitirmişti.
+B2|Ebû Cehil'in sözlerinde vücut bulan başkanlık söylemine göre harekâtın hedefi sıkı planlama ve stratejik eylem değil, propaganda ve bildiriydi.
+SOZ|💬 EBÛ CEHİL|"Hayır! Vallahi Bedir'e varıncaya dek, Araplar bizi ve bu yürüyüşümüzü işitinceye dek geri dönmeyeceğiz! Bedir'de üç gün kalacağız, develer keseceğiz, yemek yedireceğiz, şarap içeceğiz, kadın şarkıcılar bize şarkı söyleyecekler. Bundan sonra da Araplar bizden korkmaya devam edecekler."|Vâkıdî, *el-Meğâzî*, I, 44
+H2|Benî Zühre ve Benî Adî'nin Geri Dönüşü
+INTRO|Bu kaos, Kureyş'in iki kolu olan Benî Zühre ile Benî Adî'yi ordudan çekilip Mekke'ye dönmeye sevk etti.
+B1|Benî Zühre'nin çekilişine dair rivayet Kureyş'in psikolojik durumunu anlamaya yardım eder; müttefikleri ve reisleri **Ahnes b. Şerîk**, harekâta devam etmek için ikna edici bir neden olmadığı gerekçesiyle onlara geri dönmeyi öğütledi.
+SOZ|💬 AHNES B. ŞERÎK|"Ey Zühreoğulları! Şüphe yok ki Allah, kervanınızı ve arkadaşınız Mahreme b. Nevfel'i kurtardı. Oysa siz Mahreme'yi ve mallarını sakınmak için bu yola çıkmıştınız. Şüphesiz Muhammed sizden bir adamdır, kız kardeşinizin oğludur. Eğer dediği gibi bir peygamberse bu sizi bahtiyar eder. Ama eğer bir yalancıysa onu başka birinin öldürmesi sizin bacınızın oğlunun kanına girmenizden daha hayırlıdır. Haydi geri dönün! Biri korkak diyecekse bırakın bana desin. Siz, kendinize faydası olmayan işlere girişmeyin. Şu adamın (Ebû Cehil'i kastediyordu) söylediklerine kulak asmayın! Zira o kavmini helâke sürükleyen ve onları hızla fesada uğratacak bir adamdır."|
+B2|İçlerinde sözü dinlenen biri olan Ahnes'e Benî Zühre itaat etti.
+B1|Ahnes'in bu sonuca neden vardığını, onunla Ebû Cehil arasında daha önce geçen bir konuşma açıklar.
+B2|Ahnes, Hz. Peygamber'in okuduğu Kur'an'ı dinledikten sonra Ebû Cehil'in evine gidip "Ey Hakem'in babası! Muhammed'den işitmiş olduğun şey hakkındaki görüşün nedir?" diye sormuştu.
+SOZ|💬 EBÛ CEHİL'İN AHNES'E CEVABI|"Ondan ne işitmişim sanki? Biz ve Abdümenâfoğulları şan ve şeref hususunda şimdiye kadar hep çekişip durduk; onlar insanlara yemek yedirdiler biz de yedirdik, onlar arabuluculuk ederek diyet yüklendiler biz de yaptık, onlar halka bağışta bulundular biz de bulunduk. Tam onlarla kulak kulağa giden iki yarış atı durumuna gelince onlar 'Bizim içimizden kendisine gökten vahiy gelen bir peygamber çıktı!' dediler. Şimdi biz bunun benzeri bir meziyeti nereden buluruz. Vallahi, biz hiçbir zaman ona inanmayız ve onu tasdik etmeyiz!"|
+B2|Bunun üzerine Ahnes kalkıp Ebû Cehil'i kendi haline bırakmıştı.
+B1|Ahnes, Ebû Cehil'in Hz. Peygamber'e karşı gelişinin Benî Mahzûm ile Benî Abdümenâf arasındaki derin rekabetin sonucu olduğunu, Yesrib yönüne devam kararının da Kureyş başkanlığı için kıyasıya yarışın yansıması olduğunu fark etmişti.
+B2|Kabilecilik açısından Benî Zühre'nin bu husumetle ilgisi yoktu; aksine annesi onlardan olan Hz. Peygamber'e daha yakındılar ve başkalarının savaşında taraf olmaları için bir sebep yoktu.
+B1|Ahnes, Ebû Cehil geri çekilmelerine engel olmasın diye onlara bir mazeret de hazırladı.
+B2|Hasta görünerek devesinden düşeceğini ve insanların "Ahnes'i yılan soktu" demelerini söyledi; ordu yola çıkınca yanında kalıp yaşayıp yaşamayacağını görmeden ayrılamayacaklarını mazeret göstermelerini, ordu ayrılınca da Mekke'ye dönmelerini öğütledi.
+B2|Söylenenler aynen gerçekleşti.
+B1|Geri dönen Benî Zühre fazla kalabalık değildi, muhtemelen yüz savaşçı kadardı; Ömer b. Hattâb'ın kabilesi **Benî Adî** de Ebû Süfyân'ın kervanın kurtulduğunu bildiren mektubu ulaşınca Mekke'ye dönmüştü.
+H2|Savaş Şûrâsı
+INTRO|Hz. Peygamber ve beraberindeki üç yüz on küsur kişi, yetmiş deve ve atla kafilenin ardına düşmüştü; Ebû Süfyân kurtulunca Kureyş'in onları karşılamak üzere yola çıktığı haberi geldi.
+B1|Haberi alan Hz. Peygamber ashabını istişareye çağırdı; kamusal işlerde, özellikle savaşta ashabıyla çokça meşveret ederdi, ama bu toplantının müstesna bir yönü vardı.
+B2|İkinci Akabe Biatı'nda ensar onu Medine'de kadınlarını ve çocuklarını koruduğu şeylerden koruyacağına söz vermişti; bu çarpışma ise Medine'nin dışında olacaktı.
+B2|Bu yüzden Hz. Peygamber, savaş olursa ensarın yanında yer alacağından emin olmak istiyordu.
+B1|İstişarede Ebû Bekir kalkıp güzel bir konuşma yaptı; ardından Ömer konuştu.
+SOZ|💬 ÖMER B. HATTÂB|"Ey Allah'ın elçisi! Vallahi işte Kureyş ve onun gücü! Onlar saygınlık kazandıkları günden beri hiç zelil olmadılar. Kâfir olduklarından beri de hiç iman etmediler. Allah'a yemin olsun ki, saygınlıklarını asla teslim etmezler ve seninle savaşırlar. Savaşa hazırlan!"|Vâkıdî, *el-Meğâzî*
+B1|Sonra bütün muhacirler kalktı; ancak Hz. Peygamber ensardan bir şey duymak istiyordu.
+HADIS|📜 HADİS-İ ŞERÎF · BEDİR ÖNCESİNDE ENSARA DANIŞMA|أَشِيرُوا عَلَيَّ أَيُّهَا النَّاسُ|"Ey insanlar! Bana görüşünüzü söyleyin!"|İbn Hişâm, *es-Sîretü'n-nebeviyye* (Şâmile 23833/638)
+B1|Evs'in lideri **Sa'd b. Muâz** kalkıp "Ben ensar adına cevap vereyim! Sanki bizim görüşümüzü sorar gibisin ya Resûlullah." dedi; Hz. Peygamber bunu doğrulayınca sözlerini sürdürdü.
+SOZ|💬 SA'D B. MUÂZ|"Sanki sana vahyolunan bir konuda yola çıktığın halde farklı bir iş için yola çıkmış gibisin. Şüphe yok ki biz sana iman ettik ve seni tasdik ettik. Bize getirdiklerinin de hak olduğuna şahitlik ettik. Seni dinleyip itaat edeceğimize de kesin bir şekilde söz verdik. Ey Allah'ın peygamberi! Şimdi duraksamadan yoluna devam et! Biz seninle beraberiz. Seni hak ile gönderen Allah'a yemin ederim ki, sen bize şu denizi gösterip dalarsan biz de seninle birlikte dalarız! İçimizden hiç kimse geri kalmaz. Dilediğinle ilişkilerini sürdür, dilediğinle kopar. Mallarımızdan dilediğini tutup al. Aldıkların, geride bıraktıklarından gözümüzde daha sevimlidir. Canımı elinde tutan Allah'a yemin olsun ki ne bu yoldan gitmişliğim vardır ne de bu konuda bir bilgim bulunur. Ama yarın düşmanla karşılaşmaktan rahatsızlık duymayız. Bizler savaşta metanetliyizdir, düşmanla karşılaşınca sözümüzün eriyizdir. Umulur ki Allah, bizden sana gözünü aydınlatacak şeyler gösterir."|Vâkıdî, *el-Meğâzî*, I, 49
+NOTE|Konuşmanın son cümlesi kitapta "Umulur ki Allah, bizim hakkımızda gözlerini aydınlatacak bir sonuca ulaştım." diye bozuk basılmıştır; Vâkıdî'deki Arapça aslına göre kuruldu (Vâkıdî, *el-Meğâzî*, I, 49).||لَعَلّ اللهَ يُرِيك مِنّا مَا تَقَرّ بِهِ عَيْنُك
+B1|Ardından Hz. Peygamber şöyle buyurdu.
+HADIS|📜 HADİS-İ ŞERÎF · BEDİR'E YÜRÜYÜŞ EMRİ|سِيرُوا عَلَى بَرَكَةِ اللهِ، فَإِنّ اللهَ قَدْ وَعَدَنِي إحْدَى الطّائِفَتَيْنِ. وَاَللهِ، لَكَأَنّي أَنْظُرُ إلَى مَصَارِعِ الْقَوْمِ|"Allah'ın bereketiyle yürüyünüz! Şüphesiz Allah bana iki topluluktan birini vaatte bulundu. Vallahi o topluluğun ölüp düşecekleri yerleri şimdiden görür gibi oluyorum."|Arapça lafız: Vâkıdî, *el-Meğâzî*, I, 49 · Türkçe: kitaptaki tercüme
+B1|Burada şu soru sorulur; Kureyş'in Bedir'e yürüdüğünü işiten Hz. Peygamber Medine'ye dönmeye karar verseydi, müşrikler onunla çarpışmak için sefere devam eder miydi?
+B2|Siyer bilginlerine göre Kureyş'in hedefi Bedir'e ulaşmaktı; Bedir, Arapların pazarlar kurduğu ve çeşitli kabilelerin geldiği bir panayır yeriydi ve haber yaymak, çölün ötesine ulaştırmak için eşsizdi.
+B2|Ebû Cehil propagandist bir hedef taşıyordu; Bedir'de Kureyş'in hâlâ esenlik içinde olduğunu göstermek için bir festival düzenlemek ve böylece Arapların Kureyş azametine hürmetini sürdürmek istiyordu.
+B2|Çalkantılı Kureyş kampındaki gelişmelere bakılırsa Müslümanlarla savaşıp savaşmayacakları net değildi.
+B1|Hz. Peygamber ise onlarla çarpışmaya karar vermişti; şûrâ müzakereleri ve sahabenin yorumları bunu açıkça gösterir.
+B2|Müslümanlar kendilerini propagandist bir şova değil, askerî bir karşılaşmaya hazırlıyordu.
+B2|Hz. Peygamber'in ordusunun geldiğini duyan müşriklerin şaşkınlığı da bu çıkarımı destekler.
+B1|Kureyş'i saran psikolojik atmosferi Vâkıdî'nin uzunca rivayeti yansıtır; Hz. Peygamber Ramazan'ın on yedisinde Cuma gecesi akşamı Bedir Vadisi'ne inmiş ve Ali, Zübeyr, Sa'd b. Ebû Vakkâs ve Besbes b. Amr'ı suyu araştırmaya göndermişti.
+B2|Küçük bir dağ olan Zurayb'ı işaret ederek, dağın eteğindeki kuyu olan Kalîb hakkında şöyle demişti.
+HADIS|📜 HADİS-İ ŞERÎF · KALÎB'DE HABER|أَرْجُو أَنْ تَجِدُوا الْخَبَرَ عِنْدَ هَذَا الْقَلِيبِ الّذِي يَلِي الظّرَيْبَ|"Zurayb'ın ilerisindeki Kalîb'de habere ulaşacağınızı umuyorum."|Arapça lafız: Vâkıdî, *el-Meğâzî*, I, 51 · Türkçe: kitaptaki tercüme
+B2|Gönderilenler orada Kureyş'in su taşıma hayvanlarını ve sucularını buldu; bazılarını yakaladılar, çoğu kaçtı.
+B2|Kaçanlardan **Uceyr** haberi Kureyş'e ilk ulaştıran oldu ve "Ey Gâliboğulları! İşte Ebû Kebşe'nin oğlu ve ashabı! Sucularınızı yakaladılar!" diye seslendi; askerler arasında hoşa gitmeyen bir hareketlenme başladı.
+SOZ|💬 HAKÎM B. HİZÂM|"O esnada biz, kendimize ait bir çadırda, kesilmiş bir devenin etini kızartıyorduk. Haberi işittiğimiz gibi iştahımız kesildi. Derken bir araya gelmeye başladık, yanıma gelen Utbe b. Rebîa, 'Ey Ebû Hâlid! Bizimkinden daha ilginç bir sefere çıkan kimse bilmiyorum. Kuşkusuz kervanımız kurtuldu. Kendi yurtlarında durmakta olan bir kavme haksız yere gelip çattık.' dedi. Her ne kadar iş işten geçmiş olsa da Utbe sözlerini sürdürdü: 'Sözünü geçiremeyen kimsenin rey hakkı da yoktur, benim sözüm geçmiyor. Bu iş, (Ebû Cehil'i kastederek) İbnü'l-Hanzaliyye'nin uğursuzluğudur. Ey Ebû Hâlid! Topluluğun bu gece bize saldırmasından endişeli misin?' Ben de 'Bundan emin değilim.' diyerek cevap verdim. Bu kez 'Peki sen ne düşünüyorsun ey Ebû Hâlid?' diye sordu. 'Sabaha kadar nöbet tutarız, sonra da ardınızdakinin kim olduğunu görürsünüz.' diye cevapladım, Utbe de 'Bu görüş münasiptir.' dedi. Sabaha kadar nöbet tuttuk. Ebû Cehil 'Bu Utbe'nin işidir ne olacak? Zaten Muhammed ve ashabıyla savaşmaya hiç niyeti yoktu. Gerçekten şaşılacak bir şey, Muhammed ve ashabının sizin kalabalığınıza saldıracağını mı sanıyorsunuz? Vallahi ben kendi kavmimle, kimsenin bizi gözetlemeyeceği bir kenara çekileceğim.' dedi. Bu sırada gökten üzerine yağmur boşanıyordu. Utbe 'İşte talihsizlik böyle bir şey' dedi."|Vâkıdî, *el-Meğâzî*
+B1|Metinden anlaşıldığı üzere Kureyş, Müslümanların gelişiyle şaşkına dönmüştü; böyle bir durumu hiç hesaba katmamıştı ve yedikleri yemek boğazlarında kalmıştı.
+B2|Güvenliklerinden endişe edip güvenlik tedbirlerine sarıldılar; mağrur komutanları ise haberi yalanlıyor, kalabalık ve yaygaranın Müslümanları korkutup çarpışmadan alıkoyacağını sanıyordu.
+B1|Hz. Peygamber'in Bedir'e hareketi, inceden inceye hesaplanmış bir inisiyatifin ve şûrâyla teyit edilmiş bir kararın sonucuydu; Ömer'in mecliste söyledikleri de bu kararı desteklemişti.
+SOZ|💬 ÖMER B. HATTÂB|"Kureyşliler ama bugün ama yarın Müslümanlarla savaşacaklar. Çarpışmanın ilk adımını neden onlardan önce biz atmayalım ki…"|
+B1|Metin ayrıca Utbe ile Ebû Cehil arasındaki sürtüşmenin lakap takmaya ve karşılıklı ithamlara vardığını gösterir; ordu bütünleşik bir liderlikten yoksundu.
+B2|Ebû Cehil'in liderliği yasal bir dayanağa muhtaçtı; herhangi bir mutabakat olmaksızın kendini göreve getirmişti.
+B2|Kendini beğenmişliği gelen haberlere kulak tıkamasına ve durumu sağlıklı değerlendirememesine yol açmış; yanlışa dalıp ihtirasına boyun eğerek umarsızca davranıyordu.
+B2|Utbe ise kenara itilip pasifleştirilmişti; kendi deyişiyle "Sözünü geçiremeyen kimsenin rey hakkı da yoktu."
+H2|İçe Dönüklük Yerine Özgürleşme
+INTRO|Kureyş kampındaki sürtüşme, lakaplaşma, kaba liderlik tutumu ve tıkanmış atmosfere karşılık Müslümanların kampında uyum, saygı, diğer görüşlere kadirşinaslık ve askerler arasında gerçek bir dayanışma vardı.
+B1|Utbe b. Rebîa gibi bir öncü kaba ve uzlaşmaz bir komutana görüşünü açıklamaktan çekinirken, genç bir ensar mensubu olan **Hubâb b. Münzir** ordunun en üst komutanı Hz. Peygamber'in karşısına dikildi.
+B2|Karargâhın neden bulunduğu yerde konumlandığını, bunun Hz. Peygamber'in şahsi görüşü mü yoksa Allah'tan gelen ve karşı gelinemeyecek bir vahiy mi olduğunu sordu.
+B2|Hz. Peygamber bunun şahsi bir görüş, savaş taktiği ve tuzak olduğunu açıkladı.
+HADIS|📜 HADİS-İ ŞERÎF · HUBÂB B. MÜNZİR'E CEVAP|بَلْ هُوَ الرَّأْيُ وَالْحَرْبُ وَالْمَكِيدَةُ|"(Bu) şahsi bir görüş, savaş taktiği ve tuzaktır."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye* (Şâmile 23833/643) · Türkçe: kitaptaki dolaylı anlatımdan
+B1|Henüz yirmi dört yaşını geçmemiş ve kavmi içinde öne çıkan bir lider de olmayan Hubâb, açık sözlü biçimde "Burası uygun bir konaklama yeri değildir!" dedi.
+B2|Bedir ve kuyuları hakkında tecrübesi olduğundan savaş sahnesine dair fikrini söyledi; Müslümanlar daha ileride konuşlanmalıydı.
+B2|Böylece kuyular kamplarının içinde kalacak, diledikleri zaman suya erişip müşriklere üstünlük sağlarken onların kuyuları kullanmasına da mani olacaklardı.
+B2|Ayrıca İslam karargâhının öte tarafında kalan kuyuların kapatılarak müşriklerin su almasının engellenmesini önerdi.
+B1|Komutan askerin önerisine kulak verdi, görüşünü benimsedi ve uygulanmasını emretti; her şey sade ve polemiksizdi, askerî hiyerarşinin ve yetkilerin sözü bile edilmedi.
+B1|Başka bir hadisede ordu saf düzenine geçmiş, Hz. Peygamber safları teftiş ediyordu; bulunması gereken yerden ileride duran bir askeri elindeki değnekle uyararak yerine geçirdi.
+B2|Ne bir önder ne de kavmi içinde ileri gelen biri olan **Sevâd b. Gaziyye** adlı bu ensar genci, savaşın hemen öncesinde kumandan peygamberden kısas istedi.
+B2|Hz. Peygamber karnını açarak kısas almasına izin verdi; Sevâd ise onun karnına kapanıp öptü ve sebebi sorulunca cevap verdi.
+SOZ|💬 SEVÂD B. GAZİYYE|"Seni hak din ile gönderene yemin olsun ki, canımı yaktın! Kısas almama izin ver! … Bu savaşa katılmış bulundum. Bundan sonra da hayatta kalıp kalmayacağımı bilmiyorum. İstedim ki, bu dünyadaki son anlarımda cildim cildine dokunmuş bulunsun."|
+B1|Bu rivayet genelde Hz. Peygamber'in ahlakını ve ashabının ona sevgisini anlatırken anılır; yazar bu doğru olmakla birlikte rivayetten İslam ordusunun askerî durumu ve psikolojik doğası hakkında başka anlamlar da çıkarır.
+B2|Çetin bir savaşın eşiğinde komutan safları teftiş ederek görevini yapıyor, yerinde durmayan askeri iterek yerine yönlendiriyordu; bu, askerî yaşamda görevin dayattığı sıradan bir davranıştır.
+B2|Asker ise askerî disipline aykırı biçimde ordunun kumandanının karşısına geçip onun vazifesini yaparken canını acıttığını söylüyor ve kısas istiyordu.
+B2|Asker konuşma cesaretini kendinde bulmuş, kumandan da şikâyeti kayda değer görüp ona kısas hakkı tanımıştı; olaya tanık olanların Sevâd'a itiraz edip onu caydırmaya çalıştığına dair bir nakil de yoktur.
+B2|Ortada gayet tabii bir durum vardı; bir adam acı duyup kısas istemiş, komutan bu talebi haklı görmüş, olayı gören ve işiten topluluk da bunda bir garabet görmemişti.
+B1|Bu hadise ve Hubâb'ın kumandan peygamberin huzurunun heybetinden çekinmeden "Burası uygun bir konaklama yeri değildir!" demesi, kumandan Muhammed'in ashabının yüreklerine özgürlük tohumları serptiğini gösterir.
+B2|Onlara kendi görüşlerini ifade edecek özgüveni kazandırmış, kamusal işlere ikircik ve korku duymadan katılmalarını sağlamıştı.
+B2|İçlerinden biri Müslümanlar lehine bir maslahat görünce kumandana gelip nasihat eder, kumandan da faydasına ikna olursa bu nasihate kulak vermekten burun kıvırmazdı.
+B2|Bu durum yenilik ve keşfedicilik için geniş ufuklar açıyordu; ruhsuz çerçevelere hapsolmaya ve yerleşik yöntemlere bağlı kalmaya lüzum yoktu.
+B1|Müslüman ordusu üç yüz kişiden biraz fazla, müşrik ordusu ise onların üç katıydı; ancak iki ordu arasındaki ayırt edici fark çok büyüktü.
+B2|Bu, çalkantı halindeki eski ile birbirine kenetlenmiş yeni, yüzünü yokluğa dönmüş eski ile doğum vakti gelmiş yeni arasındaki bir çarpışmaydı.
+B2|Bu yüzden savaşın sonunda disiplinli ve keşfedici yeninin, ikircik içindeki ruhsuz eski karşısında büyük bir zafer kazanmasında şaşılacak bir şey yoktu.
+H2|Yeninin Doğuşu ve Eskinin Hezimeti
+INTRO|Savaş hicretin 2. senesi Ramazan ayının 17. gününün ikindi vaktinde (13 Mart 624) sona erdi ve sonuç müşrikler için ezici bir yenilgiydi.
+B1|Sayıları yetmişe ulaşan Kureyş ölülerinin listesi şaşkınlık vericiydi; içinde Kureyş'in en güçlü isimleri vardı.
+B2|Ebû Cehil ve kardeşi Âs b. Hişâm, Utbe b. Rebîa ve kardeşi Şeybe b. Rebîa ile Utbe'nin oğlu Velîd b. Utbe, Ukbe b. Muayt, Ümeyye b. Halef ve oğlu Ali ölenler arasındaydı.
+B2|Ebü'l-Bahterî b. Hişâm, Nadr b. Hâris, iki oğlu Âs ve Hâris ile birlikte Münebbih b. Haccâc ve kardeşi Nebîh b. Haccâc, Hanzala b. Ebû Süfyân da ölmüştü.
+B2|Hatice bt. Huveylid'in kardeşi Nevfel b. Huveylid ile Hâlid b. Velîd'in kardeşi Ebû Kays b. Velîd b. Muğîre de listedeydi.
+B1|Liste Kureyş'in ana kabilelerinin önderlerini içeriyordu; savaş Kureyş'in liderliğini ıskartaya çıkarmış, Dârünnedve'deki üyelerin yerleri boşalmıştı.
+B2|En çok zarar gören kol **Benî Mahzûm** oldu; başta kendini beğenmiş lideri Ebû Cehil, yani Amr b. Hişâm b. Muğîre olmak üzere yirmi dört kişisi öldürülmüştü.
+B2|Benî Cumah'ın başı Ümeyye b. Halef ve Benî Abdüşems'in önderi Utbe b. Rebîa da artık yoktu.
+B1|Esirler yetmiş veya daha fazla kişiydi.
+B2|Süheyl b. Amr, Hz. Peygamber'in amca oğlu Ukayl b. Ebû Tâlib, amcası Abbas b. Abdülmuttalib ve damadı Ebû Âs b. Rebî' esirler arasındaydı.
+B2|Mus'ab b. Umeyr'in kardeşi Ebû Azîz b. Umeyr, Ebû Cehil'in kardeşi Hâlid b. Hişâm b. Muğîre, Hâlid b. Velîd'in kardeşi Velîd b. Velîd b. Muğîre ve Abdullah b. Übey b. Halef de esir düşmüştü.
+B1|Bedir, yarımadanın çevresinde Persler ile Romalılar arasında geçen savaşların askerî standartlarına göre küçük ölçekliydi, ama o devasa savaşların çok üzerinde stratejik anlamlar taşıyordu.
+B2|Bedir, Müslümanların tek bir hizip olarak katıldığı ilk karşılaşmaydı; bir kısmı Kureyşli muhacir, bir kısmı Evs ve Hazrecli ensar olan Müslümanlar birleşik Medine toplumunu temsil ediyordu.
+B2|Topluluk bundan bir yıl önce, Hz. Peygamber'in muhacir ve ensardan oluşan Müslümanları diğer insanlardan ayrı bir topluluk saydığı **Medine Sahîfesi**'ni beyan ettiğinde oluşumunu resmen tamamlamıştı.
+B2|Bedir'de ise bu topluluk tek yumruk olup kan ve cihat bağıyla birbirine bağlandı; herkes ortak düşman karşısında tek bir düzlemde buluştu.
+B2|Müslüman Kureyş müşrik Kureyş'le savaştı, Evs ve Hazrec de kardeşleriyle birlikte saf tuttu; Bedir, Müslüman mevcudiyetinin kabileleri aşan boyutuyla gerçek doğum anıydı.
+B1|Bedir aynı zamanda bu doğuşun ilgili herkese ilanıydı; zaferin haberi yakında yarımadanın dört bir köşesine yayılacak, Mekke'den kaçan düzinelerce muhaciri hafife alanlar hikâyenin başka dikkate değer boyutları olduğunu görecekti.
+B1|Kâfir Kureyş, ezici yenilgi ve küçük düşürücü hal karşısında hayatının en zor anını yaşıyordu; ölüp giden Ebû Cehil'in Bedir'e kadar yürüme hedefi tam tersi sonuç vermişti.
+B2|Araplar onun istediği gibi bu harekâtı duymuştu, ama Kureyş'in nasıl hezimete uğradığını, lider sınıfının nasıl öldürülüp esir edildiğini de duymuşlardı; Kureyş'in itibarı iki paralık olmuştu.
+B1|Müslümanlar az kayıp verdi, **on dört** asker şehit oldu; Medine'ye yetmiş esirle döndüler.
+B2|Kureyşliler yakında esirlerini kurtarmak için birbiri ardınca Medine'ye gitmek zorunda kalacaktı; bu, Kureyş'teki can ve mal kaybının açtığı kan kaybı sürerken Müslümanlara hayır ve servet getirecekti.
+B1|Müminler, Kur'an'ın birkaç yıl önce Rûm sûresinin başında dile getirdiği gibi Bedir'de Allah'ın zaferine sevindiler.
+B2|Romalıların Perslere karşı ilk önemli zaferi Müslümanların zaferinden iki ay sonra geldi; Müslümanlar Ramazan'ın on yedisinde (13 Mart 624) galip gelirken Herakleios'un, üç yıl içinde Ninova'da nihai bir zaferle taçlanacak zaferleri de görülmeye başlandı.
+B1|Güç dengelerinde iki büyük ve eşzamanlı dönüşüm baş gösterdi; birincisi eskinin çöküşünün, ikincisi yeninin doğuşunun başlangıcıydı.
+TABLE|Eskinin çöküşü (Roma ve Pers)|Yeninin doğuşu (Yarımada)
+ROW|Romalılar Persler karşısında art arda galibiyetler kazanacaktı, ama ikisi de birbirini zayıf düşürmüş yaşlı imparatorluklardı.|Bedir'de Kureyş'in hezimeti başlamıştı; Mekke'nin fethi de birkaç yıl içinde tamamlanacaktı.
+ROW|Romalılar üstün gelecek, fakat bu savaştan son derece bitkin çıkacaktı.|Fethedici güç genç ve çevikti; çölün ortasından bitkin imparatorluklara atılıp onlara vâris olacak ve yönünü şaşırtıcı bir hızla diğer güç odaklarına çevirecekti.
+ROW|Bedir, Kureyş ve uluslararası güçler için sonun başlangıcıydı.|Bedir, küresel İslam gücü için harekete geçmenin başlangıcıydı.
+ENDTABLE
+B1|Bu nedenle Allah, Bedir Savaşı'na özel bir isim vermişti.
+KAVRAM|💡 KAVRAM · YEVMÜ'L-FURKÂN|"Hak ile batılın arasını ayıran gün." Allah'ın Bedir Savaşı'na verdiği isimdir; bölümün adı da buradan gelir.
+H2|Bedir'in Yankıları
+INTRO|Müslümanların Bedir'deki zaferi Hicaz'da yeni bir stratejik gerçeklik doğurdu; İslami varlık bundan böyle göz ardı edilemeyecek zorlu bir kemiyet haline geldi.
+B1|Bedir Zaferi'nin haberi, Medine'den neşet eden yeni gücün haberiyle birlikte yarımadanın bütün ufuklarına yayıldı.
+B1|Kureyş, Bedir'den önce de komşu kabilelerle ittifak ve ilişkilerinde en iyi dönemini yaşamıyordu; zaferden sonra Hz. Peygamber karşısında tek başına kaldı.
+TABLE|Kabile|Kureyş'e bakışı ve Bedir'e tepkisi
+ROW|Cüheyne ve Damre gibi kıyı halkları|Hz. Peygamber'le yaptıkları anlaşmaların yerinde bir tutum olduğunu ve bu sayede güvende olduklarını idrak ettiler.
+ROW|Huzâa|Haberi oldukça olumlu karşıladı; Harem konusunda Kureyş'le aralarındaki anlaşmazlığı babadan oğula miras bırakıyorlardı. Abdülmuttalib ile eski ittifaklarına torunu Hz. Muhammed de değer verip onu yaşatıyordu.
+ROW|Hevâzin|Kays Aylân kabilelerinin sayıca en büyüğüydü; Kureyş'e büyük bir sevgi beslemiyordu ve Ficâr Savaşları hâlâ zihinlerde tazeydi.
+ROW|Benî Bekr b. Vâil|Kureyş'le aralarında kan borcu bulunuyordu.
+ROW|Devs|Benî Mahzûm eliyle öldürülen liderinin öcünü almak için hâlâ fırsat kolluyordu.
+ROW|Bekr|İntikam almak için uygun zamanı bekliyordu.
+ROW|Sakîf|Ticari çıkarları gereği Mekke'yle ilişkilerini iyi tutsa da onunla tam bir uyuşma içinde değildi.
+ENDTABLE
+B1|Süleym, Gatafân, Temîm ve Necd'de at koşturan diğerleri gibi çöl kabileleri ise Mekke ile Medine arasındaki çatışmayla doğrudan etkileşimden uzaktı; bütün kaygıları baskın yapmak ve geçici fırsatları değerlendirmekti.
+B2|Sürekli stratejik anlaşmaları ve düzenli ilişkileri yoktu; yalnızca kendilerine fayda sağlayan geçici anlaşmalar ve ilişkiler kurarlardı.
+B2|Özellikle Medine çevresinde baskınlar yapar, malları yağmalayıp izlerini kaybettirirlerdi; Hz. Peygamber Bedir'den kısa süre sonra onları cezalandırmak, takip etmek ve Medine'den uzaklaştırmak için seriyye ve gazveler düzenleyecekti.
+H2|Bedir'den Sonra Medine'nin İç Durumu
+INTRO|Bedir'den sonra Hz. Peygamber'in ilgilenmesi gereken ve doğrudan çözümü öncelik taşıyan sorun Medine'deki iç durumdu.
+B1|Medine tamamen Müslüman değildi; şehrin iç yapısında Müslümanlar dışında üç blok vardı.
+TABLE|Blok|Durumu
+ROW|Müşrikler|Yerleşimcilerin bir bloku hâlâ şirk üzereydi; bir kısmı propaganda, eleştiri ve yalan haberlerle Müslümanlara sıkıntı veriyor, bazıları fiilen Mekke'ye katılıyordu. Evs'e mensup bir grubun, Müslümanların fâsık dediği **Ebû Âmir er-Râhib** başkanlığında kurduğu topluluk böyleydi; Ebû Âmir kendisine tâbi elli kişiyle Mekke'ye göç etmişti ve yakında Uhud'da müşriklerle birlikte savaşacaktı.
+ROW|Münafıklar|Müşriklerden çok daha tehlikeliydiler; Müslüman görünür, onlarla namaza durur, peygamberlerine muhabbet duyar gibi davranır, tenhada ise tuzak ve desiseler planlarlardı. Kureyş'in müttefikiydiler, her türlü haberi ona yetiştirirlerdi ve sakınılması gereken bir güvenlik problemiydiler.
+ROW|Yahudiler|Medine'de bir dizi Yahudi kabilesi vardı ve Medine Sahîfesi bunlardan on tanesinin adını anmıştı. **Benî Kaynukâ', Benî Nadîr ve Benî Kurayza** daha önemli ve olayların seyrinde daha etkiliydi; bu üçü Sahîfe'nin kurduğu ittifakın ortaklarıydı.
+ENDTABLE
+B1|Sahîfe Yahudilerin dinlerini yaşama hakkını düzenliyor, vatandaşlığın yüklediği ortak vazifeleri de belirliyordu.
+B2|En önemlisi, Medine'ye dışarıdan bir saldırı olursa diğer yerleşimcilerle birlikte şehri savunacaklardı.
+B2|Medine sakinlerinden ne Yahudiler ne de diğerleri Kureyş'le dostluk kurmayacak ve ona yardım etmeyecekti.
+B2|Medine'de bir anlaşmazlık çıkarsa, çözüm için Hz. Peygamber'e başvurmak da dahil olmak üzere Sahîfe'nin belirlediği yasal sisteme uyulacaktı.
+B2|Yahudilerin Müslümanlara bakışı dostane olmasa da, Benî Kaynukâ' hadisesi hariç, Sahîfe'nin maddelerine bağlı kalmışlardı.
+B1|Hz. Peygamber güvenlik ve stratejik öncelikleri belirlerken son derece dikkatliydi; bu üç kabilenin sayıca fazla ve imkânlarca gelişmiş olduğunun farkındaydı.
+B2|Üçünün asker sayısı Müslüman ordusunun birkaç katıydı; tarihçilerin verdiği rakamlara göre her kabilenin yaklaşık **yedi yüz** savaşçısı vardı.
+B2|Ayrıca muhkem kaleleri vardı ve Evs ile Hazrec gibi kabilelere kıyasla oldukça zengindiler.
+B2|Mali, insani ve teknik imkânları Medine'deki İslami oluşum için en büyük tehlikeyi oluşturuyordu; bunlarla başa çıkmak için sağlam bir plan geliştirilmesi gerekiyordu.
+H2|Medine'de Ayaklanma
+INTRO|Üç Yahudi kabile incelendiğinde Benî Kaynukâ'ın bunların en zengini ve en güçlüsü olduğu görülür.
+B1|Tüccarlık ve kuyumculukla uğraşırlardı; içinde pazarlarının da bulunduğu özel kaleleri vardı ve evleri Medine'nin içindeydi.
+B1|Benî Nadîr ve Benî Kurayza Evs ile müttefikken, Hazrec'le ittifak kuran tek Yahudi kabilesi Benî Kaynukâ' idi.
+B2|Bu ittifak özellikle dikkat çekicidir; çünkü Kaynukâ'ın Hazrec'teki müttefiki, münafıkların başı ve Hz. Peygamber'in Medine'deki en tehlikeli düşmanı **Abdullah b. Übey b. Selûl** idi.
+B2|Her biri farklı saiklerle Müslümanlara düşman olan ve birleşirlerse Medine'deki iç güç dengelerini alt üst edebilecek iki grubun birleşmesi söz konusuydu.
+B1|Müslümanlar bu ittifakı büyük endişeyle izliyordu; Kaynukâ'ın temsil ettiği askerî-mali blok, münafıkların temsil ettiği yerleşimci blokla birleşerek yakında Medine'deki en büyük meydan okumayı doğuracaktı.
+B2|Nadîr ve Kurayza'nın Evs ile ittifakı ise şüphe uyandırmıyordu; Evs liderlerinin çoğu gençti, İslam'ı benimsemişti ve Hz. Peygamber'e samimi biçimde bağlı oldukları su götürmezdi.
+B2|Bu nedenle stratejik çıkarlar, inisiyatif alınarak Benî Kaynukâ' tehlikesiyle en kısa zamanda yüzleşilmesini ve onun ortadan kaldırılmasını gerektiriyordu.
+B1|Benî Kaynukâ', Sahîfe'nin maddelerine aykırı olarak Hz. Peygamber'e ve Müslümanlara alenen düşmanca tavır alacak güçte olduğunu düşündü; düşmanlıkları Bedir'den sonra İbn Selûl'ün desteği, kışkırtması ve arka çıkma vaatleriyle iyice artmıştı.
+B1|Durumu düzeltmek için son bir girişimde bulunan Hz. Peygamber, Kaynukâ' liderleriyle siyer kitaplarında belgelenen bir toplantı yaptı; onları Benî Kaynukâ' çarşısında toplayıp şöyle seslendi.
+HADIS|📜 HADİS-İ ŞERÎF · KAYNUKÂ' ÇARŞISINDA UYARI|يَا مَعْشَرَ يَهُودَ، احْذَرُوا مِنْ اللَّهِ مِثْلَ مَا نَزَلَ بِقُرَيْشٍ مِنْ النِّقْمَةِ، وَأَسْلِمُوا، فَإِنَّكُمْ قَدْ عَرَفْتُمْ أَنِّي نَبِيٌّ مُرْسَلٌ، تَجِدُونَ ذَلِكَ فِي كِتَابِكُمْ وَعَهْدِ اللَّهِ إلَيْكُمْ|"Ey Yahudi topluluğu! Allah'ın Kureyş'in başına indirdiği gazabın benzerini size de yaşatmasından sakınıp Müslüman olunuz! Çünkü siz, benim gönderilen bir peygamber olduğumu biliyorsunuz. Bu hakikati, kendi kitabınızda, Allah'ın size gönderdiği ahitte de buluyorsunuz."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye* (Şâmile 23833/784) · Türkçe: kitaptaki tercüme
+SOZ|💬 BENÎ KAYNUKÂ'IN CEVABI|"Ey Muhammed! Sakın bizi kendi kavminle karıştırma! Savaştan anlamayan bir topluluğa denk gelmiş olman seni aldatmasın. Onlardan bir fırsata nail oldun. Vallahi olur da biz seninle harp edersek, elbette bizim nasıl insanlar olduğumuzu öğrenirsin!"|İbn Hişâm, *es-Sîretü'n-nebeviyye*
+B1|Bu görüşmeden ulaşan bilgi gerçekte olandan çok daha azdır, ama bu ifadeler bile krizin atmosferini anlamaya yeter.
+B2|Hz. Peygamber onları provokasyonlarını durdurmaları ve anlaşmalarına riayet etmeleri için açıkça uyardı; aksi halde Kureyş'in karşılaştığı cezayla yüzleşeceklerini söyledi.
+B2|Onları İslam'a davet etmesi bir zorlama değil, reddetme hakkına sahip oldukları bir öğüttü; Sahîfe onlara Yahudilik dinine bağlılıkta eksiksiz haklar veriyordu.
+B1|Kaynukâ'ın cevabı mesaj yüklü ve düşmancaydı; krizin yayılmasını önlemeye değil iyice tırmandırmaya niyetli olduklarını ihsas ediyordu.
+B2|Savaş olursa Müslümanları yenebileceklerini ve savaş deneyiminden yoksun Kureyş'ten daha güçlü olduklarını iddia ediyorlardı.
+B1|Medine'deki bir iç bileşenin meşru otoriteye karşı açıkça savaştan söz etmesi, tolere edilemeyecek büyüklükte bir krizdi.
+B2|Hz. Peygamber bu tehdidi kulak ardı etseydi, onların Medine'nin ortak sistemi içinde muhalif bir askerî gerçeklik oluşturma hakkını kabul etmiş olurdu.
+B2|Bu, siyaset ve güvenlik binasının sütunlarının açıkça yıkılması ve bütün anlaşmazlıkları çözüme bağlayan en üst lider olarak Hz. Peygamber'in meşruiyetinin devre dışı bırakılması demekti; Sahîfe onun bu konumunu şöyle belirtmişti.
+HADIS|📜 HADİS-İ ŞERÎF · MEDİNE SAHÎFESİ, FESAT ENDİŞESİNDE MERCİ|وَإِنَّهُ مَا كَانَ بَيْنَ أَهْلِ هَذِهِ الصَّحِيفَةِ مِنْ حَدَثٍ أَوْ اشْتِجَارٍ يُخَافُ فَسَادُهُ، فَإِنَّ مَرَدَّهُ إلَى اللَّهِ عَزَّ وَجَلَّ، وَإِلَى مُحَمَّدٍ رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ|"Bu Sahife'ye uyanlar arasında zuhur edecek bir olayın veya çekişmenin fesada yol açacağından endişe edilirse konunun Allah'a ve Resûlü Muhammed'e götürülmesi gerekir."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye* (Şâmile 23833/527) · Türkçe: kitaptaki tercüme
+B1|Bu yoğun atmosferde, Hz. Peygamber'in kuşatmasının doğrudan nedeni olan yeni bir provokatif eylem yaşandı.
+B2|Kaynukâ' kalelerinin içinde bir altın çarşısı vardı; alışveriş için oraya giden Müslüman bir kadın bir kuyumcuda otururken ona el uzatmak istediler, o da reddetti.
+B2|İçlerinden biri kadının elbisesinin ucunu bir yere bağladı ve kadın kalkınca edep yeri göründü; kadın yardım istedi, yardımına koşan Müslüman bir adam Yahudi'yi öldürdü.
+B2|Toplanan Yahudiler de Müslümanı öldürüp kendilerini kaleye kapattılar.
+B1|Normal bir atmosferde bu olay yargının incelemesi gereken bir mesele olurdu; çünkü Sahîfe her suçun sorumluluğunu bizzat faile yüklüyor ve kimsenin kabile bağı yüzünden suçluya yardım etmesine izin vermiyordu.
+HADIS|📜 HADİS-İ ŞERÎF · MEDİNE SAHÎFESİ, SUÇLUYA KARŞI DAYANIŞMA|وَإِنَّ الْمُؤْمِنِينَ الْمُتَّقِينَ عَلَى مَنْ بَغَى مِنْهُمْ، أَوْ ابْتَغَى دَسِيعَةَ ظُلْمٍ، أَوْ إثْمٍ، أَوْ عُدْوَانٍ، أَوْ فَسَادٍ بَيْنَ الْمُؤْمِنِينَ، وَإِنَّ أَيْدِيَهُمْ عَلَيْهِ جَمِيعًا، وَلَوْ كَانَ وَلَدَ أَحَدِهِمْ|"Takva sahibi müminler kendi aralarından isyana kalkışana ya da bir zulüm, günah, düşmanlık veya müminler arasında bozgunculuk çıkarmayı arzulayana karşı duracaklar ve bunu yapan kimse onlardan birinin evladı bile olsa hepsinin elleri onun aleyhine kalkacaktır."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye* (Şâmile 23833/525) · Türkçe: kitaptaki tercüme
+B1|Benî Kaynukâ' ise Sahîfe'nin hükmüne aykırı olarak kendilerinden olan katile arka çıkmakta anlaşmıştı; Sahîfe'ye imza atanlar artık silahla tehdit eden ve merkezî yargı otoritesini tanımayan bir grupla karşı karşıyaydı.
+B2|Kaynukâ' bu tutumuyla Sahîfe'nin maddelerini ve Medine'nin kurucu anayasasını tanımamış oldu.
+B2|Merkezî otorite onları cezalandırılması gereken isyancı bir grup olarak gördü ve böylece ileride onların izinden gitmeye niyetlenenleri de caydırdı.
+B1|Müslümanlar Benî Kaynukâ' Yahudilerini kalelerinde **yedi yüz** kişilik bir orduyla kuşattı; Kaynukâ' savaşçıları da büyük olasılıkla yedi yüz kadardı.
+B2|Muhasara **on beş gün** sürdü; sonunda mal ve silahlarını bırakıp zürriyetleriyle birlikte Medine'den sürgün edilmeleri konusunda anlaşma sağlandı.
+B1|Kaynukâ'ın Hazrec'le ittifakı onlara fayda sağlamadı; Hz. Peygamber sorunun üstesinden son derece zeki ve bilgece bir yolla geldi.
+B2|Abdullah b. Übey b. Selûl, bir Hazrec lideri olarak kendini bu ittifakın kurucusu sayıyordu; Hz. Peygamber ise Kaynukâ' varlığının tasfiyesini bir başka Hazrec lideri ve ilk ensar Müslümanlarından **Ubâde b. Sâmit**'e verdi.
+B2|Mesaj açıktı; İbn Selûl Kaynukâ'ın Hazrec'le ittifakını mazeret gösterirse, sürgün anlaşmasını yürüten bir başka Hazrec lideri vardı.
+B2|Böylece Kaynukâ' sorununun bir kabile haysiyeti meselesine dönüşüp İbn Selûl'e Hazreclileri ayaklandırıp ardında toplama imkânı vermesi önlendi.
+B1|Eski kabileci zihniyetin yeni iman bilinciyle çatışması, İbn Selûl ile Ubâde b. Sâmit arasındaki diyalogda görülür.
+SOZ|💬 ABDULLAH B. ÜBEY VE UBÂDE B. SÂMİT|"Abdullah b. Übey, Ubâde b. Sâmit'e 'Sen dostlarının anlaşmasını tanımıyorsun öyle mi? Onlar sana bunu yapmazlardı.' diyerek Yahudilerin cesaret gösterdikleri bazı olayları hatırlattı. Bunun üzerine Ubâde, 'Ey Ebû Hubâb! Kalpler değişti ve İslam daha önceki anlaşmaların hükmünü sildi. Vallahi sen öyle bir işe yapışmışsın ki, yarın onun sonuçlarına katlanacaksın.' dedi."|Vâkıdî, *el-Meğâzî*
+B1|Benî Kaynukâ' Yahudileri Medine'den ayrılıp Şam'daki **Ezruat**'a yerleşti; ne Hazrec'ten ne de diğer Yahudi kabilelerinden kimse onlara yardım için kılını kıpırdatmadı.
+B2|Bu, Medine'deki genç siyasi varlığın birliğini bozmak isteyenlere onun kararlılığını gösteren önemli bir ders oldu.
+B1|Bir ay arayla iki önemli olay gerçekleşmişti; ilki bölgeye güç dengelerinin değiştiği mesajını veren, ses getiren Bedir Zaferi, ikincisi içeriye merkezî otoritenin isyana asla müsamaha göstermeyeceği mesajını veren Sahîfe'yi uygulamadaki kararlılıktı.
+H2|Araplara Verilen Mesajlar
+INTRO|Bedir Zaferi ikinci olarak, Medine'ye saldırmak için fırsat kollayan Necd Araplarına karşı kullanılan bir fırsata dönüştürüldü ve Hz. Peygamber onların üzerine üç askerî harekât düzenledi.
+TABLE|Harekât|Hedef|Kuvvet|Sonuç
+ROW|Karkaratülküdr Gazvesi|Benî Süleym ve Benî Gatafân|İki yüz kişi|Çarpışma yaşanmadı; Hz. Peygamber izlerini sürdü ve beş yüz deve ganimet alındı.
+ROW|Züemer|Gatafân'ın Benî Sa'lebe ve Muhârib kolları|Dört yüz elli kişi|Evlerindeyken baskın düzenlendi; insanlar dağlara kaçıp dağıldığından çarpışma olmadı.
+ROW|Fur'|Medine'ye saldırmak için güç toplayan Benî Süleym|Üç yüz kişi|Öncekiler gibi korkuya kapılan bedeviler dağlara kaçıp dağıldı.
+ENDTABLE
+B1|Üç harekâtın ortak özelliği bizzat Hz. Peygamber'in komutasında gerçekleşmeleriydi; bu kabileler ciddi tehlike arz ettiğinden kararlı bir duruş gerekiyordu ve Hz. Peygamber bu gazvelere yüksek önem vermişti.
+B2|Katılan kişi sayısı da azımsanacak gibi değildi; Züemer'deki sayı dört yüz elliyi buluyor, yani Bedir'dekileri bile aşıyordu.
+B2|Üç savaşın hiçbirinde çarpışma olmaması Bedir'den sonra Araplar arasında korku ve endişenin yayıldığını gösteriyordu; insanlar Hz. Peygamber'in harekâta başladığını duyar duymaz dağlara kaçıp dağılıyordu.
+B1|Hz. Peygamber'in hızlı öngörüyle vurduğu darbeler, bu kabilelerin Medine'ye zarar vermesini önleme hedefini tutturdu.
+B2|Bu kabilelerin Medine karşıtı tavrı, Kureyş'in Müslümanlara darbe vurmak için son teşebbüsü olan **Hendek Savaşı**'nda Gatafânlıların Kureyş'in müttefiki olarak yer almasında kendini gösterecekti.

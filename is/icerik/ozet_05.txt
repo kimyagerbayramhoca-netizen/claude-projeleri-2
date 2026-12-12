@@ -1,0 +1,178 @@
+H1|MEKKE: PERİFERİDEN MERKEZE
+H2|Îlâf ve Tarafsızlık Denklemi
+INTRO|Bölüm, Kureyş sûresinin ilk âyetiyle açılır ve Mekke'nin küçük bir hac beldesinden uluslararası bir ticaret merkezine dönüşümünü anlatır.
+KURAN|📖 KUR'ÂN-I KERÎM · KUREYŞ 106/1|لِإِيلَٰفِ قُرَيۡشٍ|"Kureyş kabilesinin uzlaşması ve anlaşması için…"|106/Kureyş, 1
+B1|Kusay ve Abdümenâf dönemlerinde Mekke, varlığı ve ekonomisi esasen hac mevsimine dayanan küçük bir beldeydi; yerel ticaret hacıların Mekke pazarlarına getirdiği mallar üzerinden dönerdi.
+B1|Mekke'nin ekonomik sıçrayışı ve gündelik yaşamın değişimi, Hâşim'in gerçekleştirdiği anlaşmalardan (îlâf) sonra başladı.
+B1|Bu anlaşmaların tarafları Romalılar ile Mekke'den Şam'a ve oradan Yemen'e uzanan kara yolu üzerindeki Arap kabileleriydi; Hâşim'in ölümünden sonra Irak ve Habeşistan da katıldı.
+B1|Îlâf, Pers–Roma savaşlarının zirveye çıktığı ve küresel ticareti derinden etkilediği bir dönemde güvenli ticaret düşüncesinden doğmuştu; çünkü savaşların tamamı antik dünyanın pazarlarını bağlayan deniz geçitleri ve kara yolları üzerinde gerçekleşiyordu.
+B1|Bu pozisyonu korumak için Mekke bölgesel ve uluslararası çatışmalarda **siyasi tarafsızlık** denklemini korumalıydı; taraflar arasında bağlantı işlevi görmek için hiçbirine bağlı sayılmamalıydı.
+B1|Irak ve Yemen pazarlarını tutan Perslere ya da Mısır ve Şam pazarlarına egemen Roma'ya düşmanlık Mekke'ye hiçbir şey kazandırmazdı.
+B1|Kervanlara sınırları açan îlâfın sürmesi için Mekke, iki kutbun müttefikleriyle de sıcak ilişkiler kurmak zorundaydı.
+TABLE|Müttefik|Bağlı olduğu kutup
+ROW|Habeşistan'daki Aksum Hristiyan Krallığı|Roma
+ROW|Irak'taki Hîre kralları|Persler
+ROW|Şam'daki Gassânîler|Roma
+ENDTABLE
+B1|Bu müttefiklerin her biri iki imparatorlukla temas kanallarının güvenliği için zaruriydi; toprakları ayrıca Kureyş kervanları için pazar ve mal kaynağıydı.
+H2|Mekke Tarafsızlığı ve Necrân Dersi
+INTRO|Mekke'nin tarafsızlık arzusu, onu süper güçlerin rekabetine itmeye yönelik tüm girişimleri reddetmesine yol açtı; Necrân bu konuda acı bir tecrübe yaşamıştı.
+B1|Necrân, Yemen'den Roma ve İran pazarlarına uzanan güzergâhta, Tütsü Yolu'nu kullanan kervanlar için önemli bir geçiş noktasıydı.
+B1|Tütsü Yolu Necrân'da ikiye ayrılırdı; ilki Hicaz üzerinden kuzeye, Şam ve Mısır'a, ikincisi Hecer ve Pers toprakları üzerinden kuzeydoğuya giderdi.
+B1|Kervanlar Necrân'ı Yemen'i iki imparatorluğa bağlayan bir köprü olarak kullandığından şehir uzun zamandır sıcak bir çatışma alanıydı.
+B1|Roma'nın Necrân'a hâkim olma girişimleri **MÖ 25** yılına uzanır: Augustus, Mısır'daki Roma hükümdarı Aelius Gallus'a yarımadadaki ticaret yollarını kontrol etmesini emretmişti.
+B2|Gallus'tan mürrüsafi, tütsü ve buhur ticaretinin zenginliğini Roma'ya kazandırması, Hicaz ve Yemen sahillerindeki korsanları temizlemesi ve Kızıldeniz gemilerine muhafız yerleştirmesi istenmişti.
+B1|Aelius'a yakın Yunan seyyah ve coğrafyacı **Strabon** (MÖ 36-MS 24), Roma ordusunun Yesrib'e ulaşıp halkıyla uzlaştığını, ardından Sebe'ye bağlı Necrân'ı işgal edip Me'rib'e saldırı üssü yaptığını aktarır.
+B1|Ancak askerler arasında bilinmeyen bir salgının baş göstermesiyle Romalılar çok sayıda asker kaybederek çekilmek zorunda kaldı (Cevâd Ali, *el-Mufassal*, III, 43).
+B1|Himyerîler 280'de Sebe'ye başkaldırınca Necrân'ı ele geçirdi; eski kitabeler Habeş desteğiyle yapılıp bastırılan bir devrim girişiminden de söz eder.
+B1|Yazıtlar, Perslerin maşası Menâzire kralı İmruülkays b. Amr'ın 328'de Necrân'a hükmetme teşebbüsünü de anar; bu girişim doğal olarak Pers rehberliğiyle olmuştur.
+B1|Habeşistan ise Necrân'ı yeni Hristiyanlaşmış halkı aracılığıyla kontrol etmeye çalıştı; Himyerî zulmüne karşı Habeşlilerden destek bulan Hristiyanlar, İran yanlısı Himyerî Devleti'nin gözünde ulusal hain sayıldı.
+H2|Zûnüvâs ve Necrân Katliamı
+INTRO|Necrân halkının yakıldığı fırının izleri, Hz. Peygamber gönderildiğinde doksan yıl geçmesine rağmen Mekke hafızasında hâlâ dipdiriydi.
+B1|Kur'an nübüvvetin ilk yıllarında bu olaya işaret etmiş ve olayı Arap ve Bizans kaynaklarında geçtiği şekliyle aktarmıştır.
+B1|Bizans kaynaklarında "Danyas" diye geçen Pers yandaşı **Zûnüvâs el-Himyerî**, Hristiyanlığın yayılmasının Roma hegemonyasını güçlendireceğini fark etti.
+B1|523 yılında Perslerin teşvikiyle Muha, Zafâr Yarîm ve Necrân'daki Hristiyanlara büyük bir saldırı başlattı; eski kaynaklar Himyerî askerlerin kadınların başına zeytinyağı döküp onları diri diri yaktığını kaydeder.
+B1|Zûnüvâs Zafâr'daki Hristiyanlara ve Habeş güçlerine saldırdı, sonra Necrân'ı teslim alıp kiliseleri yaktı ve halkı yanmakla dinden dönmek arasında bırakmıştı.
+B1|Bazı Sebe kitabeleri yirmi iki binden fazla Hristiyan'ın öldürüldüğünü belirtir; kâşifler Necrân'ın 120 mil kuzeydoğusundaki Bi'ru Himâ'da müsned hattıyla yazılmış önemli bir metin buldular.
+SOZ|💬 Bİ'RU HİMÂ KİTABESİ (ZÛNÜVÂS'IN KATLİAMI)|"Göklerin ve yerin hükümdarı olan Rab, tüm halkların (büyük) kralı olan Yusuf Es'ar Yes'er'in şanını yüceltsin!… Kral, on iki bin beş yüz kişiyi öldürüp, on bir bin doksan kişiyi esir alıp, iki yüz bin baş deve, sığır ve davarı ganimet almaya muvaffak olmuştur. Bu Müsned yazıyı kabile lideri Zî Yezen (Yezenli) Şurahbil yazmıştır… Onlar Bâbülmendep'te bir dizi tahkimat kurdular… 523 yılında geri döndüler."|Beeston, Two Bi'r Hima Inscriptions Re-Examined
+B1|Bizans kaynaklarına göre yanmaktan yalnızca **Devs Zû Sa'lebân** kurtulmuş, Konstantinopolis'e sığınıp olanları anlatmıştı.
+B1|Kendini Hristiyanlığın hamisi gören İmparator **I. Justinus** öfkelendi; Habeş kralına askerlerini Yemen'e taşıyacak gemiler sağladı ve Habeşliler 525'te Zûnüvâs'ı öldürüp Himyerî yönetimini sonlandırdı.
+B1|Kıssaya 524'te Yemen'den imparatora gönderilen piskopos Şem'ûn'un beraberindeki mektupta da korkunç ayrıntılarla yer verilmiştir (Walker, *The Legend of Mar Qardagh*).
+B1|Aksum kaynaklarına göre Ümeyye adında biri Habeş kralına olanları anlatmış, kral da **Ebrehe** (Latincede İbrahim anlamındaki Abramos) komutasında yedi bin kişilik bir ordu göndermişti.
+B1|Necrân soykırımı Hristiyan tarihinde önemli bir yer tuttu; Necrân Hristiyanları Doğu Ortodoks Kilisesi'ne mensup olduğu hâlde Katolik Kilisesi Necrânlı lider Hâris'i **Arethas** adıyla aziz ilan etti.
+H2|Zûnüvâs'ın Asıl Hedefi
+INTRO|Zûnüvâs'ın Hristiyanlara ve Habeş varlığına karşı savaşı, asıl hedefinin Yemen'deki Roma varlığını ortadan kaldırmak olduğunu gösterir.
+B1|Altıncı yüzyıl tarihçisi Prokopius'un *Roma–Pers Savaşları Tarihi* adlı kitabına göre Zûnüvâs (Domanius) Romalılara düşmanlık besliyordu (Procopius, *History of the Wars*).
+B1|Romalıların Akdeniz havzasındaki Yahudilere zulmettiğini bahane ederek Kızıldeniz'de yelken açan her Roma ticaret gemisine saldırdı ve Kızıldeniz ticaretini kesintiye uğrattı.
+B1|Kızıldeniz ticareti o dönemde Mısır'ı ve Filistin'deki kuzey girişlerini kontrol eden Romalıların pazarlarına uzanıyordu.
+B1|Habeş pazarları da zarar görünce Habeş kralı bir mektupla Zûnüvâs'ın politikasını protesto etti ve zararlarına göz yummayacağını bildirdi.
+B1|Zûnüvâs Yemen'in Hristiyan halkına ve Habeş limanlarına giden Hristiyanlara baskıda ısrar edince Necâşî'ye savaş ilan etmekten başka çare bırakmadı (Ca'fer Mirğanî, *Evrâku'l-mu'temer*, 9).
+B1|Necâşî ise savaşa ticari kaygıların yanı sıra Yemen'deki mazlum Hristiyanları desteklemek için girdiğini vurgulamıştı.
+H2|Mekke, Necrân'a Vâris Oluyor
+INTRO|Necrân dersi, Kureyş'in uluslararası kutuplaşma tuzağına karşı farkındalık kazanmasında önemli bir faktör oldu.
+B1|Bu mücadeleler Hâşim'in îlâfından sonra yaşandığından, Mekke'nin sahra ötesi bir ticaret bölgesi olma yolunda Necrân'a vâris olduğu anlaşılır; bu da Necrân'ın akıbetine ibretle bakmasını gerektiriyordu.
+B1|Bu durum, Kureyş'in benimsediği tarafsızlık stratejisinin haklılığını göstermesi açısından manidardır.
+B1|Necrân'daki yangının kıvılcımları Mekke'ye de sıçradı; birkaç yıl geçmeden Kâbe'nin sağladığı istisnai konumu yıkmayı amaçlayan Ebrehe'nin ordusu kapıya dayandı.
+B1|Habeşliler 525'te Yemen'i aldıktan sonra Necâşî (gerçek adı Kâlib), Himyerli Hristiyan **Sümeyfi Aşüa'**yı vali atadı; vali kiliseleri imar etse de uzun süre kalamadı.
+B1|İmparator Justinian, Juliano adlı elçisiyle Necâşî ve Sümeyfi'den Sâsânîlere karşı Romalılarla aynı cephede savaşmalarını istedi.
+B1|Elçi ayrıca Philarch'a hizmet eden **Kays** adlı bir Arap liderin Ma'd kabilesinin başına atanmasını ve Sâsânîlere karşı onunla birlikte hareket edilmesini talep etti.
+B1|Elçi verilen sözlerle sevinçle döndü; ancak ne Necâşî ne Sümeyfi sözlerini tuttu (Cevâd Ali, *el-Mufassal*).
+H2|Ebrehe'nin Yükselişi
+INTRO|Justinian, Sümeyfi'den ümidi kesince Romalılara daha sadık birini getirmeye karar verdi ve Ebrehe sahneye çıktı.
+B1|Ebrehe'nin kim olduğu konusunda farklı görüşler vardır.
+TABLE|Kaynak|Ebrehe hakkındaki görüş
+ROW|Bazı kaynaklar|Habeş ordusu Himyerî egemenliğine son verdiğinde ordunun başındaki Habeşli komutanlardan biriydi.
+ROW|Prokopius|Kızıldeniz'in Batı Etiyopya kıyısındaki Adolis Limanı'nda çalışan Romalı bir tüccarın kölesiydi.
+ENDTABLE
+B1|Ebrehe Sümeyfi'yi öldürüp yönetimi aldı ve kendine "Sebe, Zû Reydân, Hadramut, Yemenet'in ve buraların dağ ve ovalarındaki Arap halklarının kralı" unvanını verdi; Prokopius onun Hristiyanlığa taassupla bağlı olduğunu vurgular.
+B1|Metinlerden Justinian'ın Habeşlilerden tam onay alamadığı ve Bizanslıların, Habeşlilerin Perslere karşı yanlarında durmayacağını anladığı anlaşılır.
+B1|Habeşliler Perslerin intikam almaya muktedir olduğunu öğrenmişti; bazı yazıtlar Pers donanmasının Aksum'a karşı sefer yapıp Aksum kıyıları karşısındaki **Dehlek Adası**'nı aldığını gösterir.
+B1|Necâşî Perslerin Yemen'e dönmesi ihtimaline karşı dönüş çizgisini korumayı seçti; yazara göre hesabı akıllıcaydı, çünkü Persler yakında Yemen'e dönecekti.
+B1|Önemli olan, Aksum'un Nubiya ile savaşlarını fırsat bilen Ebrehe'yi Romalıların desteklemesi ve Ebrehe'nin, Bizans kitaplarında "mutlu topraklar" denen dönemin en zengin ülkesi Yemen'in kralı olmasıdır.
+B1|Darbeye öfkelenen Necâşî, Eryât komutasında bir ordu gönderdi; Ebrehe Eryât'ı yendi, sonra elçi gönderip Necâşî'yi yatıştırdı ve Necâşî onun krallığını tebrik etti.
+B1|Bizans elçisinin Ma'd kabilelerine kral yapılmasını istediği Kays, yazara göre Araplara kral olmaya açıkça gayret eden muallaka sahibi **İmruülkays b. Hucr**'dur.
+B1|İslami kaynaklar onun imparatorla görüşmek için Konstantinopolis'e giderken Ankara'da yakalandığı hastalıktan öldüğünü söyler; ölümünden önce Roma yolculuğunu ve krallık arzusunu dile getiren bir kaside ona nispet edilir.
+B1|İmruülkays ölünce Bizanslıların gözleri Ma'd b. Adnân kabilelerini kontrol etmesi için Ebrehe'ye çevrildi.
+H2|Ebrehe Kitabeleri ve Hicaz Seferi
+INTRO|Ebrehe'nin bazı girişimleri müsned hattıyla altı kitabeye nakşedilmiş, bunların dördünü bizzat Ebrehe yazdırmıştır.
+B1|Yazıtlar geçen yüzyılın ellili yıllarında Necrân yakınlarındaki Merigân Kuyuları bölgesinde bulundu.
+B1|Biri Ebrehe'nin Kinde lideri Yezîd b. Kebşe ile savaşlarını ve Bizans ve Pers delegeleriyle görüşmelerini, bir diğeri Ma'd kabileleriyle çarpışmalarını anlatır.
+B1|Bu çarpışmalardan biri Tâif yakınında Âmir b. Sa'saa'ya karşı, diğeri yarımadanın kuzeydoğusundaki Halbân'da gerçekleşti.
+SOZ|💬 EBREHE KİTABESİ (HALEBÂN SEFERİ)|"Rahman'ın ve O'nun Mesihi ve Sebe, Zû Reydân, Hadramut, Yemenat… kabilelerin kralı Ebrehe Zîbmân'ın gücü adına! Ebrehe bu yazıyı, Nisan ayında Ma'd kabilesi ile yaptığı İlk Bahar Gazvesi'nde satırlara nakşettirdi… Kral da Halbân'da savaştı ve Ma'd kabilesine bir gölge gibi yaklaşarak esirler aldı. Bundan sonra Ma'd kabilesi Amr İbn el-Münzir ile barış görüşmesi yaptı… Ebrehe, er-Rahman'ın gücü ve yardımı sayesinde Halbân'dan 662 yılının 'Zû Alân' ayında döndü."|
+B2|Halbân, Arap yarımadasının ortasında, Mekke ile Riyad arasında, Riyad'a yakın bir yerleşim yeridir.
+B2|Kitabedeki 662 yılı miladi 551-552'ye denk gelir.
+B1|Metne göre girişimler bu bölgeler kontrol altına alınınca sona erdi; metnin Mekke'den hiç söz etmemesi dikkat çekicidir.
+B1|Yazara göre Kâbe'yi yıkmak için Mekke'ye yapılan çıkarmanın bu teşebbüs içinde olması uzak bir ihtimal değildir, çünkü sefer Mekke'ye yakın Tâif'e kadar ulaşmıştı.
+B1|Arap tarihçilerinin Ebrehe'nin Tâif'e uğradığı ve Sakîf kabilesinin kendisiyle uzlaşması üzerine ayrıldığına dair ifadeleri bunu destekler.
+SOZ|💬 SAKÎF HEYETİ (MES'ÛD B. MUATTİB) EBREHE'YE|"Ey Kral! Bizler senin ancak köleleriniz. Seni dinler ve itaat ederiz. Sana asla muhalif davranmayız… Bizim beytimiz senin arzuladığın beyt değildir. Senin aradığın beyt Mekke'dedir. Ona giderken sana rehberlik edecek birini seninle göndereceğiz."|İbn Kesîr, el-Bidâye ve'n-nihâye, II
+B1|Sakîflilerin "bizim beytimiz" derken Lât putunu kastettiği belirtilir; bunun üzerine Ebrehe onlara ilişmedi.
+B1|Ebrehe'nin metinlerinden birinin Me'rib'de inşa ettiği büyük bir kiliseden söz etmesi de rivayeti destekler; bu yapı büyük ihtimalle Arap tarih kitaplarında geçen **Kulleys**'tir (Hüseyin Mûnis, *Târîhu Kureyş*, 155).
+B2|Me'rib, başkent San'a'nın kuzeydoğusunda, ona yaklaşık 173 km uzaklıkta bir Yemen vilayetidir.
+B2|Kulleys kelimesi Himyerîcede kilise anlamına gelen "kulsen"den türemiştir.
+B1|Yazara göre altı metnin Mekke'den söz etmemesi anlaşılırdır; bu metinler tarafsız raporlar değil, kralların zaferlerini ölümsüzleştirmek için yazılmıştı ve Ebrehe'nin Mekke'de başına gelen bir hezimetti.
+H2|Ebrehe Kâbe'yi Neden Yıkmak İstedi?
+INTRO|Kitabelerin genel bağlamından, Ebrehe'nin Hicaz harekâtındaki ana hedefinin Hicaz kabilelerini boyunduruk altına alıp kervan güzergâhlarını kontrol etmek olduğu anlaşılır.
+B1|Bu başarı ona Romalılar nezdinde stratejik ağırlık kazandıracaktı; zaten Romalılar onu bu amaçla başa getirmişti.
+B1|Mekke, Kâbe sayesinde Yesrib, Necrân, Tâif ve Hayber gibi diğer ticaret şehirlerinin ortak olamadığı ayırt edici bir statüye sahipti.
+B1|Ebrehe'nin katı bir Hristiyan olduğu düşünülürse onu Kâbe'yi yıkmaya yönlendiren Kur'an'ın ifadesiyle "kendi tuzağı" idi.
+B1|Ebrehe Kâbe'yi yıkmakla iki amaca ulaşmak istiyordu.
+B2|Birincisi, Mekke'yi zayıflatıp sembolik değerini yıpratarak kendi nüfuz sahasının sıradan bir parçası yapmaktı.
+B2|İkincisi, Müslüman tarihçilerin "Arapları kendi kilisesine yönlendirmeyi hedefledi" diye ifade ettiği üzere Araplar arasında Hristiyanlığı yaymaktı.
+B1|Araplar tek bir dine mensup olmasalar da hepsi Kâbe'yi yüceltirdi; Kâbe Arap kabile birliğinin sembolüydü ve onun yıkılması yeni bir dinin yayılmasının kapısını aralardı.
+B1|Bu din Bizans İmparatorluğu, Yemen'deki Ebrehe krallığı ve Aksum Krallığı'ndan oluşan üçlü bir ittifakça destekleniyorsa yayılması kolaydı.
+B1|Ebrehe'nin amacı tamamen dinî değildi; Arapların Hristiyanlaşmasının hem kendi devleti hem Romalılar için siyasi dost kazanmak anlamına geldiğini biliyordu.
+B1|Ebrehe ne Hicaz'a ne de yarımadanın kuzeyine otoritesini dayatabildi.
+B1|Kaynaklara göre Ebrehe 560-565 yılları arasında öldü; yerine oğlu Yeksûm, ardından ikinci oğlu Mesrûk geçti (İbn Kesîr, *el-Bidâye*).
+B1|Mesrûk, önce Seyf b. Zûyezen'i desteklemek, sonra doğrudan işgal biçiminde şiddetli bir Pers intikamıyla karşılaştı; bu işgal, Bâzân'ın Müslüman olduğu 628 yılına kadar sürecekti.
+H2|Fil Yılı ve Üç Ebrehe Meselesi
+INTRO|Hz. Peygamber'in fil yılında doğmuş olması önemli bir kronoloji sorununu gündeme getirir.
+B1|Ebrehe Hz. Peygamber'in doğumundan en az yedi yıl önce ölmüştü; dolayısıyla Mekke'ye bir müdahale yaptıysa bu, tercih edilen görüşe göre 570'teki doğumdan önce olmuştu.
+B1|Yazara göre bu, müstakil bir araştırma gerektiren bir konudur; siyer kitaplarında doğum tarihine dair çeşitli rivayetler vardır.
+B2|Bazı rivayetlere göre Hz. Peygamber fil olayından yirmi yıl sonra doğmuş, Zührî bu süreyi otuz yıla çıkarmıştır (İbn Kesîr, *el-Bidâye*).
+B1|Sorunu çözebilecek bir diğer görüş, Kâbe'yi yıkmaya çalışan Ebrehe'nin Eryât'tan sonra Yemen'e hâkim olan I. Ebrehe olmadığıdır.
+B1|Türk araştırmacı **Mehmet Apaydın**, siyer kronolojisi hakkındaki kitabında Ebrehe adlı üç ayrı kişiden söz eder.
+TABLE|Ebrehe|Kimliği
+ROW|Ebrehe el-Eşrem|Hz. Peygamber'in doğumundan çok önce öldü; Yemen'in kontrolünü ele geçirdi ve ailesi otuz yıl Yemen'e hâkim oldu.
+ROW|Ebrehe el-Eşrem'in torunu|Himyerli biriyle Ebrehe'nin kızı Reyhâne'nin evliliğinden doğdu, bu yüzden Himyer'e nispet edilir; Fil vakasında Kâbe'yi yıkmaya gelen budur ve Abdülmuttalib'le yaşıttır.
+ROW|Ebrehe b. Şurahbîl b. Ebrehe b. Sâlih|Kâbe'yi yıkmaya yeltenen Himyerli Ebrehe'nin torunudur; Müslüman olarak Hz. Peygamber'in yanına gelmiştir.
+ENDTABLE
+H2|Seyf b. Zûyezen'in Zaferi ve Kureyş Heyeti
+INTRO|Ebrehe'nin Hicaz'ı boyunduruk altına alamaması, altıncı yüzyılın ikinci yarısında Bizans etkisinin Yemen ve yarımadada gerilemeye başlamasına yol açtı.
+B1|Pers kralı Kisrâ Enûşirvân (531-579), Justinian'ın dünya ticaretine hükmetme ve Persleri Yemen limanlarından tecrit etme çabalarını, Kızıldeniz yolunu teşvikini ve Ebrehe'yi desteklemesini izliyordu.
+B1|Persler ilk fırsatta Seyf b. Zûyezen'e bir ordu tahsis ederek Habeşlilere ezici bir yenilgi tattırdı ve Seyf Yemen kralı oldu.
+B1|Habeşlilerin yenilgisi Mekke'de şenlik havasında karşılandı.
+B2|Mekkeliler Habeşlilere ve Kâbe'yi yıkma girişimlerine karşı intikam duygusu besliyorlardı.
+B2|Perslerin Yemen'de söz sahibi olması, Romalıların ucuz olduğu için tercih ettiği Kızıldeniz yoluna bariyer olacak, çöl yoluna itibarını geri kazandıracak ve Mekke ticaretine bol kazanç getirecekti.
+B1|Tarihçilere göre Abdülmuttalib başkanlığında, içlerinde Ümeyye b. Abdüşems, Abdullah b. Cüd'ân, Huveylid b. Esed ve Vehb b. Abdümenâf'ın bulunduğu bir heyet Seyf'i tebrike gitti.
+B1|Abdülmuttalib ona "Arapların kralı ve beldelere bereket getiren bahar… Araplarca her buyruğuna itaat edilen lider…" diye hitap etti.
+SOZ|💬 ABDÜLMUTTALİB, SEYF B. ZÛYEZEN'E|"Ey Kral! Bizler, Allah'ın hareminin ahalisiyiz. O'nun himayesine aldığı kişileriz. O'nun evinin hizmetkârıyız. Omuzlarımızı çökerten yükümüzü hafifletmen için sana getirdik. Seni tebrike geldik, musibet ve şer için gelmedik."|İbn Kesîr, el-Bidâye ve'n-nihâye
+B1|Bu rivayet, Kızıldeniz ve Yemen'deki Roma nüfuzunun Mekke'de yol açtığı iktisadi gerilemeye de işaret eder.
+B1|Elçilik yakın bir ilişki kurulmasına yaradı; Seyf heyete bolca bağışta bulundu, Abdülmuttalib'e diğerlerinin on katını verdi.
+B1|Kureyşliler Yemen'de yeni bir dönemin başladığının farkındaydı; îlâfı pekiştirmek ve Habeş yönetiminde kesilen ticari ilişkileri düzeltmek istiyorlardı.
+B1|Pers egemenliği Kızıldeniz ticaretinin kesilmesi, dolayısıyla Şam'da fiyatların yükselmesi demekti; Hindistan'dan Yemen'e gelen malların tek taşıyıcısı olan Kureyş kervanları kat kat kâr edecekti.
+B1|Persler Seyf'ten kendi politikalarını uygulamasını isteyince, özgüveni ve kavmi içindeki konumuyla cesaretlenen Seyf bunu reddetti.
+B1|Persler onu yönetimden almaya karar verdi, Yemen'in tamamını Pers Devleti'ne bağlayan ikinci bir ordu gönderdi ve Kisrâ'nın politikalarını doğrudan uygulayan Pers bir vali atadı.
+H2|Deniz Gemileri Karşısında Çöl Gemisi
+INTRO|Yemen'i kaybeden ve Kızıldeniz'deki gemileri hareket kabiliyetini yitiren Romalılar, bu kez Mekke'ye giden çöl yolunu kontrol etmeyi düşündüler.
+B1|Ticari çıkarlarını güvenceye almak için Mekke'ye Hristiyan bir hükümdar atamayı denediler.
+B1|Tarih kitaplarına göre **Osman b. Huveyris** Sezar'dan kendisini Mekke'nin başına getirmesini istedi ve "Tıpkı San'a Kisrâsı gibi senin de hükümranlığın genişler" diyerek onu ikna etti.
+B1|Sezar ona mühürlü bir atama mektubu hazırladı, güzel bir taç giydirdi ve altın semerli bir katıra bindirdi.
+SOZ|💬 OSMAN B. HUVEYRİS, MEKKELİLERE|"Ey ahali! Sezar'ın kim olduğunu siz çok iyi bilirsiniz. Hâkimi olduğu beldelerde sizin hâminizdir. Yaptığınız ticaret onun koruması altındadır. Şimdi beni sizin başınıza önder olmam için görevlendirdi… Sizden çuvallarla zamk, kırbalarla yağ ve deri toplayıp bunları kendisine göndereceğim. Şayet onun bu kararına asi olursanız sizi ticaret yaptığınız Şam'a sokmayacağından ve desteğini keseceğinden endişeliyim."|İbn Manzûr, Muhtasaru Târîhi Dımeşk, XVI, 82
+B2|Osman bu sözleriyle Kureyşlilerin ağır bir vergi yükü altına girmeyeceğini, düşük miktarda ödemeler yapacağını ifade etmek istemiştir (Mütercim notu).
+B1|Mekkeliler Sezar'dan çekindi, ticaretleri için endişelendi ve akşamleyin onun başına taç takmaya karar verdiler.
+B1|Osman, Sezar'ın sağladığı güvenliği hatırlatarak îlâfa atıfta bulunmuş, itaat etmezlerse Şam ticaretinin kesileceğiyle onları korkutmuştu.
+B1|Ancak Konstantinopolis'in atadığı bir kral Kureyş'in tarafsızlık stratejisine tersti; kabul etselerdi Persleri ve Pers nüfuzundaki Yemen'le ilişkilerini kaybedeceklerdi.
+B1|Kaynaklara göre Osman'ın amca oğlu **Ebân**, kalabalık bir tavaf sırasında "Ey Allah'ın kulları! Tihâme'ye bir kral atamak ha?" diye bağırdı.
+B1|Kureyşliler yaban eşekleri gibi dağıldılar ve "Lât ve Uzzâ'ya yemin olsun ki doğru söylüyor. Tihâme'nin başına bugüne dek bir kral gelmiş değildir" dediler.
+B1|Kureyş verdiği sözü hükümsüz saydı, Osman Sezar'a döndü; böylece Mekke kralların mülkü olmayan bağımsız bir muhit olarak kaldı.
+H2|Kureyş'in Ticari Vizyonu
+INTRO|Pers–Roma çatışmasında Kureyş'in vizyonu netti: Gerilim yükseldikçe ticaret yolları bozulur, aracılara bağımlılık artar ve Mekke kervanları zenginleşirdi.
+TABLE|Ticaret yolu|Durumu
+ROW|Kuzey İpek Yolu (Hindistan–Orta Asya–Avrupa)|Orta Asya'daki Pers–Roma çatışması ve Türk kabilelerinin saldırıları yüzünden uzun süre durgunluk yaşadı.
+ROW|Orta Deniz İpek Yolu (Hindistan–Umman–Körfez limanları)|Fırat adasında çatışma çıktığında sorunlu hâle gelirdi.
+ROW|Güney Deniz Yolu (Hindistan–Yemen)|Her zaman sorunsuz kullanılabilen tek yoldu.
+ENDTABLE
+B1|Yemen üzerindeki Bizans–Pers rekabeti Aden'e giden deniz yolunu durdurmamış, malların Aden'den Pers ve Şam pazarlarına taşınma şeklini etkilemişti.
+B1|Yemen Bizans etkisindeyse Bizans gemileri malları Kızıldeniz üzerinden Mısır limanlarına ve İyle'ye kara kervanlarından çok daha ucuza taşır, bu da çöl yolunu tehdit edip Mekke'yi zayıflatırdı.
+B1|Yemen Pers etkisindeyse Bizans gemileri Kızıldeniz'de kolay ilerleyemez, çöl güzergâhında ticaret canlanır ve Mekke gelişirdi; Kureyş'in Seyf'in zaferine sevinmesinin sebebi buydu.
+B1|Habeş yönetimi sona erdikten sonra Yemen limanları Bizans gemilerini ağırlayamadı, Kızıldeniz'deki Bizans gemileri azaldı ve Aksum–Roma ticareti geriledi.
+B1|Kızıldeniz gemileri her bozulduğunda Kureyş'in çöl gemileri gelişirdi; develer yaz ve kış yolculuklarıyla Yemen limanlarını Şam'a bağlamada Roma gemilerinin yerini aldı.
+B1|Altıncı yüzyılın sonuyla Mekke'nin altın çağı başladı; rivayetlere göre birçok malı tekelleştiren Kureyşliler yüzde yüzden az kâr getiren işleri kabul etmiyordu.
+H2|Mekke'nin Yükselişi
+INTRO|Mekke'nin stratejik konumu ve tüccarlarının refahı arttıkça siyasi, sosyal ve tüketim alanları değişti; Mekke kendine ve dünyaya farklı bakmaya başladı.
+B1|Sınır ötesi ticaret hatlarındaki şehirlerde kervanlar yalnız mal değil, haber, fikir, din ve yaşam tarzı da taşır; Mekke bundan derinden etkilendi.
+B1|Tarafsızlık stratejisi Mekke'nin diplomatik beceri, dikkat, denge ve siyasi maharet kazanmasını gerektirdi.
+B1|Beşinci yüzyıl sonunda fakirleri i'tifârdan başka yol bulamayan Mekke'nin kasvetli tablosu, altıncı yüzyıl sonunda bolluk ve refaha dönüşmüştü.
+B2|İ'tifâr, yiyecek bulamayan hane reisinin ailesini bir yere götürüp çadıra koyması ve açlıktan ölene kadar orada kalmasıdır (Mütercim notu).
+B1|Servet o kadar artmıştı ki Abdullah b. Cüd'ân gibi bazılarının zenginliğinin dağda altın dolu gizli bir mağara bulmasından kaynaklandığına dair efsaneler yayıldı.
+B1|Tüccarlar servetlerini prestij, statü ve önderlik için kullandı; sofralar ve ziyafetler kurmakta, altın ve gümüş kaplar kullanmakta yarıştılar.
+B1|Romalılardan bıçak ve kaşık kullanmayı aldılar; bazı önderler en lüks kıyafetleri giyip elbisesini sürüyerek çalımla yürür, Romalı zenginler gibi hizmetçi ve köleler şenlik havasında ardından yürürdü.
+B1|Altıncı yüzyıl Pers–Bizans savaşları ve salgınlar yüzünden küresel düzlemde fırtınalı ve trajikti; Justinian salgını Konstantinopolis nüfusunun yüzde kırkını alıp götürmüştü.
+B1|Kureyş ise yoksulluk, hastalık ve korku dünyasından güvenlik ve bolluk iklimine girmiş, apayrı bir dünyada yaşıyordu.
+KURAN|📖 KUR'ÂN-I KERÎM · ANKEBÛT 29/67|أَوَلَمۡ يَرَوۡاْ أَنَّا جَعَلۡنَا حَرَمًا ءَامِنٗا وَيُتَخَطَّفُ ٱلنَّاسُ مِنۡ حَوۡلِهِمۡۚ أَفَبِٱلۡبَٰطِلِ يُؤۡمِنُونَ وَبِنِعۡمَةِ ٱللَّهِ يَكۡفُرُونَ|"Çevrelerindeki insanlar kapılıp götürülürken, bizim, onların yurtlarını saygın ve güvenlikli bir yer kıldığımızı görmediler mi? Onlar hâlâ batıla inanıyorlar da Allah'ın nimetini inkâr mı ediyorlar?"|29/Ankebût, 67
+B1|Bu dalgalanma Mekke'nin sosyal, politik ve ahlaki yapısını derinden etkiledi; Mekke basit yaşam tarzından çok katmanlı bir siyasi hayata geçti.
+B1|Ayrışmalar ve ittifaklar dönemi başladı ve Mekke tarihinin en önemli iki ittifakı ortaya çıktı.
+TABLE|İttifak|Temsil ettiği kesim
+ROW|Güzel Kokulular İttifakı|Allah'ın ahalisi ve hareminin komşuları olma noktasında Kureyş'in yetkinliğini koruyan blok
+ROW|Yeminliler İttifakı|Güç ve vahşi sermaye kampı
+ENDTABLE

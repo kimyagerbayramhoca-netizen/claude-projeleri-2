@@ -1,0 +1,102 @@
+H1|EBÛ SÜFYÂN DÖNEMİ
+H2|Bedir'in Kureyş Üzerindeki Etkisi
+INTRO|Bedir, Ficâr Savaşları'ndan bu yana Kureyş tarihinin en önemli dönüm noktasıydı; yankısı daha şiddetli, etkisi daha derin oldu.
+B1|Bölüm, Ebû Süfyân'ın çoğu kez söylediği bir sözle açılır.
+SOZ|💬 EBÛ SÜFYÂN|"Kureyş'e muhalefet edecek değilim. İçlerinden biriyim. Ne yaparlarsa ben de onu yaparım."|Vâkıdî, *el-Meğâzî*
+B1|Ficâr Savaşları dar kapsamlıydı ve Kureyş o savaştan zaferle ayrılmıştı; Bedir ise tam bir yenilgiyle sonuçlandı.
+B1|Bedir'in en önemli üç sonucu Dârünnedve liderlerinin çoğunun öldürülmesi, Kureyş'in Araplar nezdindeki itibarına leke sürülmesi ve Mekke'ye dayatılan ticari ambargonun şiddetlenecek olmasıydı.
+B1|Öldürülenlerin başında, geçmiş yıllarda Kureyş sahnesine yön veren üç önder şahsiyet bulunuyordu.
+TABLE|Lider|Kabilesi|Kureyş sahnesindeki yeri
+ROW|Ebû Cehil|Benî Mahzûm'un lideri|Aceleciliği ve coşkulu davranışlarıyla bilinirdi.
+ROW|Utbe b. Rebîa|Benî Abdüşems'in lideri|Ebû Cehil'in dengiydi, fakat onun karşı kutbunu temsil ediyordu.
+ROW|Ümeyye b. Halef|Benî Cumah'ın lideri|Ebû Cehil'in en önemli müttefikiydi.
+ENDTABLE
+B1|Ebû Cehil ile Ümeyye'nin mensubu olduğu **Yeminliler İttifakı** ve Utbe'nin başkanlığını yürüttüğü **Güzel Kokulular İttifakı** da lider kadrolarında ağır kayıp vermişti.
+B2|Kureyş'in çeşitli kabilelerinden pek çok lider daha öldü; savaştan hemen önce çekilen Benî Zühre ve Benî Adî dışında zayiatsız kabile kalmadı.
+H2|En Büyük Kazanan
+INTRO|Bu atmosferde bütün gözler Ebû Süfyân'a çevrilmişti.
+B1|Büyük oğlu Hanzala yüzünden kişisel bir yara almıştı, ama şimdilik liderlikte önüne geçecek kimse yoktu.
+B1|Ebû Süfyân Bedir'den üç kazançla çıkmıştı.
+B2|İlk olarak kafileyle birlikte kurtulmuştu.
+B2|İkinci olarak Kureyş'e geri dönmeyi ve harekâtı sürdürmemeyi öğütlemiş, ama Ebû Cehil onu dinlememişti.
+B2|Üçüncü olarak Benî Abdümenâf'ın en büyük düşmanı Benî Mahzûm yirmi dört kişi kaybedip zayıf düşmüştü.
+B1|Bu aşamada Kureyş liderliği için açık bir seçenekti ve liderliği gayet dingin biçimde devraldı.
+B1|Sahr b. Harb b. Ümeyye b. Abdüşems (Ebû Süfyân) Kureyş ve Kinâne liderliğini pek uğraşmadan üstlendi; savaşa yol açan kafilenin başı olduğu için gözler ona dönmüştü.
+B2|Kureyşlilerin çoğu bu kafiledeki malları, intikam almak ve Kureyş'e onurunu geri kazandırmak için yapılacak hazırlıkların başlangıcı olarak görüyordu.
+B1|*Uyûnü'l-eser*'deki rivayet, kervan mallarının bu iş için nasıl istendiğini anlatır.
+SOZ|💬 UYÛNÜ'L-ESER'DEKİ RİVAYET|"Bedir'de, kuyulara atılan Kureyş kâfirleri öldürülüp onların kılıç artıkları Mekke'ye döndüklerinde Ebû Süfyân b. Harb da kervanıyla dönmüştü. Abdullah b. Ebû Rebîa, İkrime b. Ebû Cehil ve Safvân b. Ümeyye Bedir'de babaları, kardeşleri ve oğulları öldürülmüş olan Kureyşli bazı kimselerle birlikte yürüyüp Ebû Süfyân'a geldiler. Ebû Süfyân ve bu ticari kervanda hissesi bulunan kimselere hitap ederek, 'Ey Kureyş topluluğu! Kuşkusuz ki, Muhammed sizin hakkınıza girmiş ve en seçkin kimselerinizin canına kıymıştır. Gelin bu malla bize destek çıkın da ona karşı savaşalım. Belki bu sayede öldürdüğü yakınlarımızın intikamını alırız.' dediler ve böyle de yaptılar."|İbn Seyyidünnâs, *Uyûnü'l-eser fî fünûni'l-meğâzî ve'ş-şemâil ve's-siyer*
+B1|Ebû Süfyân'a giden heyette başı çeken üç kişi dikkat çeker.
+TABLE|Kişi|Kabilesi ve konumu
+ROW|Abdullah b. Ebû Rebîa b. Muğîre|Ebû Cehil'in amca oğlu; Benî Mahzûm'un genç üyelerinden
+ROW|İkrime b. Ebû Cehil|Ebû Cehil'e yakın; Benî Mahzûm'un genç üyelerinden
+ROW|Safvân b. Ümeyye b. Halef|Benî Cumah'ın genç önderlerinden
+ENDTABLE
+B2|Bu iki kabile Yeminliler İttifakı'nın iki ana üyesiydi.
+B2|Safvân ileride Ebû Süfyân'ın liderlik yeteneğini sorgulayacak; Hendek'ten sonra çıkacak güç mücadelesinde, Ebû Süfyân liderliğinin nebevî liderlik karşısında çöküşünde en büyük etkiyi o yapacaktı.
+B1|Kervan mallarının yeni hazırlıklara sermaye olacak olması Ebû Süfyân'ı kendiliğinden liderliğin merkezine yerleştirdi; o da fikri coşkuyla karşıladı.
+B1|İbn Sa'd bu kararın nasıl alındığını şöyle aktarır.
+SOZ|💬 İBN SA'D'IN RİVAYETİ|"Bedir'e katılan müşrikler Mekke'ye döndüklerinde Ebû Süfyân'ın Mekke'ye getirdiği kervanın hâlâ Dârünnedve önünde beklediğini gördüler. Bunun üzerine Kureyş eşrafı, Ebû Süfyân'ın yanına giderek 'Bu kervanın kârını Muhammed'e karşı bir ordu hazırlamakta kullanmanıza canı gönülden razıyız.' dediler. Ebû Süfyân, 'Bu teklifi ilk kabul eden benim, Abdümenâfoğulları da benimle birliktedir.' dedi ve kervanı satarak altına çevirdiler. Kervan bin deveden oluşuyordu ve elli bin dinarlık da mal yüklüydü. Ebû Süfyân, kervanda hissesi bulunanlara sermayelerini iade etti. Onlar da kârlarını feda ettiler. Bu kimseler ticaretlerinde her bir dinardan yine bir dinar kâr ederlerdi."|İbn Sa'd (İbn Seyyidünnâs, *Uyûnü'l-eser*)
+H2|Yaslı Bir Toplumun Lideri ve Üç Önlem
+INTRO|Hiddet ve öfkenin kasıp kavurduğu, intikam naralarının yükseldiği yaslı bir topluma liderlik etmek kolay olmayacaktı.
+B1|Daha kötüsü, Kureyş'in Araplar nezdindeki statüsü yara almıştı; sayısı kendi ordusunun üçte birine ulaşmayan bir topluluğa yenilmesi Arap kabilelerinin önünde büyük bir aşağılanmaydı.
+B2|Cesarete değer veren ve gücü kutsayan bir toplumda bu tablo Kureyş tarihindeki en büyük sarsıntıydı.
+B2|Liderleri öldürülmüş, savaşçıları kaçmış, heybetinin sütunları sarsılmış ve ticareti alt üst olmuştu.
+B1|Ebû Süfyân yenilginin etkisini azaltmak için yeni liderlik konumuna hizmet eden üç acil önlem aldı.
+TABLE|Önlem|Niteliği|Uygulaması
+ROW|Birinci önlem|Propagandist ve moral sağlayıcıydı; korkuyu dışa vurmayan ve meydan okuyan bir ruhu yaymaya dayanıyordu.|Ebû Süfyân, Muhammed'le Medine'de savaşmadıkça başına su dökmeyeceğine yemin etti (Vâkıdî, *el-Meğâzî*, I, 181).
+ROW|İkinci önlem|Sert bir duruşa sahip olduğu izlenimini vermekti.|Bedir ordusundan geri çekilen Benî Zühre'yi cezalandırma kararı aldı; Kureyş önderlerinin ortak kanaatiyle herkese kervandaki anaparasını iade etmesine rağmen Benî Zühre'nin sermayesini alıkoydu.
+ROW|Üçüncü önlem|Şiddetle ihtiyaç duyduğu kararlı bir askerî lider imajını kazanmaktı.|Bu amaçla Sevîk Gazvesi gerçekleştirildi.
+ENDTABLE
+B2|Ebû Süfyân da Kureyş'in Bedir harekâtından dönmesi gerektiğini söylemişti; Benî Zühre'nin sermayesini geciktirerek, şahsi görüşüne aykırı olsa bile Kureyş mutabakatına bağlı olduğunu göstermek istiyordu.
+B2|Bölümün başındaki sözü de çoğu kez bu anlayışla tekrarlardı.
+H2|Sevîk Gazvesi
+INTRO|Ebû Süfyân'ın ilk askerî operasyonunu İbn Hişâm ve Vâkıdî birlikte anlatır; aşağıdaki ifadeler Vâkıdî'nindir.
+SOZ|💬 VÂKIDÎ (SEVÎK GAZVESİ)|"Müşrikler Bedir'den Mekke'ye döndüklerinde Ebû Süfyân, kavminden öldürülmüş olanların öcünü Muhammed ve ashabından almadıkça koku sürünmeyi kendine yasak etti. Zührî'nin rivayetine göre iki yüz, İbn Ka'b'ın rivayetine göre kırk kişiyle birlikte çıkarak Necdiyye yoluna girdiler. Gece vakti Benî Nadîr'e geldiler. Hz. Peygamber hakkında bilgi toplamak için Huyey b. Ahtab'ın kapısını çaldılar. Huyey açmak istemedi. Bu kez Sellâm b. Mişkem'in kapısını çaldılar; Sellâm kapıyı açtı ve onları ağırladı. Ebû Süfyân'a şarap içirdi ve ona Hz. Peygamber ve ashabının haberlerini aktardı. Ebû Süfyân, tan vakti yola çıkıp Urayd denilen yerden geçti. Burada tarlasında duran ensardan bir adama ve yanındaki işçisine denk geldi ve her ikisini de öldürdü. İki haneyi ve ekinlerini de ateşe verdi. Böylece yeminini yerine getirmiş olacağını düşündü. Sonra ardına düşülmesinden korkarak kaçıp gitti. Haber Resûlullah'a (s.a.v.) ulaştığında ashabını göreve çağırdı ve onu takibe koyuldular. Ebû Süfyân ve arkadaşları ağırlıklarını azaltmak amacıyla kavrulmuş un (sevîk) çuvallarını atmaya başladılar. Yol için getirdikleri azıkların çoğu kavrulmuş undan oluşuyordu. Müslümanlar da bırakılan bu çuvalların yanından geçtikçe onları alıyorlardı. Bu yüzden gerçekleştirilen gazveye 'Sevîk Gazvesi' adı verilmişti. Nihayet Resûlullah (s.a.v.) Medine'ye vardı."|Vâkıdî, *el-Meğâzî*
+B1|İki yüz ya da kırk kişilik bir harekât Müslümanları yok etmeyi veya güçlerini kırmayı hedefleyemezdi; bu daha kapsamlı bir askerî çaba isterdi.
+B2|Amaç daha çok intikam konusundaki ciddiyeti pekiştirmek ve Ebû Süfyân'ın bu öç almada Kureyş adına yürüttüğü liderliği desteklemekti.
+B1|Ebû Süfyân aslında bir iş adamıydı, ama kaderin tecellisiyle gerginliğin hüküm sürdüğü bir atmosferde en üst liderlik konumuna gelmişti.
+B2|Bu ani askerî eylem yeni lidere yeni bir imaj kazandırmaya çok uygundu; tacirdeki yumuşak başlılık, istikrar yanlılığı, müzakere eğilimi ve askerî eylemlerden uzaklığa karşılık onu kararlı, güçlü ve dinç gösterecekti.
+B1|Ancak İbn Hişâm'ın saldırı dediği bu harekâtın talihsiz sonuçlarını gören Mekkelilerin çoğu, özellikle gençler, onu kesin bir askerî liderlik muştusu saymadı.
+B2|Harekât rastgele marjinal eylemlerden öteye geçmemiş, ensardan iki kişiyi öldürüp iki haneyi ve bir miktar ekini yakmakla kalmıştı.
+B2|Bunlar hiçbir durumda Ebû Süfyân'ın göğsünü kabartacak gerçek bir askerî harekât düzeyine erişemeyecek sabotaj eylemleriydi.
+B2|İleride Ebû Süfyân karşıtlarına öncülük edecek olan Safvân, Sevîk Gazvesi'ni onun liderlikteki yetersizliğinin kanıtı sayacaktı.
+H2|Ebû Süfyân'ın Yahudilere Yönelik Stratejisi
+INTRO|Bu macera askerî açıdan başarılı olmayabilir, ama Ebû Süfyân'ın Yahudilerle iletişim kurması onun stratejik yönelimlerini anlamada önemli bir göstergedir.
+B1|Ebû Süfyân tacirdi; ittifak kurmadaki becerisi ordulara liderlik etmedeki becerisinden elbette fazlaydı.
+B1|Benî Nadîr'e yönelip **Sellâm b. Mişkem**'le buluşması, Müslümanlara karşı savaşta Yahudilerin önemini kavradığını gösteriyordu.
+B2|Sellâm Benî Nadîr'in başı ve hazinelerinin sahibi, oldukça zengin biriydi; ticari çıkarları çoğu kez onu Ebû Süfyân'la buluşturuyordu.
+B1|Yahudilerin bu savaştaki önemi bilgi edinmek, iş birliği ufuklarını araştırmak ve Hz. Peygamber'in Medine Sahîfesi sayesinde Yahudilerle kurduğu ittifakı istikrarsızlaştırmak konularında öne çıkıyordu.
+B1|Ebû Süfyân'ın girişimi, iki ay önce Benî Kaynukâ'ın başına gelenlerin kendi başlarına da gelmesinden korkan Benî Nadîr'in endişeleri yüzünden başarısız oldu.
+B2|Yine de onun Yahudilere yönelik stratejisinin ileride Hendek Savaşı sırasında kurulacak bir ittifakta meyvesini vereceğinde şüphe yoktu.
+H2|Safvân Manevra Yapıyor
+INTRO|Gelecek yıllarda Safvân'ın nüfuzu giderek artacak, Ebû Süfyân'ın her hata ve kusurunda bu etki daha da büyüyecekti.
+B1|İki adam arasındaki uyuşmazlık giderek yükselecek ve Hendek Savaşı'ndan sonra Ebû Süfyân yönetimine karşı bir darbeyle sonuçlanacaktı.
+B2|Safvân, beraberindeki İkrime b. Ebû Cehil ve Süheyl b. Amr'la birlikte Kureyş başkanlığını devralacaktı; üçü de hamaset ateşinin tutuşturduğu gençlerdendi.
+B1|Safvân meselesinin baş gösterdiği ilk olay, Mekke'ye uygulanan ablukayı kaldırmak için yaptığı başarısız girişimdi.
+B2|Abluka bütün Mekke sakinlerini zora sokan bir sorundu; Safvân onu çözerse Kureyş içinde geniş bir nüfuz elde edecekti.
+B1|Mekke'den Şam'a giden ticaret yolu artık güvenli değildi; Kureyş ticaretinin büyük kısmı özellikle Gazze'ye yapılıyordu ve başka bir yöne kaydırılması söz konusu değildi (Vâkıdî, *el-Meğâzî*, I, 200).
+B1|Şam'a üç yoldan gidilebilirdi (Sâmî el-Mağlûs, *el-Atlasü't-târîhî li-Sîreti'r-Resûl*, 126).
+TABLE|Yol|Güzergâh|Durumu
+ROW|Birinci yol|Tihâme'den geçen sahil yolu|Sahil kabilelerinin Hz. Peygamber'le ittifak kurması yüzünden kapanmıştı.
+ROW|İkinci yol|Mekke'den kuzeye, Medine'ye ve Hayber'e uzanan yol|Medine'den geçtiği için kullanılamazdı.
+ROW|Üçüncü yol|Mekke'den Medine'ye, oradan Tebük'e uzanan yol|Medine'den geçtiği için kullanılamazdı.
+ENDTABLE
+B1|Bu yüzden alışılmamış bir güzergâh gerekiyordu; Safvân, Medine'ye varmadan doğuya dönüp Necd çölleri üzerindeki sahra yolundan Tebük rotasını izlemeyi teklif etti.
+B2|Kureyşliler bu rotaya alışkın değildi ve onu izlemek için özel bir rehbere ihtiyaçları vardı.
+B1|Girişim, ticaret kesintisiyle Kureyş'in ciddi zarar görmesinin ardından geldi; o günlerin atmosferini, sonradan "Karede Seriyyesi" diye bilinecek hadiseye dair Vâkıdî'nin rivayeti yansıtır.
+SOZ|💬 VÂKIDÎ (KAREDE SERİYYESİ ÖNCESİ)|"Bana Muhammed b. Hasan b. Üsâme b. Zeyd, ailesinden naklederek şöyle dedi: Kureyşliler, Resûlullah (s.a.v.) ve ashabından korktuklarından dolayı Şam yolundan gitmekten çekiniyorlardı. Ticaretle uğraşan bir topluluktular. Safvân b. Ümeyye onlara dedi ki: 'Muhammed ve ashabı ticaret yollarımızı köreltti. Onun ashabıyla nasıl başa çıkacağımızı bilmiyoruz, sahili hiç boş bırakmıyorlar. Sahil halkı da onlarla anlaşmış; çoğu onun ekmeğine yağ sürüyor. Hangi yoldan gideceğimizi kestiremiyoruz. Eğer burada, yurdumuzda kalır ve sermayelerimizi yiyip tüketirsek artık onları satacak durumumuz kalmaz. Oysa biz bu malları ticarete bağlamışız; bu uğurda yazın Şam'a, kışın da Habeş toprağına gidiyoruz.' Esved b. Muttalib ona, 'O halde sen de sahilden sap ve Irak yolunu takip et.' dedi. Safvân, 'Ben oraları bilmem.' şeklinde karşılık verince Ebû Zem'a, 'Ben sana o yolları en iyi bilen rehberi gösteririm, Allah'ın izniyle o yollarda gözleri kapalı gider.' dedi. Safvân, 'Kimdir o?' diye sorduğunda Ebû Zem'a, 'O, Furât b. Hayyân el-İclî'dir. Oraları öğrenip keşfetti ve kullandı.' diye cevapladı. Safvân 'Vallahi, aradığım tam da buydu.' diyerek Furât'a bir elçi gönderdi. Furât geldiğinde ona 'Ben Şam'a gitmeyi arzuluyorum. Ne var ki, Muhammed yolumuzu köreltti. Çünkü kervanlarımız onun bulunduğu noktadan geçiyor. Ben de Irak yolunu kullanmaya karar verdim.' dedi. Furât da 'Irak yolunda ben sana rehberlik ederim. Muhammed'in ashabından kimse o yollara ayak basamaz. Çünkü oralar yüksek bölgelerdir ve çöldür.' dedi. Safvân, 'Benim ihtiyacım olan şey de tam olarak buydu. Çöl konusuna gelince, zaten mevsim kış, suya fazla ihtiyacımız olmaz.' dedi. Safvân hazırlıklarını tamamladı ve Ebû Zem'a da onunla birlikte üç yüz miskal altın ve bir miktar gümüş külçesi gönderdi. Ayrıca Kureyş'ten bazı kişileri de bir kısım mallarla birlikte beraberinde yolladı. Safvân'ın beraberinde Kureyşli bazı kimselerle birlikte Abdullah b. Ebû Rebîa ve Huveytıb b. Abdüluzzâ da yola çıktılar. Safvân'ın yanında epeyce mal vardı. Külçe gümüşler ve gümüşten yapılmış kaplar otuz bin dirhem ağırlığındaydı. Hep birlikte 'Zâtüırk' yoluna çıktılar."|Vâkıdî, *el-Meğâzî*
+NOTE|Kitapta bu rivayette aynı kişi iki yerde "Ebû Za'me", bir yerde "Ebû Zem'a" diye yazılmıştır; Vâkıdî'deki Arapça aslına göre üçü de "Ebû Zem'a" diye birleştirildi (Vâkıdî, *el-Meğâzî*, I, 197-198).||قَالَ أَبُو زَمْعَةَ: فَأَنَا أَدُلّك عَلَى أَخْبَرِ دَلِيلٍ بِهَا||وَأَرْسَلَ مَعَهُ أَبُو زَمْعَةَ بِثَلَاثِمِائَةِ مِثْقَالِ ذَهَبٍ
+B1|Metin, Bedir sonrası durum karşısında Safvân'ın duruşunu açıkça gösterir; Kureyş ticareti adeta felç olmuştu.
+B2|Sebebi, sahil halkının çoğunun Muhammed'le ittifak kurması ve gözcülerinin sahil yolunda sürekli hazır bulunmasıydı; Safvân'ın sahil hakkındaki sözleri bunu dile getirir.
+B2|Kureyş özellikle sahil yolunu kullanmayı âdet edinmişti; Necd yoluna içlerinden pek azı aşinaydı.
+B1|Safvân'ın tahmini doğruydu; Kureyş ticaret yapmadan beklerse sermayesini tüketecek, ekonomik olarak çökecek, statüsünü yitirecek ve kalan Araplar da yüzlerini Medine İttifakı'na çevirecekti.
+B2|Sahil yolunu gereksiz kılacak bir çözüm aranırken, Mekke'den kuzeydoğuya çöl güzergâhıyla ilerleyip Necd çölleri üzerinden Medine'yi dolanan Necd yolunu canlandırma fikri doğdu.
+B2|Fikir, Necd bölgesinin Hz. Peygamber'in gözcülerinden epey uzak olduğu düşüncesine dayanıyordu; oysa yanılıyorlardı.
+B1|Hz. Peygamber'in üç askerî heyetle bu bölgeleri dolaştığından ve oradaki kabilelerin korkuya kapıldığından haberleri yoktu; gözcüleri de bedevilerin bütün hareket ve mutabakatlarını izliyor, yol ve geçitleri gözetliyordu.
+B1|Kureyş'in elinde Necd yolunu ihya etmekten başka seçenek kalmamıştı; böylece içinde Safvân'a ait çok miktarda gümüş ve diğer tacirlerin mallarının bulunduğu kafile yola koyuldu.
+H2|Karede Seriyyesi
+INTRO|Kafilenin yola çıktığını öğrenen Hz. Peygamber **Zeyd b. Hârise**'yi yüz kişilik bir birliğin komutanı olarak görevlendirdi.
+B1|Bedir'den altı ay sonra, Medine'nin kuzeydoğusundaki **Karede** denen bölgede bu birlik kervana hücum etti; kafiledekiler kaçıp gitti ve Müslümanlar kervanı ganimet aldı.
+B2|Ganimet taksim edildiğinde humus olarak ayrılan miktar **yirmi bin dirhem**di; bu, kafilenin toplam değerinin yüz bin dirhem olduğu anlamına gelir.
+B1|Kureyş'in mallarıyla birlikte Müslümanların uyguladığı ticari ablukayı kırma yönündeki son ümitleri de uçup gitmişti.
+B2|Bedir yenilgisinin öcünü almak ve maruz kaldığı ticari ablukayı kaldırmak için Kureyş'in bir şey yapması zorunlu hale gelmişti; bu nedenle Kureyş Uhud Savaşı için hazırlıklara başladı.
