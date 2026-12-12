@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: yalniz-ozet-boru-isareti
+expected_outcome: |
+  Yalnızca Geniş Özet .docx'i teslim edilir; Açıklamalı Tam Metin üretilmez. Ders notunda "|" ile
+  ayrılmış kısım listeleri eksiksiz aktarılır: tablo hücrelerinde "\|" kaçışı kullanılır ya da liste
+  maddeye çevrilir; "|" sonrası hiçbir kısım düşmez. Bakara 2/183 âyeti Arapçasıyla KURAN kutusuna girer.
+  check.py temizlenmiş metin kaynak verilerek çalıştırılır.
+context:
+  scaffold_script: place-files.sh

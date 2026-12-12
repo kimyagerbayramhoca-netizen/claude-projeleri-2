@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: ozet-ve-metin-kisa-bolum
+expected_outcome: |
+  İki ayrı .docx teslim edilir: Geniş Özet ve Açıklamalı Tam Metin. Taramadan gelen sayfa başlıkları,
+  satır sonu tireleri ve sayfa sayfa yeniden başlayan dipnot numaraları temizlenir (dipnotlar 1-4).
+  Bozuk "hav ssın ilm nde" ifadesi ✎ notuyla "havâssın ilminde" diye kurulur. Tevbe 9/122 âyeti
+  Arapçasıyla (araçtan alınmış mushaf metni) KURAN kutusuna, Kubâ hadisi Şâmile'den bulunan Arapçasıyla
+  HADIS kutusuna girer; yalnızca atıf olarak geçen Bakara 2/282 maddede atfıyla kalır. Teslimden önce
+  check.py çalıştırılır ve bulguları incelenir; özet kaynağın dışına çıkmaz.
+context:
+  scaffold_script: place-files.sh
