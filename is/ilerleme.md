@@ -18,3 +18,5 @@ Bakılan kaynaklar: İbn Hişâm II,412 (Şâmile 23833/1149); Zâdü'l-meâd II
 - 11 Bölüm 9 "Furkan" bitti → ozet_11.txt (oran %80; Vâkıdî I, 49 ve I, 51 lafızları; İH 525, 527, 638, 643, 784; ✎ Sa'd b. Muâz sözünün bozuk son cümlesi Vâkıdî'ye göre kuruldu)
 - 12 Bölüm 10 "Ebû Süfyân Dönemi" bitti → ozet_12.txt (oran %85, uzun alıntılar nedeniyle; ✎ Ebû Za'me → Ebû Zem'a, Vâkıdî I, 197-198 = Şâmile 23680/238-239)
 - 13 Bölüm 11 "Uhud: Kriz Yönetimi Dersleri" bitti → ozet_13.txt (oran %85; Vâkıdî I, 208, 298, 386-387; İH 23833/527, 798, 830-831; ✎ Tuayme "amcası", ✎ Uhud tarihi "Şevvâl ayının")
+- 14 Bölüm 12 "Son Karşılaşmaya Hazırlık" bitti → ozet_14.txt (oran %85, uzun alıntılar nedeniyle; İH 23833/958; ✎ "Beni Nadir ... ahdi çiğnemişti" → Benî Kurayza, ✎ "Huzaa ve Esed" karışıklığı korunarak belirtildi)
+- 15 Bölüm 13 "Sarsıntı" bitti → ozet_15.txt (oran %84; İH 23833/959-960 = II, 222-223; Vâkıdî II, 479-481 (23680/519-521); Abdürrezzâk, Musannef V, 367-369 nr. 9737 (13174/10504); Beyhakî, Delâil III, 403, 447 (7478/1500, 1544); İbn Kesîr, el-Bidâye VI, 38-39 (4445/2914-2915); Buhârî 3030; ✎ Maûne→Recî', ✎ kuşatma tarihleri)

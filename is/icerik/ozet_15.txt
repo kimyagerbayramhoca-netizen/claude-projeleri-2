@@ -1,0 +1,180 @@
+H1|SARSINTI
+H2|Şûrâ ve Hendek Fikri
+INTRO|Kureyş'in harekete geçtiği haber alınınca Hz. Peygamber, savunmanın yolunu ashabıyla istişare etti.
+B1|Bölüm şu âyetle açılır.
+KURAN|📖 KUR'ÂN-I KERÎM · AHZÂB 33/11|هُنَالِكَ ٱبۡتُلِيَ ٱلۡمُؤۡمِنُونَ وَزُلۡزِلُواْ زِلۡزَالٗا شَدِيدٗا|"İşte orada iman sahipleri imtihandan geçirilmiş ve şiddetli bir sarsıntıya uğratılmışlardı."|33/Ahzâb, 11
+B1|Huzâa'dan bir heyet, Kureyş'in harekete geçtiğini Hz. Peygamber'e haber vermek için yola çıktı.
+B1|Hz. Peygamber âdeti üzere şûrâ meclisine oturdu; Uhud öncesindeki, Medine'nin dışında mı içinde mi savaşılacağı müzakeresi tekrarlandı.
+B1|Ancak Uhud'dan ders alan Müslümanlar bu defa geleneksel yöntemlerin dışındaki önerilere daha açıktı.
+B1|Selmân-ı Fârisî, Medine'nin çevresine **hendek** kazılmasını önerdi.
+B2|Bu taktiği, saldırıya uğradıklarında onu uygulayan Perslerden öğrenmişti.
+B1|Medine'nin coğrafi yapısı bu askerî yönteme elverişliydi; şehir Vebere, Vâkım ve Güney harreleriyle çevriliydi.
+KAVRAM|💡 KAVRAM · HARRE|Düz arazileri ve bir grup tepesi bulunan uzun, geniş bir platodur. "Harre" (sıcak) diye adlandırılmasının nedeni, yüzeyinin büyük kısmının yaz aylarında platoyu aşırı sıcak hâle getiren volkanik siyah kaya ve taşlarla kaplı olmasıdır.
+B1|Bu volkanik harreler Medine'yi güney, doğu ve batıdan kuşatıyor, bir ordunun geçmesine imkân vermiyordu.
+B1|Vâkım Harresi ile Güney Harresi arasındaki boşluğu da Benî Kurayza'nın evleri ve kaleleri dolduruyordu.
+B1|Müslümanlar kuzey yönünde hendek kazarsa Medine, düşmanın saldıramayacağı **müstahkem bir adaya** dönüşecekti.
+H2|Hendeğin Kazılması
+INTRO|Hz. Peygamber ve Müslümanlar fikri benimseyip oylamaya vakit olmadığından hemen uygulamaya koyuldu.
+B1|Hendeğin tesirli olması için atların üzerinden atlayamayacağı, piyadelerin de geçemeyeceği ölçülerde olması gerekiyordu.
+TABLE|Hendeğe dair bilgi|Kitaptaki değer
+ROW|Uzunluk|Yaklaşık beş kilometre
+ROW|Derinlik|Üç metre
+ROW|Genişlik|Aşağı yukarı dört metre
+ROW|Kazı süresi|On beş gün
+ROW|Hafriyat aletleri|O sırada Hz. Peygamber'le ittifakına sadık olan Benî Kurayza'dan tedarik edildi
+ENDTABLE
+B1|Gözlem noktaları hendek boyunca uzanacak, Müslümanlar her türlü atlama teşebbüsüne anında müdahale edecekti.
+B1|Kazının hayret verici biçimde tamamlanması; sıkı bir organizasyonu, rol paylaşımını, ekiplerin entegrasyonunu, askerî saha planlamasını ve Müslümanların görevlerine adanmışlığını gösteriyordu.
+B2|Sıcak karşılaşmalara ve ferdî düellolara alışkın Arap kabileleri bunların üstesinden gelemezdi.
+B1|Hendek fikrinin altında yatan deha burada ortaya çıkıyordu; **"yenilik"** ve **"şaşırtıcılık"** unsurları sağlanmıştı.
+B1|Hz. Peygamber de kazıya katılıp çalışanlara arzu ve müjdelerle dolu bir ruh aşıladı.
+B2|Müslümanlar recez şiirleri söyleyerek uyum ve yarış içinde çalışıyordu.
+B1|Kazıdan çıkan toprak hendeğin Medine'ye bakan tarafına yığılarak ordu için koruyucu bir paravan oluşturdu.
+B2|Geçiş teşebbüslerini püskürtmek için bu tarafa çok sayıda taş da dizildi.
+H2|Şehrin Savunmaya Hazırlanması
+INTRO|Hendekle birlikte Medine'nin içi de, saldırganlardan birinin şehre girmesi ihtimaline karşı tek bir blok hâline getirildi.
+B1|Kadınıyla çocuğuyla Medine halkı da savaş çabalarına katıldı; taş taşıyor, evler arasındaki boşlukları doldurup açıklıkları kapatıyordu.
+B1|Muhkem kalelerin bir kısmı güçlendirilerek kadın, çocuk ve yaşlılar için toplu sığınaklara dönüştürüldü.
+B1|Düşmanın atları ve develeri beslenemesin diye Ird bölgesindeki arpa, mahsul ve saman toplanıp içeri alındı.
+KAVRAM|💡 KAVRAM · IRD|Medine dışındaki tarıma uygun ovalara verilen ad.
+B1|Müslüman askerlerin sayısı **üç bine** ulaşmıştı; son derece organize askerî gruplara ve belirli görev birimlerine ayrılmışlardı.
+B2|Kimi gözcülük yapıyor, kimi hendek boyunca sabit noktaları tutuyor, kimi de gece gündüz devriye geziyordu.
+B1|Diğer yönlerden sızılmasın diye **iki yüz kişilik** bir tabur da Medine'nin etrafında gezici devriye olarak görevlendirildi.
+B1|Müslümanlar Uhud'daki hataları tekrarlamadı; artık disiplini, takım çalışmasını ve liderlik hiyerarşisine uymayı öğrenmişlerdi.
+H2|Arapların Hiç Bilmediği Tuzak
+INTRO|Ahzâb orduları hedefe ulaşıp hendeği görünce şaşkına döndü.
+TABLE|Ahzâb'ın kolu|Asker sayısı
+ROW|Kureyş ve ona Süleym'den katılanlar|Dört bin
+ROW|Gatafân ve Esed|Altı bin
+ENDTABLE
+B1|Hendeği görür görmez "Vallahi bu, Arapların hiç bilmediği bir tuzaktır." demekten kendilerini alamadılar.
+B1|Ellerinden gelen tek şey hendeğin beri tarafında kamp kurup ne yapacaklarını düşünmekti.
+B1|Yanlarında bin at ve daha fazla sayıda deve vardı; yem olarak ise yalnızca yurtlarından getirdikleri kadarına sahiptiler.
+B2|Konaklamanın uzayacağı akıllarının ucundan bile geçmemişti.
+B2|Çevrede hayvanlarına yedirecek bir çalı parçası dahi bulamadılar; hayvanlar cılızlaşıp zayıf düşecekti.
+B1|Kitabın dipnotuna göre kuşatma hicretin altıncı yılında Rebiülevvel ayının 12'sinde, bir salı günü (Ocak 627) başladı.
+B2|Benî Kurayza'ya harekât düzenlenen Zilkade ayının 1'inde, bir cumartesi günü (24 Ocak) sona erdi.
+NOTE|Dipnottaki iki Hicrî tarih arasında yaklaşık sekiz ay vardır; bu, kitabın metnindeki kuşatmanın "yaklaşık bir ay" sürdüğü bilgisiyle ve verilen Ocak 627 tarihleriyle bağdaşmaz. Tarihler kitaptaki haliyle korunmuştur. İbn İshâk'ın rivayetinde de kuşatmanın "yirmi küsur gece, bir aya yakın" sürdüğü belirtilir (İbn Kesîr, *el-Bidâye ve'n-nihâye*, VI, 39).||وَأَقَامَ الْمُشْرِكُونَ يُحَاصِرُونَهُ بِضْعًا وَعِشْرِينَ لَيْلَةً، قَرِيبًا مِنْ شَهْرٍ
+H2|Benî Kurayza'nın İhaneti
+INTRO|Hendek Savaşı'nın en tehlikeli anı, Benî Kurayza'nın ihanet haberinin Müslüman karargâhına ulaştığı an oldu.
+B1|Hz. Peygamber, konuyu açıklığa kavuşturmaları için Evs ve Hazrec'in liderleri Sa'd b. Ubâde ile Sa'd b. Muâz'ı Benî Kurayza'ya gönderdi.
+B2|Haber doğruysa bunu ulu orta söylemeyip yalnızca kendisinin anlayacağı sembolik bir üslupla bildirmelerini tembihledi.
+B1|İki Sa'd, Benî Kurayza'nın ahdini bozduğunu gördü; onları ikna etmeye çalıştılarsa da Kurayzalılar ayak diredi.
+B2|Hz. Peygamber'e dil uzatıp Müslümanlara sövdüler ve yakında onları öldürmekle tehdit ettiler.
+B1|Karargâha dönen iki sahabi, Recî'de Hz. Peygamber'in ashabını öldüren iki kabilenin, **Adal ve Kâre**'nin adını kinaye yoluyla anarak ihaneti haber verdi.
+NOTE|Kitapta bu iki kabilenin ashabı "Maûne Kuyusu yanında" öldürdüğü yazılıdır. İbn Hişâm'daki Arapça asılda ise kinaye, Adal ve Kâre'nin Recî' ashabına, Hubeyb ve arkadaşlarına yaptığı ihanete işaret eder; kitabın Uhud bölümünde de Adal ve Kâre Recî' olayında anılır. Bu yüzden özette "Recî'" yazıldı (İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 222; Şâmile 23833/959).||عَضَلٌ وَالْقَارَّةُ، أَيْ كَغَدْرِ عَضَلٍ وَالْقَارَّةِ بِأَصْحَابِ الرَّجِيعِ، خُبَيْبٍ وَأَصْحَابِهِ
+B1|İhanet kendisine bildirilince Hz. Peygamber elbisesine bürünüp uzun süre uzanıp kaldı.
+B2|Anlaşılan, Müslümanların yüzünde öfke ve tedirginlik emareleri görmesini istememişti.
+B1|Sonra müjdeleyerek doğruldu.
+HADIS|📜 HADİS-İ ŞERÎF · KURAYZA'NIN İHANETİ KARŞISINDA MÜJDE|اللَّهُ أَكْبَرُ، أَبْشِرُوا يَا مَعْشَرَ الْمُسْلِمِينَ … أَبْشِرُوا بِفَتْحِ اللهِ وَنَصْرِهِ|"Allahu ekber! Ey Müslümanlar, Allah'ın fetih ve zaferiyle müjdelenin."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 222 (ilk cümle; Şâmile 23833/959) ve Mûsâ b. Ukbe rivayetiyle Beyhakî, *Delâilü'n-nübüvve*, III, 403 (ikinci cümle) · Türkçe: kitaptaki tercüme
+B1|İhanet haberi ortalığı sardı; münafıklar da fırsatı değerlendirip şüphe ve propaganda yaymaya başladı.
+B1|Müslümanlar derin bir tasaya düştü; Kurayza'nın Ahzâb ittifakına girmesi, Medine'nin **aşağı cihetten** açık hedef hâline gelmesi demekti.
+B2|Müşrikler, Kurayza'nın yaşadığı bölgeden şehre saldırabilecek, kadın ve çocuklar soykırıma maruz kalabilecekti.
+B2|Müslümanların iki ayrı cepheden saldıran çifte güce karşı koyacak askerî altyapısı da yoktu.
+B1|Kur'ân-ı Kerîm bu anın atmosferini anlam yüklü âyetlerle tasvir eder.
+KURAN|📖 KUR'ÂN-I KERÎM · AHZÂB 33/10|إِذۡ جَآءُوكُم مِّن فَوۡقِكُمۡ وَمِنۡ أَسۡفَلَ مِنكُمۡ وَإِذۡ زَاغَتِ ٱلۡأَبۡصَٰرُ وَبَلَغَتِ ٱلۡقُلُوبُ ٱلۡحَنَاجِرَ وَتَظُنُّونَ بِٱللَّهِ ٱلظُّنُونَا۠|"Hani onlar size hem üst tarafınızdan hem alt tarafınızdan gelmişlerdi. Hani gözler kaymış ve yürekler ağızlara gelmişti. Siz de Allah'a karşı çeşitli zanlarda bulunuyordunuz."|33/Ahzâb, 10
+H2|Fâri' Kalesi ve Medine'nin Muhafazası
+INTRO|Kurayza fiilen savaş eylemlerine başlamış, Fâri' Kalesi'nden Müslümanların kadın ve çocuklarını gözetlemeye girişmişti.
+B1|Bu, Safiyye bint Abdülmuttalib'in anlattığı ve Hassân b. Sâbit'in de yer aldığı olayda açıkça görülür.
+SOZ|💬 SAFİYYE BİNT ABDÜLMUTTALİB|"Yahudilerden bir adam bizim yanımıza geldi ve kalenin etrafında dolanmaya başladı. Benî Kurayza harp ilan etmiş ve Resûlullah (s.a.v.) ile tüm ilişkilerini kesmişti. Bizimle onların arasında bizi koruyup kollayacak hiç kimse yoktu. Resûlullah (s.a.v.) ve Müslümanlar da düşmanlarıyla karşı karşıyaydılar. Şayet birisi bize ilişecek olsa kalkıp da gelemezlerdi. Ben de 'Ey Hassân! Şu Yahudi, gördüğün gibi kalenin çevresinde dolaşıp duruyor. Vallahi ben, bu kişinin ardımızdaki Yahudilere bizi göstermeyeceğinden emin değilim. Resûlullah (s.a.v.) ve ashabı da bizimle ilgilenecek durumda değiller. İn ve onu öldür!' dedim. Hassân cevap verdi: 'Ey Abdülmuttalib'in kızı! Vallahi sen biliyorsun, ben bu işin üstesinden gelebilecek biri değildim.' Kendimi sakındım, elime bir direk geçirdim ve kaleden çıkıp onun yanına indim. Onun canını alıncaya kadar direkle vurmaya devam ettim ve ardından kaleye döndüm. 'Ey Hassân! İn ve onun teçhizatını soyup al! Beni bunu yapmaktan alıkoyan tek şey o kişinin erkek olmasıydı.' dedim. Hassân 'Onu soymaya ihtiyacım yok!' dedi."|
+B1|Casusları öldürülen Yahudiler kalelerin Müslüman ordusunca korunduğunu sandı ve aslında savunmasız olan kalelere bir daha saldırmaya cüret edemedi.
+B1|Ancak bağlılıklarının göstergesi olarak ittifaka erzak sağladılar; Müslümanlar bu erzaktan **yirmi deveye** el koydu.
+B1|Hz. Peygamber, Medine'nin güvenliğini artırmak için biri iki yüz, diğeri üç yüz kişilik iki tabura geceleri tekbir getirerek şehrin çevresinde dolaşma talimatı verdi.
+B2|Amaç, Huyey b. Ahtab'ın bin kişilik bir müşrik grubunu Kurayza mahallesinden şehre sokma çabalarına karşı Yahudilere gözdağı vermekti.
+H2|Düşman Safını Yarmak
+INTRO|Hz. Peygamber, düşman ittifakını dağıtmak ve safları arasına ayrılık tohumları serpmek için çabasını sürdürdü.
+B1|Bu konuda Gatafân'ı buraya getiren **menfaatçi yönü** kullandı; Uyeyne b. Hısn ile irtibata geçip kârlı bir ticaret teklif etti.
+B2|Bu ticaret Gatafân'a arzuladığı ganimeti silahlı çatışmaya girmeden sunuyor, Müslümanlar içinse üçlü ittifakı parçalama hedefine hizmet ediyordu.
+B1|İbn Hişâm'ın rivayetine göre insanların sıkıntısı şiddetlenince Hz. Peygamber, Gatafân'ın iki lideri Uyeyne b. Hısn b. Huzeyfe b. Bedr ile Hâris b. Avf b. Ebû Hârise el-Mürrî'ye haber gönderdi.
+B2|Beraberlerindekileri alıp kendisinin ve ashabının yakasından düşmeleri karşılığında onlara Medine meyvelerinin **üçte birini** teklif etti.
+B2|Anlaşma yazıldı; ancak ne şahit tutuldu ne de kesin bir azim vardı, taraflar yalnızca birbirini ikna etmeye çalıştı.
+B1|Anlaşmayı yapmak isteyince Sa'd b. Muâz ve Sa'd b. Ubâde'ye danıştı.
+HADIS|📜 HADİS-İ ŞERÎF · İKİ SA'D İLE İSTİŞARE|يَا رَسُولَ اللَّهِ، أَمْرًا نُحِبُّهُ فَنَصْنَعُهُ، أَمْ شَيْئًا أَمَرَكَ اللَّهُ بِهِ، لَا بُدَّ لَنَا مِنْ الْعَمَلِ بِهِ، أَمْ شَيْئًا تَصْنَعُهُ لَنَا؟ قَالَ: بَلْ شَيْءٌ أَصْنَعُهُ لَكُمْ، وَاَللَّهِ مَا أَصْنَعُ ذَلِكَ إلَّا لِأَنَّنِي رَأَيْتُ الْعَرَبَ قَدْ رَمَتْكُمْ عَنْ قَوْسٍ وَاحِدَةٍ، وَكَالَبُوكُمْ مِنْ كُلِّ جَانِبٍ، فَأَرَدْتُ أَنْ أَكْسِرَ عَنْكُمْ مِنْ شَوْكَتِهِمْ إلَى أَمْرٍ مَا، فَقَالَ لَهُ سَعْدُ بْنُ مُعَاذٍ: يَا رَسُولَ اللَّهِ، قَدْ كُنَّا نَحْنُ وَهَؤُلَاءِ الْقَوْمُ عَلَى الشِّرْكِ باللَّه وَعِبَادَةِ الْأَوْثَانِ، لَا نَعْبُدُ اللَّهَ وَلَا نَعْرِفُهُ، وَهُمْ لَا يَطْمَعُونَ أَنْ يَأْكُلُوا مِنْهَا تَمْرَةً إلَّا قِرًى أَوْ بَيْعًا، أَفَحِينَ أَكْرَمْنَا اللَّهُ بِالْإِسْلَامِ وَهَدَانَا لَهُ وَأَعَزَّنَا بِكَ وَبِهِ، نُعْطِيهِمْ أَمْوَالَنَا! وَاَللَّهِ مَا لَنَا بِهَذَا مِنْ حَاجَةٍ، وَاَللَّهِ لَا نُعْطِيهِمْ إلَّا السَّيْفَ حَتَّى يَحْكُمَ اللَّهُ بَيْنَنَا وَبَيْنَهُمْ، قَالَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: فَأَنْتَ وَذَاكَ. فَتَنَاوَلَ سَعْدُ بْنُ مُعَاذٍ الصَّحِيفَةَ، فَمَحَا مَا فِيهَا مِنْ الْكِتَابِ، ثُمَّ قَالَ: لِيَجْهَدُوا عَلَيْنَا|"Onlar da 'Ya Resûlullah! Bu bizim tercihimize bırakılan, hoşumuza gittiği için yaptığımız türden bir davranış mıdır yoksa Allah'ın sana emrettiği, mutlaka yerine getirmemiz gereken bir davranış mı ya da bizim iyiliğimiz için senin yaptığın bir tasarruf mu?' Hz. Peygamber 'Bu, sizin iyiliğiniz için yaptığım bir tasarruftur. Vallahi bunu yapmamın tek nedeni Arapların sizin üzerinize tek bir yaydan fırlamış ok gibi geldiklerini ve size dört bir yandan şiddetle saldırdıklarını görmüş olmamdır. İstedim ki onların cefasını bir nebze olsun sizden gidermiş olayım.' dedi. Sa'd b. Muâz söz aldı: 'Ya Resûlullah! Biz ve onlar Allah'a ortak koşan, putlara tapan insanlardık. Allah'a kulluk etmez, onu tanımazdık. Onlar Medine'nin meyvelerini ancak birine misafir olur ya da satın alır, ancak öyle yiyebilirlerdi. Allah bize İslâm'ı nasip ettikten, kendi yolunu gösterdikten ve seninle bizi yücelttikten sonra mı kalkıp mallarımızı onlara verecekmişiz? Vallahi buna hiç mi hiç ihtiyacımız yoktur. Yemin olsun ki, onlara ancak kılıç veririz. Böylece Allah bizimle onlar hakkındaki hükmünü versin.' Bu sözler üzerine Hz. Peygamber 'O hâlde bildiğini yap!' buyurdu. Sa'd sahîfeyi eline aldı ve ondaki yazıyı sildi. Sonra da 'Varsın üzerimize gelsinler.' dedi."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 223 (Şâmile 23833/960) · Türkçe: kitaptaki tercüme
+B1|Gatafân liderlerinin Medine meyvelerinin üçte birine razı olması, uzun beklemekten bezdiklerini gösterir.
+B2|Bu yüzden Huyey b. Ahtab'ın vaat ettiğinin yarısını kazandıracak bir anlaşmaya dünden hazırdı; Huyey onlara bir yıllığına Medine'nin bütün hurmalarını vaat etmişti.
+B1|Anlaşma tamamlanmadı, ama ittifakın içine ayrılık tohumları serpildi.
+B2|Bu şartlarda yapılan böyle görüşmeler samanlıktaki alev gibi gizli kalamazdı; sızması ve grupların birbirine güveninin sarsılması Müslümanların menfaatineydi.
+B1|Uyeyne ile Hâris'in karargâhlarına döndükten sonraki konuşmaları, kendilerini düşürdükleri açmazın farkına vardıklarını gösterir.
+SOZ|💬 UYEYNE B. HISN VE HÂRİS B. AVF (KARARGÂHA DÖNÜŞTE)|"Vallahi onlardan hiçbir şey alamayacağız! Adamların basireti açılmış. Yemin olsun ki, ben buraya ısrarcı bir topluluğun zoruyla geldim. Meğerse bizim buradaki bekleyişimiz hiç gözlerini korkutmamış. Üstelik Muhammed'e sunduğumuz teklif Kureyş'in kulağına giderse onları yardımsız bırakıp desteğimizi çektiğimizi anlarlar. Uyeyne: 'Vallahi, durum dediğin gibi.' Hâris: 'Ama Muhammed'e karşı Kureyş'e destek olduk diye bizim çok da bir zararımız olmaz; eğer Kureyş Muhammed'e üstün gelirse artık her şeyin kaderini diğer Araplardan ayrı olarak onlar belirleyecekler, bununla birlikte ben Muhammed'in galip geleceğini görür gibiyim, vallahi Hayber Yahudilerinin hahamları, kutsal kitaplarında, Harem bölgesinden Muhammed'le aynı özellikleri taşıyan bir peygamber çıkacağını buluyorlarmış.' Uyeyne: 'Yemin olsun ki, biz buraya Kureyş'e yardım etmek için gelmedik. Şayet biz onlardan yardım dilemiş olsaydık Kureyş ne bize yardım eder ne de destek olmak için hareminden çıkardı. Fakat benim amacım, Medine'nin hurmalarına çökmekti. Bu sayede hem namımız yürüyecek hem de ganimetten faydalanmış olacaktık. Bir de buraya gelmekle Yahudi müttefiklerimize yardım etmiş olduk, bizim buraya gelmemize sebep olan onlardı.' Hâris: 'Vallahi Evs ve Hazrec kılıç dışında her şeyi reddetti. Geriye onlardan tek bir adam kaldığı sürece bu hurmalar için savaşacaklardır. Kuşkusuz çevre araziler kuraklaştı, develer ve atlar helak oldu.' Uyeyne: 'Hiçbir şey yok.' Yerlerine geldiklerinde Gatafânlılar onların yanına geldi ve 'Ne olup bitti?' diye sordular. Onlar da 'İş tamamına ermedi. Biz basiretli ve arkadaşları (Hz. Peygamber) uğruna kendilerini feda eden bir toplulukla karşılaştık. Doğrusu hem biz hem de Kureyş helak olduk. Kureyş, Muhammed'le hiç görüşmeden arkasını dönüp gidecek, Muhammed'in ateşi Benî Kurayza'yı yakacak. Ardımızı dönüp gidince onların üzerine çökecek ve teslim olana dek onları kuşatacaktır.' dediler. Hâris: 'Uzak olsunlar! Uzak! Muhammed bize Yahudilerden daha sevimlidir.' dedi."|Vâkıdî, *el-Meğâzî*, II, 480
+H2|Soğuk, Açlık ve Korku
+INTRO|Kuşatma uzadıkça Müslümanlar hem dışarıdan gelen saldırılarla hem içeride yayılan söylentilerle boğuştu.
+B1|Müşriklerin atlı birliklerle vur-kaç taktiği uygulayarak hendeği geçme girişimleri gece gündüz sürüyordu.
+B1|Müslümanlar taş ve oklarla karşılık verip onları püskürtüyor, şiddetli soğuk ve açlık altında hendeği nöbetleşe gözetliyordu.
+B1|Kurayza'nın düşmanca faaliyetleri ile münafıkların söylentileri de gittikçe artıyordu.
+B1|İnsanların korkusu daha önce hiç alışık olmadıkları boyutlara ulaşmıştı.
+SOZ|💬 ÜMMÜ SELEME|"İçinde savaş ve korku bulunan çok sayıda savaşta Hz. Peygamber'le birlikte bulundum; Müreysî', Hayber, Hudeybiye, Mekke'nin fethi ve Huneyn… Bunların hiçbiri Resûlullah (s.a.v.) için Hendek Savaşı kadar yorucu, bizim için de onun kadar korkutucu değildi. Müslümanlar Harece ağacına (dalları çok olan bir ağaç) benziyorlardı. Benî Kurayza'nın çoluk çocuğumuza bir zarar vermeyeceğinden emin olamıyorduk. Medine sabaha kadar korunuyor ve sabahlara kadar Müslümanların tekbir sesleri işitiliyordu."|Vâkıdî, *el-Meğâzî*
+B1|Kur'an bu durumu en güzel şekilde, yukarıda geçen Ahzâb 33/10 âyetiyle betimler.
+H2|Nuaym b. Mes'ûd Rolünün Gerçek Yüzü
+INTRO|Siyer kitaplarının çoğu, ittifakın dağılmasında Nuaym b. Mes'ûd el-Eşcaî'nin rolüne işaret eder.
+B1|Bu kitaplar, Nuaym'ın ittifaktaki gruplar arasında etkili bir oyun çevirdiğini onun dilinden anlatan bir rivayet aktarır.
+B1|Yazar, Hz. Peygamber'in Kureyş ile Benî Kurayza arasındaki ittifakı nasıl parçaladığını anlamak için bu rivayeti Vâkıdî'nin *Meğâzî*'sinden nakleder.
+B1|Nuaym anlatır ki Benî Kurayza şeref ve mal sahibiydi; kendileri ise hurma bahçesi ve üzüm bağı olmayan, koyun ve deveyle uğraşan Araplardı.
+B2|Ka'b b. Esed'in yanında birkaç gün misafir kalır, bineğine yüklenen hurmayla ailesine dönerdi.
+B1|Ahzâb harekete geçtiğinde Nuaym eski dini üzere kavmiyle birlikteydi; Resûlullah (s.a.v.) ise bilge bir insandı.
+B2|Gruplar kalacakları kadar kaldı; sonunda verimli araziler çoraklaştı, develer ve atlar helak oldu.
+B1|Allah kalbine İslâm'ı yerleştirdi; Müslümanlığını kavminden gizleyip yola çıktı ve akşamla yatsı arasında Resûlullah'ın yanına ulaştı.
+B2|Hz. Peygamber namaz kılıyordu; Nuaym'ı görünce oturdu.
+HADIS|📜 HADİS-İ ŞERÎF · NUAYM İLE KONUŞMA|مَا جَاءَ بِك يَا نُعَيْمُ؟ قُلْت: إنّي جِئْت أُصَدّقُك وَأَشْهَدُ أَنّ مَا جِئْت بِهِ حَقّ، فَمُرْنِي بِمَا شئت يا رسول الله، فوالله لَا تَأْمُرُنِي بِأَمْرٍ إلّا مَضَيْت لَهُ، قَوْمِي لَا يَعْلَمُونَ بِإِسْلَامِي وَلَا غَيْرُهُمْ. قَالَ: مَا اسْتَطَعْت أَنْ تُخَذّلَ النّاسَ فَخَذّلْ! قَالَ، قُلْت: أفعل، ولكن يَا رَسُولَ اللهِ أَقُولُ فَأَذِنَ لِي. قَالَ: قُلْ مَا بَدَا لَك فَأَنْتَ فِي حِلّ|"'Seni hangi rüzgâr attı ey Nuaym?' dedi. Ben de 'Seni tasdik ederek ve senin getirdiğin dinin hak olduğuna şahitlik ederek geldim. Bana dilediğini emret ey Allah'ın Resûlü! Vallahi ne emredersen yerine getiririm. Müslüman olduğumu ne kavmim ne de başkaları bilmiyor.' dedim. Resûlullah (s.a.v.) 'O insanları gücün yettiğince başarısızlığa sevk et.' dedi. Ben de 'Yapacağım! Ancak bana söz söyleme yetkisi ver ey Allah'ın Resûlü!' dedim. Resûlullah (s.a.v.) 'Dilediğini söyle, serbestsin.' dedi."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 480-481 (Şâmile 23680/520-521) · Türkçe: kitaptaki tercüme
+B1|Rivayete göre Nuaym bundan sonra Benî Kurayza ile görüşüp Kureyş'in direnci konusunda zihinlerinde kuşku uyandırdı, kalplerine şüphe tohumları ekti.
+B1|Sonra Ebû Süfyân'ın yanına gidip onu da Kurayza'nın duruşu konusunda şüpheye düşürdü; Kurayzalıların Hz. Peygamber'e verdikleri sözü bozduklarına pişman olduklarını söyledi.
+B1|Benî Kurayza, duruşunu değiştirmeyeceğinin güvencesi olarak Kureyş'ten rehin isteyince ittifak bozuldu.
+B1|Yazara göre bu rivayette belli bir şahsın rolü abartılmıştır.
+B2|Hendek'teki hadiseler tek bir adamın oynayacağı rolden çok daha karmaşıktır; bir dizi sürpriz, tahkim, icraat ve müzakerenin birleşmesinden oluşur.
+B2|Bir kişinin rolü olsa bile birçok adımda gerçekleşir ve tek bir kişiye bağlanmaz; hele bu kişi Gatafân ordusuyla gelen Nuaym ise.
+H2|Zührî ve Hz. Âişe Rivayetleri
+INTRO|Yazara göre Zührî'nin naklettiği rivayet hem daha ayrıntılı hem senet bakımından daha kuvvetlidir ve Nuaym'ın durumunu daha iyi anlatır.
+B1|Rivayeti, siyer râvileri arasında zabt kriterini taşımada en önde gelen isim olan Zührî'den Abdürrezzâk es-San'ânî *el-Musannef*'inde aktarır.
+B1|Zührî'nin İbn Müseyyib'den naklettiğine göre bu sırada her iki tarafın güvendiği ve iki tarafla da anlaşmalı olan Nuaym çıkageldi.
+B1|Nuaym, Uyeyne ve Ebû Süfyân'ın yanındayken Benî Kurayza elçisinin gelip "Sebat ediniz, biz Müslümanlara kendi bölgelerinde muhalefet edeceğiz." dediğini haber verdi.
+HADIS|📜 HADİS-İ ŞERÎF · NUAYM'A VERİLEN CEVAP|قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: فَلَعَلَّنَا أَمَرْنَاهُمْ بِذَلِكَ، وَكَانَ نُعَيْمٌ رَجُلًا لَا يَكْتُمُ الْحَدِيثَ، فَقَامَ بِكَلِمَةِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَجَاءَهُ عُمَرُ فَقَالَ: يَا رَسُولَ اللَّهِ إِنْ كَانَ هَذَا الْأَمْرُ مِنَ اللَّهِ فَأَمْضِهِ، وَإِنْ كَانَ رَأَيًا مِنْكَ فَإِنَّ شَأْنَ قُرَيْشٍ وَبَنِي قُرَيْظَةَ أَهْوَنُ مِنْ أَنْ يَكُونَ لِأَحَدٍ عَلَيْكَ فِيهِ مَقَالٌ، فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: عَلَيَّ الرَّجُلَ، رُدُّوهُ، فَرَدُّوهُ فَقَالَ: انْظُرِ الَّذِي ذَكَرْنَا لَكَ، فَلَا تَذْكُرْهُ لِأَحَدٍ|"Hz. Peygamber de 'Belki de Benî Kurayza'ya böyle davranmasını biz emretmişizdir.' dedi. Nuaym, ağzında söz tutamayan biriydi, Hz. Peygamber'in bu sözü üzerine derhal kalktı. Sonra Ömer, Hz. Peygamber'in yanına gelerek 'Ey Allah'ın Resûlü! Bu, Allah'tan gelen bir emirse, uygula! Ama senin şahsi görüşünse bil ki, Kureyş'in ve Benî Kurayza'nın şu anki durumu, birinin senin hakkında kötü söz söylemesinden iyidir.' dedi. Bunun üzerine Hz. Peygamber 'O adamı getirin.' dedi ve getirdiler. Hz. Peygamber 'Sana söylediklerimiz hakkında dikkatli ol, kimseye bundan söz etme.' dedi."|Arapça lafız: Abdürrezzâk, *el-Musannef*, V, 368 (nr. 9737; Şâmile 13174/10504) · Türkçe: kitaptaki tercüme
+B1|Hz. Peygamber böylece onu tuzağa çekmişti; Nuaym çıkıp Uyeyne ile Ebû Süfyân'ın yanına gitti ve "Siz Muhammed'in gerçeğin dışında bir söz söylediğini duydunuz mu?" diye sordu.
+B2|"Hayır." cevabını alınca, Kurayza'nın durumunu anlattığında Hz. Peygamber'in verdiği cevabı onlara aktardı.
+B1|Ebû Süfyân "Eğer bu bir tuzaksa bunu anlarız." deyip Benî Kurayza'ya bir elçi gönderdi.
+B2|Elçi, Kurayza'nın sebat çağrısını ve verdiği sözü hatırlatıp teminat olarak rehin istedi.
+B1|Benî Kurayza "Cumartesi gecesi girmiştir, biz cumartesi günü hiçbir şey vermeyiz." cevabını verdi.
+B1|Bunun üzerine Ebû Süfyân yanındakilere "Siz Benî Kurayza'nın tuzağına düşmüşsünüz, kalkın gidin!" dedi.
+B1|Allah onların üzerine rüzgâr gönderip kalplerine korku saldı; rüzgâr ateşlerini söndürdü, atlarının yularlarını parçaladı.
+B2|Savaşmadan yenilmiş olarak yola koyuldular.
+B1|Râvi, bölümün sonunda geçen Ahzâb sûresinin 25. âyetinin bu duruma işaret ettiğini söyler.
+B1|Hz. Âişe'den rivayet edilen bir başka hadis de Zührî'nin rivayetini destekler.
+HADIS|📜 HADİS-İ ŞERÎF · HZ. ÂİŞE'NİN RİVAYETİ|كَانَ نُعَيْمٌ رَجُلًا نَمُومًا، فَدَعَاهُ رَسُولُ اللهِ صلى الله عَلَيْهِ وَسَلَّمَ. فَقَالَ: إِنَّ يَهُودَ قَدْ بَعَثَتْ إِلَيَّ: إِنْ كَانَ يُرْضِيكَ عَنَّا أَنْ تَأْخُذَ رِجَالًا رَهْنًا مِنْ قُرَيْشٍ وَغَطَفَانَ، مِنْ أَشْرَافِهِمْ، فَنَدْفَعَهُمْ إِلَيْكَ، فَتَقْتُلَهُمْ، فَخَرَجَ مِنْ عِنْدِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَأَتَاهُمْ، فَأَخْبَرَهُمْ ذَلِكَ. فَلَمَّا وَلَّى نُعَيْمٌ، قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: إِنَّمَا الْحَرْبُ خَدْعَةٌ|"Nuaym laf taşıyan bir adamdı. Resûlullah (s.a.v.) onu çağırarak şöyle dedi: 'Yahudiler bana haber göndermişler; 'Eğer Kureyş ve Gatafân'ın eşrafından birtakım kimseleri rehin olarak alman bizden razı olmanı sağlayacaksa onları sana verelim, öldürürsün.' diyorlar.' Bu sözler üzerine Nuaym onun huzurundan çıktı ve onlara giderek haberi yetiştirdi. Nuaym arkasını dönüp gittiğinde Hz. Peygamber 'Savaş hiledir.' buyurdu."|Arapça lafız: Beyhakî, *Delâilü'n-nübüvve*, III, 447 (Şâmile 7478/1544) · Türkçe: kitaptaki tercüme
+H2|Nuaym'ın Gerçek Rolü
+INTRO|Yazara göre son günlerdeki olayların nesnel analizi, ittifakın çöküşünün Nuaym'ın çabasıyla değil, Müslümanların kararlılığı ve Hz. Peygamber'in sıkı planlamasıyla gerçekleştiğini gösterir.
+B1|Yazar bu değerlendirmeyi Hz. Peygamber'in Buhârî ve Müslim'in *Sahîh*'lerinde rivayet edilen sözüyle destekler.
+HADIS|📜 HADİS-İ ŞERÎF · SAVAŞ VE HİLE|الْحَرْبُ خَدْعَةٌ|"Savaş hiledir."|Arapça lafız: Buhârî, 3030; Müslim, 1739 · Türkçe: kitaptaki tercüme
+B1|Gidişattan, gruplar arasındaki güvenin sarsılmaya başladığı açıkça anlaşılıyordu; Hz. Peygamber de Nuaym'la diyaloğu üzerinden bu şüpheleri artırmak istedi.
+B1|Nuaym söz taşıyan bir adamdı; Zührî'nin rivayetinden çıkarıldığına göre henüz Müslüman olmamıştı, fakat her iki tarafla da uzlaşma hâlindeydi.
+B2|Bir bedeviydi ve Mekke ile Medine arasında yolculuk gerektiren küçük çaplı ticaretle uğraşırdı.
+B2|Ebû Süfyân'la sıkı bağı vardı; Ebû Süfyân'ın onu Müslümanları korkutup Bedrü'l-mev'id'den caydırmak için gönderdiği daha önce anlatılmıştı.
+B2|Pek çok kaynakta adı Yahudilerle, özellikle Benî Nadîr ve Benî Kurayza ile ilişkilendirilerek anılır.
+B1|Muhtemelen Nuaym, Hz. Peygamber'e gelirken Benî Kurayza'nın ahdini bozmasına Müslümanların nasıl tepki vereceğini ölçmeyi amaçlamıştı.
+B1|Hz. Peygamber de ona bilmeceye benzeyen ve oldukça zekice bir cevap verdi.
+B2|Nuaym'ın sır tutamayacağını, aksine duyduğunu vakit kaybetmeden etrafa yayacağını biliyordu; gerçekleşen de tam olarak buydu.
+B1|Kurayza'nın sadakatinden zaten şüphe duyan Ebû Süfyân haberi duyunca doğruluğunu sınamak için Kurayza'dan rehin istedi.
+B1|Kurayza cumartesi gününü mazeret gösterip isteği cevapsız bıraktı; böylece iki taraf arasındaki ayrılık büyüdü ve ittifak çöktü.
+H2|Kim Kimi Muhasara Ediyor?
+INTRO|Kuşatma uzadıkça ittifakın morali çöktü ve kuşatan ordu kendi açmazına hapsoldu.
+B1|İttifakın moralini alt üst eden birkaç sebep bir araya geldi.
+TABLE|İttifakın moralini bozan etken|Kitaptaki açıklama
+ROW|Müslümanların direnci|Yaklaşık bir ay süren direnç ve kararlılık
+ROW|Siyasi manevralar|Gatafân liderleriyle yapılan müzakerede görüldüğü gibi ittifakı dağıtmayı hedefleyen girişimler
+ROW|Ablukanın maliyeti|Ahzâb için kuşatmanın maliyetinin yükselmesi
+ROW|Benî Kurayza'nın tereddüdü|Kapılarını müşriklere açma konusundaki tereddüt
+ROW|Tabiat şartları|Şiddetli rüzgâr ve soğuk
+ENDTABLE
+B1|On bin savaşçıdan oluşan büyük ordunun komutanları, bu savaşın üstesinden birkaç gün sürecek bir yürüyüşle geleceklerini sanmıştı.
+B2|Hesaba katmadıkları hendek onları hazırlıksız yakaladı; yaklaşık bir ay boyunca kurak bir araziye karargâh kurmak zorunda kaldılar.
+B2|Hendek yüzünden ileri gidemiyor, yenilgiden çekindikleri için de geri dönemiyorlardı.
+B2|Beldelerinin sıcağına alışkın Mekkeliler soğuk bir kış mevsimi geçiriyordu.
+B1|Zaman ufkunda tıkanan bu ordu Müslümanları kuşatamıyor, aksine kendisi kuşatma altında kalıyordu.
+B1|Kendi topraklarında savaşan Müslümanların ise kuşatma ne kadar uzarsa, erzak ne kadar azalırsa azalsın direnmekten başka çaresi yoktu; yenilginin yok edici olacağını biliyorlardı.
+B1|Ahzâb'ın tek ümidi Benî Kurayza'yı hemen savaşa girmeye ikna etmekti; fakat Kurayza birtakım haklı nedenlerle savaşa girmekte isteksizdi.
+B2|Gerekçe olarak cumartesinin kendi nezdlerindeki saygınlığını ve o gün dinî nedenlerle hiçbir iş yapmadıklarını öne sürdüler.
+B1|Ebû Süfyân sinirlendi ve Kurayza'yla yaptıkları ittifaka güvenilemeyeceğini fark etti.
+B1|Allah o gece müşriklerin karargâhına sert rüzgârlar gönderince Ebû Süfyân yenilgi kadehini yudumlamaya ve derhal geri dönmeye karar verdi.
+SOZ|💬 EBÛ SÜFYÂN (DÖNÜŞ KARARI)|"Ey Kureyşliler! Siz burada kalıcı değilsiniz. Develer ve atlar helak oldu, arazi de çoraklaştı. Benî Kurayza da bize verdiği sözü yuttu. Bir de şu fırtınadan çektiğimizi gördünüz. Ben yola çıkıyorum, varın siz de çıkın."|İbn Sa'd, *et-Tabakâtü'l-kübrâ*
+B1|Ebû Süfyân ayağa kalkıp dizi bağlı devesine bindi; devesine vurunca hayvan üç ayak üzerinde sıçradı, ipini ancak hayvan ayağa kalktıktan sonra çözdüler.
+B1|İnsanlar yolculuğa başladı; Ebû Süfyân devesinden inip ordudan geride kalanlar azalana kadar ayakta bekledi.
+B1|Amr b. Âs ile Hâlid b. Velîd iki yüz süvariyle geride kaldı; böylece hem askerleri sürüp götürecek hem de takip edilme korkusunu onlardan giderecekti.
+B1|Bölüm, Ahzâb sûresinin 25. âyetiyle kapanır.
+KURAN|📖 KUR'ÂN-I KERÎM · AHZÂB 33/25|وَرَدَّ ٱللَّهُ ٱلَّذِينَ كَفَرُواْ بِغَيۡظِهِمۡ لَمۡ يَنَالُواْ خَيۡرٗاۚ وَكَفَى ٱللَّهُ ٱلۡمُؤۡمِنِينَ ٱلۡقِتَالَۚ وَكَانَ ٱللَّهُ قَوِيًّا عَزِيزٗا|"Allah, inkâr edenleri, hiçbir hayra ulaşmaksızın kin ve öfkeleriyle geri çevirdi. Allah, savaşta müminlere kâfi geldi. Allah, kuvvetlidir, mutlak güç sahibidir."|33/Ahzâb, 25
