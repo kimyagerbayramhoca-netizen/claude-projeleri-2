@@ -1,0 +1,409 @@
+H1|İSLAM ÜMMETİNİN ŞAHLANIŞI
+H2|Kureyş'in İki Dayanağı: Îlâf ve Kâbe
+INTRO|Kureyş, Araplar arasındaki konumunu Beyt-i Haram'a borçluydu; Hz. Peygamber'in Kureyş stratejisi de bu iki dayanağa göre şekillendi.
+B1|Bölüm, Fetih sûresinin ilk âyetiyle açılır.
+KURAN|📖 KUR'ÂN-I KERÎM · FETİH 48/1|إِنَّا فَتَحۡنَا لَكَ فَتۡحٗا مُّبِينٗا|"Biz sana doğrusu apaçık bir fetih ihsan ettik."|48/Fetih, 1
+B1|Kureyş, Araplar arasındaki konumunu "Beyt-i Haram" (Kâbe) sayesinde elde etmişti; Kâbe ona **sidâne** onurunu, Harem de yarımadada kaybolmuş güvenlik ortamını bahşetmişti, bunlar olmasaydı esamesi okunmayan marjinal bir kabile olurdu.
+B1|Bütün bunlar, Mekke'nin sahra ötesi bir ticaret merkezi rolünü üstlenmesiyle ve çevredeki bölgesel güçlerle yaptığı **îlâf** anlaşmalarıyla bağlantılıydı.
+B2|Kâbe ve Harem olmasaydı Mekke, tarımın, hayvancılığın ve ticaretin olmadığı bir vadi olarak kalmaya devam ederdi.
+KAVRAM|💡 KAVRAM · SİDÂNE VE ÎLÂF|Sidâne, Kureyş'in yürüttüğü Kâbe'nin hizmetinde bulunma görevidir. Îlâf, Mekke'nin çevredeki bölgesel güçlerle yaptığı ve Kureyş kervanlarının önünde ticaret yollarını açan anlaşmalardır.
+B1|Kur'an, inmeye başladığı ilk günlerde Kureyş sûresiyle bu duruma dikkat çekmişti.
+KURAN|📖 KUR'ÂN-I KERÎM · KUREYŞ 106/1-4|لِإِيلَٰفِ قُرَيۡشٍ ۝١ إِۦلَٰفِهِمۡ رِحۡلَةَ ٱلشِّتَآءِ وَٱلصَّيۡفِ ۝٢ فَلۡيَعۡبُدُواْ رَبَّ هَٰذَا ٱلۡبَيۡتِ ۝٣ ٱلَّذِيٓ أَطۡعَمَهُم مِّن جُوعٖ وَءَامَنَهُم مِّنۡ خَوۡفِۭ ۝٤|"Kureyş'e kolaylaştırıldığı, evet, kış ve yaz seyahatlerini onlara kolaylaştırıldığı için onlar, kendilerini açlıktan doyuran ve her çeşit korkudan emin kılan şu evin Rabbine kulluk etsinler."|106/Kureyş, 1-4
+B1|Kureyş sûresi, veciz âyetleriyle Hz. Peygamber'in Kureyş'le mücadelesine ışık tutan stratejik yönlendirmeler bakımından en zengin sûrelerdendir.
+B1|Sûre, Kureyş'in zenginliğinin ve güvenliğinin iki sacayağına dikkat çeker.
+B2|Birincisi, Kureyş kervanlarının önünde ticaret yollarını açan îlâftır.
+B2|İkincisi, Kureyş'i başka kabileleri kuşatan güvenlik risklerinden uzak tutan Kâbe'dir.
+B1|Kureyş sûresi hicretten Mekke'nin fethine kadar Hz. Peygamber'in Kureyş stratejisine yol gösterdi; bu mücadele iki merhalede yürüdü.
+TABLE|Merhale|Hedef|Yöntem ve sonuç
+ROW|Hicretten Hudeybiye'ye|Kureyş'in îlâfı|Medine îlâfı kuruldu, Kureyş'in sahil kabileleriyle ittifakları hedef alındı ve kervanların izi sürüldü; yaz ve kış seyahatleri aksadı, Kureyş ekonomik ablukaya girdi ve ayrıcalığının ilk sütunu sarsıldı.
+ROW|Hudeybiye'den Mekke'nin fethine|Kureyş ayrıcalığının ikinci sütunu, Kâbe|Hz. Peygamber Kureyş'in sidâne görevini, Kureyş inadına karşı dâhice bir karşılaşmanın kamuflajına dönüştürdü; bu karşılaşma Kureyş'in inadını kırıp onu İslami oluşumu tanımaya zorladı.
+ENDTABLE
+H2|Harem'e Girme Özgürlüğü İlkesi
+INTRO|Araplar Kureyş'in Harem'deki konumunu kabul ediyordu; ama bu konumun, savaşlar ve çekişmelerle yerleşmiş bağlayıcı bir bedeli vardı.
+B1|Araplar Kureyşlilerin "Allah'ın ahalisi ve Harem'in hizmetkârları" olduğunu kabul ediyordu.
+B1|Bu konumun bedeli, ister Kureyş'in müttefiki ister düşmanı olsun, Harem'e hac veya umre için gelen hiç kimseye mâni olunmamasıydı.
+B1|Bu örtük sözleşmenin ihlali Kureyş'in Kâbe hizmetindeki meşruiyetini sarsar ve Araplara Harem'in Kureyş'in elinde ödüllendirme ya da cezalandırma aletine dönüştüğü mesajını verirdi; hiçbir Arap bunu kabullenmezdi.
+B1|Kureyş'in çok sayıda düşmanı ve maziye dayanan husumetleri vardı.
+B2|Kusay onları Mekke'den kovup üzerlerine Kureyş egemenliğini kurmadan önce Kâbe'nin hizmetkârı olan Huzâalılar bunlardan biriydi.
+B2|Kays Aylân kabileleri, yani Hevâzin, Sakîf, Gatafân ve Süleym de Ficâr Savaşları'nda Kureyş'le çarpışmışlardı.
+B1|Dolayısıyla Kâbe'yi ziyaret özgürlüğü Kureyş'in lütfettiği bir seçenek değil, savaş ve çekişmelerle yerleşmiş bağlayıcı bir sözleşmeydi.
+B2|Arap kabileleri Kureyş'in Mekke liderliğini ancak bu sözleşmeye riayet edip onu koruması hâlinde tanırdı.
+B2|Anlaşma bu yönüyle günümüzdeki uluslararası ortak yasalara benzemekteydi.
+B1|Bu ilke, Hz. Peygamber'in Kureyş stratejisinin ikinci aşamasında Kureyş'i büyük bir açmaza sokan girişimde kullanılacaktı.
+H2|Umre Yolculuğu ve Kureyş'in İkilemi
+INTRO|Hz. Peygamber'in yalnızca yolcu silahıyla çıktığı umre yolculuğu Kureyş'i iki zor seçenekle baş başa bıraktı.
+B1|Hz. Peygamber hicretin altıncı yılının Zilkadesinde, yanında yolcu silahından başka silah olmaksızın umre için Mekke'ye hareket etmeye karar verdi; ashabından yaklaşık **bin dört yüz kişi** ona eşlik etti.
+B1|Umrenin bütün ritüellerini ve dış emarelerini eksiksiz yerine getiriyor; kurbanlık hayvanlar (hedy) götürüyor, ihram giyiyor ve yüksek sesle telbiye getiriyorlardı.
+B1|Peki Kureyş ne yapacaktı? Önünde iki zor seçenek vardı.
+TABLE|Kureyş'in seçeneği|Sonucu
+ROW|İbadetlerini yapmalarına izin vermek|Müslümanları organize bir yapı olarak tanımış olacak, insanlar nezdinde Muhammed'i geri çevirmekten aciz ve zayıf görünecekti; Kureyş'in kibri bunu hazmedemezdi.
+ROW|Yüz çevirip Müslümanlara engel olmak|Harem işlerindeki yetkisi meşruiyetini yitirecek, bütün Araplar da buna karşı çıkacaktı; Kureyş bundan çekiniyordu.
+ENDTABLE
+B1|Hz. Peygamber onları üstesinden gelemeyecekleri bir ikileme sokmuştu; onları bundan kurtaracak tek kişinin kendisi olduğunu biliyordu ve yakında bir çözüm sunacaktı.
+B1|Yolculuğa bir tören havası eşlik ediyordu; Müslümanlar manevi merkezlerine ve namazdaki kıblelerine varacaklarını hissediyordu.
+B1|Kıble Beytülmakdis'ten Kâbe'ye çevrileli dört yılı aşkın bir süre geçmişti; Allah onlara razı oldukları, can attıkları bir kıble seçmişti.
+NOTE|Kitapta bu süre "beş yıl" diye geçer. Buhârî'nin rivayetine göre Hz. Peygamber Medine'ye geldikten sonra on altı ya da on yedi ay Beytülmakdis'e doğru namaz kılmıştır (Buhârî, 40); Hudeybiye yolculuğu ise hicretin altıncı yılının Zilkadesindedir. Aradaki süre dört yılı biraz aşar.||وَأَنَّهُ صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ شَهْرًا، أَوْ سَبْعَةَ عَشَرَ شَهْرًا
+KURAN|📖 KUR'ÂN-I KERÎM · BAKARA 2/144|قَدۡ نَرَىٰ تَقَلُّبَ وَجۡهِكَ فِي ٱلسَّمَآءِۖ فَلَنُوَلِّيَنَّكَ قِبۡلَةٗ تَرۡضَىٰهَاۚ فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِۚ وَحَيۡثُ مَا كُنتُمۡ فَوَلُّواْ وُجُوهَكُمۡ شَطۡرَهُۥۗ|"(Ey Muhammed!) Biz senin çok defa yüzünü göğe doğru çevirip durduğunu (vahiy beklediğini) görüyoruz. (Merak etme) elbette seni, hoşnut olacağın kıbleye çevireceğiz. (Bundan böyle), yüzünü Mescid-i Haram yönüne çevir. (Ey Müslümanlar!) Siz de nerede olursanız olun, (namazda) yüzünüzü hep onun yönüne çevirin…"|2/Bakara, 144
+B1|Müslümanlar bu kıbleye kavuşma yolundaydılar; onu Kureyş'in putperestliğinden kurtarıp yeniden İbrâhim'in hanîf dinine uygun hâle getirmeyi hayal ediyorlardı.
+B1|Kur'an da İbrâhimî mirasa onların daha fazla hak sahibi olduğunu ortaya koyuyordu.
+KURAN|📖 KUR'ÂN-I KERÎM · ÂL-İ İMRÂN 3/68|إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ وَٱللَّهُ وَلِيُّ ٱلۡمُؤۡمِنِينَ|"Doğrusu İbrahim'e en yakın olanlar, ona uyanlar, bu Peygamber ve inananlardır. Allah müminlerin dostudur."|3/Âl-i İmrân, 68
+NOTE|Kitapta bu âyetin atfı Âl-i İmrân 3/64 diye verilmiştir; aktarılan meal sûrenin 68. âyetine (3/68) aittir.
+B1|Hz. Peygamber Mekke'ye gidişinde Kureyş putperestliğiyle değil, kurucu İbrâhim'in mirasıyla iletişim kuruyordu.
+H2|Silahsız Yolculuk ve Fethin Anlamı
+INTRO|Hz. Peygamber yolcu silahı dışında silah almayı reddetti; çünkü Mekke'nin fethini kaba kuvvetle değil, yeni bir dönemin kapısı olarak düşünüyordu.
+B1|Sahâbîlerin bir kısmı Hz. Peygamber'e yanına silah almasını önerdi.
+B2|Kastettikleri zırh, mızrak, kalkan, halkalı zırh ve miğfer gibi savaş teçhizatıydı; kılıç ve hançer yolcu eşyası sayılır, savaş hazırlığı kabul edilmezdi.
+B1|Hz. Peygamber yolcu silahından fazlasını almayı reddetti; onun Mekke'yi fethetmeye niyetli olduğunu düşünen Müslümanlar bunu garipsedi.
+B2|Neden olmasın ki? Mekke zayıf durumdaydı ve ona saldırmak gerçekten mümkündü.
+B1|Ancak Hz. Peygamber'in stratejisi, buna yetecek güce sahip olsa bile Mekke'yi kaba kuvvetle fethetmek değildi.
+B1|Sahâbe onun Mekke'ye fatih olarak gireceğini düşünürken o, ileri görüşlü değerlendirmelerle enerjisini iki taraf için de kabul edilebilir bir çözüme harcıyordu.
+B2|Çünkü o bir peygamberdi, âlemlere rahmetti ve ne pahasına olursa olsun zafer derdine düşmezdi.
+B2|Hedefi önce Arapların, ardından bütün cihanın Müslüman olmasıydı; Araplar Kureyş'e ibret nazarıyla baktığından Kureyş'in İslam'ı benimsemesi bütün Arapların Müslüman olmasını etkilerdi.
+B2|Ayrıca Harem'in bir saygınlığı vardı; İbrâhim'in hanîf dininin vârisi olacak bir dinin Mekke'deki dönemi kan ve şiddetle başlayamazdı.
+B1|Hz. Peygamber gözünü Mekke'nin fethinin çok ötesine dikmişti; fetih, daveti önce Araplar, sonra bütün cihan arasında yayma yolunda önemli bir adımdı.
+B2|Bu yüzden fetih yeni bir dönem başlatmalı ve bu dönemin gerektirdiği bütün sembollerle yüklü olmalıydı.
+B2|Fetih Kureyş karşısında ezici bir zafer değil, açık görüşlü "yeni"nin sığ görüşlü "eski" karşısındaki galibiyetiydi.
+B2|Fetih, Hz. Peygamber'le savaşmış ve onu Mekke'den çıkarmış olsa bile dileyen herkesin girdiği bir kapıydı.
+B1|Hz. Peygamber'in stratejisinde fetih, ezici çatışmanın girdabından dostane savunma sahasına çıkan bir dünyanın geniş başlığıydı.
+B2|Bu nedenle Mekke'nin fethi konusunda aceleci davranmıyordu; fetih etkenleri nebevî anlamda henüz tamamlanmamıştı.
+B2|Şimdilik yalnızca umreci olduğunu ve bu yüzden silah taşımayı hoş görmediğini vurguluyordu; stratejisinin büyük başarısı sonra görülecekti.
+B1|Hz. Peygamber bundan sonraki bütün davranışlarıyla Araplara ve Kureyş'e savaş niyeti taşımadığını, niyetinin yalnızca umre olduğunu gösterdi.
+B2|Mescid-i Nebevî'de ihrama girdi, devesi Kasvâ'ya bindi ve kurbanlık develere umre şiarı olan işaretin konulmasını emretti.
+B2|Araplar bunları hac ve umrenin şiarlarından sayardı; ihramlı ve kurbanlık sevk eden bu topluluğu gören herkes umreye gittiklerini anlardı.
+B1|Tedbir olarak yolu kontrol edip pusuya karşı güvenliği sağlayan yirmi kişilik bir atlı birliğini önden gönderdi.
+B1|Büsr b. Süfyân el-Huzâî'yi de Kureyş'in tepkisini ölçüp haber getirmesi için gözcü olarak Mekke'ye yolladı.
+B1|Müslümanlar, Benî Bekr, Cüheyne ve Müzeyne gibi Müslüman olmayan pek çok kabilenin yurdundan geçip onları yanlarına davet etti.
+B2|Kabileler meşguliyetlerini mazeret olarak öne sürdü ve kendi aralarında şöyle konuştu.
+SOZ|💬 YOL ÜZERİNDEKİ KABİLELER|"Muhammed bizi savaşa hazır, at ve silahlarla donanmış bir kavme karşı savaşmak amacıyla götürmeyi mi arzuluyor? Muhammed ve ashabının sayısı yüz kişi bile değil, bu seferlerinden asla dönemeyecekler."|Vâkıdî, *el-Meğâzî*, II, 574
+B1|Yazara göre bu kabileler yanlış hesaplarını yakında anlayacaktı; az sayıdaki Müslümanlar çok geçmeden onurla ve apaçık bir fetihle döneceklerdi.
+H2|Mekke'de Yeni Liderlik
+INTRO|Haberi alan Kureyş Dârünnedve'de toplandı ve nebevî stratejinin beklediği gibi bir açmaza düştü.
+B1|Kureyş'in kibri, bedeli ne olursa olsun Hz. Peygamber'in umre için Mekke'ye girmesine müsamaha göstermeyecekti.
+SOZ|💬 DÂRÜNNEDVE'DE TOPLANAN KUREYŞLİLER|"Muhammed ordusuyla birlikte umre için Mekke'ye girmeyi ve Arapların onun haberini işiterek buraya zorla girdiğini zannetmelerini istiyor, zaten aramızdaki savaştan da haberleri var. Vallahi bizde açılıp kapanan bir tek göz kaldığı sürece bu arzusu asla gerçekleşmeyecektir! Görüşünüzü deyin!"|Vâkıdî, *el-Meğâzî*, II, 579
+B1|Kureyşliler konuyu görüş sahiplerinden bir heyete bırakmaya karar verdi; heyet Safvân b. Ümeyye, Süheyl b. Amr ve İkrime b. Ebû Cehil'den oluşuyordu.
+NOTE|Vâkıdî'nin matbu metninde (II, 579) heyetteki üçüncü kişinin adı "Sehl b. Amr" diye geçer; kitap bu ismi Süheyl b. Amr olarak almıştır. Kitabın ifadesi korunmuştur.||صَفْوَانَ بْنِ أُمَيّةَ، وَسَهْلِ بْنِ عَمْرٍو، وَعِكْرِمَةَ بْنِ أَبِي جَهْلٍ
+SOZ|💬 SAFVÂN B. ÜMEYYE VE KUREYŞ|"Safvân, 'Size danışmadan bir konuda kesin karar verecek değiliz. Kürâu'l-Gamîm'e metanetli bir adamın başkanlık ettiği iki yüz atlının gönderilmesinin uygun olacağını düşünüyoruz.' dedi. Kureyş, 'Görüşünüz pek isabetli.' diye yanıtladı."|Vâkıdî, *el-Meğâzî*, II, 579
+NOTE|Kitapta Kürâu'l-Gamîm'e gönderilmesi önerilen birlik "yüz kişi" diye geçer. Vâkıdî'nin metninde Safvân'ın teklifi iki yüz atlıdır; Büsr b. Süfyân'ın Hz. Peygamber'e getirdiği haberde de Hâlid b. Velîd'in emrindeki süvari iki yüz attır (Vâkıdî, *el-Meğâzî*, II, 579-580; Şâmile 23680/619-620).||نَرَى أَنْ نُقَدّمَ مِائَتَيْ فَارِسٍ إلَى كُرَاعِ الْغَمِيمِ وَنَسْتَعْمِلَ عَلَيْهَا رَجُلًا جَلْدًا||وَقَدّمُوا الْخَيْلَ عَلَيْهَا خَالِدُ بْنُ الْوَلِيدِ، مِائَتَيْ فَرَسٍ
+B1|Süvarilerin başına İkrime b. Ebû Cehil'i geçirdiler; Hâlid b. Velîd olduğu da söylenmiştir.
+B1|Kureyş, emrine boyun eğen Ehâbîş'i yardıma çağırdı ve Sakîf'i de kendi yanına çekti.
+B1|Hâlid b. Velîd'i atlıların başında bıraktılar ve Vezer Veza' dağına kadar tepelere, başlarında Hakem b. Abdümenâf'ın bulunduğu on gözcü yerleştirdiler.
+B2|Gözcüler birbirlerine kısık sesle "Muhammed şöyle şöyle yaptı" diye haber veriyor, haber sonunda Beldah'taki Kureyş'e ulaşıyordu.
+B2|Beldah, Kureyş'in çocukları ve kadınlarıyla gelip karargâh kurduğu bir Mekke vadisidir.
+B1|Yazar burada iki önemli noktaya dikkat çeker.
+B2|Birincisi, Kureyş'in temel sorunu Hz. Peygamber'in Mekke'ye girmesiydi; bu, prestijini zedeleyecek ve ona engel olamadığını zımnen itiraf etmek olacaktı, bu da Kureyş'i ikileme sokacaktı.
+B2|İkincisi, Kureyş liderliği Yeminliler İttifakı'nın ikinci kuşağına geçmişti; bu yüzden Ebû Süfyân yetkili küçük çaplı liderler arasında yer almadı.
+B1|Safvân, İkrime ve Süheyl, özellikle Hendek'teki istenmeyen yenilgiden sonra Ebû Süfyân'ı ihmalkârlıkla suçlayan muhaliflerdi.
+B2|Bu üçünün kaybedilmiş bir savaşı yönettiğini fark eden Ebû Süfyân'ın liderlikten gönüllü olarak çekilmiş olması ihtimal dâhilindedir.
+B2|Daha ağır basan ihtimal ise Hendek'ten sonra ikircikli davranıp Kureyş'i hayal kırıklığına uğratmakla eleştirilen Ebû Süfyân'ın bu çevrece görevden uzaklaştırılmasıdır.
+B1|Her hâlükârda Ebû Süfyân Mekke'de olduğu hâlde Kureyş'in başında değildi; Osman b. Affân'ın onu ziyareti dışında adı geçmez.
+B1|Kritik kararları veren, Kureyş'in coşkulu gençlerinden oluşan bu üçlüydü; üçü de Yeminliler İttifakı'ndan, yani Mekke'deki otorite ve mal grubundandı.
+TABLE|Lider|Profili
+ROW|Safvân b. Ümeyye|İçlerinde en çok öne çıkan ve toplantılara en çok katılan isimdi; çoğu tutumunda Ebû Süfyân'a muhalefet etti. Uhud'da onu Bedrü'l-mev'id'i vadedip sözünü tutamamakla, Hendek'te acizlik ve aceleyle eleştirdi. Müslümanları tamamen ortadan kaldıracak bir çarpışmanın peşindeydi; Kureyş liderliğinin sert yüzüydü ve Bedir'de öldürülen Benî Cumah lideri babası Ümeyye b. Halef'in vârisiydi.
+ROW|İkrime b. Ebû Cehil el-Mahzûmî|Babasının mirasına sahip çıktı; babasının düşünmeden hareket etme ve acele karar verme özelliği onda da bir nebze vardı. Safvân'la radikal bir ikili oluşturuyordu.
+ROW|Süheyl b. Amr|İçlerindeki en sağduyulu ve en fasih konuşan kişiydi; diğerlerinde bulunmayan siyasi dehaya da sahipti.
+ENDTABLE
+B1|Süheyl Bedir'de esir düşmüştü; Ömer, Hz. Peygamber'e onun iki ön dişini sökerek sarkan dili yüzünden hatiplik yapamaz hâle getirmeyi önermişti.
+B2|Hz. Peygamber kimseye müsle (uzuv kesme cezası) uygulamadığından bunu kabul etmedi ve Ömer'e şöyle dedi.
+HADIS|📜 HADİS-İ ŞERÎF · SÜHEYL HAKKINDA|إنَّهُ عَسَى أَنْ يَقُومَ مَقَامًا لَا تَذُمُّهُ|"Yarın olur, bir de bakarsın Süheyl seni hoşnut edecek bir duruşa sahip olur."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye*, I, 649 · Türkçe: kitaptaki tercüme
+B1|Söz birkaç yıl içinde gerçekleşti; Resûlullah'ın vefatından sonra Arapların çoğu dinden dönerken Süheyl Mekke'de hutbe verip halkın İslam üzere sebat etmesini sağladı.
+B2|Hz. Peygamber hicretin on birinci yılında, 14 Rebîülevvel Pazartesi günü (8 Haziran 632) vefat etmiştir.
+B1|Üçlünün kriz stratejisi yenilikçi değildi; olağan ve geleneksel bir güç gösterisiydi ve Hz. Peygamber'in beklediği tepki de buydu.
+B2|Yazara göre düşmanın hamlesini bilmek onu kontrol altına almanın kozudur; gerçekleşen de tam olarak buydu.
+B1|Kureyş, Hâlid b. Velîd komutasında bir süvari taburunu net bir askerî hedef olmaksızın Mekke tepelerinde karargâh kurmaya gönderdi.
+B1|Kabile bitkin ve zayıftı, müttefikleri onu terk etmişti; geleceğe dönük metodu olan genç, organize ve disiplinli bir güç karşısında yapayalnızdı.
+B2|Bu durumda askerî eylem stratejik bir seçim değil, duygusal bir tepki olacaktı; Hz. Peygamber de bunun farkındaydı.
+H2|Emrivaki Dayatması
+INTRO|Gözcünün getirdiği haber üzerine Hz. Peygamber ashabıyla istişare etti ve Kureyş'i, karşı koyamayacağı bir emrivakiyle yüz yüze bıraktı.
+B1|Büsr Mekke'de Kureyş'in tepkisini ve hazırlıklarını gördü, derhal dönüp Usfân yakınında Hz. Peygamber'e haber verdi.
+B1|Hz. Peygamber âdeti üzere Müslümanları şûraya topladı, Kureyş'in insanları topladığını ve Hâlid b. Velîd tugayını harekete geçirdiğini anlatıp şöyle dedi.
+HADIS|📜 HADİS-İ ŞERÎF · USFÂN'DAKİ ŞÛRA|أَمّا بَعْدُ، فكيف ترون يا معشر المسلمين فِي هَؤُلَاءِ الّذِينَ اسْتَنْفَرُوا إلَيّ مَنْ أَطَاعَهُمْ لِيَصُدّونَا عَنْ الْمَسْجِدِ الْحَرَامِ؟ أَتَرَوْنَ أَنْ نَمْضِيَ لِوَجْهِنَا إلَى الْبَيْتِ فَمَنْ صَدّنَا عَنْهُ قَاتَلْنَاهُ، أَمْ تَرَوْنَ أَنْ نُخَلّفَ هَؤُلَاءِ الّذِينَ اُسْتُنْفِرُوا لَنَا إلَى أَهْلِيهِمْ فَنُصِيبَهُمْ؟ فَإِنْ اتّبَعُونَا اتّبَعْنَا مِنْهُمْ عُنُقٌ يَقْطَعُهَا اللهُ، وَإِنْ قَعَدُوا قَعَدُوا مَحْزُونِينَ مَوْتُورِينَ!|"(Hamd ve senadan) sonra… Ey Müslümanlar! Bizi Mescid-i Haram'dan alıkoymak için kendilerine itaat edenleri bana karşı kışkırtan bu adamlar hakkındaki görüşünüz nedir? Ne dersiniz? Yolumuzda dosdoğru ilerleyelim ve bizi Kâbe'ye girmekten alıkoymak için önümüze kim çıkarsa onunla savaşalım mı, yoksa Kureyş'in üzerimize saldığı şu grubu gerimizde bırakıp onların ailelerinin yanına mı varalım? Bu takdirde, eğer peşimize düşecek olurlarsa, Allah'ın koparacağı boyunlar bizim peşimize düşmüş olur. Eğer peşimize düşmez de oldukları yerde kalırlarsa boyunları bükük ve tasalanmış olarak kalırlar."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 580 · Türkçe: kitaptaki tercüme
+B1|Bunun üzerine Ebû Bekir ayağa kalktı.
+SOZ|💬 EBÛ BEKİR (ŞÛRADA)|"Allah ve Resûlü daha iyi bilir. Bizim görüşümüz, yolumuzda dosdoğru ilerlemekten yanadır. Kim bizi Kâbe'den alıkoymak isterse onunla savaşırız."|Vâkıdî, *el-Meğâzî*, II, 580
+B1|Yazara göre ashap içinde Hz. Peygamber'in stratejisini ve uzak hedeflerini en iyi kavrayan Ebû Bekir'di; bu, Hudeybiye müzakerelerinde de görülecekti.
+B1|Alternatifler Hâlid b. Velîd tugayına saldırmak ya da onunla uğraşmadan umre için Mekke'ye yola devam etmekti.
+B2|Ebû Bekir ikincisine işaret etti; Medine'den beri izlenen, savaşa peşinen niyet etmeden umreye devam etme stratejisine uygun olan da buydu.
+B1|Diğerleri de Ebû Bekir'in sözünü destekledi ve Hz. Peygamber yola devam etmeye karar verdi.
+B1|Yine de Kureyş süvarilerine karşı tedbir aldı ve bir an önce Harem sınırlarına ulaşmak için alışılmadık bir yoldan gitmelerini emretti.
+B2|Harem'e ulaşırsa güvende olacak ve Kureyş'i emrivakiyle yüz yüze bırakacaktı; Harem içinde ihramlı insanlarla savaşmak Kureyş'i zora sokardı.
+B2|Yazar bunu Kureyş'in seçeneklerini daraltıp onu ikileme hapseden mükemmel bir stratejik hamle sayar.
+B1|Müslümanlar Mekke'ye bir gün uzaklıktaki Hudeybiye'ye ulaştı; Hudeybiye'nin bir kısmı Harem'de, bir kısmı Harem dışındaki "hil" bölgesindeydi.
+B1|Harem sınırlarına yaklaştıklarında Hz. Peygamber'in devesi dizleri üzerine çöktü; insanlar "Kasvâ'nın inadı tuttu" dediler. Hz. Peygamber onlara şöyle cevap verdi.
+HADIS|📜 HADİS-İ ŞERÎF · KASVÂ ÇÖKÜNCE|مَا خَلَأَتْ وَمَا هُوَ لَهَا بِخُلُقٍ، وَلَكِنْ حَبَسَهَا حَابِسُ الْفِيلِ عَنْ مَكَّةَ. لَا تَدْعُونِي قُرَيْشٌ الْيَوْمَ إلَى خُطَّةٍ يَسْأَلُونَنِي فِيهَا صِلَةَ الرَّحَمِ إلَّا أَعْطَيْتُهُمْ إيَّاهَا|"(Deve inat etmedi; Harem'i yüceltmek adına bir zamanlar fili engelleyen onu da engelledi.) Vallahi Kureyş bugün beni akrabalık bağını vesile kılarak bir işe davet ederse bu konuda onlara istediklerini veririm."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 310 · Türkçe: kitaptaki tercüme (parantez içindeki ilk cümle, kitabın dolaylı anlatımından)
+B1|Yazara göre bu, Hz. Peygamber'in kan akmasının önüne geçecek ve akrabalık ilişkilerini gözetecek bir teklife açık olduğunu belirten ilk yorumuydu.
+B2|Ne var ki Kureyş böyle bir teklifi aklından bile geçirmemişti; Hz. Peygamber onları buna yakında kendisi sevk edecekti.
+H2|Kureyş'in İkilemden Çıkarılması
+INTRO|Hz. Peygamber'in Hudeybiye'ye gelişiyle şaşkına dönen Kureyş'e çözüm kapısını, Huzâa reisi Büdeyl aracılığıyla bizzat Hz. Peygamber araladı.
+B1|Hz. Peygamber Hudeybiye'ye gelince Kureyş liderliği şaşırıp kaldı; ikileme düştüklerini ve çözüme muhtaç olduklarını fark ettiler.
+B1|Bu noktada Hz. Peygamber'in eski müttefiki Huzâa'nın saygın reisi Büdeyl b. Verkâ, Huzâalı bir heyetle gelip iki tarafla temas kurdu.
+B2|Büdeyl Kureyş'e yakın duran, Mekke'de evi bulunan, yaşlı bir adamdı; Müslüman olan oğlu Râfi' b. Büdeyl ise Bi'r-i Maûne hadisesinde şehit edilmişti.
+B1|Büdeyl Hz. Peygamber'le uzun uzun görüşüp onları buraya getiren sebebi sordu; aldığı cevap, Kureyş'e yönelik açık ve önemli mesajlar taşıyan ilk sözlerdi.
+HADIS|📜 HADİS-İ ŞERÎF · BÜDEYL B. VERKÂ'YA CEVAP|إنّا لَمْ نَأْتِ لِقِتَالِ أَحَدٍ، إنّمَا جِئْنَا لِنَطُوفَ بِهَذَا الْبَيْتِ، فَمَنْ صَدّنَا عَنْهُ قَاتَلْنَاهُ، وَقُرَيْشٌ قَوْمٌ قَدْ أَضَرّتْ بِهِمْ الْحَرْبُ وَنَهَكَتْهُمْ، فَإِنْ شَاءُوا مَادَدْتهمْ مُدّةً يَأْمَنُونَ فِيهَا، وَيُخَلّونَ فِيمَا بَيْنَنَا وَبَيْنَ النّاسِ، وَالنّاسُ أَكْثَرُ مِنْهُمْ، فَإِنْ ظَهَرَ أَمْرِي عَلَى النّاسِ كَانُوا بَيْنَ أَنْ يَدْخُلُوا فِيمَا دَخَلَ فِيهِ النّاسُ، أَوْ يُقَاتِلُوا وَقَدْ جَمَعُوا! وَاَللهِ لَأَجْهَدَنّ عَلَى أَمْرِي هَذَا حَتّى تَنْفَرِدَ سَالِفَتِي أَوْ يُنْفِذَ اللهُ أَمْرَهُ!|"Biz kimseyle savaşmaya gelmedik. Şu Kâbe'yi tavaf etmeye geldik. Kim bize mâni olursa onunla savaşırız. Kureyş, savaşın zarar verip bitkin düşürdüğü bir topluluktur. Eğer isterlerse onlara bir süre tanırım, bu süre zarfında güvende olurlar ancak bizimle insanlar arasından çekilirler. İnsanların sayısı onlardan daha fazladır. Eğer insanlar benim davama tâbi olursa Kureyş de insanların girdiğine (İslam'a) girer yahut toplanıp savaşır. Vallahi, başım vücudumdan ayrılana veya Allah emrini yerine getirene dek bu dava uğruna çaba sarf edeceğim."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 593 · Türkçe: kitaptaki tercüme
+B1|Yazar, Büdeyl aracılığıyla Kureyş'e verilen bu veciz mesajın anlamlarını dört maddede toplar.
+TABLE|Mesajın anlamı|Açıklama
+ROW|Birincisi|Savaşmak için gelmemişti; umre yapmak üzere doğal bir hakkını kullanmak için oradaydı.
+ROW|İkincisi|Kureyş onu kalabalıkla ve önlemlerle korkutamazdı; kötüleşen durumlarını, ticaretlerinin kesildiğini ve tecrit edildiklerini biliyordu, savaş onları bitkin düşürmüştü.
+ROW|Üçüncüsü|Bir süre tayin edilmesini, yani askerî operasyonları durduran ve Hz. Peygamber'e davetini yayma, Kureyş'e de eski gücünü kazanma imkânı veren bir ateşkesi önerdi.
+ROW|Dördüncüsü|Savaşmaya gelmediğini, ama umresine engel olunur ve ateşkes reddedilirse savaş seçeneğinin yerinde durduğunu açıkça teyit etti.
+ENDTABLE
+B1|Hz. Peygamber ateşkesin onlar için daha hayırlı olduğunu analitik bir mantıkla anlatıyordu.
+B2|Ateşkes savaşı bir süreliğine bitirecek; Kureyş'e ticaret kapılarını açıp refahını geri kazandıracak, Hz. Peygamber'e de davetini yayma imkânı verecekti.
+B2|Araplar ya Hz. Peygamber'le savaşmayı ya da İslam'ı seçecekti; Hz. Peygamber Araplar karşısında yenilirse Kureyş'in istediği zaten gerçekleşmiş olacaktı.
+B2|Müslümanlar kazanır da Araplar İslam'a girerse Kureyş ya Müslüman olup Hz. Peygamber'in kabilesi olarak Arapların öncülüğünü üstlenecek ya da Müslümanlığı reddedip onunla hesaplaşacaktı.
+B2|Hesaplaşmayı seçerse, eski gücünü ve ittifaklarını geri kazanmış olacağından şimdikinden daha avantajlı bir durumda bulunacaktı.
+B1|Bu sözler mantıklı ve dengeliydi; konuyu pratik bir bağlama yerleştiriyor, ikna edici bir öneriyle kararlı bir tehdit arasında gidip geliyordu.
+B2|Bu, inisiyatif ilkesinin bir başka örneğiydi; umreyle Kureyş'i, ne onu Harem'den geri çevirebileceği ne de girmesine izin verebileceği bir ikileme sokmuştu.
+B2|Onlara hem ikilem kurmuş hem de aklı başında kimsenin uygunluğundan şüphe edemeyeceği ayrıntılı bir çözüm önermişti.
+B1|Mesaj yalnızca Dârünnedve liderlerine değil, kuşatmanın daha çok yıprattığı Mekke halkının geneline de sesleniyordu.
+B2|Yazara göre bu aşamadaki mesajlar, katı duruşlu liderlerin ötesinde halk vicdanıyla iletişim kuruyor ve insanlara ikna edici seçenekler sunuyordu.
+H2|Kureyş'in Elçileri: Urve, Mikrez ve Huleys
+INTRO|Büdeyl'i küçümseyen Kureyş, Urve'nin ısrarıyla onu dinledi; ardından Hz. Peygamber'e sırasıyla Urve b. Mes'ûd'u, Mikrez b. Hafs'ı ve Ehâbîş reisi Huleys'i gönderdi.
+B1|Büdeyl Dârünnedve'ye gitti; ancak Kureyş liderleri gururlarından ötürü Müslümanların yanında olup biteni sormaya bile tenezzül etmedi.
+B2|Onu kendileri görevlendirmemişlerdi; üstelik bir Huzâalıydı ve baştan güvenilir biri değildi.
+B1|O sırada Mekke'de bulunan Sakîf liderlerinden Urve b. Mes'ûd es-Sakafî, Kureyş liderlerinin Büdeyl'i dinlemekten kaçınmasını hatalı bulup ayıpladı.
+B2|Urve Tâif'teki kavmi arasında saygın biriydi, daha önce Kureyş'e yardımları dokunmuştu ve hiç kimse onu Muhammed'e arka çıkmakla itham edemezdi.
+B1|Urve'nin ısrarıyla Büdeyl'i dinlediler; ateşkes teklifini ve Kureyş'e faydalarını aktaran Büdeyl'in önerisini ise reddedip hafife aldılar.
+B1|Urve, teklifi daha net öğrenmek ve Müslüman karargâhını yakından incelemek için kendisinin gönderilmesini önerdi.
+B2|Büdeyl'den daha kabul edilebilir biri olan Urve'nin gönderilmesi onaylandı; Urve, karargâhı ziyaret eden Kureyşli olmayan ikinci kişiydi, ama Kureyş tarafından resmen yetkilendirilmişti.
+B1|Urve sözüne bir tehdit mesajıyla başladı ve Kureyş'in onu öldürmek için hazırlık yapıp toplandığından söz etti.
+B2|Ona göre Hz. Peygamber ya Mekke'ye girmekte ısrar edip görülmemiş bir utançla kendi kavmini yok edecek ya da ashabınca yüzüstü bırakılacaktı.
+B2|Urve, Hz. Peygamber'in yanında yalnızca yüzü ve nesebi bilinmeyen ayak takımının bulunduğunu da ekledi.
+B1|Bunun üzerine Ebû Bekir söze girip Urve'ye sövdü.
+SOZ|💬 EBÛ BEKİR (URVE'YE)|"Sen Lât'ın kıçından ayrılma! Biz mi Resûlullah'ı yüzüstü bırakacakmışız?"|Vâkıdî, *el-Meğâzî*, II, 595
+B2|Hâlbuki Ebû Bekir sakin huylu biriydi; kötü sözlü ve çokça lanet eden biri değildi.
+B2|Yine de Urve'nin gözünde Ebû Bekir itibar kaybetmedi; yıllar önce öldürülen on üç kişinin diyetini ödemek zorunda kaldığında Ebû Bekir ona cömertçe yardım etmişti ve Urve bunu unutamazdı.
+B1|Tartışma uzayıp alevlendi; Urve tartışıp manevra yaparken Hz. Peygamber, Büdeyl b. Verkâ'ya söylediklerinden fazlasını söylemiyordu.
+B1|Urve Kureyş'e dönüp bir durum değerlendirmesi yaptı.
+B2|Önce karargâhtaki atmosferi anlattı; sahâbenin disiplinine, Hz. Peygamber'e değer verişine ve itaatine hayran kalmıştı.
+B2|Kisrâ, Kayser, Necâşî ve Mukavkıs'ın saraylarını ziyaret ettiğini, fakat Muhammed'in ashabının onu sevdiği kadar liderini seven bir topluma rastlamadığını söyledi.
+B2|Bu insanlar savaşta onun uğruna kendilerini feda etmekten çekinmezdi; Urve'nin önce dediğinin aksine Hz. Peygamber'in rızası için yarışan, kalpleri tek yürek gibi çarpan gençlerdi.
+B2|Urve ateşkesi kabul etmelerini önerdi; savaşsalar kazanamayacaklardı, üstelik Hz. Peygamber gerçekten umreye gelmişti, kurbanını kesip gidecekti.
+B1|Kureyş liderleri Urve'nin sözlerinden hoşnut olmadı.
+SOZ|💬 KUREYŞ LİDERLERİ (URVE'YE)|"Bunu senden başkası söylemiş olsaydı onu azarlar ve kınardık."|
+B1|Akıllı bir adam olan Urve'nin nasihatleri, Kureyş'in kendini beğenmişliği ve liderlerinin ahmaklığı yüzünden para etmedi.
+B2|Urve ilerleyen günlerde, Mekke'nin fethinden sonra Müslüman olup yeni dinin müjdecisi olarak Tâif'e gidecek, ancak kavminin eliyle öldürülerek şehit olacaktı.
+B1|Ardından gönderilen ve katılığı, zulmü ve Hz. Peygamber'e düşmanlığıyla bilinen Mikrez b. Hafs da Büdeyl ve Urve'den farklı bir şey getirmedi.
+B1|İslam karargâhının dördüncü ziyaretçisi, seçkin bir kişi olan Ehâbîş reisi Huleys b. Alkame'ydi.
+KAVRAM|💡 KAVRAM · EHÂBÎŞ|Kureyş'ten olmayan grupların, Mekke halkı içindeki dışlanmışların ve zayıfların ittifakıdır. Adlandırma konusunda farklı rivayetler vardır; muhtemelen adlarını "habeş"ten almışlardı ve Habeşistan asıllı Mekke sakinleriydiler. Mekke'deki bir dağa nispetle ya da toplanıp bir araya geldikleri (tehabbüş) için de bu adı almış olabilirler.
+B1|Bu toplulukların sayısı az değildi; Mekke nüfusunun yarısını oluşturdukları bile ifade edilmiştir.
+B2|Kureyş liderleri onlara ikinci derece yurttaş muamelesi yapardı; bu da Hz. Peygamber'e Kureyş'ten daha az düşmanlık beslemelerine yol açmıştı.
+B2|Hz. Peygamber'in ashabına ırk veya renk gözetmeden adalet, hoşgörü ve eşitlikle davrandığına dair haberler de bunda etkiliydi.
+B1|Huleys ise muhtemelen Hristiyandı; Hz. Peygamber onun geldiğini duyunca ashabına şöyle dedi.
+HADIS|📜 HADİS-İ ŞERÎF · HULEYS GELİRKEN|هَذَا مِنْ قَوْمٍ يُعَظّمُونَ الْهَدْيَ وَيَتَأَلّهُونَ|"O, dinin şiarlarını yücelten ve ibadet ederek Allah'a yaklaşan bir topluluktandır."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 599 · Türkçe: kitaptaki tercüme
+B1|Huleys gelirken Hz. Peygamber kurbanlık develerin onun geleceği yöne sevk edilmesini emretti; onun dinî duygularını harekete geçirmek ve umredeki ciddiyetini göstermek istiyordu.
+B1|Huleys, uzun beklemekten ve beslenemeyişten zayıflamış develeri görünce Hz. Peygamber'e varmadan yarı yoldan Mekke'ye döndü.
+B2|Kureyş'in yaptıkları yüzünden kabaran öfkesi onu adeta esir almıştı.
+SOZ|💬 HULEYS B. ALKAME (KUREYŞ'E)|"Şu Müslümanlar ihram elbisesi içerisinde Mekke sınırlarında yarım aydır bekliyorlar. Develer zayıf düşmüş, uzun süredir beklemekten kendi tüylerini yemiş. Kureyş hangi hakka dayanarak umre yapmak için gelmiş bir topluluğu Kâbe'ye girmekten ve onu tavaf etmekten alıkoyuyor?"|Vâkıdî, *el-Meğâzî*, II, 599
+B1|Kureyş liderleri onu küçümseyip konumundan ötürü eksik görerek şöyle dediler.
+SOZ|💬 KUREYŞ LİDERLERİ (HULEYS'E)|"Sen hele bir otur, bedevinin birisin, bu işlere aklın ermez."|İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 312
+B1|Bunun üzerine Huleys öfkelendi ve onları güç kullanmakla tehdit etti.
+SOZ|💬 HULEYS B. ALKAME (TEHDİT)|"Ey Kureyşliler! Biz sizinle bu şekilde anlaşmamıştık. Sözleşmemizi de böyle yapmamıştık. Allah'ın evine O'nu yücelterek gelen kimseler hiç geri çevrilir mi? Huleys'in canını elinde tutan Allah'a yemin olsun ki, ya Muhammed ve uğruna buraya kadar geldiği şeyin arasından çekilirsiniz ya da Ehâbîş'in tamamını, tek bir kişiyi alıp gelir gibi önüme katar getiririm."|İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 312
+B2|Bu sözler, Kureyş'e en yakın konumdaki insanların ve ortaklarının yönelttiği açık bir tehditti.
+B1|Yazara göre Hz. Peygamber'in Huleys'i kendi safına çekmedeki dehası Hudeybiye'nin sonuçları üzerinde belirleyici etkiler doğuracaktı.
+B2|Çünkü Huleys önceki Kureyş elçilerinin aksine bir halk delegesiydi; halk nezdinde meşruiyeti, ahlaki pusulası ve izleyenlerin güveni vardı, heva ve prestij peşinde değildi.
+B2|Müslümanların görevine dair anlayışı kısa sürede Mekke'ye yayılacak, Müslümanların girişine müsamaha gösterilmesi gerektiği görüşü yaygınlaşacaktı.
+B2|Mekke halkı, Hz. Peygamber'in acılarını hafifletmek için sunduğu cömert ateşkes teklifinin de taraftarı olacaktı.
+H2|Osman'ın Elçiliği
+INTRO|Mekke saflarında çatlak oluşturan Hz. Peygamber, tıkanıklığı aşmak için önce Huzâalı Hırâş'ı, ardından Kureyş eşrafından Osman b. Affân'ı elçi gönderdi.
+B1|Mekke saflarında liderlik ve halk düzeyinde çatlak oluşturma stratejisi başarılı olmuştu; Kureyş şaşkındı, Ehâbîş de onları iç savaşla tehdit ediyordu.
+B2|Kureyş'in ikilemi çığırından çıkmıştı; önlerinde Hz. Peygamber'in önerdiği ateşkesten başka seçenek görmüyorlardı.
+B1|Nebevî inisiyatifin devreye girme zamanı gelmişti; Hz. Peygamber önce yine bir Huzâalı olan Hırâş b. Ümeyye'yi temsilci olarak gönderdi.
+B2|Hırâş Benî Mahzûm'un mevlâsıydı; Medine'de yaşadı, Hudeybiye, Hayber ve sonraki olaylarda bulundu ve Muâviye'nin halifeliğinin sonlarında vefat etti.
+B2|Nesep burada önemliydi; Huzâa Hz. Peygamber'in müttefikiydi, Kureyş'le de aralarında hamilik bağı vardı ve Kureyş bir Huzâalıyı öldürmezdi.
+B1|Hz. Peygamber, yalnızca umre amacıyla geldiklerini resmen bildirmesi için Hırâş'ı kendi devesine bindirerek gönderdi.
+B1|Gözü dönmüş Kureyş liderleri ona saldırdı ve İkrime Hz. Peygamber'in devesini kesti; Hırâş'ı da öldürmek istediler, fakat Ehâbîş onu korudu.
+B2|Sıradan insanlardan oluşan Ehâbîş artık duruş ve nüfuz sahibi faal bir taraftı; Kureyş onları garanti bir müttefik sayamazdı.
+B1|Bunu öğrenen Hz. Peygamber Kureyş'in büyük bir yarılmayla karşı karşıya olduğunu gördü; onlarla ciddi bir üslupla görüşme zamanı gelmişti.
+B1|Bu yüzden Kureyş eşrafından, Abdümenâfoğullarından Osman b. Affân b. Ebü'l-Âs b. Ümeyye'yi göndermeye karar verdi.
+B2|Osman Emevî ve Kureyşliydi, basite alınamayacak bir konuma sahipti.
+B1|Osman Mekke'ye amcasının oğlu Ebân b. Saîd'in himayesinde, onun atının terkisinde girdi; Mekke önderleri onu hoş karşıladı.
+B1|Kâbe'yi tavaf etmesini teklif ettiler; Osman, Hz. Peygamber ve Müslümanlar tavaf etmeden etmeyeceğini söyleyerek reddetti.
+B1|Osman turuna Ebû Süfyân'ı ziyaret ederek başladı; Hudeybiye bağlamında Ebû Süfyân'ın adı ilk kez burada geçer.
+B2|Ebû Süfyân, Osman'ın Emevî amca oğluydu; üçlü tarafından dışlansa da Osman'ın onu ziyaret etmesi doğaldı.
+B2|Öte yandan ziyaret, yeni liderlik krize hiçbir çözüm sunamazken eski liderliğe itibarının iade edildiği ve Müslümanların Ebû Süfyân'ın konumuna daha çok değer verdiği mesajını taşıyordu.
+B2|Mesaj kısa sürede halka ulaşacak; ileride Kureyş Müslümanlarla her temasında Ebû Süfyân'ın statüsünün güçlenerek döndüğü görülecekti.
+B1|Osman diğer liderleri de ziyaret ederek Müslümanların amacını açıkladı ve onları ateşkese ikna etmeye çalıştı; elçiliği üç gün sürdü.
+B1|Safvân, İkrime ve Süheyl'den oluşan kriz hücresi ikna olmadı; savaş seçeneğini fiilen yoklayıp İslam karargâhının gücünü sınamaya çalıştı.
+B2|Karargâha ok ve taşla saldırması için gönderdikleri kırk kişiyi muhafızlar yakalayıp Hz. Peygamber'e getirdi; hepsi alıkonuldu.
+B2|Karargâha saldırmak için gelen diğer müşrik gruplar da aynı şekilde alıkonuldu.
+B1|Buna karşılık Kureyşliler, akrabalarını ziyarete gelmiş on Müslümanı arkadaşlarıyla değiştirmek üzere alıkoydu.
+H2|Çözüm İçin Gerilimi Tırmandırma
+INTRO|Kureyş'in karar mekanizması felç olunca Hz. Peygamber, durgun suları harekete geçirecek yeni bir hamle yaptı ve ashabını savaşmak ve kaçmamak üzere biate çağırdı.
+B1|Hz. Peygamber, Mekke içindeki anlaşmazlıkların Kureyş'in karar mekanizmasını çökertip ateşkes sorununu çözme yeteneğini felç ettiğini görmüştü.
+B2|Safvân ve İkrime insanları kışkırtıp ateşkese engel olurken, Ehâbîş ve diğerleri ateşkesi destekliyordu.
+B2|Böylece Dârünnedve'de, bu yıl Mekke'ye girmeden dönülmesi şartıyla önerinin kabulünü savunan bir görüş taraftar buldu.
+B2|Ancak dağınık ve kötürüm Kureyş kesin bir karar veremiyordu; durgun suları harekete geçirecek yeni bir nebevî inisiyatif gerekiyordu.
+B1|Hudeybiye'de uzun kalmak Müslümanların maslahatına aykırıydı; Medine'yi bedevî saldırılarına ve Hayber'den gelecek düşmanca girişimlere açık bırakırdı.
+B2|Müslümanların menfaatine uygun olan, işin uzaması değil hızla çözüme kavuşmasıydı.
+B1|Bu esnada Hz. Peygamber Müslümanları savaşmak ve kaçmamak üzere biate çağırarak Kureyş'i dehşete düşürüp ateşkese itti.
+B2|Müslümanlar görkemli bir sahnede saf tutup birer birer biat etti; bütün bunlar Kureyş casuslarının gözü önünde oluyordu.
+B1|Kureyş, Hz. Peygamber'in kararını verdiğini ve onlarla çarpışmaya tam anlamıyla hazır olduğunu anladı.
+B2|Bunun üzerine sulh müzakeresine karar verdi ve liderliğin diplomatik yönü en ağır basan üyesi Süheyl b. Amr'ı gönderdi.
+B1|Süheyl karargâha yönelince Hz. Peygamber Kureyş'in sulha karar verdiğini anladı ve şöyle dedi.
+HADIS|📜 HADİS-İ ŞERÎF · SÜHEYL GELİRKEN|لَقَدْ سَهُلَ لَكُمْ مِنْ أَمْرِكُمْ|"And olsun ki Allah işinizi kolaylaştırdı."|Arapça lafız: Buhârî, 2731 (yakın lafız; Buhârî'nin lafzında "Allah" kelimesi yoktur) · Türkçe: kitaptaki tercüme
+B1|Siyer kitaplarının çoğu bey'atü'r-rıdvânı, Osman'ın öldürüldüğüne dair yayılan bir söylentiye dayandırır.
+B2|Yazara göre böyle ortamlarda söylenti yayılabilir; ancak haberlerde çok titiz olan Hz. Peygamber söylentiyle savaş ya da barış kararı almazdı.
+B2|Üstelik Mekke'de ona birinci elden haber ulaştıran bir casus şebekesi vardı; insanlar gidip geliyor, birçok Müslüman da izinle akrabalarını ziyaret ediyordu.
+B2|Söylentinin doğruluğu kolayca anlaşılabilirdi; dolayısıyla biate onun yol açmış olması uzak bir ihtimaldir.
+B1|Ayrıca Vâkıdî'nin naklettiği bir rivayet, biatin Süheyl ve iki arkadaşı karargâhtayken gerçekleştiğini ve onların bu coşkuyu görünce dehşete kapıldığını bildirir.
+B2|Böyle bir durumda Süheyl elbette Osman'ın öldürülmediğini söyleyecekti.
+B1|Pek çok kaynağa göre biat tamamlanınca Hz. Peygamber sağ elini sol elinin üzerine koyup şöyle dedi.
+HADIS|📜 HADİS-İ ŞERÎF · OSMAN ADINA BİAT|إنّ عُثْمَانَ ذَهَبَ فِي حَاجَةِ اللهِ وَحَاجَةِ رَسُولِهِ، فَأَنَا أُبَايِعُ لَهُ!|"Şüphesiz ki Osman Allah ve Resûlü'nün dini için gitmiştir. İşte ben de onun adına biat ediyorum."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 605 · Türkçe: kitaptaki tercüme
+B2|Bu da Hz. Peygamber'in biat sırasında Osman'ın yaşadığını ve görevini yerine getirdiğini bildiğini gösterir.
+B1|Osman'ın neden üç gün geciktiğine dair iki ihtimal söz konusudur.
+B2|Birincisi, kırk müşrik alıkonunca Kureyş'in de mübadele için onu tutmasıdır; bu zayıftır, çünkü Osman amcasının oğlu Ebân b. Saîd'in himayesindeydi ve Kureyş örfü bunun çiğnenmesine göz yummazdı.
+B2|Daha muhtemel ikinci ihtimale göre kaynaklar, Osman'ın müzakerenin yanında uzun zaman isteyen gizli bir görevi de Kureyşlilerden uzakta layıkıyla yerine getirdiğini belirtir.
+HADIS|📜 HADİS-İ ŞERÎF · OSMAN MEKKE'DEKİ MAZLUM MÜSLÜMANLARIN YANINDA|ثُمّ كُنْت أَدْخُلُ عَلَى قَوْمٍ مُؤْمِنِينَ مِنْ رِجَالٍ وَنِسَاءٍ مُسْتَضْعَفِينَ فَأَقُولُ: إنّ رَسُولَ اللهِ يُبَشّرُكُمْ بِالْفَتْحِ وَيَقُولُ: أُظِلّكُمْ حَتّى لَا يَسْتَخْفِي بِمَكّةَ الْإِيمَانُ. فَقَدْ كُنْت أَرَى الرّجُلَ مِنْهُمْ وَالْمَرْأَةَ تَنْتَحِبُ حَتّى أَظُنّ أَنّهُ يَمُوتُ فَرَحًا بِمَا خَبّرْته، فَيَسْأَلُ عَنْ رَسُولِ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَيُخْفِي الْمَسْأَلَةَ، وَيَشْتَدّ ذَلِك عَلَى أَنْفُسِهِمْ، وَيَقُولُونَ: اقْرَأْ عَلَى رَسُولِ اللهِ مِنّا السّلَامَ، إنّ الّذِي أَنْزَلَهُ بِالْحُدَيْبِيَةِ لَقَادِرٌ أَنْ يُدْخِلَهُ بَطْنَ مَكّةَ!|"Osman dedi ki: Sonra ben kadın ve erkeklerden oluşan mazlum Müslümanların yanına girdim. Onlara 'Resûlullah (s.a.v.) sizi fetihle müjdeliyor ve 'Sizi gölgem altında öyle himaye edeceğim ki, artık Mekke'de iman gizlenmeyecek.' diyor' dedim. Bunun üzerine, kadınlı erkekli hepsinin hıçkıra hıçkıra ağladığını gördüm ve verdiğim bu haberden ötürü sevinçten öleceklerini sandım. Konuştuğum herkes gizlice Resûlullah'ı (s.a.v.) soruyordu ve bu durumlarını gizlemeleri ağırlarına gidiyordu. 'Resûlullah'a (s.a.v.) bizden selam götür, onu Hudeybiye'ye getiren, Mekke'nin merkezine de sokmaya kadirdir.' diyorlardı."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 601 · Türkçe: kitaptaki tercüme
+B1|Demek ki Mekke'de gizli Müslüman gruplar vardı; Osman'ın görevi onlarla gizlice temastı ve sayıları az olmadığından uzun sürmüştü.
+B2|Çok geçmeden içlerinden yetmiş adamın Mekke'den çıkıp Ebû Basîr'in kurduğu askerî topluluğa katılmak üzere deniz kıyısına geldiği görülecekti.
+B2|Mekke'den ayrılmaya gücü yetenler yetmiş kişiyse buna imkân bulamayanlar acaba kaç kişiydi? Kadınların, yaşlıların ve mazeret sahiplerinin sayısı kaçtı?
+B2|Yazara göre belli bir sayıya ve organize bir yapıya ulaşmış, Müslümanlarla temas kurabilen bir topluluktan söz ediyoruz.
+B1|Osman onlara İslam'ın yakında Mekke'de üstün geleceğini söylüyor, Kureyş'e karşı psikolojik savaşlarında güven ve coşku tohumları ekiyordu.
+B2|Belki de Osman onların gerçekliğini yakından tanımış ve onlarla teması güçlendirmişti; onlar risalete bağlı gerçek bir kuvvetti.
+B1|Böylece Mekke'deki durum içinden çıkılmaz bir hâl aldı; Ehâbîş tehdit ediyor, Mekkeli Müslümanların morali yükseliyor, Kureyş liderliği dağınık ve çaresiz kalıyordu.
+B2|Bu nedenle nebevî inisiyatifin sulh teklifini kabul etmekten başka seçenekleri kalmamıştı.
+B1|Süheyl gelince özür diledi; karargâha saldıranların Kureyş liderliğinin emriyle hareket etmediğini, sağlıklı düşünmeyen kimseler olduğunu ve yönetimin bundan memnun olmadığını söyledi.
+B2|Bu grubun ve daha sonra alıkonulan ikinci grubun serbest bırakılmasını istedi; Hz. Peygamber de Mekke'de tutulan Müslümanların bırakılmasını talep etti.
+B2|Süheyl bunu olumlu karşılayıp Müslümanları bırakmaları için Mekke'ye mektup yazdı; böylece tıkanıklık açıldı ve şiddetli gerilim ortadan kalktı.
+H2|Düşmanla Aynı Çadırda
+INTRO|Esir mübadelesinin ardından Hz. Peygamber ve sahâbe ile Kureyş heyeti arasında, Müslümanlar için ağır bir sınav olan müzakereler başladı.
+B1|Kureyş heyeti üç kişiden oluşuyordu; başkanlığını Süheyl yapıyordu, yanında Mikrez b. Hafs ve Huveytıb b. Abdüluzzâ vardı.
+B2|Mikrez heyetin sert yüzünü temsil ediyordu; Huveytıb ise kavmi içinde saygınlığı olan bilge bir ihtiyardı.
+B2|Süheyl ve Huveytıb ileride Müslüman oldu; Mikrez'in İslam'ı benimseyip benimsemediği konusunda farklı görüşler vardır, yaygın kanaate göre Müslüman olmamıştır.
+B1|Yazara göre sıradaki sahne Müslümanların en eşsiz deneyimlerinden biriydi; kaynaklar onu duygular, öfke ve Hz. Peygamber'in bilgeliğiyle en ince ayrıntısına kadar kaydetti.
+B1|Düşman liderleriyle yüz yüze oturmak, Müslümanlar için daha önce hiç yaşamadıkları psikolojik bir atmosferde zor bir sınav oldu.
+B2|Birçok gazve ve seriyyede Kureyş'e karşı savaşmışlardı; Kureyş'in onları ortadan kaldırmak için yarımadanın tarihindeki en büyük koalisyona öncülük etmesinin üzerinden bir yıl bile geçmemişti.
+B2|Şimdi Kâbe'den yalnızca altı kilometre uzaktaydılar; liderlerinin "Fetih için yürüyün!" demesinden başka onlarla Kâbe arasında hiçbir engel yoktu, hiç değilse umre için gitmeye de razıydılar.
+B2|Ama üç hafta çölde kaldıktan sonra Mekke'ye girmeden dönmek üzere Kureyş'le müzakere ediyorlardı; acılarını gizleyemiyorlardı.
+B1|Kureyş'in asla taviz vermeyeceği ana hedefi Müslümanların bu yıl Mekke'ye girmemesiydi; müzakereler kederlerini artıracaktı.
+B2|Süheyl sert davranacak, sahâbe galeyana gelip itiraz edecek, Hz. Peygamber sükûnet isteyecek ve müzakere kaldığı yerden sürecekti.
+B1|Hz. Peygamber, Kureyş'in şartlarını kabul etmek için kendi şartlarını öne sürdü; bunların en önemlileri iki maddeydi.
+TABLE|Hz. Peygamber'in şartı|Stratejik değeri
+ROW|Arap kabilelerinden Muhammed'in dinine yahut Kureyş'in dinine girmek isteyen herkese bu hakkın tanınması|İslami oluşumun meşruiyeti ilk kez açıkça tanınıyor, İslam Devleti'nin bağımsızlığı ve isteyenlere vatandaşlığa denk hak tanıyabilmesi resmen kabul ediliyordu. Hz. Peygamber'in kabilelerle yaptığı, onları Kureyş'e bağlayan çıkarlar yüzünden samimiyetsiz kalan anlaşmalar artık yasal olarak ilan edilebilecek, Muhammed'le anlaştığını ilan edene sulh güvence verecekti.
+ROW|Taraflar arasındaki savaşın on yıl süreyle durdurulması|Savaş hâlinin durması İslam'ın her yere yayılmasını sağlayacak, risalet intikam ve çatışmalardan emin insanlar arasında yarımadanın her yanında gelişecekti. Kureyş'i çatışmadan uzak tutmak İslam Devleti'ne tam bir barış ortamı sağlayacak, ekonomik-stratejik güvenliğin son engellerini kaldıracaktı; sıra Hayber'deki, kuzeydeki ve Necd'deki engellere gelecekti.
+ENDTABLE
+B1|Hz. Peygamber ittifak hakkı şartını öne sürünce Kureyş heyeti bunun Mekke halkını da kapsamasından korktu.
+B2|Mekkelilerden bazıları Hz. Peygamber'e katılır ya da hapsedilen Müslümanlar Medine'ye sığınırsa ne olacaktı?
+B1|Bu yüzden heyet, Mekke'den kaçıp Muhammed'e gidenlerin iade edilmesini ve onlara koruma verilmemesini, Müslümanlardan Mekke'ye gelenlerin ise iade edilmemesini şart koştu.
+B2|Burada sahâbe ayaklandı, sesleri yükseldi ve kendilerini aldatılmış hissettiler; haklı olan onlar, bâtıl üzere olan da düşmanları değil miydi?
+B2|Kendilerine sığınan kardeşlerini Allah'ın düşmanlarına teslim edip onları dinleri konusunda bu ağır imtihanın içine nasıl düşürebilirlerdi?
+B1|Hz. Peygamber sükûnet isteyerek şartı kabul etti; bütün ayrıntılar çözüldü ve geriye anlaşmanın yazılıp şahitlik edilmesi kaldı.
+B1|Ömer duygularına hâkim olamayıp anlaşmanın tamamlanmasını engellemeye kalkıştı ve Hz. Peygamber'e gelip sorularını tekrarladı.
+HADIS|📜 HADİS-İ ŞERÎF · ÖMER'İN SORULARI|يَا رَسُولَ اللَّهِ أَلَسْتَ بِرَسُولِ اللَّهِ؟ قَالَ: بَلَى، قَالَ: أَوَ لَسْنَا بِالْمُسْلِمِينَ؟ قَالَ: بَلَى، قَالَ: أَوَ لَيْسُوا بِالْمُشْرِكِينَ؟ قَالَ: بَلَى، قَالَ: فَعَلَامَ نُعْطَى الدَّنِيَّةَ فِي دِينِنَا؟ قَالَ: أَنَا عَبْدُ اللَّهِ وَرَسُولُهُ، لَنْ أُخَالِفَ أَمْرَهُ، وَلَنْ يُضَيِّعَنِي!|"Ömer, 'Sen Allah'ın hak peygamberi değil misin? Bizler Müslüman değil miyiz? Onlar müşrik değiller mi?' diye sordu. Hz. Peygamber, 'Evet öyledir.' dedi. Ömer sözlerini sürdürdü: 'O halde dinimizi küçük düşürmeye niçin meydan veriyoruz?' Hz. Peygamber, 'Ben Allah'ın kulu ve elçisiyim, O beni asla zarara uğratmaz.' dedi."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 317 · Türkçe: kitaptaki tercüme
+B1|Ömer şaşkınlık veren sorularını sürdürüp Ebû Bekir'e de yöneldi; Ebû Bekir onu sakındırarak Hz. Peygamber'in kararlarına boyun eğmesini öğütledi.
+B1|Bu yalnızca Ömer'in değil, Müslümanların çoğunluğunun duygusuydu; Ömer sadece bu duyguları açığa vurmuştu.
+B2|Ömer sonradan, Müslüman olduğundan beri kalbine yalnızca Hudeybiye günü şüphe düştüğünü söyleyecekti.
+H2|Sulh İmtihanı
+INTRO|Anlaşma yazılmak üzereyken Süheyl'in Müslüman oğlu Ebû Cendel'in prangalarıyla çıkagelmesi, sulhu ağır bir imtihana soktu.
+B1|Anlaşma yazılmaya hazırlanırken Mekke'de hapisten kaçan bir Müslüman karargâha sığındı; bu, heyet başkanı Süheyl'in oğlu Ebû Cendel b. Süheyl b. Amr'dı.
+B2|Prangalarını sürüyerek himaye istemeye gelmişti; babası onu Müslümanların gözü önünde dövüyor, bir yandan da Hz. Peygamber'e sesleniyordu.
+SOZ|💬 SÜHEYL B. AMR (EBÛ CENDEL İÇİN)|"Sizinle Mekke'den gelenleri geri vereceğinize dair anlaşma yapmıştık. İşte şunun iadesiyle başlayalım. Bize geri verin."|
+HADIS|📜 HADİS-İ ŞERÎF · "HENÜZ YAZI TAMAMLANMADI"|إنّا لَمْ نَقْضِ الْكِتَابَ بَعْدُ|"Henüz yazı tamamlanmadı."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 608 · Türkçe: kitaptaki tercüme
+SOZ|💬 SÜHEYL B. AMR (CEVABEN)|"Ancak anlaşma gerçekleşti. Vallahi onu bize iade etmezseniz aramızda yazışma falan olmaz."|
+B1|Hz. Peygamber ısrar etse de Süheyl kabule yanaşmadı ve Hz. Peygamber onu geri vermekten başka çare bulamadı.
+SOZ|💬 EBÛ CENDEL|"Ey Müslümanlar! Müşriklere geri verileceğim ve beni dinimde fitneye düşürecekler ha!"|
+B1|Bu sözler üzerine Müslümanlar hiddetlenip ağlamaya başladı ve duygular kabardı; Ömer yeniden sesini yükseltti.
+SOZ|💬 ÖMER B. HATTÂB|"Biz hak üzere, onlar da batıl üzerine değil midir? O halde dinimize bu küçük düşmeyi neden reva görüyoruz?"|
+B1|Sonra Hz. Peygamber Ebû Cendel'i bırakması için Süheyl'le yeniden konuştu, ancak Süheyl burun kıvırdı.
+B1|Bu esnada Mikrez ve Huveytıb araya girip Ebû Cendel'i himayelerine aldıklarını söylediler; böylece Mekke'ye dönse de babasının zindanına dönmeyecekti.
+B1|Sonra Hz. Peygamber sesini yükseltip şöyle dedi.
+HADIS|📜 HADİS-İ ŞERÎF · EBÛ CENDEL'E SABIR TAVSİYESİ|يَا أَبَا جَنْدَلٍ، اصْبِرْ وَاحْتَسِبْ، فَإِنّ اللهَ جَاعِلُ لَك وَلِمَنْ مَعَك فَرَجًا وَمَخْرَجًا! إنّا قَدْ عَقَدْنَا بَيْنَنَا وَبَيْنَ الْقَوْمِ صُلْحًا، وَأَعْطَيْنَاهُمْ وَأَعْطَوْنَا عَلَى ذَلِكَ عَهْدًا، وَإِنّا لَا نَغْدِرُ!|"Ey Ebû Cendel! Sabret ve sevabını Allah'tan bekle. Şüphesiz ki, Allah sana ve beraberindekilere bir genişlik ve çıkış ihsan edecektir. Biz bu toplulukla bir sulh akdettik. Hem biz hem de onlar karşılıklı sözler verdik. Biz sözümüzden dönmeyiz!"|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 608 · Türkçe: kitaptaki tercüme
+B1|Bu çözüm Ömer'i ikna etmemişti; Süheyl b. Amr oğlunu önüne katıp götürürken Ömer Ebû Cendel'e yaklaşıp kulağına fısıldadı.
+SOZ|💬 ÖMER B. HATTÂB (EBÛ CENDEL'E)|"Sabret ey Ebû Cendel! Onlar ancak müşriktirler. Onların kanının değeri yoktur. O da bir adam sen de bir adamsın ve yanında kılıcın var. Bir adam babasıyla Allah yolunda vuruşabilir. Vallahi biz de öyle yapardık. Bir adama karşı bir adam."|İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 318
+B2|Ömer bu sözlerle Ebû Cendel'i babasını öldürmeye teşvik ediyordu; Ebû Cendel ise bunu reddediyor ve Resûlullah'ın emrini yerine getirdiğini söylüyordu.
+B1|Ömer yanındaki başkalarıyla birlikte dönüp Hz. Peygamber'e seslendi ve aralarında şu konuşma geçti.
+HADIS|📜 HADİS-İ ŞERÎF · MESCİD-İ HARAM'A GİRME VAADİ|يَا رَسُولَ اللهِ، أَلَمْ تَكُنْ حَدّثْتنَا أَنّك سَتَدْخُلُ الْمَسْجِدَ الْحَرَامَ، وَتَأْخُذُ مِفْتَاحَ الْكَعْبَةِ وَتُعَرّفُ مَعَ الْمُعَرّفِينَ؟ وَهَدْيُنَا لَمْ يَصِلْ إلَى الْبَيْتِ وَلَا نَحْنُ! فَقَالَ رَسُولُ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قُلْت لَكُمْ فِي سَفَرِكُمْ هَذَا؟ قَالَ عُمَرُ: لَا. فَقَالَ رَسُولُ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَمَا إنّكُمْ سَتَدْخُلُونَهُ، وَآخُذُ مِفْتَاحَ الْكَعْبَةِ، وَأَحْلِقُ رَأْسِي وَرُءُوسَكُمْ بِبَطْنِ مَكّةَ، وَأُعَرّفُ مَعَ الْمُعَرّفِينَ!|"'Ya Resûlullah! Sen bize Mescid-i Haram'a gireceğini, Kâbe'nin anahtarını alacağını ve Arafat'ta vakfeye duranlarla birlikte vakfe yapacağını söylemedin mi? Oysa ne biz ne de kurbanlıklarımız Kâbe'ye ulaştı.' Resûlullah (s.a.v.), 'Ben size bunları bu yolculuğunuzda yapacağımızı söyledim mi?' dedi. Ömer, 'Hayır.' şeklinde cevap verdi. Resûlullah (s.a.v.), 'Bilin ki, siz Mescid-i Haram'a gireceksiniz ben de Kâbe'nin anahtarlarını alacağım, Batn-ı Mekke'de kendi başımı ve sizin başınızı tıraş edeceğim ve Arafat'ta vakfeye duranlarla birlikte vakfe yapacağım.' dedi."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 609 · Türkçe: kitaptaki tercüme
+B1|Ebû Cendel olayında insanı hayrete düşüren bir husus da kardeşi Abdullah b. Süheyl'in Hudeybiye'de Müslümanlarla birlikte bulunmasıdır.
+B2|Abdullah ilk Müslümanlardandı; Habeşistan'a hicret etmiş, sonra Mekke'ye dönmüş ve babası Süheyl b. Amr onu hapsetmişti.
+B2|Bedir Savaşı'na babasıyla birlikte çıkmış, sonra Müslümanların tarafına geçerek onlarla birlikte Medine'ye dönmüştü; bugün de Hudeybiye'de hazır bulunuyordu.
+B2|Abdullah hicretin on ikinci yılında Ridde savaşları sırasında Yemâme'de şehit oldu; Süheyl ve Ebû Cendel de hicretin on sekizinci yılında Şam seferberliği esnasında tâundan vefat ettiler.
+B1|Siyer râvilerine göre anlaşmayı imzalayanlar arasında Abdullah da vardı; bu, onun itibarının iade edildiğine dair dikkat çekici bir işaretti.
+B2|Süheyl'e de bir mesaj veriliyordu; bir oğlunu geri götürebilse de daha önce aynı şeyi yaptığı Abdullah bugün Müslümanlar arasında güvendeydi.
+B2|Ebû Cendel'in de kardeşi gibi Mekke'den kaçacağı gün uzak değildi.
+B1|Paradoksal biçimde Süheyl, iki yıl geçmeden Mekke'nin fethi günü Hz. Peygamber'den güvence almak için oğlu Abdullah'ın aracılığına başvuracak ve güvence alacaktı.
+H2|Antlaşmanın Yazılması
+INTRO|Ebû Cendel fırtınası dinince anlaşma, besmele ve "Allah'ın Resûlü" ibaresi üzerindeki tartışmaların ardından yazıldı.
+B1|Ebû Cendel fırtınası dinince anlaşmayı yazmaya oturdular; Hz. Peygamber konuşuyor ve söylediklerini Ali b. Ebû Tâlib'e yazdırıyordu.
+B1|Hz. Peygamber besmeleyle başlamak istedi; Süheyl buna karşı çıkıp kendi kullandıkları kalıbın yazılmasını istedi ve Hz. Peygamber bu öneriyi kabul etti.
+B2|Ali tam yazmaya niyetlendiğinde Ömer ve başkaları elini tutarak engel oldular; münakaşanın dozu yükseldi ve tartışma alevlendi.
+NOTE|Kitapta Ali'nin elini tutanlar "Ömer ve başkaları" diye geçer. Vâkıdî'nin rivayetinde kâtibin elini tutup "Muhammed Resûlullah'tan başkasını yazma" diyenler Üseyd b. Hudayr ile Sa'd b. Ubâde'dir (Vâkıdî, *el-Meğâzî*, II, 611; Şâmile 23680/651). Kitabın ifadesi korunmuştur.||حَدّثَنِي مَنْ نَظَرَ إلَى أُسَيْدِ بْنِ حُضَيْرٍ وَسَعْدِ بْنِ عُبَادَةَ أَخَذَا بِيَدِ الْكَاتِبِ فَأَمْسَكَاهَا وَقَالَا: لَا تَكْتُبْ إلّا مُحَمّدٍ رَسُولِ اللهِ، وَإِلّا فَالسّيْفُ بَيْنَنَا!
+B2|Ancak Hz. Peygamber Ali'ye işaret ederek Süheyl'in istediği kalıbı yazmasını söyledi.
+B1|Ardından Hz. Peygamber ahitnamenin girişini kendi unvanıyla yazdırmak isteyince Süheyl yeniden araya girdi ve yaygara yeniden koptu; Hz. Peygamber'in cevabı üzerine Ali onun dediği şekilde yazdı.
+HADIS|📜 HADİS-İ ŞERÎF · ANTLAŞMANIN YAZILIŞI|اُكْتُبْ: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ، قَالَ: فَقَالَ سُهَيْلٌ: لَا أَعْرِفُ هَذَا، وَلَكِنْ اُكْتُبْ: بِاسْمِكَ اللَّهُمَّ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اُكْتُبْ بِاسْمِكَ اللَّهُمَّ، فَكَتَبَهَا، ثُمَّ قَالَ: اُكْتُبْ: هَذَا مَا صَالَحَ عَلَيْهِ مُحَمَّدٌ رَسُولُ اللَّهِ سُهَيْلَ بْنَ عَمْرٍو، قَالَ: فَقَالَ سُهَيْلٌ: لَوْ شَهِدْتُ أَنَّكَ رَسُولُ اللَّهِ لَمْ أُقَاتِلْكَ، وَلَكِنْ اُكْتُبْ اسْمَكَ وَاسْمَ أَبِيكَ، قَالَ: فَقَالَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اُكْتُبْ: هَذَا مَا صَالَحَ عَلَيْهِ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ سُهَيْلَ بْنَ عَمْرٍو|"Hz. Peygamber Ali b. Ebû Tâlib'e 'Rahman ve Rahim olan Allah'ın adıyla…' şeklinde yazmasını söyler. Bu sözlere karşı çıkan Süheyl, 'Biz rahman nedir, rahim nedir bilmeyiz. Bizim dediğimizi yaz.' der ve 'Allah'ım senin adınla…' şeklinde yazmasını ister… Hz. Peygamber Ali'ye işaret ederek 'Allah'ım senin adınla…' şeklinde yazmasını söyler. Sonra sözlerini şöyle sürdürür: 'Bu Allah'ın Resûlü Muhammed ile Süheyl b. Amr'ın üzerinde anlaştığı bir ahitnamedir.' Bunun üzerine Süheyl yeniden araya girerek 'Ben senin Allah'ın Resûlü olduğuna şehadet etseydim seninle savaşmazdım. Bu yüzden kendi adını ve babanın adını yaz.' der… Hz. Peygamber, 'Ben Muhammed b. Abdullah'ım.' der, Ali de o şekilde yazar."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 317 (yakın lafız) · Türkçe: kitaptaki tercüme
+B1|Bu şekilde devam eden metnin tamamı şöyledir.
+HADIS|📜 HADİS-İ ŞERÎF · HUDEYBİYE ANTLAŞMASININ METNİ|بِاسْمِك اللهُمّ، هَذَا مَا اصْطَلَحَ عَلَيْهِ مُحَمّدُ بْنُ عَبْدِ اللهِ وَسُهَيْلُ بْنُ عَمْرٍو، اصْطَلَحَا عَلَى وَضْعِ الْحَرْبِ عَشْرَ سِنِينَ، يَأْمَنُ فِيهَا النّاسُ وَيَكْفِ بَعْضُهُمْ عَنْ بَعْضٍ، عَلَى أَنّهُ لَا إسْلَالَ وَلَا إغْلَالَ، وَأَنّ بَيْننَا عَيْبَةً مَكْفُوفَةً، وَأَنّهُ مَنْ أَحَبّ أَنْ يَدْخُلَ فِي عَهْدِ مُحَمّدٍ وَعَقْدِهِ فَعَلَ، وَأَنّهُ مَنْ أَحَبّ أَنْ يَدْخُلَ فِي عَهْدِ قُرَيْشٍ وَعَقْدِهَا فَعَلَ، وَأَنّهُ مَنْ أَتَى مُحَمّدًا مِنْهُمْ بِغَيْرِ إذْنِ وَلِيّهِ رَدّهُ إلَيْهِ، وَأَنّهُ مَنْ أَتَى قُرَيْشًا مِنْ أَصْحَابِ مُحَمّدٍ لَمْ تَرُدّهُ، وَأَنّ مُحَمّدًا يَرْجِعُ عَنّا عَامَهُ هَذَا بِأَصْحَابِهِ، وَيَدْخُلُ عَلَيْنَا قَابِلٌ فِي أَصْحَابِهِ فَيُقِيمُ ثَلَاثًا، لَا يَدْخُلُ عَلَيْنَا بِسِلَاحٍ إلّا سِلَاحَ الْمُسَافِرِ، السّيُوفُ فِي الْقُرُبِ. شَهِدَ أَبُو بَكْرِ بْنِ أَبِي قُحَافَةَ، وَعُمَرُ بْنُ الْخَطّابِ، وَعَبْدُ الرّحْمَنِ بْنُ عَوْفٍ، وَسَعْدُ بْنُ أَبِي وَقّاصٍ، وَعُثْمَانُ بْنُ عَفّانَ، وأبو عبيدة بن الجراح، ومحمد ابن مَسْلَمَةَ، وَحُوَيْطِبُ بْنُ عَبْدِ الْعُزّى، وَمِكْرَزُ بْنُ حَفْصِ بْنِ الْأَخْيَفِ|"Allah'ım senin adınla… Bu, Muhammed b. Abdullah ile Süheyl b. Amr'ın üzerinde anlaştığı bir ahitnamedir. On yıl boyunca savaşı kesmek ve bu süre zarfında insanların birbirinden elini çekerek güvencede olması konusunda taraflar anlaştılar. Bu kapsamda ne aldatma ne de hıyanet olmayacak birbirimize ilişmeyeceğiz. Kim Muhammed'in uhdesinde yer almak ve onunla sözleşme yapmak isterse serbesttir. Kim de Kureyş'in uhdesinde yer almak ve onunla sözleşme yapmak isterse serbesttir. Velisinin izni olmadan Kureyş'ten kim Muhammed'e giderse geri çevrilir. Ancak Muhammed'in ashabından gelen olursa Kureyş onu geri çevirmez. Muhammed bu yıl ashabıyla birlikte geri dönecektir. Gelecek yıl ashabıyla birlikte gelecek ve üç gün kalacaktır. Gelirken yanlarında yolcu silahı dışında silah taşımayacaklar ve kılıçları kınında olacaktır. Bu ahitnameye Ebû Bekir b. Ebû Kuhâfe, Ömer b. Hattâb, Abdurrahman b. Avf, Sa'd b. Ebû Vakkâs, Osman b. Affân, Ebû Ubeyde b. Cerrâh, Muhammed b. Mesleme, Huveytıb b. Abdüluzzâ ve Mikrez b. Hafs b. Ahyef de şahitlik yaptılar."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 611-612 · Türkçe: kitaptaki tercüme
+B1|Yazma işlemi bitince Hz. Peygamber metnin aslını, Süheyl de nüshasını teslim aldı.
+B1|Ardından Huzâalılar Hz. Peygamber'le, Huzâa'nın düşmanı Benî Bekr de Kureyş'le birlik olmaya karar verdi.
+B2|Aralarında bitmek bilmeyen bir kavga vardı; her biri ittifakın bir tarafına geçmişti, ama bu çatışmanın sonu olmayacaktı.
+B1|Huveytıb b. Abdüluzzâ bunun üzerine annesi Huzâalı olan Süheyl'i ayıplamak istedi ve aralarında şu konuşma geçti.
+SOZ|💬 HUVEYTIB B. ABDÜLUZZÂ İLE SÜHEYL B. AMR|"Huveytıb, 'Dayıların bize düşmanlık etmeye başladılar.' dedi. Süheyl, 'Onların, diğerlerinden hiçbir farkı yok. İşte şunlar da bizim akrabalarımız ve yakınlarımız, bak Muhammed'le bir oldular. Kendileri hakkında karar almış bir topluluklar işte, ne diyebiliriz?' dedi. Huveytıb, 'Onlara karşı kendi müttefikimiz Benî Bekr'e destek oluruz.' dedi. Süheyl, 'Sakın ha Benî Bekr bu sözlerini işitmesin! Onlar şirret insanlardır. Kalkıp Huzâa'ya saldırırlar. Bu kez Muhammed müttefiki olan Huzâalılar için öfkelenir ve aramızdaki anlaşma bozulur.' şeklinde karşılık verdi. Huveytıb, 'Vallahi dayılarına her yönden iyi destek verdin.' dedi. Süheyl de, 'Dayılarımın, gözümde Benî Bekr'den daha değerli olduğunu mu düşünüyorsun? Vallahi Kureyş ne yaparsa ben de onu yaparım. Eğer Huzâa'ya karşı Benî Bekr'e yardım edecek olursa bil ki ben de Kureyş'ten bir adamım. Onlar benim dayılarım da olsalar Benî Bekr nesep bakımından bana daha yakındır. Ancak Benî Bekr'i de biliyorsun. Onlarla her yerde hoş olmayan anılarımız vardır. Ukâz günü bunlardan sadece birisidir.' şeklinde cevapladı."|Vâkıdî, *el-Meğâzî*, II, 612
+H2|Sulhtaki Açık Zafer
+INTRO|Derin bir üzüntünün çöktüğü karargâhta Ümmü Seleme'nin tavsiyesi ihramdan çıkışı sağladı; dönüş yolunda inen Fetih sûresi ise sulhu "apaçık bir fetih" olarak niteledi.
+B1|İki heyet görevini tamamlayıp topluluk dağılınca Müslüman karargâhına derin bir üzüntü çöktü; Ebû Cendel olayı yürekleri dağlamıştı ve umreyi çok arzu ediyorlardı.
+B1|Hz. Peygamber ashabına develerini boğazlamalarını ve ihramdan çıkmak için saçlarını tıraş etmelerini emrettiği hâlde kimsenin kılı kıpırdamadı.
+B1|Hz. Peygamber zevcesi Ümmü Seleme'nin çadırına girince insanların bu tavrından yakındı.
+B2|Ümmü Seleme ona tek başına çıkıp kurbanını boğazlamasını ve tıraş olmasını, böylece insanların da ona uyacağını söyledi; öyle de oldu.
+B1|Müslümanların münadisi yola çıkılacağını ilan etti ve topluluk Medine'ye doğru yola koyuldu.
+B1|Dönüş yolunda, Hz. Peygamber'in Kureyş'le anlaşmasındaki hikmeti onaylayan Fetih sûresi indi; Hz. Peygamber'in yüzü rahatladı ve sûreyi insanlara okudu.
+KURAN|📖 KUR'ÂN-I KERÎM · FETİH 48/1-3|إِنَّا فَتَحۡنَا لَكَ فَتۡحٗا مُّبِينٗا ۝١ لِّيَغۡفِرَ لَكَ ٱللَّهُ مَا تَقَدَّمَ مِن ذَنۢبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعۡمَتَهُۥ عَلَيۡكَ وَيَهۡدِيَكَ صِرَٰطٗا مُّسۡتَقِيمٗا ۝٢ وَيَنصُرَكَ ٱللَّهُ نَصۡرًا عَزِيزًا ۝٣|"Biz sana doğrusu apaçık bir fetih ihsan ettik. Ta ki Allah, senin geçmiş ve gelecek günahlarını bağışlasın, sana olan nimetini tamamlasın, seni doğru yola iletsin ve sana, şanlı bir zaferle yardım etsin."|48/Fetih, 1-3
+HADIS|📜 HADİS-İ ŞERÎF · "BU BİR FETİH MİDİR?"|فَقَالَ عُمَرُ: يَا رَسُولَ اللَّهِ، أَوَفَتْحٌ هُوَ؟ قَالَ: نَعَمْ|"Hz. Ömer, 'Bu bir fetih midir ey Allah'ın Resûlü?' diye sorunca Hz. Peygamber, 'Sana dememiş miydim ey Ömer?' diyerek karşılık verdi."|Arapça lafız: Buhârî, 3182 (yakın lafız) · Türkçe: kitaptaki tercüme
+NOTE|Kitaptaki "Sana dememiş miydim ey Ömer?" cevabı bu lafızla bulunamadı; kutudaki Buhârî rivayetinde Hz. Peygamber'in cevabı "Evet"tir. Vâkıdî'de Hz. Peygamber'in Ömer'e "Bu, size söylediğim şeydir" sözü ise Mekke'nin fethi günü Kâbe'nin anahtarını alırken ve Vedâ haccında Arafat'ta geçer (Vâkıdî, *el-Meğâzî*, II, 609; Şâmile 23680/649). Kitabın tercümesi korunmuştur.||أَيْ عُمَرُ، هَذَا الّذِي قُلْت لَكُمْ!
+B1|Kur'an Hudeybiye barışı için "fethan mübînen" (apaçık bir fetih) ifadesini kullanır; bunun apaçık bir fetih olduğu konusunda şüpheye ve tartışmaya yer yoktur.
+B2|Kur'an, bu Hudeybiye fethi dışındaki hiçbir fetih için "mübîn" (apaçık) nitelemesi yapmamıştır.
+B2|Bu, hiç kan dökülmeden ve çarpışma olmadan gerçekleşmiş bir fetihti; etkisi de yakında bütün askerî fetihlerin üzerine çıkacaktı.
+B1|Müslümanlar gazve ve seriyyelerdeki fetihlere alışkındı; sulhun içinde yatan fetih yeni bir türdü ve bakışlarını buna göre ayarlamaları gerekiyordu.
+B1|Önderlik eden Peygamber yalnızca askerî, stratejik veya siyasi bir lider değildi; bunlarla ancak semadan yüklenen görevi ifa etmek için ilgileniyordu.
+KURAN|📖 KUR'ÂN-I KERÎM · FETİH 48/8-9|إِنَّآ أَرۡسَلۡنَٰكَ شَٰهِدٗا وَمُبَشِّرٗا وَنَذِيرٗا ۝٨ لِّتُؤۡمِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَتُعَزِّرُوهُ وَتُوَقِّرُوهُۚ وَتُسَبِّحُوهُ بُكۡرَةٗ وَأَصِيلًا ۝٩|"Şüphesiz biz seni, şahit, müjdeleyici ve uyarıcı olarak gönderdik. Ta ki (Ey Müminler!) Allah'a ve Resulü'ne iman edesiniz, Resulü'ne yardım edesiniz, O'na saygı gösteresiniz ve sabah akşam Allah'ı tesbih edesiniz."|48/Fetih, 8-9
+B1|Demek ki semadan yüklenen bu görev risalet ve onun gerektirdikleriydi; risaletin, insanların kendi aralarındaki ve düşmanlarıyla olan ilişkilerini yönetirken kullandıklarından farklı bir metodu vardı.
+KAVRAM|💡 KAVRAM · FETH-İ MÜBÎN|Risaletin metodunda yok etme, intikam ve öç alma gibi mefhumlara yer yoktur; mesajın yayılmasına yardım eden her olay bir fetihtir. Bu fetih kan akmadan ve çarpışma olmadan sağlanmışsa "feth-i mübîn" (apaçık fetih) olur.
+B1|Ömer dâhil bazı Müslümanlar sulha dair şüphelerinden pişmanlık duyunca Allah onları bağışladı, üstelik onlardan razı oldu; artık sevinmeliydiler.
+KURAN|📖 KUR'ÂN-I KERÎM · FETİH 48/18|لَّقَدۡ رَضِيَ ٱللَّهُ عَنِ ٱلۡمُؤۡمِنِينَ إِذۡ يُبَايِعُونَكَ تَحۡتَ ٱلشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمۡ فَأَنزَلَ ٱلسَّكِينَةَ عَلَيۡهِمۡ وَأَثَٰبَهُمۡ فَتۡحٗا قَرِيبٗا|"Andolsun ki o ağacın altında sana biat ederlerken Allah, o müminlerden razı olmuştur. Kalplerinde olanı bilmiş, onlara güven duygusu vermiş ve onları pek yakın bir fetihle ödüllendirmiştir."|48/Fetih, 18
+B1|Vahiy onların bakışlarını sulhun sağladığı menfaatlere çevirdi.
+KURAN|📖 KUR'ÂN-I KERÎM · FETİH 48/20-21|وَعَدَكُمُ ٱللَّهُ مَغَانِمَ كَثِيرَةٗ تَأۡخُذُونَهَا فَعَجَّلَ لَكُمۡ هَٰذِهِۦ وَكَفَّ أَيۡدِيَ ٱلنَّاسِ عَنكُمۡ وَلِتَكُونَ ءَايَةٗ لِّلۡمُؤۡمِنِينَ وَيَهۡدِيَكُمۡ صِرَٰطٗا مُّسۡتَقِيمٗا ۝٢٠ وَأُخۡرَىٰ لَمۡ تَقۡدِرُواْ عَلَيۡهَا قَدۡ أَحَاطَ ٱللَّهُ بِهَاۚ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٗا ۝٢١|"Allah size, elde edeceğiniz birçok ganimet vadetmiştir. (Bu ganimetlerden) işte şunları hemen vermiş ve insanların ellerini sizden çekmiştir ki bu, müminlere bir işaret olsun ve sizi dosdoğru yola iletsin. Bundan başka, sizin gücünüzün yetmediği fakat Allah'ın sizin için sakladığı ganimetler de vardır. Allah her şeye kadir olandır."|48/Fetih, 20-21
+B1|Demek ki Hudeybiye apaçık bir fetihti, çünkü pek çok başarının ve fethin başlangıcıydı.
+B2|Bunların en önemlisi, yakında Hayber'de görüleceği üzere Müslümanların elde edeceği çok sayıdaki ganimetti.
+B2|Vakti gelmemiş bir fetih daha vardı, Mekke'nin fethi; sonra yarımadanın dışına açılacaklar ve kimse sulhu Müslümanların zayıf bir anına bağlamayacaktı.
+B1|Yüce Allah sûrede, savaş çıksaydı Müslümanların Kureyş'e galip gelecek durumda olduklarını vurguluyordu.
+KURAN|📖 KUR'ÂN-I KERÎM · FETİH 48/22|وَلَوۡ قَٰتَلَكُمُ ٱلَّذِينَ كَفَرُواْ لَوَلَّوُاْ ٱلۡأَدۡبَٰرَ ثُمَّ لَا يَجِدُونَ وَلِيّٗا وَلَا نَصِيرٗا|"İnkâr edenler sizinle savaşsalardı, arkalarını dönüp kaçarlar, sonra da ne bir dost ne de bir yardımcı bulabilirlerdi."|48/Fetih, 22
+B1|Ancak Allah Mekke'nin savaş zoruyla değil, Kureyş'i de onurlandıran ve sonsuza dek iftihar edilecek bir bağışlama sahnesiyle taçlanan şerefli bir fetihle alınmasını diledi.
+NOTE|Kitabın bu cümlesi taramada kısmen bozuk çıkmıştır; özet, okunabilen kelimelere göre kurulmuştur.
+H2|Hudeybiye Şûrası
+INTRO|Yazar, Hz. Peygamber'in şûra kuralının Hudeybiye'de işletilip işletilmediği sorusunu beş noktada cevaplar.
+B1|Savaş ve sulh gibi kamu işlerinde ashabıyla istişare etmek ve şûradan çıkan sonucu kendi görüşüne aykırı olsa bile uygulamak Hz. Peygamber'in âdetiydi; Uhud'da da böyle olmuştu.
+B1|Râviler Ömer ve Sa'd b. Ubâde gibi sahâbîlerin anlaşmaya karşı çıktığını, büyük çoğunluğun da Ömer gibi düşündüğünü aktarır.
+B2|Yazara göre bu konunun ayrıntılandırılması gerekir.
+B1|**Birincisi**, Müslümanlar şûrayı Hâlid b. Velîd tugayının geldiğini duydukları sırada Usfân'da yapmıştı.
+B2|Hz. Peygamber tugayla savaşmayı ya da yola devam etmeyi danışmış, çoğunluk düşman saldırmadıkça savaşmadan yola devam etmekte birleşmişti.
+B2|Müslümanların üzerinde uzlaştığı bu karar, olayların gidişatında sonuna kadar belirleyici olacak stratejik bir yönlendirme sağladı.
+B2|Usfân'daki şûra yalnızca Hâlid'in taburuyla nasıl başa çıkılacağına dair bir istişare değil, Mekke'ye yapılan bu eşsiz yürüyüşün tabiatı hakkında bir anlaşmaydı.
+B2|Sahâbenin çoğu bunun geleneksel bir gazve olmadığını anlamış, nefsi müdafaa dışında askerî eyleme başvurulmamasını uygun bulmuştu.
+B2|Askerî harekât ihtimal dışı olduğunda lider, düşmanla başa çıkmanın en uygun yolunu seçme yetkisine sahiptir; Hz. Peygamber de Kureyş kendisine başvurduktan sonra müzakere yolunu seçmişti.
+B1|**İkincisi**, Müslümanların çoğunluğu sulhu sürdürme kararında Hz. Peygamber'in yanındaydı.
+B2|Hudeybiye'deki bin dört yüzü aşkın Müslüman arasında Ebû Bekir, Ali, Osman, Sa'd b. Ebû Vakkâs, Talha b. Ubeydullah, Zübeyr b. Avvâm, Abdurrahman b. Avf, Muğîre b. Şu'be, Câbir b. Abdullah, Zeyd b. Hârise ve Abdullah b. Revâha gibi muhacir ve ensar büyükleri vardı.
+B2|Ömer ve birkaç sahâbînin itirazı müzakere ilkesine ve anlaşmanın meşruiyetine değil, Ebû Cendel olayına ve o yıl umre yapmadan geri dönmelerine dair bazı cüzi konulara yönelikti.
+B2|Bunlar sahâbîlerin ruhları üzerinde büyük bir ahlaki etki bırakan olaylardı ve bazılarının heyecana kapılıp bunu dile getirmesine yol açmıştı.
+B2|Yazara göre ihramdan çıkma olayına yapılan göndermeler hariç tutulursa, sahâbîlerin büyük çoğunluğunun anlaşma ilkesini reddettiğini gösteren bir metne hiç rastlanmaz.
+B2|Bu da manevi bağlamında anlaşılabilir; Harem sınırları içinde, Kâbe'nin yakınında ihramlı olarak günlerce bekleyen topluluğa umrenin gelecek yıla ertelendiği açıklanmıştı.
+B2|Bu, kalplerde derin bir üzüntü bıraktı; bir süre psikolojik nedenlerle ya da maddenin yeniden ele alınacağı ümidiyle beklediler.
+B2|Sonra Hz. Peygamber'i başını tıraş ederken görünce kararın kesin olduğundan emin oldular, işittiklerine itaat ettiler ve ihramdan çıkmak için birbirleriyle yarıştılar.
+B1|**Üçüncüsü**, Müslümanların geneli Hudeybiye'deki bey'atü'r-rıdvânda Hz. Peygamber'e genel bir yetki vermişti.
+B2|Bunun bir savaş biati olduğu doğruydu, ancak aynı zamanda Hz. Peygamber'e yapılmış genel bir biatti; rivayete göre Hz. Peygamber "kalbinde olana" biat etmelerini istemişti.
+B2|Çünkü ona ilk biat eden Ebû Sinân el-Esedî'ydi ve aralarında şu konuşma geçti.
+HADIS|📜 HADİS-İ ŞERÎF · EBÛ SİNÂN EL-ESEDÎ'NİN BİATİ|يَا رَسُولَ اللهِ، ابْسُطْ يَدَكَ حَتَّى أُبَايِعَكَ، قَالَ: عَلَى مَاذَا؟ قَالَ: عَلَى مَا فِي نَفْسِكَ، قَالَ: وَمَا فِي نَفْسِي؟ قَالَ: الْفَتْحُ أَوِ الشَّهَادَةُ فَبَايَعَهُ أَبُو سِنَانٍ، وَكَانَ النَّاسُ يَجِيئُونَ فَيَقُولُونَ: نُبَايِعُ عَلَى بَيْعَةِ أَبِي سِنَانٍ|"Ebû Sinân, 'Ey Allah'ın Resûlü! Elini uzat, sana biat edeyim.' dedi. Hz. Peygamber, 'Ne üzere biat edeceksin?' diye sordu. O da 'Senin kalbinde olana biat edeceğim.' diye yanıtladı. Hz. Peygamber, 'Kalbimde ne var?' deyince 'Ya fetih ya şehadet' diye karşılık verdi ve ona biat etti. İnsanlar geliyor ve 'Ebû Sinân'ın biati üzerine biat ediyoruz.' diyorlardı."|Arapça lafız: Ebû Nuaym, *Ma'rifetü's-sahâbe*, V, 2719 (Şa'bî'nin rivayeti; kitabın kaynak gösterdiği Vâkıdî'de, II, 603, kısa olarak geçer) · Türkçe: kitaptaki tercüme
+B2|Biat Hz. Peygamber'in kalbindeki üzerine yapıldığından genel bir yetkilendirmeydi; şehadet ve fetihle sınırlı sayılsa bile sulhu kapsar, çünkü fetih zorunlu olarak askerî bir eylem değildir.
+B2|Sahâbe bunu anlaşmadan sonra öğrenecek, Kur'an da Hudeybiye'yi apaçık bir fetih diye niteleyecekti; biat, Kureyş'le mücadeledeki bütün savaş ve sulh eylemlerini kapsıyordu.
+B1|**Dördüncüsü**, Hz. Peygamber konuşmalarında ve açıklamalarında en baştan beri Kureyş'in Harem'i yücelterek getireceği her teklifi kabul edeceğini ve savaşmak için gelmediğini açıkça söylüyordu.
+B2|Ateşkes teklifini kendisi sunmuştu ve Kureyş'e bu konudaki mesajları açıktı; bütün bunlar Müslümanların önünde oluyor, onlar da işitiyordu.
+B2|Yazara göre bu stratejiye itiraz eden bir sahâbî nakledilmemiştir; sonradan dile getirilen itiraz ilkeye değil, ayrıntılara ve düzenlemeye yönelikti.
+B2|Ömer'in öfkesi Süheyl'in Ebû Cendel'e davranışına ve umreyi erteleyen maddeye yönelikti; bunlar duygusal, anlık tepkilerdi.
+B2|Liderin bunları kontrol altında tutması gerekiyordu, ancak stratejik kararlarını bunların etkisiyle almamalıydı.
+B2|Ömer'in itirazları isyan ya da liderlikten ayrılış değildi; Ebû Cendel'e Süheyl'i öldürmesini telkin ettiği metin de bunu gösterir.
+SOZ|💬 EBÛ CENDEL İLE ÖMER B. HATTÂB|"Ebû Cendel, Ömer'e 'Peki onu sen neden öldürmüyorsun?' diye sormuş, Ömer de 'Çünkü Hz. Peygamber bize bunu yasakladı.' diyerek cevap vermişti."|Vâkıdî, *el-Meğâzî*, II, 609
+B2|Demek ki Ömer, bu çetrefilli durumda bile Hz. Peygamber'i dinleyip ona itaat etmeye devam ediyordu.
+B1|**Beşincisi**, anlaşma metnine imza atan tanıklar arasında Ebû Bekir, Osman ve diğerlerine ek olarak Ömer b. Hattâb ve Ali b. Ebû Tâlib de vardı.
+B2|Bu, anlaşmanın sahâbe büyüklerince bütünüyle kabul edildiğini, ihtilafın özüne değil müzakereye eşlik eden yaklaşım farklarına ve ayrıntılara dair olduğunu gösterir.
+B2|Savaş alanı dışında ilk kez karşılaşan iki düşman arasında bu doğaldır; duygular kabarır, toplantı dağılır, ayrılıklar yatışınca müzakereciler masaya döner.
+B2|Hudeybiye'de olan da her zaman tekrar eden bu mutat durumdan farklı değildi.
+B1|Yazar, Hz. Peygamber'in gönül genişliğine ve sahâbenin hiçbir korku veya endişeye kapılmadan görüşlerini kendinden emin bir şekilde ifade edebilmesine dikkat çeker.
+B2|Bu, İslam'ın kör gelenekten özgürleştirip güven aşıladığı nesildi; sağlıklı, etkileşimli ve İslam'ın mesajına samimiyetle sarılan bir toplum inşa edeceklerdi.
+B1|Gerçekten de Hudeybiye fethi müşrik Kureyş için sonun başlangıcı, İslam Devleti içinse başlangıcın sona ermesiydi.
+B1|Sulh sayesinde Kureyş cephesinde güvenliği sağlayan Müslümanların artık başka önemli bir görevi vardı, Hayber'in fethi.
