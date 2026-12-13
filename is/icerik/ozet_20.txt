@@ -1,0 +1,249 @@
+H1|YENİ DÜNYAYA SESLENİŞ
+H2|İki Stratejik Devrim
+INTRO|Hudeybiye ile Mekke'nin fethi arasındaki yirmi iki ay, hem yarımadada hem dünya dengelerinde stratejik bir devrime sahne oldu.
+B1|Bölüm, Zührî'nin rivayet ettiği şu sözle açılır.
+HADIS|📜 HADİS-İ ŞERÎF · HERAKLEİOS'A YAZILAN MEKTUPTAN|أَسْلِمْ تَسْلَمْ، يُؤْتِكَ اللَّهُ أَجْرَكَ مَرَّتَيْنِ|"İslam'ı kabul et ki kurtuluşa eresin. Allah da ecrini iki kat versin."|Zührî'nin rivayeti; Arapça lafız: Buhârî, 7 · Türkçe: kitaptaki tercüme
+B1|Yarımadadaki devrim, hicretin altıncı yılının Zilkade ayından (Mart 628) sekizinci yılının Ramazan ayına (Ocak 630) kadar sürdü.
+B1|Dünya düzeyindeki devrim ise, üçüncü on yılının sonuna giren ve iki küresel kutbu bitkin düşürüp kaynaklarını tüketen Bizans-Pers Savaşı'nın sonucunda ortaya çıktı.
+B2|Savaşın en büyük kaybedeni Sasani Persleri olacaktı.
+B1|12 Aralık 627'de, yani Hendek ile Hudeybiye arasında, Bizans İmparatoru Herakleios Pers ordusunu Irak'taki **Ninova** yakınlarında yendi.
+B2|Bu, harbin gidişatını belirleyen en önemli savaştı ve Pers İmparatorluğu'nun ses getiren çöküşünü başlattı.
+NOTE|Kitapta bu savaşın tarihi "628 yılının 12 Aralık" diye geçer. Kitabın kendi kronolojisine göre savaş Hendek ile Hudeybiye arasındadır; Herakleios'un 6 Ocak 628'deki teslim çağrısından ve Kubad'ın 5 Şubat 628'de tahta çıkışından da öncedir. Doğrusu 12 Aralık 627'dir.
+B1|Ninova yenilgisinin ardından Herakleios Perslerin başkenti **Medâin**'e doğru ilerledi; II. Kisra kaçtı.
+B2|Herakleios onun sarayına girdi ve Perslerin 614'te Kudüs'ü işgal ettiklerinde el koydukları **Kutsal Haç**'ı geri aldı.
+B2|6 Ocak 628'de Kisra'ya teslim olması çağrısında bulundu.
+B1|Kisra, komutanlarının yaptığı bir darbeyle tahttan indirilip hapse atıldı.
+B2|Komutanlar oğlu II. Kubad'ı 5 Şubat 628'de, Hz. Peygamber Hudeybiye'ye yürümeye hazırlanırken tahta çıkardı; ona "Şirüye" lakabı takıldı.
+B2|Pervasız ve kana susamış bu genç, rakibi kalmasın diye bütün kardeşlerini öldürdü, zindandaki babasının öldürülmesini emretti, ardından komutanların çoğunu kılıçtan geçirtti.
+B1|Devletin egemenliği ve saygınlığı darmadağın oldu; beldeler iç savaşlara ve devlete karşı sert çatışmalara gömüldü.
+B2|Kubad, tahta çıkışından altı ay sonra, 628 Eylül'ündeki salgında öldü; fiilen Pers krallarının sonuncusuydu.
+B1|Herakleios ise Konstantinopolis'e muzaffer olarak döndü.
+B2|628 Temmuz'unda Pers askerî kumandanıyla imzaladığı teslim anlaşmasının ardından Fırat adası ile Şam'ın Perslerden geri alınışını denetledi.
+B2|Kutsal Haç'ı **Kıyamet Kilisesi**'ne iade etmek için 14 Eylül 629'da Kudüs'e girdi; bu, Hz. Peygamber'in Herakleios'un da aralarında bulunduğu krallarla yazıştığı zamana denk gelir.
+H2|Krallara ve Bölgesel Liderlere Gönderilen Mektuplar
+INTRO|Hudeybiye'den sonra Hz. Peygamber, dönemin büyük krallarına ve iki imparatorluğun nüfuzu altındaki bölgesel liderlere elçiler gönderdi.
+B1|Siyer rivayetlerine göre dört krala dört elçi gitti; bunlar Pers Kralı Kisra, Roma Kralı Herakleios, Mısır Kralı Mukavkıs ve Habeşistan Kralı Necâşî'dir.
+B1|Bu mesajlar üst düzeyde önemlidir; Medine ile dönemin başlıca uluslararası oluşumları arasındaki resmî iletişimi başlatır, yeni oluşumun siyasi varlığını ilan eder ve İslam'a davet eder.
+B1|Hz. Peygamber aynı aşamada, çoğu İran ve Bizans nüfuzu altında kalan, sınırlı etkiye sahip birçok bölgesel lidere de hitap etti.
+TABLE|Bölge|Elçi gönderilen hükümdar|Nüfuz alanı
+ROW|Bahreyn (genel olarak Arap Körfezi bölgesi)|Münzir b. Sâvâ|Pers
+ROW|Yemen|Bölgenin yöneticileri|Pers
+ROW|Belka|el-Hâris b. Ebî Şimr el-Gassânî|Bizans
+ROW|Uman (Mekke'nin fethinden sonra)|İki kral, Ceyfer ve Abd|Pers
+ENDTABLE
+NOTE|Kitapta Belka hükümdarının adı "Haris b. Şümmer el-Gassani" diye geçer. İbn Hişâm'da Hz. Peygamber'in elçi gönderdiği bu hükümdar, "Şam sınırlarının hükümdarı" el-Hâris b. Ebî Şimr el-Gassânî'dir (*es-Sîretü'n-nebeviyye*, II, 607; Şâmile 23833/1344).||إلَى الْحَارِثِ بْنِ أَبِي شِمْرٍ الْغَسَّانِيِّ، مَلِكِ تُخُومِ الشَّامِ
+B1|Bu hamleler, Medine merkezli Müslüman siyasi varlığın artık mutat güvenlik sınırlarının, yani Hicaz, Necd ve uzantılarının ötesinde düşündüğünü gösterir.
+B2|Hz. Peygamber bu sınırları, daha uzak ufukları fethetmeye imkân verecek kadar güvenli görüyordu.
+B2|Medine îlâfının kalıcı hâle getirilmesi her zamanki sınırların dışına çıkmayı gerektiriyordu.
+B2|Ayrıca evrensel mesajın dünya liderlerine ulaştırılması, İslam'ın kapılarının bu devletlerin halklarına açılması için zorunluydu.
+H2|Parçalanan Krallık
+INTRO|Hz. Peygamber'in Kisra'ya yazdığı mektup, imparatorluğun yıkılıp iç savaşa sürüklendiği bir anda yerine ulaştı.
+B1|Özel olarak incelenmeyi hak eden bu mektup, Pers kralının sert mizaçlı ve düşüncesiz biri olduğunu da gösterir.
+B2|Kral mektubu parçaladı ve Hz. Peygamber'in kendi adını kralın adından önce yazmasına çok öfkelendi.
+B1|Peki mektubun ulaştığı kral kimdi?
+B2|Siyer kitaplarına göre mektup Kisra'ya gönderildi; Araplar bütün Pers krallarına "kisra" der, çoğulunu da "ekâsire" diye kullanır.
+B2|Oysa tarihî açıdan "kisra" bir lakap değil özel isimdir ve bu ismi iki kral taşımıştır.
+TABLE|Kral|Bilgi
+ROW|I. Kisra|Hz. Peygamber bu kralın yaşadığı yüzyılın sonlarında dünyaya geldi.
+ROW|II. Kisra|I. Kisra'nın torunudur; 602'de tahta geçti ve Ninova yenilgisinden sonra 28 Şubat 628'de (h. 16 Şevvâl 6) oğlu Kubad'ın (Şirüye) eliyle öldürüldü.
+ENDTABLE
+B1|"Kayser" de Arapların Şam'a ve Fırat adasına hâkim olanlara verdiği bir nitelemedir; İbn Kesîr şöyle der.
+SOZ|💬 İBN KESÎR|"Araplar, Şam'a ve yarımadaya hakim olan Romalılar için 'Kayser' nitelemesini yaparlar, Perslerin krallarına 'Kisra', Habeşistan krallarına 'Necaşi', İskenderiye krallarına 'Mukavkıs', Mısır'ın kafir krallarına 'Firavun', Hint krallarına da 'Batlamyus' derler."|İbn Kesîr, *el-Bidâye ve'n-nihâye*, VI, 491
+B1|Tarihçilere göre Hudeybiye hicretin altıncı yılının Zilkade ayında, yani 628 Mart'ında, Kisra'nın ölümünden en az bir ay sonra gerçekleşti.
+NOTE|Kitapta bu tarih "625 yılının Mart ayı" diye geçer. Kitap bölümün başında Hudeybiye'yi Mart 628 olarak verir; Kisra'nın 28 Şubat 628'deki ölümünden en az bir ay sonrası da ancak 628 olabilir.
+B1|Hz. Peygamber Hudeybiye'den sonra mektubu **Abdullah b. Huzâfe es-Sehmî** ile gönderdi; dolayısıyla mektup öldürülen Kisra Perviz'e değil, Kubad'a (Şirüye) ulaştı.
+B2|Şirüye 6 Eylül 628'de öldü ve yerine oğlu Erdeşir geçti.
+B2|Tahta çıkışından altı ay, Hudeybiye'den de altı ay sonra taundan ölmüştü.
+B1|Hz. Peygamber, Bâzân'ın gönderdiği iki kişiye onun öldüğünü şöyle haber verdi.
+HADIS|📜 HADİS-İ ŞERÎF · BÂZÂN'IN ELÇİLERİNE|إِنَّ رَبِّي قَدْ قَتَلَ اللَّيْلَةَ رَبَّكُمَا|"Benim Rabbim sizin rabbinizi öldürdü!"|Arapça lafız: İbn Kesîr, *el-Bidâye ve'n-nihâye*, IX, 406 (yakın lafız; asılda "bu gece" kaydı da vardır) · Türkçe: kitaptaki tercüme
+B1|Bir rivayete göre Hz. Peygamber Kisra hakkında şöyle dua etti ve haber verdi.
+HADIS|📜 HADİS-İ ŞERÎF · KİSRA'NIN SALTANATI|مَزَّقَ اللَّهُ مُلْكَهُ، إِذَا هَلَكَ كِسْرَى فَلَا كِسْرَى بَعْدَهُ|"(Mektubumu yırtıp parçaladığı gibi) Allah onun saltanatını paramparça etsin! Kisra öldükten sonra artık başka kisra olmayacaktır."|Arapça lafız: İbn Hibbân, *es-Sîretü'n-nebeviyye* (Şâmile 9898/292); ikinci kısım Buhârî, 3120 · Türkçe: kitaptaki dolaylı anlatımdan
+B1|Gerçekten de Şirüye Perslere fiilen krallık yapan son kişi oldu ve ondan sonra yerine başka kral geçmedi.
+B2|Allah onun saltanatını savaşlarla, Persler arasındaki iç çatışmalarla ve en sonunda Pers memleketlerine yönelen İslam fethiyle tarumar etti.
+H2|Pers Çöküşünün Açtığı Ufuklar
+INTRO|Pers İmparatorluğu'nun çöküşü dünya düzeninde korkunç bir stratejik depreme yol açtı ve İslam'ın yayılması için geniş ufuklar açtı.
+B1|Bin iki yüz yılı aşkın süredir hüküm süren Pers İmparatorluğu çöktüğünde gücünün zirvesinde ve en geniş sınırlarındaydı.
+B2|Yarımadadaki nüfuzu da aşama aşama Bizans'ınkini geride bırakmıştı.
+B1|Çöküşün bıraktığı boşluğu savaştan muzaffer çıkan devletin doldurması mümkün değildi.
+B2|Savaş geride bitkin bir Bizans bırakmıştı; stratejik öncelikleri, yakın çevresini oluşturan Fırat adası, Şam, Mısır ve Ermenistan'ı hâkimiyet altına almasını dayatıyordu.
+B2|Bitkin bir ekonomi ve yorgun bir orduyla doğuya ve güneye genişlemesi imkânsızdı.
+B1|Bu yüzden çöküş, başta Bahreyn, Uman ve Yemen olmak üzere Pers etkisindeki ülkelerde İslam'ın yayılmasına geniş ufuklar açtı.
+B2|Üçü de mesajlar ulaşınca gönüllü olarak İslam'a girdi; kralları Müslüman olup yeni îlâfa katılınca Hz. Peygamber iktidarlarını onayladı.
+B2|Hristiyan olan Bahreyn kralı Münzir b. Sâvâ, Cülendâ b. Müstekbir el-Ezdî'nin oğulları olan Uman kralları Abd ve Ceyfer ile Yemen valisi Bâzân el-Fârisî görevlerini İslam'ın gölgesinde sürdürdü.
+B1|Pers Devleti'nin yıkılışı, Irak'taki Arap kabilelerini de Medine îlâfına girme konusunda cesaretlendirdi.
+B2|Çoğu Hristiyan olan bu kabilelerin Medâin'le ilişkileri **Zûkâr Savaşı**'ndan (609) sonra bozulmuş; ağır zulüm görmüş ve doğrudan Pers işgaline uğramışlardı.
+B2|Artık bu pençeden kurtulmuşlardı; boşluğu doldurmak üzere gelen yeni davet onlara ilk defa Arap topraklarından yeşeren, küresel mesajlı bir yönetim modeli sunuyordu.
+B1|Kabileler davete hemen sarılıp yeni güçle anlaştı; kimi Müslüman oldu, kalanlar Hristiyan kaldı.
+B2|Hepsi iki imparatorluğa küçük düşürücü bağımlılıktan kurtulduğu için sevinçliydi; kendi gerçekliklerini baskısız inşa edecekleri bir dönem bekliyordu.
+B2|Yakında bu kocamış imparatorluğun işini tamamen bitirip onu İslam toplumuna katmak için ileri atılan Müslüman ordularını destekleyeceklerdi.
+H2|Savaşın Galibi ile Yüzleşme
+INTRO|Herakleios'a gönderilen mektup ve onun Ebû Süfyân'la yaptığı meşhur görüşme, İslami kaynaklarda geniş yer tutar.
+B1|Herakleios'a yazılan mektubu **Dihye b. Halîfe el-Kelbî** Busrâ valisine teslim etti; siyer râvilerine göre vali onu hicretin yedinci yılının Muharrem ayında Herakleios'a ulaştırdı.
+B2|Kitabın dipnotuna göre Dihye ensardandır; Hz. Peygamber'le birlikte Uhud'a katılmıştır, güzel yüzlü biriydi ve Muâviye b. Ebû Süfyân'ın hilafetine kadar yaşadı.
+NOTE|İbn Abdilber'e göre Dihye ensardan değil, Kudâa'ya bağlı Kelb b. Vebre kabilesindendir; Uhud'a ve sonraki savaşlara katılmış, Muâviye'nin hilafetine kadar yaşamıştır (*el-İstîâb*, II, 461; Şâmile 12288/461).||دحية بن خليفة بن فروة الكلبي، من كلب بن وبرة في قضاعة
+B1|Bizans kaynakları mektuptan hiç söz etmez.
+B2|İslami kaynaklara göre Herakleios mektubu hoşgörü ve beğeniyle karşıladı; patrikleri ve yardımcıları yaygara koparmasa neredeyse Müslüman olacaktı, ama onların tepkisi üzerine vazgeçti.
+B1|En yaygın kıssaya göre Herakleios, Hz. Peygamber'in kişiliğini doğrulamak için hizmetçilerine kendisine bilgi verecek birini getirmelerini emretti.
+B2|Kureyşli bir kafileyle Şam'da bulunan Ebû Süfyân, bu hizmetçilerle Kudüs'teki Herakleios'un yanına gitti.
+B2|Herakleios yeni dinin tabiatı, Hz. Peygamber ve kavmiyle ilişkileri hakkında sorular sordu; diyaloğu yazar Ebû Süfyân'ın dilinden aktarır.
+SOZ|💬 EBÛ SÜFYÂN|"Onun yanına vardığımızda bize sordu: 'Nesep bakımından ona en yakın olan hanginizdir?' Ben de 'Benim!' diyerek cevap verdim. Bunun üzerine 'Onu bana yaklaştırın.' dedi ve beni tam önüne oturttu. Sonra arkadaşlarıma da benim arkama oturmalarını emretti ve 'Eğer yalan söylerse ona itiraz edin!' dedi. Yalan söyleyecek olursam arkadaşlarımın bana itiraz etmeyeceklerini biliyordum ancak ben lider birisiydim, onurlu davranıyor ve yalan söylemeye tenezzül etmiyordum. Yalan söylersem bunun en hafif sonucunun, söylediklerimi benden nakletmeleri ve sonra Mekke'de hakkımda konuşmaları olacağını biliyordum; bu yüzden ona yalan söylemedim."|Kitap Vâkıdî'nin *el-Meğâzî*'sine atfeder; aynı lafız İbn Kesîr, *el-Bidâye ve'n-nihâye*, VI, 471
+B1|Herakleios ondan bu adam hakkında bilgi istedi; Ebû Süfyân meseleyi önemsiz gösterip hevesini kırmaya çalıştı.
+B2|Herakleios buna kulak asmadı ve "Sen benim sorularıma cevap ver!" dedi; ardından şu soru-cevaplar geçti.
+TABLE|Herakleios'un sorusu|Ebû Süfyân'ın cevabı|Herakleios'un yorumu
+ROW|Aranızda onun nesebi nasıldır?|İçimizde asil ve nesepçe üstün biridir.|Allah peygamberini kavminin nesepçe üstün olanlarından seçer.
+ROW|Ailesinde onunla aynı şeyleri söyleyen ve onun öykündüğü biri çıktı mı?|Hayır.|Yorum yapmaz.
+ROW|Sizin elinden aldığınız bir hükümranlığı var mıydı da onu geri vermeniz için mi bu davayı ortaya çıkardı?|Hayır.|Yorum yapmaz.
+ROW|Ona tabi olanlar kimlerdir?|Gençler, zayıflar ve fakirlerdir; insanların eşrafı ve soyluları ona uymaz.|Her dönemde peygamberlere uyanlar böyle olmuştur.
+ROW|Ona yarenlik edenler onu sevip sayıyor mu, yoksa kızıp terk mi ediyor?|Ona yarenlik edip de onu terk eden hiç kimse yoktur.|İmanın tadı da böyledir; kalbe girdiğinde bir daha çıkmaz.
+ROW|Sizinle onun arasındaki savaşlar nasıldır?|Aramızda bir rekabet var; bazen biz üstün geliriz, bazen o.|Peygamberlerin savaşları da böyledir; ancak sonunda onlar galip gelir.
+ROW|Verdiği söze hıyanet ediyor mu?|Hayır; aramızda bir süreliğine anlaşmamız var, bu süre içinde ahdini bozar mı bozmaz mı bilemiyorum.|Bu imaya iltifat etmez; Ebû Süfyân'ın, onun sözüne hıyanet etmediğini söylediğini hatırlatır.
+ENDTABLE
+NOTE|Kitapta Ebû Süfyân'ın iç sesi "Eğer doğruyu söylersem en fazla konuştuklarımı ötede beride anlatırlar ve hakkımda Mekke'de konuşmalar çıkar ben de olup biteni yalanlamam" diye çevrilmiştir; Arapça asılda sözü edilen, yalan söylemenin en hafif sonucudur. Herakleios'un sorusu da "Onun el koyduğunuz bir malı vardı da mülkünü geri vermeniz amacıyla mı" diye çevrilmiştir; asıldaki "mülk" mal değil hükümranlık anlamındadır. Alıntı ve tablo buna göre düzeltildi (İbn Kesîr, *el-Bidâye ve'n-nihâye*, VI, 471-472; Şâmile 4445/3347-3348).||وَعَرَفْتُ أَنَّ أَدْنَى مَا يَكُونُ فِي ذَلِكَ أَنْ يَرْوُوهُ عَنِّي، ثُمَّ يَتَحَدَّثُوا بِهِ عَنِّي بِمَكَّةَ، فَلَمْ أَكْذِبْهُ||وَسَأَلْتُكَ هَلْ كَانَ لَهُ مُلْكٌ فَاسْتَلَبْتُمُوهُ إِيَّاهُ، فَجَاءَ بِهَذَا الْحَدِيثِ لِتَرُدُّوا عَلَيْهِ مُلْكَهُ
+B1|Konuşulanları Ebû Süfyân'a tek tek tekrar eden Herakleios şu sonuca vardı.
+SOZ|💬 HERAKLEİOS|"Eğer bana doğruyu söylediysen, o, iki ayağımın bastığı topraklara dahi hakim olacaktır. Onun yanında olup da ayaklarını yıkamayı arzu ederdim. Şimdi kalkabilirsin."|Ebû Süfyân'ın anlatımı; İbn Kesîr, *el-Bidâye ve'n-nihâye*, VI, 472
+B1|Ebû Süfyân ayağa kalktı ve bir elini diğerine vurarak şöyle dedi.
+SOZ|💬 EBÛ SÜFYÂN|"Ey Allah'ın kulları! Ebû Kebşe'nin oğlunun işi iyice ciddiye bindi. Benî Asfar kralları bile saltanatları hakkında ondan korkuyorlar."|Kitap Vâkıdî'nin *el-Meğâzî*'sine atfeder; aynı lafız İbn Kesîr, *el-Bidâye ve'n-nihâye*, VI, 472-473
+H2|Rivayetin Eleştirisi ve Stratejik Boşluk
+INTRO|Yazar Herakleios kıssasını basite indirgeyen ve parçacı bulur; İslam'ın hızlı yayılışını ise dönemin stratejik boşluğuyla açıklar.
+B1|Bu kıssa ve benzeri rivayetler Herakleios'u tarafsız biçimde gerçeğin izini süren bir imparator olarak tasvir eder; oysa krallar ve imparatorlar böyle bir özellik taşımaz.
+B2|Kendisine Pers krallarına ait "melikü'l-mülûk" (krallar kralı) lakabını kazandıran ezici bir zaferin havasındaki Herakleios için bu ihtimal büsbütün uzaktır.
+B1|Herakleios'un bu aşamadaki önceliklerinin başında, Hristiyanlığın dünyadaki koruyucusu konumunu elde ederek kendine meşruiyet sağlamak geliyordu.
+B2|Bu amaçla kısa süre sonra, namı dört bir yana yayılan bir törenle yalınayak Kudüs'e yürüyecekti.
+B2|Amaç Kutsal Haç'ı iade etmek ve mezhep çatışmalarının, özellikle Mesih'in tabiatına dair itikadi ayrılıkların ve kiliseler arası çekişmelerin yıprattığı Hristiyan âleminin birliğini yeniden sağlamaktı.
+B2|Dinî çatışmaların imparatorluğun birliğine zararını azaltmak isteyen bu devlet adamının yeni bir dini benimsemesi olası değildi; bunu ima etmesi bile yeni sorunlar doğururdu.
+B1|Bu rivayetler Bizans'ın konumunun yanlış değerlendirilmesine katkıda bulunur ve Bizans'ı Herakleios'un şahsına indirger.
+B2|Fiilen yaşanan gelişmeler, Bizans Devleti'nin Müslümanlara karşı savaşmakta hiç tereddüt etmediğini gösterir; yazarı ilgilendiren de budur.
+B1|Bizans kaynaklarına göre Herakleios'un Kudüs ziyareti 21 Mart 630'da, yani Mekke'nin fethinden üç ay sonra gerçekleşti; bu bilgi doğruysa diyalogdaki bir ifadeyle çelişir.
+B2|Ebû Süfyân'ın "O verdiği sözü bozmaz! Ancak aramızda bir süreliğine anlaşmamız var" cevabı Hudeybiye ateşkesini kastettiği için olay fetihten önce geçmiş olmalıdır.
+B2|Görüşme gerçekleştiyse Hudeybiye barışı süresinde, Ocak 630'da olmuştur.
+B1|Bu buluşmanın öyküsü daha fazla araştırmaya muhtaçtır.
+B2|Ama buluşma olsun ya da olmasın, Hristiyanlığın koruyucusu, Roma'nın vârisi ve bir cihan harbinden yeni çıkmış olan Bizans bu aşamada yeni dine aldırış etmedi.
+B2|Gaflet uykusundan ancak Şam'ı, Mısır'ı ve Fırat adasını kurtaran fetih ordularının baskınlarıyla uyandı; Konstantinopolis birkaç yıl sonra yeni oyuncuyu fark ettiğinde iş işten geçmiş, yüzyıllar sürecek bir çatışma başlamıştı.
+B1|İmparatorluklar genellikle güç ve servete odaklanır; küçük olanı önemsemez, onu korku ile ümit arasında bırakarak kullanır, ama ne gerçeğin ne de meşruiyetin kaynağı sayar.
+B2|Bu yüzden ilahi hikmet, imparatorların ve kralların erişemeyeceği küçük ve uzak bir belde olan Mekke'nin vahyin indiği yer olmasını uygun gördü.
+B2|Vahiy Konstantinopolis'te ya da Medâin'de inseydi, güç dengeleri ve ileri gelenlerin çıkarları davetin zaferini engeller ya da onu propagandalarının ve egemenliklerinin aracı yapardı.
+B1|Yüce Allah davetin, dünya dengelerinin sarsılıp çalkalandığı özel bir tarihsel dönemde ortaya çıkmasını takdir etmişti.
+B2|Bu dönemdeki stratejik boşluk sayesinde İslam önce büyük oyuncuların nüfuzundan uzak bir bölgede konumlanacak, ardından uluslararası duvardaki çatlak büyüdükçe ve boğucu küresel iktidar zayıfladıkça giderek genişleyecekti.
+B2|Bu denklem İslam'ın muazzam yayılış hızını anlamak için gereklidir; uluslararası çekişmeler, güç dengeleri ve stratejik-ekonomik akımlar onun kısa sürede büyük bir stratejik güç olarak doğuşunu açıklar.
+H2|Mûte: Yeni Bir Ufuk
+INTRO|Mûte Savaşı, Müslümanların ilk kez bir imparatorluk gücüyle ve yarımadanın güvenlik sınırlarının dışında karşılaştığı yeni bir stratejik ufkun açılımıdır.
+B1|Siyer kitaplarına göre savaşın doğrudan sebebi, Hz. Peygamber'in Busrâ valisine gönderdiği **Hâris b. Umeyr el-Ezdî**'nin vali Şurahbîl el-Gassânî tarafından hapsedilip öldürülmesidir.
+B2|Şurahbîl, Bilâdüşşam'daki Belka'nın valisiydi; kitabın dipnotuna göre Belka bugün Ürdün'dedir.
+B1|Hâris'in öldürüldüğü haberi ulaşınca Hz. Peygamber bu saygısızlık karşısında sessiz kalmamaya karar verdi.
+B2|Elçiler öldürülmezdi; bu, eskiden beri bütün dünyanın kabul ettiği bir teamüldü.
+B2|Krallara elçi gönderen Medine artık uluslararası gerçekliğin parçasıydı ve eşit muamele bekliyordu.
+B2|Göz yumulursa Medine'nin prestiji zedelenir, Kureyş dâhil bütün Araplar saygısızlığa, belki de sözleşmeyi bozup düşmanlığa yönelirdi.
+B1|Bizans'ın Belka valisi Şurahbîl b. Amr el-Gassânî'nin gözünde ise bu diplomatik teamülün Medine için uygulanmasına gerek yoktu.
+B2|Onun dar bakışında Medine, tarım ve baskınlarla geçinen kabilelerin yaşadığı değersiz bir beldeydi.
+B2|Krallara ve emirlere doğrudan hitap etmeye yeltenmesi cezayı gerektiren bir suçtu; elçileri de hiçbir korumayı hak etmiyordu.
+B2|Bizans valilerinin gururu karşısında Medine bir kıymet taşımıyordu; valiler kibir ve ahmaklıkta efendilerini de geçiyordu.
+B1|Gassânîler ise zayıflamış, krallıkları çöküşe geçmişti.
+B2|Şam'ın tamamı birkaç hafta öncesine kadar Pers egemenliği altındaydı ve Herakleios'un 628 başında Perslere karşı kazandığı zaferle düşmüştü.
+B2|Pers güçlerinin tam olarak çekilmesi ise Herakleios'un 629 Temmuz'unda, yani Mûte'den iki ay önce, Kapadokya yakınlarındaki Arabissus'ta Pers komutanı Şehrbarâz'la geri çekilme anlaşması imzalamasıyla gerçekleşti.
+B2|Yazar bu bilgiyi Walter E. Kaegi'nin *The Byzantine Empire in an Era of Change* (Cambridge University Press, 2000, s. 86) adlı eserine dayandırır.
+B2|Bizanslılar döndüğünde Gassânîler yeni haritada marjinal bir role düşmüştü.
+B2|Şurahbîl bu zayıflama döneminin sonuçlarından biriydi; büyük Gassânî liderlerinden değil, bölgeye sonradan gelip zorbaca ve ahmakça davranışlarla itibar kovalayan eklentilerdendi.
+B1|Şam, Temmuz'dan 629 sonuna kadar bozguna uğramış Pers işgalinden yeni Bizans işgaline geçiş yaşıyordu; Pers kuvvetleri çekiliyor, Bizans kuvvetleri yeniden yerleşiyordu.
+B1|Askerî açıdan Bizans ordusu, otuz yıl boyunca enerjisini tüketen savaşlarda çarpıştığı için bitkin durumdaydı.
+B2|Bizans kaynaklarına göre ordu kalabalık değildi; Herakleios küçük ama eğitimli ve hızlı kuvvetlere dayanmıştı.
+B2|Ninova'da otuz bin savaşçıya komuta etmişti; bu sayı, yavaş hareket eden devasa Pers ordusunu şaşırtacak ani bir darbeyle Pers derinliğine nüfuz etmesini sağlamıştı.
+B2|Tarihçilere göre 629'da Bizans ordusundaki asker sayısı doksan sekiz bin ile yüz otuz bin arasındaydı ve Kuzey Afrika, Anadolu, Roma, Balkanlar, Ermenistan, Fırat adası ve Şam gibi birçok cepheye dağılmıştı.
+B2|Maaşlar ödenemediği ve savaş bittiği için Herakleios'un askerleri terhis etmeye başlamasından hareketle bazıları bu sayıyı daha da düşürür.
+B2|Şam'daki düzenli Bizans askerlerinin sayısı beş bini geçmediğinden Bizans, korunaksız bölgelerin, özellikle de çölün korunması için Arap kabilelerini kullanıyordu; yazar bunu da Kaegi'ye (s. 39) dayandırır.
+H2|Olağanüstü Bir Ordu
+INTRO|Mûte ordusu hem asker sayısı hem de hedefinin uzaklığı bakımından o güne kadarki seferlerden ayrılıyordu.
+B1|Birincisi, ordudaki savaşçı sayısı üç bine ulaşmıştı; bu, o güne kadarki en büyük Müslüman ordusuydu.
+B2|Hendek'te de üç bin kişiden söz edilir, ancak o savaş Medine'nin içinde geçtiği için kadın erkek herkesi kapsıyordu; Mûte ordusu ise dışarıda savaşmak üzere çıkmıştı.
+B1|İkincisi, ordunun yöneldiği hedef o güne kadar harekât düzenlenen en uzak yerdi; Belka bin iki yüz kilometre uzaktaydı.
+B2|Bu uzun mesafeyi kat etmek, ordunun geçeceği bölgelerin ihanete ve yıpratmaya karşı nispeten güvenilir olmasını gerektiriyordu.
+B1|Üstelik ordu Bizans İmparatorluğu'nun uç bölgelerini hedef alacaktı; bu, büyük önlem ve dikkat gerektiren cesur bir adımdı.
+B2|Bu yüzden Hz. Peygamber, türünün ilk örneği olan bir düzenlemeyle üç ordu komutanı görevlendirdi.
+HADIS|📜 HADİS-İ ŞERÎF · MÛTE KOMUTANLARI|زَيْدُ بْنُ حَارِثَةَ أَمِيرُ النّاسِ، فَإِنْ قُتِلَ زَيْدُ بْنُ حَارِثَةَ فَجَعْفَرُ بْنُ أَبِي طَالِبٍ، فَإِنْ أُصِيبَ جَعْفَرٌ فَعَبْدُ اللهِ بْنُ رَوَاحَةَ، فَإِنْ أُصِيبَ عَبْدُ اللهِ بْنُ رَوَاحَةَ فَلْيَرْتَضِ الْمُسْلِمُونَ بَيْنَهُمْ رَجُلًا فَلْيَجْعَلُوهُ عَلَيْهِمْ|"Komutan Zeyd b. Hârise'dir; Zeyd öldürülürse yerine Ca'fer b. Ebû Tâlib geçer, o da öldürülürse yerini Abdullah b. Revâha alır. Abdullah da öldürülürse Müslümanlar kendi içlerinden bir komutan seçsinler."|Arapça lafız: Vâkıdî, *el-Meğâzî*, II, 756 · Türkçe: kitaptaki dolaylı anlatımdan
+B1|Savaşın hedefinde Hz. Peygamber'in elçisini öldüren Şurahbîl b. Amr vardı; amaç prestij kaybını telafi etmekti, dolayısıyla Mûte bir **disiplin hamlesiydi**.
+B2|Hedef Romalılarla çarpışmak ya da Şam'ı veya Belka'yı boyun eğdirmek değil, ilgili Arap kabilelerine ve Roma valilerine "Müslümanları hafife almayın ve onlara karşı cüretkâr davranmayın!" mesajını vermekti.
+B1|Ordu, Hz. Peygamber ve Müslümanların geneli tarafından gösterilen büyük ilgiyle ve Arap kabilelerinin yakın takibi altında yürüyüşe geçti.
+B2|Bu, kendine ait uzantıları olacak bir savaştı; sonuçları yakında Arap yarımadasındaki güç dengelerine yansıyacaktı.
+H2|Maan'da Sayılar ve Kararlılık
+INTRO|Maan'a varan ordu düşmanın büyük kuvvetler topladığını öğrendi; yazar kaynaklardaki abartılı sayıları Bizans kaynakları ve Kur'an'daki güç oranlarıyla tartışır.
+B1|Ordu Maan'a indiğinde Romalıların Lahm, Cüzâm ve Kudâa gibi Arap kabileleriyle birleşip büyük ordular topladığı haberini aldı.
+NOTE|Kitapta "Cüzeyme" diye geçen kabile, İbn Hişâm'ın Mûte haberinde Lahm ile birlikte anılan Cüzâm'dır (*es-Sîretü'n-nebeviyye*, II, 375; Şâmile 23833/1112).||مِنْ لَخْمٍ وَجُذَامٍ وَالْقَيْنِ
+B1|Kaynaklardaki yüz bin Romalı ve yüz bin Arap asker gibi rakamlar abartılıdır ve gerçeği yansıtmaz.
+B2|Romalıların Şam'daki düzenli askerleri beş bini geçmiyordu ve çöl saldırılarına karşı Arap kabilelerine dayanıyorlardı.
+B2|Arap savaşçıların sayısı da benzer şekilde sınırlıydı; Romalılardan görece fazlaydı ama yüz bini bulmuyordu.
+B1|Bizans kaynaklarına göre Bizanslılar Şam'ı geri aldıklarında Belka'da eskisi gibi Gassânîlere dayanmadılar; **Theodore** adlı bir liderin komutasındaki askerî bir gücü kullandılar.
+B2|Bu kişinin, Herakleios'un kardeşi olup Perslere karşı savaşta Bizans ordusuna komuta eden Theodore olup olmadığı kesin değildir; muhtemelen başka biridir.
+B2|Beraberindeki Arap kabilelerine mensup savaşçılar güney sınırlarının güvenliğini sağlıyordu; bu kuvvete Yunanca "Çöl Muhafız Kuvvetleri" anlamına gelen bir ad verilmişti.
+B1|Bizanslı tarihçi **Theophanes**'e göre Theodore, İslam ordusunun gelişini Kureyşli bir casustan öğrendi; Çöl Muhafız Kuvvetleri'yle çatışmalar üç Müslüman komutanın ölümüne ve Müslümanların geri çekilmesine yol açtı.
+B2|Yazar bu iki bilgiyi de Kaegi'nin aynı eserine dayandırır.
+B2|Kitabın dipnotuna göre Theophanes 760'ta Konstantinopolis'te doğmuş, 817'de ölmüştür; MÖ 248-MS 813 arasındaki dönemi listeleyen bir tarih kitabının sahibi olan bir Bizans piskoposudur.
+NOTE|Theophanes'in *Kronografya*'sı, Georgios Synkellos'un kroniğini sürdürerek 284'ten 813'e kadarki dönemi kapsar. Theophanes piskopos değil, Megas Agros manastırını kurup yöneten bir keşişti (*Guide to Byzantine Historical Writing*, Cambridge University Press, "Chronicle of Theophanes"; *Prosopography of the Byzantine Empire*, "Theophanes 18").
+B1|Perslerin çekildiği toprakları yeniden işgal etmekle uğraşan Herakleios'un bizzat kendisinin ya da ana ordusunun savaşa katılmış olması pek olası değildir.
+B2|Bu yüzden Mûte'deki karşılaşma, fiiliyatta İslam ordusu ile Arap ve Romalı askerlerden oluşan Çöl Muhafız Kuvvetleri arasında üç gün süren ayrı ayrı çatışmalardan ibaretti.
+B1|Biri üç bin, diğeri yüz ya da iki yüz bin askerden oluşan iki ordunun üç gün boyunca göğüs göğüse çarpışıp sonunda yalnızca on üç Müslümanın ölmesi son derece abartılı bir anlatımdır.
+B2|Biri "Zafer Allah'tandır, O az topluluğu çok olana karşı muzaffer kılabilir." diyerek itiraz edebilir; bu söz doğrudur, ancak doğruluk payı Kur'an'ın belirlediği güç dengeleri ve savunma kurallarının çizdiği çerçeveyle sınırlıdır.
+B2|Yüce Allah bu dengeyi en fazla bire on, en az bire iki olarak belirlemiştir.
+KURAN|📖 KUR'ÂN-I KERÎM · ENFÂL 8/65-66|يَٰٓأَيُّهَا ٱلنَّبِيُّ حَرِّضِ ٱلۡمُؤۡمِنِينَ عَلَى ٱلۡقِتَالِۚ إِن يَكُن مِّنكُمۡ عِشۡرُونَ صَٰبِرُونَ يَغۡلِبُواْ مِاْئَتَيۡنِۚ وَإِن يَكُن مِّنكُم مِّاْئَةٞ يَغۡلِبُوٓاْ أَلۡفٗا مِّنَ ٱلَّذِينَ كَفَرُواْ بِأَنَّهُمۡ قَوۡمٞ لَّا يَفۡقَهُونَ ۝٦٥ ٱلۡـَٰٔنَ خَفَّفَ ٱللَّهُ عَنكُمۡ وَعَلِمَ أَنَّ فِيكُمۡ ضَعۡفٗاۚ فَإِن يَكُن مِّنكُم مِّاْئَةٞ صَابِرَةٞ يَغۡلِبُواْ مِاْئَتَيۡنِۚ وَإِن يَكُن مِّنكُمۡ أَلۡفٞ يَغۡلِبُوٓاْ أَلۡفَيۡنِ بِإِذۡنِ ٱللَّهِۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ ۝٦٦|"Ey Peygamber! Mü'minleri savaşa teşvik et. Eğer içinizde sabırlı yirmi kişi bulunursa, iki yüz kişiye galip gelirler. Eğer içinizde (sabırlı) yüz kişi bulunursa, inkar edenlerden bin kişiye galip gelirler. Çünkü onlar anlamayan bir kavimdir. Şimdi ise, Allah yükünüzü hafifletti ve sizde muhakkak bir zaaf olduğunu bildi. Eğer içinizde sabırlı yüz kişi olursa iki yüz kişiye galip gelirler. Eğer içinizde (sabırlı) bin kişi olursa, Allah'ın izniyle iki bin kişiye galip gelirler. Allah, sabredenlerle beraberdir."|8/Enfâl, 65-66
+B1|Her hâlükârda Roma ordusu ve onunla hareket eden Araplar sayıca Müslümanlardan çok fazlaydı.
+B2|Siyer rivayetlerine göre sahabe Maan'da iki gün istişare etti ve yürüyüşü sürdürüp sürdürmeme konusunda tartışma alevlendi.
+B2|Tartışmayı, coşkulu dinî duygulara sahip bir söz üstadı olan şair **Abdullah b. Revâha**'nın sözleri kesti.
+SOZ|💬 ABDULLAH B. REVÂHA|"Ey kavmim! Vallahi siz şu anda kerih gördüğünüz şey; şehitlik için bu yola çıkmıştınız! Biz hazırlığımıza, gücümüze veya sayıca çokluğumuza güvenerek düşmanla savaşmıyoruz. Onlarla ancak ve ancak Allah'ın bizi onurlandırdığı bu din uğruna savaşıyoruz. Durmayın! Bu yolun sonunda iki güzel akıbetten biri sizi bekliyor: ya zafer ya da şehitlik!"|Kitap Vâkıdî'nin *el-Meğâzî*'sine atfeder; aynı lafız İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 375
+H2|Mûte'de Çarpışma ve Hâlid'in Geri Çekilişi
+INTRO|Üç komutanın art arda şehit düştüğü Mûte'de ordunun başına geçen Hâlid b. Velîd, dâhice bir geri çekilişle orduyu kurtardı.
+B1|Ordu, silah yapımıyla meşhur ve Şam ticaret yolu üzerindeki küçük bir belde olan Mûte'ye vardı.
+B1|Burada iki taraf arasında çarpışmalar oldu ve birinci komutan **Zeyd b. Hârise** öldürüldü.
+B2|Zeyd elli beş yaşında, deneyimli bir komutandı; Hz. Peygamber onu daha önce de pek çok askerî harekâtta görevlendirmişti.
+B1|Sancağı Hz. Peygamber'in amcasının oğlu **Ca'fer b. Ebû Tâlib** devralıp düşmana saldırdı ve o da öldürüldü.
+B2|Ca'fer on yedi yıl süren Habeşistan elçiliği görevinden sonra Hayber'de, yani Mûte'den yaklaşık bir yıl önce Hz. Peygamber'in yanına gelmişti; şehit edildiğinde kırk yaşındaydı.
+NOTE|Kitapta Ca'fer'in Habeşistan'da kalışı "on yedi yıl" diye geçer. İbn Sa'd'a göre Habeşistan'a ilk hicret nübüvvetin beşinci yılının Receb ayındadır; orada kalan muhacirler Hz. Peygamber Hayber'i fethettiği sırada gelmiştir (*et-Tabakât*, I, 176-177; Şâmile 146/221-222). Nedvî bu süreyi on beş yıl olarak verir (*es-Sîretü'n-nebeviyye*, s. 201; Şâmile 9914/192).||فكان بقاؤه في الحبشة خمس عشرة سنة
+B1|Ca'fer'in şehadetinden sonra sancağı **Abdullah b. Revâha** aldı.
+B2|Abdullah Hazrecli bir ensardı ve Akabe biatında Hz. Peygamber'in görevlendirdiği ileri gelenlerden biriydi.
+B1|Üç liderin öldürülme hızı, üçünün de aynı savaş stratejisini benimsediğini, yani komutanın ordunun önünde ilerleyerek düşmana saldırdığını açıkça gösterir.
+B2|Böyle durumlarda komutanın yara alması neredeyse kesindir; sonuçta sayı ve hazırlık bakımından üstün bir orduyla karşı karşıyaydılar.
+B2|On üç şehidin başında üç komutanın bulunması bunun bir taarruz savaşı olduğunu gösterir; yeni komutan bu konuda gereken önlemi alacaktı.
+B1|Abdullah b. Revâha'nın öldürülmesinden sonra liderlikte geçici bir boşluk oluştu; bu durum ordunun çoğunluğu **Hâlid b. Velîd** üzerinde anlaşana kadar sürdü.
+B2|Hâlid, Müslüman oluşunun üzerinden yalnızca üç ay geçmiş, Kureyşli saygın bir kumandandı.
+B2|Hz. Peygamber Hâlid'in adını komutan olarak anmamıştı; onun görevi üstlenmesi Müslümanların genelinin yetkilendirmesiyle oldu.
+B2|Bu gerçekten hayranlık uyandırıcıydı; Müslümanların halk bilinci yüzeysel değildi, görevi en yetkin olana verme konusunda Hz. Peygamber'in öğretilerine paralellik gösteriyordu.
+B1|Hâlid sancağı alınca düşmana saldırmanın yalnızca daha fazla kurban vermeye yol açacağını zekice fark etti ve geri çekilme kararı aldı.
+B2|Ancak orantısız bir çarpışmada geri çekilmek çok riskliydi; bu yüzden dâhice bir geri çekilme stratejisi gerekiyordu.
+TABLE|Hâlid'in tedbiri|Amacı ve sonucu
+ROW|Sağ kanattaki askerleri sola, soldakileri sağa geçirerek taburların yerini değiştirdi.|Düşmanın, Müslümanlara destek kuvveti geldiği zannına kapılmasını sağladı.
+ROW|Ordudan çokça toz kaldırmasını istedi.|Düşman yoğun bir askerî hareketlilik olduğu vehmine kapılıp saldırmaktan ve Müslümanların peşine düşmekten geri duracaktı.
+ROW|Orduyu aşama aşama geri çekti.|Bu şekilde Medine'ye döndü.
+ENDTABLE
+B1|Savaş haberleri Medine'ye ordudan önce ulaşmıştı; halk orduyu karşılamaya çıktı, onları azarladı, üzerlerine toprak attı ve "Kaçaklar! Allah yolunda firar ettiniz!" dedi.
+B2|Öyle ki Mûte'ye katılan sahabilerin bir kısmı, Müslümanların azarlarını ve hoşnutsuz sözlerini işitmemek için evlerine kapandı, namaza bile çıkmadı.
+B1|Manevi ruhu sürekli diri tutmaya çalışan girişimci bir lider olan Hz. Peygamber, bu kötüleşen psikolojik duruma bir dizi icraatla son verdi.
+B2|Önce ordu hakkında şöyle buyurdu.
+HADIS|📜 HADİS-İ ŞERÎF · "KAÇAKLAR DEĞİL"|لَيْسُوا بِالْفُرَّارِ، وَلَكِنَّهُمْ الْكُرَّارُ إنْ شَاءَ اللَّهُ تَعَالَى|"Onlar kaçaklar değil, aksine Allah'ın izniyle tekrar çarpışacak olanlardır."|Arapça lafız: İbn Hişâm, *es-Sîretü'n-nebeviyye*, II, 382; kitap İbn Kesîr'in *el-Bidâye*'sine atfeder · Türkçe: kitaptaki dolaylı anlatımdan
+B2|Hâlid b. Velîd'i de yüksek bir askerî unvana layık gördü.
+HADIS|📜 HADİS-İ ŞERÎF · HÂLİD'İN UNVANI|سَيْفٌ مِنْ سُيُوفِ اللَّهِ، سَلَّهُ اللهُ عَلَى الْكُفَّارِ|"Allah'ın çekilmiş kılıcı"|Arapça lafız: Ebû Ya'lâ, *el-Müsned*, IX, 577 (nr. 7188; yakın lafız); Mûte bağlamında Buhârî, 4262 · Türkçe: kitaptaki tercüme
+B2|Ardından zedelenen saygınlığı geri kazanmak için **Zâtüsselâsil seriyyesinin** hazırlıklarına başladı.
+B1|Hz. Peygamber, Hâlid'in geri çekilme kararının akıllıca ve bu gibi durumlarda tek seçenek olduğunu biliyordu.
+B2|Savaştan kaçmanın büyük bir suç olduğu doğrudur, ama bu, davranışın bireysel bir kararla yapıldığı durumda geçerlidir; savaşçı kendini kurtarmak için meydandan kaçar, kişisel çıkarını herkesin maslahatının önüne geçirir, safını zayıflatır ve arkadaşlarını korkuya sürükler.
+B2|Ordunun kumandanı olan Hâlid'in geri çekilme kararı ise bütün askerlerin hayatını kurtarmak için alınmıştı.
+B2|Dahası bu savaşın hedefi Romalıları ve müttefiklerini hezimete uğratmak değil, bir disiplin mesajı vermekti.
+B2|Görevin tam olarak yerine getirilmediği doğrudur, ama bir ordunun muzaffer bir imparatorluğun devasa ordusuyla karşılaşıp önemli kayıplar vermeden hayatta kalması basit bir başarı değildir.
+B1|Mûte'nin sonuçlarından biri de Hâlid b. Velîd'in İslam ordusuna esneklik, hızlı hareket ve kamuflaja dayanan **vur-kaç** taktiğini kazandırmasıydı.
+B2|Müslümanlar bu stratejiyi, bundan sonraki hiçbir savaşta yenilgi tatmayacak olan Hâlid'in komutasında Perslere ve Romalılara karşı kullanacaklardı.
+B2|Hâlid bu stratejisi sayesinde İslam ordusundaki en yüksek askerî unvanı, "Allah'ın çekilmiş kılıcı" unvanını haklı olarak hak etmişti.
+H2|Son Sahnenin Resmi
+INTRO|Hz. Peygamber Mûte'nin son sahnesini düşmana bırakmadı; Zâtüsselâsil seriyyesiyle Müslümanların saygınlığını ve özgüvenini geri kazandırdı.
+B1|Nebevî liderliğin öne çıkan özelliklerinden biri, hiçbir askerî ya da siyasi sahnenin düşman tarafından sonlandırılmasına izin vermemesiydi.
+B2|Müslümanların Uhud'da yenilmesinin hemen ertesi günü Hz. Peygamber orduyu **Hamrâülesed**'e sürmüş, Kureyş korkuya kapılıp kaçmış ve Müslümanlar saygınlıklarını geri kazanmıştı.
+B1|Şimdi de Romalılarla birlikte Mûte'ye katılan Arap kabilelerini hizaya getirmek için **Amr b. Âs** komutasında üç yüz savaşçıdan oluşan bir seriyyeyi aceleyle göndermeye karar verdi.
+B2|Amr, Şam tepelerindeki Kudâa yurtlarının yakınında Selâsil denen suya ulaşınca güç dengelerinin çarpışmaya elverişli olmadığını gördü ve Hz. Peygamber'e durumu bildiren bir mektupla yardım istedi.
+B2|Hz. Peygamber, aralarında Ebû Bekir ve Ömer gibi büyük sahabilerin bulunduğu iki yüz kişilik bir takviye gücü **Ebû Ubeyde Âmir b. Cerrâh** komutasında gönderdi; bu birlik Amr'ın seriyyesine katıldı ve hepsi onun emrinde savaştı.
+B2|Ebû Bekir ve Ömer'in bulunduğu bu orduya emir tayin edilen Amr, yalnızca dört ay önce yol arkadaşı Hâlid b. Velîd'le birlikte Müslüman olmuştu.
+B1|**Zâtüsselâsil seriyyesi** diye bilinen bu harekât, Romalıları dost edinen kabilelerin kalplerine korku saldı ve Medine'ye muzaffer olarak döndü.
+B2|Yol boyunca, Müslümanların düşmanlarıyla ittifak kurmanın cazibesine kapılan herkese Hz. Peygamber'in disiplin haberini yaydı ve aynı yola girmeleri hâlinde benzer bir akıbete uğrayacakları korkusunu saldı.
+B1|Bizans kaynakları Mûte'den sonra Çöl Muhafız Kuvvetleri'ndeki Arap askerlerle Bizans komutanı Theodore arasında bir anlaşmazlık çıktığına işaret eder.
+B2|Arap askerler Theodore'a gelip imparatorluğun Romalı savaşçılara ödediği paraya eşit maaş isteyince Theodore onlara sertçe karşılık verdi ve şu sözle hakaret etti.
+SOZ|💬 THEODORE|"İmparator askerlerine para ödüyor, köpeklere atacak kadar fazladan bir şeye sahip değil."|David Powers, *Muhammad is Not the Father of Any of Your Men* (University of Pennsylvania, 2009), s. 84
+B2|Bu sözler Arapları çileden çıkardı; Roma otoritesine isyan ettiler ve Çöl Muhafız Kuvvetleri dağıldı.
+B2|Bu durum yakında gerçekleşecek Şam fethinin yolunu olanca genişliğiyle hazırladı ve bu kabilelerin çoğunun Müslüman ordusuna katılmasına katkı sağladı.
+B1|Böylece Hz. Peygamber Mûte Savaşı'nın son sahnesini kendisi çizdi; Zâtüsselâsil seriyyesi Mûte'nin uzantısı ve tamamlayıcısıydı.
+B2|Seriyye savaşın olumsuz sonuçlarını kontrol altına aldı ve Müslümanların ordularına duydukları güveni onlara geri kazandırdı.
+B1|Ne var ki Kureyş bu mesajı alamadı; liderleri Mûte'den sonra Müslümanların zayıf düştüğünü ve karşı koyma güçlerinin azaldığını sandı.
+B2|Bu, üzerine ahmakça politikaların kurulacağı hatalı bir yargıydı.
+B2|Bu politikalar onlara, Hz. Peygamber'in ana müttefiki Huzâa'ya yönelik hain bir baskında Benî Bekr'den olan kendi müttefiklerine doğrudan askerî destek vererek Hudeybiye barışına aykırı davranmayı cazip gösterecekti.
