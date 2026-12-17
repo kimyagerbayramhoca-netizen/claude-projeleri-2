@@ -1,0 +1,93 @@
+---
+name: islami-kitap
+description: "İslâmî kitabı baskıya hazır PDF (kesim payı, kesim işaretleri, gömülü yazı tipleri, sırtlı dış kapak), düzenlenebilir Word (.docx) ve düz metin (.txt) olarak dizer. Âyetler Medine Mushafı hattıyla, Arapçası ve meali otomatik; hadis, âlim sözü, dua, şiir kutularda, kaynaklar dipnotta; Arapça metin ve Arapça dipnot desteği; içindekiler, dizin, künye, besmele sayfası. Kitap boyu (cep, roman/normal, A5, orta, büyük) ve cilt (karton/amerikan, iplik dikiş, sert kapak ciltli, tel dikiş, spiral) adıyla seçilir; kenar, forma ve kapak ölçüsü buna göre ayarlanır. Kullanıcı risâle, ilmihal, dua kitapçığı, vaaz derlemesi, şerh, tercüme, siyer gibi bir dinî kitap yazmak, dizmek, mizanpajlamak, matbaaya hazırlamak ya da elindeki metni (docx, pdf, txt) kitaplaştırmak istediğinde mutlaka kullan; 'kitap haline getir', 'baskıya hazırla', 'cilt boy', 'roman boy', 'kapak hazırla' dediğinde de."
+---
+
+# İslâmî Kitap: baskıya hazır PDF, Word ve TXT
+
+Bu skill bir kitabı tek kaynak dosyadan (`kitap.md`) üç biçime dizer:
+
+- **PDF**: matbaaya gider. Seçilen boy ve cilde göre ayna kenar boşlukları, 3 mm kesim payı ve kesim işaretleri, gömülü yazı tipleri, bölümler sağ sayfadan, üst başlıkta solda kitap adı sağda bölüm adı, ön kısım Romen rakamlı, dipnotlar sayfa altında (bölüm bölüm numaralı), noktalı içindekiler, sayfa numaralı dizin. İstenirse ayrıca **dış kapak** PDF'i (arka | sırt | ön; sırt kalınlığı sayfa sayısı ve kâğıttan hesaplanır; ISBN barkodu).
+- **Word (.docx)**: düzenleme ve Word isteyen matbaa/editör için. Aynı ölçü ve düzen, gerçek Word dipnotları, bölüm başında sıfırlanan dipnot numarası, sağ-sol üst başlıklar, içindekiler ve dizin alanları (PDF'teki sayfa numaralarıyla önceden dolu), yazı tipleri dosyanın içinde.
+- **TXT**: e-kitap, web, sesli okuma ve arşiv için UTF-8 düz metin; dipnotlar bölüm sonunda `[1]` biçiminde.
+
+Senin işin içeriği doğru ve kaynaklı yazmak, `kitap.md`'yi doldurmak ve betikleri çalıştırmaktır. Dizgiyi, âyet metnini ve meali betikler yapar.
+
+## Betikler
+
+Betikler bu dosyanın yanındaki `scripts/` klasöründedir. Yolu bilinmiyorsa bir kez bul:
+
+```bash
+K=$(find ~/.claude /mnt/skills / -path /proc -prune -o -path '*islami-kitap/scripts/kitap.py' -print -quit 2>/dev/null)
+```
+
+Her zaman `python3 -I "$K" …` biçiminde çağır.
+
+| Komut | Ne yapar |
+|---|---|
+| `kontrol` | İlk iş: eksik Python paketlerini kurar (weasyprint, python-docx, pyphen, pyyaml), yazı tiplerini ve Kur'ân hattını (KFGQPC Hafs) hazırlar. |
+| `yeni <klasör>` | Klasöre örnek `kitap.md` koyar: künye alanları açıklamalı, bütün kutu türlerinden örnek içerir. Yeni kitaba bu dosyadan başla. |
+| `boylar` | Kitap boylarını ve cilt türlerini açıklamalarıyla listeler. |
+| `denetle <kitap.md>` | Söz dizimi, âyet atıfları, dipnotlar, kaynaksız hadis, yazım birliği, elle yazılmış salavat, başlık sırası. `✗` kesin hatadır, derleme durur; `•` tek tek incelenir. |
+| `yap <kitap.md> [--bicim pdf,docx,txt] [--kapak] [--onizleme]` | Denetler, sonra `cikti/` klasörüne üretir. `--onizleme` seçili sayfaların küçük resimlerini `onizleme/` klasörüne koyar. |
+| `kapak <kitap.md> [--sayfa N]` | Yalnız dış kapağı üretir (sayfa sayısını `cikti/` içindeki PDF'ten alır). |
+
+Âyet metinleri ilk derlemede api.quran.com'dan indirilir ve kitabın yanındaki `.onbellek/` klasöründe saklanır; sonraki derlemeler çevrimdışı da çalışır (`--cevrimdisi`).
+
+## İş akışı
+
+1. **İsteği anla.** Konu verip kitap yazdırmak mı, elindeki metni (docx, pdf, txt, yapıştırılmış metin) kitaplaştırmak mı? Boy ve cilt söylenmediyse **roman boy + amerikan cilt** varsayılanıyla ilerle ve sonunda bunu belirt; söylendiyse aşağıdaki "Boy ve cilt" tablosuyla künyeye yaz. Künye bilgileri (yazar, yayınevi, ISBN, sertifika) verilmediyse boş bırak: boş alan basılmaz.
+2. `kontrol`, sonra `yeni <klasör>`. Klasörü kullanıcının görebileceği çalışma dizininde aç.
+3. **Künyeyi doldur** (`kitap.md` başındaki `---` arası). Alanların hepsi şablonda açıklamalıdır.
+4. **İçeriği yaz ya da aktar.** Söz dizimi için `references/kaynak-bicimi.md`'yi oku (kutular, dipnotlar, satır içi âyet, dizin işareti, salavat kısaltmaları). Yazım ve kaynak gösterme için `references/yazim-kilavuzu.md`.
+   - Elindeki metni aktarırken metni değiştirme; yalnız yapıyı işaretle (başlık, âyet/hadis kutusu, dipnot). Word/PDF'ten metin çıkarmak için `pandoc`, `pdftotext -layout` ya da python-docx kullan.
+5. `denetle` → bütün `✗`'leri düzelt, `•`'leri gözden geçir.
+6. `yap kitap.md --kapak --onizleme` → önizleme resmini **Read ile aç ve bak**: bölüm başları, kutular, Arapça satırlar, dipnotlar, içindekiler. Taşan satır, boş kalan sayfa, yanlış yerde başlık varsa düzelt ve yeniden üret.
+7. **Teslim:** PDF, Word, TXT ve kapak dosyalarını SendUserFile ile gönder (yoksa yolları yaz). Kısa özet: sayfa sayısı, boy, cilt, sırt kalınlığı, otomatik meal kullanıldıysa hangi meal, matbaa notları (`yap` çıktısındaki `not:` ve `•` satırları). Word dosyası açılınca "alanlar güncellensin mi?" sorusuna **Evet** denmesi gerektiğini söyle.
+
+## İçerik kuralları (vazgeçilmez)
+
+Bu kurallar kitabın güvenilirliği içindir; okuyucu basılı kitaptaki âyet ve hadisi kaynak kabul eder.
+
+- **Âyetin Arapçasını asla elle yazma.** `::: ayet 98:5` ya da satır içinde `{ayet:2:255}` yaz; Arapça metin Medine Mushafı (KFGQPC Hafs) hattıyla otomatik gelir. Âyetin bir kısmı gerekiyorsa kelime aralığı ver: `{ayet:67:2@5-8}`. Kaynak metinde zaten Arapça varsa kutuya koyabilirsin; betik onu Mushaf metniyle karşılaştırır, uymazsa hata verir.
+- **Meal:** kitapta meal varsa onu yaz (yazarın/mütercimin meali korunur). Yoksa kutuyu boş bırak; künyedeki `meal:` (diyanet | elmalili) otomatik eklenir ve künyeye "Âyet mealleri: …" satırı düşer.
+- **Hadis:** Arapça metni ezberden yazma. Şâmile aracı (`shamela_find`) ya da güvenilir bir kaynaktan bul, kaynağını (kitap, bab, numara) aynen yaz. Bulamazsan Arapçayı koyma, Türkçesini kaynağıyla ver (denetim bunu `•` olarak hatırlatır). **Kaynaksız hadis kutusu derlenmez.** Sıhhat hükmü (sahih, hasen, zayıf) ancak kaynakta yazıyorsa ve kimin hükmü olduğuyla birlikte verilir. Uydurma ya da kaynağı bulunamayan söz hadis diye yazılmaz.
+- **Âlim sözü ve alıntı:** sözü söyleyene, kaynağı nakledene göre ver (`::: soz Fudayl b. İyâz | İbn Receb, Câmiu'l-ulûm, I, 72`). Kaynağı doğrulanamayan söz "rivayet edilir" diye bile kitaba girmez; kullanıcıya bildirilir.
+- **Salavat ve dualar** elle değil kısaltma ile: `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rh}` `{cc}`. Hepsi künyedeki `saygi_bicimi`'ne göre aynı biçimde basılır (s.a.v. / açık yazım / ﷺ).
+- **Yazım birliği:** bir kelime kitap boyunca tek türlü yazılır (Buhârî/Buhari, Kur'ân/Kuran karışmaz); denetim karışanları listeler. Kullanıcının metnini aktarıyorsan onun tercihi esastır.
+- Kitaba kaynakta olmayan âyet, hadis, tarih, sayı ekleme. Yazdırma işinde (konu verilip kitap istendiğinde) her nakli kaynağıyla yaz.
+
+## Boy ve cilt
+
+Künyede `boyut:` ve `cilt:` adıyla yazılır (büyük-küçük harf, Türkçe karakter, "boy" eki fark etmez: `Cep boy`, `roman`, `normal kitap boyu` hepsi olur). Tam liste: `kitap.py boylar`.
+
+| Kullanıcı ne der | `boyut:` | Ölçü (cm) |
+|---|---|---|
+| dua kitapçığı, cüz boy, minik | `mini` | 10 × 14 |
+| cep boy, cep kitabı | `cep` | 11 × 17 |
+| küçük boy | `kucuk` | 12.5 × 19.5 |
+| normal / roman / standart kitap boyu | `roman` | 13.5 × 21 |
+| geniş roman | `genis` | 14 × 21 |
+| A5 | `a5` | 14.8 × 21 |
+| orta boy, ilmî / akademik, şerh | `orta` | 16 × 24 |
+| ders kitabı boyu | `ders` | 17 × 24 |
+| büyük boy, albüm | `buyuk` | 19.5 × 27.5 |
+| başka ölçü | `14x20`, `140x200mm` | |
+
+| Kullanıcı ne der | `cilt:` | Etkisi |
+|---|---|---|
+| karton kapak, normal cilt, amerikan cilt | `amerikan` | Varsayılan. Sırtlı açık kapak. |
+| iplik dikişli, dikişli karton | `iplik` | Sayfa sayısı 16'nın katına tamamlanır. |
+| ciltli, sert kapak, mukavva, bez/deri cilt, lüks | `sert` | 16'nın katı; kapak mukavva kaplama ölçüsünde (katlama payı, oluk, sırt mukavvası); `somiz: evet` ile şömiz de üretilir. |
+| tel dikiş, zımbalı, broşür, kitapçık | `tel` | 4'ün katı, sırtsız kapak; 64 sayfadan kalınsa uyarır. |
+| spiral | `spiral` | İç kenara 8 mm delik payı; ön ve arka kapak ayrı sayfa. |
+
+Cilt türü iç kenar boşluğunu (cilt payı) kendiliğinden ayarlar; `kenar:` yazılırsa elle verilen değer geçerlidir. Matbaa sırt ya da sert kapak ölçüsü verirse `sirt_ek`, `oluk`, `katlama_payi`, `mukavva` ile eşitle. Kâğıt, sırt hesabı, forma ve matbaaya teslim listesi için `references/baski-rehberi.md`.
+
+## Sorun çıkarsa
+
+- `✗ … Mushaf metniyle uyuşmuyor`: kutudaki Arapçayı sil, atıf yeterli; ya da doğru âyet numarasını yaz.
+- `yedek yazı tipine düşen karakterler`: metin yazı tipinde olmayan bir işaret (ör. ❖, ✦) kullanılmış; çıkar ya da `* * *` ayracını kullan.
+- Âyet indirilemiyorsa (ağ yok): `.onbellek/ayetler.json` başka bir kitaptan kopyalanabilir; yoksa kullanıcıya bildir, Arapçayı elle yazma.
+- Word'de içindekiler/dizin boş görünürse: Word'de Ctrl+A, F9 (LibreOffice: Araçlar › Güncelle › Tümünü Güncelle).
+- Görünüşe bakmak için kesin hatalara rağmen derlemek: `yap … --zorla` (bu çıktı teslim edilmez).

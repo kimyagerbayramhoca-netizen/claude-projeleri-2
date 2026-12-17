@@ -1,0 +1,183 @@
+# kitap.md söz dizimi
+
+`kitap.md` iki parçadır: `---` satırları arasında **künye** (YAML), ardından **metin**. Örnek dosya (`kitap.py yeni`) her öğeyi kullanır; şüphede ona bak.
+
+## İçindekiler
+
+1. Künye alanları
+2. Kısımlar ve başlıklar
+3. Paragraf, Arapça satır, ayraç, sayfa sonu
+4. Kutular (âyet, hadis, söz, kavram, dua, şiir, alıntı, not, uyarı, ortala, arapça)
+5. Dipnotlar
+6. Satır içi biçimler
+7. Liste, tablo, resim, alıntı
+8. Sık yapılan hatalar
+
+## 1. Künye alanları
+
+Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
+
+| Alan | Anlamı |
+|---|---|
+| `baslik`, `alt_baslik` | Kitap adı ve alt başlık (iç kapak, üst başlık, dış kapak) |
+| `yazar`, `hazirlayan`, `cevirmen`, `editor`, `tashih`, `kapak_tasarim`, `sayfa_duzeni` | Künye sayfası katkı satırları |
+| `yayinevi`, `dizi`, `yayin_no`, `sertifika`, `matbaa`, `matbaa_sertifika`, `isbn`, `baski`, `sehir`, `yil`, `adres`, `iletisim` | Künye sayfası; `isbn` geçerliyse dış kapağa barkod çizilir |
+| `telif` | Telif metni; boşsa yayınevi/yazar adıyla standart metin yazılır |
+| `kunye_ek` | Künyeye eklenecek satır(lar): `- "Bandrol uygulamasına …"` |
+| `ithaf` | İthaf sayfası (sağ sayfa, italik, sağa yaslı) |
+| `besmele_sayfasi`, `icindekiler` | evet / hayır |
+| `boyut` | Kitap boyu: `cep`, `roman`, `a5`, `orta`, `buyuk` … ya da `14x20` (bkz. baski-rehberi.md) |
+| `cilt` | `amerikan`, `iplik`, `sert`, `tel`, `spiral` |
+| `kenar` | Elle kenar boşluğu, mm: `"18 20 19 14"` (üst alt iç dış). Boşsa boy ve cilde göre hesaplanır |
+| `punto`, `satir_araligi` | Metin puntosu (boşsa boydan) ve satır aralığı (1.42) |
+| `yazi_tipi`, `word_yazi_tipi` | Metin yazı tipi (Gentium Book Plus; yoksa Gentium Plus / Libertine / Noto Serif) |
+| `renk`, `vurgu_rengi` | `siyah` (tek renk iç baskı, varsayılan) ya da `renkli` + başlık/çerçeve rengi |
+| `tasma`, `kesim_isareti` | Kesim payı mm (3) ve kesim işaretleri |
+| `forma` | 0 = cilt türüne göre; 16 / 32 yazılırsa sayfa sayısı o katına tamamlanır |
+| `bolum_sag_sayfa` | Bölümler sağ (tek) sayfadan başlasın (evet) |
+| `dipnot_numara` | `bolum` (her bölümde 1'den), `surekli`, `sayfa` |
+| `kaynak_yeri` | Kutu kaynakları `dipnot`'a mı (varsayılan) yoksa kutunun altına mı (`kutu`) |
+| `meal` | Meali yazılmayan âyete otomatik meal: `diyanet`, `elmalili`, `yok` |
+| `yazim` | Sûre adları: `diyanet` (Âl-i İmrân 3/7) ya da `sade` (Al-i Imran 3/7) |
+| `saygi_bicimi` | `{sav}` vb.: `kisaltma` (s.a.v.), `acik` (sallallâhu aleyhi ve sellem), `arapca` (ﷺ) |
+| `dizin` | `hayır` yazılırsa `{{…}}` işaretleri olsa da dizin basılmaz |
+| `ust_baslik` | Sayfa üstündeki kitap/bölüm adı (evet) |
+| Kapak: `arka_kapak`, `kapak_rengi`, `kapak_yazi_rengi`, `kapak_resmi`, `sirt_yonu` (`yukaridan`/`asagidan`) | Dış kapak tasarımı |
+| Kâğıt: `kagit_gramaj`, `kagit_hacim`, `sirt_ek` | Sırt hesabı |
+| Sert kapak: `mukavva`, `katlama_payi`, `oluk`, `somiz`, `somiz_kulak`, `somiz_on_kulak`, `somiz_arka_kulak` | Mukavva kaplama ve şömiz |
+
+## 2. Kısımlar ve başlıklar
+
+```
+== ÖN KISIM ==        Önsöz, takdim, kısaltmalar (Romen sayfa numarası)
+== ANA METİN ==       Bölümler (sayfa 1'den başlar)
+== SON KISIM ==       Sonuç, kaynakça, ekler
+```
+
+Kısım işareti yoksa her şey ana metindir.
+
+```
+# Önsöz                                  bölüm (yeni sağ sayfa, içindekilerde)
+# BİRİNCİ BÖLÜM | Niyetin Anlamı         etiketli bölüm: etiket üstte küçük harflerle
+## Hadislerde Niyet                      alt başlık (içindekilerde)
+### Fıkıhçılara göre                     ara başlık (içindekilerde yok)
+## Kısaltmalar {-}                       {-} ile biten başlık içindekilere girmez
+```
+
+## 3. Paragraf, Arapça satır, ayraç, sayfa sonu
+
+- Paragraflar boş satırla ayrılır; paragraf içindeki satır sonları birleştirilir.
+- Harflerinin çoğu Arapça olan satır kendiliğinden ortalı, sağdan sola Arapça paragraf olur.
+- `* * *` ayraç; `[sayfa]` sayfa sonu; `[bos-sayfa]` boş sayfa; `[besmele]` ortada besmele.
+- `<!-- … -->` açıklama: basılmaz.
+
+## 4. Kutular
+
+Kutu `::: tür argümanlar` ile açılır, tek başına `:::` satırıyla kapanır. Argümanlar `|` ile ayrılır. Kutunun içinde Arapça satırlar ve Türkçe satırlar kendiliğinden ayrılır; boş satır yeni paragraf başlatır.
+
+**Âyet** (Arapça ve meal otomatik):
+```
+::: ayet 98:5
+:::
+
+::: ayet 2:255-257 | Elmalılı meali
+"Allah, O'ndan başka ilâh yoktur…"      ← kitabın kendi meali; yazılırsa otomatik meal eklenmez
+:::
+
+::: ayet 67:2@5-8                        ← yalnız 5-8. kelimeler
+:::
+```
+Arapçayı kutuya yazma; yazarsan Mushaf metniyle karşılaştırılır. Kaynak (Beyyine 98/5) dipnota ya da kutu altına kendiliğinden düşer. Tek âyette âyet numarası halkası gösterilmez.
+
+**Hadis** (kaynak zorunlu):
+```
+::: hadis Buhârî, "Bed'ü'l-vahy", 1
+إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ …
+"Ameller ancak niyetlere göredir…"
+:::
+```
+
+**Söz** (söyleyen | kaynak):
+```
+::: soz Abdullah b. Mübârek | İbn Receb, Câmiu'l-ulûm ve'l-hikem, I, 71
+رُبَّ عَمَلٍ صَغِيرٍ …
+"Nice küçük amel vardır ki…"
+:::
+```
+
+**Dua** (başlık | kaynak), `Okunuşu:` ve `Anlamı:` satırları etiketlenir:
+```
+::: dua Hidâyet ve Takvâ Duası | Müslim, "Zikir", 72
+اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى …
+Okunuşu: Allâhümme innî es'elüke'l-hüdâ …
+Anlamı: Allahım! Senden hidâyet …
+:::
+```
+
+**Şiir** (şair ya da kaynak); `||` beytin iki mısraını yan yana dizer; boş satır kıta arası:
+```
+::: siir Yunus Emre
+Gelin tanış olalım || İşi kolay kılalım
+Sevelim sevilelim || Dünya kimseye kalmaz
+:::
+```
+
+**Kavram** (terim), **not**, **uyari** (başlık isteğe bağlı) zeminli kutu; **alinti** (kaynak) girintili; **ortala** ortalı metin; **arapca** yalnız Arapça blok.
+
+## 5. Dipnotlar
+
+```
+… rivayet edilmiştir.[^omer] …
+
+[^omer]: İbn Receb, İmam Ahmed'den nakleder: …
+    Devam satırı (4 boşluk girinti).
+
+    إِنَّ الْعَمَلَ إِذَا كَانَ خَالِصًا …      ← Arapça dipnot paragrafı (sağdan sola)
+    "Amel hâlis olur da…" Bk. İbn Receb, Câmiu'l-ulûm, I, 72.
+```
+
+- Kimlik (`omer`) serbesttir; numarayı betik verir.
+- Tanım belgede herhangi bir yerde olabilir; bir dipnot bir kez çağrılır (aynı kaynağa ikinci kez atıf için yeni dipnot aç: `[^omer2]: a.g.e., I, 73.`).
+- Kutu kaynakları (`kaynak_yeri: dipnot`) kendiliğinden dipnot olur; ayrıca yazma.
+
+## 6. Satır içi biçimler
+
+| Yazılış | Sonuç |
+|---|---|
+| `**kalın**`, `*italik*` | kalın, italik |
+| `{ayet:2:255}` | Âyetin tamamı, satır içinde ﴿ … ﴾, Mushaf hattıyla |
+| `{ayet:67:2@5-8}` | Âyetin 5-8. kelimeleri |
+| `{ayet:2:255\|اللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ}` | Elle verilen parça (Mushaf metninde var mı diye denetlenir) |
+| `{ar:بسم الله}` | Satır içi Arapça (Amiri) |
+| `{kuran:…}` | Atıfsız Kur'ân ibaresi (denetlenmez; mümkünse `{ayet:…}` kullan) |
+| `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
+| `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (rh.a.) (c.c.) — biçimi künyeden |
+| `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
+
+Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –.
+
+## 7. Liste, tablo, resim, alıntı
+
+```
+- madde                         1. sıralı madde
+  devam satırı (2 boşluk)        2. …
+
+| İş | Niyetsiz | Niyetle |      ilk satır başlık; ikinci satır --- ayırıcı
+|---|---|---|
+| Yemek | Âdet | İbâdete güç |
+
+![Süleymaniye Camii, avlu](resim/avlu.jpg){70%}      genişlik sayfa eninin yüzdesi
+
+> Uzun alıntı satırları
+> (alinti kutusuyla aynı)
+```
+
+SON KISIM'daki madde işaretsiz liste kaynakça biçiminde (asılı girinti) dizilir.
+
+## 8. Sık yapılan hatalar
+
+- Kutuyu kapatan `:::` unutulursa sonraki her şey kutuya girer; denetim satır numarasını verir.
+- Hadis kutusunda kaynak yok → kesin hata.
+- Dipnot çağrısı var tanımı yok (ya da tersi) → hata / uyarı.
+- `{ayet:2:286}` yerine `(Bakara 2/286)` yazmak: bu yalnız atıftır, Arapça basılmaz; istenen buysa doğru.
+- Arapça ile Türkçeyi aynı satırda karıştırmak: satır içinde gerekiyorsa `{ar:…}` kullan.
