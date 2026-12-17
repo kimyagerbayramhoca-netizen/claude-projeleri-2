@@ -6,11 +6,33 @@
 //   gösterilip durulur. Hiçbir içerik sessizce düşmez.
 const fs = require("fs");
 const path = require("path");
+const VERSION = "2.1.0"; // skill sürümü: belge özelliklerine de yazılır
+
+let docx;
+try { docx = require("docx"); }
+catch (e) {
+  console.error('HATA: "docx" paketi bulunamadı. Komutu NODE_PATH=$(npm root -g) ile çalıştır; kurulu değilse: npm install -g docx@9');
+  process.exit(1);
+}
+const DOCX_VERSION = (() => { // paket "exports" ile package.json'u gizlediği için klasörden okunur
+  try {
+    let d = path.dirname(require.resolve("docx"));
+    for (let i = 0; i < 5; i++, d = path.dirname(d)) {
+      const f = path.join(d, "package.json");
+      if (fs.existsSync(f)) { const j = JSON.parse(fs.readFileSync(f, "utf8")); if (j.name === "docx") return j.version; }
+    }
+  } catch (e) { /* sürüm okunamazsa denetim atlanır */ }
+  return null;
+})();
+if (DOCX_VERSION && !DOCX_VERSION.startsWith("9.")) {
+  console.error(`HATA: docx ${DOCX_VERSION} kurulu; bu betik docx 9.x ile çalışır. Kur: npm install -g docx@9`);
+  process.exit(1);
+}
 const {
   Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, AlignmentType, BorderStyle,
   ShadingType, LevelFormat, Header, Footer, PageNumber, FootnoteReferenceRun, VerticalAlign, LineRuleType,
   HeadingLevel, TableOfContents,
-} = require("docx");
+} = docx;
 
 const [DIR, OUT, WHICH = "both"] = process.argv.slice(2);
 if (!DIR || !OUT || !["ozet", "metin", "both"].includes(WHICH)) {
@@ -57,10 +79,6 @@ const meta = (lines, key, def) => {
   const l = lines.find((x) => parse(x.text).tag === key);
   return l ? whole(parse(l.text).rest).trim() : def;
 };
-const coverTitle = (lines, def) => {
-  const l = lines.find((x) => parse(x.text).tag === "COVER");
-  return (l && fields(parse(l.text).rest)[1]) || def;
-};
 function eachLine(lines, fn) { // hata olursa dosya:satır ve satırın kendisi gösterilir
   for (const L of lines) {
     try { fn(parse(L.text)); }
@@ -83,7 +101,25 @@ const font = (n) => ({ ascii: n, hAnsi: n, cs: n, eastAsia: n });
 // ---------- satır içi biçim: **kalın vurgu**  *italik*  [^n] dipnot  ✎ ----------
 const AR = "\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF";
 const AR_SPAN = new RegExp(`[${AR}](?:[${AR}\\s\\u0640،؛:\\.]*[${AR}])?`, "g");
-const smartQuotes = (t) => t.replace(/(^|[\s(\[{—–\-\/«])"/g, "$1“").replace(/"/g, "”");
+// Matbaa tipografisi (içerik dosyaları değişmez, yalnızca belgeye böyle yazılır):
+//   "…" → “…”, 'x' → ‘x’, Kur'ân → Kur’ân, ... → …, " - " → " – " ve satır sonunda bölünmemesi
+//   gereken yerlerde bölünmez boşluk: Hz. Ömer · Muâz b. Cebel · s. 48 · nr. 7251 · h. 179 · Peygamber (s.a.v.)
+const NB = "\u00A0";
+const typo = (t) => t
+  .replace(/(^|[\s(\[{—–\-\/«])"/g, "$1“").replace(/"/g, "”")
+  .replace(/(^|[\s(\[{—–\-\/«“])'(?=[^\s'])/g, "$1‘").replace(/'/g, "’")
+  .replace(/\.\.\./g, "…").replace(/ - /g, " – ").replace(/(\d)-(?=\d)/g, "$1–")
+  .replace(/(^|[^\p{L}])(Hz)\. (?=[\p{Lu}])/gu, `$1$2.${NB}`)
+  .replace(/(\p{L}) (b|bt)\. (?=\p{Lu})/gu, `$1${NB}$2.${NB}`)
+  .replace(/(^|[^\p{L}])(s|ss|c|nr|no|h|m)\. (?=\d)/gu, `$1$2.${NB}`)
+  .replace(/ (\((?:[a-zâîû]{1,6}\.){1,4}\))/g, `${NB}$1`);
+// Âyet metni (KURAN kutusu, AYET satırı): quran.com QPC metninde her âyet "… كلمة<bölünmez boşluk>٢٥" diye biter ve
+// KFGQPC Hafs yazı tipi bu numarayı kendi süslü halkasının içine yerleştirir. "۝٢٥" yazımı bu yazı tipinde halkayı
+// iki kez bastığı için ۝ atılır; numaradan önceki boşluk bölünmez yapılır (numara satır başına düşmez).
+// Baştaki ۞ (hizb işareti) kutuda gösterilmez.
+const ayahText = (t) => t.trim().replace(/^\u06DE\s*/, "")
+  .replace(/\s*\u06DD\s*(?=[\u0660-\u0669])/g, NB)
+  .replace(/[ \t]+(?=[\u0660-\u0669]+(?:\s|$))/g, NB);
 let FOOTNOTES_OK = false; // yalnızca Açıklamalı Tam Metin'de dipnot işareti kullanılabilir
 
 function arabicRuns(text, base, arSize) { // emniyet ağı; içerikte Arapça satır içine yazılmaz
@@ -100,7 +136,7 @@ function arabicRuns(text, base, arSize) { // emniyet ağı; içerikte Arapça sa
 }
 
 function inline(raw, base = {}, opt = {}) {
-  const parts = smartQuotes(raw).split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[\^\d+\]|✎)/g).filter((p) => p !== "");
+  const parts = typo(raw).split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[\^\d+\]|✎)/g).filter((p) => p !== "");
   const runs = [];
   for (const p of parts) {
     if (p.startsWith("**") && p.endsWith("**")) runs.push(...arabicRuns(p.slice(2, -2), { ...base, bold: true, color: opt.boldColor || TEAL }, opt.arSize));
@@ -117,7 +153,7 @@ function inline(raw, base = {}, opt = {}) {
 // ---------- ortak parçalar ----------
 const spacer = (after = 120) => new Paragraph({ spacing: { before: 0, after, line: 240 }, children: [new TextRun({ text: "", size: 8 })] });
 const pageBreak = () => new Paragraph({ pageBreakBefore: true, spacing: { after: 0 }, children: [] });
-const pageRef = (page) => (page ? [new TextRun({ text: "  · " + page, color: "7F7F7F", size: 18, bold: false })] : []);
+const pageRef = (page) => (page ? [new TextRun({ text: "  · " + typo(page), color: "7F7F7F", size: 18, bold: false })] : []);
 const tealRule = { bottom: { style: BorderStyle.SINGLE, size: 10, color: TEAL, space: 4 } };
 
 // ✎ düzeltme notu: "açıklama||Arapça ibare||Arapça ibare" — Arapça her zaman ayrı sağdan-sola satırda
@@ -145,7 +181,7 @@ function headerFooter(title) {
       default: new Header({ children: [new Paragraph({
         alignment: AlignmentType.RIGHT, spacing: { after: 0 },
         border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: "BFBFBF", space: 4 } },
-        children: [new TextRun({ text: title, size: 16, color: "7F7F7F", font: font(BODY) })],
+        children: [new TextRun({ text: typo(title), size: 16, color: "7F7F7F", font: font(BODY) })],
       })] }),
       first: new Header({ children: [new Paragraph({ children: [] })] }),
     },
@@ -166,8 +202,11 @@ const sectionProps = {
 // Başlıklar Word'ün "Başlık 1/2" stilini taşır (gezinti bölmesi, PDF yer imleri, isteğe bağlı İçindekiler);
 // stiller nötrdür, görünümü yalnızca paragrafın kendi biçimi belirler.
 const neutralHeading = (lvl) => ({ run: { font: BODY, size: 22, color: DARK, bold: false, italics: false }, paragraph: { outlineLevel: lvl, spacing: LINE } });
+// Dil: metin Türkçe (yazım denetimi, İ/ı büyük-küçük harf), sağdan sola satırlar Arapça.
+// widowControl: sayfa başında ya da sonunda tek satır kalmaz.
 const baseStyles = { default: {
-  document: { run: { font: BODY, size: 22, color: DARK }, paragraph: { spacing: LINE } },
+  document: { run: { font: BODY, size: 22, color: DARK, language: { value: "tr-TR", eastAsia: "tr-TR", bidirectional: "ar-SA" } },
+    paragraph: { spacing: LINE, widowControl: true } },
   heading1: neutralHeading(0), heading2: neutralHeading(1),
 } };
 
@@ -189,13 +228,13 @@ function labelRuns(label, color) {
   const [emo, ...rest] = label.split(" ");
   return [
     new TextRun({ text: emo + " ", font: font(EMOJI), size: 20 }),
-    new TextRun({ text: rest.join(" "), bold: true, color, size: 19, characterSpacing: 10 }),
+    new TextRun({ text: typo(rest.join(" ")), bold: true, color, size: 19, characterSpacing: 10 }),
   ];
 }
 
 // COVER|<etiket>|<BAŞLIK>|<alt başlık>|<müellif>|<eser · bölüm>
 function cover(body, rest, before) {
-  const [label, title, subtitle, author, book] = fieldsN(rest, 5, 5, "COVER|etiket|BAŞLIK|alt başlık|müellif|eser · bölüm");
+  const [label, title, subtitle, author, book] = fieldsN(rest, 5, 5, "COVER|etiket|BAŞLIK|alt başlık|müellif|eser · bölüm").map(typo);
   body.push(new Paragraph({ spacing: { before, after: 200 }, alignment: AlignmentType.CENTER,
     children: [new TextRun({ text: label, bold: true, color: RED, size: 26, characterSpacing: 120 })] }));
   body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 0, after: 80 },
@@ -263,9 +302,19 @@ function guide(body, has) { // Açıklamalı Tam Metin kapağı: OKUMA KILAVUZU 
 
 function toc(body, title) { // isteğe bağlı İÇİNDEKİLER: Word açılışta günceller, to_pdf.py PDF'te doldurur
   body.push(new Paragraph({ keepNext: true, spacing: { before: 0, after: 200 }, border: tealRule,
-    children: [new TextRun({ text: title, bold: true, color: TEAL, size: 30 })] }));
+    children: [new TextRun({ text: typo(title), bold: true, color: TEAL, size: 30 })] }));
   body.push(new TableOfContents(title, { hyperlink: true, headingStyleRange: "1-2" }));
   body.push(pageBreak());
+}
+
+// Belge özellikleri (Dosya > Bilgi): başlık, konu, müellif · eser, üreten skill sürümü. Yazar alanı boş kalır.
+function docProps(lines, kind) {
+  const l = lines.find((x) => parse(x.text).tag === "COVER");
+  const f = l ? fields(parse(l.text).rest).map((x) => typo(x.trim())) : [];
+  return {
+    title: f[1] || kind, subject: kind, description: [f[3], f[4]].filter(Boolean).join(" — "),
+    creator: "", lastModifiedBy: "", customProperties: [{ name: "Skill", value: `genis-ozet-aciklamali-metin ${VERSION}` }],
+  };
 }
 
 // Word dosyasını klasör girdisi olmadan yeniden paketler (bulut servislerinde açılmama sorununa karşı)
@@ -312,7 +361,7 @@ function buildOzet(lines) {
       shading: { fill, type: ShadingType.CLEAR, color: "auto" },
       margins: { top: 80, bottom: 80, left: 120, right: 120 }, verticalAlign: VerticalAlign.CENTER,
       children: [new Paragraph({ spacing: { before: 0, after: 0, line: 264, lineRule: LineRuleType.AUTO }, alignment: AlignmentType.LEFT,
-        children: head ? [new TextRun({ text: txt, bold: true, color: "FFFFFF", size: 20 })]
+        children: head ? [new TextRun({ text: typo(txt), bold: true, color: "FFFFFF", size: 20 })]
           : inline(txt, { size: 20, bold: i === 0 && n > 2, color: i === 0 && n > 2 ? TEAL : DARK }) })],
     });
     const rows = [new TableRow({ tableHeader: true, cantSplit: true, children: table.header.map((t, i) => cell(t, i, BLUE, true)) })];
@@ -337,7 +386,7 @@ function buildOzet(lines) {
       ] }));
     }
     if (turkish) kids.push(new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { before: 0, after: ref ? 80 : 0, ...LINE }, children: inline(turkish, { italics: true, size: 22 }) }));
-    if (ref) kids.push(new Paragraph({ alignment: AlignmentType.RIGHT, spacing: { before: 0, after: 0 }, children: [new TextRun({ text: "— " + ref, size: 17, color: accent })] }));
+    if (ref) kids.push(new Paragraph({ alignment: AlignmentType.RIGHT, spacing: { before: 0, after: 0 }, children: [new TextRun({ text: "— " + typo(ref), size: 17, color: accent })] }));
     body.push(spacer(40));
     body.push(singleCellBox({ fill, border: accent, children: kids }));
     body.push(spacer(140));
@@ -366,7 +415,7 @@ function buildOzet(lines) {
         h1++; h2 = 0;
         body.push(new Paragraph({ heading: HeadingLevel.HEADING_1, keepNext: true, spacing: { before: 420, after: 160 },
           border: { bottom: { style: BorderStyle.SINGLE, size: 10, color: TEAL, space: 4 } },
-          children: [new TextRun({ text: `${h1}. `, bold: true, color: RED, size: 30 }), new TextRun({ text: title, bold: true, color: TEAL, size: 30 }), ...pageRef(page)] }));
+          children: [new TextRun({ text: `${h1}. `, bold: true, color: RED, size: 30 }), new TextRun({ text: typo(title), bold: true, color: TEAL, size: 30 }), ...pageRef(page)] }));
         break;
       }
       case "H2": {
@@ -386,7 +435,7 @@ function buildOzet(lines) {
         break;
       case "KURAN": case "HADIS": {
         const [label, arabic, turkish, ref] = fieldsN(rest, 4, 4, `${tag}|etiket|Arapça|"Türkçe"|kaynak`);
-        box(tag === "KURAN" ? "kuran" : "hadis", label, arabic.trim(), turkish, ref.trim());
+        box(tag === "KURAN" ? "kuran" : "hadis", label, tag === "KURAN" ? ayahText(arabic) : arabic.trim(), turkish, ref.trim());
         break;
       }
       case "KAVRAM": { const [label, def] = lastFree(rest, 2, "KAVRAM|etiket|tanım"); box("kavram", label, null, def, null); break; }
@@ -422,19 +471,19 @@ function buildOzet(lines) {
       case "SRCH":
         body.push(new Paragraph({ heading: HeadingLevel.HEADING_1, keepNext: true, spacing: { before: 480, after: 160 },
           border: { bottom: { style: BorderStyle.SINGLE, size: 10, color: TEAL, space: 4 } },
-          children: [new TextRun({ text: whole(rest), bold: true, color: TEAL, size: 30 })] }));
+          children: [new TextRun({ text: typo(whole(rest)), bold: true, color: TEAL, size: 30 })] }));
         break;
       case "SRC": {
         const [author, title] = whole(rest).split(" — ");
         body.push(new Paragraph({ spacing: { before: 0, after: 50, line: 264, lineRule: LineRuleType.AUTO }, indent: { left: 300, hanging: 300 },
-          children: [new TextRun({ text: "▸ ", font: font(SYM), color: RED, size: 20 }), new TextRun({ text: author, bold: true, color: TEAL, size: 21 }),
+          children: [new TextRun({ text: "▸ ", font: font(SYM), color: RED, size: 20 }), new TextRun({ text: typo(author), bold: true, color: TEAL, size: 21 }),
             new TextRun({ text: " — ", color: GRAY, size: 21 }), ...inline(title || "", { italics: true, size: 21 })] }));
         break;
       }
       case "CLOSE":
         body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 600, after: 0 },
           border: { top: { style: BorderStyle.SINGLE, size: 12, color: GOLD, space: 12 } },
-          children: [new TextRun({ text: whole(rest), italics: true, color: GRAY, size: 22 })] }));
+          children: [new TextRun({ text: typo(whole(rest)), italics: true, color: GRAY, size: 22 })] }));
         break;
       default: throw new Error(`Bilinmeyen etiket (özet): "${tag}"`);
     }
@@ -446,7 +495,7 @@ function buildOzet(lines) {
   const summary = `Geniş Özet: ${c("H1")} bölüm · ${c("H2")} konu · ${c("B1") + c("B2")} madde · ${c("KURAN")} âyet · ${c("HADIS")} hadis · `
     + `${c("KAVRAM")} kavram · ${c("SOZ")} söz · ${c("TABLE")} tablo · ${c("NOTE")} ✎ not`;
   const doc = new Document({
-    title: coverTitle(lines, "Geniş Özet"),
+    ...docProps(lines, "Geniş Özet"),
     features: used.has("TOC") ? { updateFields: true } : undefined,
     styles: baseStyles,
     numbering: bullets,
@@ -492,13 +541,13 @@ function buildMetin(lines, fnLines) {
         const { title, page } = headingParts(rest);
         body.push(new Paragraph({ heading: HeadingLevel.HEADING_1, keepNext: true, alignment: AlignmentType.CENTER, spacing: { before: 360, after: 200 },
           border: { bottom: { style: BorderStyle.SINGLE, size: 10, color: TEAL, space: 6 } },
-          children: [new TextRun({ text: title, bold: true, color: TEAL, size: 27 }), ...pageRef(page)] }));
+          children: [new TextRun({ text: typo(title), bold: true, color: TEAL, size: 27 }), ...pageRef(page)] }));
         break;
       }
       case "H2": {
         const { title, page } = headingParts(rest);
         body.push(new Paragraph({ heading: HeadingLevel.HEADING_2, keepNext: true, alignment: AlignmentType.CENTER, spacing: { before: 240, after: 160 },
-          children: [new TextRun({ text: title, bold: true, color: BLUE, size: 24 }), ...pageRef(page)] }));
+          children: [new TextRun({ text: typo(title), bold: true, color: BLUE, size: 24 }), ...pageRef(page)] }));
         break;
       }
       case "S":
@@ -522,9 +571,9 @@ function buildMetin(lines, fnLines) {
         const br = (x) => new TextRun({ text: x, rightToLeft: true, font: font(AMIRI), size: 30, sizeComplexScript: 30, color: GOLD });
         body.push(new Paragraph({ bidirectional: true, alignment: AlignmentType.START, keepNext: !!ref.trim(),
           spacing: { before: 40, after: ref.trim() ? 40 : 120, line: 360, lineRule: LineRuleType.AUTO },
-          children: [br("﴿"), new TextRun({ text: ar.trim(), rightToLeft: true, font: font(HAFS), size: 30, sizeComplexScript: 30, color: "1A1A1A" }), br("﴾")] }));
+          children: [br("﴿"), new TextRun({ text: ayahText(ar), rightToLeft: true, font: font(HAFS), size: 30, sizeComplexScript: 30, color: "1A1A1A" }), br("﴾")] }));
         if (ref.trim()) body.push(new Paragraph({ alignment: AlignmentType.RIGHT, spacing: { before: 0, after: 120 },
-          children: [new TextRun({ text: "— " + ref.trim(), size: 17, color: GOLD })] }));
+          children: [new TextRun({ text: "— " + typo(ref.trim()), size: 17, color: GOLD })] }));
         break;
       }
       case "A":
@@ -539,12 +588,12 @@ function buildMetin(lines, fnLines) {
       case "SOZLUK": // isteğe bağlı: Terimler Sözlüğü başlığı (yeni sayfada)
         body.push(new Paragraph({ heading: HeadingLevel.HEADING_1, pageBreakBefore: true, keepNext: true, alignment: AlignmentType.CENTER,
           spacing: { before: 0, after: 200 }, border: { bottom: { style: BorderStyle.SINGLE, size: 10, color: TEAL, space: 6 } },
-          children: [new TextRun({ text: t.trim() || "TERİMLER SÖZLÜĞÜ", bold: true, color: TEAL, size: 27 })] }));
+          children: [new TextRun({ text: typo(t.trim()) || "TERİMLER SÖZLÜĞÜ", bold: true, color: TEAL, size: 27 })] }));
         break;
       case "TERIM": { // isteğe bağlı: TERIM|terim|tanım
         const [term, def] = lastFree(rest, 2, "TERIM|terim|tanım");
         body.push(new Paragraph({ alignment: AlignmentType.LEFT, spacing: { before: 0, after: 80, ...LINE }, indent: { left: 300, hanging: 300 },
-          children: [new TextRun({ text: "▸ ", font: font(SYM), color: RED, size: 20 }), new TextRun({ text: term.trim(), bold: true, color: TEAL }),
+          children: [new TextRun({ text: "▸ ", font: font(SYM), color: RED, size: 20 }), new TextRun({ text: typo(term.trim()), bold: true, color: TEAL }),
             new TextRun({ text: " — ", color: GRAY }), ...inline(def.trim())] }));
         break;
       }
@@ -555,7 +604,7 @@ function buildMetin(lines, fnLines) {
   const summary = `Açıklamalı Tam Metin: ${c("P")} paragraf · ${c("L")} madde · ${c("A")} açıklama · ${Object.keys(footnotes).length} dipnot · `
     + `${c("N")} ✎ not · ${c("AR") + c("AYET")} Arapça satır`;
   const doc = new Document({
-    title: coverTitle(lines, "Açıklamalı Tam Metin"),
+    ...docProps(lines, "Açıklamalı Tam Metin"),
     features: used.has("TOC") ? { updateFields: true } : undefined,
     styles: { ...baseStyles, paragraphStyles: [{ id: "FootnoteText", name: "footnote text", basedOn: "Normal", run: { size: 17 }, paragraph: { spacing: { after: 40, line: 240 } } }] },
     footnotes,
@@ -577,6 +626,7 @@ function buildMetin(lines, fnLines) {
   }
   if (!jobs.length) throw new Error("İçerik bulunamadı: " + DIR + " içinde ozet*.txt / metin*.txt yok");
   fs.mkdirSync(OUT, { recursive: true });
+  console.log(`build.js ${VERSION}${DOCX_VERSION ? " · docx " + DOCX_VERSION : ""}`);
   for (const [name, { doc, summary }] of jobs) {
     fs.writeFileSync(path.join(OUT, name), await packDocx(doc));
     console.log(`yazıldı: ${path.join(OUT, name)}  (${summary})`);

@@ -1,1 +1,5 @@
-{"name": "genis-ozet-aciklamali-metin", "description": "Kitap, bölüm ya da ders metninden kilitli formatta Word üretir: Geniş Özet (kitap özeti, detaylı özet, her zamanki gibi) ve Açıklamalı Tam Metin (paragraf altına örnekli açıklama)."}
+{
+  "name": "genis-ozet-aciklamali-metin",
+  "version": "2.1.0",
+  "description": "Kitap, bölüm ya da ders metninden kilitli formatta Word ve PDF üretir: Geniş Özet (kitap özeti, detaylı özet, her zamanki gibi) ve Açıklamalı Tam Metin (paragraf altına örnekli açıklama)."
+}

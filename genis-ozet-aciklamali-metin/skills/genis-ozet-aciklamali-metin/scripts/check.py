@@ -1,16 +1,18 @@
-# check.py — teslimden önce içerik denetimi: eksik cümle, dipnot, yapı, âyet atfı, isim, sayı, biçim
+# check.py — teslimden önce içerik denetimi: eksik cümle, dipnot, yapı, âyet atfı, isim, sayı, biçim, yazım birliği
 # Kullanım: python3 -I check.py <kaynak.txt> <içerik_klasörü> ["atlanacak satır regex'i"]
 #   metin*.txt varsa Açıklamalı Tam Metin, ozet*.txt varsa Geniş Özet denetlenir (ikisi de varsa ikisi de).
 #   <kaynak.txt>: kitaptan çıkarılan metin. Yalnızca Geniş Özet yapılıyorsa temizlenmiş metin verilir.
 #   Geniş Özet denetimi, metin*.txt varsa kaynak yerine onu (temiz kitap metni + dipnotlar) esas alır.
+#   "✗" ile başlayan bulgu kesin hatadır (bozuk biçim, dipnot, açıklamasız paragraf): derlemeden önce düzeltilir.
 #   "•" ile başlayan her bulgu tek tek incelenir: gerçekten eksik ya da yanlış olan düzeltilir, yanlış
-#   alarm olduğu görülen geçilir. Çıktının sonundaki SONUÇ satırı incelenecek madde sayısını verir.
+#   alarm olduğu görülen geçilir. Sondaki SONUÇ satırı ikisinin sayısını verir.
+#   Çıkış kodu: 0 = kesin hata yok, 2 = kesin hata var (hazirla.py derlemeyi durdurur).
 import glob
 import os
 import re
 import sys
 import unicodedata
-from collections import Counter
+from collections import Counter, defaultdict
 
 src_path, cdir = sys.argv[1], sys.argv[2]
 skip = re.compile(sys.argv[3] if len(sys.argv) > 3 else r"^\s*\d+\s*\||\|\s*\d+\s*$")  # OCR sayfa başlığı: "12| ..." / "...|13"
@@ -18,7 +20,8 @@ natural = lambda p: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", p)
 ESC = "\x01"
 AR = re.compile("[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]")
 LATIN = re.compile(r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]")
-FOUND = 0
+FOUND = 0   # incelenecek madde
+ERRORS = 0  # kesin hata
 
 
 def load(pattern):
@@ -56,13 +59,16 @@ def sentences(text):  # cümle sayısı ("Hz.", "b.", "r.a." gibi kısaltmalar c
     return len(ends) + 1
 
 
-def report(title, items, limit=40):
-    global FOUND
+def report(title, items, limit=40, error=False):
+    global FOUND, ERRORS
     if not items:
         print(f"✓ {title}: yok")
         return
-    FOUND += len(items)
-    print(f"• {title}: {len(items)}")
+    if error:
+        ERRORS += len(items)
+    else:
+        FOUND += len(items)
+    print(f"{'✗' if error else '•'} {title}: {len(items)}")
     for x in items[:limit] if limit else items:
         print("    " + x)
     if limit and len(items) > limit:
@@ -221,6 +227,104 @@ def without_arabic(s):
     return AR.sub(" ", s)
 
 
+# ---------------------------------------------------------------- yazım birliği
+# Aynı kelimenin düzeltme işareti, kesme işareti ya da transkripsiyon farkıyla iki türlü yazılması (Buhârî/Buhari,
+# Kur'ân/Kuran, helâl/helal). Yalnızca bizim yazdığımız metne bakılır; kitabın kendi metni (P, L, kutudaki meal ve
+# söz) olduğu gibi kalır ve doğru yazımı seçmek için ölçü olur.
+APOS = "'’ʼ‘`´ʿʾ"
+TOKEN = re.compile(r"[^\W\d_][^\W_]*(?:[" + APOS + r"\-][^\W\d_]+)*[" + APOS + "]?")
+APOS_SFX = re.compile(r"""(?x)^(?:   # özel addan kesme işaretiyle ayrılan ekler: Buhârî'nin, Medine'deki, Kur'ân'ı
+  y?[ıiuü] | y?[ae] | n[ıiuüae] | [dt][ae](?:n|ki|yk[ae]n)? | n[dt][ae](?:n|ki)? |
+  n?[ıiuü]n | [ıiuü]n(?:[ıiuüae]|[dt][ae]n?|[ıiuü]n|l[ae])? | s[ıiuü](?:n(?:[ıiuüae]|[dt][ae]n?|[ıiuü]n)?)? |
+  [ıiuü]m(?:[ıiuü]z(?:[ıiuü]n?|[ae]|[dt][ae]n?)?)? | y?l[ae] | l[ae]r[a-zçğıöşü]* | [cç][ae] | ki |
+  y?[dt][ıiuü](?:r(?:l[ae]r)?|l[ae]r)? | y?s[ae] | y?k[ae]n | y?m[ıiuü]ş | l[ıiuü](?:l[ae]r[a-zçğıöşü]*)? | s[ıiuü]z
+)$""")
+KEEP_MARKS = {"\u0327", "\u0306", "\u0308"}  # ç ş, ğ, ö ü korunur; düzeltme işareti, uzatma çizgisi, alt nokta düşer
+HOMOGRAPH = set("ama dahi hala kar adet emin hakim alim kadir nas hadise".split())  # âmâ/ama, hâlâ/hala, hâdise/hadise …
+
+
+def tlower(w):
+    return w.replace("İ", "i").replace("I", "ı").lower()
+
+
+def spell_key(f):
+    t = "".join(c for c in unicodedata.normalize("NFD", f) if not unicodedata.combining(c) or c in KEEP_MARKS)
+    return re.sub("[" + APOS + "]", "", unicodedata.normalize("NFC", t))
+
+
+def spell_fold(f):  # sondaki nisbe î'si anlam ayırır (dinî/dini, tarihî/tarihi): karşılaştırmada sayılmaz
+    return f[:-1] + "i" if f.endswith("î") else f
+
+
+def spell_scan(items):
+    """items: [(yer, metin)] → [(yer, yazım, sınıf, görünüş)]; yazım küçük harfli ve eksiz, sınıf P = özel ad,
+    C = cins isim, None = cümle başı (metnin başka yerlerine bakılarak karar verilir), görünüş = metindeki hâli."""
+    occ = []
+    for loc, text in items:
+        for line in AR.sub(" ", unicodedata.normalize("NFC", text)).split("\n"):
+            for m in TOKEN.finditer(line):
+                w = m.group(0)
+                if len(w) < 3 or w.isupper():
+                    continue
+                w = re.sub("[" + APOS + "]", "’", w)
+                f = tlower(w)
+                sm = re.match(r"^(.*[^’])’([a-zçğıöşü]*)$", f)
+                if sm and (sm.group(2) == "" or APOS_SFX.match(sm.group(2))):
+                    f, w = sm.group(1), w[:len(sm.group(1))]
+                if len(f) < 3:
+                    continue
+                before = re.sub(r"[\s*_]+$", "", line[:m.start()])
+                start = not before or before[-1] in OPENERS
+                occ.append((loc, f, None if start else ("P" if w[0].isupper() else "C"), w))
+    return occ
+
+
+def spell_group(occ, vote, looks):
+    out = defaultdict(lambda: defaultdict(list))
+    for loc, f, cls, w in occ:
+        k = spell_key(f)
+        if k not in HOMOGRAPH:
+            out[(cls or (vote[k].most_common(1)[0][0] if vote[k] else "C"), k)][f].append(loc)
+            looks[f][w] += 1
+    return out
+
+
+def spelling(ours, book):
+    looks = defaultdict(Counter)  # yazımın metinde en sık görünen hâli (büyük/küçük harfiyle)
+
+    def show(f, cls):
+        return looks[f].most_common(1)[0][0] if looks[f] else f
+
+    def where(locs):
+        locs = list(dict.fromkeys(locs))
+        return ", ".join(locs[:3]) + (" …" if len(locs) > 3 else "")
+
+    mixed, differs = [], []
+    ours, book = spell_scan(ours), spell_scan(book)
+    vote = defaultdict(Counter)  # cümle başındaki kelime, metnin başka yerlerindeki yazılışına göre özel ad ya da cins isim sayılır
+    for _, f, cls, _ in ours + book:
+        if cls:
+            vote[spell_key(f)][cls] += 1
+    ref = spell_group(book, vote, looks)
+    for (cls, k), forms in sorted(spell_group(ours, vote, looks).items(), key=lambda kv: -sum(map(len, kv[1].values()))):
+        ranked = sorted(forms.items(), key=lambda kv: -len(kv[1]))
+        bk = sorted(((f, len(v)) for f, v in ref.get((cls, k), {}).items()), key=lambda x: -x[1])
+        in_book = f" [kitapta: {' · '.join(f'{show(f, cls)} {c}' for f, c in bk[:3])}]" if bk else ""
+        if len({spell_fold(f) for f in forms}) > 1:
+            # kitabın en çok kullandığı yazım öne alınır; düzeltilecek yerler öbür yazımlarınkidir
+            pref = spell_fold(bk[0][0]) if bk else spell_fold(ranked[0][0])
+            ranked.sort(key=lambda kv: spell_fold(kv[0]) != pref)
+            fix = [(f, v) for f, v in ranked if spell_fold(f) != pref] or ranked[1:]
+            mixed.append(" · ".join(f"{show(f, cls)} {len(v)}" for f, v in ranked) + in_book + " — "
+                         + "; ".join(f"{show(f, cls)}: {where(v)}" for f, v in fix))
+        elif bk:
+            total = sum(c for _, c in bk)
+            if bk[0][1] >= 3 and bk[0][1] / total >= 0.75 and not {spell_fold(f) for f in forms} & {spell_fold(f) for f, _ in bk}:
+                f, v = ranked[0]
+                differs.append(f"{show(f, cls)} {len(v)} → kitapta {show(bk[0][0], cls)} {bk[0][1]}/{total} — {where(v)}")
+    return mixed, differs
+
+
 # ======================================================================
 #  AÇIKLAMALI TAM METİN
 # ======================================================================
@@ -229,6 +333,7 @@ FN = [x for x in load("dipnotlar.txt") if x[1] == "FN"]
 fn_text = lambda r: un(r.split("|", 1)[1]) if "|" in r else ""
 src_raw = open(src_path, encoding="utf-8-sig").read()
 src = "\n".join(line for line in src_raw.split("\n") if not skip.search(line))
+SPELL_OURS, SPELL_BOOK = [], []  # yazım birliği: bizim yazdığımız metin / kitabın metni
 
 if M:
     print("=" * 70 + "\nAÇIKLAMALI TAM METİN\n" + "=" * 70)
@@ -262,10 +367,10 @@ if M:
     fn_bad += [f"metni olmayan işaret: [^{n}]" for n in sorted(set(refs) - set(defs))]
     fn_bad += [f"işareti olmayan dipnot: FN|{n}" for n in sorted(set(defs) - set(refs))]
     fn_bad += [f"iki kez tanımlı dipnot: FN|{n}" for n, c in Counter(defs).items() if c > 1]
-    report("dipnot sorunu", fn_bad)
+    report("dipnot hatası", fn_bad, error=True)
 
     # 3) Her paragraf grubunun altında açıklama var mı
-    pend, bad = [], []
+    pend, bad, long_group = [], [], []
     for (w, t, r, line) in M + [("son", "H1", "SON", "")]:
         if t in ("P", "L"):
             pend.append((w, t, line))
@@ -275,17 +380,19 @@ if M:
             if not pend:
                 bad.append(f"{w}: önünde paragraf olmayan açıklama")
             elif len(pend) > 6 or n_p > 2 or words > 320:
-                bad.append(f"{pend[0][0]}: {n_p} paragraf, {len(pend)} satır ({words} kelime) tek açıklamayla geçilmiş — "
+                long_group.append(f"{pend[0][0]}: {n_p} paragraf, {len(pend)} satır ({words} kelime) tek açıklamayla geçilmiş — "
                            "her paragrafın ya da sıkı bağlı kısa grubun altında açıklama olmalı")
             pend = []
         elif t in ("H1", "H2", "SOZLUK") and pend:
             bad.append(f"{pend[0][0]}: açıklamasız: {short(pend[0][2], 80)}")
             pend = []
-    report("yapı sorunu", bad)
+    report("yapı hatası (açıklamasız paragraf)", bad, error=True)
+    report("tek açıklamayla geçilmiş uzun grup (birbirine sıkı bağlı değilse böl)", long_group)
 
     # 4) Biçim
     known = {"OUT", "HEADER", "COVER", "GUIDE", "TOC", "H1", "H2", "S", "P", "L", "AR", "AYET", "A", "N", "SOZLUK", "TERIM"}
-    lint = [f"{w}: bilinmeyen etiket {t!r}" for (w, t, _, _) in M if t not in known]
+    lint_err = [f"{w}: bilinmeyen etiket {t!r}" for (w, t, _, _) in M if t not in known]
+    lint = []
     for (w, t, r, line) in M:
         text = un(r)
         if t in ("H1", "H2", "S", "P", "L", "A", "TERIM") and AR.search(text):
@@ -293,7 +400,7 @@ if M:
         if t in ("AR", "AYET") and LATIN.search(flds(r)[0]):
             lint.append(f"{w}: {t} satırında Latin harf — yalnızca Arapça ibare girer")
         if t == "AYET" and re.search("[﴾﴿]", text):
-            lint.append(f"{w}: ﴿ ﴾ işaretlerini derleyici ekler; içerikten çıkar")
+            lint_err.append(f"{w}: ﴿ ﴾ işaretlerini derleyici ekler; içerikten çıkar")
         if t == "N" and AR.search(text.split("||")[0]):
             lint.append(f"{w}: ✎ notunun Türkçe kısmında Arapça — Arapça ibare '||' ile ayrı alana yazılır")
         if t == "A":
@@ -304,7 +411,10 @@ if M:
                 lint.append(f"{w}: açıklamada **Örneğin** yok")
             if a.startswith("(") or a.endswith(")"):
                 lint.append(f"{w}: açıklama parantezini derleyici ekler; içerikten çıkar")
+    report("biçim hatası", lint_err, error=True)
     report("biçim sorunu", lint)
+    SPELL_OURS += [(w, un(r).split("||")[0] if t == "N" else un(r).replace("|", " · ")) for (w, t, r, _) in M if t in ("A", "N", "TERIM")]
+    SPELL_BOOK += [(w, un(r)) for (w, t, r, _) in M if t in ("H1", "H2", "S", "P", "L")] + [(w, fn_text(r)) for (w, _, r, _) in FN]
 
 # ======================================================================
 #  GENİŞ ÖZET
@@ -399,14 +509,14 @@ if O:
              "TABLE", "ROW", "ENDTABLE", "NOTE", "AKIL", "SORU", "SRCH", "SRC", "CLOSE"}
     LABEL = re.compile(r"^\**[^.!?:\"“(*]{1,38}\**:\**\s")
     SPEECH = re.compile(r"(ki|der|dedi|demiş|şöyle|söyler|söyledi|buyurdu|buyurur|sordu|cevap verdi|şudur|şunlardır|şöyledir)\**:\s", re.I)
-    lint, table_cols = [], None
+    lint, lint_err, table_cols = [], [], None
     for k, (w, t, r, line) in enumerate(O):
         f = flds(r)
         text = un(r)
         if t not in known:
-            lint.append(f"{w}: bilinmeyen etiket {t!r}")
+            lint_err.append(f"{w}: bilinmeyen etiket {t!r}")
         if "[^" in text:
-            lint.append(f"{w}: dipnot işareti — Geniş Özet'te dipnot yok; bilgiyi B2 ya da KAVRAM yap")
+            lint_err.append(f"{w}: dipnot işareti — Geniş Özet'te dipnot yok; bilgiyi B2 ya da KAVRAM yap")
         if t == "H2" and (k + 1 >= len(O) or O[k + 1][1] != "INTRO"):
             lint.append(f"{w}: H2'den sonra INTRO yok")
         if t == "INTRO" and sentences(text) > 1:
@@ -424,7 +534,7 @@ if O:
             lint.append(f"{w}: SOZ biçimi: SOZ|💬 KİMİN SÖZÜ|\"söz\"|kaynak (Arapça harf olmadan)")
         if t in ("KURAN", "HADIS"):
             if len(f) != 4:
-                lint.append(f"{w}: {t} 4 alan ister, {len(f)} var")
+                lint_err.append(f"{w}: {t} 4 alan ister, {len(f)} var — içerikteki düz '|' için '\\|' yaz")
                 continue
             label, ar, tr, ref = f
             if not label.startswith("📖 " if t == "KURAN" else "📜 "):
@@ -434,7 +544,7 @@ if O:
             elif LATIN.search(ar):
                 lint.append(f"{w}: {t} Arapça alanında Latin harf (alanlar kaymış olabilir)")
             if re.search("[﴾﴿«»]", ar):
-                lint.append(f"{w}: {t} Arapçasında ﴿ ﴾ / « » işareti — derleyici ekler; çıkar")
+                lint_err.append(f"{w}: {t} Arapçasında ﴿ ﴾ / « » işareti — derleyici ekler; çıkar")
             if AR.search(tr):
                 lint.append(f"{w}: {t} Türkçe alanında Arapça harf")
             if not ref.strip():
@@ -442,23 +552,44 @@ if O:
         if t == "TABLE":
             table_cols = len(f)
             if table_cols < 2:
-                lint.append(f"{w}: TABLE en az iki başlık ister")
+                lint_err.append(f"{w}: TABLE en az iki başlık ister")
         if t == "ROW":
             if table_cols is None:
-                lint.append(f"{w}: TABLE olmadan ROW")
+                lint_err.append(f"{w}: TABLE olmadan ROW")
             elif len(f) != table_cols:
-                lint.append(f"{w}: ROW {len(f)} hücre, başlık {table_cols} — içerikteki düz '|' için '\\|' yaz")
+                lint_err.append(f"{w}: ROW {len(f)} hücre, başlık {table_cols} — içerikteki düz '|' için '\\|' yaz")
         if t == "ENDTABLE":
             table_cols = None
         if t == "SRC" and " — " not in text:
             lint.append(f"{w}: SRC biçimi: Müellif — Eser")
     tags = [x[1] for x in O]
     if table_cols is not None:
-        lint.append("kapanmamış TABLE (ENDTABLE yok)")
+        lint_err.append("kapanmamış TABLE (ENDTABLE yok)")
     for need in ("COVER", "LEGEND", "SRCH", "CLOSE"):
         if need not in tags:
-            lint.append(f"{need} satırı yok")
+            lint_err.append(f"{need} satırı yok")
+    report("biçim hatası", lint_err, error=True)
     report("biçim sorunu", lint)
+
+    # Yazım birliği için: özetin kendi cümleleri (kutudaki meal ve söz kitabın alıntısıdır, dahil edilmez)
+    for (w, t, r, _) in O:
+        f = flds(r)
+        if t in ("INTRO", "B1", "B2", "SORU", "CLOSE", "SRC"):
+            SPELL_OURS.append((w, un(r)))
+        elif t == "ROW":
+            SPELL_OURS += [(w, c) for c in f]
+        elif t == "KAVRAM":
+            SPELL_OURS.append((w, " · ".join(f[1:])))
+        elif t == "SOZ" and len(f) > 2:
+            SPELL_OURS.append((w, f[2]))
+        elif t in ("KURAN", "HADIS") and len(f) > 3:
+            SPELL_OURS.append((w, f[3]))
+        elif t == "AKIL":
+            SPELL_OURS += [(w, x) for x in un(r).split("||")]
+        elif t == "NOTE":
+            SPELL_OURS.append((w, un(r).split("||")[0]))
+    if not M:
+        SPELL_BOOK.append((os.path.basename(src_path), ref_text))
 
     # 6) Kaynaklar listesi: metinde italik geçen her eser KAYNAKLAR'da olmalı (metin*.txt varsa)
     if M:
@@ -481,5 +612,18 @@ if O:
 
 if not M and not O:
     sys.exit(f"İçerik bulunamadı: {cdir} içinde metin*.txt ya da ozet*.txt yok")
+
+# ======================================================================
+#  YAZIM BİRLİĞİ (özet ve açıklamalar birlikte)
+# ======================================================================
+print("=" * 70 + "\nYAZIM BİRLİĞİ\n" + "=" * 70)
+mixed, differs = spelling(SPELL_OURS, SPELL_BOOK)
+report("aynı kelime iki türlü yazılmış (kitabın çoğunlukla kullandığı yazıma çevir; hâlâ/hala gibi ayrı kelimelerse geç)",
+       mixed, limit=50)
+report("kitaptan farklı yazılmış (özet ve açıklama kitabın yazımına uyar)", differs, limit=50)
+
 print("=" * 70)
-print(f"SONUÇ: {FOUND} incelenecek madde" if FOUND else "SONUÇ: incelenecek bir şey yok")
+if ERRORS:
+    print(f"SONUÇ: {ERRORS} kesin hata (✗: derlemeden önce düzelt) · {FOUND} incelenecek madde (•)")
+    sys.exit(2)
+print(f"SONUÇ: {FOUND} incelenecek madde (•)" if FOUND else "SONUÇ: incelenecek bir şey yok")

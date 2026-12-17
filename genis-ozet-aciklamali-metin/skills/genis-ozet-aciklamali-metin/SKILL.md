@@ -1,16 +1,16 @@
 ---
 name: "genis-ozet-aciklamali-metin"
-description: "Kitap, bölüm ya da ders metninden kilitli formatta Word üretir: Geniş Özet (kitap özeti, detaylı özet, her zamanki gibi) ve Açıklamalı Tam Metin (paragraf altına örnekli açıklama)."
+description: "Kitap, bölüm ya da ders metninden kilitli formatta Word ve PDF üretir: Geniş Özet (kitap özeti, detaylı özet, her zamanki gibi) ve Açıklamalı Tam Metin (paragraf altına örnekli açıklama)."
 ---
 
 # Geniş Özet ve Açıklamalı Tam Metin
 
-Kitap, bölüm veya ders metninden (docx, PDF, taranmış PDF, epub, djvu, txt) iki kilitli formatta Word belgesi üretir:
+Kitap, bölüm veya ders metninden (docx, PDF, taranmış PDF, epub, djvu, txt) iki kilitli formatta belge üretir:
 
 - **Geniş Özet**: "detaylı özetini çıkar, her zamanki gibi". Metin baştan sona maddeleştirilir; âyet, hadis, kavram ve sözler renkli kutularda, görüşler tablolarda verilir.
 - **Açıklamalı Tam Metin**: "anlaşılır şekilde, örnekleyerek parantez içinde paragrafların altına ekle". Kitabın metni eksiksiz kalır; her paragrafın altına parantez içinde sade anlatım ve günlük hayattan örnek eklenir.
 
-İkisi birlikte istenirse iki ayrı .docx teslim edilir. Görünüm kilitlidir: renk, yazı tipi ve düzen değiştirilmez. Belgeler bu skill'in `scripts/` klasöründeki betiklerle, olduğu gibi üretilir; senin işin içerik satırlarını yazmaktır.
+Her belge Word (.docx) ve PDF olarak teslim edilir; ikisi birlikte istenirse iki ayrı belge çıkar. Görünüm kilitlidir: renk, yazı tipi ve düzen değiştirilmez. Belgeler bu skill'in `scripts/` klasöründeki betiklerle, olduğu gibi üretilir; senin işin içerik satırlarını yazmaktır.
 
 ## Değişmez kurallar
 
@@ -21,6 +21,7 @@ Kitap, bölüm veya ders metninden (docx, PDF, taranmış PDF, epub, djvu, txt) 
 - Arapça metin ezberden yazılmaz; aşağıdaki "Âyet ve hadis metni" bölümündeki araçlardan alınır. Bulunamayan lafız uydurulmaz.
 - Arapça hiçbir zaman Türkçe cümlenin içine yazılmaz (Word'de yazı yönü karışır). Yalnızca kutuda, kendi satırında (AR/AYET) ya da ✎ notunun ayrı satırında yer alır.
 - Kitabın tercümesi değiştirilmez. Bozuk OCR pasajı Arapça aslına göre kurulur; tercüme ancak Arapça asılla kesin çelişirse düzeltilir. Her müdahale ✎ düzeltme notuyla işaretlenir. Emin olunamıyorsa tercüme korunur, açıklama Arapça asla uyumlu yazılır.
+- Özet ve açıklamalar kitabın yazımını izler; bir kelime belge boyunca tek türlü yazılır (Buhârî/Buhari, Kur'ân/Kuran, helâl/helal karışmaz). Kitabın kendi metni (tam metnin paragrafları, kutudaki meal ve sözler) olduğu gibi kalır.
 
 ## Betikler
 
@@ -34,32 +35,33 @@ B=$(find /mnt/skills ~/.claude / -path /proc -prune -o -path '*genis-ozet-acikla
 
 | Betik | Ne yapar |
 |---|---|
-| `NODE_PATH=$(npm root -g) node $S/build.js <içerik> <çıktı> [ozet\|metin\|both]` | İçerik satırlarından .docx üretir. Hatalı satırda `dosya:satır` gösterip durur; hiçbir içerik sessizce düşmez. `docx` paketi yoksa `npm install -g docx`. |
-| `python3 -I $S/check.py <kaynak.txt> <içerik> ["atlanacak satır regex'i"]` | Teslim öncesi denetim: eksik cümle, dipnot sırası, açıklamasız paragraf, âyet kutusu ve atıfları, kaynakta olmayan isim/sayı, biçim. |
-| `python3 -I $S/to_pdf.py <x.docx> [...] --outdir <klasör>` | PDF'e çevirir (İÇİNDEKİLER doldurulur, başlıklar yer imi olur), sayfa sayısını ve incelenecek sayfaları yazar. |
+| `python3 -I $S/check.py <kaynak.txt> <içerik> ["atlanacak satır regex'i"]` | Denetim: eksik cümle, dipnot sırası, açıklamasız paragraf, âyet kutusu ve atıfları, kaynakta olmayan isim/sayı, biçim, yazım birliği. `✗` kesin hatadır (derlemeden önce düzeltilir), `•` tek tek incelenir. |
+| `python3 -I $S/hazirla.py is [ozet\|metin]` | Tek komutla teslime hazırlık: check.py (kesin hata varsa durur) → build.js → docx doğrulama → PDF → incelenecek sayfaların önizlemesi (`is/onizleme/`) → teslim özeti. |
+| `NODE_PATH=$(npm root -g) node $S/build.js <içerik> <çıktı> [ozet\|metin\|both]` | İçerik satırlarından .docx üretir. Hatalı satırda `dosya:satır` gösterip durur; hiçbir içerik sessizce düşmez. `docx` paketi yoksa `npm install -g docx@9`. |
+| `python3 -I $S/to_pdf.py <x.docx> [...] --outdir <klasör>` | PDF'e çevirir (yazı tipleri gömülür, İÇİNDEKİLER doldurulur, başlıklar yer imi olur), sayfa sayısını ve incelenecek sayfaları yazar. |
 
 ## İş akışı
 
-Görev listesi kur ve şu adımları izle. Çalışma klasörü: `is/` (kaynak, içerik `is/icerik/`, çıktı `is/cikti/`).
+Görev listesi kur ve şu adımları izle. Çalışma klasörü: `is/` (kaynak `is/kaynak.txt`, içerik `is/icerik/`; çıktılar `is/cikti/`, `is/pdf/`, `is/onizleme/`).
 
 1. **Kaynağı al.** Kopyasıyla çalış. docx/epub → `pandoc -t plain --wrap=none`; PDF → `pdftotext -layout`; djvu → `djvutxt`; txt/djvu.txt doğrudan. PDF'ten sayfa başına birkaç kelime geliyorsa (`pdftotext -l 3 x.pdf - | wc -w`) taranmıştır: `pdftoppm -r 300 -png` ile sayfaları çıkar, `tesseract <sayfa>.png - -l tur+ara` ile oku (yoksa `apt-get install -y tesseract-ocr tesseract-ocr-tur tesseract-ocr-ara`). Ham metni `kaynak.txt` olarak sakla; denetim onunla yapılır.
 2. **Temizle.** Sayfa başlıkları ve numaraları, satır sonu tireleri ve OCR harf hataları düzeltilir; dipnotlar işaretlerine eşlenir. PDF'ten bozuk gelen Arapça (ayrık "sunum biçimi" harfler, ters sıra) düzeltilmeye çalışılmaz; aslı aşağıdaki araçlarla bulunur. Okunamayan pasajın Arapça aslı da öyle bulunur ve bakılan sayfalar teslimde "Kaynaklar" olarak verilir.
-3. **Açıklamalı Tam Metin içeriği**: `metin_1.txt`, `metin_2.txt` … (uzun metni 4-6 dosyaya böl). Kurallar ve satır biçimi aşağıda.
+3. **Açıklamalı Tam Metin içeriği**: `metin_1.txt`, `metin_2.txt` … (uzun metni 4-6 dosyaya böl). Kurallar ve satır biçimi aşağıda; tam bir örnek `references/ornek/` klasöründe (aynı bölümün `metin_1.txt`, `dipnotlar.txt`, `ozet_1.txt` dosyaları).
 4. **Dipnotlar**: `dipnotlar.txt`, hepsi eksiksiz. Kitapta her sayfada yeniden başlayan dipnot numaraları belge boyunca 1, 2, 3 … diye yeniden numaralanır (Word dipnotları zaten sıralı numaralar; işaret ile metnin eşleşmesi korunur).
-5. **Denetle**: `python3 -I $S/check.py is/kaynak.txt is/icerik`. Her "•" bulgusunu tek tek incele: gerçekten eksik ya da yanlış olanı düzelt; OCR'dan kurulmuş ✎ cümle gibi yanlış alarmları geç. Dipnot ve yapı sorunu sıfır olmalı.
+5. **Denetle**: `python3 -I $S/check.py is/kaynak.txt is/icerik`. `✗` kesin hatalar (dipnot, açıklamasız paragraf, bozuk satır) sıfır olmalı. Her "•" bulgusunu tek tek incele: gerçekten eksik ya da yanlış olanı düzelt; OCR'dan kurulmuş ✎ cümle gibi yanlış alarmları geç.
 6. **Geniş Özet içeriği**: `ozet_1.txt` … Tam metin yapıldıysa özet temizlenmiş metinden yazılır. Kurallar ve satır biçimi aşağıda.
-7. **Denetle**: check.py'yi yeniden çalıştır; özet bölümünü incele. Uzunluk oranı (Geniş Özet ayrıntılıdır, kaynağın genellikle %65–85'i kadar tutar), kutusu eksik âyet, özette hiç anılmayan isim, kaynakta bulunmayan sayı/isim (uydurma ya da yanlış aktarım olabilir) ve biçim sorunları burada çıkar.
-8. **Derle ve doğrula**:
-   - `NODE_PATH=$(npm root -g) node $S/build.js is/icerik is/cikti` (yalnızca biri için sona `ozet` ya da `metin`).
+7. **Denetle**: check.py'yi yeniden çalıştır; özet bölümünü incele. Uzunluk oranı (Geniş Özet ayrıntılıdır, kaynağın genellikle %65–85'i kadar tutar), kutusu eksik âyet, özette hiç anılmayan isim, kaynakta bulunmayan sayı/isim (uydurma ya da yanlış aktarım olabilir), biçim sorunları ve yazım birliği burada çıkar. İki türlü yazılan kelimeyi kitabın çoğunlukla kullandığı yazıma çevir; listede ayrı iki kelime varsa (Hâcer/Hacer, hâlâ/hala gibi) geç.
+8. **Derle, doğrula, PDF'e çevir**:
    - Yazı tipleri: `fc-list | grep -qi amiri || apt-get install -y fonts-hosny-amiri` (kurulamazsa devam et).
-   - docx skill'i varsa doğrulayıcısıyla her .docx'u denetle: `V=$(find /mnt/skills ~/.claude / -path /proc -prune -o -path '*/docx/scripts/office/validate.py' -print -quit 2>/dev/null)`; `V` boş değilse `(cd "${V%/office/validate.py}" && python3 office/validate.py <tam_yol>.docx)`.
-   - `python3 -I $S/to_pdf.py is/cikti/*.docx --outdir is/pdf`; yazdığı incelenecek sayfaları `pdftoppm -jpeg -r 70 -f <n> -l <n> <pdf> is/onizleme/s<n>` ile görüntüleyip bak: kapak, Arapça kutular, tablolar, ✎ notları, dipnotlu sayfalar. Taşan tablo, ters dönen Arapça, boş kutu, bozuk karakter varsa içeriği düzelt ve yeniden derle.
-9. **Teslim**: .docx dosyalarını kullanıcıya dosya olarak sun (ortamın dosya gönderme aracıyla). PDF yalnızca kullanıcı isterse gönderilir. Mesajda kısaca: sayfa sayıları, build.js'in yazdığı sayımlar (madde, kutu, açıklama, dipnot), yapılan ✎ düzeltmeler, bakılan kaynak sayfaları. PDF gönderildiyse ve to_pdf.py yedek yazı tipi notu düştüyse bunu tek cümleyle belirt.
+   - `python3 -I $S/hazirla.py is` (yalnızca biri için sona `ozet` ya da `metin`). Denetimi son kez çalıştırır; kesin hata varsa derlemez ve onları gösterir. Sonra Word belgelerini derler, docx skill'i varsa doğrulayıcısıyla denetler, PDF'e çevirir ve incelenecek sayfaların görüntülerini üretir.
+   - Önizlemeye bak: `is/onizleme/<belge>-sayfalar.jpg` (bir bakışta bütün incelenecek sayfalar; ayrıntı için `<belge>-s<n>.jpg`). Kapak, Arapça kutular, tablolar, ✎ notları, dipnotlu sayfalar. Taşan tablo, ters dönen Arapça, boş kutu, bozuk karakter varsa içeriği düzelt ve yeniden çalıştır.
+   - hazirla.py bir adımda takılırsa adımlar tek tek çalıştırılabilir: `NODE_PATH=$(npm root -g) node $S/build.js is/icerik is/cikti`, ardından `python3 -I $S/to_pdf.py is/cikti/*.docx --outdir is/pdf`.
+9. **Teslim**: her belgenin .docx ve .pdf dosyasını kullanıcıya dosya olarak sun (ortamın dosya gönderme aracıyla). PDF yazı tiplerini içinde taşır, telefonda ve her bilgisayarda aynı görünür; Word dosyası düzenlemek içindir. Mesajda kısaca: sayfa sayıları, sayımlar (madde, kutu, açıklama, dipnot), yapılan ✎ düzeltmeler, bakılan kaynak sayfaları. PDF üretilemediyse ya da yedek yazı tipi notu düştüyse bunu tek cümleyle belirt.
 
 ### Yalnızca biri istenirse
 
-- **Yalnızca Geniş Özet**: 3-5. adımlar atlanır. Temizlenmiş metni `kaynak_temiz.txt` olarak yaz; check.py'ye kaynak olarak onu ver (özet denetimi onu esas alır).
-- **Yalnızca Açıklamalı Tam Metin**: 6-7. adımlar atlanır; `build.js … metin` ile derlenir.
+- **Yalnızca Geniş Özet**: 3-5. adımlar atlanır. Temizlenmiş metni `is/kaynak_temiz.txt` olarak yaz; check.py'ye kaynak olarak onu ver (özet denetimi onu esas alır; hazirla.py onu kendisi bulur).
+- **Yalnızca Açıklamalı Tam Metin**: 6-7. adımlar atlanır; `hazirla.py is metin` ile derlenir.
 
 ### Uzun kaynaklar
 
@@ -67,7 +69,7 @@ Bir kitap ya da çok bölümlü metin parça parça işlenir: her bölüm ayrı 
 
 ## Âyet ve hadis metni
 
-- **Âyet** her zaman araçtan alınır. Önce kutudaki yazı tipiyle (KFGQPC Hafs) birebir uyumlu mushaf metni: `curl -s "https://api.quran.com/api/v4/verses/by_key/20:25?fields=text_qpc_hafs"` → `text_qpc_hafs`. Bu adrese erişilemezse Kur'an aracının `get_ayah` işlevi, `quran-uthmani` baskısıyla. Baştaki ۞ (hizb işareti) atılır; metnin sonundaki numara (… ٢٥) tek âyette silinir. Ardışık âyetler tek kutuda birleşir; her âyetin sonuna `۝` ve numarası gelir: `… صَدۡرِي ۝٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ۝٢٦`.
+- **Âyet** her zaman araçtan alınır. Önce kutudaki yazı tipiyle (KFGQPC Hafs) birebir uyumlu mushaf metni: `curl -s "https://api.quran.com/api/v4/verses/by_key/20:25?fields=text_qpc_hafs"` → `text_qpc_hafs` (sonunda âyet numarasıyla gelir: `… صَدۡرِي ٢٥`). Bu adrese erişilemezse Kur'an aracının `get_ayah` işlevi, `quran-uthmani` baskısıyla. Baştaki ۞ (hizb işareti) atılır. Tek âyette sondaki numara silinir. Ardışık âyetler tek kutuda birleşir: metinler numaralarıyla, araya boşluk konarak art arda yazılır (`… صَدۡرِي ٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ٢٦`); numarası olmayan metne numara Arapça rakamla eklenir. Numaranın önüne ۝ konmaz: yazı tipi numarayı kendiliğinden âyet halkasının içine alır.
 - **Hadis ve âlim sözü** Arapçası Şâmile aracıyla bulunur: `shamela_find` (keywords: lafızdan kısa, ayırt edici Arapça ifadeler; book_queries: kitabın adı, örneğin صحيح البخاري), gerekirse `shamela_open` ile sayfa açılır. Araç yoksa `WebSearch` ile "<eserin Arapça adı> <ayırt edici Arapça ifade>", sonra `WebFetch https://shamela.ws/book/<id>/<sayfa>` ile 120 karakterden kısa birkaç parça istenir.
 - Hadis Arapçası tercümenin dayandığı ya da en yakın Sahih kaynaktan alınır ve kaynak satırında belirtilir ("Arapça lafız: Müslim, 1584 · Türkçe: …"). Lafız birebir bulunamazsa en yakın rivâyet "yakın lafız" diye belirtilir. Hiç bulunamazsa Arapça alanı boş kalır ve kaynak satırına "Arapça lafzı bulunamadı" yazılır; lafız asla uydurulmaz.
 
@@ -129,7 +131,8 @@ Kitapta Arapça aslıyla basılmış âyet, hadis ya da şiir kendi satırına y
 
 - Satır başına bir öğe; alanlar `|` ile ayrılır. İçerikte düz `|` gerekiyorsa `\|` yazılır.
 - Tek alanlı satırlar (`P`, `L`, `B1`, `B2`, `INTRO`, `A`, `CLOSE` …) satırın tamamını alır. Çok alanlı satırlarda (`COVER`, `KURAN`, `HADIS`, `SOZ`, `ROW` …) alan sayısı tutmazsa build.js `dosya:satır` gösterip durur: alanı düzelt ya da `\|` kullan.
-- Satır içi biçim: `**kalın vurgu**`, `*italik*` (eser adları), `[^n]` dipnot (yalnızca tam metin), `✎`. Düz tırnaklar otomatik olarak “ ” olur.
+- Satır içi biçim: `**kalın vurgu**`, `*italik*` (eser adları), `[^n]` dipnot (yalnızca tam metin), `✎`.
+- Tipografi kendiliğinden düzelir: düz tırnak ve kesme işareti “ ” ‘ ’ olur, `...` → …, sayı aralığındaki tire (`12-14`) ve iki yanı boşluklu tire (` - `) → –; "Hz. Peygamber", "s. 48", "b. Cebel", "(s.a.v.)" satır sonunda bölünmez. İçeriğe bunları elle yazmaya gerek yok.
 
 ## İsteğe bağlı eklentiler (yalnızca kullanıcı isterse)
 
@@ -152,11 +155,13 @@ Varsayılan çıktı yukarıdaki kilitli formattır. Kullanıcı açıkça ister
 - ✎ notu: FFF8E1 zemin, altın sol çizgi, italik 7F6000 küçük yazı; Arapça ibare ayrı satırda «…».
 - Kaynaklar: kırmızı ▸, kalın 1F4E5F müellif — italik eser. Kapanış: ortalı italik cümle, üstünde altın çizgi.
 - H1/H2 başlıkları görünümü değiştirmeden Word'ün gezinti bölmesinde ve PDF yer imlerinde yer alır.
+- Belge özellikleri: başlık ve konu dolu, yazar alanı boş; metin dili Türkçe (Arapça için ar-SA), dul/yetim satır denetimi açık.
 
 ## Sorun giderme
 
 - `N alan bekleniyor … M bulundu`: o satırda alan eksik ya da fazla; içerikteki düz `|` için `\|` yaz.
 - `Bilinmeyen etiket`: etiket yanlış yazılmış ya da öbür belgenin etiketi kullanılmış (ör. özette `P`).
-- `Cannot find module 'docx'`: komutun başında `NODE_PATH=$(npm root -g)` var mı bak; yoksa `npm install -g docx`.
+- `"docx" paketi bulunamadı` / `docx … kurulu; bu betik docx 9.x ile çalışır`: komutun başında `NODE_PATH=$(npm root -g)` var mı bak; yoksa `npm install -g docx@9`.
+- hazirla.py `✗` gösterip durduysa kesin hatalar düzeltilmeden derlenmez: listelenen satırları düzelt. Yalnızca görünüşe bakmak için `--zorla` eklenebilir; teslimden önce hatalar yine düzeltilir.
 - check.py'nin "kutusu olmayan âyet" listesinde âyetten yalnızca iki üç kelimelik bir ifade aktarılmışsa (örneğin "insanlar için kurulan ilk ev" (Âl-i İmrân 3/96)) kutu gerekip gerekmediğine bağlama bakarak karar ver.
-- PDF'te âyetler farklı yazı tipiyle görünüyorsa: KFGQPC Hafs bu bilgisayarda yok; to_pdf.py yerine Amiri Quran kullanır. Word belgesi etkilenmez.
+- Âyet yazı tipi: to_pdf.py KFGQPC Hafs kurulu değilse onu bir kez indirip önbellekte saklar; indiremezse Amiri Quran kullanır ve not düşer (âyet numaraları halkasız görünür). Word belgesi, açıldığı bilgisayarda bu yazı tipi yoksa âyetleri yedek yazı tipiyle gösterir; PDF her yerde doğru görünür.

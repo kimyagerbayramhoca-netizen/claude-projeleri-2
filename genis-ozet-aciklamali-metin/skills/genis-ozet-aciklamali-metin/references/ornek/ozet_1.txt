@@ -1,0 +1,53 @@
+OUT|Haber-i_Vahid_GENIS_OZET.docx
+HEADER|GENİŞ ÖZET · Haber-i Vâhid — Örnek Müellif, Usûl Dersleri
+COVER|GENİŞ ÖZET|HABER-İ VÂHİD|Tanımı, bilgi değeri, delilleri ve mezheplerin şartları|Örnek Müellif|Usûl Dersleri · Haber-i Vâhid (s. 48–49)
+LEGEND
+H1|HABER-İ VÂHİD
+H2|Haberin Kısımları
+INTRO|Haber, nakleden kişilerin sayısına göre mütevâtir, meşhur ve âhâd olmak üzere üçe ayrılır.
+TABLE|Kısım|Tanım
+ROW|Mütevâtir|Yalan üzerinde birleşmeleri aklen mümkün olmayan bir topluluğun yine böyle bir topluluktan naklettiği haberdir.
+ROW|Meşhur|İlk tabakada âhâd iken ikinci ve üçüncü tabakada tevâtür derecesine ulaşan haberdir.
+ROW|Âhâd (haber-i vâhid)|Mütevâtir ve meşhur derecesine ulaşmayan haberdir.
+ENDTABLE
+B1|Haber-i vâhid, **tek kişinin rivâyet ettiği haber** demek değildir.
+B2|İki, üç ya da daha fazla râvînin naklettiği haber de tevâtür sayısına ulaşmadıkça âhâddır.
+B2|Müellif, mütevâtir ve meşhur haberin ayrıntısı için Serahsî'nin *Usûl*'ündeki "Haberler" bahsine gönderir.
+H2|Bilgi Değeri ve Bağlayıcılığı
+INTRO|Haber-i vâhid kesin bilgi vermez, fakat fukahânın büyük çoğunluğuna göre amelde delildir.
+B1|Haber-i vâhid **ilm-i yakîn** (kesin bilgi) değil, **zann-ı gâlib** (güçlü zan) ifade eder.
+B1|Fukahânın büyük çoğunluğuna göre haber-i vâhid amelde hüccettir; onunla amel etmek vâcibtir.
+SOZ|💬 İMAM ŞÂFİÎ|"Eğer biri, havâssın ilminde 'Müslümanlar eskiden de yeniden de haber-i vâhidin sübûtu ve ona dayanılması üzerinde icmâ etmiştir' diyebilseydi, ben de diyebilirdim; fakat şöyle derim: Müslüman fakihlerin, haber-i vâhidin sübûtu hususunda ihtilâf ettiklerini bilmiyorum."|er-Risâle, nşr. Ahmed Muhammed Şâkir, s. 457-458
+NOTE|Taramada bozuk okunan "hav ssın ilm nde" ifadesi, er-Risâle'deki Arapça aslına göre "havâssın ilminde" diye kuruldu.||في علم الخاصة
+H2|Kur'ân'dan Delil
+INTRO|Haber-i vâhidin hüccet oluşuna Tevbe sûresinin 122. âyeti delil getirilir.
+KURAN|📖 KUR'ÂN-I KERÎM · TEVBE 9/122|وَمَا كَانَ ٱلۡمُؤۡمِنُونَ لِيَنفِرُواْ كَآفَّةٗۚ فَلَوۡلَا نَفَرَ مِن كُلِّ فِرۡقَةٖ مِّنۡهُمۡ طَآئِفَةٞ لِّيَتَفَقَّهُواْ فِي ٱلدِّينِ وَلِيُنذِرُواْ قَوۡمَهُمۡ إِذَا رَجَعُوٓاْ إِلَيۡهِمۡ لَعَلَّهُمۡ يَحۡذَرُونَ|"Mü'minlerin hepsinin topyekûn sefere çıkması doğru değildir. Her topluluktan bir grubun dinde derin bilgi edinmek ve kavimlerine döndüklerinde onları uyarmak için geride kalması gerekmez mi? Umulur ki sakınırlar."|9/Tevbe, 122
+B1|Âyetteki **tâife** kelimesi bir ve daha fazla kişi için kullanılır.
+B1|Bir kişinin uyarısıyla da sorumluluk doğduğuna göre tek kişinin haberi delildir.
+H2|Sünnetten Delil
+INTRO|Sünnetten delil, Kubâ ehlinin namaz içinde tek kişinin haberiyle kıbleyi değiştirmesidir.
+B1|Abdullah b. Ömer'in rivâyetine göre insanlar Kubâ'da sabah namazını kılarken bir kişi gelip kıblenin değiştiğini haber verdi.
+HADIS|📜 HADİS-İ ŞERÎF · KUBÂ'DA KIBLENİN DEĞİŞMESİ|إِنَّ رَسُولَ اللهِ ﷺ قَدْ أُنْزِلَ عَلَيْهِ اللَّيْلَةَ قُرْآنٌ، وَقَدْ أُمِرَ أَنْ يَسْتَقْبِلَ الْكَعْبَةَ فَاسْتَقْبِلُوهَا|"Bu gece Resûlullah'a Kur'ân indirildi ve Kâbe'ye yönelmesi emredildi; siz de ona yönelin."|Arapça lafız: Buhârî, Ahbârü'l-âhâd, 1 (nr. 7251) · Türkçe: kitabın tercümesi
+B1|Yüzleri Şam'a dönük olan cemaat Kâbe'ye döndü.
+B1|Kubâ ehli tek kişinin haberiyle namaz içinde kıbleyi değiştirmiş, Resûlullah da bunu reddetmemiştir.
+B1|Hz. Peygamber, **Muâz b. Cebel**'i Yemen'e tek başına göndermiş ve halkın onun tebliğiyle amel etmesini istemiştir.
+H2|Mezheplerin Ek Şartları
+INTRO|Hanefîler ve Mâlikîler haber-i vâhidi kabulde bazı ek şartlar arar.
+TABLE|Görüş sahibi|Şart
+ROW|Îsâ b. Ebân (Hanefî)|Fakih olmayan râvînin haberi kıyasa aykırı düştüğünde kıyas tercih edilir.
+ROW|Kerhî (Hanefî)|Râvînin fakih olması şart değildir.
+ROW|Hanefîler|Umûmü'l-belvâ konusunda gelen haber-i vâhid kabul edilmez.
+ROW|Mâlikîler|Medine ehlinin ameline aykırı haber-i vâhid terk edilir.
+ENDTABLE
+B1|Müellif, umûmü'l-belvâ meselesi için Debûsî'nin *Takvîmü'l-edille*'sindeki "Haber" bahsine gönderir.
+KAVRAM|💡 KAVRAM · UMÛMÜ'L-BELVÂ|Herkesin sıkça karşılaştığı konu. Böyle bir hükmün pek çok kişi tarafından nakledilmesi beklendiğinden, bu konuda gelen haber-i vâhid Hanefîlerce kabul edilmez.
+H2|Netice
+INTRO|Haber-i vâhid, şartlarını taşıdığında amelde bağlayıcıdır.
+B1|İtikadî konularda haber-i vâhid yalnız başına kesin delil sayılmaz.
+B1|Kur'ân, kesin bilgi vermediği hâlde iki şahidin sözüyle hüküm verilmesini emretmiştir (Bakara 2/282).
+SRCH|KAYNAKLAR
+SRC|Serahsî — Usûl
+SRC|Şâfiî — er-Risâle
+SRC|Buhârî — el-Câmiu's-sahîh
+SRC|Debûsî — Takvîmü'l-edille
+CLOSE|Haber-i vâhid kesinlik değil güçlü zan bildirir; şartlarını taşıdığında ise amelin dayanağıdır.

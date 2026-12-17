@@ -1,6 +1,7 @@
 # to_pdf.py — .docx'i LibreOffice ile PDF'e çevirir: İÇİNDEKİLER ve alanlar güncellenir, H1/H2 başlıkları PDF yer imi
-#   olur, sayfa sayısı yazılır. Bilgisayarda KFGQPC Hafs yazı tipi yoksa âyetler PDF'te Amiri Quran ile basılır
-#   (Word belgesi değişmez; Hafs'ı yalnızca kendi bilgisayarında kullanır).
+#   olur, sayfa sayısı yazılır. Yazı tipleri PDF'e gömülür; PDF her cihazda aynı görünür.
+#   Âyetler için KFGQPC Hafs yazı tipi aranır: kurulu değilse Kur'an yazı tipi kaynağından (QuranHub) bir kez indirilip
+#   ~/.cache/genis-ozet/fonts altında saklanır. İndirilemezse âyetler Amiri Quran ile basılır. Word belgesi değişmez.
 # Kullanım: python3 -I to_pdf.py <belge.docx> [<belge2.docx> ...] [--outdir <klasör>]
 #   --outdir verilmezse PDF, .docx'in yanına yazılır.
 import glob
@@ -15,7 +16,9 @@ import time
 import zipfile
 from pathlib import Path
 
-HAFS = "KFGQPC HafsEx1 Uthmanic Script"
+HAFS = "KFGQPC HafsEx1 Uthmanic Script"  # build.js'in âyetler için yazdığı ad
+QPC_FAMILY = "KFGQPC HAFS Uthmanic Script"  # quran.com QPC metninin yazı tipi (Uthmanic Hafs V22)
+QPC_URL = "https://quranhub.b-cdn.net/quran/fonts/qpc-hafs/regular/qpc-hafs.ttf"
 
 args = sys.argv[1:]
 outdir = None
@@ -37,6 +40,32 @@ def has_font(name):
     except (OSError, subprocess.SubprocessError):
         return True  # denetlenemiyor: uyarma
     return any(name.lower() in line.lower() for line in out.splitlines())
+
+
+def qpc_font_dir():
+    """QPC Hafs yazı tipinin klasörü: önbellekte yoksa indirilir (yalnızca bu bilgisayarda kullanılır). Olmazsa None."""
+    cache = Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "genis-ozet" / "fonts"
+    ttf = cache / "qpc-hafs.ttf"
+    if not ttf.exists():
+        try:
+            cache.mkdir(parents=True, exist_ok=True)
+            part = ttf.with_suffix(".part")
+            curl = shutil.which("curl")
+            if curl:
+                subprocess.run([curl, "-fsSL", "--max-time", "40", "-o", str(part), QPC_URL], check=True,
+                               capture_output=True, timeout=60)
+            else:
+                import urllib.request
+                with urllib.request.urlopen(QPC_URL, timeout=40) as r:
+                    part.write_bytes(r.read(6_000_000))
+            data = part.read_bytes()
+            if len(data) < 100_000 or data[:4] not in (b"\x00\x01\x00\x00", b"OTTO", b"true"):
+                part.unlink(missing_ok=True)
+                return None
+            part.replace(ttf)
+        except Exception:
+            return None
+    return str(cache)
 
 
 def soffice_env():
@@ -65,14 +94,23 @@ if not has_font("Amiri"):
     notes.append("Amiri yüklü değil: hadis ve Arapça satırlar yedek yazı tipiyle basıldı "
                  "(kurmak için: apt-get install -y fonts-hosny-amiri).")
 aliases = [("Segoe UI Emoji", ["Noto Color Emoji"]), ("Segoe UI Symbol", ["DejaVu Sans", "Noto Sans Symbols2"])]
+extra_dirs = []
 if not has_font(HAFS):
-    aliases.append((HAFS, ["Amiri Quran", "Amiri"]))
-    notes.append(f"{HAFS} yüklü değil: PDF'te âyetler Amiri Quran ile basıldı; Word belgesi Hafs'ı kullanmaya devam eder.")
+    qdir = None if has_font(QPC_FAMILY) else qpc_font_dir()
+    if has_font(QPC_FAMILY) or qdir:
+        extra_dirs += [qdir] if qdir else []
+        aliases.append((HAFS, [QPC_FAMILY, "Amiri Quran"]))
+    else:
+        aliases.append((HAFS, ["Amiri Quran", "Amiri"]))
+        notes.append("KFGQPC Hafs yazı tipi bulunamadı ve indirilemedi: PDF'te âyetler Amiri Quran ile basıldı "
+                     "(âyet numaraları süslü halka içinde değil, düz rakamla görünür). Word belgesi değişmez.")
 conf = os.path.join(tmp, "fonts.conf")
 with open(conf, "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0"?>\n<!DOCTYPE fontconfig SYSTEM "fonts.dtd">\n<fontconfig>\n')
     base = os.environ.get("FONTCONFIG_FILE") or "/etc/fonts/fonts.conf"
     f.write(f'  <include ignore_missing="yes">{base}</include>\n')
+    for d in extra_dirs:
+        f.write(f"  <dir>{d}</dir>\n")
     for fam, prefs in aliases:
         f.write(f'  <alias binding="same"><family>{fam}</family><prefer>'
                 + "".join(f"<family>{p}</family>" for p in prefs) + "</prefer></alias>\n")
