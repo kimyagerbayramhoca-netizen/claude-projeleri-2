@@ -102,3 +102,11 @@ Sıra: önce Arapça metnin tamamı, sonra tercüme, en son izah.
 Okuma notları (dipnotta): neşirdeki çelişkili "لا يوجب العلم … أحدهما يوجب العلم" (zarûrî/istidlâlî takdiri), "ودفع ما لا يعلمه", "إن علمنا / وتكون البلدان الفانية", "الغلط والشهود / ثارت إليهم", "أراد عباده", "تيقن" (→ يتفق), "ينقلون" (→ لا ينقلون), "استنقال / مستقلا" (→ استثقال).
 
 Tahlil: kalan 2 ✗ yanlış alarm: فعله (kök eşleşmesiyle علة sanılıyor; "yapma") ve صفتهم (kelâmdaki "sıfat" sanılıyor; burada râvilerin "vasfı"). ثم için "üstelik" karşılığı sözlüğe işlendi.
+
+## III, 41–44 (yalanda birleşme ile bozuk inançta birleşmenin farkı; Mesîh'in öldürülmesi haberi)
+
+Okuma notları (dipnotta): "ونقلوا عنهم: أن العلم بكون المسيح" (yeni cümle olarak), "الاجتهاد عنه بالكذب" (→ الإخبار), "فإن أول الناقلين … لم يكونوا … لما جاز" (لو düşmüş). Âyet: Nisâ 4/157 (kelime 10–16), iki kez; basılı sayfada doğrulandı.
+
+Tahlil: الاجتهاد ✗ bilinçli (neşir hatası, "haber vermek" diye okundu). صفة için "vasıf" karşılıkları sözlüğe işlendi; "tutarsız" uyarısı aynı kelimenin çekimlerinden (vasıf/vasfı/vasıfta).
+
+`blok.py`'ye âyet dönüşümü eklendi: Türkçe dosyanın başlığındaki `ayet: s:a@k1-k2` satırları neşirdeki `{…} [سورة: n]` kalıplarının yerine sırayla konur.

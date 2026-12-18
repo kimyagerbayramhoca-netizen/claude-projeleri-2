@@ -35,3 +35,7 @@ terimler:
     tr: [sonra, üstelik, ayrıca]
     tanim: 'Bu kitapta çoğu kez söz sırası bildirir; üstelik diye de çevrilir.'
     tur: kalip
+  - ar: [صفه, صفة]
+    tr: [sıfat, vasıf, vasfı, vasıfta, vasıfları, vasfettiğimiz, nitelik]
+    tanim: 'Haber bahsinde çoğunlukla râvilerin ve topluluğun nitelikleri (vasıf); kelâmdaki ilâhî sıfat anlamında değil.'
+    tur: terim

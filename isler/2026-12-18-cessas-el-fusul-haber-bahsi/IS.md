@@ -54,17 +54,17 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-18 | İş açıldı; Şâmile'de eser (no 676) bulundu, haber bahsinin sınırları tespit edildi (3/31–3/214); klasör `.gitignore`'u yazıldı | Opus (ana oturum) |
 | 2026-12-18 | İş kişisel kullanım olarak yeniden düzenlendi: ticari bölüm ve teklif adımları kaldırıldı, `.gitignore` yalnız derleme çıktılarını dışlayacak şekilde değişti | Opus (ana oturum) |
 | 2026-12-18 | `kitap/cilt1` açıldı. Örnek bölüm yazıldı (`kitap.md`): III, 31–36 Arapça (Şâmile 665–668) + tercüme + 2 izah + 5 dipnot + 6 tereddüt. `kaynak-defteri.yaml` (8 kayıt, hepsi Şâmile'de açılıp okundu), `sozluk.yaml`, `tercume-notlari.md`. `denetle`: kesin hata yok. `tahlil`: karşılıksız terim 0. PDF 32 sayfa + kapak derlendi, sayfalar görsel olarak incelendi (âyet kelime aralıkları doğru; sözlükteki ashâbımız yinelemesi giderildi) | Opus (ana oturum) |
-| 2026-12-18 | Arapça metnin tamamı çekildi: `kitap/cilt1/arapca-metin.md` (III, 31–109), `kitap/cilt2/arapca-metin.md` (III, 113–211); örnek bölümle karşılaştırıldı, fark yok. Tercüme III, 36–40'a kadar ilerledi (`kitap/cilt1/ceviri/03…05`), kitaba iki paralel blok eklendi; 10 okuma notu dipnota çevrildi; PDF 46 sayfa | Opus (ana oturum) |
+| 2026-12-18 | Arapça metnin tamamı çekildi: `kitap/cilt1/arapca-metin.md` (III, 31–109), `kitap/cilt2/arapca-metin.md` (III, 113–211); örnek bölümle karşılaştırıldı, fark yok. Tercüme III, 36–44'e kadar ilerledi (`kitap/cilt1/ceviri/03…06`), kitaba üç paralel blok eklendi; okuma notları dipnotta (13); `blok.py`'ye âyet dönüşümü eklendi; PDF 58 sayfa | Opus (ana oturum) |
 | 2026-12-18 | Bağımsız tercüme denetimi: 16 bulgu; 14'ü kabul, 1'i kısmen, 1'i Şâmile'ye dönülerek reddedildi (ayrıntı `kitap/cilt1/tercume-notlari.md`). Düzeltmeler işlendi, PDF ve kapak yeniden derlendi | opus-danisman ajanı (denetim) + Opus (değerlendirme) |
 
 ## Sıradaki adımlar
 Sıra (kullanıcı kararı): **Arapça metin (tamam) → tercüme (sürüyor) → izah.**
-1. Tercümeye III, 41'deki "[الإخبار بالكذب عن شيء واحد]" başlığından devam: `kitap/cilt1/arapca-metin.md`'den bölüm bölüm; Türkçeyi `kitap/cilt1/ceviri/NN-ad.md`'ye yaz (1. satır başlangıç ifadesi, 2. satır bitiş ifadesi, boş satır, paragraflar), `python3 -I araclar/blok.py kitap/cilt1/arapca-metin.md <dosya> "<TR başlık> | <AR başlık> | Cessâs, *el-Fusûl fi'l-usûl*, III, x–y (Şâmile neşri, kitap nr. 676)"` ile bloğu kur, kitap.md'de `== SON KISIM ==` önüne ekle. Şüpheli okumalar `[^okumaN]` dipnotu. Âyetler `{ayet:s:a@k1-k2}`.
+1. Tercümeye III, 44'teki "مِمَّا لَا يَجُوزُ" ifadesinden sonra (Şâmile 676) devam; sıradaki köşeli başlık "[القسم الثاني من قسمي التواتر …]": `kitap/cilt1/arapca-metin.md`'den bölüm bölüm; Türkçeyi `kitap/cilt1/ceviri/NN-ad.md`'ye yaz (1. satır başlangıç ifadesi, 2. satır bitiş ifadesi, varsa `ayet: s:a@k1-k2` satırları, boş satır, paragraflar), `python3 -I araclar/blok.py kitap/cilt1/arapca-metin.md <dosya> "<TR başlık> | <AR başlık> | Cessâs, *el-Fusûl fi'l-usûl*, III, x–y (Şâmile neşri, kitap nr. 676)"` ile bloğu kur, kitap.md'de `== SON KISIM ==` önüne ekle. Şüpheli okumalar `[^okumaN]` dipnotu. Âyetler `{ayet:s:a@k1-k2}`.
 2. Her parçadan sonra `denetle` + `tahlil`; ✗ satırları ya düzelt ya `sozluk.yaml`'a işle.
 3. 1. cilt III, 109'da biter; sonra `kitap.py yeni kitap/cilt2`, aynı yöntemle III, 113–211.
 4. Tercüme bitince izahlar (her paralel bloğun ardına), sonra son kontrol ve baskı PDF'leri.
 
-**Gelinen yer:** III, 40 sonu (Şâmile 672), "وتنتهي منتهاها". Sıradaki: III, 41 (Şâmile 673).
+**Gelinen yer:** III, 44 (Şâmile 676), "…وَمَا يَجُوزُ فِيهِ، مِمَّا لَا يَجُوزُ." Sıradaki paragraf bunun ardından. Cilt 1'de kalan: yaklaşık III, 44–109 (~14.000 Arapça kelime).
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?
