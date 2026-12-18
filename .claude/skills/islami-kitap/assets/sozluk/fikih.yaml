@@ -1,0 +1,124 @@
+# TASLAK: Claude hazırladı, uzman onayı gerekir. Hanefî ıstılahı esas alınmıştır; diğer mezheplerdeki farklar "not" alanında.
+# Biçim için kelam.yaml'ın başına bakın. Düzeltmeleri kitap klasöründeki sozluk.yaml'a işleyin.
+alan: fikih
+ad: Fıkıh
+terimler:
+  - ar: [فرض]
+    tr: [farz]
+    tanim: Kesin delille sabit, yapılması kesin olarak istenen; inkârı küfürdür.
+  - ar: [واجب]
+    tr: [vâcip, vacip]
+    tanim: Hanefîlerde zannî delille sabit, yapılması kesin istenen; farzdan aşağı, sünnetten yukarı.
+    not: Şâfiîlerde farzla eş anlamlıdır; Şâfiî metinde "farz" diye çevrilebilir. Kelâmda "zorunlu" (vâcibü'l-vücûd) anlamına gelir.
+    belirsiz: true
+  - ar: [سنه مءكده]
+    tr: ["sünnet-i müekkede", "müekked sünnet"]
+    tanim: Peygamberimizin (s.a.v.) devamlı yapıp nadiren terk ettiği sünnet.
+  - ar: [سنه]
+    tr: [sünnet]
+    tanim: Fıkıhta farz ve vâcip olmayan, sevap kazandıran fiil; usûlde Peygamberimizin söz, fiil ve takrirleri.
+    belirsiz: true
+  - ar: [مندوب, مستحب, نفل]
+    tr: [mendup, mendub, müstehap, müstehab, nafile]
+    tanim: Yapılması sevap olan, terki kınanmayan fiil.
+  - ar: [مباح]
+    tr: [mubah, "serbest"]
+    tanim: Yapılıp yapılmaması eşit olan.
+  - ar: [مكروه تحريما]
+    tr: ["tahrîmen mekruh", "haram'a yakın"]
+    tanim: Zannî delille yasaklanmış; Hanefîlerde harama yakın.
+  - ar: [مكروه تنزيها]
+    tr: ["tenzîhen mekruh"]
+    tanim: Terki yapılmasından evlâ olan; helâle yakın.
+  - ar: [مكروه, كراهه, يكره]
+    tr: [mekruh, kerâhet, kerahet]
+    tanim: Yapılması hoş görülmeyen. Hanefîlerde mutlak söylenince çoğunlukla tahrîmen mekruh kastedilir.
+    not: Metinde tahrîmen mi tenzîhen mi olduğu belirtilmişse Türkçede de belirtin.
+  - ar: [تحريما]
+    tr: ["tahrîmen", "harama yakın"]
+    tanim: Kerâhetin haram derecesine yakın olanı.
+  - ar: [تنزيها]
+    tr: ["tenzîhen"]
+    tanim: Kerâhetin helâle yakın olanı.
+  - ar: [حرام]
+    tr: [haram]
+    tanim: Kesin delille yasaklanmış.
+  - ar: [حلال]
+    tr: [helâl, helal]
+    tanim: Yapılmasına izin verilen.
+  - ar: [فاسد]
+    tr: [fâsit, fasit, "fâsid"]
+    tanim: Hanefîlerde aslı meşru vasfı gayrimeşru olan; muâmelâtta bâtıldan ayrıdır.
+  - ar: [باطل]
+    tr: [bâtıl, batıl, geçersiz]
+    tanim: Aslı da vasfı da gayrimeşru olan, hiçbir hüküm doğurmayan.
+  - ar: [عزيمه]
+    tr: [azîmet, azimet]
+    tanim: Asıl hüküm.
+  - ar: [رخصه]
+    tr: [ruhsat, kolaylık]
+    tanim: Özür sebebiyle asıl hükümden farklı konan kolaylık.
+  - ar: [اداء]
+    tr: [edâ, eda]
+    tanim: İbadeti vaktinde yapmak.
+    belirsiz: true
+  - ar: [طهاره]
+    tr: [tahâret, taharet, temizlik, "temizlenme"]
+    tanim: Hades ve necâsetten temizlik.
+  - ar: [تطهير, تطهر]
+    tr: [temizle, tathîr, "temizlenme", "taharet"]
+    tanim: Temizlemek, temizlenmek.
+  - ar: [حدث]
+    tr: [hades, "abdestsizlik", "cünüplük"]
+    tanim: Abdesti ya da guslü gerektiren hükmî kirlilik.
+  - ar: [نجاسه, نجس]
+    tr: [necâset, necaset, "necis", "pislik"]
+    tanim: Gerçek (maddî) pislik.
+  - ar: [طاهر]
+    tr: [tâhir, tahir, temiz]
+    tanim: Kendisi temiz.
+  - ar: [مطهر]
+    tr: [mutahhir, "temizleyici", "temizleyen"]
+    tanim: Başkasını temizleyebilen.
+  - ar: [ماء مطلق]
+    tr: ["mutlak su", "mâ-i mutlak"]
+    tanim: Kayıtsız "su" adı verilen, tabiatı bozulmamış su.
+  - ar: [ماء مقيد]
+    tr: ["mukayyed su", "kayıtlı su"]
+    tanim: Ancak bir kayıtla "su" denilen (gül suyu, meyve suyu gibi) sıvı.
+  - ar: [مستعمل]
+    tr: [müsta'mel, mustamel, "kullanılmış"]
+    tanim: Hades gidermek ya da kurbet için kullanılmış su; Hanefîlerde temizdir ama temizleyici değildir.
+  - ar: [سءر]
+    tr: [su'r, "artık", "artığı"]
+    tanim: Bir canlının içtikten sonra kaptan geriye kalan su.
+  - ar: [قربه]
+    tr: [kurbet, "sevap", "Allah'a yakınlık"]
+    tanim: Allah'a yakınlık kastıyla yapılan ibadet.
+  - ar: [نيه]
+    tr: [niyet]
+    tanim: Kalbin bir işe azmetmesi.
+  - ar: [ركن, اركان]
+    tr: [rükün, rükn, "temel"]
+    tanim: Bir şeyin mahiyetinden olan, onsuz var olmayan parça.
+  - ar: [شرط, شروط]
+    tr: [şart]
+    tanim: Bir şeyin varlığı kendisine bağlı olup mahiyetinden olmayan.
+  - ar: [وضوء]
+    tr: [abdest, vudû]
+    tanim: Abdest.
+  - ar: [غسل]
+    tr: [gusül, "gusl", "yıka"]
+    tanim: Boy abdesti; sözlükte yıkamak.
+    belirsiz: true
+  - ar: [تيمم]
+    tr: [teyemmüm]
+    tanim: Su bulunmadığında temiz toprakla yapılan temizlik.
+  - ar: [صحيح]
+    tr: [sahih, geçerli]
+    tanim: Fıkıhta rükün ve şartlarını taşıyan, geçerli. Tercih ifadesi olarak "el-sahîh" için kaliplar.yaml'a bakın.
+    belirsiz: true
+  - ar: [قضاء]
+    tr: [kazâ, kaza]
+    tanim: İbadeti vaktinden sonra yapmak; ayrıca hâkimin hükmü.
+    belirsiz: true

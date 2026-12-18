@@ -1,0 +1,124 @@
+# TASLAK: Claude hazırladı, uzman onayı gerekir. Hanefî usûlü esas alınmıştır. Biçim için kelam.yaml'a bakın.
+alan: usul
+ad: Fıkıh usûlü
+terimler:
+  - ar: [اجماع]
+    tr: [icmâ, icma]
+    tanim: Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı.
+  - ar: [قياس]
+    tr: [kıyas]
+    tanim: Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak.
+  - ar: [عله]
+    tr: [illet, "gerekçe"]
+    tanim: Hükmün bağlandığı, açık ve sınırlı vasıf.
+  - ar: [حكم, احكام]
+    tr: [hüküm]
+    tanim: Şâriin mükelleflerin fiilleriyle ilgili hitabı.
+    belirsiz: true
+  - ar: [عام]
+    tr: [âm, "umumi", "genel"]
+    tanim: Tek vaz ile sınırsız fertleri kapsayan lafız.
+    belirsiz: true
+  - ar: [خاص]
+    tr: [hâs, has, "özel"]
+    tanim: Belli bir anlam ya da sınırlı fertler için konmuş lafız.
+    belirsiz: true
+  - ar: [مطلق]
+    tr: [mutlak, "kayıtsız"]
+    tanim: Cinsinin yaygın ferdine kayıtsız delâlet eden lafız.
+    belirsiz: true
+  - ar: [مقيد]
+    tr: [mukayyed, "kayıtlı"]
+    tanim: Bir vasıfla sınırlanmış lafız.
+    belirsiz: true
+  - ar: [مجمل]
+    tr: [mücmel, "kapalı"]
+    tanim: Anlamı ancak açıklamayla anlaşılan lafız.
+  - ar: [مفسر]
+    tr: [müfesser]
+    tanim: Te'vîl ve tahsis ihtimali kalmayacak şekilde açık olan lafız.
+  - ar: [محكم]
+    tr: [muhkem]
+    tanim: Neshe de ihtimali olmayan en açık lafız.
+  - ar: [متشابه]
+    tr: [müteşâbih, müteşabih]
+    tanim: Anlamı bilinemeyen ya da birden çok anlama ihtimali olan lafız.
+  - ar: [ظاهر]
+    tr: [zâhir, zahir, "açık"]
+    tanim: Usûlde sözün asıl maksadı olmadan anlamı açık olan lafız. Tercih ifadesi "zâhirü'r-rivâye" için kaliplar.yaml.
+    belirsiz: true
+  - ar: [نص]
+    tr: [nas, "açık ifade"]
+    tanim: Hanefî usûlünde sözün asıl maksadı olan açık anlam; geniş anlamda âyet ve hadis.
+    belirsiz: true
+  - ar: [حقيقه]
+    tr: [hakikat, "gerçek anlam"]
+    tanim: Lafzın konulduğu anlamda kullanılması.
+    belirsiz: true
+  - ar: [مجاز]
+    tr: [mecaz]
+    tanim: Lafzın bir alâka ve karîneyle konulduğu anlamın dışında kullanılması.
+  - ar: [صريح]
+    tr: [sarih, "açık"]
+    tanim: Kastedilen anlamı açık olan söz.
+    belirsiz: true
+  - ar: [كنايه]
+    tr: [kinâye, kinaye, "dolaylı"]
+    tanim: Kastedilen anlamı kapalı olan söz.
+  - ar: [امر]
+    tr: [emir]
+    tanim: Bir fiilin yapılmasını üstten isteme.
+    belirsiz: true
+  - ar: [نهي]
+    tr: [nehiy, "yasak"]
+    tanim: Bir fiilin yapılmamasını üstten isteme.
+  - ar: [نسخ]
+    tr: [nesih, nesh, "neshedil", "kaldır"]
+    tanim: Bir hükmün sonraki bir delille kaldırılması.
+  - ar: [ناسخ]
+    tr: [nâsih, nasih]
+    tanim: Nesheden delil.
+  - ar: [منسوخ]
+    tr: [mensûh, mensuh, "neshedilmiş"]
+    tanim: Hükmü kaldırılmış delil.
+  - ar: [استحسان]
+    tr: [istihsan]
+    tanim: Daha kuvvetli bir delil sebebiyle bir meselede kıyastan ayrılmak.
+  - ar: [استصحاب]
+    tr: [istıshâb, istishab]
+    tanim: Değiştiği bilinmeyen durumun devam ettiğine hükmetmek.
+  - ar: [عرف]
+    tr: [örf]
+    tanim: Toplumda yerleşmiş, akla ve dine aykırı olmayan uygulama.
+    belirsiz: true
+  - ar: [مفهوم المخالفه]
+    tr: ["mefhûmu'l-muhâlefe", "muhalif mefhum", "ters anlam"]
+    tanim: Sözün, söylenmeyen hakkında zıt hüküm bildirmesi; Hanefîler şer'î nasslarda delil saymaz.
+  - ar: [عباره النص]
+    tr: ["ibâretü'n-nas", "ibâre"]
+    tanim: Sözün sevk ediliş maksadına delâleti.
+  - ar: [اشاره النص]
+    tr: ["işâretü'n-nas", "işaret"]
+    tanim: Sözün sevk edilmediği ama lafzın gerektirdiği anlama delâleti.
+  - ar: [دلاله النص]
+    tr: ["delâletü'n-nas"]
+    tanim: Lafzın anlamından, dil bilen herkesin anlayacağı illetle başka bir hükme delâleti.
+  - ar: [اقتضاء النص]
+    tr: ["iktizâü'n-nas"]
+    tanim: Sözün doğru ya da geçerli olması için takdiri gereken anlam.
+  - ar: [خبر الواحد, خبر واحد]
+    tr: ["haber-i vâhid", "âhâd"]
+    tanim: Mütevâtir ve meşhur derecesine ulaşmayan haber.
+  - ar: [متواتر]
+    tr: [mütevâtir, mütevatir]
+    tanim: Yalan üzerinde birleşmeleri düşünülemeyen topluluğun naklettiği haber.
+  - ar: [مشهور]
+    tr: [meşhur]
+    tanim: Usûlde ilk tabakada âhâd, sonra mütevâtir olan haber. Tercih ifadesi "el-meşhûr" için kaliplar.yaml.
+    belirsiz: true
+  - ar: [اجتهاد]
+    tr: [içtihat, ictihad]
+    tanim: Şer'î hükmü delillerinden çıkarmak için gücü sonuna kadar harcamak.
+  - ar: [مجتهد]
+    tr: [müctehid, müçtehit]
+    tanim: İçtihat ehliyetine sahip âlim.

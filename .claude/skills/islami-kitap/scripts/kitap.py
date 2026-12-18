@@ -9,6 +9,7 @@ Kullanım:
   python3 -I kitap.py kapak <kitap.md> [--sayfa N]  # dış kapak (ön + sırt + arka, kesim paylı)
   python3 -I kitap.py sesli <kitap.md> [--ses dfki] [--kari alafasy]  # sesli kitap (M4B + MP3)
   python3 -I kitap.py web <kitap.md>                # etkileşimli web kitap (cikti/web/index.html)
+  python3 -I kitap.py tahlil <kitap.md>             # ağır metin: terim sözlüğü, iktibas, tereddüt raporu
 
 Çıktılar kitap.md'nin yanındaki cikti/ klasörüne yazılır.
 """
@@ -319,6 +320,27 @@ def komut_kaynaklar(a):
     return 0
 
 
+def komut_tahlil(a):
+    """Tercüme denetimi: sözlük terimleri karşılanmış mı, tutarlı mı; iktibas adayları; tereddüt listesi."""
+    from ik import tahlil
+    yol = Path(a.kitap).resolve()
+    k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
+    for h in k.hatalar:
+        print(f"  ✗ {h}")
+    s = tahlil.tahlil(k, cevrimdisi=a.cevrimdisi)
+    cikti = yol.parent / "cikti"
+    cikti.mkdir(exist_ok=True)
+    rapor = cikti / "tahlil-raporu.md"
+    say = tahlil.rapor_yaz(k, s, rapor)
+    print(f"Rapor: {rapor}")
+    print(f"  {say['birim']} birim, {say['terim']} terim eşleşmesi; {say['eksik']} terim karşılıksız, "
+          f"{say['tutarsiz']} terim tutarsız, {say['tercih']} tercih/kalıp ifadesi, "
+          f"{say['iktibas']} iktibas adayı, {say['tereddut']} tereddüt")
+    if say["eksik"] or say["tutarsiz"] or say["tereddut"]:
+        print("  • Raporu okuyun: ✗ satırları ya düzeltin ya bilinçli tercihse kitap klasöründeki sozluk.yaml'a işleyin.")
+    return 0
+
+
 def komut_boylar(a):
     from ik.duzen import boy_listesi
     print(boy_listesi())
@@ -372,6 +394,10 @@ def main():
     w.add_argument("--zorla", action="store_true")
     w.add_argument("--cevrimdisi", action="store_true")
     w.set_defaults(f=komut_web)
+    th = alt.add_parser("tahlil", help="ağır metin tercümesi: terim, tercih kalıbı, iktibas ve tereddüt raporu")
+    th.add_argument("kitap")
+    th.add_argument("--cevrimdisi", action="store_true")
+    th.set_defaults(f=komut_tahlil)
     bl = alt.add_parser("boylar", help="kitap boylarını ve cilt türlerini listeler")
     bl.set_defaults(f=komut_boylar)
     a = p.parse_args()

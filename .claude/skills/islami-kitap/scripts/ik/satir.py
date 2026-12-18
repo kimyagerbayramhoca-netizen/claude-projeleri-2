@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Satır içi biçim: **kalın**, *italik*, [^dipnot], {ayet:2:255}, {kuran:…}, {{dizin}}, {sav} … → parça listesi."""
+"""Satır içi biçim: **kalın**, *italik*, [^dipnot], {ayet:2:255}, {kuran:…}, {{dizin}}, {sav}, {tereddut:…} … → parça listesi."""
 import re
 
 from .veri import SAYGI, SAYGI_BICIM
@@ -15,6 +15,7 @@ DESEN = re.compile(
     r"|\{\{(?P<dizin>[^}|]+)(?:\|(?P<dizinkey>[^}]+))?\}\}"
     r"|\{(?P<saygi>sav|as|rama|ra|rha|ram|rh|cc)\}"
     r"|\{lugat:(?P<lugat>[^}|]+)(?:\|(?P<lugatanlam>[^}]*))?\}"
+    r"|\{teredd[uü]t:(?P<tereddut>[^}]*)\}"
 )
 LUGAT_RE = re.compile(r"\{lugat:([^}|]+)(?:\|([^}]*))?\}")
 
@@ -93,6 +94,8 @@ def cozumle(metin: str, kitap=None) -> list:
             parcalar.append({"t": "dizin", "s": tipografi(gorunen), "anahtar": tipografi((m.group("dizinkey") or gorunen).strip()), "b": b, "i": i})
         elif g == "lugat":  # metinde yalnız kelime görünür; anlamı kitap sonundaki Lügatçe'ye gider
             parcalar.append({"t": "yazi", "s": tipografi(m.group("lugat").strip()), "b": b, "i": i})
+        elif g == "tereddut":  # tercümanın notu: baskıda görünmez, 'tahlil' raporunda listelenir
+            pass
         elif g == "saygi":
             s = SAYGI[m.group("saygi")][bicim]
             parcalar.append({"t": "saygi", "s": s, "ar": bicim == 2})

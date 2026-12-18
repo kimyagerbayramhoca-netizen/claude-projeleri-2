@@ -1,0 +1,164 @@
+# TASLAK: Claude hazırladı, uzman onayı gerekir. Bu dosya, künyede hangi sözlükler seçilirse seçilsin her zaman yüklenir.
+#
+# Tercih ifadeleri (tur: tercih), mezhep içi görüşlerin ağırlığını bildirir: Türkçede bu ağırlık kaybolursa
+# tercüme yanlış olur (zayıf görüş sahih gibi, sahih görüş fetvâ gibi okunur). Ağırlık sırası mezhepten mezhebe,
+# kitaptan kitaba değişir; aşağıdaki "not"lar Hanefî fetvâ usûlündeki yaygın kullanımı özetler, kesin hüküm değildir.
+# Kişi kısaltmaları (tur: kisi) bağlama göre farklı kişileri gösterir: dipnotta kim olduğu belirtilmeli.
+# Şerh kalıpları (tur: kalip) itiraz-cevap düzenini kurar: Türkçede de itiraz ve cevap olduğu anlaşılmalı.
+alan: kaliplar
+ad: Tercih ve şerh kalıpları
+terimler:
+  # --- tercih
+  - ar: [الاصح]
+    tr: ["en sahih", "daha sahih", "esah"]
+    tur: tercih
+    tanim: Görüşlerden en sahih olanı; karşısındaki görüş de sahihtir ama ondan zayıftır.
+  - ar: [الصحيح]
+    tr: [sahih, "doğru olan", "doğru görüş"]
+    tur: tercih
+    tanim: Sahih görüş; karşısındaki görüş fâsit (zayıf) sayılır. Hanefîlerde "el-esah"tan daha kuvvetli kabul edilir.
+    not: '"Doğru olan" diye çevrilirse tercih ifadesi olduğu dipnotla belirtilmeli.'
+  - ar: [المعتمد]
+    tr: ["mu'temed", "muteber", "esas alınan", "güvenilen"]
+    tur: tercih
+    tanim: Mezhepte esas alınan görüş.
+  - ar: [به يفتي, عليه الفتوي, المفتي به]
+    tr: [fetva]
+    tur: tercih
+    tanim: Fetvâ bu görüşe göredir; tercih ifadelerinin en kuvvetlisi sayılır.
+  - ar: [ظاهر الروايه]
+    tr: ["zâhirü'r-rivâye", "zahir rivayet"]
+    tur: tercih
+    tanim: İmam Muhammed'in altı kitabında (Asl, Câmi'ler, Siyer'ler, Ziyâdât) nakledilen, mezhebin asıl görüşü.
+  - ar: [ظاهر المذهب]
+    tr: ["zâhirü'l-mezheb", "mezhebin zâhiri", "mezhebin bilinen"]
+    tur: tercih
+    tanim: Mezhepte açık ve bilinen görüş; çoğunlukla zâhirü'r-rivâye ile aynı.
+  - ar: [النوادر]
+    tr: [nevâdir, "nâdir rivayet"]
+    tur: tercih
+    tanim: Zâhirü'r-rivâye dışındaki kitaplarda nakledilen rivayetler; ağırlıkça ondan aşağıdır.
+  - ar: [الاظهر]
+    tr: ["en zâhir", "en açık", "ezher", "daha açık"]
+    tur: tercih
+    tanim: Delil bakımından en açık olan görüş; karşısındaki görüş de zâhirdir.
+  - ar: [الاشبه]
+    tr: ["eşbeh", "en uygun", "daha uygun", "en benzer"]
+    tur: tercih
+    tanim: Nassa ya da mezhebin usûlüne en uygun görüş.
+  - ar: [الاوجه]
+    tr: ["evceh", "daha isabetli", "en isabetli", "delil bakımından"]
+    tur: tercih
+    tanim: Delil bakımından daha kuvvetli görünen; çoğu kez müteahhir âlimin kendi tercihidir.
+  - ar: [الاحوط]
+    tr: ["ihtiyata", "ihtiyatlı", "ahvat"]
+    tur: tercih
+    tanim: İhtiyata daha uygun olan.
+  - ar: [الراجح]
+    tr: [râcih, racih, "tercih edilen"]
+    tur: tercih
+    tanim: Tercih edilen görüş.
+  - ar: [المرجوح]
+    tr: [mercûh, "zayıf görülen"]
+    tur: tercih
+    tanim: Tercih edilmeyen görüş.
+  - ar: [المشهور]
+    tr: [meşhur, "bilinen"]
+    tur: tercih
+    tanim: Mezhepte yaygın bilinen görüş.
+  - ar: [في الاظهر]
+    tr: ["en açık", "en zâhir", "ezher", "daha açık"]
+    tur: tercih
+    tanim: '"En açık görüşe göre"; Merâki''l-felâh''ta karşı görüşü (kîle) dışarıda bırakmak için kullanılır.'
+  - ar: [قيل]
+    tr: ["denildi", "denilmiştir", "denmiştir", "bir görüşe göre", "kimine göre", "denir", "zayıf"]
+    tur: tercih
+    tanim: Edilgen "denildi"; fıkıh ve şerh dilinde çoğunlukla zayıf görüşe işaret eder.
+    not: '"Bir görüşe göre" diye çevrilirse zayıflık dipnotla belirtilebilir. "Fe-in kîle" kalıbında itirazdır.'
+  - ar: [في روايه]
+    tr: [rivayet]
+    tur: tercih
+    tanim: Bir rivayette; çoğunlukla mezhebin asıl görüşünden ayrılan nakil.
+  - ar: [بالاجماع]
+    tr: [icmâ, ittifak, "bütün âlimler"]
+    tur: tercih
+    tanim: İcmâ ile. Fıkıh kitaplarında bazen yalnız mezhep imamlarının ittifakı kastedilir.
+  - ar: [بالاتفاق, اتفاقا]
+    tr: [ittifak, "ittifakla", "görüş birliği"]
+    tur: tercih
+    tanim: Ittifakla; Hanefî kitaplarında çoğunlukla üç imamın (Ebû Hanîfe, Ebû Yûsuf, Muhammed) ittifakı.
+  - ar: [لا خلاف]
+    tr: ["ihtilaf yok", "görüş ayrılığı yok", "ihtilâf yoktur"]
+    tur: tercih
+    tanim: İhtilaf yoktur; kapsamı (mezhep içi mi, bütün âlimler mi) bağlamdan anlaşılır.
+  # --- kişi kısaltmaları
+  - ar: [عندهما]
+    tr: ["İmâmeyn", "Ebû Yûsuf ve Muhammed", "iki imam"]
+    tur: kisi
+    tanim: Hanefîlerde Ebû Yûsuf ve İmam Muhammed'e göre.
+  - ar: [الامام]
+    tr: ["İmam", "Ebû Hanîfe", "Ebu Hanife"]
+    tur: kisi
+    tanim: Hanefî metinlerinde mutlak "İmam" Ebû Hanîfe'dir; Şâfiî metinlerinde İmam Şâfiî.
+    not: İsimle birlikte gelirse (الإمام محمد) o kişidir.
+  - ar: [الطرفان, الطرفين]
+    tr: ["Tarafeyn", "Ebû Hanîfe ve Muhammed"]
+    tur: kisi
+    tanim: Hanefîlerde Ebû Hanîfe ve İmam Muhammed.
+  - ar: [الشيخان, الشيخين]
+    tr: ["Şeyhayn", "Ebû Hanîfe ve Ebû Yûsuf", "Râfiî ve Nevevî", "Buhârî ve Müslim", "Ebû Bekir ve Ömer"]
+    tur: kisi
+    tanim: Hanefîde Ebû Hanîfe ve Ebû Yûsuf; Şâfiîde Râfiî ve Nevevî; hadiste Buhârî ve Müslim; sîrette Ebû Bekir ve Ömer.
+    not: Hangisi olduğunu dipnotta belirtin.
+  - ar: [صاحباه, الصاحبان, الصاحبين]
+    tr: ["İmâmeyn", "iki talebesi", "Ebû Yûsuf ve Muhammed"]
+    tur: kisi
+    tanim: Ebû Hanîfe'nin iki talebesi Ebû Yûsuf ve Muhammed.
+  # --- şerh kalıpları
+  - ar: [فان قيل]
+    tr: ["denilirse", "itiraz", "denecek olursa"]
+    tur: kalip
+    tanim: İtiraz kalıbı; cevabı çoğunlukla "قلنا" ile gelir.
+  - ar: [قلنا]
+    tr: ["deriz", "cevap", "cevabımız"]
+    tur: kalip
+    tanim: Cevap kalıbı.
+    not: Sıradan anlatımda "dedik" anlamına da gelir.
+  - ar: [ان قلت]
+    tr: ["dersen", "dersen ki", "denirse", "itiraz"]
+    tur: kalip
+    tanim: Farazî itiraz; cevabı "قلت" ile gelir.
+  - ar: [لا يقال]
+    tr: ["denilmez", "denemez", "denilmesin"]
+    tur: kalip
+    tanim: Muhtemel itirazı baştan reddetme; ardından "لأنا نقول" gelir.
+  - ar: [لانا نقول]
+    tr: ["çünkü deriz", "zira deriz", "cevabımız"]
+    tur: kalip
+    tanim: Muhtemel itiraza cevap.
+  - ar: [اقول]
+    tr: ["derim", "ben derim ki", "kanaatim"]
+    tur: kalip
+    tanim: Şârihin kendi görüşünü başlatması; matnin ya da naklin sözü değildir.
+  - ar: [فيه نظر]
+    tr: ["tartışmalıdır", "üzerinde düşünülmeli", "itiraz", "nazar", "eleştiri", "isabetli değil", "kabul etmez"]
+    tur: kalip
+    tanim: '"Bunda nazar (itiraz) vardır"; müellif ya da şârihin söyleneni zayıf bulduğu kibar eleştiri.'
+  - ar: [تامل, فتامل]
+    tr: ["düşün", "dikkat", "iyi düşün", "tefekkür"]
+    tur: kalip
+    tanim: Okuru düşünmeye çağırma; bazen ince bir itiraza işaret.
+  - ar: [اهـ, اه]
+    tr: ["alıntı bitti", "sözü bitti", "nakil bitti"]
+    tur: kalip
+    tanim: '"İntehâ" kısaltması; alıntının bittiği yer. Tercümede alıntı tırnakla kapatılır.'
+    belirsiz: true
+  - ar: [احترز به]
+    tr: ["dışarıda bırak", "hariç tut", "ihtiraz", "kayıtla", "dışarıda tut"]
+    tur: kalip
+    tanim: '"Bu kayıtla şunu dışarıda bıraktı"; tanımdaki ya da metindeki kaydın neyi hariç tuttuğunu bildirir.'
+  - ar: [ثم]
+    tr: ["sonra", "ayrıca", "bundan başka", "şöyle ki"]
+    tur: kalip
+    tanim: Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري).
+    belirsiz: true

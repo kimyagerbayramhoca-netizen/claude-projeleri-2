@@ -1,0 +1,165 @@
+# TASLAK: Claude hazırladı, uzman onayı gerekir. Kazvînî'nin Telhîs'i ve şerhlerindeki ıstılah esas alınmıştır.
+# Biçim için kelam.yaml'a bakın.
+alan: belagat
+ad: Belâgat
+terimler:
+  - ar: [فصاحه, فصيح]
+    tr: [fesâhat, fesahat, fasih]
+    tanim: Kelimede ve sözde kusurlardan uzak, açık ve akıcı olmak.
+    kaynak: https://shamela.ws/book/7312/162
+    not: Cürcânî, Ta'rîfât'ta lafızdaki ve sözdeki fesâhatı ayrı ayrı tanımlar.
+  - ar: [بلاغه, بليغ]
+    tr: [belâgat, belagat, beliğ]
+    tanim: Fasih sözün, durumun gereğine (muktezâ-yı hâl) uygun olması.
+  - ar: [معاني, علم المعاني]
+    tr: [meânî, "ilm-i meânî"]
+    tanim: Sözün durumun gereğine uyma yollarını inceleyen ilim.
+    belirsiz: true
+  - ar: [بيان, علم البيان]
+    tr: [beyân, "ilm-i beyân"]
+    tanim: Aynı anlamı açıklık bakımından farklı yollarla anlatmayı inceleyen ilim.
+    belirsiz: true
+  - ar: [بديع, علم البديع]
+    tr: [bedî', bedi, "ilm-i bedî'"]
+    tanim: Sözü süsleme yollarını inceleyen ilim.
+    belirsiz: true
+  - ar: [مفرد]
+    tr: [müfred, "tek kelime", kelime]
+    tanim: Tek kelime.
+    belirsiz: true
+  - ar: [كلام]
+    tr: [kelâm, söz, cümle]
+    tanim: Belâgatte iki kelimeden oluşan anlamlı söz. Kelâm ilmiyle karıştırılmamalı.
+    belirsiz: true
+  - ar: [متكلم]
+    tr: [mütekellim, konuşan, söyleyen]
+    tanim: Konuşan kişi. Kelâmcılar (mütekellimûn) ile karıştırılmamalı.
+    belirsiz: true
+  - ar: [تنافر الحروف, تنافر]
+    tr: ["tenâfürü'l-hurûf", tenâfür, tenafür, "harflerin uyumsuzluğu"]
+    tanim: Kelimedeki harflerin bir araya gelişinin dile ağır gelmesi.
+  - ar: [غرابه]
+    tr: [garâbet, garabet, "yabancılık", "garip"]
+    tanim: Kelimenin anlamının açık olmaması, az kullanılması.
+  - ar: [مخالفه القياس]
+    tr: ["muhâlefetü'l-kıyâs", "kıyasa aykırılık", "kurala aykırı"]
+    tanim: Kelimenin sarf kurallarına aykırı olması.
+  - ar: [ضعف التاليف]
+    tr: ["za'fü't-te'lîf", "dizim zayıflığı"]
+    tanim: Sözün nahiv kurallarına aykırı kurulması.
+  - ar: [تعقيد]
+    tr: [ta'kîd, takid, "girift"]
+    tanim: Sözün anlamının, dizimdeki ya da intikaldeki bir kusur yüzünden kapalı olması.
+  - ar: [الكراهه في السمع, كراهه في السمع]
+    tr: ["kerâhet fi's-sem'", "kulağa hoş gelmeme", "kulağa çirkin"]
+    tanim: Kelimenin kulağa çirkin gelmesi. Kazvînî bunu fesâhatı bozan kusurlardan saymaz ("fîhi nazar").
+  - ar: [مقتضي الحال]
+    tr: ["muktezâ-yı hâl", "durumun gereği"]
+    tanim: Konuşma durumunun gerektirdiği özellik.
+  - ar: [اسناد]
+    tr: [isnâd, isnad]
+    tanim: Bir hükmü bir şeye nispet etmek. Hadiste râvi zinciri.
+    belirsiz: true
+  - ar: [مسند اليه]
+    tr: ["müsnedün ileyh"]
+    tanim: Hakkında hüküm verilen (özne, mübtedâ).
+  - ar: [مسند]
+    tr: [müsned]
+    tanim: Hükmedilen (yüklem, haber).
+    belirsiz: true
+  - ar: [خبر]
+    tr: [haber]
+    tanim: Doğru ya da yanlış olma ihtimali olan söz.
+    belirsiz: true
+  - ar: [انشاء]
+    tr: [inşâ, inşa]
+    tanim: Doğru ya da yanlış olma ihtimali olmayan söz (emir, soru, temenni…).
+    belirsiz: true
+  - ar: [قصر]
+    tr: [kasr, "hasr", tahsis]
+    tanim: Bir şeyi bir şeye belli yolla tahsis etmek.
+    belirsiz: true
+  - ar: [وصل]
+    tr: [vasl, "bağlama"]
+    tanim: Cümleleri atıf harfiyle bağlamak.
+    belirsiz: true
+  - ar: [ايجاز]
+    tr: [îcâz, icaz, "az sözle"]
+    tanim: Anlamı daha az sözle eksiksiz anlatmak.
+  - ar: [اطناب]
+    tr: [ıtnâb, itnab]
+    tanim: Anlamı fayda için daha çok sözle anlatmak.
+  - ar: [مساواه]
+    tr: [müsâvât, müsavat]
+    tanim: Söz ile anlamın denk olması.
+    belirsiz: true
+  - ar: [مشبه به]
+    tr: ["müşebbehün bih", "benzetilen"]
+    tanim: Kendisine benzetilen.
+  - ar: [مشبه]
+    tr: [müşebbeh, "benzeyen"]
+    tanim: Benzetilen.
+  - ar: [وجه الشبه]
+    tr: ["vech-i şebeh", "benzerlik yönü"]
+    tanim: Benzetmede iki taraf arasındaki ortak nitelik.
+  - ar: [استعاره]
+    tr: [istiare]
+    tanim: Benzetme alâkasıyla yapılan mecaz.
+  - ar: [استعاره تصريحيه]
+    tr: ["istiare-i tasrîhiyye", "açık istiare"]
+    tanim: Müşebbehün bih'in zikredildiği istiare.
+  - ar: [استعاره مكنيه]
+    tr: ["istiare-i mekniyye", "kapalı istiare"]
+    tanim: Müşebbehün bih'in hazfedilip bir lâzımıyla işaret edildiği istiare.
+  - ar: [مجاز مرسل]
+    tr: ["mecâz-ı mürsel"]
+    tanim: Benzetme dışındaki bir alâkayla yapılan mecaz.
+  - ar: [مجاز عقلي]
+    tr: ["mecâz-ı aklî"]
+    tanim: Fiilin, asıl failinden başkasına bir alâkayla isnadı.
+  - ar: [علاقه]
+    tr: [alâka, alaka, ilgi]
+    tanim: Hakikî anlamla mecazî anlam arasındaki bağ.
+    belirsiz: true
+  - ar: [قرينه]
+    tr: [karîne, karine]
+    tanim: Hakikî anlamın kastedilmediğini gösteren işaret.
+  - ar: [جناس]
+    tr: [cinas]
+    tanim: Telaffuzu aynı ya da yakın, anlamı farklı kelimeleri bir arada kullanmak.
+  - ar: [طباق]
+    tr: [tıbâk, tıbak, tezat]
+    tanim: Zıt anlamlı kelimeleri bir arada kullanmak.
+  - ar: [مقابله]
+    tr: [mukâbele, mukabele]
+    tanim: İki ya da daha çok anlamı, sonra karşıtlarını sırasıyla getirmek.
+    belirsiz: true
+  - ar: [سجع]
+    tr: [seci, "sec'"]
+    tanim: Nesirde cümle sonlarının aynı harfle bitmesi.
+  - ar: [توريه]
+    tr: [tevriye]
+    tanim: Yakın ve uzak iki anlamı olan kelimeyle uzak anlamı kastetmek.
+  - ar: [التفات]
+    tr: [iltifat]
+    tanim: Söz içinde birinci, ikinci ve üçüncü şahıs arasında geçiş yapmak.
+    belirsiz: true
+  - ar: [اقتباس]
+    tr: [iktibas]
+    tanim: Söze, Kur'ân'dan ya da hadisten olduğu belirtilmeden bir parça katmak.
+  - ar: [تضمين]
+    tr: [tazmin]
+    tanim: Şiire başka şairin mısraını katmak.
+  - ar: [تلميح]
+    tr: [telmih]
+    tanim: Söz içinde bilinen bir kıssa, âyet ya da şiire işaret etmek.
+  - ar: [حسن التعليل]
+    tr: ["hüsn-i ta'lîl", "hüsn-i talil"]
+    tanim: Bir olaya, gerçek sebebi olmayan güzel bir sebep göstermek.
+  - ar: [لف ونشر]
+    tr: ["leff ü neşr"]
+    tanim: Önce birkaç şeyi sayıp sonra her birine ait olanı tayin etmeden getirmek.
+  - ar: [شاهد, شواهد]
+    tr: [şâhid, şahit, örnek, "şevâhid"]
+    tanim: Kurala delil ya da örnek getirilen beyit veya söz.
+    belirsiz: true

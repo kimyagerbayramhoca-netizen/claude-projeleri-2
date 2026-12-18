@@ -43,6 +43,7 @@ Her zaman `python3 -I "$K" …` biçiminde çağır.
 | `denetle <kitap.md>` | Söz dizimi, âyet atıfları, dipnotlar, kaynaksız hadis, yazım birliği, elle yazılmış salavat, başlık sırası. `✗` kesin hatadır, derleme durur; `•` tek tek incelenir. |
 | `yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--kitapcik] [--onizleme]` | Denetler, sonra `cikti/` klasörüne üretir (varsayılan dört biçim). `--kitapcik` ayrıca A4'e (künyede `kitapcik_kagit: a4 \| letter \| a3`) evde basılacak kitapçık PDF'i yapar ve yazdırma ayarını söyler. `--onizleme` seçili sayfaların küçük resimlerini `onizleme/` klasörüne koyar. |
 | `kaynaklar <kitap.md>` | Hadis, âlim sözü, dua, alıntı ve şiirlerin listesini `cikti/kaynak-raporu.md` olarak çıkarır: Şâmile ile tek tek doğrulamak için. |
+| `tahlil <kitap.md>` | Ağır metin (akaid, kelâm, fıkıh, usûl, mantık, belâgat) tercümesinin mekanik denetimi: terim sözlüğüne göre karşılanmayan ve tutarsız terimler, tercih ve şerh kalıpları, Kur'ân'dan iktibas adayları, `{tereddut:…}` notları → `cikti/tahlil-raporu.md`. |
 | `sesli <kitap.md> [--kari alafasy] [--tilavetsiz] [--mp3siz]` | Sesli kitap: `cikti/<ad>.m4b` + `cikti/<ad>_mp3/`. |
 | `web <kitap.md> [--tilavetsiz] [--anlatimsiz]` | Etkileşimli web kitap: `cikti/web/`. `sesli`'den sonra çalıştırılırsa anlatım da girer. |
 | `kapak <kitap.md> [--sayfa N]` | Yalnız dış kapağı üretir (sayfa sayısını `cikti/` içindeki PDF'ten alır). |
@@ -82,6 +83,8 @@ Kullanıcı bir klasik eseri (kırk hadis, metin, risâle, şerhten bölüm) ter
 7. Teslimde `tercume-notlari.md`'yi de ver; tercümenin uzman kontrolünden geçmesi gerektiğini açıkça söyle.
 
 Hazır örnek (Nevevî, el-Erbaûn, ilk beş hadis, şerhle sınanmış dipnotlarıyla): `assets/sablon/iki-dilli.md`; yeni kitabı bundan başlatabilirsin.
+
+**Ağır metin** (akaid, kelâm, fıkıh, usûl, mantık, belâgat matnı, şerh ya da hâşiye) ise ayrıca `references/agir-metin.md`'yi oku ve kademeli yöntemi uygula: tahlil (zamir, îrab, terim, tercih kalıbı, iktibas), sonra lafzî tercüme, sonra Türkçeleştirme, şerhle sınama, `kitap.py tahlil`, en son tek bir bağımsız denetim ajanı. Künyede `sozluk: [kelam, fikih, …]` alanı ilgili terim sözlüklerini seçer. Bu sözlükler taslaktır; kullanıcının düzeltmeleri kitap klasöründeki `sozluk.yaml`'a işlenir. Emin olmadığın her yere `{tereddut:…}` koy; bu not baskıda görünmez. Teslimde tereddüt sayısını söyle. Örnek: `ornek-cikti/agir-metin/`.
 
 ## İçerik kuralları (vazgeçilmez)
 

@@ -24,7 +24,7 @@ VARSAYILAN = {
     "arka_kapak": "", "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
     "kapak_desen": "yok", "kapak_desen_boyu": 16, "kapak_desen_koyuluk": 0.16, "kapak_desen_alani": "kenar",
     "acilis_sayfasi": True, "acilis_yeri": "ilk", "acilis_dosyasi": "",
-    "lugatce": True, "lugatce_baslik": "Lügatçe", "kitapcik_kagit": "a4", "kitapcik_deste": 0,
+    "lugatce": True, "lugatce_baslik": "Lügatçe", "sozluk": "", "kitapcik_kagit": "a4", "kitapcik_deste": 0,
     "kagit_gramaj": 70, "kagit_hacim": 1.25, "sirt_ek": 0.0,
     "mukavva": 2.5, "katlama_payi": 15, "oluk": 7, "somiz": False, "somiz_kulak": 80,
 }
@@ -183,6 +183,10 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
     depo.kaydet()
     _dipnot_denetle(k)
     _lugat_topla(k)
+    n = len(re.findall(r"\{teredd[uü]t:", ham))
+    if n:
+        k.uyarilar.append(f"{n} tereddüt işareti ({{tereddut:…}}) var: baskıda görünmez; 'tahlil' raporunda listelenir. "
+                          "Uzman bakmadan yayımlamayın.")
     return k
 
 

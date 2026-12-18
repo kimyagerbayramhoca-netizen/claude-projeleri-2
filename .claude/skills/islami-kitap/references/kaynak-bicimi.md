@@ -42,6 +42,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `okunus` | `evet` → her âyet kutusuna Arapçanın altına Türkçe okunuş (çeviriyazı, Muhammet Abay) eklenir; künyeye kaynağı yazılır |
 | `ayet_karekod` | `evet` → her âyet kutusunun altına tilâvet kare kodu (quran.com, o âyetler); EPUB'da bağlantı, TXT'de adres |
 | `lugatce`, `lugatce_baslik` | `{lugat:…}` işaretlerinden kitap sonuna Lügatçe (evet; başlık "Lügatçe") |
+| `sozluk` | Ağır metin tercümesinde `tahlil` komutunun yükleyeceği terim sözlükleri: `[kelam, fikih, usul, mantik, belagat]` içinden seçilir (`kaliplar` her zaman yüklenir). Boşsa hepsi. Kitap klasöründeki `sozluk.yaml` ortak sözlüğün önüne geçer; biçimi `references/agir-metin.md`'de |
 | `yazim` | Sûre adları: `diyanet` (Âl-i İmrân 3/7) ya da `sade` (Al-i Imran 3/7) |
 | `saygi_bicimi` | `{sav}` vb.: `kisaltma` (s.a.v.), `acik` (sallallâhu aleyhi ve sellem), `arapca` (ﷺ) |
 | `dizin` | `hayır` yazılırsa `{{…}}` işaretleri olsa da dizin basılmaz |
@@ -177,6 +178,7 @@ PDF'te Türkçe sol (çift) sayfaya, Arapça karşısındaki sağ (tek) sayfaya 
 | `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
 | `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rama}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (r.anhümâ) (rh.a.) (c.c.) — biçimi künyeden |
 | `{lugat:ubûdiyet\|kulluk, Allah'a kul olma}` | Metinde yalnız "ubûdiyet" görünür; kelime ve anlamı kitap sonundaki **Lügatçe**'ye alfabetik girer. Aynı kelime sonra `{lugat:ubûdiyet}` diye anlamsız da işaretlenebilir |
+| `{tereddut:not}` | Tercümanın şüphe notu: baskıda, e-kitapta ve seste **görünmez**; `tahlil` raporunda satır numarasıyla listelenir ve `denetle` sayısını söyler. Emin olunmayan her okumaya konur; uzman bakmadan kitap yayımlanmaz |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 
 Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –.
