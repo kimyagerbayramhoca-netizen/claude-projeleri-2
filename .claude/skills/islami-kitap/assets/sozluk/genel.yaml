@@ -1,0 +1,39 @@
+# TASLAK: Claude hazırladı. Izahta müellife nispet sınaması için genel kelimeler (tahlil § "İzahta müellife nispet").
+# Bu sözlük tercüme taramasına katılmaz; yalnız izahlarda "müellif bunu söylüyor mu?" sorusu için kullanılır.
+# Izahta açıklayanın sık kullandığı ama müellifin metninde geçmeyebilecek benzetme ve kavramlar buraya yazılır.
+alan: genel
+ad: Genel (izah sınaması)
+terimler:
+  - ar: [شجره, شجر, اشجار]
+    tr: [ağaç]
+    tanim: Benzetmede ağaç.
+  - ar: [ثمره, ثمر, ثمار, مثمر]
+    tr: [meyve, semere, müsmir]
+    tanim: Meyve; usûlde hüküm (semere) ve delil (müsmir) benzetmesi.
+  - ar: [استثمار, مستثمر, اجتناء, جني]
+    tr: [devşir, istismâr, istismar, müstesmir]
+    tanim: Meyveyi devşirme; usûlde hükmü delilden çıkarma.
+  - ar: [منطق, منطقي, منطقيه]
+    tr: [mantık, mantıkî, mantıki]
+    tanim: Mantık ilmi.
+  - ar: [فلسفه, فلاسفه, فيلسوف, حكماء]
+    tr: [felsefe, filozof, felâsife, hükemâ, hükema]
+    tanim: Felsefe ve filozoflar.
+  - ar: [قطب, اقطاب]
+    tr: [kutup, kutb]
+    tanim: Kitabın ana bölümü (Gazâlî'nin terimi).
+  - ar: [وحي]
+    tr: [vahiy, vahy]
+    tanim: Vahiy.
+  - ar: [صحابه, اصحاب رسول]
+    tr: [sahâbe, sahabe]
+    tanim: Sahâbe.
+  - ar: [سلطان]
+    tr: [sultan]
+    tanim: Benzetmede sultan.
+  - ar: [هرم, سلم, مراتب]
+    tr: [piramit, merdiven, basamak]
+    tanim: Sıralama benzetmeleri.
+  - ar: [مثال, ضرب المثال, تمثيل]
+    tr: [teşbih, benzetme]
+    tanim: Benzetme, misal.

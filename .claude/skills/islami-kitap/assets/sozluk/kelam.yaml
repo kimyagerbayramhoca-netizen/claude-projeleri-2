@@ -1,0 +1,184 @@
+# TASLAK: Claude hazırladı, uzman onayı gerekir. Karşılıklar Türkiye'deki ilahiyat yazımına göre seçildi
+# (Diyanet İslâm Ansiklopedisi ve yaygın kelâm ders kitapları); tanımlar kısa, okur içindir.
+# Düzeltmeleri kitap klasöründeki sozluk.yaml'a işleyin: aynı "ar" ile yazılan terim buradakinin önüne geçer.
+#
+# Alanlar: ar (Arapça, harekesiz, harfi tarifsiz; birden çok yazım olabilir), tr (kabul edilen Türkçe karşılıklar;
+# kelime başından eşleşir), tanim, not, belirsiz (true: kelime terim olmadan da geçer, ✗ yerine ? yazılır), kaynak.
+alan: kelam
+ad: Kelâm ve akaid
+terimler:
+  - ar: [توحيد]
+    tr: [tevhid, birle]
+    tanim: Allah'ın zâtında, sıfatlarında ve fiillerinde bir olduğunu bilmek ve ikrar etmek.
+  - ar: [واجب الوجود]
+    tr: ["vâcibü'l-vücûd", "varlığı zorunlu"]
+    tanim: Varlığı kendinden olan, yokluğu düşünülemeyen; Allah.
+  - ar: [ممكن, ممكن الوجود]
+    tr: [mümkin, mümkün, "varlığı da yokluğu da"]
+    tanim: Varlığı da yokluğu da aklen câiz olan; bütün yaratılmışlar.
+    belirsiz: true
+  - ar: [ممتنع, محال, مستحيل]
+    tr: [mümteni, muhâl, imkânsız, "aklen imkânsız"]
+    tanim: Varlığı aklen düşünülemeyen.
+    belirsiz: true
+  - ar: [قديم]
+    tr: [kadîm, ezelî, "başlangıcı olmayan", "öncesiz"]
+    tanim: Varlığının başlangıcı olmayan. Akaid metinlerinde ezelî ile eş anlamlı kullanılır; sıradan dilde "eski".
+    not: Tahâvî'de "kadîm bilâ ibtidâ" kalıbı geçer; "eski" diye çevrilmez.
+  - ar: [حادث, محدث, حدوث]
+    tr: [hâdis, muhdes, hudûs, "sonradan olan", "sonradan var"]
+    tanim: Yok iken var olan; varlığının başlangıcı bulunan.
+  - ar: [ازلي, ازل]
+    tr: [ezel, "öncesiz"]
+    tanim: Başlangıcı olmayan zaman öncesi; ezelî = öncesiz.
+  - ar: [ابدي, ابد]
+    tr: [ebed, "sonsuz", "sonrasız"]
+    tanim: Sonu olmayan.
+  - ar: [ذات]
+    tr: [zât]
+    tanim: Bir şeyin kendisi, hakikati. "Allah'ın zâtı" kalıbında karşılıksız bırakılır.
+    belirsiz: true
+  - ar: [صفه, صفات]
+    tr: [sıfat]
+    tanim: Zâtla kâim olan nitelik. Kelâmda zâtî, sübûtî, fiilî ayrımı vardır.
+  - ar: [صفات الذات, صفه ذاتيه]
+    tr: ["zâtî sıfat", "sıfât-ı zâtiyye"]
+    tanim: Allah'ın zâtının gerektirdiği, zıddıyla nitelenmesi düşünülemeyen sıfatlar.
+  - ar: [صفات الفعل, صفه فعليه]
+    tr: ["fiilî sıfat", "sıfât-ı fi'liyye"]
+    tanim: Allah'ın fiilleriyle ilgili sıfatlar (yaratmak, rızık vermek…). Mâtürîdîlere göre tekvîn sıfatına döner.
+  - ar: [تكوين]
+    tr: [tekvîn, "var etme", "yaratma sıfatı"]
+    tanim: Mâtürîdîlere göre ezelî, zâtla kâim, mükevvenden (yaratılandan) ayrı sıfat; Eş'arîlere göre kudretin taalluku.
+    not: Tartışmalıdır; tercümede taraf tutulmaz, okumalar sahiplerine nispetle dipnotta verilir.
+  - ar: [مكون]
+    tr: [mükevven, "var edilen", "yaratılan"]
+    tanim: Tekvînin konusu olan, var edilen şey.
+    belirsiz: true
+  - ar: [جوهر]
+    tr: [cevher]
+    tanim: Kendi başına var olan (yer kaplayan) şey; filozoflarda başka bir şeye muhtaç olmadan var olan.
+  - ar: [جوهر فرد, جزء لا يتجزا]
+    tr: ["cevher-i ferd", "cüz-i lâ yetecezzâ", "bölünmez parça"]
+    tanim: Kelâmcılara göre bölünmeyen en küçük madde parçası.
+  - ar: [عرض, اعراض]
+    tr: [araz]
+    tanim: Kendi başına var olamayıp cevherde bulunan nitelik (renk, hareket…).
+    belirsiz: true
+    not: Sıradan dilde "en", "arz etmek", "namus" anlamlarına da gelir.
+  - ar: [جسم, اجسام]
+    tr: [cisim, "beden"]
+    tanim: En az iki cevherden oluşan, bölünebilen şey. Allah hakkında nefyedilir (tecsîm).
+  - ar: [عالم]
+    tr: [âlem, "Allah'tan başka her şey", kâinat]
+    tanim: Allah'tan başka her şey. Aynı yazılışla "âlim" (bilen) de okunur.
+    belirsiz: true
+  - ar: [تسلسل]
+    tr: [teselsül, "sonsuza kadar", "zincirleme"]
+    tanim: Birbirine dayanan sebeplerin başlangıçsız sonsuza gitmesi; kelâmda muhâldir.
+  - ar: [دور]
+    tr: [devir, "kısır döngü"]
+    tanim: Bir şeyin, kendisine dayanan bir şeye dayanması.
+    belirsiz: true
+  - ar: [برهان]
+    tr: [burhan, "kesin delil"]
+    tanim: Kesin öncüllerden kurulan delil.
+  - ar: [دليل, ادله]
+    tr: [delil]
+    tanim: Bilinmeyene götüren bilinen.
+    belirsiz: true
+  - ar: [تقليد]
+    tr: [taklit, "delilsiz"]
+    tanim: Başkasının sözünü delilini bilmeden kabul etmek.
+  - ar: [ايمان]
+    tr: [îman, imân]
+    tanim: Hanefî-Mâtürîdîlere göre kalple tasdik (ve dille ikrar); amel îmanın cüzü değildir.
+  - ar: [تصديق]
+    tr: [tasdik, "doğrulama", "doğrulamak"]
+    tanim: Kelâmda kalbin kabulü; mantıkta hüküm bildiren bilgi (bkz. mantık sözlüğü).
+  - ar: [اسلام]
+    tr: [islâm, islam]
+    tanim: Teslimiyet; dinin adı.
+    belirsiz: true
+  - ar: [كسب]
+    tr: [kesb, "kazanma", "kazanmak"]
+    tanim: Kulun, Allah'ın yarattığı fiile iradesini yöneltmesi.
+    belirsiz: true
+  - ar: [استطاعه]
+    tr: [istitâat, "güç", "fiile güç"]
+    tanim: Fiili işleme gücü; Ehl-i sünnete göre fiille beraber yaratılır.
+  - ar: [قدر]
+    tr: [kader, takdir, miktar]
+    tanim: Allah'ın ezelde her şeyi bilip takdir etmesi.
+    belirsiz: true
+  - ar: [قضاء]
+    tr: [kazâ, hüküm, "takdir"]
+    tanim: Takdir edilenin vakti gelince yaratılması. Fıkıhta "kazâ" (vaktinden sonra edâ) ve "yargı" anlamları da vardır.
+    belirsiz: true
+  - ar: [رؤيه]
+    tr: [rü'yet, "görülme", "görülmesi", "görmek", "görme"]
+    tanim: Mü'minlerin âhirette Allah'ı görmesi.
+    belirsiz: true
+  - ar: [كلام نفسي]
+    tr: ["kelâm-ı nefsî", "zâtıyla kâim kelâm"]
+    tanim: Allah'ın zâtıyla kâim, harf ve sesten münezzeh ezelî kelâm sıfatı.
+  - ar: [تنزيه]
+    tr: [tenzîh, "noksan sıfatlardan uzak"]
+    tanim: Allah'ı yaratılmışlara benzemekten ve noksanlıklardan uzak tutmak.
+  - ar: [تشبيه]
+    tr: [teşbîh, "benzetme", "benzetmek"]
+    tanim: Kelâmda Allah'ı yaratılmışlara benzetmek; belâgatte benzetme sanatı.
+  - ar: [تجسيم]
+    tr: [tecsîm, "cisim sayma"]
+    tanim: Allah'a cisimlik nispet etmek.
+  - ar: [تعطيل]
+    tr: [ta'tîl, tatîl, "sıfatları inkâr"]
+    tanim: Allah'ın sıfatlarını nefyetmek.
+  - ar: [تاويل]
+    tr: [te'vîl, tevil, "yorum"]
+    tanim: Lafzı zâhir anlamından, delil sebebiyle muhtemel bir anlama çevirmek.
+  - ar: [تفويض]
+    tr: [tefvîz, "Allah'a havale"]
+    tanim: Müteşâbih nassın anlamını tayin etmeden Allah'a bırakmak.
+  - ar: [ربوبيه]
+    tr: [rubûbiyyet, rubûbiyet, "rab olma", "rablık"]
+    tanim: Rab olmak; terbiye eden, yöneten, sahip olan sıfatıyla nitelenmek.
+  - ar: [الوهيه]
+    tr: [ulûhiyyet, ulûhiyet, "ilâh olma"]
+    tanim: İbadete layık tek ilâh olmak.
+  - ar: [خالق]
+    tr: [hâlık, "yaratıcı", "yaratan"]
+    tanim: Yaratan. Tahâvî'de "hâlık" (isim) ile "hâlikıyyet" (yaratıcılık sıfatı) ayrımı şerhlerde tartışılır.
+  - ar: [خالقيه]
+    tr: [hâlikıyyet, "yaratıcılık"]
+    tanim: Yaratıcı olma sıfatı.
+  - ar: [عصمه]
+    tr: [ismet, "günahtan korunmuş", "masum"]
+    tanim: Peygamberlerin günahtan korunmuş olması.
+    belirsiz: true
+  - ar: [معجزه]
+    tr: [mu'cize, mucize]
+    tanim: Peygamberlik iddiasındaki kişinin elinde, meydan okumaya karşı, âdeti bozarak yaratılan olay.
+  - ar: [كرامه]
+    tr: [kerâmet, ikram]
+    tanim: Peygamber olmayan salih kişinin elinde görülen olağanüstü hâl.
+    belirsiz: true
+  - ar: [معتزله]
+    tr: ["mu'tezile", mutezile]
+    tanim: Akla öncelik veren kelâm ekolü.
+  - ar: [اشاعره, اشعري]
+    tr: ["eş'arî", "eşarî"]
+    tanim: Ebü'l-Hasan el-Eş'arî'ye (ö. 324) nispet edilen Ehl-i sünnet kelâm ekolü.
+  - ar: [ماتريديه, ماتريدي]
+    tr: ["mâtürîdî", "maturidi"]
+    tanim: Ebû Mansûr el-Mâtürîdî'ye (ö. 333) nispet edilen Ehl-i sünnet kelâm ekolü; Hanefîlerin akîdesi.
+  - ar: [سوفسطاءيه]
+    tr: [sofestâiyye, sofist, "bilgiyi inkâr"]
+    tanim: Eşyanın hakikatini ya da bilinebilirliğini inkâr edenler.
+  - ar: [اهل السنه]
+    tr: ["ehl-i sünnet", "sünnet ehli"]
+    tanim: Sünnete ve cemaate bağlı ana gövde; kelâmda Eş'arî ve Mâtürîdîler.
+  - ar: [شريك]
+    tr: [ortak, "şerik"]
+    tanim: Ortak.
+    belirsiz: true

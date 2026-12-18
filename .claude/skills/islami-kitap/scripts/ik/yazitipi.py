@@ -1,0 +1,149 @@
+# -*- coding: utf-8 -*-
+"""Yazı tipleri ve Türkçe heceleme.
+
+- Metin: künyedeki yazi_tipi (varsayılan Gentium Book Plus: Türkçe + â î û + transkripsiyon harfleri ḥ ṣ ʿ ʾ;
+  skill içinde gelir: assets/fonts, ilk kullanımda ~/.local/share/fonts altına tanıtılır).
+  Kurulu değilse bir kez `apt-get install fonts-sil-gentiumplus` denenir; olmazsa Linux Libertine O,
+  Noto Serif, DejaVu Serif sırasıyla kullanılır.
+- Arapça: Amiri (skill'le birlikte gelir: assets/fonts).
+- Kur'an: KFGQPC HAFS Uthmanic Script (quran.com'un Mushaf metniyle birebir uyumlu). İlk kullanımda indirilir,
+  ~/.cache/islami-kitap içinde saklanır; indirilemezse Amiri Quran (assets/fonts) kullanılır.
+"""
+import os
+import shutil
+import subprocess
+from pathlib import Path
+
+SKILL = Path(__file__).resolve().parents[2]
+FONTS = SKILL / "assets" / "fonts"
+CACHE = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "islami-kitap"
+QPC_URL = "https://quranhub.b-cdn.net/quran/fonts/qpc-hafs/regular/qpc-hafs.ttf"
+QPC_AILE = "KFGQPC HAFS Uthmanic Script"
+YEDEK_METIN = ["Gentium Book Plus", "Gentium Plus", "Linux Libertine O", "Noto Serif", "DejaVu Serif"]
+
+TR_SESLI = "aeıioöuüâîûāīū"
+TR_SESSIZ = "bcçdfgğhjklmnprsştvyzqwxḥṣḍṭẓḳġ"
+
+
+def _fc_dosya(aile: str, stil: str):
+    if not shutil.which("fc-match"):
+        return None
+    p = subprocess.run(["fc-match", "-f", "%{family}|%{file}", f"{aile}:style={stil}"], capture_output=True, text=True)
+    if p.returncode != 0 or "|" not in p.stdout:
+        return None
+    aileler, dosya = p.stdout.rsplit("|", 1)
+    if aile.lower() not in [a.strip().lower() for a in aileler.split(",")]:
+        return None
+    return dosya
+
+
+def kurulu_mu(aile: str) -> bool:
+    return _fc_dosya(aile, "Regular") is not None
+
+
+def _paketten_kur(aile: str) -> bool:
+    """Skill'le gelen yazı tipini (assets/fonts/<Aile>-*.ttf) kullanıcının yazı tipi klasörüne kopyalayıp tanıtır."""
+    dosyalar = sorted(FONTS.glob(aile.replace(" ", "") + "-*.ttf"))
+    if not dosyalar:
+        return False
+    hedef = Path(os.environ.get("XDG_DATA_HOME", Path.home() / ".local" / "share")) / "fonts" / "islami-kitap"
+    hedef.mkdir(parents=True, exist_ok=True)
+    for f in dosyalar:
+        if not (hedef / f.name).exists():
+            shutil.copy(f, hedef / f.name)
+    if shutil.which("fc-cache"):
+        subprocess.run(["fc-cache", "-f", str(hedef)], capture_output=True)
+    return kurulu_mu(aile)
+
+
+def _apt(paket: str):
+    if shutil.which("apt-get") and hasattr(os, "geteuid") and os.geteuid() == 0:
+        subprocess.run(["apt-get", "install", "-y", "-q", paket], capture_output=True, timeout=300)
+
+
+class YaziTipleri:
+    def __init__(self, istenen: str):
+        self.notlar = []
+        self.metin = None
+        adaylar = [istenen] + [a for a in YEDEK_METIN if a != istenen]
+        if not kurulu_mu(istenen) and not _paketten_kur(istenen) and istenen.startswith("Gentium"):
+            if not _paketten_kur("Gentium Book Plus"):
+                _apt("fonts-sil-gentiumplus")
+        for a in adaylar:
+            if kurulu_mu(a):
+                self.metin = a
+                break
+        if self.metin is None:
+            self.metin = "serif"
+            self.notlar.append("Uygun metin yazı tipi bulunamadı; sistemin serif yazı tipi kullanıldı.")
+        elif self.metin != istenen:
+            self.notlar.append(f"'{istenen}' kurulu değil; metin yazı tipi olarak '{self.metin}' kullanıldı.")
+        self.metin_dosyalari = {s: _fc_dosya(self.metin, s) for s in ("Regular", "Italic", "Bold", "Bold Italic")}
+        self.amiri = {"Regular": str(FONTS / "Amiri-Regular.ttf"), "Bold": str(FONTS / "Amiri-Bold.ttf")}
+        self.amiri_quran = str(FONTS / "AmiriQuran.ttf")
+        self.qpc = self._qpc()
+        if not self.qpc:
+            self.notlar.append("KFGQPC Hafs yazı tipi indirilemedi: âyetler Amiri Quran ile dizildi (âyet numaraları halkasız).")
+
+    def _qpc(self):
+        CACHE.mkdir(parents=True, exist_ok=True)
+        hedef = CACHE / "qpc-hafs.ttf"
+        if hedef.exists() and hedef.stat().st_size > 100_000:
+            return str(hedef)
+        sistem = _fc_dosya(QPC_AILE, "Regular")
+        if sistem:
+            return sistem
+        try:
+            if shutil.which("curl"):
+                subprocess.run(["curl", "-sSfL", "--max-time", "60", "-o", str(hedef), QPC_URL], check=True, capture_output=True)
+            else:
+                import urllib.request
+                urllib.request.urlretrieve(QPC_URL, hedef)
+            if hedef.stat().st_size > 100_000:
+                return str(hedef)
+        except Exception:  # noqa: BLE001
+            pass
+        if hedef.exists():
+            hedef.unlink()
+        return None
+
+
+def heceleme_sozlugu() -> Path:
+    """Türkçe heceleme kalıpları (Liang biçimi): her sessiz, kendisinden sonra sesli geliyorsa yeni heceyi başlatır;
+    yan yana iki sesli arasında hece biter (sa-at, şi-ir). Kesme işaretinin iki yanında bölünmez."""
+    yol = CACHE / "hyph_tr_TR.dic"
+    if yol.exists():
+        return yol
+    CACHE.mkdir(parents=True, exist_ok=True)
+    kaliplar = set()
+    for c in TR_SESSIZ:
+        for v in TR_SESLI:
+            kaliplar.add(f"1{c}{v}")
+    for v1 in TR_SESLI:
+        for v2 in TR_SESLI:
+            kaliplar.add(f"{v1}1{v2}")
+    for ap in ("'", "’"):
+        kaliplar.add(f"2{ap}2")
+        for c in TR_SESSIZ:
+            kaliplar.add(f"{ap}2{c}")
+    yol.write_text("UTF-8\n" + "\n".join(sorted(kaliplar)) + "\n", encoding="utf-8")
+    return yol
+
+
+def hecelemeyi_kaydet():
+    try:
+        import pyphen
+    except ImportError:
+        return False
+    yol = heceleme_sozlugu()
+    for k in ("tr", "tr_TR", "tr-TR"):
+        pyphen.LANGUAGES[k] = yol
+    # "İ".lower() iki karakter verir (i + birleşik nokta) ve bölme yerleri kayar: önce düz i'ye çevir.
+    if not getattr(pyphen.HyphDict.positions, "_tr", False):
+        asil = pyphen.HyphDict.positions
+
+        def positions(self, word):
+            return asil(self, word.replace("İ", "i"))
+        positions._tr = True
+        pyphen.HyphDict.positions = positions
+    return True

@@ -1,0 +1,112 @@
+# TASLAK: Claude hazırladı, uzman onayı gerekir. Biçim için kelam.yaml'a bakın.
+alan: mantik
+ad: Mantık
+terimler:
+  - ar: [تصور]
+    tr: [tasavvur, kavram]
+    tanim: Hüküm içermeyen bilgi; bir şeyin zihinde suretinin hâsıl olması.
+  - ar: [تصديق]
+    tr: [tasdik, hüküm, önerme]
+    tanim: Mantıkta hüküm bildiren bilgi. Kelâmda "kalben doğrulama" anlamındadır.
+  - ar: [حد تام]
+    tr: ["hadd-i tâm", "tam tanım"]
+    tanim: Yakın cins ve yakın fasılla yapılan tanım.
+  - ar: [حد ناقص]
+    tr: ["hadd-i nâkıs", "eksik tanım"]
+    tanim: Yalnız yakın fasılla ya da uzak cins ve yakın fasılla yapılan tanım.
+  - ar: [حد]
+    tr: [had, tanım, "ta'rif"]
+    tanim: Zâtîlerle yapılan tanım.
+    belirsiz: true
+  - ar: [رسم]
+    tr: [resm, resim, "tarif"]
+    tanim: Cins ve hâssa ile yapılan tanım.
+    belirsiz: true
+  - ar: [جنس]
+    tr: [cins]
+    tanim: Hakikatleri farklı fertlere "o nedir?" sorusuna cevap olarak söylenen küllî.
+  - ar: [فصل]
+    tr: [fasıl, "ayırıcı"]
+    tanim: Bir şeyi cinsindeki ortaklarından zâtında ayıran küllî. Belâgatte "fasl" bağlaçsız ayırmadır.
+    belirsiz: true
+  - ar: [نوع]
+    tr: [nev', nevi, "tür"]
+    tanim: Hakikatleri aynı fertlere söylenen küllî.
+  - ar: [خاصه]
+    tr: [hâssa, "özellik"]
+    tanim: Tek bir hakikate özgü arazî küllî.
+    belirsiz: true
+  - ar: [عرض عام]
+    tr: ["araz-ı âm", "genel ilinek"]
+    tanim: Birden çok hakikate söylenen arazî küllî.
+  - ar: [كلي]
+    tr: [küllî, külli, "tümel"]
+    tanim: Anlamı çok fert arasında ortak olmaya engel olmayan kavram.
+  - ar: [جزءي]
+    tr: [cüz'î, cüzi, "tikel"]
+    tanim: Anlamı ortaklığa engel olan kavram.
+  - ar: [ذاتي]
+    tr: [zâtî, "özsel"]
+    tanim: Bir şeyin mahiyetine dahil olan.
+    belirsiz: true
+  - ar: [عرضي]
+    tr: [arazî, "ilineksel"]
+    tanim: Bir şeyin mahiyetinden olmayıp ona arız olan.
+  - ar: [قضيه]
+    tr: [kaziyye, önerme]
+    tanim: Kendi başına doğru ya da yanlış olma ihtimali taşıyan söz.
+    belirsiz: true
+  - ar: [موضوع]
+    tr: [mevzû, mevzu, konu]
+    tanim: Önermede hakkında hüküm verilen.
+    belirsiz: true
+  - ar: [محمول]
+    tr: [mahmûl, mahmul, yüklem]
+    tanim: Önermede hükmedilen.
+  - ar: [مقدمه, مقدمات]
+    tr: [mukaddime, öncül]
+    tanim: Kıyasın parçası olan önerme.
+    belirsiz: true
+  - ar: [نتيجه]
+    tr: [netice, sonuç]
+    tanim: Öncüllerden zorunlu olarak çıkan önerme.
+    belirsiz: true
+  - ar: [استقراء]
+    tr: [istikrâ, tümevarım]
+    tanim: Cüz'îlerden küllî hükme ulaşmak.
+  - ar: [تمثيل]
+    tr: [temsil, "analoji"]
+    tanim: Bir cüz'înin hükmünü benzerlikle başka cüz'îye vermek (fıkıhtaki kıyas).
+    belirsiz: true
+  - ar: [جدل]
+    tr: [cedel]
+    tanim: Meşhur ve kabul edilmiş öncüllerden kurulan kıyas.
+  - ar: [خطابه]
+    tr: [hatâbe, hitabet]
+    tanim: Makbul ve zannî öncüllerden kurulan, ikna amaçlı kıyas.
+    belirsiz: true
+  - ar: [مغالطه]
+    tr: [muğâlata, safsata]
+    tanim: Görünüşte doğru, gerçekte yanlış öncüllerden kurulan kıyas.
+  - ar: [تناقض]
+    tr: [tenâkuz, çelişki]
+    tanim: İki önermenin olumlama ve olumsuzlamada birinin doğru diğerinin yanlış olmasını gerektirecek şekilde ayrılması.
+  - ar: [عكس]
+    tr: [aks, "döndürme"]
+    tanim: Önermenin iki tarafının yerini doğruluğu koruyarak değiştirmek.
+    belirsiz: true
+  - ar: [حد اوسط]
+    tr: ["hadd-i evsat", "orta terim"]
+    tanim: Kıyasın iki öncülünde tekrarlanan terim.
+  - ar: [دلاله المطابقه]
+    tr: ["mutâbakat", "delâlet-i mutâbakat"]
+    tanim: Lafzın konulduğu anlamın tamamına delâleti.
+  - ar: [دلاله التضمن]
+    tr: ["tazammun", "delâlet-i tazammun"]
+    tanim: Lafzın konulduğu anlamın bir parçasına delâleti.
+  - ar: [دلاله الالتزام]
+    tr: ["iltizâm", "delâlet-i iltizâm"]
+    tanim: Lafzın konulduğu anlamın zihnen gerektirdiği şeye delâleti.
+  - ar: [نسب اربع]
+    tr: ["nisbeti erba'", "dört nispet"]
+    tanim: İki küllî arasındaki eşitlik, umum-husus mutlak, umum-husus min vech ve tebâyün ilişkileri.

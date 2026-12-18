@@ -1,0 +1,129 @@
+/* İslâmî kitap — EPUB (akan metin). {{…}} alanlarını epub.py doldurur. Okuyucunun yazı boyu/tema ayarlarına izin verir. */
+{{FONTLAR}}
+
+html, body { margin: 0; padding: 0; }
+body { font-family: "Metin", serif; line-height: 1.5; }
+p { margin: 0; text-indent: 1.3em; text-align: justify; -epub-hyphens: auto; hyphens: auto; orphans: 2; widows: 2; }
+h1 + p, h2 + p, h3 + p, header + p, .kutu + p, table + p, ul + p, ol + p, figure + p, .ayrac + p, section > p:first-child { text-indent: 0; }
+a { color: inherit; text-decoration: none; }
+
+/* Başlıklar */
+header.bolum-bas { margin: 2.5em 0 1.8em; text-align: center; }
+.b-etiket { text-align: center; text-indent: 0; font-size: 0.8em; letter-spacing: 0.22em; text-transform: uppercase; color: {{VURGU}}; margin-bottom: 0.5em; }
+h1 { font-size: 1.6em; line-height: 1.2; font-weight: normal; text-align: center; margin: 1.2em 0 0.8em; color: {{VURGU}}; -epub-hyphens: none; hyphens: none; }
+header.bolum-bas h1 { margin: 0; }
+.b-sus, .susleme { font-family: "Amiri", serif; text-align: center; text-indent: 0; margin-top: 0.3em; }
+h2 { font-size: 1.15em; font-weight: bold; text-align: left; margin: 1.5em 0 0.5em; color: {{VURGU}}; page-break-after: avoid; }
+h3 { font-size: 1em; font-weight: bold; font-style: italic; margin: 1.2em 0 0.4em; page-break-after: avoid; }
+
+/* Dipnotlar */
+a.dnref { font-size: 0.7em; vertical-align: super; line-height: 0; padding-left: 0.05em; }
+section.notlar { margin-top: 2em; font-size: 0.85em; line-height: 1.4; }
+section.notlar hr { width: 30%; margin: 0 0 0.6em 0; border: 0; border-top: 1px solid #888; }
+aside.dipnot p { text-indent: 0; margin: 0 0 0.35em; }
+aside.dipnot .dn-ar { font-family: "Amiri", serif; text-align: right; font-size: 1.15em; }
+
+/* Arapça ve Kur'ân */
+.ar-i { font-family: "Amiri", serif; font-size: 1.2em; font-style: normal; }
+.ar-p { font-family: "Amiri", serif; font-size: 1.32em; line-height: 1.9; text-align: center; text-indent: 0; margin: 0.5em 0; }
+.kuran-i { font-family: {{KURAN_AILE}}, "Amiri", serif; font-size: 1.3em; font-style: normal; font-weight: normal; }
+.kuran-i.amq, .kuran.amq { font-family: "Amiri Quran", serif; }
+.ayr { font-family: "Amiri", serif; font-weight: normal; }
+.kuran { font-family: {{KURAN_AILE}}, "Amiri", serif; font-size: 1.6em; line-height: 2.1; text-align: center; text-indent: 0; margin: 0 0 0.35em; }
+.besmele { font-family: {{KURAN_AILE}}, "Amiri", serif; font-size: 1.7em; text-align: center; text-indent: 0; margin: 0.6em 0; line-height: 1.6; }
+.besmele.buyuk { font-size: 2.4em; margin-top: 30%; }
+
+/* Kutular */
+.kutu { margin: 1em 0; }
+.kutu p { text-indent: 0; }
+.kutu.ayet { margin: 1.1em 3%; }
+.kutu.ayet .meal { margin: 0 2%; }
+.kutu .kaynak { text-align: right; font-size: 0.88em; margin-top: 0.25em; }
+.kutu.hadis { margin: 1.1em 3%; padding: 0.5em 0; border-top: 1px solid #777; border-bottom: 1px solid #777; }
+.kutu.soz { margin: 1.1em 6%; }
+.kutu.soz .tr { font-style: italic; }
+.kutu-baslik { font-size: 0.8em; letter-spacing: 0.12em; text-transform: uppercase; color: {{VURGU}}; margin-bottom: 0.35em; }
+.kutu.kavram, .kutu.not, .kutu.uyari { background: {{ZEMIN}}; padding: 0.7em 0.9em; border-left: 3px solid {{VURGU}}; }
+.kutu.kavram .kutu-baslik { text-transform: none; letter-spacing: 0; font-size: 1em; font-weight: bold; }
+.izah { margin: 1.6em 0; padding: 0 0 0.3em 0.9em; border-left: 2px solid {{VURGU}}; font-size: 0.96em; }
+.izah-bas { margin: 0 0 0.9em; padding: 0 0 0.45em; border-bottom: 1px solid #ccc; }
+.izah-etiket { font-size: 0.78em; letter-spacing: 0.2em; text-transform: uppercase; color: {{VURGU}}; text-indent: 0; margin: 0; }
+.izah-baslik { font-weight: bold; font-size: 1.08em; text-indent: 0; text-align: left; margin: 0.1em 0 0; }
+.izah h3 { font-style: normal; font-size: 0.86em; letter-spacing: 0.08em; text-transform: uppercase; color: {{VURGU}}; margin: 1.1em 0 0.35em; }
+.izah h3 + p, .izah-bas + p { text-indent: 0; }
+.kutu.dua { margin: 1.2em 4%; padding: 0.7em 0.9em; border: 1px solid #777; border-radius: 6px; }
+.kutu.dua .kutu-baslik { text-align: center; }
+.okunus { font-style: italic; margin: 0.3em 0; }
+.kutu.ayet .ayet-okunus { margin: 0.2em 2% 0.4em; font-size: 0.94em; }
+.etk { font-style: normal; font-weight: bold; font-size: 0.9em; }
+.kutu.alinti { margin: 1em 6%; font-size: 0.95em; }
+.kutu.ortala p { text-align: center; }
+.kutu.arapca .ar-p { font-size: 1.4em; }
+.misra { text-align: center; text-indent: 0; font-style: italic; }
+.misra.ar-p { font-style: normal; margin: 0.1em 0; }
+.misra-bosluk { height: 0.5em; }
+table.beyit { width: 100%; border-collapse: collapse; margin: 0.15em 0; }
+table.beyit td { width: 50%; text-align: center; font-style: italic; padding: 0 0.3em; vertical-align: top; }
+table.ar-beyit td { font-family: "Amiri", serif; font-size: 1.25em; font-style: normal; }
+.karekod { display: none; }
+
+/* Liste, tablo, resim */
+ul, ol { margin: 0.5em 0; padding-left: 1.5em; }
+li { margin-bottom: 0.15em; }
+table.tablo { width: 100%; border-collapse: collapse; margin: 0.9em 0; font-size: 0.9em; }
+table.tablo th { border-bottom: 1px solid #000; border-top: 1px solid #000; padding: 0.3em; text-align: left; }
+table.tablo td { border-bottom: 1px solid #bbb; padding: 0.3em; vertical-align: top; }
+figure.resim { margin: 1em 0; text-align: center; }
+figure.resim img { max-width: 100%; }
+figcaption { font-size: 0.85em; font-style: italic; margin-top: 0.4em; }
+.ayrac { text-align: center; text-indent: 0; margin: 0.9em 0; }
+
+/* Kapak, iç kapak, künye, ithaf */
+body.kapak { margin: 0; padding: 0; text-align: center; }
+div.kapak { text-align: center; height: 100%; }
+div.kapak img { max-width: 100%; max-height: 100%; }
+section.ickapak { text-align: center; margin-top: 18%; }
+section.ickapak p, section.ickapak h1 { text-align: center; text-indent: 0; }
+.kitap-adi { font-size: 2em; color: {{VURGU}}; }
+.alt-baslik { font-style: italic; margin-top: 0.8em; }
+.ickapak .yazar { letter-spacing: 0.08em; text-transform: uppercase; margin-top: 1em; }
+.katki { margin-top: 1em; font-size: 0.9em; }
+.ickapak .yayinevi { margin-top: 3em; letter-spacing: 0.1em; font-size: 0.9em; }
+section.kunye { margin-top: 20%; }
+.kunye p { text-align: left; text-indent: 0; font-size: 0.8em; line-height: 1.4; }
+.kunye .k-yayinevi, .kunye .k-ad { font-weight: bold; }
+.kunye .k-bosluk { height: 0.8em; }
+.kunye .telif { margin-top: 0.4em; font-style: italic; }
+section.ithaf { margin-top: 30%; }
+.ithaf p { text-align: right; text-indent: 0; font-style: italic; }
+
+/* Açılış sayfası */
+section.acilis { font-size: 0.95em; }
+section.acilis h3 { font-size: 0.8em; font-weight: normal; font-style: normal; text-align: center; letter-spacing: 0.14em; text-transform: uppercase; color: {{VURGU}}; margin: 1.1em 0 0.2em; }
+section.acilis .kuran { font-size: 1.45em; }
+section.acilis .kaynak { font-size: 0.82em; }
+
+/* İçindekiler (nav) */
+nav.icindekiler ol { list-style: none; padding-left: 0; }
+nav.icindekiler ol ol { padding-left: 1.3em; }
+nav.icindekiler li { margin: 0.4em 0; }
+nav.icindekiler > ol > li > a { font-weight: bold; }
+
+/* Lügatçe ve dizin */
+.dz-harf { font-weight: bold; text-indent: 0; margin-top: 0.8em; color: {{VURGU}}; }
+.lg-satir, .dz-satir { text-indent: -1.2em; padding-left: 1.2em; text-align: left; margin: 0.15em 0; }
+.dz-s a { text-decoration: underline; }
+
+/* Son kısım (kaynakça) */
+section.son ul { list-style: none; padding-left: 0; }
+section.son li { padding-left: 1.4em; text-indent: -1.4em; font-size: 0.94em; margin-bottom: 0.3em; }
+p.baglanti { text-align: right; text-indent: 0; font-size: 0.8em; margin-top: 0.2em; }
+p.baglanti a { text-decoration: underline; }
+/* İki dilli çift: önce Arapça, altında Türkçe */
+.paralel-tek { margin: 1.2em 0 1.6em; }
+.pseg p { text-indent: 0; margin: 0 0 0.4em; }
+.pseg .p-baslik { text-align: center; font-weight: bold; color: {{VURGU}}; margin-bottom: 0.4em; }
+.pseg.ar p { font-family: "Amiri", serif; font-size: 1.32em; line-height: 1.85; text-align: right; }
+.pseg.ar .p-baslik { text-align: center; }
+.pseg.ar .ar-i { font-size: 1em; }
+.pseg.tr { border-top: 1px solid #ccc; padding-top: 0.4em; }
