@@ -61,6 +61,7 @@ section.notlar{color:var(--soluk)}
 section.notlar hr{border-top-color:var(--cizgi)}
 a.dnref{color:var(--vurgu);font-weight:bold;padding:0 .15em;cursor:pointer}
 .kutu.hadis,.kutu.dua{border-color:var(--cizgi)}
+.izah{border-left-color:var(--vurgu)}.izah-bas{border-bottom-color:var(--cizgi)}.izah-etiket,.izah h3{color:var(--vurgu)}
 
 .dinle,.tl{display:inline-flex;align-items:center;gap:4px;min-height:36px;margin:0 0 0 .6em;padding:0 12px;border:1px solid var(--cizgi);border-radius:18px;background:var(--bg);color:var(--vurgu);font-family:"Metin",serif;font-size:14px;font-weight:normal;vertical-align:middle;text-indent:0;letter-spacing:0;text-transform:none}
 .dinle:hover,.tl:hover{background:var(--zemin)}

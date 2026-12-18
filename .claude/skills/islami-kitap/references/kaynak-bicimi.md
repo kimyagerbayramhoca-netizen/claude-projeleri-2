@@ -147,6 +147,26 @@ Buhârî ve Müslim rivayet etmiştir.
 ```
 PDF'te Türkçe sol (çift) sayfaya, Arapça karşısındaki sağ (tek) sayfaya dizilir; art arda gelen kısa kutular aynı açılımı paylaşır. Bir yüz sayfaya sığmazsa ve iki dilde paragraf sayısı eşitse kutu paragraf çiftlerinden bölünür; eşit değilse `not:` satırı uyarır. `---` yoksa Arapça ve Türkçe paragraflar harflerine göre ayrılır. Eşanlamlar: `iki_dilli`, `tercume`, `metin_tercume`. Kaynak dipnota düşer ve `kaynaklar` raporuna girer. Word'de iki sütunlu tablo (Türkçe solda), EPUB ve TXT'de önce Arapça sonra Türkçe.
 
+**İzah** (başlık). Bir kutu değil, **bölge** işaretidir. Açılış `::: izah Başlık`, kapanış tek başına `:::` satırıdır. Aradaki her şey olağan biçimde dizilir: `###` alt başlık, paragraf, liste, tablo, resim ve iç kutular (`::: not …` gibi):
+```
+::: izah Usûl-i Fıkhın Tarifi
+### Ne yapıyor?
+Gazâlî önce ilmin adını tarif eder, sonra …
+
+### Kilit kavramlar
+- **{lugat:Hitâb|Şâri'in mükellefe yönelttiği söz}:** Şâri'in …
+
+![Dört kutup](sema/dort_kutup.png){100}
+
+::: not Sıradaki kısım
+Gazâlî bu ilmin öteki ilimler arasındaki yerini anlatacak.
+:::
+:::
+```
+Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZAH" etiketi bulunur. Eser metninden böylece ayrılır. Eşanlamları `serh` ve `aciklama`. Word'de çizgili başlık satırıyla, TXT'de `~` çizgileriyle gösterilir. Sesli kitapta "Açıklama: …" ve "Açıklamanın sonu" diye anons edilir.
+
+Şu durumlar kesin hatadır: kapanmamış izah, iç içe izah ve izahın içinde `::: paralel`. İzah açıkken bir `#` bölüm başlığı gelirse izah orada kapatılır ve hata verilir. İzahın hemen ardından paralel gelirse paralel yine sol sayfadan başlar. İzah tek sayıda sayfa tutarsa araya boş bir sayfa girer. `yap` bunu satır numarası ve sayfasıyla `not:` olarak bildirir. İzahı bir sayfa kısaltmak ya da uzatmak boşluğu kapatır.
+
 **Kavram** (terim), **not**, **uyari** (başlık isteğe bağlı) zeminli kutu; **alinti** (kaynak) girintili; **ortala** ortalı metin; **arapca** yalnız Arapça blok.
 
 ## 5. Dipnotlar

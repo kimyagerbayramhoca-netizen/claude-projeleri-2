@@ -19,6 +19,28 @@ SKILL = Path(__file__).resolve().parents[2]
 E = html.escape
 
 
+def izah_bosluklari(k, belge):
+    """İzahın hemen ardından iki dilli bir kısım geliyorsa, o kısım sol sayfadan başlamak zorundadır: izah tek
+    sayıda sayfa tutarsa araya boş bir sayfa girer. Bu boşlukları yazara bildirir (izahı kısaltmak/uzatmak kapatır)."""
+    konum = {}
+    for i, s in enumerate(belge.pages):
+        for a in s.anchors:
+            konum.setdefault(a, i)
+    out = []
+    bl = k.bloklar
+    for j, b in enumerate(bl[:-1]):
+        if b["tur"] != "izah_son" or bl[j + 1]["tur"] != "paralel":
+            continue
+        son = konum.get(f"iz{b.get('bas', 0)}e")
+        sonraki = konum.get(f"pk{paralelmod.anahtar(bl[j + 1])}x0l")
+        if son is not None and sonraki is not None and sonraki - son == 2:
+            bas = konum.get(f"iz{b.get('bas', 0)}", son)
+            out.append(f"satır {b.get('bas')}: izah {son - bas + 1} sayfa tuttu; ardından gelen iki dilli kısım sol "
+                       f"sayfadan başladığı için PDF'in {son + 2}. sayfası boş kaldı (izahı bir sayfa kısaltmak ya da "
+                       "uzatmak boşluğu kapatır)")
+    return out
+
+
 def _url(p):
     return Path(p).resolve().as_uri()
 
@@ -111,6 +133,12 @@ class HtmlYazar:
             return f'<figure class="resim"><img src="{_url(b["yol"])}" style="width:{b["genislik"]}%" alt="">{ac}</figure>'
         if t == "kutu":
             return self.kutu(b)
+        if t == "izah_bas":  # tercümeden ayrı açıklama katmanı; izah_son'a kadar tek sütun, ayrı görünüm
+            bas = f'<p class="izah-baslik">{self.ic(b["baslik"])}</p>' if b.get("baslik") else ""
+            return (f'<section class="izah" id="iz{b["satir"]}"><header class="izah-bas"><p class="izah-etiket">İzah</p>'
+                    f'{bas}</header>')
+        if t == "izah_son":
+            return f'<div class="p-son" id="iz{b.get("bas", 0)}e"></div></section>'
         if t == "karekod":
             return self.karekod(b["adres"], b["aciklama"], ortali=True)
         if t == "paralel":  # tek başına (EPUB vb.): önce Arapça, altında Türkçe
@@ -488,6 +516,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
         acilim = sum(len(v) for v in k.paralel_plan.values())
         notlar.append(f"iki dilli düzen: {sum(1 for b in k.bloklar if b['tur'] == 'paralel' and b.get('parca', 1) == 1)} çift, {acilim} karşılıklı açılım "
                       "(sol sayfa Türkçe, sağ sayfa Arapça)")
+        notlar.extend(izah_bosluklari(k, belge))
     gerek_ikinci = bool(y1.dizin)
     forma = d.forma
     if gerek_ikinci:

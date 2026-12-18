@@ -186,6 +186,12 @@ class Senaryo:
             bl.bekle(1.4)
         elif t == "kutu":
             self.kutu(bl, b)
+        elif t == "izah_bas":
+            bl.bekle(0.8)
+            bl.soyle("Açıklama" + (": " + self.d(b["baslik"]) if b.get("baslik") else "") + ".", 0.6)
+        elif t == "izah_son":
+            bl.soyle("Açıklamanın sonu.", 0.4)
+            bl.bekle(0.8)
         elif t == "paralel":
             if b.get("tr_baslik"):
                 bl.isaret(self.d(b["tr_baslik"]))

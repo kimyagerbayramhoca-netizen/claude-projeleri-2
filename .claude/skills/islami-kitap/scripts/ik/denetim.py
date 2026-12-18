@@ -100,7 +100,7 @@ def denetle(k):
             elif not (1 <= a1 <= AYET_SAYILARI[s - 1]) or (a2 and int(a2) > AYET_SAYILARI[s - 1]):
                 bulgular.append(f"atıf hatası: '{at.group(0)}' — {ad} sûresi {AYET_SAYILARI[s - 1]} âyettir")
     # 4) başlık sırası
-    onceki = 0
+    onceki = izah_oncesi = 0
     for b in k.bloklar:
         if b["tur"] == "baslik" and b["kisim"] != "acilis":
             if b["seviye"] > onceki + 1 and onceki:
@@ -108,6 +108,10 @@ def denetle(k):
             onceki = b["seviye"]
         elif b["tur"] == "kisim":
             onceki = 0
+        elif b["tur"] == "izah_bas":  # izah başlığı ikinci seviye sayılır: içindeki '###' atlama değildir
+            izah_oncesi, onceki = onceki, 2
+        elif b["tur"] == "izah_son":
+            onceki = izah_oncesi
     if not any(b["tur"] == "baslik" and b["seviye"] == 1 for b in k.bloklar):
         bulgular.append("kitapta hiç '#' bölüm başlığı yok: içindekiler ve üst başlıklar boş kalır")
     for a in ("yazar", "yayinevi", "yil"):

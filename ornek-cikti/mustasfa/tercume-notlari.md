@@ -11,7 +11,7 @@ Bu notlar, `kitap.md`'deki *el-Mustasfâ* girişinin nasıl tercüme edildiğini
 
 Karşılaştırılan kitapların görüşleri Şâmile sayfa linkleriyle verilmiştir. Burada yazılan her görüş sahibine aittir; tercüman taraf tutmamıştır.
 
-**Durum:** Deneme. Tercüme bir uzman tarafından gözden geçirilmeden yayımlanmamalıdır. Açık tereddütler en alttaki listededir.
+**Durum:** Deneme. Tercüme ve izahlar bir uzman tarafından gözden geçirilmeden yayımlanmamalıdır. Açık tereddütler en alttaki listededir.
 
 ## Metin ve kapsam
 
@@ -128,7 +128,56 @@ Dipnot kontrolleri: Denetçi sekiz dipnotu kaynağından kontrol etti, hepsinin 
 - **[^fakih]:** "şer'î fiillerin hükümleri" yerine "fiillerin şer'î hükümleri" yazıldı.
 - **[^cumle]:** *el-İbhâc*'ın bu kısmı Takıyyüddîn es-Sübkî'nindir; dipnotta adı açıkça verildi.
 
-## 7. Açık tereddütler (3)
+## 7. İzah katmanı
+
+Her iki dilli kısmın ardına bir İzah eklendi. Bunlar tercümenin parçası değildir. Okuyucunun metni takip etmesi için yazıldı. Tek sütunda, ayrı görünümle dizilir. Şablon `references/agir-metin.md` § İzah katmanı'ndadır:
+
+- Ne yapıyor?
+- Akış
+- Kilit kavramlar
+- Neden önemli?
+
+Ek olarak:
+
+- İlk bölümün başında bir "Bu bölümde" notu var.
+- Son izah dışında her izahın sonunda bir "Sıradaki kısım" notu var.
+- Kilit kavramlar `{lugat:…}` ile işaretlendi. Kitap sonunda "Terimler Sözlüğü" olarak toplanır.
+
+**Şemalar:** `sema/dort_kutup.png` (izah 4) ve `sema/ilimler.png` (izah 3). İkisi de `sema/ciz.py` ile çizildi (`python3 -I sema/ciz.py`). Şemalar Gazâlî'nin metnindeki sıralamayı gösterir. Kutuların yerleşimi ve kısa etiketler bize aittir. İzah 2'deki "Dört ilim yan yana" tablosu da bize göre bir düzenlemedir; metinde "bize göre" diye belirtildi.
+
+**Nispet kararları:**
+
+- Sübkî *Tabakât*'ta Gazâlî'nin mantık mukaddimesi için yapılan savunmayı **aktarır**. Bu savunma Sübkî'nin kendi görüşü diye sunulmadı.
+- İbn Kayyim'in akıl hakkındaki iki sözü, onun nakline uygun olarak "iman ehlinden" diye verildi.
+- İzahlarda tercümedeki dipnotlara "(bk. tercümedeki dipnot)" diye atıf yapıldı; aynı kaynak tekrar edilmedi.
+
+**Kaynaklar.** Hepsi Şâmile'de açılıp okundu:
+
+| İzah | Eser ve yer | Kullanıldığı nokta | Şâmile |
+|---|---|---|---|
+| 1, 4 | Tûfî, *Şerhu Muhtasari'r-Ravza*, I, 98 | Bâbları baştan sayma yolu (hükemâ yolu); *Ravza*'nın bâb sırası | [I, 98](https://shamela.ws/book/10781/47) |
+| 2 | İsnevî, *Nihâyetü's-sûl*, s. 7 | Lakap olarak usûl-i fıkıhta bulunması gereken üç şey | [s. 7](https://shamela.ws/book/7332/6) |
+| 2 | Zerkeşî, *Teşnîfü'l-mesâmi'*, I, 129 | Usûlü deliller ve istidlal keyfiyetiyle sınırlayan yol | [I, 129](https://shamela.ws/book/122142/34) |
+| 2 | İbn Teymiyye, *el-İstikâme*, I, 51 | "Fıkıh zan bâbındandır" sorusu ve Râzî'nin cevabı | [I, 51](https://shamela.ws/book/6820/49) |
+| 3 | Cüveynî, *el-Burhân*, I, 32–33 | İdrak yollarının üçe ayrılması | [I, 32](https://shamela.ws/book/7439/26), [I, 33](https://shamela.ws/book/7439/27) |
+| 3 | İbn Kayyim, *es-Savâiku'l-mürsele*, I, 482 | "Akıl kendini azleden sultandır" | [I, 482](https://shamela.ws/book/184/556) |
+| 4, 5 | Kutayî, *Kavâidü'l-usûl*, s. 48, 49 | Usûlün maksadının üç bâba ayrılması; hâkimin Allah olması | [s. 48](https://shamela.ws/book/19/45), [s. 49](https://shamela.ws/book/19/46) |
+| 5 | Süyûtî, *Mu'cemü mekâlîdi'l-ulûm*, s. 62 | Hükmün tarifi | [s. 62](https://shamela.ws/book/7039/34) |
+| 5 | İsnevî, *Nihâyetü's-sûl*, s. 54–55 | Hüsün-kubuh: Eş'arî ve Mu'tezile | [s. 54](https://shamela.ws/book/7332/63), [s. 55](https://shamela.ws/book/7332/64) |
+| 5 | Semerkandî, *Mîzânü'l-usûl*, s. 198–200 | Şeriattan önce hüküm ve tavakkuf | [s. 198](https://shamela.ws/book/19237/227), [s. 199](https://shamela.ws/book/19237/228), [s. 200](https://shamela.ws/book/19237/229) |
+| 5 | İbn Teymiyye, *Şerhu'l-Akîdeti'l-İsfahâniyye*, s. 216 | Aklî hüsün ve kubhun mezheplerdeki savunucuları | [s. 216](https://shamela.ws/book/11248/212) |
+| 6 | Gazâlî, *el-Mustasfâ*, s. 10 | Mantık mukaddimesinin başı | [s. 10](https://shamela.ws/book/5459/8) |
+| 6 | İbnü's-Salâh, *Tabakâtü'l-fukahâi'ş-Şâfiiyye*, I, 252 | Mantık mukaddimesine itiraz | [I, 252](https://shamela.ws/book/6741/180) |
+| 6 | Zehebî, *Siyeru a'lâmi'n-nübelâ*, XIX, 329 | İbnü's-Salâh'ın "her sağlam zihinli kimse tabiatıyla mantıkçıdır" sözü | [XIX, 329](https://shamela.ws/book/10906/12025) |
+| 6 | Tâceddîn es-Sübkî, *Ref'u'l-hâcib*, I, 279–280 | İhtilafın kaydı; İbnü's-Salâh'ın itirazı ve fetvası | [I, 279](https://shamela.ws/book/6338/274), [I, 280](https://shamela.ws/book/6338/275) |
+| 6 | Sübkî, *Tabakâtü'ş-Şâfiiyye*, VI, 255–256 | Aktarılan savunma | [VI, 255](https://shamela.ws/book/6739/2178), [VI, 256](https://shamela.ws/book/6739/2179) |
+| 6 | İbn Bedrân, *el-Medhal*, s. 463–464 | *Ravza*'daki mantık mukaddimesinin çıkarılması | [s. 463](https://shamela.ws/book/6309/420), [s. 464](https://shamela.ws/book/6309/421) |
+
+**Baskı:** İzahlar kitabı 90 sayfaya çıkardı. Bu yüzden tel dikiş yerine `cilt: amerikan` seçildi. Bir paralel kısım her zaman sol sayfadan başlar. Bu yüzden önüne gelen izah tek sayıda sayfa tutarsa araya boş bir sayfa girer. İlk derlemede iki boş sayfa çıktı. Kaynaklı paragraflar eklenip bir izah kısaltılarak giderildi. Son derlemede `yap` boş sayfa bildirmiyor.
+
+**Denetim:** İzahlar bağımsız denetim ajanından **geçmedi**. `tahlil` taraması izahları saymaz. Nispetleri ve "bize göre" işaretli okumaları bir uzman gözden geçirmelidir.
+
+## 8. Açık tereddütler (3)
 
 1. **Kitabın başı, "el-mukaddimetü lehâ":** Zamir "kutuplar"a mı gidiyor, usûl ilmine mi? Metin "(kutuplar) için" diye çevrildi.
 2. **Mertebe ¶2, "bi'l-envâ' ev bi'l-a'râz":** Bu bir soru mu ("türlerle mi yoksa arazlarla mı"), yoksa bir taksim mi ("kimi türlerle, kimi arazlarla")? Metin soru okumasıyla çevrildi.

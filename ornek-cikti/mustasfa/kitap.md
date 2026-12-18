@@ -14,13 +14,14 @@ acilis_sayfasi: hayır
 besmele_sayfasi: evet
 icindekiler: evet
 boyut: cep
-cilt: tel
+cilt: amerikan
 renk: siyah
 dipnot_numara: surekli
 saygi_bicimi: kisaltma
 sozluk: [usul, mantik, kelam, fikih]
 arka_kapak: "İmam Gazâlî, el-Mustasfâ'ya usûl-i fıkhı tarif ederek, onu ilimler arasındaki yerine koyarak ve bütün meselelerini dört kutba bağlayarak başlar: meyve olan hükümler, meyve veren deliller, meyve devşirme yolları ve devşiren müçtehid. Bu kitapçık, eserin bu giriş kısmını Arapçasıyla karşılıklı olarak kademeli bir yöntemle tercüme eder ve güç yerleri usûl kitaplarıyla karşılaştırır."
 kapak_desen: yildiz
+lugatce_baslik: "Terimler Sözlüğü"
 kitapcik_kagit: a4
 ---
 
@@ -30,7 +31,7 @@ kitapcik_kagit: a4
 
 Ebû Hâmid el-Gazâlî (ö. 505/1111), usûl-i fıkıh alanındaki son ve en olgun eseri *el-Mustasfâ*'ya kısa bir girişle başlar. Bu girişte önce usûl-i fıkhın ne olduğunu tarif eder, sonra onu dînî ilimler arasındaki yerine koyar, en sonda da usûlün bütün konularını dört kutba bağlar. Bu dört kutup, hükümleri bir ağacın meyvesine benzeten bir teşbihe dayanır: hüküm meyvedir, deliller meyve veren ağaçtır, delâlet yolları meyveyi devşirme yöntemidir, müçtehid de meyveyi devşirendir.
 
-Bu kitapçık, girişin beş kısmının tamamını içerir: kitabın başı, usûl-i fıkhın tarifi, bu ilmin mertebesi, usûlün dört kutup üzerinde dönmesi, usûlün bütün kısımlarının bu kutupların altına girmesi ve usûlün mantık mukaddimesiyle ilgisi. Arapça metin harfi harfine alınmış, Türkçesi karşı sayfaya konmuştur. Her paragraf önce tahlil edilmiş (zamirlerin mercii, terimler, kayıtlar), sonra lafzî olarak, ardından Türkçenin söz dizimine uygun biçimde tercüme edilmiştir. Anlamı açmak için eklenen kelimeler parantez içinde gösterilmiştir. Tercüme, terim sözlüğüne karşı makineyle taranmış, ayrıca tercümeye katılmamış bağımsız bir denetimden geçirilmiştir.
+Bu kitapçık, girişin beş kısmının tamamını içerir: kitabın başı, usûl-i fıkhın tarifi, bu ilmin mertebesi, usûlün dört kutup üzerinde dönmesi, usûlün bütün kısımlarının bu kutupların altına girmesi ve usûlün mantık mukaddimesiyle ilgisi. Arapça metin harfi harfine alınmış, Türkçesi karşı sayfaya konmuştur. Her paragraf önce tahlil edilmiş (zamirlerin mercii, terimler, kayıtlar), sonra lafzî olarak, ardından Türkçenin söz dizimine uygun biçimde tercüme edilmiştir. Anlamı açmak için eklenen kelimeler parantez içinde gösterilmiştir. Her kısmın ardından, tercümeden ayrı ve farklı görünümlü bir **İzah** gelir: kısmın amacı, delilinin adım adım iskeleti, kilit kavramları ve sonraki âlimlerin o kısmı nasıl okuduğu. İki izahta şema vardır; izahlarda açıklanan terimler kitabın sonundaki Terimler Sözlüğü'nde toplanmıştır. Tercüme, terim sözlüğüne karşı makineyle taranmış, ayrıca tercümeye katılmamış bağımsız bir denetimden geçirilmiştir.
 
 Güç yerler, *el-Mustasfâ*'yı izleyen ya da tartışan usûl kitaplarıyla karşılaştırılmıştır: İbn Kudâme'nin *Ravzatü'n-nâzır*'ı, Tûfî'nin *Şerhu Muhtasari'r-Ravza*'sı, Ebyârî'nin *et-Tahkîk ve'l-beyân*'ı, Sübkî'nin *el-İbhâc*'ı ve Zerkeşî'nin *el-Bahrü'l-muhît*'i. Görüş ayrılıklarında taraf tutulmamış, her görüş sahibine nispet edilmiştir.
 
@@ -38,10 +39,42 @@ Güç yerler, *el-Mustasfâ*'yı izleyen ya da tartışan usûl kitaplarıyla ka
 
 # Giriş
 
+::: not Bu bölümde
+Gazâlî'nin *el-Mustasfâ*'nın başına koyduğu beş kısımlık sunuş. Her kısmın Arapçası ve tercümesi karşılıklı sayfalardadır; ardından gelen **İzah**, kısmın amacını, delilinin iskeletini, kilit kavramlarını ve sonraki âlimlerin o kısmı nasıl okuduğunu verir. İzah tercümeden ayrıdır: Gazâlî'nin değil, açıklayanın sözüdür. Kaynağı gösterilmeyen yorumlar "bize göre" diye ayrıca belirtilmiştir.
+:::
+
 ::: paralel Kitabın Başı | صَدْرُ الْكِتَابِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 5)
 اعْلَمْ أَنَّ هَذَا الْعِلْمَ الْمُلَقَّبَ بِأُصُولِ الْفِقْهِ قَدْ رَتَّبْنَاهُ وَجَمَعْنَاهُ فِي هَذَا الْكِتَابِ وَبَنَيْنَاهُ عَلَى مُقَدِّمَةٍ وَأَرْبَعَةِ أَقْطَابٍ، الْمُقَدِّمَةُ لَهَا كَالتَّوْطِئَةِ وَالتَّمْهِيدِ، وَالْأَقْطَابُ هِيَ الْمُشْتَمِلَةُ عَلَى لُبَابِ الْمَقْصُودِ. وَلْنَذْكُرْ فِي صَدْرِ الْكِتَابِ مَعْنَى أُصُولِ الْفِقْهِ وَحَدَّهُ وَحَقِيقَتَهُ أَوَّلًا، ثُمَّ مَرْتَبَتَهُ وَنِسْبَتَهُ إلَى الْعُلُومِ ثَانِيًا، ثُمَّ كَيْفِيَّةَ انْشِعَابِهِ بِهِ إلَى هَذِهِ الْمُقَدِّمَةِ وَالْأَقْطَابِ الْأَرْبَعَةِ ثَالِثًا، ثُمَّ كَيْفِيَّةَ انْدِرَاجِ جَمِيعِ أَقْسَامِهِ وَتَفَاصِيلِهِ تَحْتَ الْأَقْطَابِ الْأَرْبَعَةِ رَابِعًا، ثُمَّ وَجْهَ تَعَلُّقِهِ بِهَذِهِ الْمُقَدِّمَةِ خَامِسًا.
 ---
 Bil ki usûl-i fıkıh lakabıyla anılan bu ilmi bu kitapta tertip edip bir araya getirdik ve onu bir mukaddime ile dört kutup üzerine kurduk.[^sadr] Mukaddime, (kutuplar) için bir hazırlık ve giriş (tevtıe ve temhîd) gibidir;{tereddut:"el-mukaddimetü lehâ": müennes zamir dilce en yakın çoğul olan "el-aktâb"a (kutuplar) gidiyor diye çevrildi. Zamirin, usûl ilmine ya da kitaba gitmesi de düşünülebilir; açılan kaynaklarda bu cümleye dair açıklama bulunamadı.} kutuplar ise maksadın özünü içine alanlardır. Kitabın başında önce usûl-i fıkhın anlamını, tarifini (hadd) ve hakikatini; ikinci olarak mertebesini ve (diğer) ilimlere nispetini; üçüncü olarak bu mukaddimeye ve dört kutba nasıl şubelere ayrıldığını (inşiâb);[^bihi] dördüncü olarak bütün kısımlarının ve ayrıntılarının dört kutbun altına nasıl girdiğini (indirâc); beşinci olarak da bu mukaddimeyle ne yönden ilgili olduğunu zikredelim.
+:::
+
+::: izah Kitabın Başı
+### Ne yapıyor?
+
+Gazâlî, ayrıntıya girmeden önce kitabın bütün planını verir: bir mukaddime ve dört kutup. Ardından bu girişte cevaplayacağı beş soruyu sırayla sayar. Okuyucu böylece kitabın haritasını ilk sayfada eline almış olur.
+
+### Akış
+
+1. Usûl-i fıkıh bu kitapta derlenip tertip edilmiştir.
+2. Kitap iki kısımdır: hazırlık işi gören mukaddime ve asıl maksadı taşıyan dört kutup.
+3. Giriş beş soruya cevap verecektir: usûlün tarifi; mertebesi ve diğer ilimlere nispeti; mukaddimeye ve dört kutba nasıl ayrıldığı; bütün bahislerin kutupların altına nasıl girdiği; mukaddimeyle ilgisi.
+
+### Kilit kavramlar
+
+- **{lugat:Kutup|bir şeyin etrafında döndüğü ana eksen; el-Mustasfâ'da usûl bahislerinin toplandığı dört ana bölümün her biri}:** Gazâlî'nin "usûlün tamamı dört kutup üzerinde döner" sözünden anlaşıldığı gibi, bahislerin etrafında döndüğü ana eksen.
+- **{lugat:Mukaddime|bir ilme ya da kitaba hazırlık olarak önce okunan kısım}:** Gazâlî'nin ifadesiyle "tevtıe ve temhîd", yani zemin hazırlığı.
+- **{lugat:İnşiâb|şubelere ayrılma; bir ilmin ana kollarına bölünmesi}** ve **{lugat:İndirâc|altına girme; bir parçanın daha büyük bir başlığın içinde yer alması}:** Biri yukarıdan aşağıya (ilmin kutuplara ayrılışı), öbürü aşağıdan yukarıya (her bahsin bir kutba bağlanışı) bakıştır.
+
+### Neden önemli?
+
+Tûfî, kitabın başında bütün makale ve bâbları zaptetme yolunun eski hükemânın (filozof ve hekimlerin) yolu olduğunu söyler: Onların tıp ya da felsefe kitaplarının başında bölümler öyle sayılır ki zeki okuyucu mukaddimeden kitabın içindeki ayrıntıya vâkıf olur; Gazâlî de *el-Mustasfâ*'da bu yolu izlemiştir. Tûfî'ye göre İbn Kudâme *Ravzatü'n-nâzır*'da *el-Mustasfâ*'nın bâblarını almış, fakat onları kutupların altına dizmeyi ya gerekli görmemiş ya da kitabının bir muhtasar gibi görünmesini istememiştir (*Şerhu Muhtasari'r-Ravza*, I, 98).
+
+*Bize göre:* Bu kitapçık için de aynı harita geçerlidir. Sonraki beş kısım, burada sayılan beş sorunun aynı sırayla verilmiş cevaplarıdır.
+
+::: not Sıradaki kısım
+Usûl-i fıkhın tarifi. Gazâlî önce fıkhı tarif eder, sonra usûlü iki komşusundan, kelâmdan ve ilm-i hilâftan ayıran kaydı koyar: usûl, delillere tek tek değil, icmâlî olarak bakar.
+:::
 :::
 
 ::: paralel Usûl-i Fıkhın Tarifi | بَيَانُ حَدِّ أُصُولِ الْفِقْهِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 5–6)
@@ -60,6 +93,49 @@ Bil ki önce fıkhın anlamını bilmedikçe usûl-i fıkhın anlamını anlayam
 Fiillerin vâcib, mahzûr, mübah, mekruh ve mendûb olmaları bakımından hükümlerine gelince, bunları açıklamayı ancak fakih üstlenir. Bunu anladıysan şunu da anla: Usûl-i fıkıh, bu hükümlerin delillerinden ve bu delillerin hükümlere delâlet yollarını bilmekten ibarettir; tafsîlî olarak değil, icmâlî olarak (min haysü'l-cümle).[^tarif] Zira fıkıhtan olan ilm-i hilâf da hükümlerin delillerini ve delâlet yollarını içerir, fakat tafsîlî olarak: velîsiz nikâh meselesinde özel bir hadisin özellikle (o meseleye) delâleti ve besmelesiz kesilen hayvan (metrûkü't-tesmiye) meselesinde özel bir âyetin özellikle (o meseleye) delâleti gibi.[^cumle]
 
 Usûle gelince, onda meselelerden hiçbirine, misal verme yoluyla bile değinilmez.[^misal] Bilakis onda Kitap, Sünnet ve icmâ aslına, bunların sıhhat ve sübût şartlarına, sonra da bunların icmâlî delâlet yollarına değinilir: ya sîgaları ya lafızlarının mefhûmu ya lafızlarının mecrâsı ya da lafızlarının ma'kûlü (akılla kavranan anlamı), ki bu kıyastır, bakımından;[^mecra] (bunu yaparken) özel bir meseleye değinilmez. Usûl-i fıkıh, fürûundan işte bununla ayrılır. Bundan anladın ki hükümlerin delilleri Kitap, Sünnet ve icmâdır. Bu üç aslın sübût yollarını, sıhhat şartlarını ve hükümlere delâlet yollarını bilmek, usûl-i fıkıh diye ifade edilen ilimdir.
+:::
+
+::: izah Usûl-i Fıkhın Tarifi
+### Ne yapıyor?
+
+Usûl-i fıkhı tarif etmek için önce "fıkıh" kelimesini açar, sonra usûlü iki komşusundan ayırır: fiillerin aklî hükümlerine bakan kelâmdan ve tek tek meselelerin delillerini tartışan ilm-i hilâftan. Sonunda usûlü, üç aslın sübût yollarını, sıhhat şartlarını ve delâlet yollarını bilmek diye tanımlar.
+
+### Akış
+
+1. Mürekkep bir adı anlamak için önce parçasını bilmek gerekir; bu yüzden önce fıkıh tarif edilir.
+2. Fıkıh sözlükte bilmek ve anlamaktır. Âlimlerin örfünde ise yalnız mükellef fiillerinin şer'î hükümlerini bilmeye has olmuştur; bu yüzden mütekellime, nahivciye ya da muhaddise "fakih" denmez.
+3. Fiillerin iki türlü hükmü vardır: aklî hükümler (araz olmak, bir mahalle kâim olmak, hareket ya da sükûn olmak) ve şer'î hükümler (vâcib, mahzûr, mübah, mekruh, mendûb). Birincisine mütekellim, ikincisine fakih bakar.
+4. Usûl, bu şer'î hükümlerin delillerini ve delâlet yollarını *icmâlî* olarak bilmektir.
+5. İlm-i hilâf da delillere bakar, fakat *tafsîlî* olarak: velîsiz nikâh meselesinde belirli bir hadis gibi. Usûl ise misal verme yoluyla bile belirli bir meseleye girmez.
+6. Sonuç: Deliller Kitap, Sünnet ve icmâdır. Bu üç aslın sübût yollarını, sıhhat şartlarını ve delâlet yollarını bilmek usûl-i fıkıhtır.
+
+### Kilit kavramlar
+
+- **{lugat:Hadd|tarif; bir şeyi başkalarından ayıracak şekilde tanımlama}:** Gazâlî'nin "anlam, tarif ve hakikat" diye üçlediği şeyin ortası.
+- **{lugat:İcmâlî|bir bütün olarak, tek tek meselelere inmeden; usûlde küllî delil için kullanılır}** ve **{lugat:Tafsîlî|tek tek, belirli bir meseleye özgü olarak}:** Usûlü ilm-i hilâftan ayıran kayıt budur. Sübkî'nin açıklamasıyla "emredilen her şey vâcibtir" icmâlî bir hükümdür; vitrin hükmü ise tafsîlîdir (bk. tercümedeki dipnot).
+- **{lugat:İlm-i hilâf|hükümlerin delillerini ve delâlet yollarını tek tek meseleler üzerinden tartışan ilim}:** Gazâlî bunu fıkıhtan sayar.
+- **{lugat:Sübût|bir delilin kaynağından geldiğinin sabit olması; tevâtür ve âhâd gibi yollarla bilinir}:** Usûlün delillere bakan ilk sorusu: Bu delil gerçekten var mı?
+
+### Dört ilim yan yana
+
+*Bize göre* Gazâlî'nin bu kısımdaki ayrımları, kendi örnekleri ve iki şârihin örnekleriyle şöyle bir tabloya dökülebilir:
+
+| İlim | Neye bakar? | Örnek |
+|---|---|---|
+| Kelâm | Fiilin aklî hükmüne | Fiilin araz olması, bir mahalle kâim olması, hareket ya da sükûn olması (Gazâlî) |
+| Fıkıh | Fiilin şer'î hükmüne | Vâcib, mahzûr, mübah, mekruh, mendûb; sahih, fâsid, bâtıl (Gazâlî) |
+| İlm-i hilâf | Belirli bir meselenin belirli deliline (tafsîlî) | Velîsiz nikâhta özel bir hadis; besmelesiz kesilen hayvanda özel bir âyet (Gazâlî) |
+| Usûl-i fıkıh | Delillere, icmâlî olarak | "Emir vücûbu gerektirir" (İbn Kudâme); "Emredilen her şey vâcibtir" (Sübkî) |
+
+### Neden önemli?
+
+**Tarif neyi dışarıda bırakıyor?** Gazâlî'nin tarifi delilleri ve delâlet yollarını anar; hükmü ve müçtehidi anmaz. Oysa kitabın dört kutbundan ikisi bunlardır. Ebyârî bu farkı "lakap" ile "izafet" ayrımıyla açıklar (bk. tercümedeki dipnot). Sonraki tariflerden Urmevî ile Beydâvî'ninki, "fıkhın delillerini icmâlî olarak, onlardan nasıl istifade edileceğini ve istifade edenin hâlini bilmek" diye müçtehidi de içine alır; İsnevî, lakap olarak usûl-i fıkıhta bu üç şeyin bulunması gerektiğini söyler (*Nihâyetü's-sûl*, s. 7). Zerkeşî ise usûlü yalnız deliller ve istidlal keyfiyeti sayan yolu daha güzel bulur; müstefîdin hâlinin bu adın anlamına girmediğini, "Şeyh Takıyyüddîn"in de "deliller ve istifade keyfiyetiyle yetinilse yeterdi; müstefîdin hâli tâbi ve tamamlayıcı gibidir, fakat âdet onu usûle katmıştır" dediğini nakleder (*Teşnîfü'l-mesâmi'*, I, 129).
+
+**Fıkıh "bilmek" midir?** Gazâlî fıkhı bir bilme (ilim) diye tarif eder. İbn Teymiyye, Kâdî Ebû Bekir, Râzî, Âmidî ve fakihlerden Ebü'l-Hattâb gibilerinin burada meşhur bir soru sorduğunu nakleder: Fıkıh haber-i vâhide, kıyasa, umûma ve zâhirlere dayanır, bunlar ise zan ifade eder; o hâlde nasıl ilim sayılır? Râzî'nin cevabına göre müçtehid, zannının ulaştırdığı sonucun gereğinin vâcib olduğunu kesin olarak bilir: "İlim kesin olarak hâsıldır, zan onun yolundadır." İbn Teymiyye, fakihlerden bir kesimin bu cevabı zayıf bulduğunu da kaydeder (*el-İstikâme*, I, 51). Gazâlî bu girişte bu soruya girmez.
+
+::: not Sıradaki kısım
+Usûlün ilimler arasındaki yeri. Gazâlî ilimleri küllî ve cüz'î diye ayırır, kelâmı en üste koyar ve usûlcünün ilkelerini kelâmdan "taklid yoluyla" aldığını söyler. Kısmın içinde aklın sınırına dair meşhur bir cümle de vardır.
+:::
 :::
 
 ::: paralel Bu İlmin Mertebesi ve İlimlere Nispeti | بَيَانُ مَرْتَبَةِ هَذَا الْعِلْمِ وَنِسْبَتِهِ إلَى الْعُلُومِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 6–7)
@@ -104,6 +180,43 @@ Fakih, mükellefin fiilinin, emir ve nehyi bakımından şer'in hitabına nispet
 Şu hâlde cüz'î ilimlerden birini bilen her âlim, en yüksek ilme yükselinceye kadar kendi ilminin mebde'lerinde ister istemez mukalliddir; (yükselince de) kendi ilmini aşıp başka bir ilme geçmiş olur.
 :::
 
+::: izah Bu İlmin Mertebesi
+### Ne yapıyor?
+
+Usûlü ilimler haritasına yerleştirir. İlimleri aklî ve dînî, her birini de küllî ve cüz'î diye ayırır. Dînî ilimlerin tek küllî ilmi kelâmdır; usûl dahil diğerleri cüz'îdir ve ilkelerini kelâmdan alır. Ardından bu yerleştirmeye yöneltilebilecek bir itirazı cevaplar.
+
+### Akış
+
+1. **Tasnif.** Aklî ilimler (tıp, hesap, hendese) bu kitabın konusu değildir. Dînî ilimler: kelâm, fıkıh ve usûlü, hadis, tefsir ve bâtın ilmi.
+2. **Ölçüt: bakılan şeyin genişliği.** Müfessir yalnız Kitab'ın anlamına, muhaddis yalnız Sünnet'in sübût yoluna, fakih yalnız fiilin hükmüne, usûlcü yalnız delillere bakar. Mütekellim ise en umumi olana, mevcuda bakar.
+3. **Mütekellimin yolu.** Mevcuttan başlar: kadîm ve hâdis, cevher ve araz; sonra kadîmin birliği ve sıfatları; sonra fiilin, âlemin ve peygamber göndermenin O'nun hakkında caiz oluşu; en sonda peygamberin doğruluğunun mucizeyle bilinmesi.
+4. **Aklın sınırı.** Akıl peygamberin doğruluğuna delâlet edince "kendini azleder": Âhiret gibi tek başına idrak edemediği, fakat imkânsız da görmediği şeyleri peygamberden kabul eder.
+5. **Sonuç.** Kelâm diğer ilimlerin mebde'lerini (Kitab'ı, Sünnet'i ve Resûl'ün doğruluğunu) ispat eder. Usûlcü bunlardan birini, Resûl'ün sözünü alır ve onun hükümlere delâletine bakar.
+6. **İtiraz ve cevap.** "Öyleyse her usûlcü önce kelâmı bitirmeli mi?" Hayır: Her cüz'î ilmin, o ilimde kabul edilmiş olarak alınan ve bürhanı başka ilimde aranan mebde'leri vardır. Kelâm, mutlak âlim olmanın şartıdır; usûlcü ya da fakih olmanın değil.
+7. **Örnek.** Fakih, fiilin kula ait olduğunu (Cebriyye'ye karşı) ve Allah'ın emir ve nehiy olan kelâmının sabit olduğunu ispatla yükümlü değildir; bunları alır ve fiilin hitaba nispetine bakar.
+
+![Dînî ilimlerin sıradüzeni: Gazâlî'nin anlatımına göre kelâm ve cüz'î ilimler](sema/ilimler.png){100}
+
+### Kilit kavramlar
+
+- **{lugat:Küllî ilim|konusu en genel olan ve diğer ilimlerin ilkelerini ispat eden ilim; Gazâlî'ye göre dînî ilimlerde kelâm}** ve **{lugat:Cüz'î ilim|konusu daha dar olan ve ilkelerini başka bir ilimden alan ilim}:** Ayrım değer değil kapsam ayrımıdır: Gazâlî'nin ölçütü, ilmin baktığı şeyin genişliğidir.
+- **{lugat:Mebde'|bir ilmin üzerine kurulduğu, o ilmin içinde ispat edilmeden kabul edilen ilke}:** Usûl için mebde', Resûl'ün sözünün hüccet ve doğru oluşudur.
+- **{lugat:Taklid|burada: bir ilkenin ispatını başka bir ilme bırakarak onu kabul etmek}:** Gazâlî bunu her cüz'î ilmin âlimi için kaçınılmaz bir durum olarak sunar: "Kendi ilminin mebde'lerinde ister istemez mukalliddir."
+- **{lugat:Bâtın ilmi|Gazâlî'nin tarifiyle kalp ilmi ve kalbi kötü huylardan arındırma}:** Gazâlî'nin dînî ilimler arasında saydığı kalp ilmi.
+
+### Neden önemli?
+
+**Hocası Cüveynî'deki üçlü.** Cüveynî *el-Burhân*'da dinde bilginin idrak yollarını üçe ayırır: akıl (caiz olanı ve onu tahsis edenin sıfatlarını idrak), doğru sözün sübûtuna götüren yol (mucizeler; "akıl bunda tek başına değildir") ve saf sem'î deliller, yani Kitap, Sünnet ve icmâ (*el-Burhân*, I, 32–33). *Bize göre:* Gazâlî'nin "akıl peygamberin doğruluğuna kadar götürür, sonra kabul eder" çizgisi bu üçlüyle yan yana okunabilir.
+
+**"Akıl kendini azleder."** Bikâî bu pasajı neredeyse aynı ifadelerle aktarır (bk. tercümedeki dipnot). İbn Kayyim, akıl ile nakil çatışıyor farz edildiğinde naklin öne alınması gerektiğini savunurken iman ehlinden iki söz nakleder: "Akıldan sana yeten, seni Resûl'ün doğruluğuna ve sözünün anlamlarına ulaştırması, sonra seni onunla baş başa bırakmasıdır" ve "Akıl, peygamberi tayin eden, sonra kendini azleden bir sultandır." Gerekçesi şudur: Akıl şeriatı tasdik etmiştir; onu tasdik etmenin gereği, haberini kabul etmektir (*es-Savâiku'l-mürsele*, I, 482).
+
+*Bize göre:* "Mebde'ler başka bir ilimde ispat edilir" cevabı, girişin son kısmındaki eleştirinin de zeminidir.
+
+::: not Sıradaki kısım
+Dört kutup: Gazâlî kitabın dört ana bölümünü usûlcünün amacından türetir ve bir ağaç teşbihiyle sabitler.
+:::
+:::
+
 ::: paralel Usûlün Dört Kutup Üzerinde Dönmesi | بَيَانُ كَيْفِيَّةِ دَوَرَانِهِ عَلَى الْأَقْطَابِ الْأَرْبَعَةِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 7–8)
 اعْلَمْ أَنَّك إذَا فَهِمْتَ أَنَّ نَظَرَ الْأُصُولِيِّ فِي وُجُوهِ دَلَالَةِ الْأَدِلَّةِ السَّمْعِيَّةِ عَلَى الْأَحْكَامِ الشَّرْعِيَّةِ لَمْ يَخْفَ عَلَيْكَ أَنَّ الْمَقْصُودَ مَعْرِفَةُ كَيْفِيَّةِ اقْتِبَاسِ الْأَحْكَامِ مَنْ الْأَدِلَّةِ، فَوَجَبَ النَّظَرُ فِي الْأَحْكَامِ، ثُمَّ فِي الْأَدِلَّةِ وَأَقْسَامِهَا، ثُمَّ فِي كَيْفِيَّةِ اقْتِبَاسِ الْأَحْكَامِ مَنْ الْأَدِلَّةِ، ثُمَّ فِي صِفَاتِ الْمُقْتَبِسِ الَّذِي لَهُ أَنْ يَقْتَبِسَ الْأَحْكَامَ، فَإِنَّ الْأَحْكَامَ ثَمَرَاتٌ وَكُلُّ ثَمَرَةٍ فَلَهَا صِفَةٌ وَحَقِيقَةٌ فِي نَفْسِهَا وَلَهَا مُثْمِرٌ وَمُسْتَثْمِرٌ وَطَرِيقٌ فِي الِاسْتِثْمَارِ.
 
@@ -133,6 +246,46 @@ Birinci kutup hükümler hakkındadır. Onlarla başlamak daha uygundur, çünk�
 
 Dördüncü kutup devşiren hakkındadır; o, zannıyla hüküm veren müçtehiddir. Onun karşısında, ona uyması gereken mukallid bulunur. Bu yüzden mukallid ile müçtehidin şartlarını ve sıfatlarını zikretmek gerekir.
 :::
+
+::: izah Usûlün Dört Kutbu
+### Ne yapıyor?
+
+Usûlcünün amacından, yani hükümleri delillerden iktibas etmekten yola çıkarak kitabın dört ana bölümünü türetir. Bir şeyi elde etmek dört unsur gerektirir: elde edilen, elde edildiği kaynak, elde etme yolu ve elde eden. Gazâlî bu dördünü bir ağaç teşbihiyle akılda tutulur hâle getirir.
+
+![Dört kutup ve ağaç teşbihi](sema/dort_kutup.png){100}
+
+### Akış
+
+1. Usûlcünün bakışı delâlet yollarınadır; demek ki maksat, hükmü delilden almaktır.
+2. Bu yüzden dört şeye bakmak gerekir: hükümler, deliller, iktibas yolu ve iktibas eden.
+3. **Teşbih:** Hüküm meyvedir; delil meyve veren ağaçtır; delâlet yolu meyveyi devşirme yöntemidir; müçtehid devşirendir.
+4. **Sayım:** Hükümler (vücûb, hazr, nedb, kerâhet, ibâha, hüsün ve kubuh, kazâ ve edâ, sıhhat ve fesâd); deliller yalnız üç (Kitap, Sünnet, icmâ); delâlet yolları dört (sîga ve manzûm; fahvâ ve mefhûm; iktizâ ve zarûret; ma'kûl anlam).
+5. **Sıra ve gerekçesi:** Önce hüküm, çünkü talep edilen meyve odur; sonra delil, çünkü meyveden sonra en önemli şey meyve verendir; sonra devşirme yolu; en sonda devşiren, karşısında da ona uyan mukallid.
+
+### Kilit kavramlar
+
+- **{lugat:İktibas|bir şeyden alıp çıkarmak; usûlde hükmü delilden almak}:** Gazâlî'ye göre usûlcünün asıl maksadı.
+- **{lugat:Semere|meyve; el-Mustasfâ'nın teşbihinde şer'î hüküm}, {lugat:Müsmir|meyve veren; teşbihte delil}, {lugat:İstismâr|meyveyi devşirme; teşbihte hükmün delâlet yollarıyla delilden elde edilmesi}, {lugat:Müstesmir|meyveyi devşiren; teşbihte müçtehid}:** Teşbihin dört kelimesi aynı kökten türer: meyve, meyve veren, meyve devşirme ve devşiren. Kutupların adları bu kelimelerdir.
+- Dört delâlet yolu:
+  **{lugat:Manzûm|lafzın sîgası ve açık sözüyle delâleti}** (emir, nehiy, umûm gibi),
+  **{lugat:Mefhûm|lafzın fahvâsından, söylenmeyip anlaşılan anlamla delâleti}**,
+  **{lugat:İktizâ|sözün, söylenmediği hâlde zorunlu olarak gerektirdiği şeye delâleti}** ve
+  **{lugat:Ma'kûl|lafzın akılla kavranan anlamıyla ve ondan çıkarılanla delâleti; kıyas buradan doğar}**. Örnekleri bir sonraki kısımdadır.
+- **{lugat:Mukallid|müçtehid olmayıp müçtehide uyan kimse}:** Gazâlî onu dördüncü kutupta müçtehidin karşısına koyar.
+
+### Neden önemli?
+
+**Kıyas nerede?** Gazâlî kıyası meyve veren deliller arasında değil, devşirme yolları arasında sayar. Zerkeşî bunun İmâmü'l-Haremeyn ve İlkiyâ ile birlikte Gazâlî'nin görüşü olduğunu, kendisinin ise kıyası usûlün delillerinden saydığını belirtir (bk. tercümedeki dipnot).
+
+**Sıraya itiraz.** Tûfî, ağaç meyveden önce geldiğine göre önce delillerin anlatılması gerektiği itirazını kaydeder ve Gazâlî'nin "talep edilen meyve odur" sözüyle buna cevap verdiğini söyler (bk. tercümedeki dipnot). Tûfî aynı yerde, İbn Kudâme'nin *Ravza*'sının da hükmün hakikati ve kısımlarıyla başladığını, sonra delillere, dile, kıyasa, müçtehide ve tercihe geçtiğini anlatır (*Şerhu Muhtasari'r-Ravza*, I, 98).
+
+**Sonraki özetlerde.** Hanbelî usûlcü Safiyyüddîn el-Kutayî, usûlün maksadını "hükümlerin nasıl iktibas edileceğini, delilleri ve iktibas edenin hâlini bilmek" diye üç bâba ayırır (*Kavâidü'l-usûl*, s. 48). *Bize göre:* "iktibas" ve "iktibas eden" kelimeleri, Gazâlî'nin burada kurduğu çerçevenin *Ravza* yoluyla bu özetlere kadar taşındığını düşündürür; bu bir tespit değil, bir okumadır.
+
+::: not Sıradaki kısım
+Bütün bahislerin dört kutba bağlanması. Gazâlî usûl kitaplarındaki dağınık bâbları tek tek ele alıp her birinin hangi kutbun altına girdiğini gösterir. Bu liste, kitabın içindekiler tablosu gibi de okunabilir.
+:::
+:::
+
 ::: paralel Bütün Kısımların Dört Kutbun Altına Girmesi | كَيْفِيَّةُ انْدِرَاجِ جَمِيعِ أَقْسَامِهِ وَتَفَاصِيلِهِ تَحْتَ الْأَقْطَابِ الْأَرْبَعَةِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 8–9)
 لَعَلَّكَ تَقُولُ أُصُولُ الْفِقْهِ تَشْتَمِلُ عَلَى أَبْوَابٍ كَثِيرَةٍ وَفُصُولٍ مُنْتَشِرَةٍ فَكَيْفَ يَنْدَرِجُ جُمْلَتُهَا تَحْتَ هَذِهِ الْأَقْطَابِ الْأَرْبَعَةِ؟ فَنَقُولُ: الْقُطْبُ الْأَوَّلُ: هُوَ الْحُكْمُ.
 
@@ -171,6 +324,54 @@ Fahvâ ve mefhûm bakımından delâleti ise mefhûm ve delîlü'l-hitâb kitab�
 Dördüncü kutup devşiren hakkındadır; o müçtehiddir, karşısında da mukallid bulunur. Bu kutupta müçtehidin ve mukallidin sıfatları, içtihadın cereyan ettiği yer ile içtihada yer olmayan yer, müçtehidlerin isabeti (tasvîb) hakkındaki görüş ve içtihadın hükümlerinin tamamı ortaya çıkar. İşte usûl ilminde zikredilenlerin tamamı budur; bunların bu dört kutuptan nasıl şubelere ayrıldığını da öğrendin.
 :::
 
+::: izah Bütün Bahislerin Kutuplara Bağlanması
+### Ne yapıyor?
+
+Dağınık görünen usûl bâblarının her birini dört kutuptan birine bağlar. Gazâlî'nin şikâyeti açıktır: Önceki usûlcüler bu bahisleri birbiriyle bağı olmayan yerlere koydukları için talebe onları niçin öğrendiğini ve usûlle ne ilgisi olduğunu göremiyordu.
+
+### Akış
+
+1. **Birinci kutup: hüküm.**
+   Hakikati: şer'in hitabı; akıl hüküm koymaz, şeriattan önce hüküm yoktur.
+   Kısımları: vâcib, mahzûr, mendûb, mübah, mekruh; kazâ ve edâ; sıhhat ve fesâd; azîmet ve ruhsat.
+   Hâkim: yalnız Allah. Mahkûm aleyh: unutan, zorlanan, çocuk, kâfir ve sarhoş muhatap mıdır? Mahkûm fîh: Hitap eşyaya değil fiillere taalluk eder. Hükmü ortaya çıkaranlar: sebep, illet, şart, mahal ve alâmet.
+2. **İkinci kutup: meyve veren.**
+   Kitap: tarifi, yalnız tevâtürle sabit oluşu, hakikat ve mecaz, Arapça olmayan kelimeler.
+   Sünnet: tevâtür ve âhâd, müsned ve mürsel, râvilerin sıfatları.
+   Nesh Kitap ve Sünnet'e bağlanır, icmâya girmez. İcmâ: hakikati, delili, kısımları.
+3. **Üçüncü kutup: devşirme yolları.**
+   Sîga: emir ve nehiy, umûm ve husûs, zâhir, müevvel ve nas.
+   Mefhûm: mefhûm ve delîlü'l-hitâb.
+   İktizâ: "Köleni benim adıma âzat et" denip "Âzat ettim" cevabı verilince mülkün önce isteyene geçmiş sayılması.
+   Ma'kûl: "Kadı öfkeliyken hüküm vermez" sözünün aç, hasta ve sıkışmış kimseyi de kapsaması; kıyas buradan doğar.
+4. **Dördüncü kutup: devşiren.** Müçtehidin ve mukallidin sıfatları, içtihadın cereyan ettiği ve etmediği yerler, müçtehidlerin isabeti (tasvîb).
+5. **Sonuç:** Usûlde zikredilen her şey bu dördünden birine girer.
+
+### Kilit kavramlar
+
+- **{lugat:Hitâb|Şâri'in mükelleflere yönelttiği söz; Gazâlî'ye göre hükmün kendisi}:** Hükmü fiilin bir vasfı değil, Allah'ın sözü olarak tanımlamak, bu kutbun temel tezidir.
+- **{lugat:Hâkim|hüküm koyan; usûlde Allah}, {lugat:Mahkûm aleyh|hükmün yöneldiği kimse, mükellef}, {lugat:Mahkûm fîh|hükmün konusu olan fiil}:** Hükmün üç ilgisi: hüküm koyan Allah, hükmün yöneldiği mükellef ve hükmün konusu olan fiil.
+- **{lugat:Mazhar|ortaya çıkaran; el-Mustasfâ'da hükmü ortaya çıkaran sebep, illet, şart, mahal ve alâmet}:** Gazâlî sebep, illet, şart, mahal ve alâmeti bu başlık altında toplar: Bunlar hükmü koymaz, ortaya çıkarır.
+- **{lugat:Nesh|bir şer'î hükmün sonradan gelen bir hitapla kaldırılması}:** Gazâlî'ye göre yalnız Kitap ve Sünnet'te olur.
+- **{lugat:Tasvîb|müçtehidlerin hepsinin isabet edip etmediği meselesi}:** Dördüncü kutbun meselelerinden biri: Farklı sonuca varan müçtehidlerin hepsi isabet etmiş sayılır mı?
+
+### Neden önemli?
+
+**Hükmün tarifi ve hâkim.** Gazâlî hükmü "şer'in hitabı" diye tanımlar ve Resûl'ün de efendinin de hükmü olmadığını, hükmün yalnız Allah'a ait olduğunu söyler. Hanbelî usûlcü Kutayî aynı noktayı şöyle ifade eder: "Hâkim Allah'tır, O'ndan başka hâkim yoktur; Resûl, O'nun hükmettiğini tebliğ eden ve açıklayandır; mahkûm aleyh mükellef insandır" (*Kavâidü'l-usûl*, s. 49). Süyûtî'nin tarifler sözlüğünde hüküm, "Allah'ın mükelleflerin fiillerine iktiza ya da tahyir yoluyla taalluk eden hitabı" diye geçer (*Mu'cemü mekâlîdi'l-ulûm*, s. 62).
+
+**"Şeriattan önce hüküm yoktur."** Gazâlî'nin birinci kutupta kısaca söylediği bu cümle, usûlün en çok tartışılan meselelerinden birinin bir tarafıdır. İsnevî tartışmayı şöyle özetler: Eş'arîlere göre hüküm koyan şer'dir ve hüsün ile kubuh (sevap ve ikap gerektirmesi anlamında) ancak şer'le bilinir; Mu'tezile'ye göre akıl bunları keşfedebilir, şeriatler aklın bildiğini teyit eder, aklın bilemediğini ortaya çıkarır. İsnevî'ye göre hakikatte hüküm koyanın şer' olduğunda ittifak vardır; ihtilaf, aklın onu bilmeye yetip yetmediğindedir. Tabiata uygunluk ve kemal anlamında hüsün ve kubhun aklî olduğunda ise ihtilaf yoktur (*Nihâyetü's-sûl*, s. 54–55).
+
+Hanefî usûlcü Alâeddin es-Semerkandî, kendi ashabının ve ehl-i hadisin çoğunun şeriattan önce eşya hakkında hüküm verilemeyeceğini ve tavakkuf gerektiğini söylediğini, fakat tavakkufun gerekçesinin farklı olduğunu belirtir: Ehl-i hadise ve bazı Mu'tezile'ye göre delil bulunmadığı için hüküm yoktur; kendi görüşlerine göre ise bu fiillerin Allah katında mutlaka bir hükmü vardır, ancak o hüküm bilinmez (*Mîzânü'l-usûl*, s. 198–200).
+
+İbn Teymiyye de meselenin mezhep sınırlarını aştığını kaydeder: Mâlikî, Şâfiî ve Hanbelîlerden iki görüşü savunanlar vardır; Hanbelîlerden Ebü'l-Hasan et-Temîmî ile Ebü'l-Hattâb aklî hüsün ve kubhu kabul eder, İbn Hâmid ile Kâdî Ebû Ya'lâ reddeder; Hanefîlerde galip olan görüş kabuldür (*Şerhu'l-Akîdeti'l-İsfahâniyye*, s. 216).
+
+*Bize göre:* Bu kısmın asıl kazancı tasnifin kendisidir. Okuyucu bir usûl kitabında hangi bahse gelirse gelsin, "Bu dört kutuptan hangisine ait?" diye sorarak yerini bulabilir.
+
+::: not Sıradaki kısım
+Usûlün mukaddimeyle ilgisi. Gazâlî, usûlcülerin kitap başlarına kelâm, nahiv ve fürû bahisleri katmasını eleştirir, fakat alışkanlık yüzünden tamamen bırakmaz; yerine bütün ilimlere yarayan bir mantık mukaddimesi koyacağını haber verir.
+:::
+:::
+
 ::: paralel Mukaddimeyle İlgisi | وَجْهُ تَعَلُّقِهِ بِهَذِهِ الْمُقَدِّمَةِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 9)
 اعْلَمْ أَنَّهُ لَمَّا رَجَعَ حَدُّ أُصُولِ الْفِقْهِ إلَى مَعْرِفَةِ أَدِلَّةِ الْأَحْكَامِ اشْتَمَلَ الْحَدُّ عَلَى ثَلَاثَةِ أَلْفَاظٍ: الْمَعْرِفَةُ وَالدَّلِيلُ وَالْحُكْمُ فَقَالُوا: إذَا لَمْ يَكُنْ بُدٌّ مِنْ مَعْرِفَةِ الْحُكْمِ حَتَّى كَانَ مَعْرِفَتُهُ أَحَدَ الْأَقْطَابِ الْأَرْبَعَةِ فَلَا بُدَّ أَيْضًا مِنْ مَعْرِفَةِ الدَّلِيلِ وَمَعْرِفَةِ الْمَعْرِفَةِ، أَعْنِي الْعِلْمَ. ثُمَّ الْعِلْمُ الْمَطْلُوبُ لَا وُصُولَ إلَيْهِ إلَّا بِالنَّظَرِ، فَلَا بُدَّ مِنْ مَعْرِفَةِ النَّظَرِ
 
@@ -195,6 +396,39 @@ Mütekellimlerin usûl-i fıkıhta ilmin, nazarın ve delilin tarifini zikretmek
 İcmâın ve kıyasın hüccet oluşunu bilmek ise usûl-i fıkhın kendine has konusudur. (Buna karşılık) ilmin ve nazarın hüccet oluşunu, onu inkâr edenlere karşı zikretmek, usûlü fürûa çekmektir.{tereddut:"isticrârü'l-usûl ile'l-fürû'": lafzen "usûlü fürûa çekmek" diye çevrildi. Bağlamda "usûl" ile kelâmın, "fürû" ile usûl-i fıkhın kastedilmiş olması muhtemeldir; çünkü mertebe bölümünde kelâm bütün dînî ilimlerin küllîsi, ötekiler cüz'îsi sayılmıştı. Açılan kaynaklarda bu ifadeye dair açıklama bulunamadı; uzman bakmalı.}
 
 Onların bu karıştırmadaki aşırılığını sana bildirdikten sonra, bu derlemeyi ondan büsbütün boş bırakmayı uygun görmüyoruz; çünkü alışılmış olandan kesilmek zordur, nefisler de alışılmamış olandan kaçar. Fakat bundan yalnızca faydası bütün ilimlerde genel olarak görülen kısımla yetiniyoruz: akılların idrak yollarını (medârik) ve bunların zarûrî bilgilerden nazarî bilgilere nasıl derece derece yükseldiğini tanıtmakla. Bunu, ilmin, nazarın ve delilin hakikatini, kısımlarını ve hüccetlerini, kelâm kitaplarında bulunmayan beliğ bir açıklıkla ortaya koyacak şekilde yapacağız.[^mantik]
+:::
+
+::: izah Mukaddimeyle İlgisi
+### Ne yapıyor?
+
+Usûl kitaplarının başına konan ilim, delil ve nazar bahislerini eleştirir: Bunlar ilmin sınırını aşmak ve usûlü kelâmla karıştırmaktır. Yine de okuyucu alışık olduğu için bu kısmı büsbütün atmaz; yerine bütün ilimlere yarayan bir mantık mukaddimesi koyacağını haber verir.
+
+### Akış
+
+1. Usûlün tarifi üç lafız içerir: marifet, delil, hüküm.
+2. Usûlcüler buradan ilmin, delilin ve nazarın tarifine geçtiler; sonra ilmi inkâr eden Sofestâiyye'ye ve nazarı inkâr edenlere karşı ispata giriştiler.
+3. **Teşhis:** Bu, ilmin sınırını aşmak ve onu kelâmla karıştırmaktır.
+4. **Sebep: sanat sevgisi.** Mütekellimler kelâmı, lügat ve nahiv sevenler harf anlamlarını ve i'rabı, Ebû Zeyd ed-Debûsî ve ona uyanlar fürû meselelerini usûle kattı.
+5. **Ayrım:** Tarif mazur görülebilir, çünkü konuşulan şeyi zihinde tasavvur ettirir; fakihin icmâ ve kıyası tasavvur etmesi gibi. İcmâ ile kıyasın hüccet oluşunu ispat etmek usûlün kendi işidir; ilim ve nazarın hüccet oluşunu inkârcılara karşı ispat etmek ise usûlün işi değildir.
+6. **Karar:** Alışılmış olandan kesilmek zor olduğu için bu kısım tamamen atılmaz; ondan yalnız bütün ilimlere faydalı olan, akılların idrak yolları alınır.
+
+### Kilit kavramlar
+
+- **{lugat:Marifet|bilgi, tanıma; el-Mustasfâ'nın bu kısmında ilim ile eş tutulur}:** Gazâlî'nin "marifet, yani ilim" sözündeki gibi.
+- **{lugat:Nazar|aranan bilgiye ulaştıran düşünme}:** Gazâlî'ye göre talep edilen ilme ancak nazarla ulaşılır.
+- **{lugat:Sofestâiyye|bilginin varlığını inkâr eden topluluk}:** Gazâlî onları "ilmi inkâr eden" topluluk diye anar; usûlcülerin onlara karşı ilmin varlığını ispata girişmesini eleştirir.
+- **{lugat:Tasavvur|bir şeyin anlamını zihinde canlandırma}** ve **hüccet:** Kısmın can alıcı ayrımı. Bir şeyi tasavvur ettirmek her ilmin başında gerekir; onun hüccet olduğunu ispat etmek ise başka bir ilmin işi olabilir.
+- **{lugat:Medârik|idrak yolları; aklın bilgiye ulaştığı yollar}:** Gazâlî'nin mukaddimede ele alacağını söylediği konu: aklın zarûrî bilgilerden nazarî bilgilere nasıl derece derece yükseldiği.
+
+### Neden önemli?
+
+**Mantık mukaddimesi tartışması.** Gazâlî vaat ettiği mukaddimenin başında, bu mukaddimenin usûl ilminden olmadığını, bütün ilimlerin mukaddimesi olduğunu ve onu kuşatmayanın ilimlerine hiç güveni olmayacağını söyler; yazmak istemeyenin kitaba birinci kutuptan başlayabileceğini de ekler (*el-Mustasfâ*, s. 10). İbnü's-Salâh bu sözü, Gazâlî'nin kitaplarında mezhebinin âlimlerinin kabul etmediği şeyler arasında sayar ve Bağdat Nizâmiyesi müderrisi Yûsuf ed-Dımaşkî'nin şöyle itiraz ettiğini nakleder: "Ebû Bekir, Ömer ve falan falan; onların yakînden payı büyüktü, fakat bu mukaddimeyi ve benzerlerini kuşatmadılar" (*Tabakâtü'l-fukahâi'ş-Şâfiiyye*, I, 252). Zehebî'nin naklinde İbnü's-Salâh, "Her sağlam zihinli kimse tabiatıyla mantıkçıdır; nice imam mantıkla hiç ilgilenmemiştir" der (*Siyeru a'lâmi'n-nübelâ*, XIX, 329).
+
+Tâceddîn es-Sübkî, Gazâlî'nin bu sözünden sonra ehl-i ilmin ihtilaf ettiğini kaydeder ve İbnü's-Salâh'ın itirazını ve mantıkla meşguliyeti haram sayan fetvasını nakleder (*Ref'u'l-hâcib*, I, 279–280). *Tabakât*'ında ise Gazâlî'yi savunan bir metni aktarır; o metne göre İbnü's-Salâh ve benzerlerine yakışan, bid'at ehlinin şüphelerine karşı akaidi koruyan Gazâlî gibiler için Allah'a şükretmektir. Sübkî, bu savunmanın işaret ettiği sözün İbnü's-Salâh'ın mantık itirazı olduğunu açıklar (*Tabakâtü'ş-Şâfiiyye*, VI, 255–256).
+
+**Ravza'daki yankı.** İbn Bedrân'a göre İbn Kudâme de *Ravza*'nın başına mantık mukaddimesi koymuş, İshak el-Ulsî'nin itirazı üzerine onu çıkarmıştır; bu yüzden mukaddime bazı nüshalarda bulunur, bazılarında bulunmaz. Tûfî de muhtasarında onu düşürmüştür (*el-Medhal*, s. 463–464).
+
+*Bize göre:* Gazâlî'nin tavrı, üçüncü kısımda kurduğu ilkeyle tutarlıdır. Mebde'ler başka ilimde ispat edildiği için mantık mukaddimesini "usûlden değil, bütün ilimlerin mukaddimesi" diye ayrı tutar ve okuyucuya onu atlama izni verir.
 :::
 
 [^sadr]: Tûfî'ye göre Gazâlî kitabını dört kutup üzerinde dönen bir yapıda kurmuştur. Tûfî, İbn Kudâme'nin *Ravzatü'n-nâzır*'da *el-Mustasfâ*'yı izlediğini, hatta iki kitabı görenlerin *Ravza*'yı *el-Mustasfâ*'nın muhtasarı saydığını; ancak İbn Kudâme'nin, Gazâlî'nin önem verdiği "bâbları kutupların altına dizme" yöntemini almadığını söyler (*Şerhu Muhtasari'r-Ravza*, I, 98–99).

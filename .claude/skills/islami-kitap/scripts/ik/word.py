@@ -720,10 +720,29 @@ class WordYazar:
                 self.notlar.append(f"resim eklenemedi ({b['yol']}): {e}")
         elif t == "kutu":
             self.kutu(b)
+        elif t in ("izah_bas", "izah_son"):
+            self.izah_cizgi(b)
         elif t == "karekod":
             self.karekod(b["adres"], b["aciklama"], WD_ALIGN_PARAGRAPH.CENTER)
         elif t == "paralel":
             self.paralel(b)
+
+    def izah_cizgi(self, b):
+        """İzah bölgesinin başı (etiketli başlık, üst çizgi) ya da sonu (alt çizgi)."""
+        if b["tur"] == "izah_bas":
+            kos = [self.run("İZAH", b=True, renk=self.vurgu)]
+            if b.get("baslik"):
+                kos += [self.run(" · ")] + self.ic(b["baslik"])
+            pp = self.p("Kutu Başlığı", kosular=kos)
+            yan = "top"
+        else:
+            pp = self.p("Gövde İlk")
+            yan = "bottom"
+        bdr = OxmlElement("w:pBdr")
+        bdr.append(_el(f"w:{yan}", **{"w:val": "single", "w:sz": 8, "w:space": 4, "w:color": self.vurgu}))
+        _sirali_ekle(pp._p.get_or_add_pPr(), bdr, PPR_SIRA)
+        pp.paragraph_format.space_before = Pt(self.d.punto * (1.2 if yan == "top" else 0))
+        pp.paragraph_format.space_after = Pt(self.d.punto * (0.4 if yan == "top" else 1.2))
 
     def paralel(self, b):
         """İki dilli çift: iki sütunlu kenarsız tablo; solda Türkçe, sağda Arapça (Word'de satır sayfa arasında bölünebilir)."""

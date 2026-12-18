@@ -17,21 +17,21 @@ Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fı
 
 | Satır | Not |
 |---|---|
-| 44 | "el-mukaddimetü lehâ": müennes zamir dilce en yakın çoğul olan "el-aktâb"a (kutuplar) gidiyor diye çevrildi. Zamirin, usûl ilmine ya da kitaba gitmesi de düşünülebilir; açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
-| 88 | "ve yübeyyinü enne'htilâfehâ bi'l-envâ' ev bi'l-a'râz": "türlerle mi yoksa arazlarla mı" diye soru gibi çevrildi; "ev" kelimesi, farklılığın kimi zaman türlerle kimi zaman arazlarla olduğunu bildiren bir taksim de olabilir. Açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
-| 195 | "isticrârü'l-usûl ile'l-fürû'": lafzen "usûlü fürûa çekmek" diye çevrildi. Bağlamda "usûl" ile kelâmın, "fürû" ile usûl-i fıkhın kastedilmiş olması muhtemeldir; çünkü mertebe bölümünde kelâm bütün dînî ilimlerin küllîsi, ötekiler cüz'îsi sayılmıştı. Açılan kaynaklarda bu ifadeye dair açıklama bulunamadı; uzman bakmalı. |
+| 49 | "el-mukaddimetü lehâ": müennes zamir dilce en yakın çoğul olan "el-aktâb"a (kutuplar) gidiyor diye çevrildi. Zamirin, usûl ilmine ya da kitaba gitmesi de düşünülebilir; açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
+| 164 | "ve yübeyyinü enne'htilâfehâ bi'l-envâ' ev bi'l-a'râz": "türlerle mi yoksa arazlarla mı" diye soru gibi çevrildi; "ev" kelimesi, farklılığın kimi zaman türlerle kimi zaman arazlarla olduğunu bildiren bir taksim de olabilir. Açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
+| 396 | "isticrârü'l-usûl ile'l-fürû'": lafzen "usûlü fürûa çekmek" diye çevrildi. Bağlamda "usûl" ile kelâmın, "fürû" ile usûl-i fıkhın kastedilmiş olması muhtemeldir; çünkü mertebe bölümünde kelâm bütün dînî ilimlerin küllîsi, ötekiler cüz'îsi sayılmıştı. Açılan kaynaklarda bu ifadeye dair açıklama bulunamadı; uzman bakmalı. |
 
 ## Terim tutarlılığı
 
 Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir karşılık olmadan başka bir karşılıkla çevrilmiş. Bilinçli değilse birini seçin ya da ilk geçtiği yerde ikisini birlikte verin.
 
-- **محدث**: muhaddis (4 birim); hâdis (1 birim); muhdes (1 birim); muhdis (1 birim)
+- **محدث**: muhaddis (4 birim); muhdes (1 birim); hâdis (1 birim); muhdis (1 birim)
 - **مكروه**: kerâhet (2 birim); mekruh (2 birim)
 - **خاص**: özel (2 birim); hâs (1 birim)
 
 ## Birim birim
 
-### Kitabın Başı (satır 41)
+### Kitabın Başı (satır 46)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✗ beklenen: sonra, ayrıca, bundan başka, şöyle ki)
 
-### Usûl-i Fıkhın Tarifi ¶1 (satır 47)
+### Usûl-i Fıkhın Tarifi ¶1 (satır 80)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -59,7 +59,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | قضاء | قضاء | ✓ kazâ, hüküm | Takdir edilenin vakti gelince yaratılması. Fıkıhta "kazâ" (vaktinden sonra edâ) ve "yargı" anlamları da vardır. |
 | واداء | اداء | ✓ edâ | İbadeti vaktinde yapmak. |
 
-### Usûl-i Fıkhın Tarifi ¶2 (satır 47)
+### Usûl-i Fıkhın Tarifi ¶2 (satır 80)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -67,7 +67,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | اعراضا | عرض | ✓ araz | Kendi başına var olamayıp cevherde bulunan nitelik (renk, hareket…). *Not:* Sıradan dilde "en", "arz etmek", "namus" anlamlarına da gelir. |
 | للجوهر | جوهر | ✓ cevher | Kendi başına var olan (yer kaplayan) şey; filozoflarda başka bir şeye muhtaç olmadan var olan. |
 
-### Usûl-i Fıkhın Tarifi ¶3 (satır 47)
+### Usûl-i Fıkhın Tarifi ¶3 (satır 80)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -80,7 +80,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | خاص | خاص | ✓ özel | Belli bir anlam ya da sınırlı fertler için konmuş lafız. |
 | خاصه | خاصه | ✓ özellik | Tek bir hakikate özgü arazî küllî. |
 
-### Usûl-i Fıkhın Tarifi ¶4 (satır 47)
+### Usûl-i Fıkhın Tarifi ¶4 (satır 80)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶1 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶1 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -104,7 +104,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | كليه | كلي | ✓ küllî | Anlamı çok fert arasında ortak olmaya engel olmayan kavram. |
 | وجزءيه | جزءي | ✓ cüz'î | Anlamı ortaklığa engel olan kavram. |
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶2 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶2 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶3 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶3 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -137,7 +137,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶4 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶4 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶5 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶5 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -157,7 +157,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶6 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶6 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -170,7 +170,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶7 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶7 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -178,7 +178,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | والادله | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
 | والسنه | سنه | ✓ sünnet | Fıkıhta farz ve vâcip olmayan, sevap kazandıran fiil; usûlde Peygamberimizin söz, fiil ve takrirleri. |
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶8 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶8 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -196,7 +196,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 - فان قيل → İtiraz kalıbı; cevabı çoğunlukla "قلنا" ile gelir. (Türkçede: ✓ denilirse)
 - قلنا → Cevap kalıbı. (Türkçede: ✓ deriz) *Not:* Sıradan anlatımda "dedik" anlamına da gelir.
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶9 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶9 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -212,7 +212,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Bu İlmin Mertebesi ve İlimlere Nispeti ¶10 (satır 65)
+### Bu İlmin Mertebesi ve İlimlere Nispeti ¶10 (satır 141)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -220,7 +220,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | الجزءيه | جزءي | ✓ cüz'î | Anlamı ortaklığa engel olan kavram. |
 | محاله | ممتنع | ? (beklenen: mümteni, muhâl, imkânsız, aklen imkânsız) | Varlığı aklen düşünülemeyen. |
 
-### Usûlün Dört Kutup Üzerinde Dönmesi ¶1 (satır 107)
+### Usûlün Dört Kutup Üzerinde Dönmesi ¶1 (satır 220)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -232,7 +232,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Usûlün Dört Kutup Üzerinde Dönmesi ¶2 (satır 107)
+### Usûlün Dört Kutup Üzerinde Dönmesi ¶2 (satır 220)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -244,7 +244,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | والسنه | سنه | ✓ sünnet | Fıkıhta farz ve vâcip olmayan, sevap kazandıran fiil; usûlde Peygamberimizin söz, fiil ve takrirleri. |
 | والاجماع | اجماع | ✓ icmâ | Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı. |
 
-### Usûlün Dört Kutup Üzerinde Dönmesi ¶3 (satır 107)
+### Usûlün Dört Kutup Üzerinde Dönmesi ¶3 (satır 220)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -253,13 +253,13 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | وشروطه | شرط | ✓ şart | Bir şeyin varlığı kendisine bağlı olup mahiyetinden olmayan. |
 | واحكامه | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
-### Usûlün Dört Kutup Üzerinde Dönmesi ¶4 (satır 107)
+### Usûlün Dört Kutup Üzerinde Dönmesi ¶4 (satır 220)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
 | الاحكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
-### Usûlün Dört Kutup Üzerinde Dönmesi ¶5 (satır 107)
+### Usûlün Dört Kutup Üzerinde Dönmesi ¶5 (satır 220)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -267,13 +267,13 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | والسنه | سنه | ✓ sünnet | Fıkıhta farz ve vâcip olmayan, sevap kazandıran fiil; usûlde Peygamberimizin söz, fiil ve takrirleri. |
 | والاجماع | اجماع | ✓ icmâ | Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı. |
 
-### Usûlün Dört Kutup Üzerinde Dönmesi ¶6 (satır 107)
+### Usûlün Dört Kutup Üzerinde Dönmesi ¶6 (satır 220)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
 | الادله | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
 
-### Usûlün Dört Kutup Üzerinde Dönmesi ¶7 (satır 107)
+### Usûlün Dört Kutup Üzerinde Dönmesi ¶7 (satır 220)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -281,13 +281,13 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | شروط | شرط | ✓ şart | Bir şeyin varlığı kendisine bağlı olup mahiyetinden olmayan. |
 | وصفاتهما | صفه | ✓ sıfat | Zâtla kâim olan nitelik. Kelâmda zâtî, sübûtî, fiilî ayrımı vardır. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶1 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶1 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
 | الحكم | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶2 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶2 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -304,13 +304,13 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | والعزيمه | عزيمه | ✓ azîmet | Asıl hüküm. |
 | والرخصه | رخصه | ✓ ruhsat | Özür sebebiyle asıl hükümden farklı konan kolaylık. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶3 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶3 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
 | حكم | حكم | ? (beklenen: hüküm) | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶4 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶4 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -319,7 +319,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | والعله | عله | ✓ illet | Hükmün bağlandığı vasıf. Tarayıcı "فعله" (fiili) kelimesini de bununla karıştırır. |
 | والشرط | شرط | ✓ şart | Bir şeyin varlığı kendisine bağlı olup mahiyetinden olmayan. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶5 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶5 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -329,7 +329,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | حقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
 | ومجاز | مجاز | ✓ mecaz | Lafzın bir alâka ve karîneyle konulduğu anlamın dışında kullanılması. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶6 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶6 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -341,7 +341,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | حقيقته | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
 | ودليله | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶7 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶7 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -350,7 +350,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | والظاهر | ظاهر | ✓ zâhir | Usûlde sözün asıl maksadı olmadan anlamı açık olan lafız. Tercih ifadesi "zâhirü'r-rivâye" için kaliplar.yaml. |
 | والنص | نص | ✓ nas | Hanefî usûlünde sözün asıl maksadı olan açık anlam; geniş anlamda âyet ve hadis. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶8 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶8 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -358,7 +358,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | القياس | قياس | ✓ kıyas | Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak. |
 | احكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
-### Bütün Kısımların Dört Kutbun Altına Girmesi ¶9 (satır 136)
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶9 (satır 289)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -367,7 +367,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | الاجتهاد | اجتهاد | ✓ içtihat | Şer'î hükmü delillerinden çıkarmak için gücü sonuna kadar harcamak. |
 | احكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
-### Mukaddimeyle İlgisi ¶1 (satır 174)
+### Mukaddimeyle İlgisi ¶1 (satır 375)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -378,7 +378,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 **Tercih ve şerh kalıpları:**
 - ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
 
-### Mukaddimeyle İlgisi ¶2 (satır 174)
+### Mukaddimeyle İlgisi ¶2 (satır 375)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -386,14 +386,14 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | والدليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
 | السوفسطاءيه | سوفسطاءيه | ✓ sofestâiyye | Eşyanın hakikatini ya da bilinebilirliğini inkâr edenler. |
 
-### Mukaddimeyle İlgisi ¶3 (satır 174)
+### Mukaddimeyle İlgisi ¶3 (satır 375)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
 | خاصه | خاصه | ? (beklenen: hâssa, özellik) | Tek bir hakikate özgü arazî küllî. |
 | خاصه | خاص | ? (beklenen: hâs, has, özel) | Belli bir anlam ya da sınırlı fertler için konmuş lafız. |
 
-### Mukaddimeyle İlgisi ¶4 (satır 174)
+### Mukaddimeyle İlgisi ¶4 (satır 375)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -404,7 +404,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | الاجماع | اجماع | ✓ icmâ | Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı. |
 | والقياس | قياس | ✓ kıyas | Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak. |
 
-### Mukaddimeyle İlgisi ¶5 (satır 174)
+### Mukaddimeyle İlgisi ¶5 (satır 375)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
@@ -412,7 +412,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | القياس | قياس | ✓ kıyas | Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak. |
 | خاصيه | خاص | ✓ hâs | Belli bir anlam ya da sınırlı fertler için konmuş lafız. |
 
-### Mukaddimeyle İlgisi ¶6 (satır 174)
+### Mukaddimeyle İlgisi ¶6 (satır 375)
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|

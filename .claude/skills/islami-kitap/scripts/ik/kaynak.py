@@ -35,7 +35,8 @@ HAYIR = {"hayır", "hayir", "h", "false", "no", "0", "kapalı", "kapali", "yok"}
 KUTULAR = {"ayet", "hadis", "soz", "kavram", "dua", "siir", "alinti", "not", "uyari", "ortala", "arapca", "paralel"}
 KUTU_ESANLAM = {"âyet": "ayet", "söz": "soz", "şiir": "siir", "alıntı": "alinti", "uyarı": "uyari",
                 "arapça": "arapca", "ortali": "ortala", "ortalı": "ortala", "kuran": "ayet",
-                "iki_dilli": "paralel", "ikidilli": "paralel", "metin_tercume": "paralel", "tercume": "paralel"}
+                "iki_dilli": "paralel", "ikidilli": "paralel", "metin_tercume": "paralel", "tercume": "paralel",
+                "şerh": "izah", "serh": "izah", "açıklama": "izah", "aciklama": "izah", "îzah": "izah"}
 
 AR_HARF = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]")
 HARF = re.compile(r"[^\W\d_]", re.U)
@@ -250,6 +251,7 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
     paragraf = []
     p_bas = 0
     sayac = {"b": 0}
+    izah_acik = 0   # açık '::: izah' bölgesinin satırı (0: kapalı)
 
     def p_bitir():
         nonlocal paragraf
@@ -321,6 +323,12 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
                 k.hatalar.append(f"satır {no}: [^{fid}] dipnotu iki kez tanımlanmış")
             k.dipnotlar[fid] = [p for p in paralar if p[1]]
             continue
+        if s == ":::" and izah_acik:
+            p_bitir()
+            k.bloklar.append({"tur": "izah_son", "bas": izah_acik, "kisim": kisim, "satir": no})
+            izah_acik = 0
+            i += 1
+            continue
         m = re.match(r"^:::\s*([^\s|]+)\s*(.*)$", s)
         if m and s != ":::":
             p_bitir()
@@ -328,6 +336,17 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
             tur = KUTU_ESANLAM.get(tur, tur)
             arg = [a.strip() for a in re.split(r"(?<!\\)\|", m.group(2))] if m.group(2).strip() else []
             arg = [a.replace("\\|", "|") for a in arg]
+            if tur == "izah":
+                # Bölge: içi olağan biçimde ayrıştırılır (alt başlık, liste, tablo, resim, kutu); tek ':::' kapatır.
+                if izah_acik:
+                    k.hatalar.append(f"satır {no}: satır {izah_acik}'deki '::: izah' kapatılmadan yeni izah açılmış")
+                    k.bloklar.append({"tur": "izah_son", "bas": izah_acik, "kisim": kisim, "satir": no})
+                k.bloklar.append({"tur": "izah_bas", "baslik": " | ".join(arg), "kisim": kisim, "satir": no})
+                izah_acik = no
+                i += 1
+                continue
+            if tur == "paralel" and izah_acik:
+                k.hatalar.append(f"satır {no}: '::: paralel' izah içinde olamaz (satır {izah_acik}'deki izahı ':::' ile kapatın)")
             icerik = []
             i += 1
             kapandi = False
@@ -343,7 +362,7 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
             if not kapandi:
                 k.hatalar.append(f"satır {no}: '::: {tur}' kutusu ':::' ile kapatılmamış")
             if tur not in KUTULAR:
-                k.hatalar.append(f"satır {no}: bilinmeyen kutu türü '::: {tur}' (geçerli: {', '.join(sorted(KUTULAR))})")
+                k.hatalar.append(f"satır {no}: bilinmeyen kutu türü '::: {tur}' (geçerli: {', '.join(sorted(KUTULAR | {'izah'}))})")
                 continue
             k.bloklar.append(_kutu(k, tur, arg, icerik, no, kisim))
             continue
@@ -351,6 +370,10 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
         if m:
             p_bitir()
             sev = len(m.group(1))
+            if sev == 1 and izah_acik:
+                k.hatalar.append(f"satır {no}: satır {izah_acik}'deki '::: izah' bölüm başlığından önce ':::' ile kapatılmalı")
+                k.bloklar.append({"tur": "izah_son", "bas": izah_acik, "kisim": kisim, "satir": no})
+                izah_acik = 0
             metin = m.group(2)
             icindekiler = True
             if metin.endswith("{-}"):
@@ -453,6 +476,9 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
         paragraf.append(satir)
         i += 1
     p_bitir()
+    if izah_acik:
+        k.hatalar.append(f"satır {izah_acik}: '::: izah' bölgesi ':::' ile kapatılmamış")
+        k.bloklar.append({"tur": "izah_son", "bas": izah_acik, "kisim": kisim, "satir": n})
 
 
 def _paralel(k, arg, icerik, no, kisim):

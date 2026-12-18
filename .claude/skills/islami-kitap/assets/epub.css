@@ -45,6 +45,12 @@ aside.dipnot .dn-ar { font-family: "Amiri", serif; text-align: right; font-size:
 .kutu-baslik { font-size: 0.8em; letter-spacing: 0.12em; text-transform: uppercase; color: {{VURGU}}; margin-bottom: 0.35em; }
 .kutu.kavram, .kutu.not, .kutu.uyari { background: {{ZEMIN}}; padding: 0.7em 0.9em; border-left: 3px solid {{VURGU}}; }
 .kutu.kavram .kutu-baslik { text-transform: none; letter-spacing: 0; font-size: 1em; font-weight: bold; }
+.izah { margin: 1.6em 0; padding: 0 0 0.3em 0.9em; border-left: 2px solid {{VURGU}}; font-size: 0.96em; }
+.izah-bas { margin: 0 0 0.9em; padding: 0 0 0.45em; border-bottom: 1px solid #ccc; }
+.izah-etiket { font-size: 0.78em; letter-spacing: 0.2em; text-transform: uppercase; color: {{VURGU}}; text-indent: 0; margin: 0; }
+.izah-baslik { font-weight: bold; font-size: 1.08em; text-indent: 0; text-align: left; margin: 0.1em 0 0; }
+.izah h3 { font-style: normal; font-size: 0.86em; letter-spacing: 0.08em; text-transform: uppercase; color: {{VURGU}}; margin: 1.1em 0 0.35em; }
+.izah h3 + p, .izah-bas + p { text-indent: 0; }
 .kutu.dua { margin: 1.2em 4%; padding: 0.7em 0.9em; border: 1px solid #777; border-radius: 6px; }
 .kutu.dua .kutu-baslik { text-align: center; }
 .okunus { font-style: italic; margin: 0.3em 0; }

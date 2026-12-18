@@ -141,6 +141,10 @@ class MetinYazar:
                 self.yaz(f"[Resim: {self.d(b['aciklama'])}]", "")
         elif t == "kutu":
             self.kutu(b)
+        elif t == "izah_bas":
+            self.baslik("İZAH" + (": " + self.d(b["baslik"]) if b.get("baslik") else ""), "~")
+        elif t == "izah_son":
+            self.yaz("~" * 24, "")
         elif t == "paralel":
             if b.get("tr_baslik") or b.get("ar_baslik"):
                 self.yaz(" · ".join(x for x in (self.d(b.get("tr_baslik") or ""), self.d(b.get("ar_baslik") or "")) if x))
