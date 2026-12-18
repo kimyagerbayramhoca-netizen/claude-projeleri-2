@@ -49,7 +49,7 @@ etiketler: pcb, skill, kicad
 |---|---|---|
 | 2026-12-18 | Eksik kod tespit edildi; TX/RX zip'leri açılıp incelendi; `pcbkit.py`/`build.py` içlerinde de yok | Opus |
 | 2026-12-18 | TX/RX paketleri teslim kapısından geçirildi: tek kesin hata NTC'lerin CPL'de olmaması; LCSC uyarıları OKUBENI ile tutarlı | Opus |
-| 2026-12-18 | NTC düzeltmesi: TX CPL 71 → 72, RX 127 → 129 satır; OKUBENI'lere düzeltme notu. Kapı: ikisi de KALDI'sız, koşullu (elle: JLC dizgi önizlemesi, BOM stok/fiyat). Paketler kullanıcıya ve Drive'a gönderildi | Opus |
+| 2026-12-18 | NTC düzeltmesi: TX CPL 71 → 72, RX 127 → 129 satır; OKUBENI'lere düzeltme notu. Kapı: ikisi de KALDI'sız, koşullu (elle: JLC dizgi önizlemesi, BOM stok/fiyat). Paketler kullanıcıya dosya olarak gönderildi; Drive bağlayıcısının ~7 MB sınırı nedeniyle zip'ler (10 ve 14 MB) Drive'a yüklenemedi, Drive'da boş `ciktilar/` klasörü açıldı | Opus |
 
 ## Sıradaki adımlar
 1. **Kullanıcıdan:** referans kartın (12 V / 3 A PWM LED sürücü) üretildiği claude.ai sohbetindeki `uretim_paketi.zip`'i (içinde `pcbkit.py` + `build.py`) bulup yüklemesi.
