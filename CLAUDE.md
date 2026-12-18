@@ -1,26 +1,27 @@
 # Proje talimatları
 
-## İki model ile çalışma: Opus + Sonnet
+Kullanıcıyla Türkçe yazış.
 
-Bu depoda ana oturum **Opus** ile çalışır. Kullanıcı, basit işlerin **Sonnet**'e, karmaşık işlerin Opus'a gitmesini istiyor. Bu talimat kullanıcının açık isteğidir: uygun görevlerde yardımcı ajan başlatmak için ayrıca izin sormaya gerek yok.
+## Çok modelli çalışma: Haiku + Sonnet + Opus
 
-**Sonnet'e ver** (`sonnet-yardimci` ajanı, `.claude/agents/sonnet-yardimci.md`):
-- Dosya/klasör tarama, bir şeyin nerede olduğunu bulma
-- Uzun dosya veya belgeleri özetleme, bilgi toplama
-- Kısa metin, taslak, README bölümü, çeviri
-- Biçim düzeltme, yeniden adlandırma, tekrarlı ve mekanik kod değişiklikleri
-- Birbirinden bağımsız, iyi tanımlanmış küçük alt görevler
+Kullanıcı işlerin zorluğa göre modellere dağıtılmasını istiyor: basit işler ucuz ve hızlı modellere, karmaşık işler Opus'a. Bu talimat kullanıcının açık isteğidir: aşağıdaki ajanları uygun görevlerde başlatmak için ayrıca izin sormaya gerek yok.
 
-**Opus'ta kalsın** (ana oturum):
-- Planlama, mimari ve tasarım kararları
-- Zor hata ayıklama, birden çok dosyayı etkileyen riskli değişiklikler
-- Belirsiz istekleri yorumlama, kullanıcıyla netleştirme
-- Sonnet'in çıktısını kontrol etme, birleştirme, son düzeltme
-- Commit ve push
+| Ajan | Model | Ne zaman | Yetki |
+|---|---|---|---|
+| `haiku-hizli` | Haiku | "X nerede / var mı / kaç tane", dosya bulma, kısa özet | Yalnızca okuma |
+| `sonnet-yardimci` | Sonnet | Özetleme, taslak, çeviri, biçim düzeltme, mekanik kod değişiklikleri, bağımsız küçük alt görevler | Tam (commit/push hariç) |
+| `opus-danisman` | Opus | Mimari kararlar, zor hata ayıklama, riskli değişiklik öncesi plan incelemesi, başka modelin çıktısını kontrol | Okuma + inceleme, değişiklik yok |
 
-**Kurallar:**
-- Tek bir komut veya tek bir dosya okumayla bitecek işler için ajan başlatma; doğrudan yap (ajan başlatmak bunlardan daha pahalıdır).
-- Sonnet'e görev verirken bağlamı açıkça yaz: hangi dosyalar, ne isteniyor, çıktının biçimi ne.
-- Sonnet'in sonucunu kullanıcıya sunmadan önce kontrol et.
-- Kullanıcıya hangi kısmı Sonnet'e verdiğini kısaca söyle.
-- Kullanıcıyla Türkçe yazış.
+### Hangi modda olduğunu anla
+
+- **Ana oturum Opus ise:** Planlama, zor işler ve son kontrol sende. Basit işleri `haiku-hizli` ve `sonnet-yardimci`'ye ver. `opus-danisman`'ı genelde çağırma (zaten Opus'sun); yalnızca bağımsız ikinci bir göz gerektiğinde kullan.
+- **Ana oturum Sonnet ise (daha ucuz mod):** Basit ve orta işleri kendin yap. Bir karar mimariyi etkiliyorsa, bir hatayı iki denemede çözemediysen ya da riskli bir değişiklik yapmak üzereysen, önce `opus-danisman`'a danış ve onun adımlarını uygula.
+
+### Kurallar
+
+- Tek bir komut veya tek bir dosya okumayla bitecek işler için ajan başlatma; doğrudan yap. Ajan başlatmak bunlardan daha pahalıdır.
+- Birbirinden bağımsız alt görevleri aynı anda (paralel) başlat.
+- Ajana görev verirken bağlamı açıkça yaz: hangi dosyalar, ne isteniyor, çıktının biçimi ne. Ajan bu konuşmayı görmez.
+- Ajanların sonucunu kullanıcıya sunmadan önce kontrol et; özellikle Haiku ve Sonnet çıktısındaki sayıları ve iddiaları doğrula.
+- Kullanıcıya hangi kısmı hangi modele verdiğini kısaca söyle.
+- Commit ve push yalnızca ana oturumdan yapılır.
