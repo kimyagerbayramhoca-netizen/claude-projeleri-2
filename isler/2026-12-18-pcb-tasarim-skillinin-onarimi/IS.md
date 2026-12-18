@@ -36,25 +36,28 @@ etiketler: pcb, skill, kicad
   3. Pin türü önek eşleşmesi (BQ25798 INT güç girişi sanıldı) → pin türleri tek tek doğrulanmalı.
   4. Ped içi via lehim emer → küçük SMD pedlerin dışına alınmalı ya da "via plugging" seçilmeli.
   5. İç katman bakır kalınlığı siparişte ayrıca seçilmeli (0.5 oz varsayılanında ısınma).
+  6. CPL önek listesiyle süzülmemeli (`NTC` öneki listede olmadığı için TX'te NTC1, RX'te NTC1/NTC2 dizgiden düştü) → CPL, kartta `attr smd` olup `exclude_from_pos_files` olmayan bütün parçalardan üretilmeli; üretimden sonra "BOM'daki SMD ⊂ CPL" denetlenmeli.
 
 ## Kararlar
 | Tarih | Karar | Neden |
 |---|---|---|
 | 2026-12-18 | İş beklemeye alındı | Kullanıcı isteği: "sonra düzeltirsin" |
+| 2026-12-18 | NTC'lerin CPL'de olmaması hata; CPL'ye eklenerek `uretim_paketi_TX_2.zip` / `uretim_paketi_RX_2.zip` üretildi | Kullanıcı onayı: "NTC'ler hata, düzelt". Konum kart dosyasından, diğer bütün satırlarla birebir aynı dönüşümle (TX: X = x − 100, Y = 165 − y; RX: Y = 160 − y); R_0603 dönüş düzeltmesi gerektirmez. Yalnız CPL.csv ve OKUBENI.md değişti (betik: `kaynaklar/ntc_cpl_duzelt.py`) |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
 |---|---|---|
 | 2026-12-18 | Eksik kod tespit edildi; TX/RX zip'leri açılıp incelendi; `pcbkit.py`/`build.py` içlerinde de yok | Opus |
 | 2026-12-18 | TX/RX paketleri teslim kapısından geçirildi: tek kesin hata NTC'lerin CPL'de olmaması; LCSC uyarıları OKUBENI ile tutarlı | Opus |
+| 2026-12-18 | NTC düzeltmesi: TX CPL 71 → 72, RX 127 → 129 satır; OKUBENI'lere düzeltme notu. Kapı: ikisi de KALDI'sız, koşullu (elle: JLC dizgi önizlemesi, BOM stok/fiyat). Paketler kullanıcıya ve Drive'a gönderildi | Opus |
 
 ## Sıradaki adımlar
 1. **Kullanıcıdan:** referans kartın (12 V / 3 A PWM LED sürücü) üretildiği claude.ai sohbetindeki `uretim_paketi.zip`'i (içinde `pcbkit.py` + `build.py`) bulup yüklemesi.
    - Bulunamazsa: `pcbkit.py` SKILL.md Bölüm 8–9'a göre yeniden yazılır ve referans kartla test edilir (uzun iş).
 2. KiCad 7.0.11 + Freerouting kurulumu, iki tasarımda bağımsız DRC.
 3. `dogrula.py` yazılıp TX ve RX paketlerinde denenmesi (TX/RX zip'leri yeniden yüklenmeli).
-4. SKILL.md güncellemesi, paketleme, kullanıcıya teslim.
+4. SKILL.md güncellemesi (ders 6 dahil), paketleme, kullanıcıya teslim.
+5. **Kullanıcıdan (sipariş öncesi):** JLC sipariş ekranında dizgi önizlemesinde NTC'lerin yerini ve SOT/SOIC dönüşlerini kontrol etmek; BOM stok/fiyat tarihini not etmek.
 
 ## Açık sorular
 - `pcbkit.py` / `build.py` hangi sohbette veya dosyada?
-- TX'te `NTC1`, RX'te `NTC1` ve `NTC2` BOM'da ve SMD (`attr smd`, F.Cu) ama CPL'de yok: JLC dizmez. Bilinçli mi (elle lehim), hata mı? OKUBENI'deki elle lehim listesinde NTC yok. (teslim-kontrolu bulgusu, 2026-12-18)
