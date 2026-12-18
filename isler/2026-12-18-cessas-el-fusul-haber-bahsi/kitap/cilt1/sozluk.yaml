@@ -39,3 +39,11 @@ terimler:
     tr: [sıfat, vasıf, vasfı, vasıfta, vasıfları, vasfettiğimiz, nitelik]
     tanim: 'Haber bahsinde çoğunlukla râvilerin ve topluluğun nitelikleri (vasıf); kelâmdaki ilâhî sıfat anlamında değil.'
     tur: terim
+  - ar: [قلنا]
+    tr: [deriz, cevap, söyledik, dedik]
+    tanim: 'Cevap kalıbı; anlatım içinde "dedik, söyledik" anlamında da geçer.'
+    tur: kalip
+  - ar: [اتي, أتى]
+    tr: [getirmesinin, getirmesi, getirdi, geldi]
+    tanim: 'Fiil (getirmek/gelmek); "intehâ" kısaltması olan اهـ ile karışmasın.'
+    tur: kalip

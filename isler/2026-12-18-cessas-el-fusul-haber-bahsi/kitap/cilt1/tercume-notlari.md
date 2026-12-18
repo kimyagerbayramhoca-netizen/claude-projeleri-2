@@ -110,3 +110,11 @@ Okuma notları (dipnotta): "ونقلوا عنهم: أن العلم بكون ال
 Tahlil: الاجتهاد ✗ bilinçli (neşir hatası, "haber vermek" diye okundu). صفة için "vasıf" karşılıkları sözlüğe işlendi; "tutarsız" uyarısı aynı kelimenin çekimlerinden (vasıf/vasfı/vasıfta).
 
 `blok.py`'ye âyet dönüşümü eklendi: Türkçe dosyanın başlığındaki `ayet: s:a@k1-k2` satırları neşirdeki `{…} [سورة: n]` kalıplarının yerine sırayla konur.
+
+## III, 44–48 (Mesîh ve Zerdüşt haberlerine cevabın sonu; tevâtür bilgisinin zarûrî oluşu)
+
+Okuma notları (dipnotta): "وخبر إن العادة" (→ وجرت به العادة), İmruülkays paragrafındaki bozuk ibareler (delilin genel akışına göre tercüme). Âyet: Nisâ 4/157 (kelime 10–16).
+
+Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması değil) sözlüğe işlendi. İktibas adayı "ومن الناس من يقول" (Bakara 2/8) tesadüfî kalıp benzerliği.
+
+İzah aşaması için not: Cebrâil'in Dihye sûretinde görülmesi, İblîs'in Necidli ihtiyar ve Sürâka sûretine girmesi rivayetleri ile "Mesîh'in benzerliğinin başkasına bırakılması" rivayetinin kaynakları izahta Şâmile'den gösterilecek.
