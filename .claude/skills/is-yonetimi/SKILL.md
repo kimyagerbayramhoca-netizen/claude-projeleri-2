@@ -50,6 +50,7 @@ Alt klasörleri boş açma; ilk dosya gelince aç. Büyük ikili dosyaları (onl
 Beklemeye alınan işte, dönüldüğünde neye ihtiyaç olacağını (eksik dosya, kullanıcıdan beklenen) **Sıradaki adımlar**a mutlaka yaz.
 
 ## Kalite çıtası (her iş için)
+- **Teslimden önce `teslim-kontrolu` kapısı zorunludur** (`python3 -I .claude/skills/teslim-kontrolu/scripts/teslim_kontrol.py --is isler/<iş>`). KALDI varken teslim yok. Yazılım işlerinde baştan sona `yazilim-isi` akışını izle.
 - Teslimden önce çıktıyı kendin kontrol et: sayıları, iddiaları, dosyaların açıldığını doğrula. Doğrulayamadığını açıkça yaz.
 - Teslim dosyaları `ciktilar/` altında, müşteriye gidecek isimle (Türkçe karakter ve boşluk olmadan) durur.
 - Kullanıcıya çıktıyı dosya olarak gönder (telefondan açılabilsin); kısa bir özetle birlikte.
