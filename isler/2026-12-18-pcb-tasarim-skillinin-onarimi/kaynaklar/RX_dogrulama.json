@@ -1,0 +1,169 @@
+{
+ "3d": {
+  "bilesen": 138,
+  "modelli_bilesen": 138,
+  "modeli_eksik_bilesen": [],
+  "modelli_ayak_izi": 138,
+  "model_dosyasi": 37,
+  "step_model": 37,
+  "govdesiz_bom_disi": [
+   "FID1",
+   "FID2",
+   "FID3",
+   "JP1",
+   "JP2",
+   "MH1",
+   "MH2",
+   "MH3",
+   "MH4",
+   "MH5",
+   "NT1",
+   "NT2",
+   "NT3",
+   "TP1",
+   "TP10",
+   "TP11",
+   "TP12",
+   "TP13",
+   "TP14",
+   "TP15",
+   "TP16",
+   "TP17",
+   "TP18",
+   "TP19",
+   "TP2",
+   "TP20",
+   "TP3",
+   "TP4",
+   "TP5",
+   "TP6",
+   "TP7",
+   "TP8",
+   "TP9"
+  ],
+  "dosyasi_eksik": [],
+  "proje_disi_yol": [],
+  "kicad_yukleyici": {
+   "tamam": true,
+   "model_referansi": 138,
+   "donusen_dosya": 37,
+   "bos_donusum": []
+  },
+  "step_disa_aktarim": {
+   "bilesen": 138,
+   "eksik": []
+  },
+  "sonuc": "BAŞARILI"
+ },
+ "denetim": {
+  "tarih": "2026-11-20",
+  "kicad_drc": {
+   "ihlal": {},
+   "baglantisiz_ped": 0,
+   "dolgu_guncel": true
+  },
+  "erc": "kicad-cli netlisti + pin türleri: 0 hata (sürülmeyen güç girişi 0, çakışan çıkış 0, PWR_FLAG/güç çıkışı çakışması 0)",
+  "geometri": {
+   "aciklik_min_mm": {
+    "F.Cu": 0.2,
+    "In1.Cu": 0.2005,
+    "In2.Cu": 0.2016,
+    "B.Cu": 0.2005
+   },
+   "aciklik_ihlal": 0,
+   "kenar_min_mm": {
+    "F.Cu": 0.5,
+    "In1.Cu": 0.5,
+    "In2.Cu": 0.5,
+    "B.Cu": 0.5
+   },
+   "delik_delik_min_mm": 0.278,
+   "halka_via_min_mm": 0.1,
+   "halka_pth_min_mm": 0.15,
+   "acik_net": 0,
+   "yetim_bakir": 0,
+   "iz_90_kose": 4,
+   "iz_dar_aci": 0,
+   "ped_ici_via": {
+    "NT2.2": 1,
+    "Q1.1": 1,
+    "Q1.5": 12,
+    "Q2.5": 12,
+    "TP1.1": 1,
+    "TP13.1": 1,
+    "TP14.1": 1,
+    "TP15.1": 1,
+    "TP16.1": 1,
+    "TP20.1": 1,
+    "TP9.1": 1,
+    "U1.11": 1,
+    "U1.37": 1,
+    "U1.38": 1,
+    "U1.39": 1,
+    "U1.40": 1,
+    "U1.47": 1,
+    "U4.21": 1
+   }
+  },
+  "gerber": {
+   "eksik_katman": [],
+   "delik_excellon_kart": {
+    "excellon": 493,
+    "kart": 493
+   },
+   "dolgu_fark_yuzde": {
+    "F.Cu": 0.04,
+    "In1.Cu": 0.0,
+    "In2.Cu": 0.0,
+    "B.Cu": 0.0
+   },
+   "ep_pasta_yuzde": {
+    "Q7.5": [
+     "Vishay_PowerPAK_1212-8_Single",
+     4.72,
+     100.0
+    ],
+    "Q6.5": [
+     "Vishay_PowerPAK_1212-8_Single",
+     4.72,
+     100.0
+    ],
+    "Q2.5": [
+     "Vishay_PowerPAK_1212-8_Single",
+     4.72,
+     100.0
+    ],
+    "Q4.5": [
+     "Vishay_PowerPAK_1212-8_Single",
+     4.72,
+     100.0
+    ],
+    "U2.17": [
+     "HTSSOP-16-1EP_4.4x5mm_P0.65mm_",
+     17.0,
+     21.0
+    ],
+    "Q5.5": [
+     "Vishay_PowerPAK_1212-8_Single",
+     4.72,
+     100.0
+    ],
+    "Q1.5": [
+     "Vishay_PowerPAK_1212-8_Single",
+     4.72,
+     100.0
+    ],
+    "Q3.5": [
+     "Vishay_PowerPAK_1212-8_Single",
+     4.72,
+     100.0
+    ],
+    "U4.21": [
+     "QFN-20-1EP_3.5x3.5mm_P0.5mm_EP",
+     4.0,
+     62.0
+    ]
+   }
+  }
+ }
+}
