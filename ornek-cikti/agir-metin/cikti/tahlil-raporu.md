@@ -12,6 +12,7 @@ Sözlükler: Belâgat, Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid (17
 - İktibas adayı: 2
 - Birden çok karşılıkla çevrilen terim: 1
 - Tereddüt işareti: 2
+- İzahta müellife nispet edilip Arapçada karşılığı bulunmayan terim: 0
 
 ## Tereddütler
 

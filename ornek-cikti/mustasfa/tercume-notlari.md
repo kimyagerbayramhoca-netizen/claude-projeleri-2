@@ -197,6 +197,12 @@ Ek olarak:
 
 Açık kalan: Denetçi, Tâceddîn'in İbnü's-Salâh'a *Ref'u'l-hâcib*'de de cevap vermiş olabileceğini söyledi; bu yer açılmadı. Denetim bir uzman kontrolünün yerini tutmaz.
 
+**Kontrol noktaları.** Denetimden sonra izahlar için üç makine kontrolü ve bir onay kaydı kuruldu (`references/agir-metin.md` § Kontrol noktaları):
+
+- **Kaynak defteri** (`kaynak-defteri.yaml`): 18 kayıt. Her izah atfının dayandığı Arapça cümle ve Şâmile linki içinde. Sekiz kayıtta söz başkasınındır ve `soyleyen` ile işaretlendi: Şeyh Takıyyüddîn, Râzî, iman ehlinden, Yûsuf ed-Dımaşkî ve İmâdüddîn İbn Yûnus, İbnü's-Salâh (iki kayıt), Takıyyüddîn es-Sübkî, güvenilir kimseler. Bu defter denetim öncesi metne uygulandı. Sonuç: Semerkandî ve Sübkî atıflarındaki sayfa farkı kesin hata olarak yakalandı. Sübkî paragrafının söyleyeni ve İbnü's-Salâh'ın râvisi de uyarı olarak yakalandı.
+- **Müellife nispet taraması** (`tahlil`): Denetim öncesi metinde 5 satır buldu. "Ağaç" iki yerde geçiyordu, "mantık" da iki yerde; ikisi de denetçi bulgusuydu. "Sıfatları" ise yeni bir bulguydu: Gazâlî burada أوصاف der. Bu sonuncusu "vasıflar" diye düzeltildi. Ayrıca bir cümlede Gazâlî'nin kıyası "bir sonraki kısımda" saydığı açıkça yazıldı. Güncel metinde tarama boş. "Teşbih" bilinçli tasvir kelimesi olarak `sozluk.yaml`'da `izah_serbest`'e yazıldı.
+- **Uzman onayı:** Künyeye `uzman_onayi: gerekli` yazıldı. 12 kısmın (6 tercüme, 6 izah) hiçbiri onaylı değil. Bu yüzden PDF, kitapçık ve kapak TASLAK işaretli çıkar.
+
 ## 8. Açık tereddütler (3)
 
 1. **Kitabın başı, "el-mukaddimetü lehâ":** Zamir "kutuplar"a mı gidiyor, usûl ilmine mi? Metin "(kutuplar) için" diye çevrildi.

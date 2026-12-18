@@ -454,10 +454,11 @@ class HtmlYazar:
     def html(self):
         govde = "\n".join(self.belge())
         m = self.k.meta
+        filigran = '<div class="taslak-filigran">TASLAK</div>' if getattr(self.k, "taslak", False) else ""
         return (f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>{E(m["baslik"])}</title>'
                 f'<meta name="author" content="{E(m["yazar"] or m["hazirlayan"] or "")}">'
                 f'<meta name="description" content="{E(m["alt_baslik"] or "")}">'
-                f'<style>{self.css()}</style></head><body>{govde}</body></html>')
+                f'<style>{self.css()}</style></head><body>{filigran}{govde}</body></html>')
 
 
 def _sayfa_etiketleri(belge):

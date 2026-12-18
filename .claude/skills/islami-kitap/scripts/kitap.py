@@ -10,6 +10,7 @@ Kullanım:
   python3 -I kitap.py sesli <kitap.md> [--ses dfki] [--kari alafasy]  # sesli kitap (M4B + MP3)
   python3 -I kitap.py web <kitap.md>                # etkileşimli web kitap (cikti/web/index.html)
   python3 -I kitap.py tahlil <kitap.md>             # ağır metin: terim sözlüğü, iktibas, tereddüt raporu
+  python3 -I kitap.py onay <kitap.md> [--kaydet --tur izah --kisim "…" --uzman "…"]  # uzman onay kaydı
 
 Çıktılar kitap.md'nin yanındaki cikti/ klasörüne yazılır.
 """
@@ -336,8 +337,42 @@ def komut_tahlil(a):
     print(f"  {say['birim']} birim, {say['terim']} terim eşleşmesi; {say['eksik']} terim karşılıksız, "
           f"{say['tutarsiz']} terim tutarsız, {say['tercih']} tercih/kalıp ifadesi, "
           f"{say['iktibas']} iktibas adayı, {say['tereddut']} tereddüt")
+    if say["nispet"]:
+        print(f"  • izahta müellife nispet: {say['nispet']} terimin Arapçası açıklanan metinde yok; raporun "
+              "'İzahta müellife nispet' bölümüne bakın")
     if say["eksik"] or say["tutarsiz"] or say["tereddut"]:
         print("  • Raporu okuyun: ✗ satırları ya düzeltin ya bilinçli tercihse kitap klasöründeki sozluk.yaml'a işleyin.")
+    return 0
+
+
+def komut_onay(a):
+    """Uzman onayı: kısımların durumunu listeler; --kaydet ile bir kısmın onayını (güncel özetiyle) yazar."""
+    from ik import onay
+    yol = Path(a.kitap).resolve()
+    k = kaynak.oku(yol, cevrimdisi=True)
+    if a.kaydet:
+        if not (a.kisim and a.tur and a.uzman):
+            print("--kaydet için --tur, --kisim ve --uzman gerekir")
+            return 1
+        try:
+            r = onay.kaydet(k, a.tur, a.kisim, a.uzman, "duzeltme" if a.duzeltme else "onaylandi", a.not_ or "")
+        except ValueError as e:
+            print(f"✗ {e}")
+            return 1
+        print(f"Kaydedildi: {r['tur']} · {r['kisim']} · {r['uzman']} · {r['durum']} · özet {r['ozet']}")
+        k = kaynak.oku(yol, cevrimdisi=True)
+    if not onay.gerekli_mi(k):
+        print("Not: künyede 'uzman_onayi: gerekli' yok; onay kaydı tutulur ama çıktılara TASLAK işareti basılmaz.")
+    satirlar = onay.durumlar(k)
+    if not satirlar:
+        print("Onaya tabi kısım yok.")
+        return 0
+    isaret = {"onaylı": "✓", "değişti": "!", "düzeltme": "✗", "bekliyor": "·"}
+    for b, r, d in satirlar:
+        ek = f" — {r.get('uzman')}, {r.get('tarih')}" if r else ""
+        print(f"  {isaret[d]} [{b['tur']}] {b['kisim']} (satır {b['satir']}, özet {b['ozet']}): {d}{ek}")
+    n = sum(1 for x in satirlar if x[2] == "onaylı")
+    print(f"{n}/{len(satirlar)} kısım onaylı" + ("" if n == len(satirlar) else "; kitap TASLAK sayılır"))
     return 0
 
 
@@ -398,6 +433,15 @@ def main():
     th.add_argument("kitap")
     th.add_argument("--cevrimdisi", action="store_true")
     th.set_defaults(f=komut_tahlil)
+    on = alt.add_parser("onay", help="uzman onayı: kısımların durumu; --kaydet ile onay yazar")
+    on.add_argument("kitap")
+    on.add_argument("--kaydet", action="store_true", help="bir kısmın onayını yaz (yalnız uzman onay verdiyse)")
+    on.add_argument("--tur", choices=["tercume", "izah", "bolum"])
+    on.add_argument("--kisim", help="kısmın adı, listede göründüğü gibi")
+    on.add_argument("--uzman", help="onaylayan uzmanın adı")
+    on.add_argument("--duzeltme", action="store_true", help="onay yerine düzeltme isteği kaydet")
+    on.add_argument("--not", dest="not_", help="uzmanın notu")
+    on.set_defaults(f=komut_onay)
     bl = alt.add_parser("boylar", help="kitap boylarını ve cilt türlerini listeler")
     bl.set_defaults(f=komut_boylar)
     a = p.parse_args()

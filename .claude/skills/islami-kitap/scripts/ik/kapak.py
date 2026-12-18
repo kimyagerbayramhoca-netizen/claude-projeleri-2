@@ -187,6 +187,8 @@ class KapakYazar:
                 kat.append(f'<div class="katki">{et}: {_e(tipografi(m[an]))}</div>')
         yayin = f'<div class="yayinevi">{_e(m["yayinevi"])}</div>' if m.get("yayinevi") else ""
         cer = min(w, h) * 0.055
+        if getattr(self.k, "taslak", False):
+            arka += '<div class="taslak-serit">TASLAK · uzman onayı bekleniyor</div>'
         return (f'<div class="on" style="width:{w}mm;height:{h}mm">{arka}'
                 f'<div class="cerceve" style="inset:{cer}mm"></div><div class="cerceve ic" style="inset:{cer + 1.6}mm"></div>'
                 f'<div class="on-ic" style="padding:{cer + 10}mm {cer + 8}mm {cer + 9}mm">'
@@ -272,6 +274,9 @@ body {{ font-family: "{self.font}", serif; color: {self.yazi}; }}
 .kulak {{ font-size: 8.6pt; line-height: 1.45; }}
 .kulak .kulak-ic {{ position: absolute; inset: 22mm 9mm 20mm; text-align: justify; hyphens: auto; }}
 .cizgi {{ position: absolute; background: #fff; mix-blend-mode: difference; }}
+.taslak-serit {{ position: absolute; left: -20mm; right: -20mm; top: 42%; z-index: 5; transform: rotate(-24deg);
+  background: rgba(255,255,255,.88); color: #000; text-align: center; font-size: 11pt; font-weight: bold;
+  letter-spacing: .18em; padding: 2.2mm 0; border-top: .4mm solid #000; border-bottom: .4mm solid #000; }}
 """
 
     def kirim(self, xler, sayfa_h, pay):

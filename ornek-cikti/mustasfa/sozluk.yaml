@@ -23,3 +23,6 @@ terimler:
     tr: [illet, gerekçe]
     tanim: Hükmün bağlandığı vasıf. Tarayıcı "فعله" (fiili) kelimesini de bununla karıştırır.
     belirsiz: true
+
+# İzahta müellife nispet sınamasında sorulmayan kelimeler: açıklayanın tasvir kelimeleri (tahlil § İzahta müellife nispet).
+izah_serbest: [teşbih]

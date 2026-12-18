@@ -89,9 +89,46 @@ Ağır metin karşılıklı sayfada lafzî kalır. Okuyucu metni yine de takip e
 
 **Sayfa ekonomisi:** Paralel her zaman sol sayfadan başlar. Bu yüzden ardından paralel gelen bir izah çift sayıda sayfa tutmalıdır. Tutmazsa `yap` boş kalan sayfayı `not:` olarak bildirir. Bunu dolgu yazarak kapatma. Kaynaklı bir paragraf ekle ya da metni kısalt. İzahlar kitabı kalınlaştırır. Tel dikiş uyarısı çıkarsa `cilt: amerikan` seç.
 
-**Denetim:** İzah tercümeden ayrı bir metindir. `tahlil` izahı saymaz. Bağımsız denetim ajanı izahı da okuyacaksa istemine şunu ekle: "izahlardaki nispetler ve 'bize göre' işaretleri". Denetim yapılmadıysa `tercume-notlari.md`'de bunu açıkça belirt.
+**Denetim:** İzah tercümeden ayrı bir metindir. `tahlil` terim taramasında izahı saymaz; izah için aşağıdaki kontrol noktaları vardır. Bağımsız denetim ajanı izahı da okuyacaksa istemine şunu ekle: "izahlardaki nispetler, 'bize göre' işaretleri, müellifin Arapçasında olmayan bir şeyin ona yüklenip yüklenmediği". Denetim yapılmadıysa `tercume-notlari.md`'de bunu açıkça belirt.
 
 Örnek: `ornek-cikti/mustasfa/` (Gazâlî, *el-Mustasfâ*, girişin altı kısmı: 6 izah, 2 şema, Terimler Sözlüğü).
+
+## Kontrol noktaları
+
+Bunlar Mustasfâ izahlarının bağımsız denetiminde bulunan hata türlerinden çıkarıldı: yanlış nispet, nakledenle söyleyenin karışması, müellife metninde olmayan kelimenin yüklenmesi. İlk üçünü makine yakalar. Onay kaydı ise yayın kapısıdır.
+
+**1. Kaynak defteri** (`kaynak-defteri.yaml`, kitap klasöründe; `denetle` ve `yap` okur). İzahtaki her atıf için bir kayıt tutulur: eser, yer (izahta yazıldığı gibi), yazar, Şâmile linki ve dayanılan Arapça cümle (`alinti`, Şâmile'den aynen). Defter varken kaydı olmayan atıf **kesin hata** verir. Bir sayfa aralığı değişirse de atıf düşer; Semerkandî'nin s. 201'i böyle yakalanırdı. İzahta atıf var da defter yoksa uyarı verilir. Örnek: `ornek-cikti/mustasfa/kaynak-defteri.yaml`.
+
+```yaml
+kayitlar:
+  - eser: "Tabakâtü'ş-Şâfiiyye"
+    yer: "VI, 253–256"
+    yazar: Tâceddîn es-Sübkî
+    link: [https://shamela.ws/book/6739/2176, https://shamela.ws/book/6739/2179]
+    alinti: "… فكتب إلي الجواب بما نصه … واللائق بابن الصلاح وأمثاله أن يشكر الله …"
+    soyleyen: Takıyyüddîn es-Sübkî
+```
+
+**2. Nakil uyarısı** (aynı defterden). Alıntıda «قال، حكى، نقل، سمعت، روى، كتب إليّ» gibi bir kelime geçiyorsa söz başkasının olabilir. Bu durumda asıl söyleyen `soyleyen:` ile yazılır. Söz yazarın kendi anlatımıysa `nakil: yok` yazılır. `soyleyen` yazılmışsa o ad, atfın geçtiği paragrafta da geçmelidir; geçmiyorsa uyarı verilir: "söz yanlış kişiye nispet edilmiş olabilir". Sübkî'nin babasının mektubu, İbnü's-Salâh'ın İbn Yûnus'tan duyması ve İbn Bedrân'ın "sikât"tan nakli bu türdendi.
+
+**3. Müellife nispet taraması** (`tahlil` raporunun "İzahta müellife nispet" bölümü). Taranan cümleler:
+- "Ne yapıyor?" ve "Akış" altındaki her cümle;
+- öteki alt başlıklarda müellifin adı (`muellif_kisa`) geçen cümle.
+
+Bu cümlelerdeki terimlerin Arapça karşılığı, izahın açıkladığı iki dilli metinde aranır. "Sıradaki kısım" notu ve "sonraki kısım" diyen cümle sonraki iki dilli kısımla karşılaştırılır. Karşılık yoksa satır raporlanır. Sayılmayanlar: "Bize göre" içeren birim, parantezli sayfa atfı ya da "(bk. …)" taşıyan cümle. Terimler bütün sözlüklerden ve `assets/sozluk/genel.yaml`'dan gelir. Bu sözlükte izahçının sık kullandığı benzetme kelimeleri bulunur (ağaç, mantık, felsefe, sultan…); tercüme taramasına katılmaz. Terimin yalnız teknik yazılışı aranır, "gerekçe" gibi gündelik eş anlamlılar aranmaz. Şapkalı yazılış şapkasıyla aranır (hâdis ≠ hadis). Bilinçli kullanılan tasvir kelimeleri kitabın `sozluk.yaml`'ına `izah_serbest: [teşbih]` diye yazılır. Mustasfâ'nın denetim öncesi metninde bu tarama "ağaç" (×2), "mantık" (×2) ve "sıfat" (metinde أوصاف) satırlarını buldu. Rapor kesin hüküm değildir; satır satır bakılır.
+
+**4. Uzman onay kaydı** (`kitap.py onay`). Künyede `uzman_onayi: gerekli` yazan kitapta onaya tabi kısımlar şunlardır: her iki dilli kutu (dipnotlarıyla), her izah; ikisi de yoksa her `#` bölüm. `kitap.py onay kitap.md` kısımları durumlarıyla listeler: onaylı, değişti, düzeltme, bekliyor. Onay, kısmın metninden hesaplanan bir özetle `onay.yaml`'a yazılır:
+
+```
+kitap.py onay kitap.md --kaydet --tur izah --kisim "Usûlün Dört Kutbu" --uzman "Ad Soyad" [--duzeltme] [--not "…"]
+```
+
+Onaydan sonra kısımda tek harf değişse özet tutmaz ve onay düşer. Bir kısım onaysız kaldıkça kitap TASLAK sayılır:
+- PDF'in ve kitapçığın her sayfasına soluk "TASLAK" filigranı basılır.
+- Dış kapağa "TASLAK · uzman onayı bekleniyor" şeridi konur.
+- Bütün biçimlerin ön kısmına bir uyarı kutusu girer (Word, EPUB, web, TXT ve sesli kitap dahil).
+
+**Claude onay yazmaz.** `--kaydet`, yalnız kullanıcı bir uzmanın o kısmı onayladığını açıkça söylediğinde ve uzmanın adıyla çalıştırılır. Claude'un kendi denetimi ya da denetim ajanının sonucu onay sayılmaz.
 
 ## Sınırlar
 

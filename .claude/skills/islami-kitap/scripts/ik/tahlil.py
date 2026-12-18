@@ -97,9 +97,10 @@ def sozluk_yukle(alanlar=None, kitap_klasoru=None):
     import yaml
     terimler, adlar = {}, {}
     dosyalar = sorted(SOZLUK_KLASORU.glob("*.yaml"))
+    istenen = {a.strip().lower() for a in alanlar} if alanlar else set()
     if alanlar:
-        istenen = {a.strip().lower() for a in alanlar}
         dosyalar = [f for f in dosyalar if f.stem in istenen or f.stem == "kaliplar"]
+    dosyalar = [f for f in dosyalar if f.stem != "genel" or "genel" in istenen]  # yalnız izah sınaması ister
     yerel = Path(kitap_klasoru) / "sozluk.yaml" if kitap_klasoru else None
     if yerel and yerel.exists():
         dosyalar.append(yerel)
@@ -222,9 +223,131 @@ def tahlil(k, cevrimdisi=False):
                 sonuc["kullanim"].setdefault(t.ad, []).append((ad, frozenset(karsilik)))
         iktibas = kd.tara(ar) if kd else []
         sonuc["birimler"].append({"ad": ad, "satir": satir, "terimler": bulunan, "iktibas": iktibas})
+    sonuc["nispet"] = nispet_tara(k)
     ham = (k.kaynak_dosya.read_text(encoding="utf-8") if k.kaynak_dosya else "").splitlines()
     sonuc["tereddut"] = [(i, m.group(1).strip()) for i, s in enumerate(ham, 1) for m in TEREDDUT_RE.finditer(s)]
     return sonuc
+
+
+# ---------------------------------------------------------------- izahta müellife nispet
+
+CUMLE = re.compile(r"(?<=[.!?…])\s+(?=[A-ZÇĞİÖŞÜÂÎÛ\"“«(*])")
+KAYNAKLI = re.compile(r"\([^()]*\d[^()]*\)|\bs\.\s*\d|\(bk\.")
+MUELLIF_BOLUMLERI = ("ne yapıyor", "ne yapiyor", "akış", "akis")
+
+
+def muellif_adi(k):
+    """İzahta müellifi anan kısa ad: künyedeki 'muellif_kisa', yoksa yazarın son kelimesi (el-Gazâlî → Gazâlî)."""
+    ad = str(k.meta.get("muellif_kisa") or "").strip()
+    if not ad:
+        son = (str(k.meta.get("yazar") or "").split() or [""])[-1]
+        ad = re.sub(r"^(?:el|es|en|et|er|ez|eş|ed|ed)[-‑]", "", son)
+    return ad
+
+
+def _teknik_bicimler(t):
+    """Terimin teknik yazılışları: ilk karşılık ve onun yazım çeşitleri. "gerekçe" gibi gündelik eş anlamlılar sayılmaz."""
+    if not t.tr:
+        return []
+    ana = tr_sade(t.tr[0])[:4]
+    return [(tr, d) for tr, d in t.tr_desenler if len(tr) > 3 and tr_sade(tr)[:4] == ana]
+
+
+def serbest_kelimeler(klasor):
+    """Kitabın sozluk.yaml'ındaki 'izah_serbest' listesi: izahta müellife nispet edilse de sorulmayan kelimeler."""
+    import yaml
+    yol = Path(klasor) / "sozluk.yaml"
+    if not yol.exists():
+        return set()
+    d = yaml.safe_load(yol.read_text(encoding="utf-8")) or {}
+    return {tr_sade(x) for x in _liste(d.get("izah_serbest"))}
+
+
+def nispet_tara(k):
+    """İzahta müellife nispet edilen cümlelerde geçen terimin Arapçası, izahın açıkladığı iki dilli metinde var mı?
+
+    Müellife nispet edilen cümle: "Ne yapıyor?" ve "Akış" altındaki her cümle; öteki alt başlıklarda müellifin adı
+    geçen cümle. "Bize göre" içeren birim ve parantezli kaynak ya da sayfa atfı taşıyan cümle sayılmaz. "Sıradaki"
+    diye başlayan not kutusu bir sonraki iki dilli kısımla karşılaştırılır.
+    Dönen: [(izah, satır, Türkçe terim, [beklenen Arapça], cümle)]
+    """
+    from .defter import izah_bolgeleri, metin_birimleri
+    from .satir import duz
+    bolgeler = izah_bolgeleri(k)
+    if not bolgeler:
+        return []
+    alanlar = [f.stem for f in SOZLUK_KLASORU.glob("*.yaml") if f.stem != "kaliplar"]
+    terimler, _ = sozluk_yukle(alanlar, k.klasor)
+    serbest = serbest_kelimeler(k.klasor)
+    bicimler = {}  # Türkçe yazılış → (desen, [Arapça desenler], [Arapça yazılışlar])
+    for t in terimler:
+        if t.tur != "terim" or t.belirsiz:
+            continue
+        for tr, d in _teknik_bicimler(t):
+            st = tr_sade(tr)
+            if st in serbest:
+                continue
+            if re.search("[âîû]", tr.lower()):  # şapkalı yazılış şapkasıyla aranır: hâdis ≠ hadis
+                d = re.compile(r"(?<![a-zçğıöşüâîû])" + re.escape(tr.lower().replace("’", "'")))
+            g = bicimler.setdefault(st, (tr, d, [], []))
+            g[2].extend(t.desenler)
+            g[3].extend(a for a in t.ar if a not in g[3])
+    ad = tr_sade(muellif_adi(k))
+    out = []
+
+    def ar_metni(p):
+        return " " + ar_sade(" ".join(p["ar"])) + " " if p else ""
+
+    for bolge in bolgeler:
+        if not bolge["paralel"]:
+            continue
+        onceki, sonraki = ar_metni(bolge["paralel"]), ar_metni(bolge.get("sonraki"))
+        gorulen = set()
+        for satir, ham, alt, blok in metin_birimleri(bolge, blok_da=True):
+            duz_ = duz(ham, k)
+            if "bize göre" in tr_sade(duz_):
+                continue
+            sirada = blok["tur"] == "kutu" and tr_sade(blok.get("baslik") or "").startswith("sıradaki")
+            ar = sonraki if sirada else onceki
+            if not ar:
+                continue
+            muellif_bolumu = tr_sade(alt).startswith(MUELLIF_BOLUMLERI) and not sirada
+            if not muellif_bolumu and KAYNAKLI.search(duz_):
+                continue  # "Neden önemli?" gibi bölümlerde kaynak gösterilmiş paragraf başka âlimin sözünü aktarır
+            for cumle in CUMLE.split(duz_):
+                c = tr_sade(cumle)
+                c_sapkali = cumle.replace("İ", "i").replace("I", "ı").lower().replace("’", "'")
+                if KAYNAKLI.search(cumle) or not (muellif_bolumu or (ad and ad in c)):
+                    continue
+                ar_c = sonraki if ("sonraki kısım" in c and sonraki) else ar
+                # aynı yerde daha uzun bir yazılış varsa (icmâlî ⊃ icmâ) kısası sayılmaz
+                eslesen = [(m.start(), m.end(), st, m.string) for st, (tr, d, _, _) in bicimler.items()
+                           for m in d.finditer(c_sapkali if re.search("[âîû]", tr.lower()) else c)]
+                eslesen = [e[:3] for e in eslesen if _kelime_sonu(e[3], e[1]) and not any(
+                    o[0] <= e[0] and e[1] < o[1] and o[3] is e[3] for o in eslesen)]
+                for _, _, st in eslesen:
+                    tr, _, desenler, arlar = bicimler[st]
+                    if (bolge["baslik"], st) in gorulen or any(d.search(ar_c) for d in desenler):
+                        continue
+                    gorulen.add((bolge["baslik"], st))
+                    out.append((bolge["baslik"] + (" (sıradaki kısım notu)" if sirada else ""), satir, tr, arlar,
+                                cumle.strip()))
+    return out
+
+
+TR_EKLER = ("", "ı", "i", "u", "ü", "a", "e", "ın", "in", "un", "ün", "nın", "nin", "nun", "nün", "yı", "yi", "yu",
+            "yü", "ya", "ye", "da", "de", "ta", "te", "dan", "den", "tan", "ten", "la", "le", "yla", "yle", "lar", "ler",
+            "ları", "leri", "dır", "dir", "dur", "dür", "tır", "tir", "tur", "tür", "sı", "si", "su", "sü", "ları",
+            "nı", "ni", "nu", "nü", "na", "ne", "nda", "nde", "ndan", "nden", "yla", "ıyla", "iyle", "uyla", "üyle",
+            "ının", "inin", "unun", "ünün", "ına", "ine", "una", "üne", "ını", "ini", "unu", "ünü", "ıdır", "idir",
+            "sıyla", "siyle", "larını", "lerini", "larına", "lerine", "ndır", "ndir", "dır.", "lardır", "lerdir")
+
+
+def _kelime_sonu(c, son):
+    """Eşleşmeden sonra kelime ya bitiyor ya bilinen bir ekle devam ediyor mu (icmâ-lî gibi yapım eki değil)?"""
+    m = re.match(r"[a-zçğıöşüâîû’']*", c[son:])
+    ek = m.group(0).lstrip("’'") if m else ""
+    return ek in TR_EKLER or len(ek) > 6
 
 
 def rapor_yaz(k, s, yol: Path):
@@ -254,7 +377,19 @@ def rapor_yaz(k, s, yol: Path):
           f"- Tercih ve şerh kalıbı: {tercih}",
           f"- İktibas adayı: {ikt}",
           f"- Birden çok karşılıkla çevrilen terim: {len(tutarsiz)}",
-          f"- Tereddüt işareti: {len(s['tereddut'])}", ""]
+          f"- Tereddüt işareti: {len(s['tereddut'])}",
+          f"- İzahta müellife nispet edilip Arapçada karşılığı bulunmayan terim: {len(s.get('nispet') or [])}", ""]
+    if s.get("nispet"):
+        t += ["## İzahta müellife nispet", "",
+              f"Aşağıdaki terimler izahta {muellif_adi(k)}'ye nispet edilen bir cümlede geçiyor (\"Ne yapıyor?\", \"Akış\" ya da "
+              "müellifin adının geçtiği cümle), fakat Arapça karşılığı izahın açıkladığı iki dilli metinde yok. Kelime "
+              "müellifin değil açıklayanınsa cümleyi buna göre kurun (\"*Bize göre:*\" ya da başka bir kaynağa nispet); "
+              "müellifin başka bir yerdeki sözüyse sayfasını verin.", "",
+              "| İzah | Satır | Türkçe | Beklenen Arapça | Cümle |", "|---|---|---|---|---|"]
+        for iz, satir, tr, ar, cumle in s["nispet"]:
+            kisa = cumle if len(cumle) < 160 else cumle[:157] + "…"
+            t.append(f"| {iz} | {satir} | {tr} | {'، '.join(ar)} | {kisa.replace('|', '/')} |")
+        t.append("")
     if s["tereddut"]:
         t += ["## Tereddütler", "", "| Satır | Not |", "|---|---|"]
         t += [f"| {n} | {m.replace('|', '/')} |" for n, m in s["tereddut"]]
@@ -294,4 +429,5 @@ def rapor_yaz(k, s, yol: Path):
             t += ["Sözlükte eşleşen terim ve iktibas yok.", ""]
     yol.write_text("\n".join(t) + "\n", encoding="utf-8")
     return {"birim": len(s["birimler"]), "terim": sum(len(b["terimler"]) for b in s["birimler"]),
-            "eksik": eksik, "tercih": tercih, "iktibas": ikt, "tutarsiz": len(tutarsiz), "tereddut": len(s["tereddut"])}
+            "eksik": eksik, "tercih": tercih, "iktibas": ikt, "tutarsiz": len(tutarsiz), "tereddut": len(s["tereddut"]),
+            "nispet": len(s.get("nispet") or [])}

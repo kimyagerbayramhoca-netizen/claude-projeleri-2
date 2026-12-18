@@ -19,6 +19,7 @@ renk: siyah
 dipnot_numara: surekli
 saygi_bicimi: kisaltma
 sozluk: [usul, mantik, kelam, fikih]
+uzman_onayi: gerekli
 arka_kapak: "İmam Gazâlî, el-Mustasfâ'ya usûl-i fıkhı tarif ederek, onu ilimler arasındaki yerine koyarak ve bütün meselelerini dört kutba bağlayarak başlar: meyve olan hükümler, meyve veren deliller, meyve devşirme yolları ve devşiren müçtehid. Bu kitapçık, eserin bu giriş kısmını Arapçasıyla karşılıklı olarak kademeli bir yöntemle tercüme eder ve güç yerleri usûl kitaplarıyla karşılaştırır."
 kapak_desen: yildiz
 lugatce_baslik: "Terimler Sözlüğü"
@@ -189,7 +190,7 @@ Usûlü ilimler haritasına yerleştirir. İlimleri aklî ve dînî, her birini 
 
 1. **Tasnif.** Aklî ilimler (tıp, hesap, hendese) bu kitabın konusu değildir. Dînî ilimler: kelâm, fıkıh ve usûlü, hadis, tefsir ve bâtın ilmi.
 2. **Ölçüt: bakılan şeyin genişliği.** Müfessir yalnız Kitab'ın anlamına, muhaddis yalnız Sünnet'in sübût yoluna, fakih yalnız fiilin hükmüne, usûlcü yalnız delillere bakar. Mütekellim ise en umumi olana, mevcuda bakar.
-3. **Mütekellimin yolu.** Mevcuttan başlar: kadîm ve hâdis, cevher ve araz; sonra kadîmin birliği ve sıfatları; sonra fiilin, âlemin ve peygamber göndermenin O'nun hakkında caiz oluşu; en sonda peygamberin doğruluğunun mucizeyle bilinmesi.
+3. **Mütekellimin yolu.** Mevcuttan başlar: kadîm ve hâdis, cevher ve araz; sonra kadîmin birliği ve ona vâcib olan vasıflar; sonra fiilin, âlemin ve peygamber göndermenin O'nun hakkında caiz oluşu; en sonda peygamberin doğruluğunun mucizeyle bilinmesi.
 4. **Aklın sınırı.** Akıl peygamberin doğruluğuna delâlet edince "kendini azleder": Âhiret gibi tek başına idrak edemediği, fakat imkânsız da görmediği şeyleri peygamberden kabul eder.
 5. **Sonuç.** Kelâm diğer ilimlerin mebde'lerini (Kitab'ı, Sünnet'i ve Resûl'ün doğruluğunu) ispat eder. Usûlcü bunlardan birini, Resûl'ün sözünü alır ve onun hükümlere delâletine bakar.
 6. **Neden Resûl'ün sözü?** Usûlcünün bakışı Resûl'ün sözünü aşmaz: Kitap onun sözünden işitilir, icmâ onun sözüyle sabit olur. Resûl'ün sözünün doğruluğu ve hüccet oluşu ise kelâmda sabit olur.
@@ -276,7 +277,7 @@ Usûlcünün amacından, yani hükümleri delillerden iktibas etmekten yola çı
 
 ### Neden önemli?
 
-**Kıyas nerede?** Gazâlî kıyası meyve veren deliller arasında değil, devşirme yolları arasında sayar. Zerkeşî bunun İmâmü'l-Haremeyn ve İlkiyâ ile birlikte Gazâlî'nin görüşü olduğunu, kendisinin ise kıyası usûlün delillerinden saydığını belirtir (bk. tercümedeki dipnot).
+**Kıyas nerede?** Gazâlî bir sonraki kısımda kıyası meyve veren deliller arasında değil, devşirme yolları arasında sayar: kıyas, lafzın ma'kûlünden doğar. Zerkeşî bunun İmâmü'l-Haremeyn ve İlkiyâ ile birlikte Gazâlî'nin görüşü olduğunu, kendisinin ise kıyası usûlün delillerinden saydığını belirtir (bk. tercümedeki dipnot).
 
 **Sıraya itiraz.** Tûfî, ağaç meyveden önce geldiğine göre önce delillerin anlatılması gerektiği itirazını kaydeder ve Gazâlî'nin "talep edilen meyve odur" sözüyle buna cevap verdiğini söyler (bk. tercümedeki dipnot). Tûfî aynı yerde, İbn Kudâme'nin *Ravza*'sının da hükmün hakikati ve kısımlarıyla başladığını, sonra delillere, dile, kıyasa, müçtehide ve tercihe geçtiğini anlatır (*Şerhu Muhtasari'r-Ravza*, I, 98).
 

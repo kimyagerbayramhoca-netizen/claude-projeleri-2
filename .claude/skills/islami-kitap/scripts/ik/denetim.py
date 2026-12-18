@@ -114,6 +114,11 @@ def denetle(k):
             onceki = izah_oncesi
     if not any(b["tur"] == "baslik" and b["seviye"] == 1 for b in k.bloklar):
         bulgular.append("kitapta hiç '#' bölüm başlığı yok: içindekiler ve üst başlıklar boş kalır")
+    # 5) izahlar: kaynak defteri ve nakil uyarısı
+    from . import defter
+    dh, du = defter.denetle(k)
+    k.hatalar.extend(dh)
+    bulgular.extend(du)
     for a in ("yazar", "yayinevi", "yil"):
         if not k.meta.get(a):
             bulgular.append(f"künye: '{a}' boş (iç kapak ve künye sayfasında eksik görünür)")

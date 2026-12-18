@@ -43,6 +43,8 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `ayet_karekod` | `evet` → her âyet kutusunun altına tilâvet kare kodu (quran.com, o âyetler); EPUB'da bağlantı, TXT'de adres |
 | `lugatce`, `lugatce_baslik` | `{lugat:…}` işaretlerinden kitap sonuna Lügatçe (evet; başlık "Lügatçe") |
 | `sozluk` | Ağır metin tercümesinde `tahlil` komutunun yükleyeceği terim sözlükleri: `[kelam, fikih, usul, mantik, belagat]` içinden seçilir (`kaliplar` her zaman yüklenir). Boşsa hepsi. Kitap klasöründeki `sozluk.yaml` ortak sözlüğün önüne geçer; biçimi `references/agir-metin.md`'de |
+| `uzman_onayi` | `gerekli` yazılırsa her iki dilli kısım ve her izah (ikisi yoksa her `#` bölüm) uzman onayı bekler; onaysız kısım varken bütün çıktılara TASLAK işareti basılır (`kitap.py onay`; ayrıntı `references/agir-metin.md` § Kontrol noktaları) |
+| `muellif_kisa` | İzahta müellifi anan kısa ad (ör. `Gazâlî`); boşsa yazarın son kelimesi. `tahlil`'in müellife nispet taraması kullanır |
 | `yazim` | Sûre adları: `diyanet` (Âl-i İmrân 3/7) ya da `sade` (Al-i Imran 3/7) |
 | `saygi_bicimi` | `{sav}` vb.: `kisaltma` (s.a.v.), `acik` (sallallâhu aleyhi ve sellem), `arapca` (ﷺ) |
 | `dizin` | `hayır` yazılırsa `{{…}}` işaretleri olsa da dizin basılmaz |
@@ -164,6 +166,8 @@ Gazâlî bu ilmin öteki ilimler arasındaki yerini anlatacak.
 :::
 ```
 Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZAH" etiketi bulunur. Eser metninden böylece ayrılır. Eşanlamları `serh` ve `aciklama`. Word'de çizgili başlık satırıyla, TXT'de `~` çizgileriyle gösterilir. Sesli kitapta "Açıklama: …" ve "Açıklamanın sonu" diye anons edilir.
+
+İzahtaki kaynak atıfları `(*Eser*, cilt, sayfa)` ya da `(Yazar, *Eser*, cilt, sayfa)` biçiminde yazılır. Kitap klasöründe `kaynak-defteri.yaml` varsa her atıf orada kayıtlı olmalıdır (bk. `references/agir-metin.md` § Kontrol noktaları).
 
 Şu durumlar kesin hatadır: kapanmamış izah, iç içe izah ve izahın içinde `::: paralel`. İzah açıkken bir `#` bölüm başlığı gelirse izah orada kapatılır ve hata verilir. İzahın hemen ardından paralel gelirse paralel yine sol sayfadan başlar. İzah tek sayıda sayfa tutarsa araya boş bir sayfa girer. `yap` bunu satır numarası ve sayfasıyla `not:` olarak bildirir. İzahı bir sayfa kısaltmak ya da uzatmak boşluğu kapatır.
 

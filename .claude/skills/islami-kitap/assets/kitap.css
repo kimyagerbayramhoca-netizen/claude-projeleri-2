@@ -216,3 +216,8 @@ section.acilis .kaynak { font-size: 0.82em; }
 .pseg.ar .ar-i { font-size: 1em; }
 .pseg.ar .kuran-i { font-size: 1.05em; }
 .paralel-tek { margin: 1em 0; }
+
+/* uzman onayı alınmamış kitap: her sayfada soluk TASLAK filigranı (position: fixed her sayfada tekrar eder) */
+.taslak-filigran { position: fixed; top: 40%; left: -15%; width: 130%; text-align: center; z-index: -1;
+  font-size: 46pt; font-weight: bold; letter-spacing: .35em; color: rgba(0, 0, 0, .075);
+  transform: rotate(-38deg); }
