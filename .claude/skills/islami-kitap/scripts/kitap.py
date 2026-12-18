@@ -7,6 +7,8 @@ Kullanım:
   python3 -I kitap.py denetle <kitap.md>            # yalnızca denetim (âyetleri de çözer)
   python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--kitapcik] [--onizleme] [--zorla]
   python3 -I kitap.py kapak <kitap.md> [--sayfa N]  # dış kapak (ön + sırt + arka, kesim paylı)
+  python3 -I kitap.py sesli <kitap.md> [--ses dfki] [--kari alafasy]  # sesli kitap (M4B + MP3)
+  python3 -I kitap.py web <kitap.md>                # etkileşimli web kitap (cikti/web/index.html)
 
 Çıktılar kitap.md'nin yanındaki cikti/ klasörüne yazılır.
 """
@@ -167,6 +169,55 @@ def komut_yap(a):
     return 0
 
 
+def komut_sesli(a):
+    """Sesli kitap: bölüm işaretli M4B + bölüm bölüm MP3 (yapay Türkçe ses, âyetlerde kârî tilâveti)."""
+    from ik import sesli
+    t0 = time.time()
+    yol = Path(a.kitap).resolve()
+    k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
+    n = yaz_bulgular(k)
+    if n and not a.zorla:
+        print(f"\n✗ {n} kesin hata var; seslendirilmedi.")
+        return 1
+    cikti = yol.parent / "cikti"
+    cikti.mkdir(exist_ok=True)
+    hedef = cikti / f"{dosya_adi(k)}.m4b"
+    print("Seslendiriliyor (ilk kullanımda ses modeli ~63 MB indirilir)…", flush=True)
+    b = sesli.uret(k, hedef, ses=a.ses, kari=a.kari, tilavet=not a.tilavetsiz, mp3=not a.mp3siz)
+    dk, sn = divmod(int(b["sure"]), 60)
+    print(f"Sesli kitap: {hedef}  ({dk} dk {sn} sn, {b['bolum']} bölüm işaretli; ses {b['ses']}"
+          + (f", tilâvet {b['kari']}" if b["kari"] else "") + ")")
+    if b["mp3"]:
+        print(f"MP3  : {b['mp3'][0].parent}/  ({len(b['mp3'])} dosya)")
+    for nt in b["notlar"]:
+        print(f"       not: {nt}")
+    print(f"\nSüre: {time.time() - t0:.1f} sn")
+    return 0
+
+
+def komut_web(a):
+    """Etkileşimli web kitap: cikti/web/index.html (+ ses/)."""
+    from ik import web
+    t0 = time.time()
+    yol = Path(a.kitap).resolve()
+    k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
+    n = yaz_bulgular(k)
+    if n and not a.zorla:
+        print(f"\n✗ {n} kesin hata var; web kitap üretilmedi.")
+        return 1
+    cikti = yol.parent / "cikti"
+    cikti.mkdir(exist_ok=True)
+    m4b = cikti / f"{dosya_adi(k)}.m4b"
+    b = web.uret(k, cikti / "web", tilavet=not a.tilavetsiz, kari=a.kari, sesli_dosya=None if a.anlatimsiz else m4b)
+    print(f"Web  : {b['dosya']}  ({b['bolum']} bölüm, {b['boyut'] / 1024 / 1024:.1f} MB; "
+          f"{b['tilavet']} âyet tilâveti; sesli anlatım {'var' if b['sesli'] else 'yok (önce: kitap.py sesli)'})")
+    for nt in b["notlar"]:
+        print(f"       not: {nt}")
+    print("       index.html tek başına açılır; ses için ses/ klasörüyle birlikte taşıyın ya da yayımlayın.")
+    print(f"\nSüre: {time.time() - t0:.1f} sn")
+    return 0
+
+
 def komut_kapak(a):
     from ik import kapak
     yol = Path(a.kitap).resolve()
@@ -304,6 +355,23 @@ def main():
     kr.add_argument("kitap")
     kr.add_argument("--cevrimdisi", action="store_true")
     kr.set_defaults(f=komut_kaynaklar)
+    sl = alt.add_parser("sesli", help="sesli kitap: M4B (bölüm işaretli) + bölüm bölüm MP3")
+    sl.add_argument("kitap")
+    sl.add_argument("--ses", default="dfki", help="Piper Türkçe ses: dfki (kadın) | fahrettin | fettah")
+    sl.add_argument("--kari", default="alafasy", help="âyet tilâveti: alafasy | husari | minsavi | abdulbasit | sudeys")
+    sl.add_argument("--tilavetsiz", action="store_true", help="âyetlerde tilâvet koyma, yalnız meali oku")
+    sl.add_argument("--mp3siz", action="store_true", help="bölüm bölüm MP3 üretme")
+    sl.add_argument("--zorla", action="store_true")
+    sl.add_argument("--cevrimdisi", action="store_true")
+    sl.set_defaults(f=komut_sesli)
+    w = alt.add_parser("web", help="etkileşimli web kitap (içindekiler, arama, dipnot, tilâvet, sesli anlatım)")
+    w.add_argument("kitap")
+    w.add_argument("--kari", default="alafasy")
+    w.add_argument("--tilavetsiz", action="store_true")
+    w.add_argument("--anlatimsiz", action="store_true", help="sesli kitap varsa bile anlatımı ekleme")
+    w.add_argument("--zorla", action="store_true")
+    w.add_argument("--cevrimdisi", action="store_true")
+    w.set_defaults(f=komut_web)
     bl = alt.add_parser("boylar", help="kitap boylarını ve cilt türlerini listeler")
     bl.set_defaults(f=komut_boylar)
     a = p.parse_args()
