@@ -16,13 +16,10 @@ Karşılaştırılan kitapların görüşleri Şâmile sayfa linkleriyle verilmi
 ## Metin ve kapsam
 
 - **Neşir:** el-Mustasfâ, Şâmile nr. 5459, harekeli: [s. 5](https://shamela.ws/book/5459/3), [s. 6](https://shamela.ws/book/5459/4), [s. 7](https://shamela.ws/book/5459/5), [s. 8](https://shamela.ws/book/5459/6).
-- **Kapsam:** Girişin beş kısmından ilk dördü alındı: kitabın başı, usûl-i fıkhın tarifi, ilmin mertebesi ve dört kutup.
-  - Dışarıda kalan "indirâc" kısmı ([s. 8](https://shamela.ws/book/5459/6)–[9](https://shamela.ws/book/5459/7)), dört kutbun ayrıntılarını tek tek sayar.
-  - Dışarıda kalan "mukaddimeyle ilgisi" kısmı ([s. 9](https://shamela.ws/book/5459/7)), mantık mukaddimesine geçiştir.
-  - Kitapçığı cep boyunda tutmak için bu ikisi alınmadı.
-- **Başlıklar:** Muhakkikin köşeli başlıkları ("[صَدْرُ الْكِتَابِ]" gibi) alınmadı. Müellifin metin içindeki kendi başlıkları ("صَدْرُ الْكِتَابِ", "بَيَانُ حَدِّ أُصُولِ الْفِقْهِ"…) paralel kutuların Arapça başlığı yapıldı.
+- **Kapsam:** Girişin beş kısmının tamamı (s. 5–9). Mantık mukaddimesi s. 10'da başlar ([s. 10](https://shamela.ws/book/5459/8)); alınmadı.
+- **Başlıklar:** Muhakkikin köşeli başlıkları ("[صَدْرُ الْكِتَابِ]" gibi) alınmadı. Müellifin metin içindeki kendi başlıkları ("صَدْرُ الْكِتَابِ", "بَيَانُ حَدِّ أُصُولِ الْفِقْهِ"…) paralel kutuların Arapça başlığı yapıldı. Kendi başlığı olmayan son iki kısma, kitabın başındaki sıralamadan alınan ifadeler kondu. s. 8'in başındaki yalnız kesreden ibaret işaret alınmadı.
 - **Sayfa geçişi:** s. 5'in sonu ("وَقَدْ عَرَفْتَ") ile s. 6'nın başı ("مِنْ هَذَا أَنَّ…") tek cümledir; arada eksik yoktur.
-- **Paragraflar:** Uzun paragraflar, iki dilde aynı noktadan bölündü: 1 + 4 + 10 + 7 = 22 paragraf çifti.
+- **Paragraflar:** Uzun paragraflar, iki dilde aynı noktadan bölündü: 1 + 4 + 10 + 7 + 9 + 6 = 37 paragraf çifti.
 
 ## 1. Kitabın başı
 
@@ -72,6 +69,25 @@ Karşılaştırılan kitapların görüşleri Şâmile sayfa linkleriyle verilmi
 | لِأَنَّهَا الثَّمَرَةُ الْمَطْلُوبَةُ | Sıralamanın gerekçesi | Dipnot: Tûfî'nin itiraz ve cevabı | Tûfî ([I, 99](https://shamela.ws/book/10781/48)) |
 | يَلْزَمُهُ اتِّبَاعُهُ | Zamir: mukallide müçtehide uymak lâzım | "ona uyması gereken mukallid" | — |
 
+## 4a. Bütün kısımların dört kutbun altına girmesi
+
+| Yer | Tahlil | Karar | Dayanak |
+|---|---|---|---|
+| وَالْمَحْكُومُ عَلَيْهِ | Merfû basılmış; "bi-" ile mecrûr beklenir | Ötekiler gibi çevrildi; dipnot | — |
+| وَلِيس | Dizgi | Dipnotta | — |
+| وَلَا حُسْنَ وَلَا قُبْحَ | Yorum katmamak için | "(onda) hüsün de kubuh da bulunmadığı" | — |
+| مَظْهَرِ الْحُكْمِ / الْمُظْهِرِ لَهُ | Aynı kavram | "hükmü ortaya çıkaran (mazhar)" | — |
+| لَا يَقْضِي الْقَاضِي وَهُوَ غَضْبَانُ | Hadis, Gazâlî'nin lafzıyla | Dipnotta kaynakları | Buhârî ([IX, 65](https://shamela.ws/book/1681/10674)); *Câmiu'l-usûl* ([X, 175](https://shamela.ws/book/25800/7894)); Etyûbî ([XXX, 147](https://shamela.ws/book/148870/18855)) |
+
+## 4b. Mukaddimeyle ilgisi
+
+| Yer | Tahlil | Karar | Dayanak |
+|---|---|---|---|
+| فَقَالُوا | Özne: sonra anılan mütekellim usûlcüler | "(usûlcüler) dediler" | — |
+| كَأَبِي زَيْدٍ | Ebû Zeyd ed-Debûsî | Dipnot | İmân Kabbûs, *el-İstidrâkü'l-usûlî* ([s. 86](https://shamela.ws/book/133372/86), dipnot) |
+| اسْتِجْرَارُ الْأُصُولِ إلَى الْفُرُوعِ | Usûl = kelâm, fürû = usûl-i fıkıh olabilir | Lafzen "usûlü fürûa çekmek"; **tereddüt** | Açıklama bulunamadı |
+| تَعْرِيفِ مَدَارِكِ الْعُقُولِ | Vaat edilen mantık mukaddimesi | Dipnot | *el-Mustasfâ* ([s. 10](https://shamela.ws/book/5459/8)); Tûfî ([I, 98](https://shamela.ws/book/10781/47)) |
+
 ## 5. Tahlil raporu (makine taraması)
 
 İlk tarama: 22 birim, 119 eşleşme, 13 karşılıksız, 1 tutarsız. Karşılıksızların çoğu eş yazımlı kelimelerdi. Kitaba özel `sozluk.yaml` eklendi:
@@ -83,7 +99,7 @@ Karşılaştırılan kitapların görüşleri Şâmile sayfa linkleriyle verilmi
 
 Bu sırada tarayıcıda bir eksik görüldü ve düzeltildi. Kitabın sözlüğü, ortak sözlükteki bir terimi yalnız ilk Arapça biçimi aynıysa geçersiz kılıyordu. Örneğin kelâm sözlüğündeki "حادث، محدث، حدوث" terimi, kitabın "محدث" kaydına rağmen işlemeye devam ediyordu. Artık ortak her yazılış, ortak terimden alınıp kitabın terimine veriliyor.
 
-Son tarama: 22 birim, 120 eşleşme, 0 karşılıksız, 2 tereddüt. Kalan uyarıların hepsi bilinçli:
+Son tarama (beş kısım): 37 birim, 181 eşleşme, 0 karşılıksız, 3 tereddüt. Yeni tutarsızlık: خاص ("özel" ve "husûsî/hâs"), bağlama göre bilinçli. Kalan uyarıların hepsi bilinçli:
 
 - **2 tutarsız:**
   - محدث: eş yazım.
@@ -93,7 +109,7 @@ Son tarama: 22 birim, 120 eşleşme, 0 karşılıksız, 2 tereddüt. Kalan uyar�
 
 ## 6. Bağımsız denetim
 
-Tercümeye katılmamış tek bir denetçi ajan, Arapça metni baştan sona neşirle karşılaştırdı. Muhakkik başlıkları dışında harfi harfine aynı buldu. Anlamı bozan ciddi bir hata bildirmedi. Bulgular ve kararlar:
+Tercümeye katılmamış tek bir denetçi ajan, ilk dört kısmı denetledi (son iki kısım bağımsız denetimden geçmedi). Arapça metni baştan sona neşirle karşılaştırdı. Muhakkik başlıkları dışında harfi harfine aynı buldu. Anlamı bozan ciddi bir hata bildirmedi. Bulgular ve kararlar:
 
 | # | Derece | Bulgu | Karar |
 |---|---|---|---|
@@ -112,9 +128,11 @@ Dipnot kontrolleri: Denetçi sekiz dipnotu kaynağından kontrol etti, hepsinin 
 - **[^fakih]:** "şer'î fiillerin hükümleri" yerine "fiillerin şer'î hükümleri" yazıldı.
 - **[^cumle]:** *el-İbhâc*'ın bu kısmı Takıyyüddîn es-Sübkî'nindir; dipnotta adı açıkça verildi.
 
-## 7. Açık tereddütler (2)
+## 7. Açık tereddütler (3)
 
 1. **Kitabın başı, "el-mukaddimetü lehâ":** Zamir "kutuplar"a mı gidiyor, usûl ilmine mi? Metin "(kutuplar) için" diye çevrildi.
 2. **Mertebe ¶2, "bi'l-envâ' ev bi'l-a'râz":** Bu bir soru mu ("türlerle mi yoksa arazlarla mı"), yoksa bir taksim mi ("kimi türlerle, kimi arazlarla")? Metin soru okumasıyla çevrildi.
 
-İki tereddüt de anlamın ana çizgisini değiştirmez. Yine de bir usûl ya da kelâm hocası bakmadan kesinleştirilmemelidir.
+3. **Mukaddimeyle ilgisi ¶5, "isticrârü'l-usûl ile'l-fürû'":** "usûl" kelâm, "fürû" usûl-i fıkıh mı? Metin lafzen çevrildi.
+
+Üç tereddüt de anlamın ana çizgisini değiştirmez. Yine de bir usûl ya da kelâm hocası bakmadan kesinleştirilmemelidir.

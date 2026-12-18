@@ -6,12 +6,12 @@ Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fı
 
 ## Özet
 
-- Birim: 22
+- Birim: 37
 - Karşılığı bulunamayan terim: 0
-- Tercih ve şerh kalıbı: 11
+- Tercih ve şerh kalıbı: 12
 - İktibas adayı: 0
-- Birden çok karşılıkla çevrilen terim: 2
-- Tereddüt işareti: 2
+- Birden çok karşılıkla çevrilen terim: 3
+- Tereddüt işareti: 3
 
 ## Tereddütler
 
@@ -19,13 +19,15 @@ Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fı
 |---|---|
 | 44 | "el-mukaddimetü lehâ": müennes zamir dilce en yakın çoğul olan "el-aktâb"a (kutuplar) gidiyor diye çevrildi. Zamirin, usûl ilmine ya da kitaba gitmesi de düşünülebilir; açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
 | 88 | "ve yübeyyinü enne'htilâfehâ bi'l-envâ' ev bi'l-a'râz": "türlerle mi yoksa arazlarla mı" diye soru gibi çevrildi; "ev" kelimesi, farklılığın kimi zaman türlerle kimi zaman arazlarla olduğunu bildiren bir taksim de olabilir. Açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
+| 195 | "isticrârü'l-usûl ile'l-fürû'": lafzen "usûlü fürûa çekmek" diye çevrildi. Bağlamda "usûl" ile kelâmın, "fürû" ile usûl-i fıkhın kastedilmiş olması muhtemeldir; çünkü mertebe bölümünde kelâm bütün dînî ilimlerin küllîsi, ötekiler cüz'îsi sayılmıştı. Açılan kaynaklarda bu ifadeye dair açıklama bulunamadı; uzman bakmalı. |
 
 ## Terim tutarlılığı
 
 Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir karşılık olmadan başka bir karşılıkla çevrilmiş. Bilinçli değilse birini seçin ya da ilk geçtiği yerde ikisini birlikte verin.
 
 - **محدث**: muhaddis (4 birim); hâdis (1 birim); muhdes (1 birim); muhdis (1 birim)
-- **مكروه**: kerâhet (2 birim); mekruh (1 birim)
+- **مكروه**: kerâhet (2 birim); mekruh (2 birim)
+- **خاص**: özel (2 birim); hâs (1 birim)
 
 ## Birim birim
 
@@ -278,4 +280,142 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | المجتهد | مجتهد | ✓ müçtehit | İçtihat ehliyetine sahip âlim. |
 | شروط | شرط | ✓ şart | Bir şeyin varlığı kendisine bağlı olup mahiyetinden olmayan. |
 | وصفاتهما | صفه | ✓ sıfat | Zâtla kâim olan nitelik. Kelâmda zâtî, sübûtî, fiilî ayrımı vardır. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶1 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| الحكم | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶2 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| وللحكم | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+| حقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
+| والعله | عله | ✓ illet | Hükmün bağlandığı vasıf. Tarayıcı "فعله" (fiili) kelimesini de bununla karıştırır. |
+| حد | حد | ✓ ta'rif | Zâtîlerle yapılan tanım. |
+| الواجب | واجب | ✓ vâcip | Hanefîlerde zannî delille sabit, yapılması kesin istenen; farzdan aşağı, sünnetten yukarı. *Not:* Şâfiîlerde farzla eş anlamlıdır; Şâfiî metinde "farz" diye çevrilebilir. Kelâmda "zorunlu" (vâcibü'l-vücûd) anlamına gelir. |
+| والمندوب | مندوب | ✓ mendup, mendub | Yapılması sevap olan, terki kınanmayan fiil. |
+| والمباح | مباح | ✓ mübah | Yapılıp yapılmaması eşit olan. |
+| والمكروه | مكروه | ✓ mekruh | Yapılması hoş görülmeyen. Hanefîlerde mutlak söylenince çoğunlukla tahrîmen mekruh kastedilir. *Not:* Metinde tahrîmen mi tenzîhen mi olduğu belirtilmişse Türkçede de belirtin. |
+| والقضاء | قضاء | ✓ kazâ, hüküm | Takdir edilenin vakti gelince yaratılması. Fıkıhta "kazâ" (vaktinden sonra edâ) ve "yargı" anlamları da vardır. |
+| والاداء | اداء | ✓ edâ | İbadeti vaktinde yapmak. |
+| والعزيمه | عزيمه | ✓ azîmet | Asıl hüküm. |
+| والرخصه | رخصه | ✓ ruhsat | Özür sebebiyle asıl hükümden farklı konan kolaylık. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶3 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| حكم | حكم | ? (beklenen: hüküm) | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶4 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| الحكم | حكم | ? (beklenen: hüküm) | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+| حقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
+| والعله | عله | ✓ illet | Hükmün bağlandığı vasıf. Tarayıcı "فعله" (fiili) kelimesini de bununla karıştırır. |
+| والشرط | شرط | ✓ şart | Bir şeyin varlığı kendisine bağlı olup mahiyetinden olmayan. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶5 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| والسنه | سنه | ✓ sünnet | Fıkıhta farz ve vâcip olmayan, sevap kazandıran fiil; usûlde Peygamberimizin söz, fiil ve takrirleri. |
+| والاجماع | اجماع | ✓ icmâ | Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı. |
+| حد | حد | ✓ ta'rif | Zâtîlerle yapılan tanım. |
+| حقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
+| ومجاز | مجاز | ✓ mecaz | Lafzın bir alâka ve karîneyle konulduğu anlamın dışında kullanılması. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶6 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| السنه | سنه | ✓ sünnet | Fıkıhta farz ve vâcip olmayan, sevap kazandıran fiil; usûlde Peygamberimizin söz, fiil ve takrirleri. |
+| حكم | حكم | ? (beklenen: hüküm) | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+| وصفات | صفه | ✓ sıfat | Zâtla kâim olan nitelik. Kelâmda zâtî, sübûtî, fiilî ayrımı vardır. |
+| النسخ | نسخ | ✓ nesh | Bir hükmün sonraki bir delille kaldırılması. |
+| الاجماع | اجماع | ✓ icmâ | Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı. |
+| حقيقته | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
+| ودليله | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶7 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| الامر | امر | ✓ emir | Bir fiilin yapılmasını üstten isteme. |
+| والنهي | نهي | ✓ nehiy | Bir fiilin yapılmamasını üstten isteme. |
+| والظاهر | ظاهر | ✓ zâhir | Usûlde sözün asıl maksadı olmadan anlamı açık olan lafız. Tercih ifadesi "zâhirü'r-rivâye" için kaliplar.yaml. |
+| والنص | نص | ✓ nas | Hanefî usûlünde sözün asıl maksadı olan açık anlam; geniş anlamda âyet ve hadis. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶8 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| ودليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
+| القياس | قياس | ✓ kıyas | Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak. |
+| احكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+
+### Bütün Kısımların Dört Kutbun Altına Girmesi ¶9 (satır 136)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| المجتهد | مجتهد | ✓ müçtehit | İçtihat ehliyetine sahip âlim. |
+| صفات | صفه | ✓ sıfat | Zâtla kâim olan nitelik. Kelâmda zâtî, sübûtî, fiilî ayrımı vardır. |
+| الاجتهاد | اجتهاد | ✓ içtihat | Şer'î hükmü delillerinden çıkarmak için gücü sonuna kadar harcamak. |
+| احكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+
+### Mukaddimeyle İlgisi ¶1 (satır 174)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| حد | حد | ✓ ta'rif | Zâtîlerle yapılan tanım. |
+| والدليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
+| والحكم | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
+
+**Tercih ve şerh kalıpları:**
+- ثم → Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري). (Türkçede: ✓ sonra)
+
+### Mukaddimeyle İlgisi ¶2 (satır 174)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| حد | حد | ✓ ta'rif | Zâtîlerle yapılan tanım. |
+| والدليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
+| السوفسطاءيه | سوفسطاءيه | ✓ sofestâiyye | Eşyanın hakikatini ya da bilinebilirliğini inkâr edenler. |
+
+### Mukaddimeyle İlgisi ¶3 (satır 174)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| خاصه | خاصه | ? (beklenen: hâssa, özellik) | Tek bir hakikate özgü arazî küllî. |
+| خاصه | خاص | ? (beklenen: hâs, has, özel) | Belli bir anlam ya da sınırlı fertler için konmuş lafız. |
+
+### Mukaddimeyle İlgisi ¶4 (satır 174)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| حد | حد | ✓ ta'rif | Zâtîlerle yapılan tanım. |
+| والدليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
+| البرهان | برهان | ✓ bürhan | Kesin öncüllerden kurulan delil. |
+| تصورها | تصور | ✓ tasavvur | Hüküm içermeyen bilgi; bir şeyin zihinde suretinin hâsıl olması. |
+| الاجماع | اجماع | ✓ icmâ | Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı. |
+| والقياس | قياس | ✓ kıyas | Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak. |
+
+### Mukaddimeyle İlgisi ¶5 (satır 174)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| الاجماع | اجماع | ✓ icmâ | Bir asırdaki müctehidlerin şer'î bir hükümde ittifakı. |
+| القياس | قياس | ✓ kıyas | Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak. |
+| خاصيه | خاص | ✓ hâs | Belli bir anlam ya da sınırlı fertler için konmuş lafız. |
+
+### Mukaddimeyle İlgisi ¶6 (satır 174)
+
+| Arapça | Terim | Türkçede | Tanım |
+|---|---|---|---|
+| حقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
+| والدليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
 
