@@ -1,0 +1,93 @@
+{
+ "3d": {
+  "bilesen": 85,
+  "modelli_bilesen": 85,
+  "modeli_eksik_bilesen": [],
+  "modelli_ayak_izi": 85,
+  "model_dosyasi": 20,
+  "step_model": 20,
+  "govdesiz_bom_disi": [
+   "FID1",
+   "FID2",
+   "FID3",
+   "MH1",
+   "MH2",
+   "MH3",
+   "MH4",
+   "TP1",
+   "TP2",
+   "TP3",
+   "TP4",
+   "TP5",
+   "TP6",
+   "TP7",
+   "TP8",
+   "TP9"
+  ],
+  "dosyasi_eksik": [],
+  "proje_disi_yol": [],
+  "kicad_yukleyici": {
+   "tamam": true,
+   "model_referansi": 85,
+   "donusen_dosya": 20,
+   "bos_donusum": []
+  },
+  "step_disa_aktarim": {
+   "bilesen": 85,
+   "eksik": []
+  },
+  "sonuc": "BAŞARILI"
+ },
+ "denetim": {
+  "tarih": "2026-11-20",
+  "kicad_drc": {
+   "ihlal": {},
+   "baglantisiz_ped": 0,
+   "dolgu_guncel": true
+  },
+  "erc": "kicad-cli netlisti + pin türleri: 0 hata (sürülmeyen güç girişi 0, çakışan çıkış 0, PWR_FLAG/güç çıkışı çakışması 0)",
+  "geometri": {
+   "aciklik_min_mm": {
+    "F.Cu": 0.2,
+    "B.Cu": 0.2017
+   },
+   "aciklik_ihlal": 0,
+   "kenar_min_mm": {
+    "F.Cu": 0.5,
+    "B.Cu": 0.5
+   },
+   "delik_delik_min_mm": 0.25,
+   "halka_via_min_mm": 0.1,
+   "halka_pth_min_mm": 0.2,
+   "acik_net": 0,
+   "yetim_bakir": 0,
+   "iz_90_kose": 1,
+   "iz_dar_aci": 0,
+   "ped_ici_via": {
+    "U1.1": 1,
+    "U1.37": 1,
+    "U1.38": 1,
+    "U1.41": 1,
+    "U2.17": 9
+   }
+  },
+  "gerber": {
+   "eksik_katman": [],
+   "delik_excellon_kart": {
+    "excellon": 344,
+    "kart": 344
+   },
+   "dolgu_fark_yuzde": {
+    "F.Cu": 0.0,
+    "B.Cu": 0.0
+   },
+   "ep_pasta_yuzde": {
+    "U2.17": [
+     "QFN-16-1EP_3x3mm_P0.5mm_EP1.7x",
+     2.89,
+     62.0
+    ]
+   }
+  }
+ }
+}

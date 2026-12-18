@@ -1,0 +1,35 @@
+# Proje talimatları
+
+Kullanıcıyla Türkçe yazış.
+
+## İş klasörleri (her işte geçerli)
+
+Kullanıcının her işi `isler/<YYYY-AA-GG>-<kisa-ad>/` klasöründe, kendi `IS.md` dosyasıyla yürür. Nasıl yapılacağı `is-yonetimi` skill'inde (`.claude/skills/is-yonetimi/SKILL.md`).
+
+- Yeni bir iş başlıyorsa önce iş klasörünü aç (`is-yonetimi`); tek soruluk sohbetler ve bu depo altyapısındaki küçük ayarlar için klasör açma.
+- Kullanıcı bir işten söz ediyorsa ya da "devam" diyorsa önce o işin `IS.md`'sini oku. Oradaki "Bu işe özel kurallar" bu dosyadaki genel kurallardan önce gelir.
+- Bir işte çalıştığın her oturumun sonunda `IS.md`'yi güncelle (ilerleme günlüğü, kararlar, sıradaki adımlar) ve dizini yenile. Bütün işlerin listesi: `isler/README.md`.
+
+## Çok modelli çalışma: Haiku + Sonnet + Opus
+
+Kullanıcı işlerin zorluğa göre modellere dağıtılmasını istiyor: basit işler ucuz ve hızlı modellere, karmaşık işler Opus'a. Bu talimat kullanıcının açık isteğidir: aşağıdaki ajanları uygun görevlerde başlatmak için ayrıca izin sormaya gerek yok.
+
+| Ajan | Model | Ne zaman | Yetki |
+|---|---|---|---|
+| `haiku-hizli` | Haiku | "X nerede / var mı / kaç tane", dosya bulma, kısa özet | Yalnızca okuma |
+| `sonnet-yardimci` | Sonnet | Özetleme, taslak, çeviri, biçim düzeltme, mekanik kod değişiklikleri, bağımsız küçük alt görevler | Tam (commit/push hariç) |
+| `opus-danisman` | Opus | Mimari kararlar, zor hata ayıklama, riskli değişiklik öncesi plan incelemesi, başka modelin çıktısını kontrol | Okuma + inceleme, değişiklik yok |
+
+### Hangi modda olduğunu anla
+
+- **Ana oturum Opus ise:** Planlama, zor işler ve son kontrol sende. Basit işleri `haiku-hizli` ve `sonnet-yardimci`'ye ver. `opus-danisman`'ı genelde çağırma (zaten Opus'sun); yalnızca bağımsız ikinci bir göz gerektiğinde kullan.
+- **Ana oturum Sonnet ise (daha ucuz mod):** Basit ve orta işleri kendin yap. Bir karar mimariyi etkiliyorsa, bir hatayı iki denemede çözemediysen ya da riskli bir değişiklik yapmak üzereysen, önce `opus-danisman`'a danış ve onun adımlarını uygula.
+
+### Kurallar
+
+- Tek bir komut veya tek bir dosya okumayla bitecek işler için ajan başlatma; doğrudan yap. Ajan başlatmak bunlardan daha pahalıdır.
+- Birbirinden bağımsız alt görevleri aynı anda (paralel) başlat.
+- Ajana görev verirken bağlamı açıkça yaz: hangi dosyalar, ne isteniyor, çıktının biçimi ne. Ajan bu konuşmayı görmez.
+- Ajanların sonucunu kullanıcıya sunmadan önce kontrol et; özellikle Haiku ve Sonnet çıktısındaki sayıları ve iddiaları doğrula.
+- Kullanıcıya hangi kısmı hangi modele verdiğini kısaca söyle.
+- Commit ve push yalnızca ana oturumdan yapılır.
