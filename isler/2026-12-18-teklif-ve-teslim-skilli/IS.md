@@ -52,6 +52,7 @@ Satılan her işte, Türkiye mevzuatına uygun fiyat teklifi, ek iş teklifi ve 
 | 2026-12-18 | belge.py, SKILL.md, references, 49 test (PDF üretimi dahil) yazıldı; örnek teklif ve tutanak üretildi, sayfa görüntüleri kontrol edildi, teklif teslim kapısından KALDI'sız geçti | Opus (ana oturum) |
 | 2026-12-18 | Bağımsız inceleme: hukuk maddeleri mevzuat.gov.tr'den, 2026 vergi oranları web'den doğrulandı; 32 bulgu | Opus (opus-danisman) |
 | 2026-12-18 | Bulgular işlendi: şart metinleri, doğrulama, net taksit, tutanakta fikri hak beyanı, iş klasörü gizleme; testler 49 → 94 (teslim kapısıyla 163) hepsi geçiyor; örnek teklif (3 sayfa) ve tutanak yeniden üretilip sayfa görüntüleri kontrol edildi; kapı KALDI'sız | Opus (ana oturum) |
+| 2026-12-18 | PR #4 açıldı ve kullanıcı tarafından birleştirildi (`3b99f0b`); skill main'de | Opus (ana oturum) |
 
 ## Sıradaki adımlar
 1. Kullanıcı depoyu gizli (private) yapmayı düşünsün (en güçlü gizlilik önlemi).
