@@ -63,3 +63,8 @@ JLC eşleştirmesi MPN üzerinden yapılabilir.
 - **Kalan köşe:** LED2_K'de 1 köşe; iç tarafta 0.20 mm sınırında komşu bakır var, elektriksel etkisi yok.
 - **Dekuplaj mesafeleri:** BQ24075 IN 1.8 mm (4.7 µF), BAT 2.5 mm (10 µF), DW01A VCC 3.5 mm (RC filtre), LDO IN 1.5 mm. Düşük frekanslı devreler olduğu için kabul edildi.
 
+## CPL düzeltmesi (2026-12-18)
+
+- `NTC1` (10k NTC B3380, R_0603, NCP18XH103F03RB, LCSC C77131) BOM'da ve SMD olduğu hâlde `CPL.csv`'de yoktu; JLC dizgide bu parçayı yerleştirmeyecekti. CPL'ye eklendi: X 24.0000 mm, Y 14.0000 mm, Top, 0°. Konum kart dosyasından alındı; diğer 71 satırla aynı orijin (X = x − 100, Y = 165 − y). R_0603 için dönüş düzeltmesi gerekmez. CPL artık 72 SMD parça.
+- Kök neden: CPL üreteci parçaları önek listesiyle süzüyordu ve `NTC` öneki listede yoktu.
+- Gerber, delik, BOM, kart ve şema dosyaları değişmedi.
