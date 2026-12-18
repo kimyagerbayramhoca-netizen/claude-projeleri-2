@@ -16,7 +16,7 @@ Basit işlerin ucuz ve hızlı modellere, karmaşık işlerin Opus'a kendiliğin
 - [x] `haiku-hizli` ajanı (yalnızca okur): `.claude/agents/haiku-hizli.md`
 - [x] `opus-danisman` ajanı (danışman, dosya değiştirmez): `.claude/agents/opus-danisman.md`
 - [x] Yönlendirme kuralları: kök `CLAUDE.md`
-- [x] Pull request #1 (main'e birleştirme)
+- [x] Pull request #1 main'e birleştirildi (2026-12-18 11:46)
 
 ## Bu işe özel kurallar
 - Tek komutluk veya tek dosyalık işler için ajan başlatılmaz.
@@ -41,9 +41,10 @@ Basit işlerin ucuz ve hızlı modellere, karmaşık işlerin Opus'a kendiliğin
 | 2026-12-18 | Sonnet ajanı ve CLAUDE.md yazıldı, PR #1 açıldı | Opus |
 | 2026-12-18 | Haiku ve Opus ajanları eklendi, kurallar 3 kademeye çıktı | Opus |
 | 2026-12-18 | Sonnet ajanı ilk gerçek görevde denendi (skill envanteri), sayıları doğrulandı | Sonnet + Opus |
+| 2026-12-18 | PR #1 kullanıcı tarafından birleştirildi; ajanlar, skill ve iş klasörleri main'de | Opus |
 
 ## Sıradaki adımlar
-1. Kullanıcı PR #1'i GitHub'dan birleştirsin; yeni oturumlar main'den açılınca düzen kendiliğinden yüklenir.
+1. Yok. Düzen main'de; yeni oturumlar kendiliğinden yükler.
 
 ## Açık sorular
 - 
