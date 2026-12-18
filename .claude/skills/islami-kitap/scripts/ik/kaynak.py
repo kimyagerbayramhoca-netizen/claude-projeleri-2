@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 from . import ayet as ayetmod
-from .veri import MEALLER
+from .veri import MEAL_ESANLAM, MEALLER, OKUNUS
 
 VARSAYILAN = {
     "baslik": "Adsız Kitap", "alt_baslik": "", "yazar": "", "hazirlayan": "", "cevirmen": "",
@@ -19,10 +19,12 @@ VARSAYILAN = {
     "yazi_tipi": "Gentium Book Plus", "word_yazi_tipi": None,
     "renk": "siyah", "vurgu_rengi": "#1F4E5F",
     "tasma": 3, "kesim_isareti": True, "bolum_sag_sayfa": True,
-    "dipnot_numara": "bolum", "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet",
+    "dipnot_numara": "bolum", "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet", "okunus": False, "ayet_karekod": False,
     "saygi_bicimi": "kisaltma", "forma": 0, "dizin": None, "ust_baslik": True,
     "arka_kapak": "", "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
+    "kapak_desen": "yok", "kapak_desen_boyu": 16, "kapak_desen_koyuluk": 0.16, "kapak_desen_alani": "kenar",
     "acilis_sayfasi": True, "acilis_yeri": "ilk", "acilis_dosyasi": "",
+    "lugatce": True, "lugatce_baslik": "Lügatçe",
     "kagit_gramaj": 70, "kagit_hacim": 1.25, "sirt_ek": 0.0,
     "mukavva": 2.5, "katlama_payi": 15, "oluk": 7, "somiz": False, "somiz_kulak": 80,
 }
@@ -68,9 +70,21 @@ def meal_kodu(s):
     t = str(s or "").replace("İ", "i").replace("I", "ı").lower()
     for a, b in (("ı", "i"), ("â", "a"), ("î", "i"), ("û", "u"), ("ş", "s"), ("ç", "c"), ("ğ", "g"), ("ü", "u"), ("ö", "o")):
         t = t.replace(a, b)
-    t = re.sub(r"\b(meali|mealı|hamdi|yazir|isleri|baskanligi)\b", "", t)
+    t = re.sub(r"\b(meali|mealı|isleri|baskanligi)\b", "", t)
     t = re.sub(r"[^a-z]", "", t)
-    return t if t in MEALLER else None
+    if t in MEALLER:
+        return t
+    for parca, kod in MEAL_ESANLAM:
+        if parca in t:
+            return kod
+    return None
+
+
+def okunus_mu(s):
+    t = str(s or "").replace("İ", "i").lower()
+    for a, b in (("ı", "i"), ("ş", "s"), ("ü", "u")):
+        t = t.replace(a, b)
+    return re.sub(r"[^a-z]", "", t) in ("okunus", "okunuslu", "ceviriyazi", "ceviriyazili", "transkripsiyon")
 
 
 def _yaml(metin: str, hatalar):
@@ -118,6 +132,8 @@ class Kitap:
         self.kaynak_dosya = None
         self.meal_kullanildi = False
         self.mealler = []          # otomatik eklenen meallerin adları (künye satırı için)
+        self.okunus_kullanildi = False  # otomatik âyet okunuşu (çeviriyazı) eklendi mi
+        self.lugat = {}            # {lugat:kelime|anlam} → kelime: anlam (kitap sonunda Lügatçe)
         self.acilis = False        # açılış sayfası eklendi mi
 
     # yardımcılar
@@ -165,7 +181,63 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
     _ayetleri_coz(k, depo)
     depo.kaydet()
     _dipnot_denetle(k)
+    _lugat_topla(k)
     return k
+
+
+def tum_metinler(k: Kitap):
+    """Kitaptaki bütün satır içi metinler (paragraf, başlık, liste, tablo, kutu, dipnot)."""
+    for b in k.bloklar:
+        for a in ("metin", "baslik", "kaynak", "aciklama"):
+            if isinstance(b.get(a), str):
+                yield b.get("satir"), b[a]
+        for o in b.get("ogeler", []):
+            if isinstance(o, str):
+                yield b.get("satir"), o
+            elif isinstance(o, tuple):
+                for x in ([o[1]] if isinstance(o[1], str) else o[1]):
+                    yield b.get("satir"), x
+        if b["tur"] == "tablo":
+            for r in [b["baslik"]] + b["satirlar"]:
+                for c in r:
+                    yield b.get("satir"), c
+    for fid, ps in k.dipnotlar.items():
+        for p in ps:
+            yield f"[^{fid}]", p[1]
+
+
+def _lugat_topla(k: Kitap):
+    """{lugat:kelime|anlam} işaretlerini toplar; aynı kelimeye farklı anlam verilmişse uyarır."""
+    from .satir import LUGAT_RE
+    for yer, metin in tum_metinler(k):
+        for m in LUGAT_RE.finditer(metin or ""):
+            kelime, anlam = m.group(1).strip(), (m.group(2) or "").strip()
+            if not anlam:
+                if kelime not in k.lugat:
+                    k.lugat[kelime] = ""
+                continue
+            if k.lugat.get(kelime) and k.lugat[kelime] != anlam:
+                k.uyarilar.append(f"satır {yer}: '{kelime}' Lügatçe'de iki farklı anlamla geçiyor; ilki kullanıldı")
+                continue
+            k.lugat[kelime] = anlam
+    for kelime, anlam in list(k.lugat.items()):
+        if not anlam:
+            k.hatalar.append(f"{{lugat:{kelime}}}: anlamı hiçbir yerde yazılmamış ({{lugat:{kelime}|anlamı}} biçiminde en az bir kez yazın)")
+            del k.lugat[kelime]
+    if k.meta.get("lugatce") is False:
+        k.lugat = {}
+
+
+def lugat_listesi(k: Kitap):
+    """[(harf, [(kelime, anlam), …]), …] Türkçe alfabe sırasıyla."""
+    from .satir import buyuk_harf, tr_sira
+    out = []
+    for kelime in sorted(k.lugat, key=tr_sira):
+        ilk = buyuk_harf(kelime[:1]).replace("Â", "A").replace("Î", "İ").replace("Û", "U")
+        if not out or out[-1][0] != ilk:
+            out.append((ilk, []))
+        out[-1][1].append((kelime, k.lugat[kelime]))
+    return out
 
 
 def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
@@ -296,6 +368,15 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
         if low in ("[bos-sayfa]", "[boş sayfa]", "[bos sayfa]", "[boş-sayfa]"):
             p_bitir()
             k.bloklar.append({"tur": "bos", "kisim": kisim, "satir": no})
+            i += 1
+            continue
+        m = re.fullmatch(r"\[\s*(?:karekod|kare kod|qr)\s*:?\s*(\S+)\s*(?:\|\s*(.*?))?\s*\]", s, re.I)
+        if m:
+            p_bitir()
+            adres = m.group(1)
+            if not re.match(r"^(https?://|mailto:|tel:)", adres):
+                k.hatalar.append(f"satır {no}: kare kod adresi http(s):// ile başlamalı: {adres}")
+            k.bloklar.append({"tur": "karekod", "adres": adres, "aciklama": (m.group(2) or "").strip(), "kisim": kisim, "satir": no})
             i += 1
             continue
         if low == "[besmele]":
@@ -430,6 +511,8 @@ def _kutu(k, tur, arg, icerik, no, kisim):
             except ayetmod.AyetHatasi as e:
                 k.hatalar.append(f"satır {no}: {e}")
                 b["atif"] = None
+        b["okunus_iste"] = any(okunus_mu(a) for a in arg[1:])
+        arg = [arg[0]] + [a for a in arg[1:] if not okunus_mu(a)] if arg else arg
         b["meal_kaynak"] = arg[1] if len(arg) > 1 else ""
         kod = meal_kodu(b["meal_kaynak"])
         if kod:  # '::: ayet 20:25-28 | elmalili' → bu kutuya o meal otomatik gelir
@@ -520,9 +603,9 @@ def _kaynaklari_bagla(k: Kitap):
 
 
 def _ayetleri_coz(k: Kitap, depo):
-    meal_adi = str(k.meta.get("meal") or "yok").lower().replace("ı", "i")
-    if meal_adi not in MEALLER:
-        meal_adi = "yok"
+    meal_adi = meal_kodu(k.meta.get("meal")) or "yok"
+    if str(k.meta.get("meal") or "yok").strip().lower() not in ("yok", "hayır", "hayir", "false", "") and meal_adi == "yok":
+        k.hatalar.append(f"künye: meal '{k.meta.get('meal')}' tanınmadı (geçerli: {', '.join(MEALLER)}, yok)")
 
     def coz(ref):
         if ref in k.ayetler:
@@ -601,6 +684,20 @@ def _ayetleri_coz(k: Kitap, depo):
                         k.meal_kullanildi = True
                         if MEALLER[kutu_meali][1] not in k.mealler:
                             k.mealler.append(MEALLER[kutu_meali][1])
+                if (b.get("okunus_iste") or k.meta.get("okunus") is True) and b["kisim"] != "acilis" \
+                        and not any(o[0] == "okunus" for o in b["ogeler"]):
+                    if atif.k_bas:
+                        k.uyarilar.append(f"{yer}: '{atif.ham}' kısmi âyet; okunuş yalnız tam âyete eklenir (gerekirse 'Okunuşu:' satırını elle yazın)")
+                    else:
+                        try:
+                            ok = depo.okunus(atif)
+                        except ayetmod.AyetHatasi as e:
+                            k.uyarilar.append(f"{yer}: okunuş alınamadı: {e}")
+                            ok = ""
+                        if ok:
+                            b["ogeler"].insert(0, ("okunus", ok))
+                            b["oto_okunus"] = True
+                            k.okunus_kullanildi = True
                 b["ogeler"] = [o for o in b["ogeler"] if o[0] != "ar"]
     for fid, paralar in k.dipnotlar.items():
         for p in paralar:

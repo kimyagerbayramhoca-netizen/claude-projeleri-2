@@ -14,7 +14,15 @@ DESEN = re.compile(
     r"|\{ar:(?P<ar>[^}]*)\}"
     r"|\{\{(?P<dizin>[^}|]+)(?:\|(?P<dizinkey>[^}]+))?\}\}"
     r"|\{(?P<saygi>sav|as|ra|rha|ram|rh|cc)\}"
+    r"|\{lugat:(?P<lugat>[^}|]+)(?:\|(?P<lugatanlam>[^}]*))?\}"
 )
+LUGAT_RE = re.compile(r"\{lugat:([^}|]+)(?:\|([^}]*))?\}")
+
+
+def tr_sira(s: str) -> str:
+    """Türkçe alfabe sırası için anahtar (ç ğ ı ö ş ü yerinde; â î û düz harf gibi)."""
+    return s.lower().translate(str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
+                                              "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""}))
 
 AR = "\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF"
 AR_KOSU = re.compile(rf"[{AR}](?:[{AR}\s\u200c\u200f،؛؟.!:«»\-]*[{AR}])?")
@@ -59,6 +67,8 @@ def cozumle(metin: str, kitap=None) -> list:
             _ar_bol(metin[son:m.start()], b, i, parcalar)
         son = m.end()
         g = m.lastgroup
+        # isteğe bağlı ikinci kısım (|…) eşleşince lastgroup onun adını verir: ana gruba çevir
+        g = {"ayetpar": "ayet", "dizinkey": "dizin", "lugatanlam": "lugat"}.get(g, g)
         if g == "kacis":
             parcalar.append({"t": "yazi", "s": m.group(0)[1], "b": b, "i": i})
         elif g == "kalin":
@@ -81,6 +91,8 @@ def cozumle(metin: str, kitap=None) -> list:
         elif g == "dizin":
             gorunen = m.group("dizin").strip()
             parcalar.append({"t": "dizin", "s": tipografi(gorunen), "anahtar": tipografi((m.group("dizinkey") or gorunen).strip()), "b": b, "i": i})
+        elif g == "lugat":  # metinde yalnız kelime görünür; anlamı kitap sonundaki Lügatçe'ye gider
+            parcalar.append({"t": "yazi", "s": tipografi(m.group("lugat").strip()), "b": b, "i": i})
         elif g == "saygi":
             s = SAYGI[m.group("saygi")][bicim]
             parcalar.append({"t": "saygi", "s": s, "ar": bicim == 2})

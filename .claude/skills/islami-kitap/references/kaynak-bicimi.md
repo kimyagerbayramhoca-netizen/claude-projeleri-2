@@ -38,12 +38,16 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `bolum_sag_sayfa` | Bölümler sağ (tek) sayfadan başlasın (evet) |
 | `dipnot_numara` | `bolum` (her bölümde 1'den), `surekli`, `sayfa` |
 | `kaynak_yeri` | Kutu kaynakları `dipnot`'a mı (varsayılan) yoksa kutunun altına mı (`kutu`) |
-| `meal` | Meali yazılmayan âyete otomatik meal: `diyanet`, `elmalili`, `yok` |
+| `meal` | Meali yazılmayan âyete otomatik meal: `diyanet`, `elmalili`, `vakfi` (Diyanet Vakfı), `ates` (Süleyman Ateş), `yildirim` (Suat Yıldırım), `golpinarli`, `bulac`, `ozturk`, `yuksel`, `yok`. Adla da yazılabilir: `"Süleyman Ateş"` |
+| `okunus` | `evet` → her âyet kutusuna Arapçanın altına Türkçe okunuş (çeviriyazı, Muhammet Abay) eklenir; künyeye kaynağı yazılır |
+| `ayet_karekod` | `evet` → her âyet kutusunun altına tilâvet kare kodu (quran.com, o âyetler); EPUB'da bağlantı, TXT'de adres |
+| `lugatce`, `lugatce_baslik` | `{lugat:…}` işaretlerinden kitap sonuna Lügatçe (evet; başlık "Lügatçe") |
 | `yazim` | Sûre adları: `diyanet` (Âl-i İmrân 3/7) ya da `sade` (Al-i Imran 3/7) |
 | `saygi_bicimi` | `{sav}` vb.: `kisaltma` (s.a.v.), `acik` (sallallâhu aleyhi ve sellem), `arapca` (ﷺ) |
 | `dizin` | `hayır` yazılırsa `{{…}}` işaretleri olsa da dizin basılmaz |
 | `ust_baslik` | Sayfa üstündeki kitap/bölüm adı (evet) |
 | Kapak: `arka_kapak`, `kapak_rengi`, `kapak_yazi_rengi`, `kapak_resmi`, `sirt_yonu` (`yukaridan`/`asagidan`) | Dış kapak tasarımı |
+| Desen: `kapak_desen` (`yildiz` hâtem · `sekizgen` · `gecme` daire geçme · `yok`), `kapak_desen_alani` (`kenar`: yalnız çerçeve dışı bant · `tam`), `kapak_desen_boyu` (karo, mm: 16), `kapak_desen_koyuluk` (0.16) | Kapak zeminine geometrik İslâmî desen (kapak rengiyle, yazı rengi çizgilerle); EPUB kapağına da yansır |
 | Kâğıt: `kagit_gramaj`, `kagit_hacim`, `sirt_ek` | Sırt hesabı |
 | Sert kapak: `mukavva`, `katlama_payi`, `oluk`, `somiz`, `somiz_kulak`, `somiz_on_kulak`, `somiz_arka_kulak` | Mukavva kaplama ve şömiz |
 
@@ -88,7 +92,9 @@ Kutu `::: tür argümanlar` ile açılır, tek başına `:::` satırıyla kapan�
 ::: ayet 67:2@5-8                        ← yalnız 5-8. kelimeler
 :::
 ```
-Kutuya yalnız meal adı (`| elmalili`, `| diyanet`) yazılırsa o kutuya künyedekinden farklı olarak bu meal otomatik gelir. Bazı meallerde (Diyanet) birkaç âyet tek cümlede çevrilmiştir; seçilen aralık bu cümlenin ortasında bitiyorsa denetim uyarır: meali elle yaz ya da âyet âyet çeviren meali seç.
+Kutuya `| okunuş` yazılırsa (ör. `::: ayet 1:1-7 | diyanet | okunuş`) yalnız o kutuya Türkçe okunuş gelir; künyede `okunus: evet` ise bütün âyet kutularına gelir. Okunuş yalnız tam âyete eklenir (`@` kelime aralığına eklenmez).
+
+Kutuya yalnız meal adı (`| elmalili`, `| diyanet`, `| Süleyman Ateş`) yazılırsa o kutuya künyedekinden farklı olarak bu meal otomatik gelir. Bazı meallerde (Diyanet) birkaç âyet tek cümlede çevrilmiştir; seçilen aralık bu cümlenin ortasında bitiyorsa denetim uyarır: meali elle yaz ya da âyet âyet çeviren meali seç.
 
 Arapçayı kutuya yazma; yazarsan Mushaf metniyle karşılaştırılır. Kaynak (Beyyine 98/5) dipnota ya da kutu altına kendiliğinden düşer. Tek âyette âyet numarası halkası gösterilmez.
 
@@ -155,6 +161,7 @@ Sevelim sevilelim || Dünya kimseye kalmaz
 | `{kuran:…}` | Atıfsız Kur'ân ibaresi (denetlenmez; mümkünse `{ayet:…}` kullan) |
 | `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
 | `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (rh.a.) (c.c.) — biçimi künyeden |
+| `{lugat:ubûdiyet\|kulluk, Allah'a kul olma}` | Metinde yalnız "ubûdiyet" görünür; kelime ve anlamı kitap sonundaki **Lügatçe**'ye alfabetik girer. Aynı kelime sonra `{lugat:ubûdiyet}` diye anlamsız da işaretlenebilir |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 
 Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –.
@@ -176,6 +183,8 @@ Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik 
 ```
 
 SON KISIM'daki madde işaretsiz liste kaynakça biçiminde (asılı girinti) dizilir.
+
+**Kare kod** (tek başına satır): `[karekod https://quran.com/36 | Yâsîn sûresini dinleyin]` → ortalı kare kod ve altında açıklama. Ses kaydı, web sayfası, video için. EPUB'da tıklanabilir bağlantı, TXT'de adres olarak çıkar.
 
 ## 8. Sık yapılan hatalar
 

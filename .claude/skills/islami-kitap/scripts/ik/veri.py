@@ -26,11 +26,25 @@ AYET_SAYILARI = [
 ]
 assert len(SURELER) == 114 and len(AYET_SAYILARI) == 114 and sum(AYET_SAYILARI) == 6236
 
-# quran.com Türkçe meal kimlikleri
+# Türkçe mealler: sayı kimlik → quran.com, "tr.…" kimlik → alquran.cloud (sûre sûre indirilir)
 MEALLER = {
     "diyanet": (77, "Diyanet İşleri meali"),
     "elmalili": (52, "Elmalılı Hamdi Yazır meali"),
+    "vakfi": ("tr.vakfi", "Diyanet Vakfı meali"),
+    "ates": ("tr.ates", "Süleyman Ateş meali"),
+    "yildirim": ("tr.yildirim", "Suat Yıldırım meali"),
+    "golpinarli": ("tr.golpinarli", "Abdülbâki Gölpınarlı meali"),
+    "bulac": ("tr.bulac", "Ali Bulaç meali"),
+    "ozturk": ("tr.ozturk", "Yaşar Nuri Öztürk meali"),
+    "yuksel": ("tr.yuksel", "Edip Yüksel meali"),
 }
+# Ad içinde geçen sözcük → meal kodu (önce özgül olanlar: "diyanet vakfı" → vakfi)
+MEAL_ESANLAM = [("vakfi", "vakfi"), ("vakif", "vakfi"), ("elmalili", "elmalili"), ("yazir", "elmalili"),
+                ("diyanet", "diyanet"), ("ates", "ates"), ("yildirim", "yildirim"), ("golpinarli", "golpinarli"),
+                ("bulac", "bulac"), ("ozturk", "ozturk"), ("yuksel", "yuksel")]
+
+# Âyet okunuşu (Türkçe çeviriyazı): alquran.cloud tr.transliteration
+OKUNUS = ("tr.transliteration", "Muhammet Abay çeviriyazısı")
 
 # {sav} gibi kısa yazımların üç biçimi: kisaltma | acik | arapca
 SAYGI = {

@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """Yazı tipleri ve Türkçe heceleme.
 
-- Metin: künyedeki yazi_tipi (varsayılan Gentium Book Plus: Türkçe + â î û + transkripsiyon harfleri ḥ ṣ ʿ ʾ).
+- Metin: künyedeki yazi_tipi (varsayılan Gentium Book Plus: Türkçe + â î û + transkripsiyon harfleri ḥ ṣ ʿ ʾ;
+  skill içinde gelir: assets/fonts, ilk kullanımda ~/.local/share/fonts altına tanıtılır).
   Kurulu değilse bir kez `apt-get install fonts-sil-gentiumplus` denenir; olmazsa Linux Libertine O,
   Noto Serif, DejaVu Serif sırasıyla kullanılır.
 - Arapça: Amiri (skill'le birlikte gelir: assets/fonts).
@@ -40,6 +41,21 @@ def kurulu_mu(aile: str) -> bool:
     return _fc_dosya(aile, "Regular") is not None
 
 
+def _paketten_kur(aile: str) -> bool:
+    """Skill'le gelen yazı tipini (assets/fonts/<Aile>-*.ttf) kullanıcının yazı tipi klasörüne kopyalayıp tanıtır."""
+    dosyalar = sorted(FONTS.glob(aile.replace(" ", "") + "-*.ttf"))
+    if not dosyalar:
+        return False
+    hedef = Path(os.environ.get("XDG_DATA_HOME", Path.home() / ".local" / "share")) / "fonts" / "islami-kitap"
+    hedef.mkdir(parents=True, exist_ok=True)
+    for f in dosyalar:
+        if not (hedef / f.name).exists():
+            shutil.copy(f, hedef / f.name)
+    if shutil.which("fc-cache"):
+        subprocess.run(["fc-cache", "-f", str(hedef)], capture_output=True)
+    return kurulu_mu(aile)
+
+
 def _apt(paket: str):
     if shutil.which("apt-get") and hasattr(os, "geteuid") and os.geteuid() == 0:
         subprocess.run(["apt-get", "install", "-y", "-q", paket], capture_output=True, timeout=300)
@@ -50,8 +66,9 @@ class YaziTipleri:
         self.notlar = []
         self.metin = None
         adaylar = [istenen] + [a for a in YEDEK_METIN if a != istenen]
-        if not kurulu_mu(istenen) and istenen.startswith("Gentium"):
-            _apt("fonts-sil-gentiumplus")
+        if not kurulu_mu(istenen) and not _paketten_kur(istenen) and istenen.startswith("Gentium"):
+            if not _paketten_kur("Gentium Book Plus"):
+                _apt("fonts-sil-gentiumplus")
         for a in adaylar:
             if kurulu_mu(a):
                 self.metin = a

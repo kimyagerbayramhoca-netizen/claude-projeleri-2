@@ -11,7 +11,7 @@ from pathlib import Path
 from . import kaynak as kaynakmod
 from .duzen import Duzen
 from .satir import cozumle, tipografi
-from .veri import MEALLER
+from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri, hecelemeyi_kaydet
 
 SKILL = Path(__file__).resolve().parents[2]
@@ -110,7 +110,16 @@ class HtmlYazar:
             return f'<figure class="resim"><img src="{_url(b["yol"])}" style="width:{b["genislik"]}%" alt="">{ac}</figure>'
         if t == "kutu":
             return self.kutu(b)
+        if t == "karekod":
+            return self.karekod(b["adres"], b["aciklama"], ortali=True)
         return ""
+
+    def karekod(self, adres, aciklama="", ortali=False):
+        from . import karekod
+        if not karekod.var_mi():
+            return ""
+        ac = f'<span class="kk-yazi">{self.ic(aciklama)}</span>' if aciklama else ""
+        return (f'<div class="karekod{" orta" if ortali else ""}"><img src="{karekod.svg_uri(adres)}" alt="">{ac}</div>')
 
     def _son_dn(self, b):
         return self.dipnot(b["dipnot"]) if b.get("dipnot") else ""
@@ -133,7 +142,9 @@ class HtmlYazar:
             sinif = "kuran" + ("" if yazi == "qpc" else " amq")
             parcalar.append(f'<p class="{sinif}" lang="ar" dir="rtl"><span class="ayr">﴿</span>{E(ar)}<span class="ayr">﴾</span></p>')
             for i, o in enumerate(og):
-                if o[0] == "tr":
+                if o[0] == "okunus":
+                    parcalar.append(f'<p class="okunus ayet-okunus"><span class="etk">Okunuşu: </span>{self.ic(o[1])}</p>')
+                elif o[0] == "tr":
                     metin = o[1]
                     if not metin.lstrip().startswith(('"', "“")):
                         metin = f"“{metin}”"
@@ -143,6 +154,9 @@ class HtmlYazar:
                 parcalar.append(f'<p class="kaynak">({E(b["atif"].goster(self.k.meta["yazim"]))}{ek})</p>')
             elif not og and dn:
                 parcalar.append(f'<p class="meal">{dn}</p>')
+            if self.k.meta.get("ayet_karekod") is True and b.get("atif") and b["kisim"] != "acilis":
+                from . import karekod
+                parcalar.append(self.karekod(karekod.ayet_adresi(b["atif"]), "Tilâvet"))
             return f'<div class="kutu ayet">{"".join(parcalar)}</div>'
 
         if b.get("baslik") and tur in ("soz", "dua", "kavram", "not", "uyari"):
@@ -226,6 +240,8 @@ class HtmlYazar:
             ekle(et, m[an])
         if self.k.meal_kullanildi:
             ekle("Âyet mealleri", self.k.meal_satiri())
+        if self.k.okunus_kullanildi:
+            ekle("Âyet okunuşları", OKUNUS[1])
         sat.append('<p class="k-bosluk"></p>')
         ekle("ISBN", m["isbn"])
         ekle("Yayıncı Sertifika No", m["sertifika"])
@@ -270,6 +286,8 @@ class HtmlYazar:
             sinif = f"t{b['seviye']}" + (" roma" if b["kisim"] == "on" else "")
             et = f'<span class="t-etiket">{E(tipografi(b["etiket"]))}</span><br>' if b.get("etiket") else ""
             sat.append(f'<li class="{sinif}"><a href="#{b["id"]}">{et}{self.ic_duz(b["metin"])}</a></li>')
+        if self.k.lugat:
+            sat.append(f'<li class="t1"><a href="#lugatce">{E(tipografi(self.k.meta["lugatce_baslik"]))}</a></li>')
         if self.dizin_var():
             sat.append('<li class="t1"><a href="#dizin">Dizin</a></li>')
         return f'<section class="icindekiler"><h1 class="ozel-baslik" id="icindekiler">İçindekiler</h1><ul>{"".join(sat)}</ul></section>'
@@ -308,6 +326,15 @@ class HtmlYazar:
                 sayfalar = ", ".join("000" for _ in self.dizin[key][:3])
             out[-1][1].append((key, sayfalar))
         return out
+
+    def lugatce_html(self):
+        sat = []
+        for harf, ogeler in kaynakmod.lugat_listesi(self.k):
+            sat.append(f'<p class="dz-harf">{E(harf)}</p>')
+            for kelime, anlam in ogeler:
+                sat.append(f'<p class="lg-satir"><b>{E(tipografi(kelime))}</b>: {self.ic(anlam)}</p>')
+        baslik = E(tipografi(self.k.meta["lugatce_baslik"]))
+        return f'<section class="bolum son lugatce"><h1 id="lugatce">{baslik}</h1><div class="lg-kolon">{"".join(sat)}</div></section>'
 
     def dizin_html(self):
         sat = []
@@ -350,6 +377,8 @@ class HtmlYazar:
             for b in bol["bloklar"]:
                 ic.append(self.blok(b))
             g.append(f'<section class="{" ".join(sinif)}">{"".join(ic)}</section>')
+        if self.k.lugat:
+            g.append(self.lugatce_html())
         if self.dizin_var():
             g.append(self.dizin_html())
         for _ in range(self.bos_sayfa):
@@ -463,7 +492,8 @@ def uret(k, cikti: Path, html_kaydet=True):
     return {"sayfa": toplam, "notlar": notlar, "ana_baslangic": (ana_i + 1) if ana_i is not None else None,
             "yazi_tipi": yt.metin, "duzen": d, "bolum_sayfalari": bolum_sayfalari,
             "dizin": y1.dizin_listesi() if y1.dizin_sayfalari else [],
-            "dizin_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "dizin" in s.anchors), None)}
+            "dizin_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "dizin" in s.anchors), None),
+            "lugat_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "lugatce" in s.anchors), None)}
 
 
 def _roma(n):

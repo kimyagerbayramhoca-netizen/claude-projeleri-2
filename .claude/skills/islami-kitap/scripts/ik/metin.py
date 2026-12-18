@@ -9,7 +9,7 @@ from pathlib import Path
 
 from . import kaynak as kaynakmod
 from .satir import buyuk_harf, duz, tipografi
-from .veri import MEALLER
+from .veri import MEALLER, OKUNUS
 
 GEN = 72
 
@@ -66,6 +66,9 @@ class MetinYazar:
             ar = (b.get("arapca") or ("", ""))[0]
             if ar:
                 self.yaz("﴿" + ar + "﴾")
+            for o in og:
+                if o[0] == "okunus":
+                    self.yaz("Okunuşu: " + self.d(o[1]))
             trler = [o for o in og if o[0] == "tr"]
             for i, o in enumerate(trler):
                 metin = self.d(o[1])
@@ -75,6 +78,9 @@ class MetinYazar:
             if b.get("atif"):
                 ek = f', {b["meal_kaynak"]}' if b.get("meal_kaynak") else ""
                 self.yaz(f'({b["atif"].goster(self.k.meta["yazim"])}{ek})')
+                if self.k.meta.get("ayet_karekod") is True and b["kisim"] != "acilis":
+                    from . import karekod
+                    self.yaz(f"Tilâvet: {karekod.ayet_adresi(b['atif'])}")
             self.yaz("")
             return
         etiket = {"hadis": "Hadis", "soz": "Söz", "kavram": "Kavram", "dua": "Dua", "not": "Not", "uyari": "Dikkat",
@@ -135,6 +141,8 @@ class MetinYazar:
                 self.yaz(f"[Resim: {self.d(b['aciklama'])}]", "")
         elif t == "kutu":
             self.kutu(b)
+        elif t == "karekod":
+            self.yaz((self.d(b["aciklama"]) + ": " if b["aciklama"] else "") + b["adres"], "")
 
     def acilis(self):
         for b in self.k.bloklar:
@@ -162,6 +170,8 @@ class MetinYazar:
             self.yaz(f"ISBN: {m['isbn']}")
         if self.k.meal_kullanildi:
             self.yaz(f"Âyet mealleri: {self.k.meal_satiri()}")
+        if self.k.okunus_kullanildi:
+            self.yaz(f"Âyet okunuşları: {OKUNUS[1]}")
         if self.k.acilis and m["acilis_yeri"] != "ilk":
             self.yaz("")
             self.acilis()
@@ -184,6 +194,13 @@ class MetinYazar:
                 self.sayac = 0 if str(self.k.meta.get("dipnot_numara")) != "surekli" else self.sayac
                 self.kullanilan = {}
         self.notlari_bosalt()
+        if self.k.lugat:
+            self.bos()
+            self.yaz("")
+            self.baslik(tipografi(m["lugatce_baslik"]), "=")
+            for _, ogeler in kaynakmod.lugat_listesi(self.k):
+                for kelime, anlam in ogeler:
+                    self.yaz(f"{tipografi(kelime)}: {self.d(anlam)}")
         metin = "\n".join(self.satirlar)
         metin = re.sub(r"\n{3,}", "\n\n", metin).strip() + "\n"
         return metin

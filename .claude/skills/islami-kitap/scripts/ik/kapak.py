@@ -81,6 +81,29 @@ def barkod_svg(kod, isbn_yazi, font):
             f'<g fill="#000">{t}</g></svg>')
 
 
+# ---------------- geometrik desen ----------------
+def _desen_karo(tur, renk, koyuluk):
+    """Kapak zemini için tekrarlanan karo (SVG, 100×100 birim). tur: yildiz | sekizgen | gecme"""
+    c = f'fill="none" stroke="{renk}" stroke-opacity="{koyuluk}" stroke-width="1.6" stroke-linejoin="round"'
+    if tur == "yildiz":  # sekiz köşeli yıldız ağı (hâtem)
+        ic = ('<polygon points="20,20 80,20 80,80 20,80"/><polygon points="50,7.6 92.4,50 50,92.4 7.6,50"/>'
+              '<path d="M50 0V7.6M50 92.4V100M0 50H7.6M92.4 50H100M0 0L20 20M100 0L80 20M0 100L20 80M100 100L80 80"/>'
+              '<circle cx="50" cy="50" r="9"/>')
+    elif tur == "sekizgen":  # sekizgen ve kare döşeme, içte yıldız
+        ic = ('<polygon points="29.3,0 70.7,0 100,29.3 100,70.7 70.7,100 29.3,100 0,70.7 0,29.3"/>'
+              '<polygon points="32,32 68,32 68,68 32,68"/><polygon points="50,24.5 75.5,50 50,75.5 24.5,50"/>')
+    else:  # gecme: iç içe geçen daireler (çiçek deseni)
+        ic = ('<circle cx="50" cy="50" r="50"/><circle cx="0" cy="0" r="50"/><circle cx="100" cy="0" r="50"/>'
+              '<circle cx="0" cy="100" r="50"/><circle cx="100" cy="100" r="50"/>')
+    import base64
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><g {c}>{ic}</g></svg>'
+    return "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
+
+
+DESENLER = {"yildiz": "yildiz", "yıldız": "yildiz", "hatem": "yildiz", "hâtem": "yildiz", "sekizgen": "sekizgen",
+            "geometrik": "sekizgen", "gecme": "gecme", "geçme": "gecme", "cicek": "gecme", "çiçek": "gecme"}
+
+
 # ---------------- ölçüler ----------------
 def olculer(k, sayfa):
     m = k.meta
@@ -130,6 +153,24 @@ class KapakYazar:
         self.zemin = m.get("kapak_rengi") or "#1F3A33"
         self.yazi = m.get("kapak_yazi_rengi") or "#F3E9D2"
         self.font = yt.metin
+
+    def desen_css(self):
+        m = self.k.meta
+        tur = DESENLER.get(str(m.get("kapak_desen") or "yok").strip().lower())
+        if not tur:
+            return ""
+        boy = float(m.get("kapak_desen_boyu") or 16)
+        koyu = float(m.get("kapak_desen_koyuluk") or 0.16)
+        return (f'background-image: url("{_desen_karo(tur, self.yazi, koyu)}"); background-size: {boy:g}mm {boy:g}mm; '
+                f'background-position: center;')
+
+    def desen_ek_css(self):
+        """kapak_desen_alani: kenar (varsayılan) → desen yalnız çerçevenin dışında kalan bantta; yazı alanı düz zemin."""
+        m = self.k.meta
+        if not self.desen_css() or str(m.get("kapak_desen_alani") or "kenar").lower().startswith("tam"):
+            return ""
+        on = "" if m.get("kapak_resmi") else f".on .cerceve.ic {{ background: {self.zemin}; opacity: 1; }}"
+        return f"{on} .arka .cerceve {{ background: {self.zemin}; opacity: 1; }} .sirt {{ background: {self.zemin}; }}"
 
     def on_yuz(self, w, h):
         m = self.k.meta
@@ -200,12 +241,13 @@ html, body {{ margin: 0; padding: 0; }}
 body {{ font-family: "{self.font}", serif; color: {self.yazi}; }}
 .yaprak {{ position: relative; width: {sayfa_w:.2f}mm; height: {sayfa_h:.2f}mm; page-break-after: always; }}
 .yaprak:last-child {{ page-break-after: auto; }}
-.zemin {{ position: absolute; left: -{pay:.2f}mm; top: -{pay:.2f}mm; right: -{pay:.2f}mm; bottom: -{pay:.2f}mm; background: {self.zemin}; }}
+.zemin {{ position: absolute; left: -{pay:.2f}mm; top: -{pay:.2f}mm; right: -{pay:.2f}mm; bottom: -{pay:.2f}mm; background: {self.zemin}; {self.desen_css()} }}
 .satir {{ position: absolute; top: 0; left: 0; display: flex; }}
 .on, .arka, .sirt, .kulak, .oluk {{ position: relative; overflow: visible; flex: none; }}
 .resim {{ position: absolute; inset: 0; background-size: cover; background-position: center; }}
 .cerceve {{ position: absolute; border: 0.5mm solid {self.yazi}; opacity: .75; }}
 .cerceve.ic {{ border-width: 0.2mm; }}
+{self.desen_ek_css()}
 .on-ic, .arka-ic {{ position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; text-align: center; }}
 .ust-sus {{ font-family: "Amiri"; font-size: 15pt; opacity: .9; }}
 .baslik {{ font-size: 25pt; line-height: 1.12; margin-top: 12mm; letter-spacing: .02em; }}

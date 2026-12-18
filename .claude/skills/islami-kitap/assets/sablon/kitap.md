@@ -30,12 +30,17 @@ forma: 0                # 0 = cilt türüne göre (tel 4, iplik/sert 16); matbaa
 renk: siyah             # siyah (tek renk iç baskı) | renkli
 dipnot_numara: bolum    # bolum | surekli | sayfa
 kaynak_yeri: dipnot     # âyet/hadis/söz kaynakları: dipnot | kutu
-meal: diyanet           # meali yazılmayan âyete otomatik meal: diyanet | elmalili | yok
+meal: diyanet           # meali yazılmayan âyete otomatik meal: diyanet | elmalili | vakfi | ates | yildirim
+                        # golpinarli | bulac | ozturk | yuksel | yok  (kutuya "| elmalili" yazılırsa o kutuya)
+okunus: hayır           # evet → âyetlerin altına Türkçe okunuş (çeviriyazı); tek kutu için: ::: ayet 1:1 | okunuş
+ayet_karekod: hayır     # evet → âyet kutularına tilâvet kare kodu (quran.com)
 yazim: diyanet          # sûre adları: diyanet (Âl-i İmrân) | sade (Al-i Imran)
 saygi_bicimi: kisaltma  # {sav} → (s.a.v.) | acik → (sallallâhu aleyhi ve sellem) | arapca → ﷺ
 
 # ── Dış kapak (kitap.py kapak) ──
 arka_kapak: "Niyet, amelin ruhudur. Bu küçük risâle, âyetler ve hadisler ışığında niyetin ve ihlâsın kulluk hayatındaki yerini sade bir dille anlatıyor."
+kapak_desen: yildiz     # yildiz (hâtem) · sekizgen · gecme · yok — kapak zemininde geometrik desen
+kapak_desen_alani: kenar  # kenar (yalnız çerçeve dışı bant) | tam
 kagit_gramaj: 70
 kagit_hacim: 1.25       # 1.0 ince kâğıt · 1.25 1. hamur · 1.5–2.0 kitap kâğıdı (enso, şamua)
 # sert kapakta:  mukavva: 2.5 · katlama_payi: 15 · oluk: 7 · somiz: hayır (evet → şömiz de üretilir)
@@ -47,7 +52,7 @@ kagit_hacim: 1.25       # 1.0 ince kâğıt · 1.25 1. hamur · 1.5–2.0 kitap 
 
 Hamd âlemlerin Rabbi olan Allah'a, salât ve selâm Peygamberimiz Hz. Muhammed'e {sav}, âline ve ashâbına olsun.
 
-Bu risâle, kulluğun özünü oluşturan niyet ve ihlâs konusunu, okuyucuyu yormadan ve kaynaklara bağlı kalarak anlatmak için hazırlandı. Kur'ân-ı Kerîm, insanı {ayet:67:2@5-8} "hanginizin daha güzel amel yapacağını sınamak için" yaratıldığını haber verir.[^onsoz1]
+Bu risâle, kulluğun özünü oluşturan niyet ve {lugat:ihlâs|bir işi yalnız Allah rızâsı için yapmak} konusunu, okuyucuyu yormadan ve kaynaklara bağlı kalarak anlatmak için hazırlandı. Kur'ân-ı Kerîm, insanı {ayet:67:2@5-8} "hanginizin daha güzel amel yapacağını sınamak için" yaratıldığını haber verir.[^onsoz1]
 
 [^onsoz1]: Mülk 67/2.
 

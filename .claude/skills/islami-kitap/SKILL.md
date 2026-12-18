@@ -1,15 +1,23 @@
 ---
 name: islami-kitap
-description: "İslâmî kitabı baskıya hazır PDF (kesim payı, kesim işaretleri, gömülü yazı tipleri, sırtlı dış kapak), düzenlenebilir Word (.docx) ve düz metin (.txt) olarak dizer. Âyetler Medine Mushafı hattıyla, Arapçası ve meali otomatik; hadis, âlim sözü, dua, şiir kutularda, kaynaklar dipnotta; Arapça metin ve Arapça dipnot desteği; içindekiler, dizin, künye, besmele sayfası. Kitap boyu (cep, roman/normal, A5, orta, büyük) ve cilt (karton/amerikan, iplik dikiş, sert kapak ciltli, tel dikiş, spiral) adıyla seçilir; kenar, forma ve kapak ölçüsü buna göre ayarlanır. Kullanıcı risâle, ilmihal, dua kitapçığı, vaaz derlemesi, şerh, tercüme, siyer gibi bir dinî kitap yazmak, dizmek, mizanpajlamak, matbaaya hazırlamak ya da elindeki metni (docx, pdf, txt) kitaplaştırmak istediğinde mutlaka kullan; 'kitap haline getir', 'baskıya hazırla', 'cilt boy', 'roman boy', 'kapak hazırla' dediğinde de."
+description: "İslâmî kitabı baskıya hazır PDF (kesim payı, kesim işaretleri, gömülü yazı tipleri, sırtlı ve desenli dış kapak), düzenlenebilir Word (.docx), e-kitap (EPUB) ve düz metin (.txt) olarak dizer. Âyetler Medine Mushafı hattıyla, Arapçası, meali (9 Türkçe meal) ve istenirse okunuşu ile tilâvet kare kodu otomatik; lügatçe; hadis, âlim sözü, dua, şiir kutularda, kaynaklar dipnotta; Arapça metin ve Arapça dipnot desteği; içindekiler, dizin, künye, besmele sayfası. Kitap boyu (cep, roman/normal, A5, orta, büyük) ve cilt (karton/amerikan, iplik dikiş, sert kapak ciltli, tel dikiş, spiral) adıyla seçilir; kenar, forma ve kapak ölçüsü buna göre ayarlanır. Kullanıcı risâle, ilmihal, dua kitapçığı, vaaz derlemesi, şerh, tercüme, siyer gibi bir dinî kitap yazmak, dizmek, mizanpajlamak, matbaaya hazırlamak ya da elindeki metni (docx, pdf, txt) kitaplaştırmak istediğinde mutlaka kullan; 'kitap haline getir', 'baskıya hazırla', 'cilt boy', 'roman boy', 'kapak hazırla' dediğinde de."
 ---
 
-# İslâmî Kitap: baskıya hazır PDF, Word ve TXT
+# İslâmî Kitap: baskıya hazır PDF, Word, EPUB ve TXT
 
-Bu skill bir kitabı tek kaynak dosyadan (`kitap.md`) üç biçime dizer:
+Bu skill bir kitabı tek kaynak dosyadan (`kitap.md`) dört biçime dizer:
 
 - **PDF**: matbaaya gider. Seçilen boy ve cilde göre ayna kenar boşlukları, 3 mm kesim payı ve kesim işaretleri, gömülü yazı tipleri, bölümler sağ sayfadan, üst başlıkta solda kitap adı sağda bölüm adı, ön kısım Romen rakamlı, dipnotlar sayfa altında (bölüm bölüm numaralı), noktalı içindekiler, sayfa numaralı dizin. İstenirse ayrıca **dış kapak** PDF'i (arka | sırt | ön; sırt kalınlığı sayfa sayısı ve kâğıttan hesaplanır; ISBN barkodu).
 - **Word (.docx)**: düzenleme ve Word isteyen matbaa/editör için. Aynı ölçü ve düzen, gerçek Word dipnotları, bölüm başında sıfırlanan dipnot numarası, sağ-sol üst başlıklar, içindekiler ve dizin alanları (PDF'teki sayfa numaralarıyla önceden dolu), yazı tipleri dosyanın içinde.
-- **TXT**: e-kitap, web, sesli okuma ve arşiv için UTF-8 düz metin; dipnotlar bölüm sonunda `[1]` biçiminde.
+- **EPUB 3**: telefon, tablet, Kindle (Send to Kindle), Google Play Kitaplar, Apple Books için akan metin e-kitap. Kapak resmi dış kapağın ön yüzünden çizilir; açılır dipnotlar, tıklanabilir içindekiler ve dizin; Arapça ve Kur'ân yazı tipleri gömülü. epubcheck ile hatasız doğrulanmıştır.
+- **TXT**: web, sesli okuma ve arşiv için UTF-8 düz metin; dipnotlar bölüm sonunda `[1]` biçiminde.
+
+Ek imkânlar (künyeden açılır, ayrıntı `references/kaynak-bicimi.md`):
+- **Mealler:** `meal:` diyanet, elmalili, vakfi (Diyanet Vakfı), ates (Süleyman Ateş), yildirim (Suat Yıldırım), golpinarli, bulac, ozturk, yuksel. Kutuya `| meal adı` yazılırsa yalnız o kutuya.
+- **Âyet okunuşu:** `okunus: evet` (ya da kutuya `| okunuş`) → Arapçanın altına Türkçe çeviriyazı (Muhammet Abay, alquran.cloud). Dua kitapçıklarında kullan.
+- **Tilâvet kare kodu:** `ayet_karekod: evet` → âyet kutularının altında quran.com kare kodu; tek başına `[karekod https://… | açıklama]` satırı da olur.
+- **Lügatçe:** metinde `{lugat:kelime|anlamı}` → kelime metinde görünür, anlamı kitap sonundaki Lügatçe'ye alfabetik girer.
+- **Kapak deseni:** `kapak_desen: yildiz | sekizgen | gecme` → kapak zemininde geometrik İslâmî desen (varsayılan yalnız çerçeve dışında).
 
 Senin işin içeriği doğru ve kaynaklı yazmak, `kitap.md`'yi doldurmak ve betikleri çalıştırmaktır. Dizgiyi, âyet metnini ve meali betikler yapar.
 
@@ -25,14 +33,15 @@ Her zaman `python3 -I "$K" …` biçiminde çağır.
 
 | Komut | Ne yapar |
 |---|---|
-| `kontrol` | İlk iş: eksik Python paketlerini kurar (weasyprint, python-docx, pyphen, pyyaml), yazı tiplerini ve Kur'ân hattını (KFGQPC Hafs) hazırlar. |
+| `kontrol` | İlk iş: eksik Python paketlerini kurar (weasyprint, python-docx, pyphen, pyyaml, segno), yazı tiplerini (Gentium Book Plus skill içinde gelir) ve Kur'ân hattını (KFGQPC Hafs) hazırlar. Projede oturum açılışında kendiliğinden çalışır. |
 | `yeni <klasör>` | Klasöre örnek `kitap.md` koyar: künye alanları açıklamalı, bütün kutu türlerinden örnek içerir. Yeni kitaba bu dosyadan başla. |
 | `boylar` | Kitap boylarını ve cilt türlerini açıklamalarıyla listeler. |
 | `denetle <kitap.md>` | Söz dizimi, âyet atıfları, dipnotlar, kaynaksız hadis, yazım birliği, elle yazılmış salavat, başlık sırası. `✗` kesin hatadır, derleme durur; `•` tek tek incelenir. |
-| `yap <kitap.md> [--bicim pdf,docx,txt] [--kapak] [--onizleme]` | Denetler, sonra `cikti/` klasörüne üretir. `--onizleme` seçili sayfaların küçük resimlerini `onizleme/` klasörüne koyar. |
+| `yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--onizleme]` | Denetler, sonra `cikti/` klasörüne üretir (varsayılan dört biçim). `--onizleme` seçili sayfaların küçük resimlerini `onizleme/` klasörüne koyar. |
+| `kaynaklar <kitap.md>` | Hadis, âlim sözü, dua, alıntı ve şiirlerin listesini `cikti/kaynak-raporu.md` olarak çıkarır: Şâmile ile tek tek doğrulamak için. |
 | `kapak <kitap.md> [--sayfa N]` | Yalnız dış kapağı üretir (sayfa sayısını `cikti/` içindeki PDF'ten alır). |
 
-Âyet metinleri ilk derlemede api.quran.com'dan indirilir ve kitabın yanındaki `.onbellek/` klasöründe saklanır; sonraki derlemeler çevrimdışı da çalışır (`--cevrimdisi`).
+Âyet metinleri ilk derlemede api.quran.com'dan (Diyanet ve Elmalılı meali de), diğer mealler ve okunuş api.alquran.cloud'dan sûre sûre indirilir ve kitabın yanındaki `.onbellek/` klasöründe saklanır; sonraki derlemeler çevrimdışı da çalışır (`--cevrimdisi`).
 
 ## Açılış sayfası (her kitapta)
 
@@ -50,15 +59,17 @@ Her kitabın ilk sayfasına, iç kapaktan önce, `assets/acilis.md` kendiliğind
 4. **İçeriği yaz ya da aktar.** Söz dizimi için `references/kaynak-bicimi.md`'yi oku (kutular, dipnotlar, satır içi âyet, dizin işareti, salavat kısaltmaları). Yazım ve kaynak gösterme için `references/yazim-kilavuzu.md`.
    - Elindeki metni aktarırken metni değiştirme; yalnız yapıyı işaretle (başlık, âyet/hadis kutusu, dipnot). Word/PDF'ten metin çıkarmak için `pandoc`, `pdftotext -layout` ya da python-docx kullan.
 5. `denetle` → bütün `✗`'leri düzelt, `•`'leri gözden geçir.
+   Kitapta hadis, söz ya da dua varsa `kaynaklar` ile raporu çıkar ve her satırı `shamela_find` ile doğrula (metin, kitap/bab/numara, varsa sıhhat hükmünün sahibi). Uyuşmayanı düzelt; bulunamayanı kullanıcıya bildir. Raporun son sütununu doldurup teslimde ekle.
 6. `yap kitap.md --kapak --onizleme` → önizleme resmini **Read ile aç ve bak**: bölüm başları, kutular, Arapça satırlar, dipnotlar, içindekiler. Taşan satır, boş kalan sayfa, yanlış yerde başlık varsa düzelt ve yeniden üret.
-7. **Teslim:** PDF, Word, TXT ve kapak dosyalarını SendUserFile ile gönder (yoksa yolları yaz). Kısa özet: sayfa sayısı, boy, cilt, sırt kalınlığı, otomatik meal kullanıldıysa hangi meal, matbaa notları (`yap` çıktısındaki `not:` ve `•` satırları). Word dosyası açılınca "alanlar güncellensin mi?" sorusuna **Evet** denmesi gerektiğini söyle.
+7. **Teslim:** PDF, Word, EPUB, TXT ve kapak dosyalarını SendUserFile ile gönder (yoksa yolları yaz). Kısa özet: sayfa sayısı, boy, cilt, sırt kalınlığı, otomatik meal/okunuş kullanıldıysa hangisi, matbaa notları (`yap` çıktısındaki `not:` ve `•` satırları). Word dosyası açılınca "alanlar güncellensin mi?" sorusuna **Evet** denmesi gerektiğini söyle. EPUB doğrudan telefona/Kindle'a gönderilebilir.
 
 ## İçerik kuralları (vazgeçilmez)
 
 Bu kurallar kitabın güvenilirliği içindir; okuyucu basılı kitaptaki âyet ve hadisi kaynak kabul eder.
 
 - **Âyetin Arapçasını asla elle yazma.** `::: ayet 98:5` ya da satır içinde `{ayet:2:255}` yaz; Arapça metin Medine Mushafı (KFGQPC Hafs) hattıyla otomatik gelir. Âyetin bir kısmı gerekiyorsa kelime aralığı ver: `{ayet:67:2@5-8}`. Kaynak metinde zaten Arapça varsa kutuya koyabilirsin; betik onu Mushaf metniyle karşılaştırır, uymazsa hata verir.
-- **Meal:** kitapta meal varsa onu yaz (yazarın/mütercimin meali korunur). Yoksa kutuyu boş bırak; künyedeki `meal:` (diyanet | elmalili) otomatik eklenir ve künyeye "Âyet mealleri: …" satırı düşer.
+- **Meal:** kitapta meal varsa onu yaz (yazarın/mütercimin meali korunur). Yoksa kutuyu boş bırak; künyedeki `meal:` otomatik eklenir ve künyeye "Âyet mealleri: …" satırı düşer. Kullanıcı meal belirtmediyse Diyanet'te kal; yorumu tartışmalı meallere (ozturk, yuksel) ancak kullanıcı isterse geç.
+- **Okunuş:** âyet okunuşunu elle yazma; `okunus` seçeneği yayımlanmış çeviriyazıyı getirir. Hadis ve dua okunuşu (`Okunuşu:` satırı) kaynaktaki Arapçadan dikkatle yazılır ve kullanıcıya gözden geçirmesi söylenir.
 - **Hadis:** Arapça metni ezberden yazma. Şâmile aracı (`shamela_find`) ya da güvenilir bir kaynaktan bul, kaynağını (kitap, bab, numara) aynen yaz. Bulamazsan Arapçayı koyma, Türkçesini kaynağıyla ver (denetim bunu `•` olarak hatırlatır). **Kaynaksız hadis kutusu derlenmez.** Sıhhat hükmü (sahih, hasen, zayıf) ancak kaynakta yazıyorsa ve kimin hükmü olduğuyla birlikte verilir. Uydurma ya da kaynağı bulunamayan söz hadis diye yazılmaz.
 - **Âlim sözü ve alıntı:** sözü söyleyene, kaynağı nakledene göre ver (`::: soz Fudayl b. İyâz | İbn Receb, Câmiu'l-ulûm, I, 72`). Kaynağı doğrulanamayan söz "rivayet edilir" diye bile kitaba girmez; kullanıcıya bildirilir.
 - **Salavat ve dualar** elle değil kısaltma ile: `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rh}` `{cc}`. Hepsi künyedeki `saygi_bicimi`'ne göre aynı biçimde basılır (s.a.v. / açık yazım / ﷺ).

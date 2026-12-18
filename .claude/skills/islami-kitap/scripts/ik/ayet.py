@@ -15,9 +15,10 @@ import subprocess
 import urllib.request
 from pathlib import Path
 
-from .veri import AYET_SAYILARI, MEALLER, sure_adi
+from .veri import AYET_SAYILARI, MEALLER, OKUNUS, sure_adi
 
 API = "https://api.quran.com/api/v4/verses/by_key/{k}?fields=text_qpc_hafs{t}"
+API2 = "https://api.alquran.cloud/v1/surah/{s}/{e}"  # bir sûrenin bütün âyetleri, tek istekte
 AR_RAKAM = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 REF_RE = re.compile(r"^\s*(\d{1,3})\s*[:/]\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?(?:\s*@\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?)?\s*$")
 
@@ -89,8 +90,28 @@ class AyetDeposu:
             self.yol.write_text(json.dumps(self.veri, ensure_ascii=False, indent=1), encoding="utf-8")
             self.degisti = False
 
+    def _surenin(self, anahtar: str, edisyon: str):
+        """alquran.cloud baskısını sûrenin tamamı için indirip önbelleğe yazar."""
+        if self.cevrimdisi:
+            raise AyetHatasi(f"{anahtar} ({edisyon}) önbellekte yok ve çevrimdışı çalışılıyor")
+        sure = anahtar.split(":")[0]
+        try:
+            ayetler = _indir(API2.format(s=sure, e=edisyon))["data"]["ayahs"]
+        except AyetHatasi as e:
+            raise AyetHatasi(str(e).replace("quran.com", "alquran.cloud"))
+        for a in ayetler:
+            k = f"{sure}:{a['numberInSurah']}"
+            self.veri.setdefault(k, {})[f"meal:{edisyon}"] = re.sub(r"\s+", " ", html.unescape(a["text"])).strip()
+        self.degisti = True
+
     def _getir(self, anahtar: str, meal_id=None):
         kayit = self.veri.get(anahtar, {})
+        if isinstance(meal_id, str):  # alquran.cloud: önce Arapçayı (quran.com), sonra sûrenin mealini al
+            kayit = self._getir(anahtar)
+            if f"meal:{meal_id}" not in kayit:
+                self._surenin(anahtar, meal_id)
+                kayit = self.veri[anahtar]
+            return kayit
         gerek = ("qpc" not in kayit and "uthmani" not in kayit) or (meal_id and f"meal:{meal_id}" not in kayit)
         if gerek:
             if self.cevrimdisi:
@@ -140,6 +161,16 @@ class AyetDeposu:
                     t = ("i" if t[0] == "İ" else "ı" if t[0] == "I" else t[0].lower()) + t[1:]
                 parcalar.append(t)
         return " ".join(parcalar).strip()
+
+    def okunus(self, atif: Atif):
+        """Âyetin Türkçe çeviriyazısı (okunuşu). Ayın harfi için kullanılan ` işareti ʿ olarak basılır."""
+        eid = OKUNUS[0]
+        parcalar = []
+        for k in atif.anahtarlar():
+            t = self._getir(k, eid).get(f"meal:{eid}", "").strip()
+            if t:
+                parcalar.append(t.replace("`", "ʿ"))
+        return " ".join(parcalar)
 
     def meal_tasiyor(self, atif: Atif, meal_adi: str):
         """Meal, istenen aralığın dışındaki âyetlerle ortak tek cümle mi? Öyleyse (bas, son) kapsamını döndürür."""

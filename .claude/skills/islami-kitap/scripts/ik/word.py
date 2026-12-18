@@ -24,7 +24,7 @@ from docx.shared import Mm, Pt, RGBColor
 from . import kaynak as kaynakmod
 from .duzen import Duzen
 from .satir import cozumle, tipografi
-from .veri import MEALLER
+from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri
 
 FN_CT = "application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml"
@@ -92,6 +92,7 @@ class WordYazar:
         self.dn_sayac = 0
         self.dn_kimlik = 0         # footnotes.xml kimliği: belge boyunca tekil (numarayı Word bölüm başında sıfırlar)
         self.dizin_sayfa = ""
+        self.lugat_sayfa = ""
         self.dizin_hazir = []      # PDF'ten: [(harf, [(anahtar, sayfalar)])]
         self.sayfa_etiketi = {}    # başlık kimliği → PDF'teki sayfa numarası (içindekiler ön doldurma)
         self.kullanilan = set()
@@ -580,7 +581,9 @@ class WordYazar:
                                                      self.run(ar, font=f, boyut=boy, rtl=True),
                                                      self.run("﴾", font=self.ar_font, boyut=boy, rtl=True)])
             for i, o in enumerate(og):
-                if o[0] == "tr":
+                if o[0] == "okunus":
+                    self.p("Meal", kosular=[self.run("Okunuşu: ", b=True, boyut=self.d.punto * 0.9)] + self.ic(o[1], i=True))
+                elif o[0] == "tr":
                     metin = o[1] if o[1].lstrip().startswith(('"', "“")) else f"“{o[1]}”"
                     ek = dn if (i == son_tr and not kaynak_kutuda) else []
                     self.p("Meal", kosular=self.ic(metin) + ek)
@@ -589,6 +592,9 @@ class WordYazar:
                 self.p("Kaynak", kosular=[self.run(f'({b["atif"].goster(self.k.meta["yazim"])}{ek})')])
             elif not og and dn:
                 self.p("Meal", kosular=dn)
+            if self.k.meta.get("ayet_karekod") is True and b.get("atif") and b["kisim"] != "acilis":
+                from . import karekod
+                self.karekod(karekod.ayet_adresi(b["atif"]), "Tilâvet", WD_ALIGN_PARAGRAPH.RIGHT)
             return
 
         cerceveli = tur in ("hadis", "dua", "kavram", "not", "uyari")
@@ -714,6 +720,24 @@ class WordYazar:
                 self.notlar.append(f"resim eklenemedi ({b['yol']}): {e}")
         elif t == "kutu":
             self.kutu(b)
+        elif t == "karekod":
+            self.karekod(b["adres"], b["aciklama"], WD_ALIGN_PARAGRAPH.CENTER)
+
+    def karekod(self, adres, aciklama, hiza):
+        from . import karekod
+        if not karekod.var_mi():
+            return
+        try:
+            self.doc.add_picture(karekod.png(adres), width=Mm(13))
+            pp = self.doc.paragraphs[-1]
+            pp.alignment = hiza
+            pp.paragraph_format.first_line_indent = Mm(0)
+            pp.paragraph_format.space_after = Pt(0)
+            if aciklama:
+                q = self.p("Kaynak", hiza=hiza, kosular=self.ic(aciklama, boyut=self.d.punto * 0.7))
+                q.paragraph_format.space_after = Pt(4)
+        except Exception as e:  # noqa: BLE001
+            self.notlar.append(f"kare kod eklenemedi ({adres}): {e}")
 
     # ---------------- özel sayfalar ----------------
     def ozel_sayfalar(self):
@@ -826,6 +850,8 @@ class WordYazar:
                 out.append((f"{et}: {m[an]}", False, False))
         if self.k.meal_kullanildi:
             out.append((f"Âyet mealleri: {self.k.meal_satiri()}", False, False))
+        if self.k.okunus_kullanildi:
+            out.append((f"Âyet okunuşları: {OKUNUS[1]}", False, False))
         out.append(("", False, False))
         if m["isbn"]:
             out.append((f"ISBN: {m['isbn']}", False, False))
@@ -866,6 +892,8 @@ class WordYazar:
                 metin = (b["etiket"] + ": " if b.get("etiket") else "") + re.sub(r"\[\^[^\]]+\]", "", b["metin"])
                 q = self.p(f"toc {b['seviye']}", kosular=self.ic(metin, dipnotlu=False) +
                            [self.run("\t" + self.sayfa_etiketi.get(b["id"], ""))])
+        if self.k.lugat:
+            self.p("toc 1", kosular=[self.run(tipografi(self.k.meta["lugatce_baslik"]) + "\t" + (self.lugat_sayfa or ""))])
         if self.dizin_var():
             ds = ""
             if self.dizin_hazir and self.sayfa_etiketi:
@@ -916,6 +944,18 @@ class WordYazar:
             for b in bol["bloklar"]:
                 self.blok(b, ilk_par)
                 ilk_par = b["tur"] in ("baslik", "kutu", "tablo", "liste", "ar", "resim", "ayrac", "sayfa", "bos")
+        if self.k.lugat:
+            baslik = tipografi(m["lugatce_baslik"])
+            sec = self.yeni_bolum("son")
+            self.baslik_altlik(sec, "metin", baslik)
+            self.sect_ayar(sec, numara="decimal")
+            self.p("Heading 1", kosular=[self.run(baslik)]).paragraph_format.space_before = Mm(self.d.icerik_yuk * 0.16)
+            self.p("Süsleme", kosular=[self.run("۞")])
+            for harf, ogeler in kaynakmod.lugat_listesi(self.k):
+                self.p("index heading", kosular=[self.run(harf)])
+                for kelime, anlam in ogeler:
+                    pp = self.p("Kaynakça", kosular=[self.run(tipografi(kelime), b=True), self.run(": ")] + self.ic(anlam))
+                    pp.alignment = WD_ALIGN_PARAGRAPH.LEFT
         if self.dizin_var():
             sec = self.yeni_bolum("son")
             self.baslik_altlik(sec, "metin", "Dizin")
@@ -1068,6 +1108,8 @@ def uret(k, cikti: Path, pdf_bilgi=None):
         w.dizin_hazir = pdf_bilgi.get("dizin") or []
         if pdf_bilgi.get("dizin_sayfa"):
             w.dizin_sayfa = str(pdf_bilgi["dizin_sayfa"] - ana + 1)
+        if pdf_bilgi.get("lugat_sayfa"):
+            w.lugat_sayfa = str(pdf_bilgi["lugat_sayfa"] - ana + 1)
     w.kur()
     cikti.parent.mkdir(parents=True, exist_ok=True)
     w.doc.save(str(cikti))

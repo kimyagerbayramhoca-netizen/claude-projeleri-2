@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""İslâmî kitap: kitap.md → baskıya hazır PDF + Word (.docx) + düz metin (.txt) [+ kapak PDF].
+"""İslâmî kitap: kitap.md → baskıya hazır PDF + Word (.docx) + düz metin (.txt) + e-kitap (.epub) [+ kapak PDF].
 
 Kullanım:
   python3 -I kitap.py yeni <klasör>                 # örnek kitap.md ile yeni çalışma klasörü
   python3 -I kitap.py denetle <kitap.md>            # yalnızca denetim (âyetleri de çözer)
-  python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt] [--kapak] [--onizleme] [--zorla]
+  python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--onizleme] [--zorla]
   python3 -I kitap.py kapak <kitap.md> [--sayfa N]  # dış kapak (ön + sırt + arka, kesim paylı)
 
 Çıktılar kitap.md'nin yanındaki cikti/ klasörüne yazılır.
@@ -138,6 +138,14 @@ def komut_yap(a):
         hedef = cikti / f"{ad}.txt"
         bilgi = metin.uret(k, hedef)
         ozet.append(f"TXT  : {hedef}  ({bilgi['satir']} satır, UTF-8)")
+    if "epub" in bicimler:
+        from ik import epub
+        hedef = cikti / f"{ad}.epub"
+        bilgi = epub.uret(k, hedef)
+        ozet.append(f"EPUB : {hedef}  ({bilgi['bolum']} bölüm, {bilgi['boyut'] / 1024 / 1024:.1f} MB, "
+                    f"{'kapak resimli' if bilgi['kapak'] else 'kapaksız'})")
+        for nt in bilgi["notlar"]:
+            ozet.append(f"       not: {nt}")
     if a.kapak:
         from ik import kapak
         sayfa = pdf_bilgi["sayfa"] if pdf_bilgi else None
@@ -185,7 +193,7 @@ def komut_kontrol(a):
     import subprocess
     eksik = []
     for modul, paket in (("weasyprint", "weasyprint"), ("docx", "python-docx"), ("pyphen", "pyphen"),
-                         ("yaml", "pyyaml"), ("PIL", "pillow"), ("fontTools", "fonttools")):
+                         ("yaml", "pyyaml"), ("PIL", "pillow"), ("fontTools", "fonttools"), ("segno", "segno")):
         try:
             importlib.import_module(modul)
         except ImportError:
@@ -207,6 +215,47 @@ def komut_kontrol(a):
     return 0
 
 
+def komut_kaynaklar(a):
+    """Hadis, âlim sözü, dua ve alıntıların kaynak raporu: Şâmile ile tek tek doğrulamak için kontrol listesi."""
+    from ik.satir import duz
+    yol = Path(a.kitap).resolve()
+    k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
+    turler = {"hadis": "Hadis", "soz": "Söz", "dua": "Dua", "alinti": "Alıntı", "siir": "Şiir"}
+    satirlar = []
+    for b in k.bloklar:
+        if b["tur"] != "kutu" or b["kutu"] not in turler:
+            continue
+        ar = " ".join(o[1] for o in b["ogeler"] if o[0] == "ar")
+        tr = " ".join(o[1] if isinstance(o[1], str) else " / ".join(o[1]) for o in b["ogeler"] if o[0] in ("tr", "misra", "beyit"))
+        kisa = lambda s, n=70: (s[:n] + "…") if len(s) > n else s  # noqa: E731
+        yer = "açılış" if b["kisim"] == "acilis" else str(b["satir"])
+        satirlar.append((yer, turler[b["kutu"]], duz(b.get("baslik") or "", k), kisa(ar), kisa(duz(tr, k)), b.get("kaynak") or ""))
+    cikti = yol.parent / "cikti"
+    cikti.mkdir(exist_ok=True)
+    rapor = cikti / "kaynak-raporu.md"
+    t = [f"# Kaynak raporu: {k.meta['baslik']}", "",
+         "Her satırı Şâmile'de (shamela_find) arayıp doğrulayın: metin kaynaktakiyle aynı mı, kitap/bab/numara doğru mu, "
+         "sıhhat hükmü varsa kime ait? Sonucu son sütuna yazın (✓ doğru, ✗ düzelt, ? bulunamadı).", "",
+         "| # | Satır | Tür | Başlık / Kişi | Arapça (başı) | Türkçe (başı) | Kaynak | Doğrulama |",
+         "|---|---|---|---|---|---|---|---|"]
+    for i, r in enumerate(satirlar, 1):
+        hucre = [x.replace("|", "\\|") for x in r]
+        eksik = " ⚠ kaynak yok" if not r[5] else ""
+        t.append(f"| {i} | {hucre[0]} | {hucre[1]} | {hucre[2]} | {hucre[3]} | {hucre[4]} | {hucre[5]}{eksik} | |")
+    if not satirlar:
+        t.append("| – | | | | | | Kitapta hadis, söz, dua ya da alıntı kutusu yok. | |")
+    rapor.write_text("\n".join(t) + "\n", encoding="utf-8")
+    sayim = {}
+    for r in satirlar:
+        sayim[r[1]] = sayim.get(r[1], 0) + 1
+    print(f"Rapor: {rapor}")
+    print("  " + (", ".join(f"{v} {a.lower()}" for a, v in sayim.items()) or "doğrulanacak nakil yok"))
+    kaynaksiz = [r for r in satirlar if not r[5] and r[1] != "Şiir"]
+    if kaynaksiz:
+        print(f"  • {len(kaynaksiz)} nakilde kaynak yazılmamış: satır " + ", ".join(r[0] for r in kaynaksiz))
+    return 0
+
+
 def komut_boylar(a):
     from ik.duzen import boy_listesi
     print(boy_listesi())
@@ -214,7 +263,7 @@ def komut_boylar(a):
 
 
 def main():
-    p = argparse.ArgumentParser(description="İslâmî kitap: kitap.md → baskıya hazır PDF, Word ve TXT")
+    p = argparse.ArgumentParser(description="İslâmî kitap: kitap.md → baskıya hazır PDF, Word, TXT ve EPUB")
     alt = p.add_subparsers(dest="komut", required=True)
     y = alt.add_parser("yeni")
     y.add_argument("klasor")
@@ -225,7 +274,7 @@ def main():
     d.set_defaults(f=komut_denetle)
     b = alt.add_parser("yap")
     b.add_argument("kitap")
-    b.add_argument("--bicim", default="pdf,docx,txt")
+    b.add_argument("--bicim", default="pdf,docx,txt,epub")
     b.add_argument("--kapak", action="store_true")
     b.add_argument("--onizleme", action="store_true")
     b.add_argument("--zorla", action="store_true")
@@ -238,6 +287,10 @@ def main():
     c.set_defaults(f=komut_kapak)
     kt = alt.add_parser("kontrol", help="bağımlılıkları ve yazı tiplerini denetler")
     kt.set_defaults(f=komut_kontrol)
+    kr = alt.add_parser("kaynaklar", help="hadis, söz, dua ve alıntıların doğrulama listesini çıkarır")
+    kr.add_argument("kitap")
+    kr.add_argument("--cevrimdisi", action="store_true")
+    kr.set_defaults(f=komut_kaynaklar)
     bl = alt.add_parser("boylar", help="kitap boylarını ve cilt türlerini listeler")
     bl.set_defaults(f=komut_boylar)
     a = p.parse_args()
