@@ -43,7 +43,7 @@ Alt klasörleri boş açma; ilk dosya gelince aç. Büyük ikili dosyaları (onl
 - **Teslim edilecekler** kutucuklarını güncelle; **Sıradaki adımlar**ı yeniden yaz.
 - Künyede `guncelleme:` tarihini bugüne çek, sonra `python3 .claude/skills/is-yonetimi/scripts/is.py dizin`.
 - Değişiklikleri commit et ve dalına push et.
-- **Google Drive kopyası:** Bu oturumda Google Drive bağlantısı varsa, değişen `IS.md` ve yeni çıktıları Drive'daki **Claude İşler** klasörüne (klasör kimliği `1f599_8qDcm5Ne0u5-KSIRIvaEmXOmVLH`) aynı klasör düzeniyle yükle; var olan dosyayı yenisiyle güncelle, kopyasını çoğaltma. `isler/README.md` dizinini de güncelle. Asıl kaynak depodur; Drive telefondan okumak içindir.
+- **Google Drive kopyası:** Bu oturumda Google Drive bağlantısı varsa, değişen `IS.md` ve yeni çıktıları Drive'daki **Claude İşler** klasörüne (klasör kimliği `1f599_8qDcm5Ne0u5-KSIRIvaEmXOmVLH`) aynı klasör düzeniyle yükle. Drive bağlayıcısı var olan dosyanın içeriğini değiştiremez: yenisini yükle, sonra aynı klasördeki eski aynı adlı dosyayı (search_files ile bul) çöpe at; böylece kopya çoğalmaz. `isler/README.md` dizinini de güncelle. Asıl kaynak depodur; Drive telefondan okumak içindir.
 
 ### Durum değişikliği
 `python3 .claude/skills/is-yonetimi/scripts/is.py durum <klasör-adı> <aktif|beklemede|tamamlandi>`
