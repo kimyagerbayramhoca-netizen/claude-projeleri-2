@@ -1,0 +1,165 @@
+---
+baslik: "Usûl-i Fıkhın Tarifi ve Dört Kutbu"
+alt_baslik: "el-Mustasfâ'nın Girişi: Arapça Metin ve Kademeli Tercüme"
+yazar: "İmam Gazâlî"
+cevirmen: ""
+telif: "Arapça metin kamu malıdır. Türkçe tercüme deneme amaçlıdır; kaynak gösterilerek serbestçe kullanılabilir."
+baski: "Deneme Baskısı"
+yil: 2026
+kunye_ek:
+  - "Arapça metin el-Mektebetü'ş-Şâmile'deki el-Mustasfâ neşrinden (nr. 5459, s. 5–8) harfi harfine aktarılmıştır."
+  - "Muhakkikin köşeli başlıkları alınmamış; müellifin metin içindeki kendi başlıkları bölüm başlığı yapılmıştır. Neşirdeki dizgi hataları düzeltilmemiş, dipnotta gösterilmiştir."
+  - "Türkçe tercüme yapay zekâ yardımıyla, usûl kitaplarıyla karşılaştırılarak hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir."
+acilis_sayfasi: hayır
+besmele_sayfasi: evet
+icindekiler: evet
+boyut: cep
+cilt: tel
+renk: siyah
+dipnot_numara: surekli
+saygi_bicimi: kisaltma
+sozluk: [usul, mantik, kelam, fikih]
+arka_kapak: "İmam Gazâlî, el-Mustasfâ'ya usûl-i fıkhı tarif ederek, onu ilimler arasındaki yerine koyarak ve bütün meselelerini dört kutba bağlayarak başlar: meyve olan hükümler, meyve veren deliller, meyve devşirme yolları ve devşiren müçtehid. Bu kitapçık, eserin bu giriş kısmını Arapçasıyla karşılıklı olarak kademeli bir yöntemle tercüme eder ve güç yerleri usûl kitaplarıyla karşılaştırır."
+kapak_desen: yildiz
+kitapcik_kagit: a4
+---
+
+== ÖN KISIM ==
+
+# Bu Kitapçık Hakkında
+
+Ebû Hâmid el-Gazâlî (ö. 505/1111), usûl-i fıkıh alanındaki son ve en olgun eseri *el-Mustasfâ*'ya kısa bir girişle başlar. Bu girişte önce usûl-i fıkhın ne olduğunu tarif eder, sonra onu dînî ilimler arasındaki yerine koyar, en sonda da usûlün bütün konularını dört kutba bağlar. Bu dört kutup, hükümleri bir ağacın meyvesine benzeten bir teşbihe dayanır: hüküm meyvedir, deliller meyve veren ağaçtır, delâlet yolları meyveyi devşirme yöntemidir, müçtehid de meyveyi devşirendir.
+
+Bu kitapçık, girişin ilk dört kısmını içerir: kitabın başı, usûl-i fıkhın tarifi, bu ilmin mertebesi ve usûlün dört kutup üzerinde dönmesi. Arapça metin harfi harfine alınmış, Türkçesi karşı sayfaya konmuştur. Her paragraf önce tahlil edilmiş (zamirlerin mercii, terimler, kayıtlar), sonra lafzî olarak, ardından Türkçenin söz dizimine uygun biçimde tercüme edilmiştir. Anlamı açmak için eklenen kelimeler parantez içinde gösterilmiştir. Tercüme, terim sözlüğüne karşı makineyle taranmış, ayrıca tercümeye katılmamış bağımsız bir denetimden geçirilmiştir.
+
+Güç yerler, *el-Mustasfâ*'yı izleyen ya da tartışan usûl kitaplarıyla karşılaştırılmıştır: İbn Kudâme'nin *Ravzatü'n-nâzır*'ı, Tûfî'nin *Şerhu Muhtasari'r-Ravza*'sı, Ebyârî'nin *et-Tahkîk ve'l-beyân*'ı, Sübkî'nin *el-İbhâc*'ı ve Zerkeşî'nin *el-Bahrü'l-muhît*'i. Görüş ayrılıklarında taraf tutulmamış, her görüş sahibine nispet edilmiştir.
+
+== ANA METİN ==
+
+# Giriş
+
+::: paralel Kitabın Başı | صَدْرُ الْكِتَابِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 5)
+اعْلَمْ أَنَّ هَذَا الْعِلْمَ الْمُلَقَّبَ بِأُصُولِ الْفِقْهِ قَدْ رَتَّبْنَاهُ وَجَمَعْنَاهُ فِي هَذَا الْكِتَابِ وَبَنَيْنَاهُ عَلَى مُقَدِّمَةٍ وَأَرْبَعَةِ أَقْطَابٍ، الْمُقَدِّمَةُ لَهَا كَالتَّوْطِئَةِ وَالتَّمْهِيدِ، وَالْأَقْطَابُ هِيَ الْمُشْتَمِلَةُ عَلَى لُبَابِ الْمَقْصُودِ. وَلْنَذْكُرْ فِي صَدْرِ الْكِتَابِ مَعْنَى أُصُولِ الْفِقْهِ وَحَدَّهُ وَحَقِيقَتَهُ أَوَّلًا، ثُمَّ مَرْتَبَتَهُ وَنِسْبَتَهُ إلَى الْعُلُومِ ثَانِيًا، ثُمَّ كَيْفِيَّةَ انْشِعَابِهِ بِهِ إلَى هَذِهِ الْمُقَدِّمَةِ وَالْأَقْطَابِ الْأَرْبَعَةِ ثَالِثًا، ثُمَّ كَيْفِيَّةَ انْدِرَاجِ جَمِيعِ أَقْسَامِهِ وَتَفَاصِيلِهِ تَحْتَ الْأَقْطَابِ الْأَرْبَعَةِ رَابِعًا، ثُمَّ وَجْهَ تَعَلُّقِهِ بِهَذِهِ الْمُقَدِّمَةِ خَامِسًا.
+---
+Bil ki usûl-i fıkıh lakabıyla anılan bu ilmi bu kitapta tertip edip bir araya getirdik ve onu bir mukaddime ile dört kutup üzerine kurduk.[^sadr] Mukaddime, (kutuplar) için bir hazırlık ve giriş (tevtıe ve temhîd) gibidir;{tereddut:"el-mukaddimetü lehâ": müennes zamir dilce en yakın çoğul olan "el-aktâb"a (kutuplar) gidiyor diye çevrildi. Zamirin, usûl ilmine ya da kitaba gitmesi de düşünülebilir; açılan kaynaklarda bu cümleye dair açıklama bulunamadı.} kutuplar ise maksadın özünü içine alanlardır. Kitabın başında önce usûl-i fıkhın anlamını, tarifini (hadd) ve hakikatini; ikinci olarak mertebesini ve (diğer) ilimlere nispetini; üçüncü olarak bu mukaddimeye ve dört kutba nasıl şubelere ayrıldığını (inşiâb);[^bihi] dördüncü olarak bütün kısımlarının ve ayrıntılarının dört kutbun altına nasıl girdiğini (indirâc); beşinci olarak da bu mukaddimeyle ne yönden ilgili olduğunu zikredelim.
+:::
+
+::: paralel Usûl-i Fıkhın Tarifi | بَيَانُ حَدِّ أُصُولِ الْفِقْهِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 5–6)
+اعْلَمْ أَنَّكَ لَا تَفْهَمُ مَعْنَى أُصُولِ الْفِقْهِ مَا لَمْ تَعْرِفْ أَوَّلًا مَعْنَى الْفِقْهِ، وَالْفِقْهُ عِبَارَةٌ عَنْ الْعِلْمِ وَالْفَهْمِ فِي أَصْلِ الْوَضْعِ، يُقَالُ فُلَانٌ يَفْقَهُ الْخَيْرَ وَالشَّرَّ أَيْ يَعْلَمُهُ وَيَفْهَمُهُ، وَلَكِنْ صَارَ بِعُرْفِ الْعُلَمَاءِ عِبَارَةً عَنْ الْعِلْمِ بِالْأَحْكَامِ الشَّرْعِيَّةِ الثَّابِتَةِ لِأَفْعَالِ الْمُكَلَّفِينَ خَاصَّةً، حَتَّى لَا يُطْلَقَ بِحُكْمِ الْعَادَةِ اسْمُ الْفَقِيهِ عَلَى مُتَكَلِّمٍ وَفَلْسَفِيٍّ وَنَحْوِيٍّ وَمُحَدِّثٍ وَمُفَسِّرٍ بَلْ يَخْتَصُّ بِالْعُلَمَاءِ بِالْأَحْكَامِ الشَّرْعِيَّةِ الثَّابِتَةِ لِلْأَفْعَالِ الْإِنْسَانِيَّةِ كَالْوُجُوبِ وَالْحَظْرِ وَالْإِبَاحَةِ وَالنَّدْبِ وَالْكَرَاهَةِ وَكَوْنِ الْعَقْدِ صَحِيحًا وَفَاسِدًا وَبَاطِلًا وَكَوْنِ الْعِبَادَةِ قَضَاءً وَأَدَاءً وَأَمْثَالِهِ.
+
+وَلَا يَخْفَى عَلَيْكَ أَنَّ لِلْأَفْعَالِ أَحْكَامًا عَقْلِيَّةً أَيْ مُدْرَكَةً بِالْعَقْلِ كَكَوْنِهَا أَعْرَاضًا وَقَائِمَةً بِالْمَحَلِّ وَمُخَالِفَةً لِلْجَوْهَرِ وَكَوْنِهَا أَكْوَانًا حَرَكَةً وَسُكُونًا وَأَمْثَالِهَا، وَالْعَارِفُ بِذَلِكَ يُسَمَّى مُتَكَلِّمًا لَا فَقِيهًا.
+
+وَأَمَّا أَحْكَامُهَا مِنْ حَيْثُ إنَّهَا وَاجِبَةٌ وَمَحْظُورَةٌ وَمُبَاحَةٌ وَمَكْرُوهَةٌ وَمَنْدُوبٌ إلَيْهَا فَإِنَّمَا يَتَوَلَّى الْفَقِيهُ بَيَانَهَا، فَإِذَا فَهِمْتَ هَذَا فَافْهَمْ أَنَّ أُصُولَ الْفِقْهِ عِبَارَةٌ عَنْ أَدِلَّةِ هَذِهِ الْأَحْكَامِ وَعَنْ مَعْرِفَةِ وُجُوهِ دَلَالَتِهَا عَلَى الْأَحْكَامِ مِنْ حَيْثُ الْجُمْلَةُ لَا مِنْ حَيْثُ التَّفْصِيلُ، فَإِنَّ عِلْمَ الْخِلَافِ مِنْ الْفِقْهِ أَيْضًا مُشْتَمِلٌ عَلَى أَدِلَّةِ الْأَحْكَامِ وَوُجُوهِ دَلَالَتِهَا وَلَكِنْ مِنْ حَيْثُ التَّفْصِيلُ، كَدَلَالَةِ حَدِيثٍ خَاصٍّ فِي مَسْأَلَةِ النِّكَاحِ بِلَا وَلِيٍّ عَلَى الْخُصُوصِ وَدَلَالَةِ آيَةٍ خَاصَّةٍ فِي مَسْأَلَةِ مَتْرُوكِ التَّسْمِيَةِ عَلَى الْخُصُوصِ.
+
+وَأَمَّا الْأُصُولُ فَلَا يُتَعَرَّضُ فِيهَا لِإِحْدَى الْمَسَائِلِ وَلَا عَلَى طَرِيقِ ضَرْبِ الْمِثَالِ، بَلْ يُتَعَرَّضُ فِيهَا لِأَصْلِ الْكِتَابِ وَالسُّنَّةِ وَالْإِجْمَاعِ وَلِشَرَائِطِ صِحَّتِهَا وَثُبُوتِهَا ثُمَّ لِوُجُوهِ دَلَالَتِهَا الْجُمَلِيَّةِ إمَّا مِنْ حَيْثُ صِيغَتُهَا أَوْ مَفْهُومُ لَفْظِهَا أَوْ مَجْرَى لَفْظِهَا أَوْ مَعْقُولُ لَفْظِهَا وَهُوَ الْقِيَاسُ مِنْ غَيْرِ أَنْ يُتَعَرَّضَ فِيهَا لِمَسْأَلَةٍ خَاصَّةٍ فَبِهَذَا تُفَارِقُ أُصُولُ الْفِقْهِ فُرُوعَهُ وَقَدْ عَرَفْتَ مِنْ هَذَا أَنَّ أَدِلَّةَ الْأَحْكَامِ الْكِتَابُ وَالسُّنَّةُ وَالْإِجْمَاعُ، فَالْعِلْمُ بِطُرُقِ ثُبُوتِ هَذِهِ الْأُصُولِ الثَّلَاثَةِ وَشُرُوطِ صِحَّتِهَا وَوُجُوهِ دَلَالَتِهَا عَلَى الْأَحْكَامِ هُوَ الْعِلْمُ الَّذِي يُعَبَّرُ عَنْهُ بِأُصُولِ الْفِقْهِ
+---
+Bil ki önce fıkhın anlamını bilmedikçe usûl-i fıkhın anlamını anlayamazsın. Fıkıh, asıl vaz'ında (sözlükte) bilmek ve anlamak demektir; "Falan hayrı ve şerri fıkheder" denir, yani onu bilir ve anlar. Fakat âlimlerin örfünde, yalnızca mükelleflerin fiilleri için sabit olan şer'î hükümleri bilmenin adı olmuştur. Öyle ki âdet gereği "fakih" adı mütekellime, filozofa, nahivciye, muhaddise ve müfessire verilmez; bu ad, insan fiilleri için sabit olan şer'î hükümleri bilenlere mahsustur: vücûb, hazr, ibâha, nedb ve kerâhet; akdin sahih, fâsid ve bâtıl olması; ibadetin kazâ ve edâ olması ve benzerleri gibi.[^fakih]
+
+Şu da sana gizli değildir ki fiillerin aklî, yani akılla idrak edilen hükümleri vardır: araz olmaları, bir mahalle (kendilerini taşıyan bir şeye) kâim olmaları, cevherden farklı olmaları, kevn, yani hareket ve sükûn olmaları ve benzerleri gibi. Bunu bilene fakih değil, mütekellim denir.
+
+Fiillerin vâcib, mahzûr, mübah, mekruh ve mendûb olmaları bakımından hükümlerine gelince, bunları açıklamayı ancak fakih üstlenir. Bunu anladıysan şunu da anla: Usûl-i fıkıh, bu hükümlerin delillerinden ve bu delillerin hükümlere delâlet yollarını bilmekten ibarettir; tafsîlî olarak değil, icmâlî olarak (min haysü'l-cümle).[^tarif] Zira fıkıhtan olan ilm-i hilâf da hükümlerin delillerini ve delâlet yollarını içerir, fakat tafsîlî olarak: velîsiz nikâh meselesinde özel bir hadisin özellikle (o meseleye) delâleti ve besmelesiz kesilen hayvan (metrûkü't-tesmiye) meselesinde özel bir âyetin özellikle (o meseleye) delâleti gibi.[^cumle]
+
+Usûle gelince, onda meselelerden hiçbirine, misal verme yoluyla bile değinilmez.[^misal] Bilakis onda Kitap, Sünnet ve icmâ aslına, bunların sıhhat ve sübût şartlarına, sonra da bunların icmâlî delâlet yollarına değinilir: ya sîgaları ya lafızlarının mefhûmu ya lafızlarının mecrâsı ya da lafızlarının ma'kûlü (akılla kavranan anlamı), ki bu kıyastır, bakımından;[^mecra] (bunu yaparken) özel bir meseleye değinilmez. Usûl-i fıkıh, fürûundan işte bununla ayrılır. Bundan anladın ki hükümlerin delilleri Kitap, Sünnet ve icmâdır. Bu üç aslın sübût yollarını, sıhhat şartlarını ve hükümlere delâlet yollarını bilmek, usûl-i fıkıh diye ifade edilen ilimdir.
+:::
+
+::: paralel Bu İlmin Mertebesi ve İlimlere Nispeti | بَيَانُ مَرْتَبَةِ هَذَا الْعِلْمِ وَنِسْبَتِهِ إلَى الْعُلُومِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 6–7)
+اعْلَمْ أَنَّ الْعُلُومَ تَنْقَسِمُ إلَى عَقْلِيَّةٍ كَالطِّبِّ وَالْحِسَابِ وَالْهَنْدَسَةِ وَلَيْسَ ذَلِكَ مِنْ غَرَضِنَا. وَإِلَى دِينِيَّةٍ كَالْكَلَامِ وَالْفِقْهِ وَأُصُولِهِ وَعِلْمِ الْحَدِيثِ وَعِلْمِ التَّفْسِيرِ وَعِلْمِ الْبَاطِنِ، أَعْنِي عِلْمَ الْقَلْبِ وَتَطْهِيرَهُ عَنْ الْأَخْلَاقِ الذَّمِيمَةِ وَكُلُّ وَاحِدٍ مِنْ الْعَقْلِيَّةِ وَالدِّينِيَّةِ يَنْقَسِمُ إلَى كُلِّيَّةٍ وَجُزْئِيَّةٍ.
+
+فَالْعِلْمُ الْكُلِّيُّ مَنْ الْعُلُومِ الدِّينِيَّةِ هُوَ الْكَلَامُ وَسَائِرُ الْعُلُومِ مِنْ الْفِقْهِ وَأُصُولِهِ وَالْحَدِيثِ وَالتَّفْسِيرِ عُلُومٌ جُزْئِيَّةٌ، لِأَنَّ الْمُفَسِّرَ لَا يَنْظُرُ إلَّا فِي مَعْنَى الْكِتَابِ خَاصَّةً وَالْمُحَدِّثُ لَا يَنْظُرُ إلَّا فِي طَرِيقِ ثُبُوتِ الْحَدِيثِ خَاصَّةً، وَالْفَقِيهُ لَا يَنْظُرُ إلَّا فِي أَحْكَامِ أَفْعَالِ الْمُكَلَّفِينَ خَاصَّةً، وَالْأُصُولِيُّ لَا يَنْظُر إلَّا فِي أَدِلَّةِ الْأَحْكَامِ الشَّرْعِيَّةِ خَاصَّةً وَالْمُتَكَلِّمُ هُوَ الَّذِي يَنْظُرُ فِي أَعَمِّ الْأَشْيَاءِ وَهُوَ الْمَوْجُودُ، فَيَقْسِمُ الْمَوْجُودَ أَوَّلًا إلَى قَدِيمٍ حَادِثٍ، ثُمَّ يَقْسِمُ الْمُحْدَثَ إلَى جَوْهَرٍ وَعَرَضٍ، ثُمَّ يَقْسِمُ الْعَرَضَ إلَى مَا تُشْتَرَطُ فِيهِ الْحَيَاةُ مِنْ الْعِلْمِ وَالْإِرَادَةِ وَالْقُدْرَةِ وَالْكَلَامِ وَالسَّمْعِ وَالْبَصَرِ وَإِلَى مَا يَسْتَغْنِي عَنْهَا كَاللَّوْنِ وَالرِّيحِ وَالطَّعْمِ، وَيَقْسِمُ الْجَوْهَرَ إلَى الْحَيَوَانِ وَالنَّبَاتِ وَالْجَمَادِ وَيُبَيِّنُ أَنَّ اخْتِلَافَهَا بِالْأَنْوَاعِ أَوْ بِالْأَعْرَاضِ.
+
+ثُمَّ يَنْظُرُ فِي الْقَدِيمِ فَيُبَيِّنُ أَنَّهُ لَا يُتَكَثَّرُ وَلَا يَنْقَسِمُ انْقِسَامَ الْحَوَادِثِ، بَلْ لَا بُدَّ أَنْ يَكُونَ وَاحِدًا وَأَنْ يَكُونَ مُتَمَيِّزًا عَنْ الْحَوَادِثِ بِأَوْصَافٍ تَجِبُ لَهُ وَبِأُمُورٍ تَسْتَحِيلُ عَلَيْهِ وَأَحْكَامٍ تَجُوزُ فِي حَقِّهِ وَلَا تَجِبُ وَلَا تَسْتَحِيلُ، وَيُفَرِّقُ بَيْنَ الْجَائِزِ وَالْوَاجِبِ وَالْمُحَالِ فِي حَقِّهِ.
+
+ثُمَّ يُبَيِّنُ أَنَّ أَصْلَ الْفِعْلِ جَائِزٌ عَلَيْهِ، وَأَنَّ الْعَالَمَ فِعْلُهُ الْجَائِزُ، وَأَنَّهُ لِجَوَازِهِ افْتَقَرَ إلَى مُحْدِثٍ، وَأَنَّ بَعْثَةَ الرُّسُلِ مِنْ أَفْعَالِهِ الْجَائِزَةِ، وَأَنَّهُ قَادِرٌ عَلَيْهِ وَعَلَى تَعْرِيفِ صِدْقِهِمْ بِالْمُعْجِزَاتِ، وَأَنَّ هَذَا الْجَائِزَ وَاقِعٌ.
+
+عِنْدَ هَذَا يَنْقَطِعُ كَلَامُ الْمُتَكَلِّمِ وَيَنْتَهِي تَصَرُّفُ الْعَقْلِ، بَلْ الْعَقْلُ يَدُلَّ عَلَى صِدْقِ النَّبِيِّ. ثُمَّ يَعْزِلُ نَفْسَهُ وَيَعْتَرِفُ بِأَنَّهُ يَتَلَقَّى مِنْ النَّبِيِّ بِالْقَبُولِ مَا يَقُولُهُ فِي اللَّهِ وَالْيَوْمِ الْآخِرِ مِمَّا يَسْتَقِلُّ الْعَقْلُ بِدَرَكِهِ وَلَا يَقْضِي أَيْضًا بِاسْتِحَالَتِهِ فَقَدْ يَرِدُ الشَّرْعُ بِمَا يَقْصُرُ الْعَقْلُ عَنْ الِاسْتِقْلَالِ بِإِدْرَاكِهِ إذْ لَا يَسْتَقِلُّ الْعَقْلُ بِإِدْرَاكِ كَوْنِ الطَّاعَةِ سَبَبًا لِلسَّعَادَةِ فِي الْآخِرَةِ وَكَوْنِ الْمَعَاصِي لِلشَّقَاوَةِ، لَكِنَّهُ لَا يَقْضِي بِاسْتِحَالَتِهِ أَيْضًا، وَيَقْضِي بِوُجُوبِ صِدْقِ مَنْ دَلَّتْ الْمُعْجِزَةُ عَلَى صِدْقِهِ، فَإِذَا أُخْبِرَ عَنْهُ صَدَّقَ الْعَقْلُ بِهِ بِهَذِهِ الطَّرِيقِ
+
+فَهَذَا مَا يَحْوِيهِ عِلْمُ الْكَلَامِ فَقَدْ عَرَفْتَ هَذَا أَنَّهُ يَبْتَدِئُ نَظَرُهُ فِي أَعَمِّ الْأَشْيَاءِ أَوَّلًا وَهُوَ الْمَوْجُودُ، ثُمَّ يَنْزِلُ بِالتَّدْرِيجِ إلَى التَّفْصِيلِ الَّذِي ذَكَرْنَاهُ فَيُثْبِتُ فِيهِ مَبَادِئَ سَائِرِ الْعُلُومِ الدِّينِيَّةِ مِنْ الْكِتَابِ وَالسُّنَّةِ وَصِدْقِ الرَّسُولِ، فَيَأْخُذُ الْمُفَسِّرُ مِنْ جُمْلَةِ مَا نَظَرَ فِيهِ الْمُتَكَلِّمُ وَاحِدًا خَاصًّا وَهُوَ الْكِتَابُ فَيَنْظُرُ فِي تَفْسِيرِهِ، وَيَأْخُذُ الْمُحَدِّثُ وَاحِدًا خَاصًّا وَهُوَ السُّنَّةُ فَيَنْظُرُ فِي طُرُقِ ثُبُوتِهَا، وَالْفَقِيهُ يَأْخُذُ وَاحِدًا خَاصًّا وَهُوَ فِعْلُ الْمُكَلَّفِ فَيَنْظُرُ فِي نِسْبَتِهِ إلَى خِطَابِ الشَّرْعِ مِنْ حَيْثُ الْوُجُوبُ وَالْحَظْرُ وَالْإِبَاحَةُ، وَيَأْخُذُ الْأُصُولِيُّ وَاحِدًا خَاصًّا وَهُوَ قَوْلُ الرَّسُولِ الَّذِي دَلَّ الْمُتَكَلِّمُ عَلَى صِدْقِهِ فَيَنْظُرُ فِي وَجْهِ دَلَالَتِهِ عَلَى الْأَحْكَامِ إمَّا بِمَلْفُوظِهِ أَوْ بِمَفْهُومِهِ أَوْ بِمَعْقُولِ مَعْنَاهُ وَمُسْتَنْبَطِهِ، وَلَا يُجَاوِزُ نَظَرُ الْأُصُولِيِّ قَوْلَ الرَّسُولِ - عَلَيْهِ السَّلَامُ - وَفِعْلَهُ.
+
+فَإِنَّ الْكِتَابَ إنَّمَا يَسْمَعُهُ مِنْ قَوْلِهِ وَالْإِجْمَاعُ يَثْبُتُ بِقَوْلِهِ وَالْأَدِلَّةُ هِيَ الْكِتَابُ وَالسُّنَّةُ وَالْإِجْمَاعُ فَقَطْ وَقَوْلُ الرَّسُولِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - إنَّمَا يَثْبُتُ صِدْقُهُ وَكَوْنُهُ حُجَّةً فِي عِلْمِ الْكَلَامِ.
+
+فَإِذَا الْكَلَامُ هُوَ الْمُتَكَفِّلُ بِإِثْبَاتِ مَبَادِئِ الْعُلُومِ الدِّينِيَّةِ كُلِّهَا، فَهِيَ جُزْئِيَّةٌ بِالْإِضَافَةِ إلَى الْكَلَامِ، فَالْكَلَامُ هُوَ الْعِلْمُ الْأَعْلَى فِي الرُّتْبَةِ إذْ مِنْهُ النُّزُولُ إلَى هَذِهِ الْجُزْئِيَّاتِ فَإِنْ قِيلَ: فَلْيَكُنْ مِنْ شَرْطِ الْأُصُولِيِّ وَالْفَقِيهِ وَالْمُفَسِّرِ وَالْمُحَدِّثِ أَنْ يَكُونَ قَدْ حَصَّلَ عِلْمَ الْكَلَامِ لِأَنَّهُ قَبْلَ الْفَرَاغِ مِنْ الْكُلِّيِّ الْأَعْلَى كَيْفَ يُمْكِنُهُ النُّزُولُ إلَى الْجُزْئِيِّ الْأَسْفَلِ؟ قُلْنَا: لَيْسَ ذَلِكَ شَرْطًا فِي كَوْنِهِ أُصُولِيًّا وَفَقِيهًا وَمُفَسِّرًا وَمُحَدِّثًا وَإِنْ كَانَ ذَلِكَ شَرْطًا فِي كَوْنِهِ عَالِمًا مُطْلَقًا مَلِيئًا بِالْعُلُومِ الدِّينِيَّةِ، وَذَلِكَ أَنَّهُ مَا مِنْ عِلْمٍ مِنْ الْعُلُومِ الْجُزْئِيَّةِ إلَّا وَلَهُ مَبَادٍ تُؤْخَذُ مُسَلَّمَةً بِالتَّقْلِيدِ فِي ذَلِكَ الْعِلْمِ وَيُطْلَبُ بُرْهَانُ ثُبُوتِهَا فِي عِلْمٍ آخَرَ.
+
+فَالْفَقِيهُ يَنْظُرُ فِي نِسْبَةِ فِعْلِ الْمُكَلَّفِ إلَى خِطَابِ الشَّرْعِ فِي أَمْرِهِ وَنَهْيِهِ وَلَيْسَ عَلَيْهِ إقَامَةُ الْبُرْهَانِ عَلَى إثْبَاتِ الْأَفْعَالِ الِاخْتِيَارِيَّات لِلْمُكَلَّفِينَ فَقَدْ أَنْكَرَتْ الْجَبْرِيَّةُ فِعْلَ الْإِنْسَانِ وَأَنْكَرَتْ طَائِفَةٌ وُجُودَ الْأَعْرَاضِ وَالْفِعْلُ عَرَضٌ. وَلَا عَلَى الْفَقِيهِ إقَامَةُ الْبُرْهَانِ عَلَى ثُبُوتِ خِطَابِ الشَّرْعِ وَأَنَّ لِلَّهِ تَعَالَى كَلَامًا قَائِمًا بِنَفْسِهِ هُوَ أَمْرٌ وَنَهْيٌ، وَلَكِنْ يَأْخُذُ ثُبُوتَ الْخِطَابِ مِنْ اللَّهِ تَعَالَى وَثُبُوتَ الْفِعْلِ مِنْ الْمُكَلَّفِ عَلَى سَبِيلِ التَّقْلِيدِ وَيَنْظُرُ فِي نِسْبَةِ الْفِعْلِ إلَى الْخِطَابِ فَيَكُونُ قَدْ قَامَ بِمُنْتَهَى عِلْمِهِ. وَكَذَلِكَ الْأُصُولِيُّ يَأْخُذُ بِالتَّقْلِيدِ مِنْ الْمُتَكَلِّمِ أَنَّ قَوْلَ الرَّسُولِ حُجَّةٌ وَدَلِيلٌ وَاجِبُ الصِّدْقِ، ثُمَّ يَنْظُرُ فِي وُجُوهِ دَلَالَتِهِ وَشُرُوطِ صِحَّتِهِ.
+
+فَكُلُّ عَالِمٍ بِعِلْمٍ مِنْ الْعُلُومِ الْجُزْئِيَّةِ فَإِنَّهُ مُقَلِّدٌ لَا مَحَالَةَ فِي مَبَادِئِ عِلْمِهِ إلَى أَنْ يَتَرَقَّى إلَى الْعِلْمِ الْأَعْلَى فَيَكُونَ قَدْ جَاوَزَ عِلْمَهُ إلَى عِلْمٍ آخَرَ.
+---
+Bil ki ilimler, tıp, hesap ve hendese gibi aklî ilimlere ayrılır; bu bizim maksadımız değildir. Bir de dînî ilimlere ayrılır: kelâm, fıkıh ve usûlü, hadis ilmi, tefsir ilmi ve bâtın ilmi gibi; bâtın ilmiyle, kalp ilmini ve kalbi kötü huylardan arındırmayı kastediyorum. Aklî ve dînî ilimlerin her biri de küllî ve cüz'î diye ikiye ayrılır.
+
+Dînî ilimlerden küllî ilim kelâmdır; fıkıh ve usûlü, hadis ve tefsir gibi diğer ilimler ise cüz'î ilimlerdir. Çünkü müfessir yalnızca Kitab'ın anlamına, muhaddis yalnızca hadisin sübût yoluna, fakih yalnızca mükelleflerin fiillerinin hükümlerine, usûlcü de yalnızca şer'î hükümlerin delillerine bakar. Mütekellim ise eşyanın en umumisine, yani mevcuda bakan kimsedir. O, önce mevcudu kadîm (ve) hâdis diye ikiye ayırır;[^kadim] sonra muhdesi cevher ve araz diye; sonra arazı, ilim, irade, kudret, kelâm, işitme ve görme gibi hayatın şart olduğu arazlar ile renk, koku ve tat gibi hayata ihtiyaç duymayanlar diye ayırır. Cevheri de hayvan, bitki ve cansız diye ayırır ve bunların farklılığının türlerle mi yoksa arazlarla mı olduğunu açıklar.{tereddut:"ve yübeyyinü enne'htilâfehâ bi'l-envâ' ev bi'l-a'râz": "türlerle mi yoksa arazlarla mı" diye soru gibi çevrildi; "ev" kelimesi, farklılığın kimi zaman türlerle kimi zaman arazlarla olduğunu bildiren bir taksim de olabilir. Açılan kaynaklarda bu cümleye dair açıklama bulunamadı.}
+
+Sonra kadîme bakar ve onun çoğalmadığını, hâdislerin bölündüğü gibi bölünmediğini; bilakis bir olması, kendisi için vâcib olan vasıflar, kendisi hakkında muhal olan şeyler ve kendisi hakkında vâcib de muhal de olmayıp caiz olan hükümlerle hâdislerden ayrılması gerektiğini açıklar. O'nun hakkında caiz, vâcib ve muhal olanı birbirinden ayırır.
+
+Sonra fiilin aslının O'nun hakkında caiz olduğunu; âlemin O'nun caiz fiili olduğunu ve caiz olduğu için bir muhdise (var edene) muhtaç bulunduğunu; peygamber göndermenin O'nun caiz fiillerinden olduğunu, O'nun buna ve peygamberlerin doğruluğunu mucizelerle bildirmeye kadir olduğunu ve bu caiz olanın gerçekleştiğini açıklar.
+
+İşte burada mütekellimin sözü kesilir ve aklın tasarrufu sona erer; daha doğrusu akıl peygamberin doğruluğuna delâlet eder, sonra kendini azleder ve Allah ve âhiret günü hakkında peygamberin söylediklerini, aklın tek başına idrak edemediği ve muhal olduğuna da hükmetmediği şeyleri ondan kabul ile aldığını itiraf eder.[^la] Zira şeriat, aklın tek başına idrak etmekten aciz kaldığı şeyleri getirebilir; çünkü akıl, itaatin âhirette saadete, günahların da şekavete sebep olduğunu tek başına idrak edemez, fakat bunun muhal olduğuna da hükmetmez. Mucizenin doğruluğuna delâlet ettiği kimsenin doğru olmasının vâcib olduğuna ise hükmeder. Bu sebeple ondan (peygamberden) bir haber verildiğinde akıl bu yolla onu tasdik eder.
+
+İşte kelâm ilminin kapsadığı budur. Bundan anladın ki[^dizgi] mütekellim, bakışına önce eşyanın en umumisi olan mevcuttan başlar, sonra anlattığımız ayrıntıya derece derece iner ve orada diğer dînî ilimlerin mebde'lerini (ilkelerini), yani Kitab'ı, Sünnet'i ve Resûl'ün doğruluğunu ispat eder. Müfessir, mütekellimin baktığı şeylerin tamamından tek ve husûsî bir şeyi, yani Kitab'ı alır ve onun tefsirine bakar. Muhaddis tek ve husûsî bir şeyi, yani Sünnet'i alır ve onun sübût yollarına bakar. Fakih tek ve husûsî bir şeyi, yani mükellefin fiilini alır ve vücûb, hazr ve ibâha bakımından onun şer'in hitabına nispetine bakar. Usûlcü de tek ve husûsî bir şeyi, yani mütekellimin doğruluğuna delâlet ettiği Resûl'ün sözünü alır ve onun hükümlere delâlet yoluna bakar: ya melfûzuyla (açık lafzıyla) ya mefhûmuyla ya da anlamının ma'kûlü ve ondan çıkarılanla (müstenbat). Usûlcünün bakışı Resûl'ün (aleyhisselâm) sözünü ve fiilini aşmaz.
+
+Çünkü (usûlcü) Kitab'ı ancak onun (Resûl'ün) sözünden işitir; icmâ da onun sözüyle sabit olur. Deliller ise yalnızca Kitap, Sünnet ve icmâdır. Resûl'ün (sallallahu aleyhi ve sellem) sözünün doğruluğu ve hüccet oluşu ise ancak kelâm ilminde sabit olur.
+
+O hâlde bütün dînî ilimlerin mebde'lerini ispatı üstlenen kelâmdır; bu ilimler kelâma nispetle cüz'îdir. Kelâm rütbece en yüksek ilimdir, çünkü bu cüz'î ilimlere ondan inilir. Denilirse: "Öyleyse usûlcünün, fakihin, müfessirin ve muhaddisin kelâm ilmini tahsil etmiş olması şart olsun; zira en yüksek küllîyi bitirmeden en aşağıdaki cüz'îye nasıl inebilir?" Deriz ki: Bu, onun usûlcü, fakih, müfessir ve muhaddis olmasının şartı değildir; mutlak (bir) âlim, dînî ilimlerle dolu biri olmasının şartı ise de. Çünkü cüz'î ilimlerden her birinin, o ilimde taklid yoluyla kabul edilmiş olarak alınan ve sübûtunun bürhanı başka bir ilimde aranan mebde'leri vardır.
+
+Fakih, mükellefin fiilinin, emir ve nehyi bakımından şer'in hitabına nispetine bakar. İhtiyarî fiillerin mükelleflere ait olduğunu bürhanla ispat etmek ona düşmez; zira Cebriyye insanın fiilini inkâr etmiş, bir taife de arazların varlığını inkâr etmiştir; fiil ise arazdır. Şer'in hitabının sabit olduğunu ve Allah Teâlâ'nın, zâtıyla kâim, emir ve nehiy olan bir kelâmı bulunduğunu bürhanla ispat etmek de fakihe düşmez. Bilakis o, hitabın Allah Teâlâ'dan, fiilin de mükelleften sabit olduğunu taklid yoluyla alır ve fiilin hitaba nispetine bakar; böylece ilminin son sınırını yerine getirmiş olur. Usûlcü de aynı şekilde Resûl'ün sözünün hüccet, delil ve doğruluğu vâcib olduğunu mütekellimden taklid yoluyla alır, sonra onun delâlet yollarına ve sıhhat şartlarına bakar.
+
+Şu hâlde cüz'î ilimlerden birini bilen her âlim, en yüksek ilme yükselinceye kadar kendi ilminin mebde'lerinde ister istemez mukalliddir; (yükselince de) kendi ilmini aşıp başka bir ilme geçmiş olur.
+:::
+
+::: paralel Usûlün Dört Kutup Üzerinde Dönmesi | بَيَانُ كَيْفِيَّةِ دَوَرَانِهِ عَلَى الْأَقْطَابِ الْأَرْبَعَةِ | Gazâlî, *el-Mustasfâ* (Şâmile neşri, nr. 5459, s. 7–8)
+اعْلَمْ أَنَّك إذَا فَهِمْتَ أَنَّ نَظَرَ الْأُصُولِيِّ فِي وُجُوهِ دَلَالَةِ الْأَدِلَّةِ السَّمْعِيَّةِ عَلَى الْأَحْكَامِ الشَّرْعِيَّةِ لَمْ يَخْفَ عَلَيْكَ أَنَّ الْمَقْصُودَ مَعْرِفَةُ كَيْفِيَّةِ اقْتِبَاسِ الْأَحْكَامِ مَنْ الْأَدِلَّةِ، فَوَجَبَ النَّظَرُ فِي الْأَحْكَامِ، ثُمَّ فِي الْأَدِلَّةِ وَأَقْسَامِهَا، ثُمَّ فِي كَيْفِيَّةِ اقْتِبَاسِ الْأَحْكَامِ مَنْ الْأَدِلَّةِ، ثُمَّ فِي صِفَاتِ الْمُقْتَبِسِ الَّذِي لَهُ أَنْ يَقْتَبِسَ الْأَحْكَامَ، فَإِنَّ الْأَحْكَامَ ثَمَرَاتٌ وَكُلُّ ثَمَرَةٍ فَلَهَا صِفَةٌ وَحَقِيقَةٌ فِي نَفْسِهَا وَلَهَا مُثْمِرٌ وَمُسْتَثْمِرٌ وَطَرِيقٌ فِي الِاسْتِثْمَارِ.
+
+وَالثَّمَرَةُ هِيَ الْأَحْكَامُ، أَعْنِي الْوُجُوبَ وَالْحَظْرَ وَالنَّدْبَ وَالْكَرَاهَةَ وَالْإِبَاحَةَ وَالْحُسْنَ وَالْقُبْحَ وَالْقَضَاءَ وَالْأَدَاءَ وَالصِّحَّةَ وَالْفَسَادَ وَغَيْرَهَا وَالْمُثْمِرُ هِيَ الْأَدِلَّةُ، وَهِيَ ثَلَاثَةٌ الْكِتَابُ وَالسُّنَّةُ وَالْإِجْمَاعُ فَقَطْ. وَطُرُقُ الِاسْتِثْمَارِ هِيَ وُجُوهُ دَلَالَةِ الْأَدِلَّةِ وَهِيَ أَرْبَعَةٌ، إذْ الْأَقْوَالُ إمَّا أَنْ تَدُلَّ عَلَى الشَّيْءِ بِصِيغَتِهَا وَمَنْظُومِهَا، أَوْ بِفَحْوَاهَا وَمَفْهُومِهَا وَبِاقْتِضَائِهَا وَضَرُورَتِهَا أَوْ بِمَعْقُولِهَا وَمَعْنَاهَا الْمُسْتَنْبَطِ مِنْهَا.
+
+وَالْمُسْتَثْمِرُ هُوَ الْمُجْتَهِدُ، وَلَا بُدَّ مِنْ مَعْرِفَةِ صِفَاتِهِ وَشُرُوطِهِ وَأَحْكَامِهِ. فَإِذَا جُمْلَةُ الْأُصُولِ تَدُورُ عَلَى أَرْبَعَةِ أَقْطَابٍ:
+
+الْقُطْبُ الْأَوَّلُ: فِي الْأَحْكَامِ، وَالْبُدَاءَةُ بِهَا أَوْلَى لِأَنَّهَا الثَّمَرَةُ الْمَطْلُوبَةُ.
+
+الْقُطْبُ الثَّانِي: فِي الْأَدِلَّةِ، وَهِيَ الْكِتَابُ وَالسُّنَّةُ وَالْإِجْمَاعُ وَبِهَا التَّثْنِيَةُ إذْ بَعْدَ الْفَرَاغِ مِنْ مَعْرِفَةِ الثَّمَرَةِ لَا أَهَمَّ مِنْ مَعْرِفَةِ الْمُثْمِرِ.
+
+الْقُطْبُ الثَّالِثُ: فِي طَرِيقِ الِاسْتِثْمَارِ، وَهُوَ وُجُوهُ دَلَالَةِ الْأَدِلَّةِ، وَهِيَ أَرْبَعَةٌ: دَلَالَةٌ بِالْمَنْظُومِ، وَدَلَالَةٌ بِالْمَفْهُومِ، وَدَلَالَةٌ بِالضَّرُورَةِ وَالِاقْتِضَاءِ، وَدَلَالَةٌ بِالْمَعْنَى الْمَعْقُولِ.
+
+الْقُطْبُ الرَّابِعُ: فِي الْمُسْتَثْمِرِ وَهُوَ الْمُجْتَهِدُ الَّذِي يَحْكُمُ بِظَنِّهِ، وَيُقَابِلُهُ الْمُقَلِّدُ الَّذِي يَلْزَمُهُ اتِّبَاعُهُ، فَيَجِبُ ذِكْرُ شُرُوطِ الْمُقَلِّدِ وَالْمُجْتَهِدِ وَصِفَاتِهِمَا.
+---
+Bil ki usûlcünün bakışının, sem'î (nakle dayanan) delillerin şer'î hükümlere delâlet yollarına yönelik olduğunu anladıysan, maksadın hükümlerin delillerden nasıl iktibas edileceğini (alınacağını) bilmek olduğu sana gizli kalmaz.[^iktibas] Bu yüzden önce hükümlere, sonra deliller ve kısımlarına, sonra hükümlerin delillerden nasıl iktibas edileceğine, sonra da hükümleri iktibas etme yetkisi bulunan iktibas edicinin sıfatlarına bakmak gerekti. Çünkü hükümler meyvelerdir. Her meyvenin kendinde bir vasfı ve hakikati, bir meyve vereni (müsmir), bir meyve devşireni (müstesmir) ve devşirmede (istismâr) bir yolu vardır.
+
+Meyve (semere) hükümlerdir; yani vücûb, hazr, nedb, kerâhet, ibâha, hüsün ve kubh, kazâ ve edâ, sıhhat ve fesâd ve diğerleri. Meyve veren delillerdir; bunlar yalnızca üçtür: Kitap, Sünnet ve icmâ.[^kiyas] Devşirme yolları ise delillerin delâlet yollarıdır ve bunlar dörttür. Çünkü sözler bir şeye ya sîgası ve manzûmuyla, ya fahvâsı ve mefhûmuyla, (ya) iktizâsı ve zarûretiyle[^ev] ya da ma'kûlü ve ondan çıkarılan anlamıyla delâlet eder.
+
+Devşiren ise müçtehiddir; onun sıfatlarını, şartlarını ve hükümlerini bilmek gerekir. O hâlde usûlün tamamı dört kutup üzerinde döner:[^ebyari]
+
+Birinci kutup hükümler hakkındadır. Onlarla başlamak daha uygundur, çünkü talep edilen meyve onlardır.[^sira]
+
+İkinci kutup deliller hakkındadır; bunlar Kitap, Sünnet ve icmâdır. İkinci sırayı onlar alır; çünkü meyveyi bildikten sonra meyve vereni bilmekten daha önemli bir şey yoktur.
+
+Üçüncü kutup devşirme yolu hakkındadır. Bu, delillerin delâlet yollarıdır ve dörttür: manzûm ile delâlet, mefhûm ile delâlet, zarûret ve iktizâ ile delâlet, ma'kûl anlam ile delâlet.
+
+Dördüncü kutup devşiren hakkındadır; o, zannıyla hüküm veren müçtehiddir. Onun karşısında, ona uyması gereken mukallid bulunur. Bu yüzden mukallid ile müçtehidin şartlarını ve sıfatlarını zikretmek gerekir.
+:::
+
+[^sadr]: Tûfî'ye göre Gazâlî kitabını dört kutup üzerinde dönen bir yapıda kurmuştur. Tûfî, İbn Kudâme'nin *Ravzatü'n-nâzır*'da *el-Mustasfâ*'yı izlediğini, hatta iki kitabı görenlerin *Ravza*'yı *el-Mustasfâ*'nın muhtasarı saydığını; ancak İbn Kudâme'nin, Gazâlî'nin önem verdiği "bâbları kutupların altına dizme" yöntemini almadığını söyler (*Şerhu Muhtasari'r-Ravza*, I, 98–99).
+
+[^bihi]: Neşirde "keyfiyyete'nşiâbihî bihî" diye basılmıştır; "bihî" kelimesi fazla görünüyor ve tercümede karşılanmadı.
+
+[^fakih]: İbn Kudâme, fıkhın fukahâ örfündeki anlamını "fiillerin şer'î hükümlerini bilmek" diye verir; fakih adının verilmediği kimseleri sayarken mütekellim, muhaddis, müfessir ve nahivciyi anar, filozofu anmaz (*Ravzatü'n-nâzır*, I, 54).
+
+[^tarif]: Ebyârî'ye göre "usûl-i fıkıh" lakap olarak kullanıldığında şer'î hükümleri, onları meyve veren delilleri, delillerden meyve devşirme yollarını ve hüküm çıkarma yetkisi olanı içine alan bir ilim dalının adıdır; izafet terkibi olarak kullanıldığında ise yalnızca delilleri ifade eder (*et-Tahkîk ve'l-beyân*, I, 255).
+
+[^cumle]: Takıyyüddîn es-Sübkî'ye göre icmâlî deliller küllî delillerdir; tafsîlî olarak değil icmâlî olarak bilindikleri için bu adı almışlardır. Bunlar "emredilen her şey vâcibtir, nehyedilen her şey haramdır" gibi icmâlî hükme doğrudan ulaştırır; vitrin sünnet ya da vâcib oluşu gibi tafsîlî hükme ise ancak bir aracıyla ulaştırır (*el-İbhâc*, I, 23).
+
+[^misal]: İbn Kudâme bu cümleyi "misal verme yolu dışında" (illâ alâ tarîki darbi'l-misâl) diye kurar ve "emir vücûbu gerektirir" sözünü örnek verir (*Ravzatü'n-nâzır*, I, 55). Gazâlî ise girişin devamında, Mâverâünnehir fukahâsından Ebû Zeyd ile ona uyanları, misal ve uygulama gösterme amacıyla da olsa usûle fürû meselelerini çok fazla kattıkları için eleştirir (*el-Mustasfâ*, s. 9).
+
+[^mecra]: Aynı dört yol, dört kutbun anlatıldığı bölümde "sîga ve manzûm; fahvâ ve mefhûm; iktizâ ve zarûret; ma'kûl ve müstenbat anlam" diye sayılır (*el-Mustasfâ*, s. 7).
+
+[^kadim]: Neşirde "kadîmin hâdisin" diye, aradaki "ve" olmadan basılmıştır. Hemen ardından gelen "sonra muhdesi... ayırır" sözü ikiye bölmeyi gösterdiği için tercümede "(ve)" eklendi.
+
+[^dizgi]: Neşirde "fe-kad arefte hâzâ" (bundan anladın) ifadesinde "bi-" harfi düşmüş görünüyor; bir önceki paragrafta da "yedüllü" fiili "yedülle" diye harekelenmiştir. Anlamı etkilemedikleri için tercümede ayrıca gösterilmedi.
+
+[^la]: Neşirde "mimmâ yestakıllü'l-aklu bi-derekihî" (aklın tek başına idrak ettiği) diye, olumsuzluk edatı olmadan basılmıştır. Ardından gelen "ve lâ yakdî eyzan" (ve ... da hükmetmediği) ile "şeriat, aklın tek başına idrak etmekten aciz kaldığı şeyleri getirebilir" cümleleri "lâ" edatının düştüğünü gösterdiği için "idrak edemediği" diye çevrildi. Gazâlî *el-Maksadü'l-esnâ*'da da aklın erişemediği (mâ yaksuru'l-aklu anh) ile imkânsız gördüğünü (mâ yakdî'l-aklu bi-istihâletih) birbirinden ayırır (s. 156). Bikâ'î bu pasajı aktarırken aklın meâdı (âhireti) bilmekte bağımsız olmadığını, ancak Allah'ı ve Resûl'ün doğruluğunu bilmekte bağımsız olduğunu söyler (*Masraʿu't-tasavvuf*, I, 191).
+
+[^iktibas]: İbn Kudâme bu cümleyi kısaltarak alır: "Usûlcünün bakışı sem'î delillerin şer'î hükümlere delâlet yollarınadır; maksat ise hükümleri delillerden iktibas etmektir" (*Ravzatü'n-nâzır*, I, 55).
+
+[^kiyas]: Zerkeşî, kıyasın usûl-i fıkıhtan, yani onun delillerinden olduğunu söyler ve bunun İmâmü'l-Haremeyn, Gazâlî ve İlkiyâ'nın görüşüne aykırı olduğunu belirtir. Ona göre Gazâlî'nin gerekçesi şudur: meyve veren delillerdir, kıyas ise devşirme yollarındandır (*el-Bahrü'l-muhît*, VII, 37).
+
+[^ev]: Neşirde "ve bi-iktizâihâ" diye "ev" (ya da) yerine "ve" ile basılmıştır. Üçüncü kutupta dört ayrı delâlet sayıldığı için tercümede "(ya)" eklendi.
+
+[^ebyari]: Ebyârî de lakap olarak usûl-i fıkhın içeriğini aynı dört başlıkla sayar: hükümler, onları meyve veren deliller, delillerden meyve devşirme yolları (manzûm, mefhûm ve ma'kûl anlam yönünden) ve hüküm çıkarma yetkisi olan kimse (*et-Tahkîk ve'l-beyân*, I, 255).
+
+[^sira]: Tûfî, Gazâlî'ye şöyle itiraz edilebileceğini söyler: Ağaç meyveden önce geldiğine göre önce delilleri, sonra hükümleri, sonra istidlal yolunu, sonra müçtehidi anlatması gerekirdi. Tûfî'ye göre Gazâlî "çünkü talep edilen meyve onlardır" sözüyle bu itirazın cevabına işaret etmiştir. Tûfî'nin cümlesi neşirde kısa ve kapalıdır; anlaşılan kastı, başka bir şey için talep edilenin (deliller ve delâlet yolları) asıl talep edilenden sonra geldiğidir (*Şerhu Muhtasari'r-Ravza*, I, 99).

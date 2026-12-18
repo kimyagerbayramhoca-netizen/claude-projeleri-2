@@ -42,7 +42,7 @@ terimler:
     tur: terim              # terim | tercih | kisi | kalip
 ```
 
-Kitap klasöründeki `sozluk.yaml`, aynı `ar` ile yazılan ortak terimin önüne geçer. Kullanıcının ya da uzmanın düzeltmelerini buraya işle ("öğrenen sözlük"); ortak sözlüğe ancak kullanıcı isterse taşı.
+Kitap klasöründeki `sozluk.yaml`, aynı yazılışı taşıyan ortak terimin önüne geçer: ortak terimin `ar` listesinde kitabın terimiyle ortak olan her yazılış ondan alınır (ör. kitapta `ar: [محدث]` yazınca kelâm sözlüğündeki `[حادث, محدث, حدوث]` teriminden yalnız `محدث` düşer). Eş yazımlı kelimeler (muhaddis/muhdes/muhdis) için `belirsiz: true` ile birden çok karşılık ver. Kullanıcının ya da uzmanın düzeltmelerini buraya işle ("öğrenen sözlük"); ortak sözlüğe ancak kullanıcı isterse taşı.
 
 ## Tercih kalıplarının ağırlığı
 

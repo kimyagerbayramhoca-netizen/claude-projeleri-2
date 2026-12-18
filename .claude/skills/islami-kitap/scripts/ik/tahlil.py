@@ -109,8 +109,19 @@ def sozluk_yukle(alanlar=None, kitap_klasoru=None):
         adlar[alan] = d.get("ad") or alan
         for t in d.get("terimler") or []:
             terim = Terim(t, alan)
-            if terim.ar:
-                terimler[ar_sade(terim.ar[0])] = terim
+            if not terim.ar:
+                continue
+            if f == yerel:  # kitabın terimi, ortak sözlükte aynı yazılışı taşıyan terimlerden o yazılışı alır
+                yeni = {ar_sade(a) for a in terim.ar}
+                for k, eski in list(terimler.items()):
+                    kalan = [a for a in eski.ar if ar_sade(a) not in yeni]
+                    if len(kalan) == len(eski.ar):
+                        continue
+                    del terimler[k]
+                    if kalan:
+                        eski.ar, eski.desenler = kalan, [_ar_desen(ar_sade(a)) for a in kalan]
+                        terimler[ar_sade(kalan[0])] = eski
+            terimler[ar_sade(terim.ar[0])] = terim
     return list(terimler.values()), adlar
 
 

@@ -1,0 +1,25 @@
+# Bu kitaba özel düzeltmeler: ortak sözlükteki aynı terimin önüne geçer.
+alan: mustasfa
+ad: el-Mustasfâ girişi
+terimler:
+  - ar: [محدث]
+    tr: [muhaddis, muhdes, muhdis, hâdis]
+    tanim: Aynı yazılış bu metinde üç kelimedir. muhaddis (hadis âlimi), muhdes (sonradan var olan), muhdis (var eden).
+    belirsiz: true
+  - ar: [مفسر]
+    tr: [müfessir, müfesser]
+    tanim: Bu metinde müfessir (tefsir âlimi) anlamındadır; usûldeki müfesser lafız değildir.
+    belirsiz: true
+  - ar: [مباح]
+    tr: [mübah, mubah, ibâha]
+    tanim: Yapılıp yapılmaması eşit olan.
+  - ar: [برهان]
+    tr: [bürhan, burhan, kesin delil]
+    tanim: Kesin öncüllerden kurulan delil.
+  - ar: [تطهير]
+    tr: [arındır, tathîr, temizle]
+    tanim: Temizlemek, arındırmak.
+  - ar: [عله]
+    tr: [illet, gerekçe]
+    tanim: Hükmün bağlandığı vasıf. Tarayıcı "فعله" (fiili) kelimesini de bununla karıştırır.
+    belirsiz: true
