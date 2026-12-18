@@ -20,7 +20,7 @@ icindekiler: evet
 
 # ── Ağır metin ──
 sozluk: [usul, kelam]
-uzman_onayi: gerekli
+uzman_onayi: yok
 muellif_kisa: Cessâs
 lugatce: evet
 lugatce_baslik: "Terimler Sözlüğü"
