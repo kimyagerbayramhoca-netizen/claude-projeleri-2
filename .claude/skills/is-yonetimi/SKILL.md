@@ -51,6 +51,7 @@ Beklemeye alınan işte, dönüldüğünde neye ihtiyaç olacağını (eksik dos
 
 ## Kalite çıtası (her iş için)
 - **Teslimden önce `teslim-kontrolu` kapısı zorunludur** (`python3 -I .claude/skills/teslim-kontrolu/scripts/teslim_kontrol.py --is isler/<iş>`). KALDI varken teslim yok. Yazılım işlerinde baştan sona `yazilim-isi` akışını izle.
+- **Satılan işte** başlamadan önce teklif, teslimde teslim tutanağı `teklif-ve-teslim` skill'iyle hazırlanır; teklif no, tarih ve durum IS.md'deki `## Ticari bilgiler` tablosuna yazılır. Tutar, müşteri adı ve kişisel veri IS.md'ye yazılmaz; teklif açılınca iş klasörüne `.gitignore` yazılır ve `ciktilar/`, `kaynaklar/` depoya girmez (depo herkese açık).
 - Teslimden önce çıktıyı kendin kontrol et: sayıları, iddiaları, dosyaların açıldığını doğrula. Doğrulayamadığını açıkça yaz.
 - Teslim dosyaları `ciktilar/` altında, müşteriye gidecek isimle (Türkçe karakter ve boşluk olmadan) durur.
 - Kullanıcıya çıktıyı dosya olarak gönder (telefondan açılabilsin); kısa bir özetle birlikte.

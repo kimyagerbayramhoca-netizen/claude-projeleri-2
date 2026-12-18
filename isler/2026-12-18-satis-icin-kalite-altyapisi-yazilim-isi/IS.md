@@ -1,6 +1,6 @@
 ---
 baslik: Satış için kalite altyapısı: yazılım işi ve teslim kontrolü
-durum: aktif
+durum: tamamlandi
 baslangic: 2026-12-18
 guncelleme: 2026-12-18
 etiketler: altyapi, yazilim, kalite
@@ -16,7 +16,7 @@ Satılacak bütün işler (yazılım, belge, PCB) için müşteriye hiçbir şey
 - [x] `yazilim-isi` skill'i: `.claude/skills/yazilim-isi/SKILL.md`
 - [x] Kurallara bağlama: kök `CLAUDE.md` ve `is-yonetimi` SKILL.md
 - [x] Bağımsız inceleme (opus-danisman) bulgularının işlenmesi (iki tur: 15 + 17 bulgu)
-- [ ] main'e birleştirme (PR) ve Drive kopyası
+- [x] main'e birleştirme (PR #3) ve Drive kopyası
 
 ## Bu işe özel kurallar
 - Kapı betiği yalnızca Python standart kütüphanesi kullanır (her ortamda çalışsın).
@@ -51,10 +51,10 @@ Satılacak bütün işler (yazılım, belge, PCB) için müşteriye hiçbir şey
 | 2026-12-18 | Betik yeniden yazıldı; 51 test. Gerçek veri: iş 3 KOŞULLU (önceden denetlenmeden geçiyordu); TX/RX'te yeni gerçek bulgu: NTC'ler BOM'da ama CPL'de yok | Opus |
 | 2026-12-18 | Bağımsız inceleme 2. tur: 8 bulgu kapandı, 7 kısmen; 17 yeni bulgu (4 kritik: yazılım zip'i türden tanınmıyor, yalnız ilk paket test ediliyor, `.ZIP` açılmıyor, `\|\| true` geçiyor) | Opus (opus-danisman) |
 | 2026-12-18 | Hepsi kırmızı testle sabitlenip düzeltildi: 69 test; denetçinin 7 senaryo betiği beklenen sonucu veriyor; TX/RX ve iş 3 regresyonu değişmedi | Opus |
+| 2026-12-18 | Drive'a yüklendi (iş klasörü, skill'ler, CLAUDE.md); PR #3 açıldı, kullanıcı birleştirdi (merge `2e7171e`). İş tamamlandı | Opus |
 
 ## Sıradaki adımlar
-1. PR'ı kullanıcı birleştirsin; Drive'a yükleme.
-2. İlk gerçek yazılım işinde `yazilim-isi` akışını uçtan uca dene; aksayan adımları skill'e geri yaz.
+1. İlk gerçek yazılım işinde `yazilim-isi` akışını uçtan uca dene; aksayan adımları skill'e geri yaz.
 
 ## Açık sorular
 - 
