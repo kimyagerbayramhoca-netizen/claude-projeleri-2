@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+# Müşteri bilgisi içeren teklif ve teslim belgeleri depoya girmez (depo herkese açık; KVKK)
+isler/*/teklif/
+isler/*/teslim/
+isler/_saglayici.json

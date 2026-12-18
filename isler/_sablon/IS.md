@@ -14,12 +14,17 @@ etiketler: {{ETIKETLER}}
 ## Teslim edilecekler
 - [ ] 
 
+## Ticari bilgiler
+<!-- Satılan işte doldurulur (teklif-ve-teslim skill'i). Yalnız no, tarih, durum. Tutar, müşteri adı ve kişisel veri yazılmaz (depo herkese açık). -->
+| Belge | No | Tarih | Durum |
+|---|---|---|---|
+
 ## Bu işe özel kurallar
 <!-- Claude bu işte bunlara uyar: üslup, biçim, kaynak, kalite çıtası, müşteri istekleri, yasaklar. -->
 - 
 
 ## Bağlam ve kaynaklar
-<!-- Girdi dosyaları (kaynaklar/ klasörü), linkler, müşteri bilgisi, önceki işler. -->
+<!-- Girdi dosyaları (kaynaklar/ klasörü), linkler, önceki işler. Müşterinin kişisel verisini (ad soyad, telefon, adres) yazma: depo herkese açık. -->
 - 
 
 ## Kararlar
