@@ -36,3 +36,6 @@ etiketler: {{ETIKETLER}}
 
 ## Açık sorular
 - 
+
+## Elle kontroller
+<!-- teslim-kontrolu raporundaki ELLE satırları buraya eklenir; yalnız gerçekten yapılan kontrol [x] olur. -->

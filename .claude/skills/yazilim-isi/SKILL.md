@@ -58,11 +58,12 @@ IS.md'ye şu bölümü ekle ve doldur:
 - Kilit dosyası (package-lock.json, uv.lock/poetry.lock ya da `==` sabitli requirements.txt, go.sum, Cargo.lock).
 - Kişisel veri işleniyorsa README'de "Kişisel veriler" bölümü: hangi veri, nerede saklanıyor, ne kadar süre. KVKK yükümlülüklerini (aydınlatma metni, açık rıza, saklama) kullanıcıya hatırlat; hukuki tavsiye verme.
 - `ciktilar/` içine müşteriye gidecek paket: `<urun>-v1.0.0.zip` (`.git`, `node_modules`, `.env`, önbellekler hariç) + gerekiyorsa derlenmiş sürüm.
+- Testler pakete dahil olmalı: teslim kapısı testleri `kod/` üzerinde değil, **zip'in temiz kopyasında** (bağımlılıklar sıfırdan kurularak) çalıştırır. Testi olmayan paket kapıdan geçmez.
 - **Temiz ortam denemesi:** paketi geçici bir klasöre aç, README'deki kurulum adımlarını harfiyen uygula, testleri ve örnek kullanımı çalıştır. Çalışmazsa README ya da paket düzeltilir.
 
 ## Aşama 6 — Teslim kapısı
 `python3 -I .claude/skills/teslim-kontrolu/scripts/teslim_kontrol.py --is isler/<iş> --tur yazilim`
-KALDI sıfır olana kadar teslim yok (`teslim-kontrolu` skill'indeki kurallar). Sonra kullanıcıya: paket dosyası, kısa teslim özeti (ne yapıldı, kriterlerin hepsi hangi testle doğrulandı, bilinen sınırlar, kabul edilen uyarılar).
+Çıkış kodu `0` olana kadar teslim yok (`teslim-kontrolu` skill'indeki kurallar): KALDI'lar düzeltilir; `3` (koşullu) ise kod incelemesi, güvenlik incelemesi ve kriter-test eşlemesi gerçekten yapılıp IS.md `## Elle kontroller` altında `[x]` ile onaylanır. Sonra kullanıcıya: paket dosyası, kısa teslim özeti (ne yapıldı, kriterlerin hepsi hangi testle doğrulandı, bilinen sınırlar, kabul edilen uyarılar).
 
 ## Yasaklar
 - Çalıştırmadığın testi "geçti" diye raporlamak; testi atlamak, silmek, `skip` etmek ya da beklenen değeri koda uydurmak.
