@@ -22,6 +22,7 @@ VARSAYILAN = {
     "dipnot_numara": "bolum", "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet",
     "saygi_bicimi": "kisaltma", "forma": 0, "dizin": None, "ust_baslik": True,
     "arka_kapak": "", "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
+    "acilis_sayfasi": True, "acilis_yeri": "ilk", "acilis_dosyasi": "",
     "kagit_gramaj": 70, "kagit_hacim": 1.25, "sirt_ek": 0.0,
     "mukavva": 2.5, "katlama_payi": 15, "oluk": 7, "somiz": False, "somiz_kulak": 80,
 }
@@ -60,6 +61,16 @@ def _deger(v):
             return False
         return s
     return v
+
+
+def meal_kodu(s):
+    """'Elmalılı', 'elmalili meali', 'Diyanet' → MEALLER anahtarı; değilse None."""
+    t = str(s or "").replace("İ", "i").replace("I", "ı").lower()
+    for a, b in (("ı", "i"), ("â", "a"), ("î", "i"), ("û", "u"), ("ş", "s"), ("ç", "c"), ("ğ", "g"), ("ü", "u"), ("ö", "o")):
+        t = t.replace(a, b)
+    t = re.sub(r"\b(meali|mealı|hamdi|yazir|isleri|baskanligi)\b", "", t)
+    t = re.sub(r"[^a-z]", "", t)
+    return t if t in MEALLER else None
 
 
 def _yaml(metin: str, hatalar):
@@ -106,6 +117,8 @@ class Kitap:
         self.klasor = Path(".")
         self.kaynak_dosya = None
         self.meal_kullanildi = False
+        self.mealler = []          # otomatik eklenen meallerin adları (künye satırı için)
+        self.acilis = False        # açılış sayfası eklendi mi
 
     # yardımcılar
     def basliklar(self, seviye=2):
@@ -113,6 +126,9 @@ class Kitap:
 
     def m(self, k):
         return self.meta.get(k)
+
+    def meal_satiri(self):
+        return ", ".join(self.mealler)
 
 
 def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
@@ -141,6 +157,7 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
                     v = 'evet' if v else 'hayır'
                 k.meta[a2] = v
             i = son + 1
+    _acilis(k)
     _govde(k, satirlar, i)
     _kaynaklari_bagla(k)
     if depo is None:
@@ -151,8 +168,7 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
     return k
 
 
-def _govde(k: Kitap, satirlar, i):
-    kisim = "metin"
+def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
     n = len(satirlar)
     paragraf = []
     p_bas = 0
@@ -268,7 +284,7 @@ def _govde(k: Kitap, satirlar, i):
                 etiket, metin = [x.strip() for x in metin.split("|", 1)]
             sayac["b"] += 1
             k.bloklar.append({"tur": "baslik", "seviye": sev, "etiket": etiket, "metin": metin,
-                              "id": f"b{sayac['b']}", "toc": icindekiler, "kisim": kisim, "satir": no})
+                              "id": f"{onek}{sayac['b']}", "toc": icindekiler and kisim != "acilis", "kisim": kisim, "satir": no})
             i += 1
             continue
         low = s.lower()
@@ -415,6 +431,10 @@ def _kutu(k, tur, arg, icerik, no, kisim):
                 k.hatalar.append(f"satır {no}: {e}")
                 b["atif"] = None
         b["meal_kaynak"] = arg[1] if len(arg) > 1 else ""
+        kod = meal_kodu(b["meal_kaynak"])
+        if kod:  # '::: ayet 20:25-28 | elmalili' → bu kutuya o meal otomatik gelir
+            b["meal_sec"] = kod
+            b["meal_kaynak"] = MEALLER[kod][1]
     elif tur in ("hadis", "alinti"):
         b["kaynak"] = arg[0] if arg else ""
     elif tur in ("soz", "dua"):
@@ -433,13 +453,54 @@ def _kutu(k, tur, arg, icerik, no, kisim):
     return b
 
 
+ACILIS_VARSAYILAN = Path(__file__).resolve().parents[2] / "assets" / "acilis.md"
+
+
+def _acilis(k: Kitap):
+    """Açılış sayfası (besmele, İhlâs, niyet hadisi, dua): kitabın klasöründeki acilis.md, künyedeki
+    acilis_dosyasi ya da skill'in assets/acilis.md dosyası. Bloklar 'acilis' kısmına girer."""
+    if not k.meta.get("acilis_sayfasi"):
+        return
+    yol = None
+    if k.meta.get("acilis_dosyasi"):
+        yol = (k.klasor / str(k.meta["acilis_dosyasi"])).resolve()
+        if not yol.exists():
+            k.hatalar.append(f"künye: acilis_dosyasi '{k.meta['acilis_dosyasi']}' bulunamadı")
+            return
+    elif (k.klasor / "acilis.md").exists() and (k.klasor / "acilis.md").resolve() != Path(k.kaynak_dosya).resolve():
+        yol = k.klasor / "acilis.md"
+    else:
+        yol = ACILIS_VARSAYILAN
+    if not yol.exists():
+        return
+    h0, u0 = len(k.hatalar), len(k.uyarilar)
+    satirlar = yol.read_text(encoding="utf-8-sig").replace("\r\n", "\n").split("\n")
+    _govde(k, satirlar, 0, kisim="acilis", onek="ac")
+    for liste, bas in ((k.hatalar, h0), (k.uyarilar, u0)):
+        for j in range(bas, len(liste)):
+            liste[j] = f"açılış sayfası ({yol.name}) " + liste[j]
+    k.bloklar = [b for b in k.bloklar if b["tur"] != "kisim" or b.get("kisim") != "acilis"]
+    if any(b["kisim"] == "acilis" for b in k.bloklar):
+        k.acilis = True
+        k.acilis_dosya = yol
+        yer = _sade_anahtar(k.meta.get("acilis_yeri"))
+        k.meta["acilis_yeri"] = "kunye_sonrasi" if yer.startswith(("kunye", "sonra", "ickapak")) else "ilk"
+
+
+def _sade_anahtar(s):
+    t = str(s or "").replace("İ", "i").lower()
+    for a, b in (("ı", "i"), ("ş", "s"), ("ç", "c"), ("ğ", "g"), ("ü", "u"), ("ö", "o")):
+        t = t.replace(a, b)
+    return re.sub(r"[\s\-]+", "_", t.strip())
+
+
 def _kaynaklari_bagla(k: Kitap):
     """kaynak_yeri: dipnot ise kutuların kaynağını otomatik dipnota çevirir."""
     if k.meta["kaynak_yeri"] != "dipnot":
         return
     n = 0
     for b in k.bloklar:
-        if b["tur"] != "kutu":
+        if b["tur"] != "kutu" or b["kisim"] == "acilis":  # açılış sayfasında kaynak kutunun altında kalır
             continue
         if b["kutu"] == "ayet":
             if b.get("atif"):
@@ -513,18 +574,33 @@ def _ayetleri_coz(k: Kitap, depo):
                     b["arapca"] = (" ".join(verilen), "elle")
                 else:
                     b["arapca"] = (_tek_no_sil(asil, atif), yazi)
-                if not any(o[0] == "tr" for o in b["ogeler"]) and meal_adi != "yok":
+                kutu_meali = b.get("meal_sec") or meal_adi
+                if not any(o[0] == "tr" for o in b["ogeler"]) and kutu_meali != "yok":
                     try:
-                        meal = depo.meal(atif, meal_adi)
+                        meal = depo.meal(atif, kutu_meali)
                     except ayetmod.AyetHatasi as e:
                         k.hatalar.append(f"{yer}: meal alınamadı: {e}")
                         meal = ""
                     if meal:
                         if atif.k_bas:
                             k.uyarilar.append(f"{yer}: '{atif.ham}' kısmi âyet; otomatik meal âyetin tamamını veriyor, meali kısaltın")
+                        try:
+                            tas = depo.meal_tasiyor(atif, kutu_meali)
+                        except ayetmod.AyetHatasi:
+                            tas = None
+                        if tas:
+                            k.uyarilar.append(f"{yer}: {MEALLER[kutu_meali][1]} {atif.sure}:{tas[0]}-{tas[1]} âyetlerini tek cümlede "
+                                              f"çeviriyor; otomatik meal '{atif.ham}' aralığından uzun. Meali kutuya yazın "
+                                              "(meal kaynağıyla: ::: ayet … | … meali) ya da başka meal seçin")
+                        if (meal.count('"') + meal.count("“") + meal.count("”")) % 2:
+                            meal = meal.rstrip() + '"'  # aralık, mealdeki konuşmanın ortasında bitiyor: tırnağı kapat
+                        if not meal.lstrip().startswith(('"', "“")):
+                            meal = meal.replace('"', "'").replace("“", "‘").replace("”", "’")  # dış tırnak “ ” olur, içteki ‘ ’
                         b["ogeler"].append(("tr", meal))
                         b["oto_meal"] = True
                         k.meal_kullanildi = True
+                        if MEALLER[kutu_meali][1] not in k.mealler:
+                            k.mealler.append(MEALLER[kutu_meali][1])
                 b["ogeler"] = [o for o in b["ogeler"] if o[0] != "ar"]
     for fid, paralar in k.dipnotlar.items():
         for p in paralar:
@@ -584,6 +660,8 @@ def bolumler(k: Kitap):
     for b in k.bloklar:
         if b["tur"] == "kisim":
             cur = None
+            continue
+        if b["kisim"] == "acilis":
             continue
         if b["tur"] == "baslik" and b["seviye"] == 1:
             cur = {"kisim": b["kisim"], "baslik": b, "bloklar": []}

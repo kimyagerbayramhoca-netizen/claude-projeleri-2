@@ -119,7 +119,7 @@ class HtmlYazar:
         tur = b["kutu"]
         og = b["ogeler"]
         dn = self._son_dn(b)
-        kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot"
+        kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot" or b["kisim"] == "acilis"
         parcalar = []
         trler = [i for i, o in enumerate(og) if o[0] in ("tr", "okunus", "misra", "beyit")]
         son_tr = trler[-1] if trler else None
@@ -139,8 +139,8 @@ class HtmlYazar:
                         metin = f"“{metin}”"
                     parcalar.append(tr_p(i, metin, "meal"))
             if kaynak_kutuda and b.get("atif"):
-                ek = f' ({E(b["meal_kaynak"])})' if b.get("meal_kaynak") else ""
-                parcalar.append(f'<p class="kaynak">({E(b["atif"].goster(self.k.meta["yazim"]))}){ek}</p>')
+                ek = f', {E(b["meal_kaynak"])}' if b.get("meal_kaynak") else ""
+                parcalar.append(f'<p class="kaynak">({E(b["atif"].goster(self.k.meta["yazim"]))}{ek})</p>')
             elif not og and dn:
                 parcalar.append(f'<p class="meal">{dn}</p>')
             return f'<div class="kutu ayet">{"".join(parcalar)}</div>'
@@ -187,7 +187,8 @@ class HtmlYazar:
     # ---------- özel sayfalar ----------
     def ickapak(self):
         m = self.k.meta
-        p = [f'<section class="ozel ickapak"><div class="dikey ust-hiza">']
+        sag = " sag" if (self.k.acilis and self.k.meta["acilis_yeri"] == "ilk") else ""
+        p = [f'<section class="ozel ickapak{sag}"><div class="dikey ust-hiza">']
         p.append(f'<h1 class="kitap-adi">{E(tipografi(m["baslik"]))}</h1>')
         if m["alt_baslik"]:
             p.append(f'<p class="alt-baslik">{E(tipografi(m["alt_baslik"]))}</p>')
@@ -224,8 +225,7 @@ class HtmlYazar:
                        ("Kapak Tasarımı", "kapak_tasarim"), ("Sayfa Düzeni", "sayfa_duzeni")):
             ekle(et, m[an])
         if self.k.meal_kullanildi:
-            mad = MEALLER.get(str(m["meal"]).lower(), (0, str(m["meal"])))[1]
-            ekle("Âyet mealleri", mad)
+            ekle("Âyet mealleri", self.k.meal_satiri())
         sat.append('<p class="k-bosluk"></p>')
         ekle("ISBN", m["isbn"])
         ekle("Yayıncı Sertifika No", m["sertifika"])
@@ -253,6 +253,11 @@ class HtmlYazar:
     def besmele_sayfasi(self):
         ar = self.k.ayetler.get("1:1@1-4", ("\uFDFD", "amiri"))[0]
         return f'<section class="ozel besmele-s"><div class="dikey"><p class="besmele buyuk" lang="ar" dir="rtl">{E(ar)}</p></div></section>'
+
+    def acilis_sayfasi(self):
+        ic = "".join(self.blok(b) for b in self.k.bloklar if b["kisim"] == "acilis")
+        sag = " sag" if self.k.meta["acilis_yeri"] != "ilk" else ""
+        return f'<section class="ozel acilis{sag}"><div class="acilis-ic">{ic}</div></section>'
 
     def ithaf(self):
         return f'<section class="ozel ithaf"><div class="dikey ust3"><p>{self.ic(self.k.meta["ithaf"])}</p></div></section>'
@@ -316,9 +321,13 @@ class HtmlYazar:
     def belge(self):
         m = self.k.meta
         g = []
+        if self.k.acilis and m["acilis_yeri"] == "ilk":
+            g.append(self.acilis_sayfasi())
         g.append(self.ickapak())
         g.append(self.kunye())
-        if m["besmele_sayfasi"]:
+        if self.k.acilis and m["acilis_yeri"] != "ilk":
+            g.append(self.acilis_sayfasi())
+        if m["besmele_sayfasi"] and not self.k.acilis:
             g.append(self.besmele_sayfasi())
         if m["ithaf"]:
             g.append(self.ithaf())

@@ -130,7 +130,35 @@ class AyetDeposu:
         if meal_adi not in MEALLER:
             return None
         mid = MEALLER[meal_adi][0]
-        return html.unescape(" ".join(self._getir(k, mid).get(f"meal:{mid}", "") for k in atif.anahtarlar())).strip()
+        parcalar = []
+        for k in atif.anahtarlar():
+            t = html.unescape(self._getir(k, mid).get(f"meal:{mid}", "")).strip()
+            # Bazı meallerde (Diyanet) birkaç âyet tek cümlede çevrilir ve aynı metin her âyette tekrarlanır
+            if t and (not parcalar or parcalar[-1] != t):
+                if parcalar and not re.search(r"[.!?…:]['\"”’]?$", parcalar[-1]) and t[:1].isupper() \
+                        and not re.match(r"(Allah|Rabb|Hz\.|Musa|İsa|Harun|Kur|\w+['’])", t):
+                    t = ("i" if t[0] == "İ" else "ı" if t[0] == "I" else t[0].lower()) + t[1:]
+                parcalar.append(t)
+        return " ".join(parcalar).strip()
+
+    def meal_tasiyor(self, atif: Atif, meal_adi: str):
+        """Meal, istenen aralığın dışındaki âyetlerle ortak tek cümle mi? Öyleyse (bas, son) kapsamını döndürür."""
+        if meal_adi not in MEALLER:
+            return None
+        mid = MEALLER[meal_adi][0]
+
+        def m(no):
+            if no < 1 or no > AYET_SAYILARI[atif.sure - 1]:
+                return None
+            return html.unescape(self._getir(f"{atif.sure}:{no}", mid).get(f"meal:{mid}", "")).strip()
+
+        bas, son = atif.bas, atif.son
+        ilk, sonuncu = m(bas), m(son)
+        while bas > 1 and ilk and m(bas - 1) == ilk:
+            bas -= 1
+        while sonuncu and m(son + 1) == sonuncu:
+            son += 1
+        return (bas, son) if (bas, son) != (atif.bas, atif.son) else None
 
 
 # --- Doğrulama: elle yazılmış Arapça, gerçekten o âyetin parçası mı? ---

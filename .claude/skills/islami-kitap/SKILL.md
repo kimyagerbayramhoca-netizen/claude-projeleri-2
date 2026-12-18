@@ -34,6 +34,14 @@ Her zaman `python3 -I "$K" …` biçiminde çağır.
 
 Âyet metinleri ilk derlemede api.quran.com'dan indirilir ve kitabın yanındaki `.onbellek/` klasöründe saklanır; sonraki derlemeler çevrimdışı da çalışır (`--cevrimdisi`).
 
+## Açılış sayfası (her kitapta)
+
+Her kitabın ilk sayfasına, iç kapaktan önce, `assets/acilis.md` kendiliğinden basılır: **besmele, İhlâs sûresi (112/1-4), niyet hadisi** (Buhârî, "Bed'ü'l-vahy", 1; Arapçası Şâmile'den doğrulanmış) ve okumaya başlarken **Hz. Mûsâ'nın duası** (Tâhâ 20/25-28, Elmalılı meali). Âyetlerin Arapçası ve meali derlemede Mushaf metninden gelir; kaynaklar bu sayfada kutunun altında durur. Sayfa PDF ve Word'de tek sayfaya sığacak sıkılıkta dizilir, TXT'de en başta yer alır. Açılış sayfası varken ayrı besmele sayfası basılmaz.
+
+- Kapatmak: künyeye `acilis_sayfasi: hayır`.
+- İç kapak ve künyeden sonraya almak: `acilis_yeri: kunye_sonrasi`.
+- Kitaba özel açılış: kitabın klasörüne kendi `acilis.md` dosyasını koy (ya da `acilis_dosyasi: dosya.md`). Söz dizimi kitap.md ile aynıdır. Kullanıcı açılışa başka bir dua ya da hadis isterse bu dosyaya ekle; içerik kurallarının hepsi burada da geçerlidir (âyet atıfla, hadis kaynaklı ve Arapçası doğrulanmış).
+
 ## İş akışı
 
 1. **İsteği anla.** Konu verip kitap yazdırmak mı, elindeki metni (docx, pdf, txt, yapıştırılmış metin) kitaplaştırmak mı? Boy ve cilt söylenmediyse **roman boy + amerikan cilt** varsayılanıyla ilerle ve sonunda bunu belirt; söylendiyse aşağıdaki "Boy ve cilt" tablosuyla künyeye yaz. Künye bilgileri (yazar, yayınevi, ISBN, sertifika) verilmediyse boş bırak: boş alan basılmaz.

@@ -60,7 +60,7 @@ class MetinYazar:
         tur = b["kutu"]
         og = b["ogeler"]
         dn = self.dn(b["dipnot"]) if b.get("dipnot") else ""
-        kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot"
+        kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot" or b["kisim"] == "acilis"
         self.bos()
         if tur == "ayet":
             ar = (b.get("arapca") or ("", ""))[0]
@@ -136,8 +136,17 @@ class MetinYazar:
         elif t == "kutu":
             self.kutu(b)
 
+    def acilis(self):
+        for b in self.k.bloklar:
+            if b["kisim"] == "acilis":
+                self.blok(b)
+        self.bos()
+        self.yaz("* * *", "")
+
     def kur(self):
         m = self.k.meta
+        if self.k.acilis and m["acilis_yeri"] == "ilk":
+            self.acilis()
         self.yaz(buyuk_harf(tipografi(m["baslik"])))
         if m["alt_baslik"]:
             self.yaz(tipografi(m["alt_baslik"]))
@@ -152,7 +161,10 @@ class MetinYazar:
         if m["isbn"]:
             self.yaz(f"ISBN: {m['isbn']}")
         if self.k.meal_kullanildi:
-            self.yaz(f"Âyet mealleri: {MEALLER.get(str(m['meal']).lower(), (0, str(m['meal'])))[1]}")
+            self.yaz(f"Âyet mealleri: {self.k.meal_satiri()}")
+        if self.k.acilis and m["acilis_yeri"] != "ilk":
+            self.yaz("")
+            self.acilis()
         if m["ithaf"]:
             self.yaz("", tipografi(m["ithaf"]))
         self.yaz("", "")

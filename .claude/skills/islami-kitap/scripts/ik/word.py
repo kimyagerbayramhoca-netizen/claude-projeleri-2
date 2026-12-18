@@ -98,6 +98,7 @@ class WordYazar:
         self.bolum_say = 0
         self.notlar = []
         self.ilk_section = True
+        self.sikisik = False       # açılış sayfası: Arapça biraz küçük, tek sayfaya sığsın
 
     # ---------------- koşu (run) üreticileri ----------------
     def run(self, metin, b=False, i=False, font=None, boyut=None, rtl=False, renk=None, ust=False,
@@ -566,7 +567,7 @@ class WordYazar:
     def kutu(self, b):
         tur = b["kutu"]
         og = b["ogeler"]
-        kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot"
+        kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot" or b["kisim"] == "acilis"
         dn = self.dipnot(b["dipnot"]) if b.get("dipnot") else []
         trler = [i for i, o in enumerate(og) if o[0] in ("tr", "okunus", "misra", "beyit")]
         son_tr = trler[-1] if trler else None
@@ -574,7 +575,7 @@ class WordYazar:
         if tur == "ayet":
             ar, yazi = b.get("arapca") or ("", "qpc")
             f = self.kuran_font if yazi == "qpc" else "Amiri Quran"
-            boy = round(self.d.punto * 1.62, 1)
+            boy = round(self.d.punto * (1.4 if self.sikisik else 1.62), 1)
             self.p("Âyet Arapça", rtl=True, kosular=[self.run("﴿", font=self.ar_font, boyut=boy, rtl=True),
                                                      self.run(ar, font=f, boyut=boy, rtl=True),
                                                      self.run("﴾", font=self.ar_font, boyut=boy, rtl=True)])
@@ -584,8 +585,8 @@ class WordYazar:
                     ek = dn if (i == son_tr and not kaynak_kutuda) else []
                     self.p("Meal", kosular=self.ic(metin) + ek)
             if kaynak_kutuda and b.get("atif"):
-                ek = f' ({b["meal_kaynak"]})' if b.get("meal_kaynak") else ""
-                self.p("Kaynak", kosular=[self.run(f'({b["atif"].goster(self.k.meta["yazim"])}){ek}')])
+                ek = f', {b["meal_kaynak"]}' if b.get("meal_kaynak") else ""
+                self.p("Kaynak", kosular=[self.run(f'({b["atif"].goster(self.k.meta["yazim"])}{ek})')])
             elif not og and dn:
                 self.p("Meal", kosular=dn)
             return
@@ -660,6 +661,9 @@ class WordYazar:
             self.p("Gövde İlk" if ilk_par else None, kosular=self.ic(b["metin"]))
         elif t == "ar":
             self.p("Arapça", rtl=True, kosular=self.ic(b["metin"], ar_boyut=round(self.d.punto * 1.32, 1)))
+        elif t == "baslik" and b["kisim"] == "acilis":
+            pp = self.p("Kutu Başlığı", hiza=WD_ALIGN_PARAGRAPH.CENTER, kosular=self.ic(b["metin"]))
+            pp.paragraph_format.space_before = Pt(self.d.punto * 0.9)
         elif t == "baslik":
             stil = f"Heading {b['seviye']}"
             self.p(stil, kosular=self.ic(b["metin"]))
@@ -715,10 +719,16 @@ class WordYazar:
     def ozel_sayfalar(self):
         m = self.k.meta
         d = self.d
+        acilis_ilk = self.k.acilis and m["acilis_yeri"] == "ilk"
+        if acilis_ilk:
+            self.acilis_sayfasi(ilk=True)
         # iç kapak
         sec = self.yeni_bolum("ozel")
         self.baslik_altlik(sec, "ozel")
-        self.sect_ayar(sec, numara="lowerRoman", baslat=1, dikey="both")
+        if acilis_ilk:
+            self.sect_ayar(sec, dikey="both")
+        else:
+            self.sect_ayar(sec, numara="lowerRoman", baslat=1, dikey="both")
         kos = [self.run(tipografi(m["baslik"]), boyut=d.punto * 2.15, renk=self.vurgu)]
         if m["alt_baslik"]:
             kos += [self.run("\n"), self.run(tipografi(m["alt_baslik"]), i=True, boyut=d.punto * 1.08)]
@@ -743,8 +753,10 @@ class WordYazar:
         self.sect_ayar(sec, dikey="bottom")
         for satir, kalin, italik in self.kunye_satirlari():
             self.p("Künye", kosular=[self.run(satir, b=kalin, i=italik)] if satir else [])
+        if self.k.acilis and not acilis_ilk:
+            self.acilis_sayfasi()
         # besmele
-        if m["besmele_sayfasi"]:
+        if m["besmele_sayfasi"] and not self.k.acilis:
             sec = self.yeni_bolum("ozel")
             self.baslik_altlik(sec, "ozel")
             self.sect_ayar(sec, dikey="center")
@@ -755,6 +767,41 @@ class WordYazar:
             self.baslik_altlik(sec, "ozel")
             pp = self.p("Gövde İlk", hiza=WD_ALIGN_PARAGRAPH.RIGHT, kosular=self.ic(m["ithaf"], i=True))
             pp.paragraph_format.space_before = Mm(d.icerik_yuk * 0.3)
+
+    def acilis_sayfasi(self, ilk=False):
+        """Besmele, İhlâs, niyet hadisi, dua: tek sayfada, dikey ortalı."""
+        sec = self.yeni_bolum("ozel")
+        self.baslik_altlik(sec, "ozel")
+        if ilk:
+            self.sect_ayar(sec, numara="lowerRoman", baslat=1, dikey="center")
+        else:
+            self.sect_ayar(sec, dikey="center")
+        govde = self.doc.element.body
+        once = len(govde)
+        self.sikisik = True
+        for b in self.k.bloklar:
+            if b["kisim"] == "acilis":
+                self.blok(b, True)
+        self.sikisik = False
+        # tek sayfaya sığdır: satır aralığı ve boşlukları daralt, Türkçe metni biraz küçült
+        for el in list(govde)[once:]:
+            for p in el.iter(qn("w:p")):
+                ppr = p.get_or_add_pPr()
+                rtl = ppr.find(qn("w:bidi")) is not None or (ppr.find(qn("w:pStyle")) is not None and
+                                                            ppr.find(qn("w:pStyle")).get(qn("w:val")) in ("AyetArapca", "Arapca"))
+                for c in ppr.findall(qn("w:spacing")):
+                    ppr.remove(c)
+                _sirali_ekle(ppr, _el("w:spacing", **{"w:before": 40, "w:after": 40, "w:line": 300 if rtl else 250,
+                                                       "w:lineRule": "auto"}), PPR_SIRA)
+                if rtl:
+                    continue
+                for r in p.iter(qn("w:r")):
+                    rpr = r.find(qn("w:rPr"))
+                    if rpr is None:
+                        rpr = OxmlElement("w:rPr")
+                        r.insert(0, rpr)
+                    if rpr.find(qn("w:sz")) is None:
+                        rpr.append(_el("w:sz", **{"w:val": int(self.d.punto * 2 * 0.88)}))
 
     def kunye_satirlari(self):
         m = self.k.meta
@@ -772,7 +819,7 @@ class WordYazar:
             if m[an]:
                 out.append((f"{et}: {m[an]}", False, False))
         if self.k.meal_kullanildi:
-            out.append((f"Âyet mealleri: {MEALLER.get(str(m['meal']).lower(), (0, str(m['meal'])))[1]}", False, False))
+            out.append((f"Âyet mealleri: {self.k.meal_satiri()}", False, False))
         out.append(("", False, False))
         if m["isbn"]:
             out.append((f"ISBN: {m['isbn']}", False, False))

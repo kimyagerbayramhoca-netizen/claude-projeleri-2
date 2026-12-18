@@ -25,7 +25,8 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `telif` | Telif metni; boşsa yayınevi/yazar adıyla standart metin yazılır |
 | `kunye_ek` | Künyeye eklenecek satır(lar): `- "Bandrol uygulamasına …"` |
 | `ithaf` | İthaf sayfası (sağ sayfa, italik, sağa yaslı) |
-| `besmele_sayfasi`, `icindekiler` | evet / hayır |
+| `besmele_sayfasi`, `icindekiler` | evet / hayır (açılış sayfası varken besmele sayfası basılmaz) |
+| `acilis_sayfasi`, `acilis_yeri`, `acilis_dosyasi` | Açılış sayfası (besmele, İhlâs, niyet hadisi, dua): evet/hayır; `ilk` (iç kapaktan önce) ya da `kunye_sonrasi`; kitaba özel dosya |
 | `boyut` | Kitap boyu: `cep`, `roman`, `a5`, `orta`, `buyuk` … ya da `14x20` (bkz. baski-rehberi.md) |
 | `cilt` | `amerikan`, `iplik`, `sert`, `tel`, `spiral` |
 | `kenar` | Elle kenar boşluğu, mm: `"18 20 19 14"` (üst alt iç dış). Boşsa boy ve cilde göre hesaplanır |
@@ -87,6 +88,8 @@ Kutu `::: tür argümanlar` ile açılır, tek başına `:::` satırıyla kapan�
 ::: ayet 67:2@5-8                        ← yalnız 5-8. kelimeler
 :::
 ```
+Kutuya yalnız meal adı (`| elmalili`, `| diyanet`) yazılırsa o kutuya künyedekinden farklı olarak bu meal otomatik gelir. Bazı meallerde (Diyanet) birkaç âyet tek cümlede çevrilmiştir; seçilen aralık bu cümlenin ortasında bitiyorsa denetim uyarır: meali elle yaz ya da âyet âyet çeviren meali seç.
+
 Arapçayı kutuya yazma; yazarsan Mushaf metniyle karşılaştırılır. Kaynak (Beyyine 98/5) dipnota ya da kutu altına kendiliğinden düşer. Tek âyette âyet numarası halkası gösterilmez.
 
 **Hadis** (kaynak zorunlu):

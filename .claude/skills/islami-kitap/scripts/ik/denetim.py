@@ -99,7 +99,7 @@ def denetle(k):
     # 4) başlık sırası
     onceki = 0
     for b in k.bloklar:
-        if b["tur"] == "baslik":
+        if b["tur"] == "baslik" and b["kisim"] != "acilis":
             if b["seviye"] > onceki + 1 and onceki:
                 bulgular.append(f"satır {b['satir']}: başlık seviyesi atlanmış ({'#' * onceki} → {'#' * b['seviye']})")
             onceki = b["seviye"]
