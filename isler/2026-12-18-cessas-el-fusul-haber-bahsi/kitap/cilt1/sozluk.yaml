@@ -1,0 +1,33 @@
+alan: kitap
+ad: Cessâs, el-Fusûl — haber bahsi sözlüğü
+terimler:
+  - ar: [تواتر, التواتر]
+    tr: [tevâtür, mütevâtir]
+    tanim: Yalan üzerinde birleşmeleri imkânsız sayıda kişinin aynı şeyi haber vermesi.
+    tur: terim
+  - ar: [تواطؤ, التواطؤ]
+    tr: [tevâtu', anlaşma, anlaşmanın, anlaşması, anlaşmalarının]
+    tanim: Birden çok kişinin önceden, özellikle yalan üzerinde anlaşması.
+    tur: terim
+  - ar: [متشاعرين]
+    tr: [müteşâir, birbirinden haberdar]
+    tur: terim
+  - ar: [اصحابنا]
+    tr: [ashâbımız]
+    tanim: Cessâs'ın dilinde Hanefî imamlar.
+    tur: kisi
+  - ar: [علم ضروري, العلم الضروري, ضرورة, اضطرار, اضطرارا]
+    tr: [zarûrî, zorunlu]
+    tur: terim
+  - ar: [خبر الواحد]
+    tr: [haber-i vâhid, âhâd, tek kişinin haberi]
+    tanim: Mütevâtir derecesine ulaşmayan haber. Nazzâm bağlamında sözlük anlamıyla "tek kişinin haberi" diye de çevrilir.
+    tur: terim
+  - ar: [قديم, قديما]
+    tr: [öteden beri, kadîm]
+    tanim: Zarf olarak "öteden beri, eskiden beri". Bu kitapta akaid terimi olan "kadîm" anlamında geçmez.
+    tur: terim
+  - ar: [لا خلاف]
+    tr: [ihtilaf bulunmayan, ihtilaf yok]
+    tanim: Haber bahsinde "ما لا خلاف فيه" (ihtilaf bulunmayan haber) kalıbıyla geçer; tercih ifadesi değildir.
+    tur: tercih

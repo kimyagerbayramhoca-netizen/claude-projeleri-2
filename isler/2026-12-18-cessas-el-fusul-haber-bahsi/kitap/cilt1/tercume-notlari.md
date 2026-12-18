@@ -1,0 +1,88 @@
+# Tercüme notları: el-Fusûl fi'l-usûl, haber bahsi, I. cilt
+
+Kapsam (şimdilik örnek bölüm): III, 31–36 (Şâmile kitap nr. 676, sayfa 665–668). Birinci babın tamamı ve ikinci babın birinci kısmı (tevâtür).
+
+## Kaynak metin
+
+- Arapça metin Şâmile'deki neşirden harfi harfine alındı: https://shamela.ws/book/676/665 – https://shamela.ws/book/676/668
+- Neşrin dipnot alanı bu sayfalarda boş.
+- Biçim düzeltmeleri (anlamı değiştirmeyen):
+  - Sayfa geçişinde bölünen "إلى | العشرين" birleştirildi.
+  - Paragraf başındaki başıboş kesre işareti atıldı.
+  - Neşrin köşeli bab başlıkları paralel kutusunun başlığına taşındı.
+- Neşirde bozuk görünen yerler düzeltilmedi; tereddüt notu ve dipnotla gösterildi.
+
+## Tahlil özeti (`kitap.py tahlil`, 18.12.2026)
+
+| Ölçü | Sonuç |
+|---|---|
+| Birim | 22 |
+| Terim eşleşmesi | 24 |
+| Karşılıksız terim | 0 (ilk çalıştırmada 3) |
+| Tutarsız terim | 0 |
+| Tercih/kalıp ifadesi | 4 |
+| İktibas adayı | 1 |
+| Tereddüt | 6 |
+| İzahta müellife nispet edilip Arapçada karşılığı olmayan terim | 0 |
+
+İlk çalıştırmadaki 3 ✗ satırı ve verilen karar:
+
+| Arapça | Rapordaki beklenti | Karar |
+|---|---|---|
+| قديما (1. bab ¶1) | kadîm, ezelî | Burada zarftır: "öteden beri". Akaid terimi değil. `sozluk.yaml`'a işlendi. |
+| لا خلاف (1. bab ¶2) | ihtilaf yok | "ما لا خلاف فيه" = "ihtilaf bulunmayan (haber)". Tercih ifadesi olarak kullanılmamış. `sozluk.yaml`'a işlendi. |
+| خبر الواحد (1. bab ¶6, Nazzâm) | haber-i vâhid, âhâd | Tercümeye "(haber-i vâhid)" eklendi; Nazzâm'ın sözünde sözlük anlamı ("tek kişinin haberi") de korunarak. |
+
+İktibas adayı: "وقالت طائفة من أهل" → Âl-i İmrân 3/72 ("وقالت طائفة من أهل الكتاب"). Dört kelimelik rastlantısal benzerlik; iktibas değil, dipnot konmadı.
+
+## Tereddütler
+
+1. **"وليسوا بأعيانهم"** (1. bab, "masum velîler" görüşü): "bunlar belirli kişiler değildir" diye okundu. Böylece masumun belirli bir kişi (imam) olduğu önceki görüşten ayrılıyor. "Kendi şahıslarıyla değil" anlamı da muhtemel. Şehristânî'nin Ka'bî'den naklettiği "yeryüzünden eksik olmayan masum velîler" görüşü (el-Milel I, 53) birinci okumayı destekliyor.
+2. **Nazzâm cümlesindeki "متى"** cevapsız. "Ne zaman bilirse … zarûrî olarak bilir" diye takdirle tercüme edildi. Ebû Ya'lâ'nın naklindeki "إذا قارنه أمارة" (el-Udde III, 901) anlamı destekliyor; neşirde bir eksiklik olabilir.
+3. **"في موضع من كتابه"**: "kitabının bir yerinde". "Dağınık yerlerde" (مواضع) okuması da bağlama uyabilir.
+4. **"مُخْبِرِه"** harekesi: neşir "haber veren" diye harekelemiş; bağlam "مُخْبَرِه" (haber verilen şey) okumasını istiyor. Tercüme buna göre yapıldı.
+5. **Îsâ b. Ebân'ın eksik cümlesi** ("لما ذكرنا من جملة هذه الشرائع، ردا على النبي"): parantez içindeki "birini reddetmek" ve "O kimse" takdirdir.
+6. **"من طريق الجمع"**: "toplantının (cumanın) yolundan" diye okundu; "الجامع" kelimesinin bozulmuş hâli olabilir.
+
+## İzahta kullanılan kaynaklar (Şâmile'de açılıp okundu)
+
+Ayrıntılı Arapça alıntılar `kaynak-defteri.yaml`'da.
+
+- Hatîb el-Bağdâdî, *el-Kifâye*, s. 16: https://shamela.ws/book/13055/36
+- Şîrâzî, *el-Lüma'*, s. 71–72: https://shamela.ws/book/8536/98, https://shamela.ws/book/8536/99
+- Cessâs, *el-Fusûl fi'l-usûl*, III, 271: https://shamela.ws/book/676/855
+- Abdülkâhir el-Bağdâdî, *el-Fark beyne'l-firak*, s. 109–110: https://shamela.ws/book/6520/108, https://shamela.ws/book/6520/109
+- Şehristânî, *el-Milel ve'n-nihal*, I, 53: https://shamela.ws/book/11812/57
+- Ebû Ya'lâ, *el-Udde*, III, 901: https://shamela.ws/book/22793/1099
+
+## Kararlar
+
+- Hz. Peygamber için metindeki "عليه السلام" kalıbı Türkçede {sav} ile verildi; "Bu Kitap Hakkında"da belirtildi.
+- Neşrin köşeli başlıkları müellife ait değil; paralel başlığında köşeli olarak bırakıldı.
+- İzahta kaynağa dayanmayan okumalar "bize göre" diye işaretlendi; müellife kaynaksız bilgi (ör. ölüm tarihi) yazılmadı.
+- Lügat: "ashâbımız" anlamı tercümede bir kez verildi; izahtaki kilit kavram başlığı düz yazıldı (sözlükte yineleme olmasın diye).
+
+## Bağımsız denetim (18.12.2026, opus-danisman ajanı)
+
+Tercümeyi yapmamış bir denetçi ajan `kitap.md`, tahlil raporu ve kaynak defterini okudu; 16 bulgu verdi. Âyet kelime aralıklarını (5/12 @7-11, 48/27 @7-13, 24/55 @1-15) tek tek sayıp doğru buldu. Bulgular kaynağa dönülerek değerlendirildi:
+
+| # | Bulgu | Karar |
+|---|---|---|
+| 1 | İzah: "topluluğun haberi bütünüyle doğruyu ihtiva eder" (metin: اشتمل على صدق, nekre) | Kabul: "bir doğruluk ihtiva eder, yani hepsi birden yalan söylemez" |
+| 2 | التواطؤ والاتفاق farkı kayboluyor | Kabul: "önceden anlaşmalarının da tesadüfen birleşmelerinin de" |
+| 3 | "(haberi) değiştirmenin" daraltıcı | Kabul: "değişme ve başkalaşmanın kendileri için mümkün olmaması" |
+| 4 | "bizce sahih olan ashâbımızın görüşleri" | Kabul: "görüşlerinden bizce (onlara ait olduğu) sabit olanı" |
+| 5 | يجوز için "câiz"/"mümkün" karışık | Kabul: tercümede hepsi "mümkün" |
+| 6 | el-Udde'de "dört tür" alıntıda yok | Red: Şâmile 22793/1098–1099'da dört tür sayılıyor; defter alıntısı genişletildi |
+| 7 | [^huzeyl] Bağdâdî'nin lafzını tam vermiyor | Kısmen kabul: "hüccet yirmiden azla sabit olmaz, bir ya da daha fazla cennetlik" kaydı eklendi. "Kesin bilgi" ifadesi kaynakta var (يجب وقوع العلم منه لا محالة) ve kaldı; Enfâl 65 delili Şâmile 6520/109'da doğrulandı |
+| 8 | "dört ve altı" belirsiz | Kabul: "dört ve daha az kişinin haberi" |
+| 9 | şüzûz lügati "çoğunluk", metin "tamamı" | Kabul: "ümmetin genelinin yolundan ayrılan" |
+| 10 | Dekkâk Mu'tezilî gibi görünüyor; defterde "الكتاب" | Kabul: cümle ayrıldı. "الكتاب" neşirde böyle; defterde "[bağlama göre: المكتسب]" notu düşüldü |
+| 11 | "çokluğu sebebiyle gizli kalmayan" (temyiz) | Kabul: "çokluğu herkesçe bilinen şeyler de bunun gibidir" |
+| 12 | Cessâs'ın açıklama cümlesi bağımsız hüküm gibi | Kabul: cümle hâl/sıfat bağıyla yeniden kuruldu; sonuç parantezle verildi |
+| 13 | "fer'î meseleler" fıkhî çağrışım | Kabul: "alt meseleler" |
+| 14 | Ön kısım "dipnotta gösterilmiştir" diyor, iki okuma yalnız tereddüt notunda | Kabul: مُخبَره ve الجمع için dipnot eklendi ([^muhber], [^cami]) |
+| 15 | III, 33–34 atlanmış olabilir | Kontrol edildi: Şâmile 666 (III, 32) bab sonuna kadar kesintisiz, 667 (III, 35) yeni babla başlıyor; metin eksiği yok |
+| 16 | "delil olarak" nakil | Kabul: ifade çıkarıldı |
+
+Tereddüt notları hakkında denetçinin görüşü: 1, 3, 4 doğru okunmuş. 2 için isim cümlesi okuması önerdi (not buna göre yenilendi). 5'te izahın Akış 4. maddesine "takdirle anlaşılmıştır" kaydı eklendi. 6'da "câmi" ihtimali öne alındı.
