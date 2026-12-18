@@ -1,0 +1,159 @@
+# -*- coding: utf-8 -*-
+"""Denetimler: yazım birliği, metin içi âyet atıfları, başlık sırası, saygı ifadeleri; PDF yazı tipi ve sayfa denetimi."""
+import re
+import shutil
+import subprocess
+from collections import Counter, defaultdict
+
+from .satir import duz
+from .veri import AYET_SAYILARI, SURELER
+
+# İki ayrı kelime olup yalnızca düzeltme işaretiyle ayrılanlar: birlikte görünmeleri yazım hatası değildir.
+AYRI_KELIMELER = {"hala", "ala", "alem", "kar", "adet", "aşık", "hal", "dahi", "katil", "rahim", "sura", "kader",
+                  "amin", "ilah", "evladı", "hakim", "hakime", "yar", "imam", "nasıl", "alim", "hüküm", "şura"}
+SADE = str.maketrans({"â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "Â": "a", "Î": "i", "Û": "u",
+                      "’": "'", "‘": "'"})
+KELIME = re.compile(r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîûĀāĪīŪūḤḥṢṣḌḍṬṭẒẓ’']+")
+SAYGI_ELLE = re.compile(r"\((?:s\.?a\.?v\.?|sav|s\.a\.s\.?|a\.s\.m\.?|a\.s\.?|r\.a\.?|c\.c\.?|k\.s\.?|rh\.?a?\.?)\)", re.I)
+METIN_ATIF = re.compile(r"\(\s*([A-ZÂÎÛÇĞİÖŞÜ][\w’'\-âîûāūī]*(?:\s[\w’'\-âîûāūī]+)?)\s+(\d{1,3})\s*/\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?\s*\)")
+
+
+def _sade(s):
+    s = s.lower().translate(SADE).replace("'", "").replace("-", "")
+    return re.sub(r"^(el|es|en|et|er|ez|eş|ed)(?=[a-zçğıöşü])", "", s)
+
+
+SURE_SADE = {_sade(ad): i + 1 for i, ad in enumerate(SURELER)}
+SURE_SADE.update({"mumin": 40, "gafir": 40, "fussilet": 41, "hamimsecde": 41, "insan": 76, "dehr": 76,
+                  "isra": 17, "beniisrail": 17, "tebbet": 111, "mesed": 111, "insirah": 94, "serh": 94,
+                  "kiyame": 75, "kiyamet": 75, "tegabun": 64, "munafikun": 63, "alakal": 96})
+
+
+def _tum_metin(k):
+    parcalar = []
+    for b in k.bloklar:
+        if b["tur"] in ("p", "baslik"):
+            parcalar.append(b["metin"])
+        elif b["tur"] == "liste":
+            parcalar.extend(b["ogeler"])
+        elif b["tur"] == "tablo":
+            for r in [b["baslik"]] + b["satirlar"]:
+                parcalar.extend(r)
+        elif b["tur"] == "kutu":
+            for o in b["ogeler"]:
+                if isinstance(o[1], str):
+                    if o[0] != "tr" or not b.get("oto_meal"):
+                        parcalar.append(o[1])
+                else:
+                    parcalar.extend(o[1])
+            for a in ("kaynak", "baslik"):
+                if b.get(a):
+                    parcalar.append(b[a])
+    for fid, ps in k.dipnotlar.items():
+        for t, m in ps:
+            parcalar.append(m)
+    return parcalar
+
+
+def denetle(k):
+    bulgular = []
+    metinler = _tum_metin(k)
+    # 1) yazım birliği
+    gruplar = defaultdict(Counter)
+    for m in metinler:
+        for w in KELIME.findall(duz(m, k)):
+            if len(w) < 3:
+                continue
+            w2 = w.replace("’", "'")
+            kok = _sade(w2)
+            if kok in AYRI_KELIMELER:
+                continue
+            gruplar[kok][w2 if not w2[0].isupper() else w2] += 1
+    for kok, sayac in gruplar.items():
+        bicimler = {}
+        for w, n in sayac.items():
+            anahtar = w.lower().replace("'", "")
+            bicimler[anahtar] = bicimler.get(anahtar, 0) + n
+        if len(bicimler) > 1:
+            ornek = " / ".join(f"{w} ({n})" for w, n in sorted(bicimler.items(), key=lambda x: -x[1])[:4])
+            bulgular.append(f"yazım birliği: aynı kelime farklı yazılmış → {ornek}")
+    # 2) elle yazılmış saygı ifadeleri
+    elle = Counter()
+    for m in metinler:
+        for s in SAYGI_ELLE.findall(m):
+            elle[s.lower()] += 1
+    if elle:
+        bulgular.append("saygı ifadeleri elle yazılmış: " + ", ".join(f"{s} ×{n}" for s, n in elle.most_common())
+                        + " → {sav} {as} {ra} {rh} {cc} kullanın; biçim künyedeki saygi_bicimi ile tek elden ayarlanır")
+    # 3) metin içindeki (Sûre s/a) atıfları
+    for m in metinler:
+        for at in METIN_ATIF.finditer(m):
+            ad, s, a1, a2 = at.group(1), int(at.group(2)), int(at.group(3)), at.group(4)
+            no = SURE_SADE.get(_sade(ad))
+            if no is None:
+                continue
+            if no != s:
+                bulgular.append(f"atıf hatası: '{at.group(0)}' — {ad} sûresi {no}. sûredir, {s} yazılmış")
+            elif not (1 <= a1 <= AYET_SAYILARI[s - 1]) or (a2 and int(a2) > AYET_SAYILARI[s - 1]):
+                bulgular.append(f"atıf hatası: '{at.group(0)}' — {ad} sûresi {AYET_SAYILARI[s - 1]} âyettir")
+    # 4) başlık sırası
+    onceki = 0
+    for b in k.bloklar:
+        if b["tur"] == "baslik" and b["kisim"] != "acilis":
+            if b["seviye"] > onceki + 1 and onceki:
+                bulgular.append(f"satır {b['satir']}: başlık seviyesi atlanmış ({'#' * onceki} → {'#' * b['seviye']})")
+            onceki = b["seviye"]
+        elif b["tur"] == "kisim":
+            onceki = 0
+    if not any(b["tur"] == "baslik" and b["seviye"] == 1 for b in k.bloklar):
+        bulgular.append("kitapta hiç '#' bölüm başlığı yok: içindekiler ve üst başlıklar boş kalır")
+    for a in ("yazar", "yayinevi", "yil"):
+        if not k.meta.get(a):
+            bulgular.append(f"künye: '{a}' boş (iç kapak ve künye sayfasında eksik görünür)")
+    return bulgular
+
+
+def pdf_denetle(yol, k, bilgi):
+    out = []
+    if shutil.which("pdffonts"):
+        p = subprocess.run(["pdffonts", str(yol)], capture_output=True, text=True)
+        satirlar = p.stdout.splitlines()[2:]
+        gomulmemis = [s.split()[0] for s in satirlar if len(s.split()) > 4 and s.split()[-5] == "no"]
+        if gomulmemis:
+            out.append("gömülmemiş yazı tipi: " + ", ".join(gomulmemis) + " (matbaa reddeder)")
+        beklenen = {bilgi["yazi_tipi"].replace(" ", "").lower(), "amiri", "amiriquran", "qpchafs", "hafs"}
+        yabanci = []
+        for s in satirlar:
+            ad = s.split()[0].split("+")[-1].replace("-", "").lower() if s.split() else ""
+            if ad and not any(ad.startswith(b[:6]) for b in beklenen):
+                yabanci.append(s.split()[0].split("+")[-1])
+        if yabanci:
+            out.append("yedek yazı tipine düşen karakterler var (" + ", ".join(sorted(set(yabanci))) +
+                       "): metin yazı tipinde olmayan bir işaret kullanılmış olabilir; önizlemeye bakın")
+    n = bilgi["sayfa"]
+    if n % 2:
+        out.append(f"sayfa sayısı tek ({n}): matbaa son sayfayı boş arka yüz olarak ekler")
+    d = bilgi.get("duzen")
+    cilt = d.cilt_kod if d else "amerikan"
+    if n % 16 and cilt not in ("tel", "spiral"):
+        out.append(f"{n} sayfa 16'lık formaya tam bölünmüyor (sonraki kat {n + (16 - n % 16)}); "
+                   "matbaa isterse künyeye 'forma: 16' yazın, sona boş sayfa eklenir")
+    if cilt == "tel" and n > 64:
+        out.append(f"tel dikiş için {n} sayfa fazla (en çok ~64): 'cilt: amerikan' ya da 'cilt: iplik' seçin")
+    if cilt in ("amerikan", "iplik") and n < 48:
+        out.append(f"{n} sayfalık kitapta karton kapak sırtı çok ince olur; 'cilt: tel' daha uygun olabilir")
+    if cilt == "sert" and n < 64:
+        out.append(f"{n} sayfa sert kapak için ince; matbaayla görüşün ya da 'cilt: iplik' seçin")
+    if cilt == "amerikan" and n > 480:
+        out.append(f"{n} sayfalık kalın kitapta tutkallı sırt zorlanır; 'cilt: iplik' önerilir")
+    return out
+
+
+def onizleme_sayfalari(bilgi):
+    n = bilgi["sayfa"]
+    a = bilgi.get("ana_baslangic") or 1
+    s = {1, 2, 3, 4, 5, a, a + 1, a + 2, a + 3}
+    for p in list(bilgi.get("bolum_sayfalari", {}).values())[:6]:
+        s.add(p)
+    s.update({n // 2, n - 1, n})
+    return sorted(x for x in s if 1 <= x <= n)

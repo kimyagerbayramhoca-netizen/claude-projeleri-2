@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""İslâmî kitap: kitap.md → baskıya hazır PDF + Word (.docx) + düz metin (.txt) [+ kapak PDF].
+
+Kullanım:
+  python3 -I kitap.py yeni <klasör>                 # örnek kitap.md ile yeni çalışma klasörü
+  python3 -I kitap.py denetle <kitap.md>            # yalnızca denetim (âyetleri de çözer)
+  python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt] [--kapak] [--onizleme] [--zorla]
+  python3 -I kitap.py kapak <kitap.md> [--sayfa N]  # dış kapak (ön + sırt + arka, kesim paylı)
+
+Çıktılar kitap.md'nin yanındaki cikti/ klasörüne yazılır.
+"""
+import argparse
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+BURASI = Path(__file__).resolve().parent
+sys.path.insert(0, str(BURASI))
+
+from ik import denetim, kaynak  # noqa: E402
+
+SKILL = BURASI.parent
+
+
+def dosya_adi(k):
+    import re
+    import unicodedata
+    ad = k.meta["baslik"]
+    ad = ad.translate(str.maketrans("çğıöşüÇĞİÖŞÜâîûÂÎÛ", "cgiosuCGIOSUaiuAIU"))
+    ad = unicodedata.normalize("NFKD", ad).encode("ascii", "ignore").decode()
+    ad = re.sub(r"[^A-Za-z0-9]+", "_", ad).strip("_")
+    return ad or "kitap"
+
+
+def yaz_bulgular(k, ek=None):
+    bulgular = denetim.denetle(k) + (ek or [])
+    for h in k.hatalar:
+        print(f"  ✗ {h}")
+    for u in k.uyarilar + bulgular:
+        print(f"  • {u}")
+    return len(k.hatalar)
+
+
+def komut_yeni(a):
+    hedef = Path(a.klasor)
+    hedef.mkdir(parents=True, exist_ok=True)
+    km = hedef / "kitap.md"
+    if km.exists():
+        print(f"{km} zaten var; dokunulmadı.")
+        return 1
+    shutil.copy(SKILL / "assets" / "sablon" / "kitap.md", km)
+    print(f"Oluşturuldu: {km}")
+    return 0
+
+
+def komut_denetle(a):
+    k = kaynak.oku(a.kitap, cevrimdisi=a.cevrimdisi)
+    print(f"Denetim: {a.kitap}")
+    n = yaz_bulgular(k)
+    print(f"{'✗ ' + str(n) + ' kesin hata' if n else '✓ kesin hata yok'}; {len(k.uyarilar)} uyarı")
+    return 1 if n else 0
+
+
+def onizleme(pdf: Path, klasor: Path, sayfalar):
+    if not shutil.which("pdftoppm"):
+        return []
+    klasor.mkdir(parents=True, exist_ok=True)
+    for f in klasor.glob(pdf.stem + "-s*.png"):
+        f.unlink()
+    cikan = []
+    for s in sayfalar:
+        hedef = klasor / f"{pdf.stem}-s{s:03d}"
+        subprocess.run(["pdftoppm", "-r", "70", "-f", str(s), "-l", str(s), "-png", "-singlefile", str(pdf), str(hedef)], capture_output=True)
+        if Path(str(hedef) + ".png").exists():
+            cikan.append(Path(str(hedef) + ".png"))
+    try:
+        from PIL import Image
+        if cikan:
+            resimler = [Image.open(c) for c in cikan]
+            w = max(r.width for r in resimler)
+            h = max(r.height for r in resimler)
+            sutun = 4
+            satir = (len(resimler) + sutun - 1) // sutun
+            tuval = Image.new("RGB", (sutun * (w + 12) + 12, satir * (h + 12) + 12), (180, 180, 180))
+            for i, r in enumerate(resimler):
+                tuval.paste(r, (12 + (i % sutun) * (w + 12), 12 + (i // sutun) * (h + 12)))
+            tablo = klasor / f"{pdf.stem}-sayfalar.png"
+            tuval.save(tablo)
+            return [tablo] + cikan
+    except ImportError:
+        pass
+    return cikan
+
+
+def komut_yap(a):
+    t0 = time.time()
+    yol = Path(a.kitap).resolve()
+    k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
+    print(f"Denetim: {yol.name}")
+    n = yaz_bulgular(k)
+    if n and not a.zorla:
+        print(f"\n✗ {n} kesin hata var; derlenmedi. Düzeltip yeniden çalıştırın (yalnızca görünüşe bakmak için --zorla).")
+        return 1
+    bicimler = [b.strip().lower() for b in a.bicim.split(",") if b.strip()]
+    cikti = yol.parent / "cikti"
+    cikti.mkdir(exist_ok=True)
+    ad = dosya_adi(k)
+    ozet = []
+    pdf_bilgi = None
+    if "pdf" in bicimler:
+        from ik import pdf
+        hedef = cikti / f"{ad}.pdf"
+        pdf_bilgi = pdf.uret(k, hedef)
+        dz = pdf_bilgi['duzen']
+        ozet.append(f"PDF  : {hedef}  ({pdf_bilgi['sayfa']} sayfa, boy {dz.adi()}, {dz.cilt['ad']}, "
+                    f"metin yazı tipi {pdf_bilgi['yazi_tipi']})")
+        for nt in pdf_bilgi["notlar"]:
+            ozet.append(f"       not: {nt}")
+        for b in denetim.pdf_denetle(hedef, k, pdf_bilgi):
+            ozet.append(f"       • {b}")
+        if a.onizleme:
+            secili = denetim.onizleme_sayfalari(pdf_bilgi)
+            resimler = onizleme(hedef, yol.parent / "onizleme", secili)
+            if resimler:
+                ozet.append(f"       önizleme: {resimler[0]}")
+    if "docx" in bicimler or "word" in bicimler:
+        from ik import word
+        hedef = cikti / f"{ad}.docx"
+        bilgi = word.uret(k, hedef, pdf_bilgi)
+        ozet.append(f"Word : {hedef}  ({bilgi['bolum']} bölüm, {bilgi['dipnot']} dipnot, gömülü yazı tipleri: {', '.join(bilgi['gomulu']) or 'yok'})")
+        for nt in bilgi["notlar"]:
+            ozet.append(f"       not: {nt}")
+    if "txt" in bicimler:
+        from ik import metin
+        hedef = cikti / f"{ad}.txt"
+        bilgi = metin.uret(k, hedef)
+        ozet.append(f"TXT  : {hedef}  ({bilgi['satir']} satır, UTF-8)")
+    if a.kapak:
+        from ik import kapak
+        sayfa = pdf_bilgi["sayfa"] if pdf_bilgi else None
+        hedef = cikti / f"{ad}_kapak.pdf"
+        bilgi = kapak.uret(k, hedef, sayfa)
+        ozet.append(f"Kapak: {hedef}  (sırt {bilgi['sirt']:.1f} mm, açık ölçü {bilgi['gen']:.1f}×{bilgi['yuk']:.1f} mm kesim payı dahil)")
+        for nt in bilgi["notlar"]:
+            ozet.append(f"       not: {nt}")
+    print("\n" + "\n".join(ozet))
+    print(f"\nSüre: {time.time() - t0:.1f} sn")
+    return 0
+
+
+def komut_kapak(a):
+    from ik import kapak
+    yol = Path(a.kitap).resolve()
+    k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
+    cikti = yol.parent / "cikti"
+    cikti.mkdir(exist_ok=True)
+    sayfa = a.sayfa
+    if not sayfa:
+        pdfler = sorted(cikti.glob(f"{dosya_adi(k)}.pdf"))
+        if pdfler:
+            try:
+                from pypdf import PdfReader
+                sayfa = len(PdfReader(str(pdfler[0])).pages)
+            except ImportError:
+                import re
+                import subprocess
+                o = subprocess.run(["pdfinfo", str(pdfler[0])], capture_output=True, text=True).stdout
+                m = re.search(r"Pages:\s+(\d+)", o)
+                sayfa = int(m.group(1)) if m else None
+    hedef = cikti / f"{dosya_adi(k)}_kapak.pdf"
+    bilgi = kapak.uret(k, hedef, sayfa)
+    print(f"Kapak: {hedef}  (sırt {bilgi['sirt']:.1f} mm; açık ölçü {bilgi['gen']:.1f}×{bilgi['yuk']:.1f} mm)")
+    for nt in bilgi["notlar"]:
+        print(f"  not: {nt}")
+    return 0
+
+
+def komut_kontrol(a):
+    """Gerekli kütüphaneleri ve yazı tiplerini denetler; eksik Python paketlerini kurar."""
+    import importlib
+    import shutil
+    import subprocess
+    eksik = []
+    for modul, paket in (("weasyprint", "weasyprint"), ("docx", "python-docx"), ("pyphen", "pyphen"),
+                         ("yaml", "pyyaml"), ("PIL", "pillow"), ("fontTools", "fonttools")):
+        try:
+            importlib.import_module(modul)
+        except ImportError:
+            eksik.append(paket)
+    if eksik:
+        print("Kuruluyor:", " ".join(eksik))
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", *eksik])
+    from ik.yazitipi import YaziTipleri
+    yt = YaziTipleri("Gentium Book Plus")
+    print(f"Metin yazı tipi : {yt.metin}")
+    print(f"Kur'ân hattı    : {'KFGQPC Hafs (Medine Mushafı)' if yt.qpc else 'Amiri Quran (Hafs indirilemedi)'}")
+    print(f"Arapça          : Amiri (skill içinde)")
+    for arac, ne, pk in (("pdftoppm", "önizleme", "poppler-utils"), ("pdffonts", "yazı tipi denetimi", "poppler-utils"),
+                         ("soffice", "Word dosyasını gözle kontrol", "libreoffice-writer")):
+        durum = "var" if shutil.which(arac) else f"yok → apt-get install {pk}"
+        print(f"{arac:<16}: {durum} ({ne})")
+    for nt in yt.notlar:
+        print("not:", nt)
+    return 0
+
+
+def komut_boylar(a):
+    from ik.duzen import boy_listesi
+    print(boy_listesi())
+    return 0
+
+
+def main():
+    p = argparse.ArgumentParser(description="İslâmî kitap: kitap.md → baskıya hazır PDF, Word ve TXT")
+    alt = p.add_subparsers(dest="komut", required=True)
+    y = alt.add_parser("yeni")
+    y.add_argument("klasor")
+    y.set_defaults(f=komut_yeni)
+    d = alt.add_parser("denetle")
+    d.add_argument("kitap")
+    d.add_argument("--cevrimdisi", action="store_true")
+    d.set_defaults(f=komut_denetle)
+    b = alt.add_parser("yap")
+    b.add_argument("kitap")
+    b.add_argument("--bicim", default="pdf,docx,txt")
+    b.add_argument("--kapak", action="store_true")
+    b.add_argument("--onizleme", action="store_true")
+    b.add_argument("--zorla", action="store_true")
+    b.add_argument("--cevrimdisi", action="store_true")
+    b.set_defaults(f=komut_yap)
+    c = alt.add_parser("kapak")
+    c.add_argument("kitap")
+    c.add_argument("--sayfa", type=int)
+    c.add_argument("--cevrimdisi", action="store_true")
+    c.set_defaults(f=komut_kapak)
+    kt = alt.add_parser("kontrol", help="bağımlılıkları ve yazı tiplerini denetler")
+    kt.set_defaults(f=komut_kontrol)
+    bl = alt.add_parser("boylar", help="kitap boylarını ve cilt türlerini listeler")
+    bl.set_defaults(f=komut_boylar)
+    a = p.parse_args()
+    sys.exit(a.f(a))
+
+
+if __name__ == "__main__":
+    main()

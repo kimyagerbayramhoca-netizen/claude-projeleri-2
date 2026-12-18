@@ -1,0 +1,476 @@
+# -*- coding: utf-8 -*-
+"""Baskıya hazır PDF: HTML + CSS (Paged Media) → WeasyPrint.
+
+Ayna kenar boşlukları, kesim payı (bleed) ve kesim işaretleri, sağ sayfadan açılan bölümler, bölüm adlı
+üst başlıklar, Romen rakamlı ön kısım, sayfa altı dipnotlar, noktalı içindekiler, sayfa numaralı dizin,
+gömülü yazı tipleri, Türkçe heceleme.
+"""
+import html
+from pathlib import Path
+
+from . import kaynak as kaynakmod
+from .duzen import Duzen
+from .satir import cozumle, tipografi
+from .veri import MEALLER
+from .yazitipi import YaziTipleri, hecelemeyi_kaydet
+
+SKILL = Path(__file__).resolve().parents[2]
+E = html.escape
+
+
+def _url(p):
+    return Path(p).resolve().as_uri()
+
+
+class HtmlYazar:
+    def __init__(self, k, yt: YaziTipleri, duzen: Duzen, dizin_sayfalari=None, bos_sayfa=0):
+        self.k = k
+        self.yt = yt
+        self.d = duzen
+        self.dz_say = 0
+        self.dizin = {}  # anahtar -> [anchor ids]
+        self.dizin_sayfalari = dizin_sayfalari
+        self.bos_sayfa = bos_sayfa
+        self.kullanilan_dn = set()
+
+    # ---------- satır içi ----------
+    def ic(self, metin):
+        out = []
+        for p in cozumle(metin, self.k):
+            t = p["t"]
+            if t == "yazi":
+                s = E(p["s"])
+                if p["i"]:
+                    s = f"<i>{s}</i>"
+                if p["b"]:
+                    s = f"<b>{s}</b>"
+                out.append(s)
+            elif t == "ar":
+                s = f'<span class="ar-i" lang="ar" dir="rtl">{E(p["s"])}</span>'
+                out.append(f"<b>{s}</b>" if p["b"] else s)
+            elif t == "kuran":
+                sinif = "kuran-i" if p["yazi"] == "qpc" else "kuran-i amq"
+                out.append(f'<span class="{sinif}" lang="ar" dir="rtl"><span class="ayr">﴿</span>{E(p["s"])}<span class="ayr">﴾</span></span>')
+            elif t == "saygi":
+                out.append(f'<span class="ar-i saygi" lang="ar">{E(p["s"])}</span>' if p["ar"] else E(p["s"]))
+            elif t == "dn":
+                out.append(self.dipnot(p["id"]))
+            elif t == "dizin":
+                self.dz_say += 1
+                aid = f"dz{self.dz_say}"
+                self.dizin.setdefault(p["anahtar"], []).append(aid)
+                s = E(p["s"])
+                if p["i"]:
+                    s = f"<i>{s}</i>"
+                if p["b"]:
+                    s = f"<b>{s}</b>"
+                out.append(f'<span class="dz" id="{aid}">{s}</span>')
+        return "".join(out)
+
+    def dipnot(self, fid):
+        paralar = self.k.dipnotlar.get(fid)
+        if not paralar or fid in self.kullanilan_dn:
+            return ""
+        self.kullanilan_dn.add(fid)
+        ic = []
+        for tur, metin in paralar:
+            if tur == "ar":
+                ic.append(f'<span class="dnp dn-ar" lang="ar" dir="rtl">{self.ic(metin)}</span>')
+            else:
+                ic.append(f'<span class="dnp">{self.ic(metin)}</span>')
+        return f'<span class="dn">{"".join(ic)}</span>'
+
+    # ---------- bloklar ----------
+    def blok(self, b):
+        t = b["tur"]
+        if t == "p":
+            return f"<p>{self.ic(b['metin'])}</p>"
+        if t == "ar":
+            return f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(b["metin"])}</p>'
+        if t == "baslik":
+            h = f"h{b['seviye']}"
+            return f'<{h} id="{b["id"]}">{self.ic(b["metin"])}</{h}>'
+        if t == "liste":
+            tag = "ol" if b["sirali"] else "ul"
+            return f"<{tag}>" + "".join(f"<li>{self.ic(o)}</li>" for o in b["ogeler"]) + f"</{tag}>"
+        if t == "tablo":
+            bas = "".join(f"<th>{self.ic(c)}</th>" for c in b["baslik"])
+            sat = "".join("<tr>" + "".join(f"<td>{self.ic(c)}</td>" for c in r) + "</tr>" for r in b["satirlar"])
+            return f'<table class="tablo"><thead><tr>{bas}</tr></thead><tbody>{sat}</tbody></table>'
+        if t == "sayfa":
+            return '<div class="sayfa-sonu"></div>'
+        if t == "bos":
+            return '<div class="bos-sayfa-oncesi"></div><div class="bos-sayfa">&#8203;</div>'
+        if t == "besmele":
+            return f'<p class="besmele" lang="ar" dir="rtl">{E(self.k.ayetler.get("1:1@1-4", ("﷽",))[0])}</p>'
+        if t == "ayrac":
+            return '<p class="ayrac">*&#8195;*&#8195;*</p>'
+        if t == "resim":
+            ac = f'<figcaption>{self.ic(b["aciklama"])}</figcaption>' if b["aciklama"] else ""
+            return f'<figure class="resim"><img src="{_url(b["yol"])}" style="width:{b["genislik"]}%" alt="">{ac}</figure>'
+        if t == "kutu":
+            return self.kutu(b)
+        return ""
+
+    def _son_dn(self, b):
+        return self.dipnot(b["dipnot"]) if b.get("dipnot") else ""
+
+    def kutu(self, b):
+        tur = b["kutu"]
+        og = b["ogeler"]
+        dn = self._son_dn(b)
+        kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot" or b["kisim"] == "acilis"
+        parcalar = []
+        trler = [i for i, o in enumerate(og) if o[0] in ("tr", "okunus", "misra", "beyit")]
+        son_tr = trler[-1] if trler else None
+
+        def tr_p(i, metin, sinif="tr"):
+            ek = dn if (i == son_tr and not kaynak_kutuda) else ""
+            return f'<p class="{sinif}">{self.ic(metin)}{ek}</p>'
+
+        if tur == "ayet":
+            ar, yazi = b.get("arapca") or ("", "qpc")
+            sinif = "kuran" + ("" if yazi == "qpc" else " amq")
+            parcalar.append(f'<p class="{sinif}" lang="ar" dir="rtl"><span class="ayr">﴿</span>{E(ar)}<span class="ayr">﴾</span></p>')
+            for i, o in enumerate(og):
+                if o[0] == "tr":
+                    metin = o[1]
+                    if not metin.lstrip().startswith(('"', "“")):
+                        metin = f"“{metin}”"
+                    parcalar.append(tr_p(i, metin, "meal"))
+            if kaynak_kutuda and b.get("atif"):
+                ek = f', {E(b["meal_kaynak"])}' if b.get("meal_kaynak") else ""
+                parcalar.append(f'<p class="kaynak">({E(b["atif"].goster(self.k.meta["yazim"]))}{ek})</p>')
+            elif not og and dn:
+                parcalar.append(f'<p class="meal">{dn}</p>')
+            return f'<div class="kutu ayet">{"".join(parcalar)}</div>'
+
+        if b.get("baslik") and tur in ("soz", "dua", "kavram", "not", "uyari"):
+            parcalar.append(f'<p class="kutu-baslik">{self.ic(b["baslik"])}</p>')
+        elif tur in ("not", "uyari"):
+            parcalar.append(f'<p class="kutu-baslik">{"Not" if tur == "not" else "Dikkat"}</p>')
+        if tur == "siir":
+            for i, o in enumerate(og):
+                if o[0] == "beyit":
+                    ar = all(kaynakmod.arapca_mi(x) for x in o[1])
+                    yon = ' dir="rtl" lang="ar" class="beyit ar-beyit"' if ar else ' class="beyit"'
+                    ek = dn if (i == son_tr and not kaynak_kutuda) else ""
+                    parcalar.append(f'<table{yon}><tr><td class="m1">{self.ic(o[1][0])}</td><td class="m2">{self.ic(o[1][1])}{ek}</td></tr></table>')
+                elif o[0] == "misra":
+                    ar = kaynakmod.arapca_mi(o[1])
+                    ek = dn if (i == son_tr and not kaynak_kutuda) else ""
+                    if ar:
+                        parcalar.append(f'<p class="misra ar-p" lang="ar" dir="rtl">{self.ic(o[1])}{ek}</p>')
+                    else:
+                        parcalar.append(f'<p class="misra">{self.ic(o[1])}{ek}</p>')
+                elif o[0] == "bosluk":
+                    parcalar.append('<p class="misra-bosluk">&#8203;</p>')
+        else:
+            for i, o in enumerate(og):
+                if o[0] == "ar":
+                    parcalar.append(f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(o[1])}</p>')
+                elif o[0] == "okunus":
+                    parcalar.append(f'<p class="okunus"><span class="etk">Okunuşu: </span>{self.ic(o[1])}</p>')
+                elif o[0] == "tr":
+                    if tur == "dua" and any(x[0] == "okunus" for x in og):
+                        metin = o[1]
+                        ek = dn if (i == son_tr and not kaynak_kutuda) else ""
+                        parcalar.append(f'<p class="tr"><span class="etk">Anlamı: </span>{self.ic(metin)}{ek}</p>')
+                    else:
+                        parcalar.append(tr_p(i, o[1]))
+            if son_tr is None and dn and not kaynak_kutuda:
+                parcalar[-1] = parcalar[-1].replace("</p>", dn + "</p>", 1) if parcalar else dn
+        if kaynak_kutuda and b.get("kaynak"):
+            parcalar.append(f'<p class="kaynak">— {self.ic(b["kaynak"])}</p>')
+        return f'<div class="kutu {tur}">{"".join(parcalar)}</div>'
+
+    # ---------- özel sayfalar ----------
+    def ickapak(self):
+        m = self.k.meta
+        sag = " sag" if (self.k.acilis and self.k.meta["acilis_yeri"] == "ilk") else ""
+        p = [f'<section class="ozel ickapak{sag}"><div class="dikey ust-hiza">']
+        p.append(f'<h1 class="kitap-adi">{E(tipografi(m["baslik"]))}</h1>')
+        if m["alt_baslik"]:
+            p.append(f'<p class="alt-baslik">{E(tipografi(m["alt_baslik"]))}</p>')
+        p.append('<p class="susleme">۞</p>')
+        if m["yazar"]:
+            p.append(f'<p class="yazar">{E(tipografi(m["yazar"]))}</p>')
+        for et, an in (("Hazırlayan", "hazirlayan"), ("Çeviren", "cevirmen")):
+            if m[an]:
+                p.append(f'<p class="katki">{et}<br>{E(tipografi(m[an]))}</p>')
+        p.append("</div>")
+        if m["yayinevi"]:
+            alt = " · ".join(x for x in (m["sehir"], str(m["yil"] or "")) if x)
+            p.append(f'<p class="yayinevi">{E(m["yayinevi"])}{"<br><span>" + E(alt) + "</span>" if alt else ""}</p>')
+        p.append("</section>")
+        return "".join(p)
+
+    def kunye(self):
+        m = self.k.meta
+        sat = []
+
+        def ekle(et, v):
+            if v:
+                sat.append(f"<p>{E(et)}{': ' if et else ''}{E(str(v))}</p>")
+
+        if m["yayinevi"]:
+            sat.append(f'<p class="k-yayinevi">{E(m["yayinevi"])}{": " + E(str(m["yayin_no"])) if m["yayin_no"] else ""}</p>')
+        if m["dizi"]:
+            ekle("Dizi", m["dizi"])
+        sat.append(f'<p class="k-ad">{E(tipografi(m["baslik"]))}</p>')
+        if m["yazar"]:
+            sat.append(f"<p>{E(tipografi(m['yazar']))}</p>")
+        sat.append('<p class="k-bosluk"></p>')
+        for et, an in (("Hazırlayan", "hazirlayan"), ("Çeviren", "cevirmen"), ("Editör", "editor"), ("Tashih", "tashih"),
+                       ("Kapak Tasarımı", "kapak_tasarim"), ("Sayfa Düzeni", "sayfa_duzeni")):
+            ekle(et, m[an])
+        if self.k.meal_kullanildi:
+            ekle("Âyet mealleri", self.k.meal_satiri())
+        sat.append('<p class="k-bosluk"></p>')
+        ekle("ISBN", m["isbn"])
+        ekle("Yayıncı Sertifika No", m["sertifika"])
+        baski = ", ".join(x for x in (m["baski"], " ".join(x for x in (m["sehir"], str(m["yil"] or "")) if x)) if x)
+        ekle("", baski)
+        if m["matbaa"]:
+            ekle("Baskı ve Cilt", m["matbaa"] + (f" · Matbaa Sertifika No: {m['matbaa_sertifika']}" if m["matbaa_sertifika"] else ""))
+        ek = m.get("kunye_ek") or []
+        if isinstance(ek, str):
+            ek = [ek]
+        for x in ek:
+            ekle("", x)
+        sat.append('<p class="k-bosluk"></p>')
+        if m["adres"]:
+            ekle("", m["adres"])
+        if m["iletisim"]:
+            ekle("", m["iletisim"])
+        telif = m["telif"] or (f"© {m['yayinevi'] or m['yazar']}, {m['yil']}. Bu kitabın bütün yayın hakları saklıdır. "
+                               "Kaynak gösterilerek yapılacak kısa alıntılar dışında yayıncının izni olmaksızın "
+                               "hiçbir yolla çoğaltılamaz." if (m["yayinevi"] or m["yazar"]) else "")
+        if telif:
+            sat.append(f'<p class="telif">{E(tipografi(telif))}</p>')
+        return f'<section class="ozel kunye"><div class="dikey alt-hiza">{"".join(sat)}</div></section>'
+
+    def besmele_sayfasi(self):
+        ar = self.k.ayetler.get("1:1@1-4", ("\uFDFD", "amiri"))[0]
+        return f'<section class="ozel besmele-s"><div class="dikey"><p class="besmele buyuk" lang="ar" dir="rtl">{E(ar)}</p></div></section>'
+
+    def acilis_sayfasi(self):
+        ic = "".join(self.blok(b) for b in self.k.bloklar if b["kisim"] == "acilis")
+        sag = " sag" if self.k.meta["acilis_yeri"] != "ilk" else ""
+        return f'<section class="ozel acilis{sag}"><div class="acilis-ic">{ic}</div></section>'
+
+    def ithaf(self):
+        return f'<section class="ozel ithaf"><div class="dikey ust3"><p>{self.ic(self.k.meta["ithaf"])}</p></div></section>'
+
+    def icindekiler(self):
+        sat = []
+        for b in self.k.bloklar:
+            if b["tur"] != "baslik" or b["seviye"] > 2 or not b["toc"]:
+                continue
+            sinif = f"t{b['seviye']}" + (" roma" if b["kisim"] == "on" else "")
+            et = f'<span class="t-etiket">{E(tipografi(b["etiket"]))}</span><br>' if b.get("etiket") else ""
+            sat.append(f'<li class="{sinif}"><a href="#{b["id"]}">{et}{self.ic_duz(b["metin"])}</a></li>')
+        if self.dizin_var():
+            sat.append('<li class="t1"><a href="#dizin">Dizin</a></li>')
+        return f'<section class="icindekiler"><h1 class="ozel-baslik" id="icindekiler">İçindekiler</h1><ul>{"".join(sat)}</ul></section>'
+
+    def ic_duz(self, metin):
+        # içindekilerde dipnot ve dizin işareti olmaz
+        import re
+        return self.ic(re.sub(r"\[\^[^\]]+\]", "", metin).replace("{{", "").replace("}}", ""))
+
+    def dizin_var(self):
+        dz = self.k.meta.get("dizin")
+        if dz is False:
+            return False
+        return any("{{" in (b.get("metin") or "") or any("{{" in (o[1] if isinstance(o[1], str) else "") for o in b.get("ogeler", []) if isinstance(o, tuple))
+                   or any("{{" in o for o in b.get("ogeler", []) if isinstance(o, str)) for b in self.k.bloklar) \
+            or any("{{" in p[1] for ps in self.k.dipnotlar.values() for p in ps)
+
+    def dizin_listesi(self):
+        """[(harf, [(anahtar, "3, 7"), …]), …] Türkçe alfabe sırasıyla."""
+        def anahtar(s):
+            return s.lower().translate(str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
+                                                      "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""}))
+        out = []
+        for key in sorted(self.dizin, key=anahtar):
+            ilk = key[:1].upper().replace("Â", "A").replace("Î", "İ").replace("Û", "U")
+            if not out or out[-1][0] != ilk:
+                out.append((ilk, []))
+            if self.dizin_sayfalari:
+                nums = []
+                for aid in self.dizin[key]:
+                    n = self.dizin_sayfalari.get(aid)
+                    if n and n not in nums:
+                        nums.append(n)
+                sayfalar = ", ".join(nums)
+            else:
+                sayfalar = ", ".join("000" for _ in self.dizin[key][:3])
+            out[-1][1].append((key, sayfalar))
+        return out
+
+    def dizin_html(self):
+        sat = []
+        for harf, ogeler in self.dizin_listesi():
+            sat.append(f'<p class="dz-harf">{E(harf)}</p>')
+            for key, sayfalar in ogeler:
+                sat.append(f'<p class="dz-satir">{E(key)}<span class="dz-s">{E(sayfalar)}</span></p>')
+        return f'<section class="bolum son dizin"><h1 id="dizin">Dizin</h1><div class="dz-kolon">{"".join(sat)}</div></section>'
+
+    # ---------- belge ----------
+    def belge(self):
+        m = self.k.meta
+        g = []
+        if self.k.acilis and m["acilis_yeri"] == "ilk":
+            g.append(self.acilis_sayfasi())
+        g.append(self.ickapak())
+        g.append(self.kunye())
+        if self.k.acilis and m["acilis_yeri"] != "ilk":
+            g.append(self.acilis_sayfasi())
+        if m["besmele_sayfasi"] and not self.k.acilis:
+            g.append(self.besmele_sayfasi())
+        if m["ithaf"]:
+            g.append(self.ithaf())
+        if m["icindekiler"]:
+            g.append(self.icindekiler())
+        ilk_metin = True
+        for bol in kaynakmod.bolumler(self.k):
+            kisim = bol["kisim"]
+            sinif = ["bolum", kisim]
+            if kisim == "metin" and ilk_metin:
+                sinif.append("ilk")
+                ilk_metin = False
+            ic = []
+            bb = bol["baslik"]
+            if bb:
+                et = f'<p class="b-etiket">{E(tipografi(bb["etiket"]))}</p>' if bb["etiket"] else ""
+                ic.append(f'<header class="bolum-bas">{et}<h1 id="{bb["id"]}">{self.ic(bb["metin"])}</h1><p class="b-sus">۞</p></header>')
+            else:
+                sinif.append("basliksiz")
+            for b in bol["bloklar"]:
+                ic.append(self.blok(b))
+            g.append(f'<section class="{" ".join(sinif)}">{"".join(ic)}</section>')
+        if self.dizin_var():
+            g.append(self.dizin_html())
+        for _ in range(self.bos_sayfa):
+            g.append('<section class="ozel bos-ek">&#8203;</section>')
+        return g
+
+    def css(self):
+        d = self.d
+        m = self.k.meta
+        renkli = str(m.get("renk", "siyah")).lower() == "renkli"
+        vurgu = m.get("vurgu_rengi") or "#1F4E5F" if renkli else "#000000"
+        zemin = "#F4F1EA" if renkli else "#F2F2F2"
+        cizgi = vurgu if renkli else "#555555"
+        kitap_adi = tipografi(m["baslik"]).replace('"', '\\"')
+        ust_aktif = m.get("ust_baslik", True)
+        ust_sol = f'content: "{kitap_adi}";' if ust_aktif else "content: none;"
+        ust_sag = "content: string(bolum);" if ust_aktif else "content: none;"
+        tasma = f"bleed: {d.tasma}mm;" if d.tasma else ""
+        isaret = "marks: crop;" if (m.get("kesim_isareti") and d.tasma) else ""
+        sag = "right" if m.get("bolum_sag_sayfa", True) else "page"
+        dn_reset = {"bolum": "section.bolum { counter-reset: footnote; }", "sayfa": "", "surekli": ""}.get(str(m.get("dipnot_numara")), "")
+        dn_sayfa = "counter-reset: footnote;" if str(m.get("dipnot_numara")) == "sayfa" else ""
+        qpc = f'@font-face {{ font-family: "QPC Hafs"; src: url("{_url(self.yt.qpc)}"); }}' if self.yt.qpc else ""
+        kuran_aile = '"QPC Hafs", "Amiri Quran"' if self.yt.qpc else '"Amiri Quran"'
+        sablon = (SKILL / "assets" / "kitap.css").read_text(encoding="utf-8")
+        degiskenler = {
+            "GEN": f"{d.gen}mm", "YUK": f"{d.yuk}mm", "UST": f"{d.ust}mm", "ALT": f"{d.alt}mm", "IC": f"{d.ic}mm",
+            "DIS": f"{d.dis}mm", "TASMA": tasma, "ISARET": isaret, "PUNTO": f"{d.punto}pt", "SATIR": str(d.satir),
+            "METIN_AILE": f'"{self.yt.metin}"', "KURAN_AILE": kuran_aile, "VURGU": vurgu, "ZEMIN": zemin, "CIZGI": cizgi,
+            "UST_SOL": ust_sol, "UST_SAG": ust_sag, "SAG": sag, "DN_RESET": dn_reset, "DN_SAYFA": dn_sayfa,
+            "ICERIK_YUK": f"{d.icerik_yuk - 2:.1f}mm", "BOLUM_UST": f"{d.icerik_yuk * 0.16:.1f}mm",
+            "AMIRI": _url(self.yt.amiri["Regular"]), "AMIRI_B": _url(self.yt.amiri["Bold"]), "AMIRI_Q": _url(self.yt.amiri_quran),
+            "QPC": qpc,
+        }
+        for a, v in degiskenler.items():
+            sablon = sablon.replace("{{" + a + "}}", v)
+        return sablon
+
+    def html(self):
+        govde = "\n".join(self.belge())
+        m = self.k.meta
+        return (f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>{E(m["baslik"])}</title>'
+                f'<meta name="author" content="{E(m["yazar"] or m["hazirlayan"] or "")}">'
+                f'<meta name="description" content="{E(m["alt_baslik"] or "")}">'
+                f'<style>{self.css()}</style></head><body>{govde}</body></html>')
+
+
+def _sayfa_etiketleri(belge):
+    """Her fiziksel sayfanın basılı numarası (Romen ön kısım, sonra 1'den)."""
+    ilk_metin = None
+    for i, s in enumerate(belge.pages):
+        if any(a.startswith("__ana_baslangic") for a in s.anchors):
+            ilk_metin = i
+            break
+    return ilk_metin
+
+
+def uret(k, cikti: Path, html_kaydet=True):
+    import weasyprint
+
+    hecelemeyi_kaydet()
+    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"))
+    d = Duzen(k.meta)
+    notlar = list(yt.notlar)
+
+    def render(yazar):
+        h = yazar.html()
+        h = h.replace('<section class="bolum metin ilk', '<section id="__ana_baslangic" class="bolum metin ilk', 1)
+        return h, weasyprint.HTML(string=h, base_url=str(k.klasor)).render()
+
+    y1 = HtmlYazar(k, yt, d)
+    h, belge = render(y1)
+    gerek_ikinci = bool(y1.dizin)
+    forma = d.forma
+    if gerek_ikinci:
+        ana = None
+        konum = {}
+        for i, s in enumerate(belge.pages):
+            for a in s.anchors:
+                konum.setdefault(a, i)
+        ana = konum.get("__ana_baslangic")
+        etiket = {}
+        for aid, i in konum.items():
+            if aid.startswith("dz"):
+                etiket[aid] = str(i - ana + 1) if (ana is not None and i >= ana) else _roma(i + 1)
+        y2 = HtmlYazar(k, yt, d, dizin_sayfalari=etiket)
+        h, belge = render(y2)
+        y1 = y2
+    toplam = len(belge.pages)
+    if forma > 1 and toplam % forma:
+        ek = forma - toplam % forma
+        y3 = HtmlYazar(k, yt, d, dizin_sayfalari=y1.dizin_sayfalari, bos_sayfa=ek)
+        h, belge = render(y3)
+        if forma > 2:
+            notlar.append(f"{d.cilt['ad']}: sayfa sayısı {forma} ile tam bölünecek şekilde sona {ek} boş sayfa eklendi.")
+        toplam = len(belge.pages)
+    cikti.parent.mkdir(parents=True, exist_ok=True)
+    belge.write_pdf(str(cikti))
+    if html_kaydet:
+        (cikti.parent / ".ara").mkdir(exist_ok=True)
+        (cikti.parent / ".ara" / (cikti.stem + ".html")).write_text(h, encoding="utf-8")
+    ana_i = None
+    for i, s in enumerate(belge.pages):
+        if "__ana_baslangic" in s.anchors and ana_i is None:
+            ana_i = i
+    bolum_sayfalari = {}
+    for i, s in enumerate(belge.pages):
+        for a in s.anchors:
+            if a.startswith("b") and a[1:].isdigit():
+                bolum_sayfalari.setdefault(a, i + 1)
+    return {"sayfa": toplam, "notlar": notlar, "ana_baslangic": (ana_i + 1) if ana_i is not None else None,
+            "yazi_tipi": yt.metin, "duzen": d, "bolum_sayfalari": bolum_sayfalari,
+            "dizin": y1.dizin_listesi() if y1.dizin_sayfalari else [],
+            "dizin_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "dizin" in s.anchors), None)}
+
+
+def _roma(n):
+    deg = [(1000, "m"), (900, "cm"), (500, "d"), (400, "cd"), (100, "c"), (90, "xc"), (50, "l"), (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")]
+    s = ""
+    for v, r in deg:
+        while n >= v:
+            s += r
+            n -= v
+    return s
