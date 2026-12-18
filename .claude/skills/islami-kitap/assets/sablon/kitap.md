@@ -14,7 +14,7 @@ baski: "1. Baskı"
 sehir: "İstanbul"
 yil: 2026
 ithaf: "Niyetini düzeltmek için yola çıkan herkese…"
-acilis_sayfasi: evet    # ilk sayfa: besmele, İhlâs, niyet hadisi, dua (assets/acilis.md; kitaba özel için klasöre acilis.md)
+acilis_sayfasi: evet    # ilk sayfa: besmele, niyet hadisi, ilim duası, Tâhâ duası (assets/acilis.md; kitaba özel için klasöre acilis.md)
 acilis_yeri: ilk        # ilk (iç kapaktan önce) | kunye_sonrasi
 besmele_sayfasi: evet   # açılış sayfası varken ayrıca basılmaz
 icindekiler: evet

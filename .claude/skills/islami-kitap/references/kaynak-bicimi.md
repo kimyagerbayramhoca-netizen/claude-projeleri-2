@@ -26,7 +26,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `kunye_ek` | Künyeye eklenecek satır(lar): `- "Bandrol uygulamasına …"` |
 | `ithaf` | İthaf sayfası (sağ sayfa, italik, sağa yaslı) |
 | `besmele_sayfasi`, `icindekiler` | evet / hayır (açılış sayfası varken besmele sayfası basılmaz) |
-| `acilis_sayfasi`, `acilis_yeri`, `acilis_dosyasi` | Açılış sayfası (besmele, İhlâs, niyet hadisi, dua): evet/hayır; `ilk` (iç kapaktan önce) ya da `kunye_sonrasi`; kitaba özel dosya |
+| `acilis_sayfasi`, `acilis_yeri`, `acilis_dosyasi` | Açılış sayfası (besmele, niyet hadisi, dualar): evet/hayır; `ilk` (iç kapaktan önce) ya da `kunye_sonrasi`; kitaba özel dosya |
 | `boyut` | Kitap boyu: `cep`, `roman`, `a5`, `orta`, `buyuk` … ya da `14x20` (bkz. baski-rehberi.md) |
 | `cilt` | `amerikan`, `iplik`, `sert`, `tel`, `spiral` |
 | `kenar` | Elle kenar boşluğu, mm: `"18 20 19 14"` (üst alt iç dış). Boşsa boy ve cilde göre hesaplanır |

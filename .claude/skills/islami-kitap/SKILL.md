@@ -36,7 +36,7 @@ Her zaman `python3 -I "$K" …` biçiminde çağır.
 
 ## Açılış sayfası (her kitapta)
 
-Her kitabın ilk sayfasına, iç kapaktan önce, `assets/acilis.md` kendiliğinden basılır: **besmele, İhlâs sûresi (112/1-4), niyet hadisi** (Buhârî, "Bed'ü'l-vahy", 1; Arapçası Şâmile'den doğrulanmış) ve okumaya başlarken **Hz. Mûsâ'nın duası** (Tâhâ 20/25-28, Elmalılı meali). Âyetlerin Arapçası ve meali derlemede Mushaf metninden gelir; kaynaklar bu sayfada kutunun altında durur. Sayfa PDF ve Word'de tek sayfaya sığacak sıkılıkta dizilir, TXT'de en başta yer alır. Açılış sayfası varken ayrı besmele sayfası basılmaz.
+Her kitabın ilk sayfasına, iç kapaktan önce, `assets/acilis.md` kendiliğinden basılır: **besmele, ihlâs ve niyet hadisi** (Buhârî, "Bed'ü'l-vahy", 1), **faydalı ilim duası** "Allâhümme'nfa'nî bimâ allemtenî…" (İbn Mâce, "Mukaddime", 251; Tirmizî, "Daavât", 3599) ve okumaya başlarken **Hz. Mûsâ'nın duası** (Tâhâ 20/25-28, Elmalılı meali). Hadis ve dua metinleri Şâmile'den doğrulanmıştır. Âyetlerin Arapçası ve meali derlemede Mushaf metninden gelir; kaynaklar bu sayfada kutunun altında durur. Sayfa PDF ve Word'de tek sayfaya sığacak sıkılıkta dizilir, TXT'de en başta yer alır. Açılış sayfası varken ayrı besmele sayfası basılmaz.
 
 - Kapatmak: künyeye `acilis_sayfasi: hayır`.
 - İç kapak ve künyeden sonraya almak: `acilis_yeri: kunye_sonrasi`.

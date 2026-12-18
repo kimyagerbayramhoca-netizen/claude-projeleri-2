@@ -769,7 +769,7 @@ class WordYazar:
             pp.paragraph_format.space_before = Mm(d.icerik_yuk * 0.3)
 
     def acilis_sayfasi(self, ilk=False):
-        """Besmele, İhlâs, niyet hadisi, dua: tek sayfada, dikey ortalı."""
+        """Açılış sayfası (besmele, niyet hadisi, dualar): tek sayfada, dikey ortalı."""
         sec = self.yeni_bolum("ozel")
         self.baslik_altlik(sec, "ozel")
         if ilk:
@@ -783,7 +783,11 @@ class WordYazar:
             if b["kisim"] == "acilis":
                 self.blok(b, True)
         self.sikisik = False
-        # tek sayfaya sığdır: satır aralığı ve boşlukları daralt, Türkçe metni biraz küçült
+        # tek sayfaya sığdır: kutu aralarındaki boş paragrafları at, satır aralığı ve boşlukları daralt,
+        # Türkçe metni biraz küçült
+        for el in list(govde)[once:]:
+            if el.tag == qn("w:p") and not "".join(el.itertext()).strip() and el.find(".//" + qn("w:sectPr")) is None:
+                govde.remove(el)
         for el in list(govde)[once:]:
             for p in el.iter(qn("w:p")):
                 ppr = p.get_or_add_pPr()
@@ -791,8 +795,10 @@ class WordYazar:
                                                             ppr.find(qn("w:pStyle")).get(qn("w:val")) in ("AyetArapca", "Arapca"))
                 for c in ppr.findall(qn("w:spacing")):
                     ppr.remove(c)
-                _sirali_ekle(ppr, _el("w:spacing", **{"w:before": 40, "w:after": 40, "w:line": 300 if rtl else 250,
-                                                       "w:lineRule": "auto"}), PPR_SIRA)
+                ps = ppr.find(qn("w:pStyle"))
+                etiket = ps is not None and ps.get(qn("w:val")) == "KutuBasligi" and p.getparent() is govde
+                _sirali_ekle(ppr, _el("w:spacing", **{"w:before": 200 if etiket else 20, "w:after": 60 if etiket else 20,
+                                                       "w:line": 280 if rtl else 235, "w:lineRule": "auto"}), PPR_SIRA)
                 if rtl:
                     continue
                 for r in p.iter(qn("w:r")):

@@ -168,7 +168,7 @@ a { color: inherit; text-decoration: none; }
 section.son ul { list-style: none; padding-left: 0; }
 section.son li { padding-left: 1.4em; text-indent: -1.4em; text-align: left; font-size: 0.94em; margin-bottom: 0.3em; }
 
-/* Açılış sayfası: besmele, İhlâs, niyet hadisi, dua — tek sayfaya sığacak sıkılıkta */
+/* Açılış sayfası: besmele, niyet hadisi, dualar — tek sayfaya sığacak sıkılıkta */
 section.acilis { font-size: 0.9em; line-height: 1.32; }
 .acilis-ic { min-height: {{ICERIK_YUK}}; display: flex; flex-direction: column; justify-content: center; }
 section.acilis .besmele { font-size: 2.1em; margin: 0 0 0.5em; }

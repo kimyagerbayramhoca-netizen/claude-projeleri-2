@@ -457,7 +457,7 @@ ACILIS_VARSAYILAN = Path(__file__).resolve().parents[2] / "assets" / "acilis.md"
 
 
 def _acilis(k: Kitap):
-    """Açılış sayfası (besmele, İhlâs, niyet hadisi, dua): kitabın klasöründeki acilis.md, künyedeki
+    """Açılış sayfası (besmele, niyet hadisi, dualar): kitabın klasöründeki acilis.md, künyedeki
     acilis_dosyasi ya da skill'in assets/acilis.md dosyası. Bloklar 'acilis' kısmına girer."""
     if not k.meta.get("acilis_sayfasi"):
         return
