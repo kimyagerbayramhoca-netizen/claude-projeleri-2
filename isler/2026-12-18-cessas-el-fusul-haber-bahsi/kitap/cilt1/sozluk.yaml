@@ -19,7 +19,7 @@ terimler:
   - ar: [علم ضروري, العلم الضروري, ضرورة, اضطرار, اضطرارا]
     tr: [zarûrî, zorunlu]
     tur: terim
-  - ar: [خبر الواحد]
+  - ar: [خبر الواحد, خبر واحد]
     tr: [haber-i vâhid, âhâd, tek kişinin haberi]
     tanim: Mütevâtir derecesine ulaşmayan haber. Nazzâm bağlamında sözlük anlamıyla "tek kişinin haberi" diye de çevrilir.
     tur: terim
@@ -31,3 +31,7 @@ terimler:
     tr: [ihtilaf bulunmayan, ihtilaf yok]
     tanim: Haber bahsinde "ما لا خلاف فيه" (ihtilaf bulunmayan haber) kalıbıyla geçer; tercih ifadesi değildir.
     tur: tercih
+  - ar: [ثم]
+    tr: [sonra, üstelik, ayrıca]
+    tanim: 'Bu kitapta çoğu kez söz sırası bildirir; üstelik diye de çevrilir.'
+    tur: kalip

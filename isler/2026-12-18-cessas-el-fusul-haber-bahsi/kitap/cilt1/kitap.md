@@ -12,7 +12,7 @@ yil: 2026
 telif: "Arapça metin kamu malıdır. Türkçe tercüme ve izahlar deneme amaçlıdır."
 kunye_ek:
   - "Arapça metin: Ebû Bekir er-Râzî el-Cessâs, el-Fusûl fi'l-usûl (el-Mektebetü'ş-Şâmile, kitap nr. 676), III, 31 vd.; harfi harfine aktarılmıştır. Bab başlıkları neşrin köşeli başlıklarından alınmıştır."
-  - "Türkçe tercüme ve izahlar yapay zekâ yardımıyla hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir."
+  - "Türkçe tercüme ve izahlar yapay zekâ yardımıyla hazırlanmıştır. Bu kitap bir uzman tarafından gözden geçirilmemiştir; hata görenlerin bildirmesi rica olunur."
 acilis_sayfasi: evet
 acilis_yeri: ilk
 besmele_sayfasi: evet
@@ -93,16 +93,20 @@ Ebû Bekir {rh} dedi ki: İlim ehli, haberlerin esasları ({lugat:usûlü'l-ahb�
 
 Ehl-i milletten (Müslümanlardan) bir grup da şöyle demiştir: Haberlerin sıhhati, ancak onları haber veren kimse masum olursa bilinir.
 
-Başkaları da şöyle demiştir: Haberlerin sıhhatinin şartı, onları haber verenlerin âdil ve Allah Teâlâ'nın velîleri olmaları, değişme ve başkalaşmanın kendileri için mümkün olmamasıdır; ancak bunlar belirli (bilinen) kişiler değildir.[^ayan]{tereddut:"وليسوا بأعيانهم" — "bunlar belirli kişiler değildir" diye okundu; masumun belirli bir kişi olduğu önceki görüşten ayırmak için söylendiği düşünüldü. "Kendi şahıslarıyla değil" anlamı da muhtemel.}
+Başkaları da şöyle demiştir: Haberlerin sıhhatinin şartı, onları haber verenlerin âdil ve Allah Teâlâ'nın velîleri olmaları, değişme ve başkalaşmanın kendileri için mümkün olmamasıdır; ancak bunlar belirli (bilinen) kişiler değildir.[^ayan][^okuma1]
 
 Ebü'l-Hüzeyl de şöyle demiştir: Dört kişinin ve daha azının haberiyle hiçbir şey bilinmez. Dörtten fazlasından yirmiye kadar olanların haberiyle ise, delil ne onların haberiyle bilginin gerektiğini ne de gerekmediğini gösterdiği takdirde, bilgi hâsıl olabilir de olmayabilir de. Yirmi kişiye gelince, bu yirmi kişinin zâhirleri ile bâtınları bir olup Allah Teâlâ'nın velîleri olduklarında haberlerinin doğruluğu kesin olarak bilinir.[^huzeyl]
 
-Nazzâm da şöyle demiştir: Tek kişinin haberinde (haber-i vâhid), (haber veren) gözle gördüğü bir şeyden haber verdiğinde, (dinleyen) onun haberini bilmeye zorunlu olarak sevk edilir; (dinleyen) onu, sebepleri (haberle) birlikte bulunduğunda zarûrî olarak bilir.[^nazzam]{tereddut:"ومتى علمه اضطرارا عند مقاربة أسبابه": "متى" cevapsız görünüyor; "onu zarûrî olarak bildiği an, sebeplerinin yanında bulunduğu andır" diye isim cümlesi olarak da okunabilir. İki okuma da aynı anlama çıkar; tercüme bu anlama göre yapıldı. Ebû Ya'lâ'nın naklindeki "إذا قارنه أمارة" ile örtüşür.}
+Nazzâm da şöyle demiştir: Tek kişinin haberinde (haber-i vâhid), (haber veren) gözle gördüğü bir şeyden haber verdiğinde, (dinleyen) onun haberini bilmeye zorunlu olarak sevk edilir; (dinleyen) onu, sebepleri (haberle) birlikte bulunduğunda zarûrî olarak bilir.[^nazzam][^okuma2]
 
 İnsanlardan, "Onlardan on iki temsilci gönderdik" (Mâide 5/12) âyeti sebebiyle on iki (kişiyi) şart koşanlar vardır. Onlardan yetmiş adamı şart koşanlar da vardır.[^sayi] İşte bu görüşlerin bir kısmı ehl-i milletin görüşlerinin dışındadır, bir kısmı da ümmetin tamamına aykırı düşmektir ({lugat:şüzûz|ümmetin genelinin yolundan ayrılan aykırı görüş}).
 
 Doğru yol, önce fakihlerin mezheplerine göre haberlerin türlerini ve mertebelerini ve bu konuda {lugat:ashâbımız|Cessâs'ın dilinde Hanefî mezhebinin imamları}ın görüşlerinden bizce (onlara ait olduğu) sabit olanı zikretmek, sonra da bunlara muhalif olan ve bunların dışına çıkan görüşlerin bozukluğunu göstermektir.
 :::
+
+[^okuma1]: "وليسوا بأعيانهم" — "bunlar belirli kişiler değildir" diye okundu; masumun belirli bir kişi olduğu önceki görüşten ayırmak için söylendiği düşünüldü. "Kendi şahıslarıyla değil" anlamı da muhtemel.
+
+[^okuma2]: "ومتى علمه اضطرارا عند مقاربة أسبابه": "متى" cevapsız görünüyor; "onu zarûrî olarak bildiği an, sebeplerinin yanında bulunduğu andır" diye isim cümlesi olarak da okunabilir. İki okuma da aynı anlama çıkar; tercüme bu anlama göre yapıldı. Ebû Ya'lâ'nın naklindeki "إذا قارنه أمارة" ile örtüşür.
 
 [^hasbuna]: Âl-i İmrân 3/173'teki "Allah bize yeter, O ne güzel vekildir" ifadesine telmih.
 
@@ -171,11 +175,11 @@ Cessâs haberlerin türlerini, Îsâ b. Ebân'ın Bişr el-Merîsî'ye reddiyesi
 
 وَمَا ذَكَرَ مِنْ نَحْوِ ذَلِكَ أَيْضًا: إنَّا إذَا رَأَيْنَا النَّاسَ مُنْصَرِفِينَ يَوْمَ الْجُمُعَةِ مِنْ طَرِيقِ الْجَمْعِ، فَاعْتَرَضْنَاهُمْ سَائِلِينَ لَهُمْ عَنْ مَجِيئِهِمْ فَقَالُوا: جِئْنَا مِنْ الْجَامِعِ، وَقَدْ صَلَّيْنَا عَلِمْنَا ضَرُورَةً: أَنَّ خَبَرَهُمْ قَدْ اشْتَمَلَ عَلَى صِدْقٍ، مَعَ جَوَازِ الْكَذِبِ عَلَى بَعْضِهِمْ فِيمَا أَخْبَرَ بِهِ عَلَى نَفْسِهِ، وَكَذَلِكَ لَوْ اعْتَرَضْنَا قَافِلَةَ الْحَاجِّ وَهُمْ رَاجِعُونَ مِنْ طَرِيقِ مَكَّةَ وَسَأَلْنَاهُمْ، فَقَالُوا: حَجَجْنَا، وَوَقَفْنَا بِعَرَفَاتٍ، عَلِمْنَا ضَرُورَةً بِأَنَّ خَبَرَهُمْ قَدْ اشْتَمَلَ عَلَى صِدْقٍ، مَعَ جَوَازِ كَوْنِ بَعْضِهِمْ كَاذِبًا فِيمَا أَخْبَرَ بِهِ عَنْ نَفْسِهِ.
 ---
-Ebû Bekir {rh} dedi ki: Ebû Mûsâ Îsâ b. Ebân {rh}, Bişr el-Merîsî'ye haberler konusunda reddiye olarak yazdığı kitabında, haberlerin sıralanışı ve hükümleri hakkında toplu bir açıklama zikretmiştir. Ben onun lafızlarını aynen sıralamadan anlamlarını özetle zikredeceğim. Zira o bunu kitabının bir yerinde zikretmiştir;{tereddut:"في موضع من كتابه" — "kitabının bir yerinde"; bağlam "dağınık yerlerde" (مواضع) okumasına da uygun düşebilir.} ben de onu kendi düzeni içinde aktararak sözü uzatmayı hoş görmedim ve ondan, bu konudaki mezhebini bilmek için ihtiyaç duyulan kısımla yetindim.
+Ebû Bekir {rh} dedi ki: Ebû Mûsâ Îsâ b. Ebân {rh}, Bişr el-Merîsî'ye haberler konusunda reddiye olarak yazdığı kitabında, haberlerin sıralanışı ve hükümleri hakkında toplu bir açıklama zikretmiştir. Ben onun lafızlarını aynen sıralamadan anlamlarını özetle zikredeceğim. Zira o bunu kitabının bir yerinde zikretmiştir;[^okuma3] ben de onu kendi düzeni içinde aktararak sözü uzatmayı hoş görmedim ve ondan, bu konudaki mezhebini bilmek için ihtiyaç duyulan kısımla yetindim.
 
 (Îsâ) şunu zikretti: Haberler üç kısımdır:
 
-Bir kısmının sıhhati ve haber verilen şeyin hakikati kesin olarak bilinir.{tereddut:Neşirde "مُخْبِرِه" (haber veren) diye harekelenmiş; bağlam "مُخْبَرِه" (haber verilen şey) okumasını gerektiriyor, tercüme buna göre yapıldı. Aynı kelime birinci kısmın tarifinde iki kez daha geçiyor.}[^muhber]
+Bir kısmının sıhhati ve haber verilen şeyin hakikati kesin olarak bilinir.[^muhber]
 
 Bir kısmının, söyleyeninin ve haber verilen şeyin yalan olduğu kesin olarak bilinir.
 
@@ -183,7 +187,7 @@ Bir kısmında ise doğruluk da yalan da mümkündür.
 
 Birinci kısım, {lugat:tevâtür|yalan üzerinde birleşmeleri imkânsız sayıda kişinin aynı şeyi haber vermesi} yoluyla gelmesi ve haber verilen şey üzerinde (yalan için) önceden anlaşmalarının da tesadüfen birleşmelerinin de mümkün olmaması sebebiyle, haber verilen şeyin bilgisinin hâsıl olduğu haberdir. Dünyada Mekke'nin, Medine'nin ve Horasan'ın bulunduğunu; Peygamber Muhammed'in {sav} insanları Allah Teâlâ'ya davet ettiğini, Kur'ân'ı getirdiğini ve Allah Teâlâ'nın onu kendisine indirdiğini söylediğini; bize namazı, zekâtı, Ramazan ayı orucunu, Beytullah'ı haccetmeyi ve benzerlerini emrettiğini bilmemiz gibi.
 
-Îsâ {rh} dedi ki: Bu şeylerin bilgisi, zarûrî ve kabule mecbur eden ({lugat:ilzâm|kişiyi kabule mecbur etme}) bir bilgidir. (Öyle ki) zikrettiğimiz bu şeriatlerden (birini reddetmek) Peygamber'i {sav} reddetmektir. (O kimse) sanki Peygamber'in {sav} bunu söylediğini işitmiş de onu reddetmiş gibidir; böylece kâfir ve İslâm milletinden çıkmış olur. Çünkü (bu) bilgi zarûrî bir bilgidir:[^eksik] Duyularla algılananların ve gözle görülenlerin bilgisi gibi; bizden önce bu dünyada bir topluluğun yaşadığını ve şimdi var olanların onların çocukları olduğunu bilmemiz gibi; doğumumuzdan önce de göğün var olduğunu bilmemiz ve buna benzer şeyler gibi.{tereddut:Cümlenin ikinci yarısı neşirde eksik görünüyor ("لما ذكرنا من جملة هذه الشرائع، ردا على النبي"); parantezdeki "birini reddetmek" ve "O kimse" ifadeleri takdirdir.}
+Îsâ {rh} dedi ki: Bu şeylerin bilgisi, zarûrî ve kabule mecbur eden ({lugat:ilzâm|kişiyi kabule mecbur etme}) bir bilgidir. (Öyle ki) zikrettiğimiz bu şeriatlerden (birini reddetmek) Peygamber'i {sav} reddetmektir. (O kimse) sanki Peygamber'in {sav} bunu söylediğini işitmiş de onu reddetmiş gibidir; böylece kâfir ve İslâm milletinden çıkmış olur. Çünkü (bu) bilgi zarûrî bir bilgidir:[^eksik] Duyularla algılananların ve gözle görülenlerin bilgisi gibi; bizden önce bu dünyada bir topluluğun yaşadığını ve şimdi var olanların onların çocukları olduğunu bilmemiz gibi; doğumumuzdan önce de göğün var olduğunu bilmemiz ve buna benzer şeyler gibi.[^okuma4]
 
 Yine (Îsâ) şunu zikretti: Bu haberlerden bilgi gerektirenlerin bilinen bir sınırı ve belirli bir sayısı yoktur. Şunu da söyledi: On ve yirmi kişiyle haber bazen tevâtür derecesine ulaşmaz.
 
@@ -193,8 +197,12 @@ Ebû Bekir dedi ki: Bana göre bunun anlamı şudur: (Bu on ya da yirmi kişi), 
 
 Peygamber'in {sav} haber verdiği, çokluğu herkesçe bilinen şeyler de bunun gibidir; bunlar da onun söylediği ve vasfettiği gibi gerçekleşmiştir. Bunların bir kısmı onun günlerinde gerçekleşmiştir; bir kısmı da kendisinden sonra olacak şeylere dair haber verdikleridir ki onlar da haber verdiği gibi gerçekleşmiştir.
 
-Yine bunun benzeri olarak zikrettiği şudur: Cuma günü insanları (cuma) toplantısının yolundan dönerken görsek,{tereddut:"من طريق الجمع": sonraki cümledeki "جئنا من الجامع" sözü, kelimenin "الجامع" (câmi) olması ihtimalini güçlendiriyor; tercümede "(cuma) toplantısının yolu" bırakıldı, anlam değişmiyor.}[^cami] önlerine çıkıp nereden geldiklerini sorsak, onlar da "Câmiden geliyoruz, namazı kıldık" deseler; bazılarının kendisi hakkında verdiği haberde yalan söylemesi mümkün olmakla birlikte, haberlerinin doğruyu ihtiva ettiğini zarûrî olarak biliriz. Aynı şekilde hacılar kafilesi Mekke yolundan dönerken önlerine çıkıp onlara sorsak, onlar da "Haccettik ve Arafat'ta vakfe yaptık" deseler; bazılarının kendisi hakkında verdiği haberde yalancı olması mümkün olmakla birlikte, haberlerinin doğruyu ihtiva ettiğini zarûrî olarak biliriz.
+Yine bunun benzeri olarak zikrettiği şudur: Cuma günü insanları (cuma) toplantısının yolundan dönerken görsek,[^cami] önlerine çıkıp nereden geldiklerini sorsak, onlar da "Câmiden geliyoruz, namazı kıldık" deseler; bazılarının kendisi hakkında verdiği haberde yalan söylemesi mümkün olmakla birlikte, haberlerinin doğruyu ihtiva ettiğini zarûrî olarak biliriz. Aynı şekilde hacılar kafilesi Mekke yolundan dönerken önlerine çıkıp onlara sorsak, onlar da "Haccettik ve Arafat'ta vakfe yaptık" deseler; bazılarının kendisi hakkında verdiği haberde yalancı olması mümkün olmakla birlikte, haberlerinin doğruyu ihtiva ettiğini zarûrî olarak biliriz.
 :::
+
+[^okuma3]: "في موضع من كتابه" — "kitabının bir yerinde"; bağlam "dağınık yerlerde" (مواضع) okumasına da uygun düşebilir.
+
+[^okuma4]: Cümlenin ikinci yarısı neşirde eksik görünüyor ("لما ذكرنا من جملة هذه الشرائع، ردا على النبي"); parantezdeki "birini reddetmek" ve "O kimse" ifadeleri takdirdir.
 
 [^muhber]: Neşirde "مُخْبِرِه" (haber veren) diye harekelenmiştir; bağlam ve usûl eserlerindeki kullanım "مُخْبَرِه" (haber verilen şey) okumasını gerektirir. Tercüme buna göre yapılmış, Arapça metin değiştirilmemiştir. Aynı kelime bu kısımda birkaç kez daha geçer.
 
@@ -229,6 +237,118 @@ Cuma ve hac kafilesi örnekleri, bize göre taksimin inceliğini gösterir: Tek 
 Îsâ b. Ebân'ın taksiminin ikinci kısmı, yalanı kesin olarak bilinen haber: Müseylime ve benzeri yalancı peygamberlerin haberleri.
 :::
 :::
+
+::: paralel Taksimin Diğer İki Kısmı ve Cessâs'ın Taksimi | الأخبار على ضربين متواتر وغير متواتر | Cessâs, *el-Fusûl fi'l-usûl*, III, 36–37 (Şâmile neşri, kitap nr. 676)
+قَالَ عِيسَى: وَأَمَّا الْخَبَرُ الَّذِي يُعْلَمُ كَذِبُهُ حَقِيقَةً، فَكَنَحْوِ أَخْبَارِ مُسَيْلِمَةَ وَإِضْرَابِهِ مِنْ الْمُتَنَبِّئِينَ الْكَذَّابِينَ، أَخْبَرُوا بِأَشْيَاءَ مِنْ الْأُمُورِ الْمُسْتَقْبَلَةِ فَكَانَتْ كَذِبًا وَزُورًا، وَادَّعَوْا أَنَّ لَهُمْ دَلَائِلَ عَلَى مَا انْتَحَلُوهُ مِنْ النُّبُوَّةِ، فَلَمْ يَأْتُوا بِشَيْءٍ مِنْهَا، فَبَانَ كَذِبُهُمْ، وَانْكَشَفَ بُطْلَانُ دَعْوَاهُمْ.
+
+قَالَ: وَمِنْ هَذَا الْقَبِيلِ قَوْلُ قَائِلٍ: رَأَيْت رِجَالًا خُلِقُوا مِنْ غَيْرِ نَسْلٍ، وَرَأَيْت دَارًا وُجِدَتْ مِنْ غَيْرِ بَانٍ بَنَاهَا، وَرَأَيْت النَّاسَ تَفَانَوْا بِالْقَتْلِ يَوْمَ عَرَفَةَ بِعَرَفَاتٍ، فَلَمْ يَبْقَ مِنْهُمْ مُخْبِرٌ، ثُمَّ لَا يُخْبِرُ أَحَدٌ مِمَّنْ جَاءَ مِنْ مَكَّةَ بِمِثْلِ خَبَرِهِ، فَهَذَا أَيْضًا مِنْ الْكَذِبِ الَّذِي لَا رَيْبَ فِيهِ.
+
+قَالَ: فَأَمَّا مَا يَجُوزُ فِيهِ الصِّدْقُ وَالْكَذِبُ، فَخَبَرُ الْوَاحِدِ وَالْجَمَاعَةِ الَّتِي لَا يَتَوَاتَرُ بِهَا الْخَبَرُ، وَيَجُوزُ عَلَيْهَا التَّوَاطُؤُ، فَيَجُوزُ فِي خَبَرِهِمْ الصِّدْقُ وَالْكَذِبُ، فَمَنْ كَانَ ظَاهِرُهُ الْعَدَالَةَ وَنَفْيَ التُّهْمَةِ، فَخَبَرُهُ مَقْبُولٌ فِي الْأَحْكَامِ، عَلَى شَرَائِطَ نَذْكُرُهَا، مِنْ غَيْرِ شَهَادَةٍ مِنَّا بِصِدْقِهِ، وَلَا الْقَطْعُ عَلَى عَيْنِهِ.
+
+وَمَنْ كَانَ ظَاهِرُهُ الْفِسْقَ وَالتُّهْمَةَ بِالْكَذِبِ فَخَبَرُهُ غَيْرُ مَقْبُولٍ.
+
+قَالَ أَبُو بَكْرٍ: قَصَدَ عِيسَى إلَى ذِكْرِ تَقْسِيمِ الْأَخْبَارِ وَمَا تَقْتَضِيهِ مِنْ الْحُكْمِ بِمُخْبِرِهَا دُونَ الْخَبَرِ الَّذِي يُقَارِنُهُ، دَلَالَةً تَدُلُّ عَلَى صِدْقِهِ، وَسَنُفَصِّلُهَا بِاسْتِيفَائِنَا لِجَمِيعِ أَقْسَامِهَا فَنَقُولُ وَبِاَللَّهِ التَّوْفِيقُ: إنَّ الْأَخْبَارَ عَلَى ضَرْبَيْنِ: مُتَوَاتِرٌ، وَغَيْرُ مُتَوَاتِرٍ.
+
+فَالْمُتَوَاتِرُ مَا تَنْقُلُهُ جَمَاعَةٌ لِكَثْرَةِ عَدَدِهَا لَا يَجُوزُ عَلَيْهِمْ فِي مِثْلِ صِفَتِهِمْ الِاتِّفَاقُ وَالتَّوَاطُؤُ فِي مَجْرَى الْعَادَةِ عَلَى اخْتِرَاعِ خَبَرٍ لَا أَصْلَ لَهُ، فِيمَا نُبَيِّنُهُ بَعْدُ.
+
+وَغَيْرُ الْمُتَوَاتِرِ: مَا يَنْقُلُهُ وَاحِدٌ وَجَمَاعَةٌ، يَجُوزُ عَلَى مِثْلِهِمْ التَّوَاطُؤُ وَالِاتِّفَاقُ عَلَى نَقْلِهِ.
+
+فَأَمَّا الْمُتَوَاتِرُ: فَعَلَى ضَرْبَيْنِ: ضَرْبٌ يُعْلَمُ بِخَبَرِهِ بِاضْطِرَارٍ، مِنْ غَيْرِ نَظَرٍ وَلَا اسْتِدْلَالٍ، لِمَا يُقَارِنُهُ مِنْ الدَّلَائِلِ الْمُوجِبَةِ لِلْعِلْمِ بِصِحَّتِهِ. وَضَرْبٌ مِنْهُ لَا يُوجِبُ الْعِلْمَ. وَمَا لَا يُوجِبُ الْعِلْمَ مِنْهُ عَلَى ضَرْبَيْنِ. أَحَدُهُمَا: يُوجِبُ الْعِلْمَ. وَالْآخَرُ: لَا يُوجِبُهُ، وَسَنُبَيِّنُ الْقَوْلَ مِنْ وُجُوهِهِ، بَعْدَ فَرَاغِنَا مِنْ ذِكْرِ أَقْسَامِ الْمُتَوَاتِرِ، وَمَا يُوجِبُ الْعِلْمَ مِنْ الْأَخْبَارِ بِصِحَّةِ مُخْبِرِهَا.
+---
+Îsâ {rh} dedi ki: Yalan olduğu kesin olarak bilinen haber ise Müseylime ve benzeri yalancı peygamberlik iddiacılarının haberleri gibidir. Bunlar gelecekteki işlerden bazı şeyler haber verdiler, (haber verdikleri) yalan ve uydurma çıktı. Sahiplendikleri peygamberlik için delilleri bulunduğunu iddia ettiler, ama bunlardan hiçbirini getiremediler. Böylece yalanları açığa çıktı, iddialarının batıl olduğu ortaya çıktı.
+
+(Îsâ) dedi ki: Şu sözler de bu türdendir: "Hiçbir soydan gelmeden yaratılmış adamlar gördüm", "Onu inşa eden bir yapıcı olmadan meydana gelmiş bir ev gördüm", "Arefe günü Arafat'ta insanların birbirini öldürerek tükendiğini, geriye onlardan haber verecek kimse kalmadığını gördüm" diyen kimsenin sözü; üstelik Mekke'den gelenlerden hiçbiri onun haberinin benzerini haber vermiyorsa. Bu da şüphe götürmeyen yalanlardandır.
+
+(Îsâ) dedi ki: Doğru da yalan da olması mümkün olan habere gelince, bu, tek kişinin haberi ile kendileriyle haberin tevâtür derecesine ulaşmadığı ve (yalan üzerinde) anlaşmaları mümkün olan topluluğun haberidir. Bunların haberinde doğruluk da yalan da mümkündür. Zâhiri adalet ve itham altında olmamak olan kimsenin haberi, zikredeceğimiz şartlarla, hükümlerde kabul edilir; ama biz onun doğruluğuna şahitlik etmeyiz ve haberin kendisi hakkında kesin hüküm vermeyiz.
+
+Zâhiri fısk ve yalanla itham olan kimsenin haberi ise kabul edilmez.
+
+Ebû Bekir dedi ki: Îsâ, haberlerin taksimini ve bunların, haber verilen şey hakkında gerektirdiği hükmü zikretmeyi kastetmiştir; doğruluğunu gösteren bir delil kendisine eşlik eden haberi (bu taksime katmamıştır). Biz bunları bütün kısımlarını eksiksiz vererek ayrıntılı olarak açıklayacağız. Başarı Allah'tandır, deriz ki: Haberler iki çeşittir: mütevâtir ve mütevâtir olmayan.
+
+Mütevâtir, sayısının çokluğu sebebiyle, kendileri gibi vasıfta olanların âdet gereği aslı olmayan bir haberi uydurma üzerinde tesadüfen birleşmesi de önceden anlaşması da mümkün olmayan bir topluluğun naklettiği haberdir; bunu ileride açıklayacağız.
+
+Mütevâtir olmayan ise bir kişinin ya da benzerlerinin onu nakletme üzerinde önceden anlaşması ve tesadüfen birleşmesi mümkün olan bir topluluğun naklettiği haberdir.
+
+Mütevâtir iki çeşittir: Bir çeşidinin bildirdiği şey, kendisine eşlik eden ve doğruluğunun bilgisini gerektiren deliller sebebiyle, nazar ve istidlâl olmaksızın zarûrî olarak bilinir. Bir çeşidi ise (zarûrî) bilgi gerektirmez. (Zarûrî) bilgi gerektirmeyen kısım da iki çeşittir: Biri (istidlâlle) bilgi gerektirir, diğeri gerektirmez. Mütevâtirin kısımlarını ve haberlerden, haber verilen şeyin doğruluğuna dair bilgi gerektirenleri zikretmeyi bitirdikten sonra bu sözü bütün yönleriyle açıklayacağız.[^zaruri-takdir]
+:::
+
+::: paralel Haberden Bilgi Çıkmayacağını Söyleyenlere Cevap | الكلام على من حكينا أقاويلهم في الباب الأول | Cessâs, *el-Fusûl fi'l-usûl*, III, 37–40 (Şâmile neşri, kitap nr. 676)
+قَالَ: الَّذِينَ دَفَعُوا وُقُوعَ الْعِلْمِ بِصِحَّةِ شَيْءٍ مِنْ الْأَخْبَارِ فَلَيْسَ طَرِيقُ الْحِجَاجِ عَلَيْهِمْ بِالِاسْتِدْلَالِ مَبْنِيًّا عَلَى عُلُومِ الِاضْطِرَارِ، فَمَنْ جَحَدَ عِلْمَ الِاضْطِرَارِ فَإِنَّمَا يَحْتَاجُ إلَى تَقْدِيرِ مَا جَحَدَهُ، مِمَّا لَا يَشُكُّ هُوَ وَلَا وَاحِدٌ مِنْ النَّاسِ فِي مُكَابَرَتِهِ، وَدَفْعُ مَا لَا يَعْلَمُهُ ضَرُورَةً، كَمَا نَتَكَلَّمُ فِي دَفْعِ عُلُومِ الْخَبَرِ فِي الْمُشَاهَدَاتِ، إذْ لَا فَرْقَ فِي عُقُولِ النَّاسِ جَمِيعًا كَامِلِهِمْ وَنَاقِصِهِمْ وَذَكِيِّهِمْ وَغَبِيِّهِمْ، بَيْنَ مَا عَلِمُوهُ وَتَقَرَّرَ فِي عُقُولِهِمْ: أَنَّهُ قَدْ كَانَ فِي الدُّنْيَا نَاسٌ قَبْلَنَا، وَأَنَّ السَّمَاءَ قَدْ كَانَتْ مَوْجُودَةً قَبْلَ وِلَادَتِنَا، وَأَنَّهُ قَدْ كَانَ لَنَا أَجْدَادٌ وَمُلُوكٌ (قَبْلَ) وُجُودِنَا، وَلَا سَبِيلَ إلَى الْعِلْمِ بِذَلِكَ إلَّا مِنْ طَرِيقِ الْخَبَرِ، وَمَنْ أَرَادَ أَنْ يُشَكِّكَ نَفْسَهُ فِي ذَلِكَ، كَانَ كَمَنْ رَامَ تَشْكِيكَهَا فِي وُجُودِ نَفْسِهِ، وَوُجُودِ مَا نُشَاهِدُهُ وَنُحِسُّهُ، أَلَا تَرَى أَنَّ الْمُمَيِّزَ وَغَيْرَ الْمُمَيِّزِ يَسْتَوِي فِي الْعِلْمِ بِذَلِكَ.
+
+وَأَنَا ذَاكِرٌ: إنْ عَلِمْنَا ذَلِكَ فِي حَالِ صِبَانَا بِكَوْنِ السَّمَاءِ مَوْجُودَةً قَبْلَ وُجُودِنَا، وَأَنَّهُ قَدْ كَانَ قَبْلَنَا فِي هَذِهِ الدُّنْيَا نَاسٌ مِثْلُنَا، وَتَكُونُ الْبُلْدَانُ الْفَانِيَةُ وَالْأُمَمُ السَّالِفَةُ كَعِلْمِنَا الْآنَ بِهَا، وَكَعِلْمِنَا بِالْأُمُورِ الْمُشَاهَدَةِ، وَالْأَشْيَاءِ الْمَحْسُوسَةِ.
+
+وَقَدْ ذَكَرَ أَهْلُ الْعِلْمِ فِيمَا أَفْسَدُوا بِهِ قَوْلَ هَذِهِ الطَّائِفَةِ: أَنَّهُمْ وَسَائِرُ الْعُقَلَاءِ مَتَى أَرَادُوا الْخُرُوجَ إلَى خُرَاسَانَ، قَصَدُوا إلَى نَاحِيَةِ الْمَشْرِقِ، وَإِذَا أَرَادُوا مِصْرَ خَرَجُوا إلَى نَاحِيَةِ الْمَغْرِبِ، فَلَوْ لَمْ يَكُنْ الْعِلْمُ بِكَوْنِ خُرَاسَانَ نَاحِيَةَ الْمَشْرِقِ، وَكَوْنِ مِصْرَ نَاحِيَةَ الْمَغْرِبِ قَدْ تَقَرَّرَ فِي نُفُوسِهِمْ، وَتَوَاتَرَتْ الْأَخْبَارُ عَلَيْهِمْ تَقْرِيرًا لَا يَسْتَطِيعُونَ دَفْعَهُ، وَلَا تَشْكِيكَ أَنْفُسِهِمْ فِيهِ، كَيْفَ كَانَ يَجُوزُ لَهُمْ التَّغْرِيرُ بِأَنْفُسِهِمْ وَأَمْوَالِهِمْ لِشَيْءٍ لَا يَعْلَمُونَ حَقِيقَتَهُ، ثُمَّ لَا يَخْتَلِفُ فِي ذَلِكَ الْمُمَيِّزِ وَغَيْرِهِ مِنْ سَائِرِ النَّاسِ وَلَا يَخْطِرُ لَهُمْ فِيهِ خَوَاطِرُ، وَلَا تَعْتَرِيهِمْ الشُّكُوكُ، وَلَا يَقَعُ بَيْنَهُمْ فِيهِ خِلَافٌ، فَعَلِمْنَا بِذَلِكَ: أَنَّ الْجَمِيعَ قَدْ عَلِمُوا صِحَّةَ ذَلِكَ مِنْ جِهَةِ الْأَخْبَارِ الَّتِي ثَارَتْ إلَيْهِمْ، مِنْ جِهَةِ مَنْ لَا يَجُوزُ عَلَيْهِمْ الْغَلَطُ وَالشُّهُودُ، وَلَا الِاتِّفَاقُ وَالتَّوَاطُؤُ.
+
+فَإِنْ قَالَ قَائِلٌ: إنَّمَا يَقْصِدُونَ سَمْتَ الشَّرْقِ إذَا أَرَادُوا خُرَاسَانَ، وَسَمْتَ الْمَغْرِبِ إذَا أَرَادُوا مِصْرَ، لِمَا غَلَبَ فِي ظُنُونِهِمْ وَسَكَنَتْ إلَيْهِ نُفُوسُهُمْ، وَلَيْسَ ذَلِكَ بِحَقِيقَةِ عِلْمٍ، إذْ قَدْ يَغْلِبُ فِي عِلْمِ الْإِنْسَانِ مَا لَا يَكُونُ لَهُ حَقِيقَةً، وَتَسْكُنُ نَفْسُهُ إلَى مَا لَا يَرْجِعُ مِنْهُ إلَى يَقِينٍ.
+
+قِيلَ: إنَّ مَا وَصَفْت أَنَّهُ غَلَبَةُ ظَنٍّ، وَسُكُونُ نَفْسٍ، عُلِمَ بِصِحَّةِ مُخْبِرِ هَذِهِ الْأَخْبَارِ، وَإِنَّمَا تَوَهَّمْتُمْ أَنَّ عِلْمَكُمْ هَذَا.
+
+فَإِنْ قَالَ: لَوْ كَانَ الْعِلْمُ بِصِحَّةِ مَا ذَكَرْتُمْ اضْطِرَارًا، لَمَا جَازَ أَنْ يُدْفَعَ، وَنَحْنُ جَمَاعَةٌ كَثِيرَةٌ أَنْ نَكُونَ عَالِمِينَ بِصِحَّةِ مَا ذَكَرْتُمْ.
+
+قِيلَ لَهُ: لَمْ تَدْفَعُوا أَنْتُمْ كَوْنَ هَذِهِ الْبُلْدَانِ، وَلَا وُجُودَ السَّمَاءِ، قَبْلَ مَوْلِدِكُمْ، وَلَا وُجُودَ أَجْدَادِكُمْ، وَإِنَّمَا أَنْكَرْتُمْ أَنْ تَكُونُوا عَالِمِينَ بِهِ حِينَ تَوَهَّمْتُمْ: أَنَّ عِلْمَكُمْ هَذَا ظَنٌّ وَحُسْبَانٌ، كَظَنِّ مَنْ أَنْكَرَ حَقَائِقَ الْأَشْيَاءِ، وَالْأَصْلُ وُقُوعُ الْعِلْمِ بِخَبَرِ التَّوَاتُرِ.
+
+إنَّ اللَّهَ تَعَالَى لَمَّا أَرَادَ عِبَادَهُ وَتَرْغِيبَهُمْ فِيمَا فِيهِ نَجَاتُهُمْ، وَتَعَبَّدَهُمْ بِمَا فِيهِ مَصَالِحُ دِينِهِمْ وَدُنْيَاهُمْ، عَلَى سُنَّةِ رُسُلِهِ - عَلَيْهِمْ السَّلَامُ -، بَعْدَمَا قَرَّرَ فِي عُقُولِهِمْ وُجُوبَ اجْتِنَابِ الْمُقَبَّحَاتِ فِيهَا، وَفِعْلَ مَا يَقْتَضِي فِعْلَهُ مِنْ مُوجِبَاتِ أَحْكَامِهَا، وَلَمْ يَكُنْ فِي وُسْعِ الرُّسُلِ - صَلَوَاتُ اللَّهِ عَلَيْهِمْ - إبْلَاغُ كُلِّ أَحَدٍ فِي نَفْسِهِ، وَمُشَافَهَتُهُ بِمَا تَعَبَّدَهُ بِهِ مِنْ أَوَّلِ الْأُمَّةِ وَآخِرِهَا، خَالَفَ بَيْنَ طَبَائِعِ النَّاسِ، وَهِمَمِهِمْ وَأَغْرَاضِهِمْ، لِيَجْمَعَهُمْ بِذَلِكَ عَلَى مَصَالِحِهِمْ، فِي دِينِهِمْ وَدُنْيَاهُمْ، وَلِئَلَّا يَقَعَ مِنْهُمْ اتِّفَاقٌ، وَمِنْ غَيْرِ تَشَاعُرٍ وَلَا تَوَاطُؤٍ عَلَى اخْتِرَاعِ خَبَرٍ لَا أَصْلَ لَهُ.
+
+وَأَجْرَى بِذَلِكَ عَادَةً تَقَرَّرَتْ فِي نُفُوسِ النَّاسِ، كَمَا أَجْرَى الْعَادَةَ بِامْتِنَاعِ وُقُوعِ الْخَبَرِ عَلَى مُخْبَرَاتٍ كَثِيرَةٍ مِنْ إنْسَانٍ وَاحِدٍ، عَلَى جِهَةِ التَّظَنِّي وَالْحُسْبَانِ، فَصَادَفَ ذَلِكَ وُجُودَ مُخْبَرِهِ فِي جَمِيعِ مَا أَخْبَرَ بِهِ، وَإِنْ كَانَ قَدْ تَيَقَّنَ بِذَلِكَ فِي الْوَاحِدِ، ثُمَّ وَفَّقَ بَيْنَ طَبَائِعِهِمْ فِي اسْتِنْقَالِ كِتْمَانِ مَا يُشَاهِدُونَ مِنْ الْأَشْيَاءِ الْعَجِيبَةِ، وَالْأُمُورِ الْعِظَامِ، وَحَبَّبَ إلَيْهِمْ نَقْلَهَا وَإِذَاعَتَهَا، لِتَتِمَّ الْحُجَّةُ فِي نَقْلِ الشَّرَائِعِ، وَمَا بِهِمْ إلَيْهِ الْحَاجَةُ فِي مَصَالِحِ دِينِهِمْ وَدُنْيَاهُمْ، فَكُلُّ خَبَرٍ وَرَدَ بِالْوَصْفِ الَّذِي ذَكَرْنَا وَنَقَلَهُ قَوْمٌ مُخْتَلِفُو الْآرَاءِ، وَالْهِمَمِ، غَيْرِ مُتَشَاعِرِينَ، لَا يَجُوزُ عَلَى مِثْلِهِمْ التَّوَاطُؤُ، أَوَّلُهُمْ كَآخِرِهِمْ، وَوَسَطُهُمْ كَطَرَفِهِمْ، فَأَخْبَرُوا عَمَّنْ شَاهَدُوهُ وَعَرَفُوهُ اضْطِرَارًا بِأَنَّهُ يُوجِبُ الْعِلْمَ بِمُخْبَرِهِ، لِامْتِنَاعِ وُجُودِ اجْتِمَاعِ الْكَذِبِ مِنْهُمْ فِي شَيْءٍ وَاحِدٍ، عَنْ مُخْبِرٍ وَاحِدٍ، وَذَلِكَ لِأَنَّ نَقْلَ الْأَخْبَارِ مِنْ نَاقِلِيهَا إنَّمَا يَكُونُ حَسَبَ الْأَسْبَابِ الدَّاعِيَةِ إلَيْهِ، وَالْعِلَلِ الْمُثِيرَةِ لِنَقْلِهَا.
+
+أَلَا تَرَى أَنَّهُمْ يَنْقُلُونَ مَا لَيْسَ لَهُ سَبَبٌ دَاعٍ إلَى نَقْلِهِ، مِنْ نَحْوِ مُخْبِرٍ إنَّهُ رَأَى نَاسًا يَمْشُونَ فِي الْأَسْوَاقِ، وَآخَرِينَ يَتَبَايَعُونَ فِيهَا، وَمَا جَرَى مَجْرَى ذَلِكَ، لِأَنَّهُ لَيْسَ هُنَاكَ سَبَبٌ يَدْعُو إلَى نَقْلِ مِثْلِهِ.
+
+وَكَذَلِكَ اخْتِرَاعُ الْأَخْبَارِ الَّتِي لَا أَصْلَ لَهَا، وَإِنَّمَا تَتَّفِقُ عَلَى حَسَبِ الْأَسْبَابِ الدَّاعِيَةِ إلَيْهِ.
+
+وَمَعْلُومٌ الِاخْتِلَافُ (فِي) دَوَاعِي النَّاسِ وَأَسْبَابِهِمْ. فَغَيْرُ جَائِزٍ مِنْهُمْ وُقُوعُ اخْتِرَاعِ خَبَرٍ لَا أَصْلَ لَهُ مِنْ غَيْرِ تَوَاطُؤٍ.
+
+أَلَا تَرَى: أَنَّهُ يَمْتَنِعُ فِي الْعَادَةِ أَنْ يَخْطِرَ بِبَالِ كُلِّ وَاحِدٍ مِنْ النَّاسِ فِي وَقْتٍ وَاحِدٍ: أَنْ يَبْتَدِئَ اخْتِرَاعَ الْكَذِبِ فِي شَيْءٍ وَاحِدٍ، حَتَّى يُخْبِرَ كُلُّ وَاحِدٍ مِنْهُمْ: أَنَّ الْقَمَرَ انْشَقَّ لَيْلَةَ الْبَدْرِ وَصَارَ قِطْعَتَيْنِ، وَبَقِيَتَا طُولَ اللَّيْلِ كَذَلِكَ حَتَّى غَابَتَا. فَكَذَلِكَ يَمْتَنِعُ اخْتِرَاعُ خَبَرٍ لَا أَصْلَ لَهُ فِي الْجَمْعِ الْكَثِيرِ، إلَّا عَنْ تَوَاطُؤٍ.
+
+وَلَيْسَ الْكَذِبُ فِي هَذَا كَالصِّدْقِ، فَيَجُوزُ اتِّفَاقُهُمْ عَلَى نَقْلِ خَبَرِ أَمْرٍ قَدْ شَاهَدُوهُ، وَإِنْ كَانُوا مُخْتَلِفِي الْهِمَمِ وَالْأَسْبَابِ غَيْرِ مُتَشَاعِرِينَ، وَذَلِكَ لِأَنَّ الْإِخْبَارَ بِالصِّدْقِ دَاعٍ تَجْمَعَ هَذِهِ الْجَمَاعَاتِ عَلَى نَقْلِهِ وَالْإِخْبَارِ بِهِ، وَهُوَ مُشَاهَدَةُ مَا أَخْبَرُوا عَنْهُ، وَمَا جُعِلَ فِي طِبَاعِهِمْ مِنْ اسْتِنْقَالِ كِتْمَانِ الْأُمُورِ الْعِظَامِ وَالْأَشْيَاءِ الْعَجِيبَةِ.
+
+فَلَمَّا كَانَتْ هُنَاكَ دَوَاعِي تَدْعُو إلَى نَقْلِهِ، وَسَبَبٌ يَجْمَعُهُمْ إلَى الْعِلْمِ بِهِ، وَكَانَ كِتْمَانُ مِثْلِهِ مُسْتَقِلًّا فِي طِبَاعِهِمْ سَوَاءً كَانَ عَلَيْهِمْ فِي إشَاعَتِهِ وَنَقْلِهِ ضَرَرٌ، أَوْ لَمْ يَكُنْ، صَارَتْ هَذِهِ الدَّوَاعِي سَبَبًا لِنَقْلِهِ وَالْإِشَادَةِ بِذِكْرِهِ، لِتَبْلُغَ الْحُجَّةُ بِالْإِخْبَارِ مَبْلَغَهَا، وَتَنْتَهِي مُنْتَهَاهَا.
+---
+(Ebû Bekir) dedi ki: Haberlerden hiçbirinin doğruluğuna dair bilgi hâsıl olmasını reddedenlere karşı delil getirme yolu, zarûrî bilgilere dayanan istidlâl değildir. Zarûrî bilgiyi inkâr eden kimseye karşı yapılması gereken, onun inkâr ettiği şeyin, inkârının bir {lugat:mükâbere|bilinen bir gerçeği inatla inkâr etme} olduğundan ne kendisinin ne de insanlardan herhangi birinin şüphe etmediği şeyler türünden olduğunu ortaya koymak ve zarûrî olarak bilmediği şeyi reddetmesini (göstermektir); tıpkı gözle görülen şeylerdeki bilgileri reddetme hakkında konuştuğumuz gibi.[^okuma5] Çünkü bütün insanların akıllarında (bu konuda) bir fark yoktur; akılları kâmil olanla eksik olan, zeki olanla ahmak olan arasında fark yoktur. (Hepsi) şunu bilmiş ve bu akıllarında yerleşmiştir: Dünyada bizden önce insanlar vardı; gök biz doğmadan önce de mevcuttu; varlığımızdan önce dedelerimiz ve hükümdarlarımız vardı. Bunu bilmenin haber yolundan başka bir yolu yoktur. Kendini bu konuda şüpheye düşürmek isteyen kimse, kendini kendi varlığı hakkında ve gördüğümüz, duyularımızla algıladığımız şeylerin varlığı hakkında şüpheye düşürmeye kalkışan kimse gibidir. Görmez misin ki temyiz gücü olan da olmayan da bunu bilmekte eşittir.
+
+Ben şunu hatırlıyorum: Bunu, yani göğün biz var olmadan önce mevcut olduğunu ve bu dünyada bizden önce bizim gibi insanların bulunduğunu, çocukluk hâlimizde biliyorduk. Yok olmuş beldelerin ve geçmiş ümmetlerin varlığını da şimdi bildiğimiz gibi, gözle görülen işleri ve duyularla algılanan şeyleri bildiğimiz gibi biliyorduk.[^okuma6]
+
+İlim ehli bu grubun görüşünü çürütmek için şunu zikretmiştir: Onlar da bütün akıl sahipleri de Horasan'a gitmek istediklerinde doğu yönüne, Mısır'a gitmek istediklerinde batı yönüne yönelirler. Eğer Horasan'ın doğu yönünde, Mısır'ın batı yönünde olduğu bilgisi onların içinde yerleşmemiş olsaydı ve haberler onlara, reddedemeyecekleri ve kendilerini onda şüpheye düşüremeyecekleri bir şekilde tevâtürle gelmemiş olsaydı, hakikatini bilmedikleri bir şey için canlarını ve mallarını nasıl tehlikeye atabilirlerdi? Üstelik insanlardan temyiz gücü olanla olmayan bu konuda ayrılmaz, akıllarına bu konuda (farklı) düşünceler gelmez, onlara şüpheler ârız olmaz, aralarında bu konuda ihtilaf çıkmaz. Bundan anladık ki hepsi, bunun doğruluğunu, hata ve gaflet de tesadüfen birleşme ve önceden anlaşma da mümkün olmayan kimselerden kendilerine ulaşan haberler yoluyla bilmiştir.[^okuma7]
+
+Biri şöyle derse: Onlar Horasan'ı istediklerinde doğu yönünü, Mısır'ı istediklerinde batı yönünü, zanlarında ağır bastığı ve gönüllerinin ona yatıştığı için tutarlar; bu, gerçek bir bilgi değildir. Çünkü insanın kanaatinde hakikati olmayan bir şey ağır basabilir, gönlü kesinliğe dayanmayan bir şeye yatışabilir.
+
+Ona şöyle denir: Senin "zannın ağır basması ve gönlün yatışması" diye nitelediğin şey, bu haberlerin haber verdiği şeyin doğruluğunun bilgisidir. Siz yalnızca bu bilginizin (zan olduğunu) vehmettiniz.
+
+Şöyle derse: Eğer zikrettiğiniz şeyin doğruluğunun bilgisi zarûrî olsaydı, kalabalık bir topluluk olan bizim, zikrettiğiniz şeyin doğruluğunu bildiğimizi reddetmemiz mümkün olmazdı.
+
+Ona denir ki: Siz bu beldelerin varlığını, doğumunuzdan önce göğün varlığını ve dedelerinizin varlığını reddetmediniz. Siz yalnızca, bu bilginizin bir zan ve tahmin olduğunu vehmettiğinizde onu bildiğinizi inkâr ettiniz; eşyanın hakikatlerini inkâr edenin zannı gibi. Asıl olan, tevâtür haberiyle bilginin hâsıl olmasıdır.
+
+Allah Teâlâ, kullarını (doğru yola iletmeyi) ve onları kurtuluşlarının bulunduğu şeye teşvik etmeyi dileyip, akıllarına çirkin şeylerden kaçınmanın ve hükümlerinin gerektirdiği şeyleri yapmanın vücûbunu yerleştirdikten sonra, peygamberlerinin {as} yolu üzere onları din ve dünya maslahatlarının bulunduğu şeylerle mükellef kıldığında; peygamberlerin (salavâtullâhi aleyhim), ümmetin ilkinden sonuncusuna kadar her bir kişiye mükellef kılındığı şeyi bizzat ulaştırmaları ve yüz yüze söylemeleri güçleri dâhilinde olmadığı için, insanların tabiatlarını, himmetlerini ve maksatlarını birbirinden farklı kıldı. Bununla onları din ve dünya maslahatları üzerinde bir araya getirmek ve aralarında, birbirinden haberdar olmaksızın ve önceden anlaşmaksızın, aslı olmayan bir haberi uydurma üzerinde tesadüfî bir birleşme meydana gelmesin diye (böyle yaptı).[^okuma8]
+
+Bununla insanların içinde yerleşmiş bir âdet cârî kıldı. Nitekim tek bir insanın tahmin ve zan yoluyla birçok şey hakkında haber verip de haber verdiği her şeyin aynen çıkmasının imkânsızlığını da âdet olarak cârî kılmıştır; tek bir haberde bu tesadüfen olabilse de.[^okuma9] Sonra gördükleri şaşılacak şeyleri ve büyük olayları gizlemenin kendilerine ağır gelmesi hususunda tabiatlarını birbirine uygun kıldı; onları nakletmeyi ve yaymayı onlara sevdirdi. Ta ki şeriatların ve din ve dünya maslahatlarında ihtiyaç duydukları şeylerin naklinde hüccet tamam olsun. Bu sebeple zikrettiğimiz vasıfta gelen ve görüşleri ve himmetleri farklı, birbirinden haberdar olmayan, benzerlerinin önceden anlaşması mümkün olmayan, ilki sonuncusu gibi, ortası iki ucu gibi olan bir topluluğun naklettiği her haber; gözleriyle gördükleri ve zarûrî olarak bildikleri bir şeyden haber verdiklerinde, haber verilen şeyin bilgisini gerektirir.[^istinkal] Çünkü onların tek bir haber veren hakkında, tek bir şeyde yalan üzerinde birleşmeleri imkânsızdır. Bunun sebebi şudur: Haberleri nakledenlerin onları nakletmesi, ancak buna çağıran sebeplere ve naklini tetikleyen illetlere göre olur.
+
+Görmez misin ki nakline çağıran bir sebebi olmayan şeyi, mesela çarşılarda yürüyen insanları ve orada alışveriş eden başkalarını gördüğünü haber veren kimsenin haberini ve buna benzer şeyleri (nakletmezler); çünkü orada bunun benzerinin nakline çağıran bir sebep yoktur.[^okuma10]
+
+Aslı olmayan haberlerin uydurulması da böyledir; ancak buna çağıran sebeplere göre (insanlar onda) birleşir.
+
+İnsanların sebeplerinde ve onları harekete geçiren şeylerde farklılık bulunduğu bilinmektedir. O hâlde önceden anlaşma olmaksızın onlardan aslı olmayan bir haberin uydurulmasının meydana gelmesi mümkün değildir.
+
+Görmez misin ki âdette, insanlardan her birinin aynı anda tek bir şeyde yalan uydurmaya başlamayı aklından geçirmesi, öyle ki her birinin dolunay gecesi ayın yarıldığını, iki parça olduğunu ve batıncaya kadar bütün gece böyle kaldığını haber vermesi imkânsızdır. İşte böylece büyük bir toplulukta aslı olmayan bir haberin uydurulması da önceden anlaşma olmadan imkânsızdır.
+
+Bu hususta yalan doğru gibi değildir. Görmüş oldukları bir olayın haberini nakletme üzerinde, himmetleri ve sebepleri farklı ve birbirinden haberdar olmasalar da, birleşmeleri mümkündür. Çünkü doğruyu haber vermek için bu toplulukları onu nakletmek ve haber vermek üzerinde bir araya getiren bir sebep vardır: Haber verdikleri şeyi görmüş olmaları ve büyük olayları ve şaşılacak şeyleri gizlemenin kendilerine ağır gelmesi hususunda tabiatlarına konmuş olan (eğilim).
+
+Orada onu nakletmeye çağıran sebepler ve onları onun bilgisinde bir araya getiren bir sebep bulunduğu, ve onu yaymak ve nakletmek kendilerine bir zarar getirsin getirmesin bunun benzerini gizlemek tabiatlarına ağır geldiği için, bu sebepler onun nakline ve anılıp yayılmasına vesile oldu. Ta ki haberler yoluyla hüccet ulaşacağı yere ulaşsın ve son noktasına varsın.
+:::
+
+[^okuma5]: "ودفعُ ما لا يعلمه ضرورة" ibaresi açık değil; "inkâr ettiği şeyi zarûrî olarak bilmediğini iddia etmesinin reddi" anlamı da düşünülebilir. Tercüme cümlenin genel anlamına göre yapıldı.
+
+[^okuma6]: Neşirde "وأنا ذاكرٌ: إنْ علمنا ذلك" ve "وتكونُ البلدانُ الفانية" şeklindedir. "أنّا علمنا" ve "وبكونِ البلدان" okumasıyla tercüme edildi; "الفانية" yerine "النائية" (uzak) da olabilir: Şîrâzî aynı örnekte "البلاد النائية" der.
+
+[^okuma7]: Neşirde "الغلط والشهود" ve "التي ثارت إليهم" şeklindedir; "الغلط والسهو" ve "تواترت/صارت إليهم" okumasıyla tercüme edildi.
+
+[^okuma8]: "لما أراد عباده وترغيبهم" ibaresinde "أراد" fiilinin mef'ûlü eksik görünüyor ("أراد إرشاد عباده" gibi); "(doğru yola iletmeyi)" takdirdir.
+
+[^okuma9]: Neşirde "وإن كان قد تيقن بذلك في الواحد" şeklindedir; bağlam "يتفق" (tesadüfen olur) okumasını gerektiriyor, tercüme buna göre yapıldı.
+
+[^okuma10]: Neşirde "ألا ترى أنهم ينقلون ما ليس له سبب داع إلى نقله" şeklindedir; cümlenin sonundaki gerekçe ("çünkü orada … bir sebep yoktur") olumsuz fiili gerektiriyor ("لا ينقلون"). Tercüme buna göre yapıldı.
+
+[^zaruri-takdir]: Neşirdeki ifade kendi içinde çelişkilidir: "Bir çeşidi bilgi gerektirmez; bilgi gerektirmeyen kısım da iki çeşittir: biri bilgi gerektirir…" Neşrin ileride gelen köşeli başlığı ("الْقِسْمُ الثَّانِي مِنْ قِسْمَيْ التَّوَاتُرِ وَهُوَ مَا يُعْلَمُ صِحَّتُهُ بِالِاسْتِدْلَالِ") esas alınarak "(zarûrî)" ve "(istidlâlle)" kayıtları parantez içinde eklenmiştir. Metin değiştirilmemiştir.
+
+[^istinkal]: Neşirde "اسْتِنْقَالِ" ve aşağıda "مُسْتَقِلًّا" diye geçer; bağlam "اسْتِثْقَال / مُسْتَثْقَلًا" (ağır gelme) okumasını gerektirir. Tercüme buna göre yapılmış, Arapça metin değiştirilmemiştir.
 
 == SON KISIM ==
 

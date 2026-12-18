@@ -86,3 +86,19 @@ Tercümeyi yapmamış bir denetçi ajan `kitap.md`, tahlil raporu ve kaynak deft
 | 16 | "delil olarak" nakil | Kabul: ifade çıkarıldı |
 
 Tereddüt notları hakkında denetçinin görüşü: 1, 3, 4 doğru okunmuş. 2 için isim cümlesi okuması önerdi (not buna göre yenilendi). 5'te izahın Akış 4. maddesine "takdirle anlaşılmıştır" kaydı eklendi. 6'da "câmi" ihtimali öne alındı.
+
+## Çalışma düzeni (kullanıcı kararı, 18.12.2026)
+
+Sıra: önce Arapça metnin tamamı, sonra tercüme, en son izah.
+
+1. **Arapça metin (tamam):** `araclar/samile_cek.py` ile Şâmile 665–811 sayfaları çekildi → `kitap/cilt1/arapca-metin.md` (III, 31–109; 18.198 kelime) ve `kitap/cilt2/arapca-metin.md` (III, 113–211; 15.021 kelime). Örnek bölümdeki elle alınmış metinle kelime kelime karşılaştırıldı: fark yok (başlık ve âyet biçimi dışında). III, 110–112 Şâmile'de kayıtlı değil (735 → III, 109; 736 → III, 113); metin kesintisiz.
+2. **Tercüme:** `araclar/blok.py`, Arapça paragrafları `arapca-metin.md`'den alıp Türkçe dosyayla (`kitap/cilt1/ceviri/*.md`) eşler; paragraf sayısı tutmazsa durur. Arapça tarafa elle dokunulmaz.
+3. **İzah:** tercüme bitince her paralel bloğun ardına.
+
+`uzman_onayi: yok` yapıldı (TASLAK filigranı kalktı). Uzman bakmadığı için tereddüt notları okuyucuya görünen dipnotlara (`[^okumaN]`) çevrildi.
+
+## III, 36–40 (Îsâ'nın taksiminin sonu, Cessâs'ın taksimi, haberden bilgiyi inkâr edenlere cevap)
+
+Okuma notları (dipnotta): neşirdeki çelişkili "لا يوجب العلم … أحدهما يوجب العلم" (zarûrî/istidlâlî takdiri), "ودفع ما لا يعلمه", "إن علمنا / وتكون البلدان الفانية", "الغلط والشهود / ثارت إليهم", "أراد عباده", "تيقن" (→ يتفق), "ينقلون" (→ لا ينقلون), "استنقال / مستقلا" (→ استثقال).
+
+Tahlil: kalan 2 ✗ yanlış alarm: فعله (kök eşleşmesiyle علة sanılıyor; "yapma") ve صفتهم (kelâmdaki "sıfat" sanılıyor; burada râvilerin "vasfı"). ثم için "üstelik" karşılığı sözlüğe işlendi.
