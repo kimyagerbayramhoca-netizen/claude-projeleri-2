@@ -30,7 +30,7 @@ Elinizdeki kitapçık, İmam Nevevî'nin *el-Erbaûn* adlı eserinin ilk beş ha
 
 Arapça metin, el-Mektebetü'ş-Şâmile'deki *el-Erbaûn en-Neveviyye* neşrinden harfi harfine alınmıştır; her hadisin altındaki dipnot, metnin bu neşirdeki yerini gösterir. Rivayet bilgisi ("Buhârî ve Müslim rivayet etti" gibi) Nevevî'nin kendi ifadesidir.
 
-Tercümede metne bağlı kalınmış, anlamı açmak için eklenen birkaç kelime parantez içinde gösterilmiştir. Geçen bazı kelimelerin sözlük anlamları kitabın sonundaki Lügatçe'de bulunur.
+Tercümede metne bağlı kalınmış, anlamı açmak için eklenen birkaç kelime parantez içinde gösterilmiştir. Güç ifadeler İbn Dakîk el-Îd'in *Şerhu'l-Erbaîn*'i, Nevevî'nin Müslim şerhi ve İbn Receb'in *Câmiu'l-ulûm*'u ile karşılaştırılmış; farklı yorumlar dipnotlarda sahiplerine nispet edilerek gösterilmiştir. Geçen bazı kelimelerin sözlük anlamları kitabın sonundaki Lügatçe'de bulunur.
 
 == ANA METİN ==
 
@@ -55,11 +55,11 @@ Bunu, muhaddislerin iki imamı Ebû Abdillâh Muhammed b. İsmâil b. İbrâhîm
 
 رواه مسلم.
 ---
-Yine Ömer {ra} şöyle dedi: Bir gün Resûlullah'ın {sav} yanında oturuyorduk. Derken yanımıza elbisesi bembeyaz, saçları simsiyah bir adam çıkageldi. Üzerinde yolculuk izi görünmüyordu, içimizden de kimse onu tanımıyordu. Gelip Peygamber'in {sav} karşısına oturdu, dizlerini onun dizlerine dayadı, ellerini de uylukları üzerine koydu ve: "Ey Muhammed! Bana İslâm'ı anlat" dedi. Resûlullah {sav} şöyle buyurdu: "İslâm; Allah'tan başka ilâh olmadığına ve Muhammed'in Allah'ın Resûlü olduğuna şehâdet etmen, namazı kılman, zekâtı vermen, Ramazan orucunu tutman ve yoluna gücün yeterse Beyt'i haccetmendir." Adam: "Doğru söyledin" dedi. Hem soruyor hem de tasdik ediyor olmasına şaştık.
+Yine Ömer {ra} şöyle dedi: Bir gün Resûlullah'ın {sav} yanında oturuyorduk. Derken yanımıza elbisesi bembeyaz, saçları simsiyah bir adam çıkageldi. Üzerinde yolculuk izi görünmüyordu, içimizden de kimse onu tanımıyordu. Gelip Peygamber'in {sav} karşısına oturdu, dizlerini onun dizlerine dayadı, ellerini de uylukları üzerine koydu[^uyluk] ve: "Ey Muhammed! Bana İslâm'ı anlat" dedi. Resûlullah {sav} şöyle buyurdu: "İslâm; Allah'tan başka ilâh olmadığına ve Muhammed'in Allah'ın Resûlü olduğuna şehâdet etmen, namazı kılman, zekâtı vermen, Ramazan orucunu tutman ve yoluna gücün yeterse Beyt'i haccetmendir." Adam: "Doğru söyledin" dedi. Hem soruyor hem de tasdik ediyor olmasına şaştık.
 
-"Bana îmânı anlat" dedi. Resûlullah: "Allah'a, meleklerine, kitaplarına, peygamberlerine ve âhiret gününe îmân etmen; kadere, hayrına ve şerrine îmân etmendir" buyurdu. Adam: "Doğru söyledin" dedi. "Bana {lugat:ihsan|Allah'a, O'nu görüyormuşçasına kulluk etmek}ı anlat" dedi. "Allah'a, O'nu görüyormuşsun gibi kulluk etmendir; sen O'nu görmesen de O seni görür" buyurdu. "Bana kıyametten haber ver" dedi. "Bu konuda kendisine soru sorulan, sorandan daha bilgili değildir" buyurdu. "Öyleyse bana alâmetlerinden haber ver" dedi. "Câriyenin kendi efendisini doğurması; yalınayak, çıplak, yoksul koyun çobanlarının yüksek binalar yapmakta birbirleriyle yarıştığını görmendir" buyurdu.
+"Bana îmânı anlat" dedi. Resûlullah: "Allah'a, meleklerine, kitaplarına, peygamberlerine ve âhiret gününe îmân etmen; kadere, hayrına ve şerrine îmân etmendir" buyurdu. Adam: "Doğru söyledin" dedi. "Bana {lugat:ihsan|Allah'a, O'nu görüyormuşçasına kulluk etmek}ı anlat" dedi. "Allah'a, O'nu görüyormuşsun gibi kulluk etmendir; sen O'nu görmesen de O seni görür" buyurdu. "Bana kıyametten haber ver" dedi. "Bu konuda kendisine soru sorulan, sorandan daha bilgili değildir" buyurdu. "Öyleyse bana alâmetlerinden haber ver" dedi. "Câriyenin kendi efendisini doğurması;[^cariye] yalınayak, çıplak, yoksul koyun çobanlarının yüksek binalar yapmakta birbirleriyle yarıştığını görmendir" buyurdu.
 
-Sonra adam gitti. Ben bir süre bekledim. Sonra Resûlullah bana: "Ey Ömer! Soru soranın kim olduğunu biliyor musun?" dedi. "Allah ve Resûlü daha iyi bilir" dedim. "O, Cebrâil'di; size dininizi öğretmek için geldi" buyurdu.
+Sonra adam gitti. Ben uzunca bir süre bekledim.[^uzun] Sonra Resûlullah bana: "Ey Ömer! Soru soranın kim olduğunu biliyor musun?" dedi. "Allah ve Resûlü daha iyi bilir" dedim. "O, Cebrâil'di; size dininizi öğretmek için geldi" buyurdu.
 
 Müslim rivayet etmiştir.
 :::
@@ -69,7 +69,7 @@ Müslim rivayet etmiştir.
 
 رواه البخاري ومسلم.
 ---
-Ebû Abdirrahmân Abdullah b. Ömer b. Hattâb {rama} şöyle dedi: Resûlullah'ı {sav} şöyle buyururken işittim: "İslâm beş esas üzerine bina edilmiştir: Allah'tan başka ilâh olmadığına ve Muhammed'in Allah'ın Resûlü olduğuna şehâdet etmek, namazı kılmak, zekâtı vermek, Beyt'i haccetmek ve Ramazan orucunu tutmak."
+Ebû Abdirrahmân Abdullah b. Ömer b. Hattâb {rama} şöyle dedi: Resûlullah'ı {sav} şöyle buyururken işittim: "İslâm beş esas üzerine bina edilmiştir: Allah'tan başka ilâh olmadığına ve Muhammed'in Allah'ın Resûlü olduğuna şehâdet etmek, namazı kılmak, zekâtı vermek, Beyt'i haccetmek ve Ramazan orucunu tutmak."[^sira]
 
 Buhârî ve Müslim rivayet etmiştir.
 :::
@@ -79,9 +79,9 @@ Buhârî ve Müslim rivayet etmiştir.
 
 رواه البخاري ومسلم.
 ---
-Ebû Abdirrahmân Abdullah b. Mes'ûd {ra} şöyle dedi: Doğru sözlü ve sözü doğrulanmış olan Resûlullah {sav} bize şunu anlattı: "Sizden birinizin yaratılışı annesinin karnında kırk gün {lugat:nutfe|az miktardaki su; insanın yaratıldığı ilk madde} olarak bir araya getirilir. Sonra bir o kadar süre {lugat:alaka|bir yere tutunup asılı duran şey; pıhtı} olur, sonra bir o kadar süre {lugat:mudga|bir çiğnemlik et parçası} olur. Sonra ona melek gönderilir; melek ona ruhu üfler ve dört şeyi yazmakla emrolunur: rızkını, ecelini, amelini ve bedbaht mı yoksa bahtiyar mı olacağını.
+Ebû Abdirrahmân Abdullah b. Mes'ûd {ra} şöyle dedi: Doğru sözlü ve kendisine doğru haber verilmiş olan[^masduk] Resûlullah {sav} bize şunu anlattı: "Sizden birinizin yaratılışı annesinin karnında kırk gün {lugat:nutfe|az miktardaki su; insanın yaratıldığı ilk madde} olarak bir araya getirilir. Sonra bir o kadar süre {lugat:alaka|bir yere tutunup asılı duran şey; pıhtı} olur, sonra bir o kadar süre {lugat:mudga|bir çiğnemlik et parçası} olur. Sonra ona melek gönderilir; melek ona ruhu üfler ve dört şeyi yazmakla emrolunur: rızkını, ecelini, amelini ve bedbaht mı yoksa bahtiyar mı olacağını.
 
-Kendisinden başka ilâh olmayan Allah'a yemin ederim ki sizden biri cennet ehlinin amelini işler; öyle ki cennetle arasında bir arşınlık mesafe kalır. Derken yazı önüne geçer de cehennem ehlinin amelini işler ve oraya girer. Sizden biri de cehennem ehlinin amelini işler; öyle ki cehennemle arasında bir arşınlık mesafe kalır. Derken yazı önüne geçer de cennet ehlinin amelini işler ve oraya girer."
+Kendisinden başka ilâh olmayan Allah'a yemin ederim ki sizden biri cennet ehlinin amelini işler; öyle ki cennetle arasında bir arşınlık mesafe kalır. Derken (kader) yazısı önüne geçer de cehennem ehlinin amelini işler ve oraya girer. Sizden biri de cehennem ehlinin amelini işler; öyle ki cehennemle arasında bir arşınlık mesafe kalır. Derken (kader) yazısı önüne geçer de cennet ehlinin amelini işler ve oraya girer."
 
 Buhârî ve Müslim rivayet etmiştir.
 :::
@@ -93,9 +93,21 @@ Buhârî ve Müslim rivayet etmiştir.
 
 وفي رواية لمسلم «من عمل عملاً ليس عليه أمرنا فهو رد» .
 ---
-Mü'minlerin annesi Ümmü Abdillâh Âişe {rha} şöyle dedi: Resûlullah {sav} buyurdu: "Kim bizim bu işimizde (dinimizde) ondan olmayan bir şey {lugat:ihdas|önceden olmayan bir şeyi ortaya çıkarmak} ederse o, reddedilir."
+Mü'minlerin annesi Ümmü Abdillâh Âişe {rha} şöyle dedi: Resûlullah {sav} buyurdu: "Kim bizim bu işimizde (dinimizde) ondan olmayan bir şey {lugat:ihdas|önceden olmayan bir şeyi ortaya çıkarmak} ederse o, reddedilir (geçersizdir)."
 
 Buhârî ve Müslim rivayet etmiştir.
 
-Müslim'in bir rivayetinde ise şöyledir: "Kim bizim işimizin dayanmadığı bir amel işlerse o, reddedilir."
+Müslim'in bir rivayetinde ise şöyledir: "Kim üzerinde bizim emrimiz (hükmümüz) bulunmayan bir amel işlerse o, reddedilir (geçersizdir)."[^hukum]
 :::
+
+[^uyluk]: Arapçadaki zamir, adamın ellerini kendi uylukları üzerine mi yoksa Peygamber'in uylukları üzerine mi koyduğu bakımından iki anlama açıktır. İbn Dakîk el-Îd, Nesâî'nin rivayetinde "elini Peygamber'in iki dizi üzerine koydu" lafzının geçtiğini ve bununla ihtimalin kalktığını söyler (*Şerhu'l-Erbaîn*, s. 29).
+
+[^cariye]: Nevevî'ye göre âlimlerin çoğu bunu câriyelerin ve onlardan doğan çocukların çoğalacağı, efendiden doğan çocuğun da efendi yerinde olacağı şeklinde anlamıştır; câriyelerin hükümdarlar doğuracağı ve ümmehât-ı evlâdın satılıp çocuğun annesini bilmeden satın alacağı yorumlarını da aktarır (*Şerhu Müslim*, I, 158–159). İbn Dakîk el-Îd, evlatların anneye efendi gibi davranacağı ölçüde isyanın artacağı yorumunu da sayar (*Şerhu'l-Erbaîn*, s. 31).
+
+[^uzun]: Ebû Dâvûd'un rivayetinde bu sürenin üç gün olduğu açıklanır (İbn Dakîk el-Îd, *Şerhu'l-Erbaîn*, s. 32; Nevevî, *Şerhu Müslim*, I, 160). Bazı rivayetlerde fiil "Peygamber bekledi" anlamında geçer.
+
+[^sira]: İbn Dakîk el-Îd, Ebü'l-Abbâs el-Kurtubî'den, haccın oruçtan önce anıldığı rivayeti vehim saydığını nakleder: İbn Ömer, hadisi tekrar edenin haccı öne almasına engel olmuş, orucu öne alıp "Resûlullah'tan böyle işittim" demiştir (*Şerhu'l-Erbaîn*, s. 35). Metin burada Nevevî'nin neşrindeki sırayla verilmiştir.
+
+[^masduk]: *es-Sâdık*: sözünde doğru olan; *el-Masdûk*: kendisine gelen vahiyde doğrulanmış, yani kendisine doğru haber verilen (İbn Dakîk el-Îd, *Şerhu'l-Erbaîn*, s. 37; Nevevî, *Şerhu Müslim*, XVI, 190).
+
+[^hukum]: İbn Dakîk el-Îd, "emrunâ"yı burada "hükmümüz", "redd"i de "merdûd, yani bâtıl ve muteber olmayan" diye açıklar (*Şerhu'l-Erbaîn*, s. 41).
