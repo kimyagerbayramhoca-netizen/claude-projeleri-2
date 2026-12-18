@@ -20,7 +20,7 @@ terimler:
     tr: [zarûrî, zorunlu]
     tur: terim
   - ar: [خبر الواحد, خبر واحد]
-    tr: [haber-i vâhid, âhâd, tek kişinin haberi]
+    tr: [haber-i vâhid, âhâd, tek kişinin haberi, tek kişinin, tek bir haber, bir ve iki kişinin]
     tanim: Mütevâtir derecesine ulaşmayan haber. Nazzâm bağlamında sözlük anlamıyla "tek kişinin haberi" diye de çevrilir.
     tur: terim
   - ar: [قديم, قديما]
@@ -32,7 +32,7 @@ terimler:
     tanim: Haber bahsinde "ما لا خلاف فيه" (ihtilaf bulunmayan haber) kalıbıyla geçer; tercih ifadesi değildir.
     tur: tercih
   - ar: [ثم]
-    tr: [sonra, üstelik, ayrıca]
+    tr: [sonra, üstelik, ayrıca, kaldı ki, bununla birlikte]
     tanim: 'Bu kitapta çoğu kez söz sırası bildirir; üstelik diye de çevrilir.'
     tur: kalip
   - ar: [صفه, صفة]
@@ -46,4 +46,12 @@ terimler:
   - ar: [اتي, أتى]
     tr: [getirmesinin, getirmesi, getirdi, geldi]
     tanim: 'Fiil (getirmek/gelmek); "intehâ" kısaltması olan اهـ ile karışmasın.'
+    tur: kalip
+  - ar: [حادث, حدوث]
+    tr: [hâdis, hudûs, meydana gel, sonradan olan]
+    tanim: 'Bu bahiste çoğunlukla bilginin "meydana gelmesi" anlamında; kelâmdaki hudûs delili kastedilmez.'
+    tur: terim
+  - ar: [لانا نقول]
+    tr: [çünkü deriz, söylüyoruz]
+    tanim: 'Cevap kalıbı: "çünkü biz ... söylüyoruz".'
     tur: kalip

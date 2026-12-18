@@ -118,3 +118,10 @@ Okuma notları (dipnotta): "وخبر إن العادة" (→ وجرت به ال�
 Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması değil) sözlüğe işlendi. İktibas adayı "ومن الناس من يقول" (Bakara 2/8) tesadüfî kalıp benzerliği.
 
 İzah aşaması için not: Cebrâil'in Dihye sûretinde görülmesi, İblîs'in Necidli ihtiyar ve Sürâka sûretine girmesi rivayetleri ile "Mesîh'in benzerliğinin başkasına bırakılması" rivayetinin kaynakları izahta Şâmile'den gösterilecek.
+
+## III, 48–59 (tevâtürün ikinci kısmı, sayı meselesi, tek kişinin haberi, iki fasıl)
+- Âyetler: Nûr 24/2, İsrâ 17/36, Zuhruf 43/86, Nisâ 4/11 (III, 48–50). Sayı görüşlerinde yetmiş (A'râf 7/155), yirmi (Enfâl 8/65), on iki (Mâide 5/12) telmihleri dipnotta.
+- Okuma dipnotları 16–26 bu kısımdadır. Bozuk görünen ibareler (okuma21, 22, 24, 25) bağlama göre tamamlanarak tercüme edildi; dipnotta neşir yazımı verildi.
+- "أبا العير" (okuma23): Ebü'l-Iber olabileceği yalnız ihtimal olarak yazıldı; kaynakla doğrulanmadı. İzah aşamasında Şâmile'den bakılacak.
+- "فصل" kelimesi III, 58'in başında tek başına durduğu için blokta yer almadı; fasıl başlığı blok başlığında var.
+- İzah aşamasında kullanılacak not: Cessâs'ın Hz. Peygamber'in haberini örnek verip "onun doğruluğunu bile istidlâlle bildik" demesi (III, 55), tek kişinin haberinin zarûrî bilgi vermediği tezinin ana dayanağıdır.
