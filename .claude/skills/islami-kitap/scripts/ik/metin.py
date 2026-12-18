@@ -141,6 +141,15 @@ class MetinYazar:
                 self.yaz(f"[Resim: {self.d(b['aciklama'])}]", "")
         elif t == "kutu":
             self.kutu(b)
+        elif t == "paralel":
+            if b.get("tr_baslik") or b.get("ar_baslik"):
+                self.yaz(" · ".join(x for x in (self.d(b.get("tr_baslik") or ""), self.d(b.get("ar_baslik") or "")) if x))
+            for metin in b["ar"]:
+                self.yaz(self.d(metin))
+            son = len(b["tr"]) - 1
+            for j, metin in enumerate(b["tr"]):
+                self.yaz(self.d(metin) + (self.dn(b["dipnot"]) if j == son and b.get("dipnot") else ""))
+            self.yaz("")
         elif t == "karekod":
             self.yaz((self.d(b["aciklama"]) + ": " if b["aciklama"] else "") + b["adres"], "")
 

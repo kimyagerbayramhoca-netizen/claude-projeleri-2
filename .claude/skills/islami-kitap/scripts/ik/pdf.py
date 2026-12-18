@@ -9,6 +9,7 @@ import html
 from pathlib import Path
 
 from . import kaynak as kaynakmod
+from . import paralel as paralelmod
 from .duzen import Duzen
 from .satir import cozumle, tipografi
 from .veri import MEALLER, OKUNUS
@@ -112,6 +113,8 @@ class HtmlYazar:
             return self.kutu(b)
         if t == "karekod":
             return self.karekod(b["adres"], b["aciklama"], ortali=True)
+        if t == "paralel":  # tek başına (EPUB vb.): önce Arapça, altında Türkçe
+            return f'<div class="paralel-tek">{paralelmod.yuz_ar(self, b)}{paralelmod.yuz_tr(self, b)}</div>'
         return ""
 
     def karekod(self, adres, aciklama="", ortali=False):
@@ -259,7 +262,7 @@ class HtmlYazar:
             ekle("", m["adres"])
         if m["iletisim"]:
             ekle("", m["iletisim"])
-        telif = m["telif"] or (f"© {m['yayinevi'] or m['yazar']}, {m['yil']}. Bu kitabın bütün yayın hakları saklıdır. "
+        telif = m["telif"] or (f"© {m['yayinevi'] or m['hazirlayan'] or m['cevirmen'] or m['yazar']}, {m['yil']}. Bu kitabın bütün yayın hakları saklıdır. "
                                "Kaynak gösterilerek yapılacak kısa alıntılar dışında yayıncının izni olmaksızın "
                                "hiçbir yolla çoğaltılamaz." if (m["yayinevi"] or m["yazar"]) else "")
         if telif:
@@ -374,8 +377,11 @@ class HtmlYazar:
                 ic.append(f'<header class="bolum-bas">{et}<h1 id="{bb["id"]}">{self.ic(bb["metin"])}</h1><p class="b-sus">۞</p></header>')
             else:
                 sinif.append("basliksiz")
-            for b in bol["bloklar"]:
-                ic.append(self.blok(b))
+            for tur, x in paralelmod.kosular(bol["bloklar"]):
+                if tur == "kosu":
+                    ic.append(paralelmod.kosu_html(self, x, getattr(self.k, "paralel_plan", {}) or {}))
+                else:
+                    ic.append(self.blok(x))
             g.append(f'<section class="{" ".join(sinif)}">{"".join(ic)}</section>')
         if self.k.lugat:
             g.append(self.lugatce_html())
@@ -437,6 +443,14 @@ def _sayfa_etiketleri(belge):
 
 
 def uret(k, cikti: Path, html_kaydet=True):
+    asil = k.bloklar  # iki dilli düzen uzun çiftleri yalnız PDF için parçalara böler; öteki biçimler asıl blokları görür
+    try:
+        return _uret(k, cikti, html_kaydet)
+    finally:
+        k.bloklar = asil
+
+
+def _uret(k, cikti: Path, html_kaydet=True):
     import weasyprint
 
     hecelemeyi_kaydet()
@@ -449,8 +463,31 @@ def uret(k, cikti: Path, html_kaydet=True):
         h = h.replace('<section class="bolum metin ilk', '<section id="__ana_baslangic" class="bolum metin ilk', 1)
         return h, weasyprint.HTML(string=h, base_url=str(k.klasor)).render()
 
+    k.paralel_plan = {}
+    olcum = paralelmod.olc(k, yt, d)
+    if olcum and paralelmod.bol(k, d, olcum):
+        olcum = paralelmod.olc(k, yt, d)
+    carpan = {}
+    if olcum:
+        k.paralel_plan, pnot = paralelmod.planla(k, d, olcum, carpan)
     y1 = HtmlYazar(k, yt, d)
     h, belge = render(y1)
+    if olcum:
+        for _ in range(5):  # karşılıklı hiza bozulduysa o koşuyu daha sıkı yerleştirip yeniden diz
+            bozuk = paralelmod.denetle(k, belge, k.paralel_plan)
+            if not bozuk:
+                break
+            for key in bozuk:
+                carpan[key] = carpan.get(key, 0.97) - 0.08
+            k.paralel_plan, pnot = paralelmod.planla(k, d, olcum, carpan)
+            y1 = HtmlYazar(k, yt, d)
+            h, belge = render(y1)
+        else:
+            notlar.append("iki dilli koşulardan birinde karşılıklı hiza sağlanamadı; uzun paralel kutuları bölün")
+        notlar.extend(pnot)
+        acilim = sum(len(v) for v in k.paralel_plan.values())
+        notlar.append(f"iki dilli düzen: {sum(1 for b in k.bloklar if b['tur'] == 'paralel' and b.get('parca', 1) == 1)} çift, {acilim} karşılıklı açılım "
+                      "(sol sayfa Türkçe, sağ sayfa Arapça)")
     gerek_ikinci = bool(y1.dizin)
     forma = d.forma
     if gerek_ikinci:

@@ -1,0 +1,201 @@
+# -*- coding: utf-8 -*-
+"""İki dilli karşılıklı sayfa düzeni (PDF): sol sayfada Türkçe, sağ sayfada Arapça asıl metin.
+
+`::: paralel` kutuları art arda geldiğinde bir "koşu" oluşur. Her çiftin iki yüzünün yüksekliği önce ayrı bir
+ölçüm belgesinde ölçülür (dipnotlar dahil); çiftler, iki yüz de sayfaya sığacak şekilde açılımlara (sol+sağ sayfa)
+yerleştirilir. Basılan PDF denetlenir: bir yüz taşıp eşleşme kaydıysa o koşu daha sıkı yerleştirilip yeniden dizilir.
+"""
+import html
+
+E = html.escape
+PX_MM = 25.4 / 96
+DN_PAYI = 6.0   # dipnot alanı çizgisi ve boşluğu (mm), sayfa başına bir kez
+
+
+def kosular(bloklar):
+    """Bölüm bloklarını [('tek', blok) | ('kosu', [blok, …])] listesine çevirir."""
+    out = []
+    for b in bloklar:
+        if b["tur"] == "paralel":
+            if out and out[-1][0] == "kosu":
+                out[-1][1].append(b)
+            else:
+                out.append(("kosu", [b]))
+        else:
+            out.append(("tek", b))
+    return out
+
+
+def anahtar(b):
+    return f"{b['kisim']}{b['satir']}" + (f"p{b['parca']}" if b.get("parca") else "")
+
+
+def _sinif(b, dil):
+    s = f"pseg {dil}"
+    if b.get("parca"):
+        if b["parca"] > 1:
+            s += " devam"
+        if not b.get("son_parca"):
+            s += " surer"
+    return s
+
+
+def bol(k, d, olcum):
+    """Bir sayfadan uzun olan ve iki dilde paragraf sayısı eşit olan çiftleri paragraf çiftlerine böler
+    (her parça ayrı ölçülür; planla() sığan parçaları yine aynı açılımda birleştirir). Bölündüyse True."""
+    yeni, degisti = [], False
+    for b in k.bloklar:
+        if b["tur"] == "paralel" and not b.get("parca") and len(b["ar"]) == len(b["tr"]) > 1:
+            ht, ha, nt, na = olcum.get(anahtar(b), (0, 0, False, False))
+            if max(ht + (DN_PAYI if nt else 0), ha + (DN_PAYI if na else 0)) > d.icerik_yuk * 0.97:
+                n = len(b["tr"])
+                for j in range(n):
+                    c = dict(b, ar=[b["ar"][j]], tr=[b["tr"][j]], parca=j + 1, son_parca=(j == n - 1))
+                    if j:
+                        c["tr_baslik"] = c["ar_baslik"] = ""
+                    if j < n - 1:
+                        c["dipnot"] = None
+                    yeni.append(c)
+                degisti = True
+                continue
+        yeni.append(b)
+    if degisti:
+        k.bloklar = yeni
+    return degisti
+
+
+def yuz_tr(y, b):
+    """Sol sayfa (Türkçe) yüzü."""
+    p = []
+    if b.get("tr_baslik"):
+        p.append(f'<p class="p-baslik">{y.ic(b["tr_baslik"])}</p>')
+    son = len(b["tr"]) - 1
+    for j, metin in enumerate(b["tr"]):
+        dn = y.dipnot(b["dipnot"]) if (j == son and b.get("dipnot")) else ""
+        p.append(f"<p>{y.ic(metin)}{dn}</p>")
+    return f'<div class="{_sinif(b, "tr")}">{"".join(p)}</div>'
+
+
+def yuz_ar(y, b):
+    """Sağ sayfa (Arapça) yüzü."""
+    p = []
+    if b.get("ar_baslik"):
+        p.append(f'<p class="p-baslik">{y.ic(b["ar_baslik"])}</p>')
+    for metin in b["ar"]:
+        p.append(f"<p>{y.ic(metin)}</p>")
+    return f'<div class="{_sinif(b, "ar")}" lang="ar" dir="rtl">{"".join(p)}</div>'
+
+
+def kosu_html(y, kosu, plan):
+    acilimlar = plan.get(anahtar(kosu[0])) or [[i] for i in range(len(kosu))]
+    out = []
+    for j, ac in enumerate(acilimlar):
+        sid = f"pk{anahtar(kosu[0])}x{j}"
+        sol = "".join(yuz_tr(y, kosu[i]) for i in ac)
+        sag = "".join(yuz_ar(y, kosu[i]) for i in ac)
+        out.append(f'<div class="p-sol" id="{sid}l">{sol}<div class="p-son" id="{sid}le"></div></div>'
+                   f'<div class="p-sag" id="{sid}r">{sag}<div class="p-son" id="{sid}re"></div></div>')
+    return f'<div class="paralel-kos">{"".join(out)}</div>'
+
+
+def olc(k, yt, d):
+    """Her paralel kutunun iki yüzünün yüksekliği (mm) ve dipnot taşıyıp taşımadığı: {anahtar: (tr, ar, dn_tr, dn_ar)}."""
+    import weasyprint
+
+    from .pdf import HtmlYazar
+
+    class OlcumYazar(HtmlYazar):
+        def dipnot(self, fid):
+            paralar = self.k.dipnotlar.get(fid)
+            if not paralar or fid in self.kullanilan_dn:
+                return ""
+            self.kullanilan_dn.add(fid)
+            ic = " ".join(self.ic(m) for _, m in paralar)
+            return f'<span class="dn-olc">0. {ic}</span>'
+
+    bloklar = [b for b in k.bloklar if b["tur"] == "paralel" and b["kisim"] != "acilis"]
+    if not bloklar:
+        return {}
+    y = OlcumYazar(k, yt, d)
+    govde = []
+    for n, b in enumerate(bloklar):
+        for yon, f in (("t", yuz_tr), ("a", yuz_ar)):
+            govde.append(f'<section class="olc"><div class="o-isaret" id="o{n}{yon}0"></div>{f(y, b)}'
+                         f'<div class="o-isaret" id="o{n}{yon}1"></div></section>')
+    css = y.css() + (f"@page olcum {{ size: {d.gen}mm 3000mm; margin: 0 {d.dis}mm 0 {d.ic}mm; bleed: 0; marks: none;"
+                     " @top-center { content: none; } @bottom-center { content: none; } }"
+                     ".olc { page: olcum; break-before: page; } "
+                     ".dn-olc { display: block; font-size: 8.4pt; line-height: 1.32; text-align: justify; text-indent: 0;"
+                     " font-weight: normal; font-style: normal; margin-top: 2mm; }")
+    sayfa = f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(govde)}</body></html>'
+    belge = weasyprint.HTML(string=sayfa, base_url=str(k.klasor)).render()
+    konum = {}
+    for s in belge.pages:
+        for a, kutu in s.anchors.items():
+            yy = kutu[1]
+            konum[a] = yy
+    sonuc = {}
+    for n, b in enumerate(bloklar):
+        h = {}
+        for yon in ("t", "a"):
+            y0, y1 = konum.get(f"o{n}{yon}0"), konum.get(f"o{n}{yon}1")
+            h[yon] = (y1 - y0) * PX_MM if (y0 is not None and y1 is not None) else d.icerik_yuk
+        dn_t = bool(b.get("dipnot")) or "[^" in "".join(b["tr"])
+        dn_a = "[^" in "".join(b["ar"])
+        sonuc[anahtar(b)] = (h["t"], h["a"], dn_t, dn_a)
+    return sonuc
+
+
+def planla(k, d, olcum, carpan):
+    """Koşuları açılımlara böler. carpan: {koşu anahtarı: sayfa yüksekliğinin kullanılacak oranı}."""
+    plan, notlar = {}, []
+    for b0, kosu in _tum_kosular(k):
+        key = anahtar(b0)
+        cap = d.icerik_yuk * carpan.get(key, 0.97)
+        acilimlar, cur, t, a, dt, da = [], [], 0.0, 0.0, False, False
+        for i, b in enumerate(kosu):
+            ht, ha, nt, na = olcum.get(anahtar(b), (cap, cap, False, False))
+            yt_ = t + ht + (DN_PAYI if nt and not dt else 0)
+            ya_ = a + ha + (DN_PAYI if na and not da else 0)
+            if cur and (yt_ > cap or ya_ > cap):
+                acilimlar.append(cur)
+                cur, t, a, dt, da = [], 0.0, 0.0, False, False
+                yt_ = ht + (DN_PAYI if nt else 0)
+                ya_ = ha + (DN_PAYI if na else 0)
+            if not cur and (yt_ > d.icerik_yuk or ya_ > d.icerik_yuk):
+                taraf = "Türkçe" if yt_ > d.icerik_yuk else "Arapça"
+                notlar.append(f"satır {b['satir']}: paralel kutunun {taraf} yüzü bir sayfadan uzun "
+                              f"({max(yt_, ya_):.0f} mm > {d.icerik_yuk:.0f} mm); bu açılımda karşılıklı hiza bozulur. "
+                              "Uzun paragrafı bölün; iki dilde paragraf sayısı eşitse kutu paragraf paragraf otomatik bölünür.")
+            cur.append(i)
+            t, a = yt_, ya_
+            dt, da = dt or nt, da or na
+        if cur:
+            acilimlar.append(cur)
+        plan[key] = acilimlar
+    return plan, notlar
+
+
+def _tum_kosular(k):
+    from . import kaynak as kaynakmod
+    for bol in kaynakmod.bolumler(k):
+        for tur, x in kosular(bol["bloklar"]):
+            if tur == "kosu":
+                yield x[0], x
+
+
+def denetle(k, belge, plan):
+    """Basılan belgede her açılımın sol yüzü tek bir sol sayfada, sağ yüzü onun karşısındaki sağ sayfada mı?
+    Bozuk koşuların anahtarlarını döndürür."""
+    konum = {}
+    for i, s in enumerate(belge.pages):
+        for a in s.anchors:
+            konum.setdefault(a, i)
+    bozuk = set()
+    for key, acilimlar in plan.items():
+        for j in range(len(acilimlar)):
+            sid = f"pk{key}x{j}"
+            l0, l1, r0, r1 = (konum.get(sid + x) for x in ("l", "le", "r", "re"))
+            if None in (l0, l1, r0, r1) or not (l0 == l1 and r0 == r1 == l0 + 1 and l0 % 2 == 1):
+                bozuk.add(key)
+    return bozuk

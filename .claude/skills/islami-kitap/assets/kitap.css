@@ -188,3 +188,20 @@ section.acilis .kaynak { font-size: 0.82em; }
 .karekod.orta { text-align: center; margin: 0.8em 0; }
 .karekod.orta img { width: 18mm; height: 18mm; }
 .karekod.orta .kk-yazi { font-size: 7.5pt; }
+/* İki dilli karşılıklı sayfa: sol sayfa Türkçe, sağ sayfa Arapça (paralel.py yerleştirir) */
+.paralel-kos { break-after: page; }
+.p-sol { break-before: left; }
+.p-sag { break-before: right; }
+.p-son { height: 0; }
+.pseg { margin: 0 0 1.1em; break-inside: avoid; }
+.pseg p { text-indent: 0; margin: 0 0 0.4em; }
+.pseg.tr p { text-indent: 1.2em; }
+.pseg.tr p:first-child, .pseg.tr .p-baslik + p { text-indent: 0; }
+.pseg.surer { margin-bottom: 0; }
+.pseg.tr.devam p:first-child { text-indent: 1.2em; }
+.pseg .p-baslik { text-align: center; text-indent: 0; font-weight: bold; color: {{VURGU}}; margin: 0 0 0.6em; hyphens: none; }
+.pseg.ar p { font-family: "Amiri"; font-size: 1.36em; line-height: 1.82; text-align: justify; text-align-last: right; hyphens: none; }
+.pseg.ar .p-baslik { font-size: 1.5em; text-align: center; text-align-last: center; font-weight: bold; }
+.pseg.ar .ar-i { font-size: 1em; }
+.pseg.ar .kuran-i { font-size: 1.05em; }
+.paralel-tek { margin: 1em 0; }

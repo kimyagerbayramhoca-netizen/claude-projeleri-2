@@ -39,6 +39,9 @@ def _tum_metin(k):
         elif b["tur"] == "tablo":
             for r in [b["baslik"]] + b["satirlar"]:
                 parcalar.extend(r)
+        elif b["tur"] == "paralel":
+            parcalar.extend(o[1] for o in b["ogeler"] if o[0] == "tr")
+            parcalar.extend(x for x in (b["tr_baslik"], b["kaynak"]) if x)
         elif b["tur"] == "kutu":
             for o in b["ogeler"]:
                 if isinstance(o[1], str):

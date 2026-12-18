@@ -49,6 +49,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | Kapak: `arka_kapak`, `kapak_rengi`, `kapak_yazi_rengi`, `kapak_resmi`, `sirt_yonu` (`yukaridan`/`asagidan`) | Dış kapak tasarımı |
 | Desen: `kapak_desen` (`yildiz` hâtem · `sekizgen` · `gecme` daire geçme · `yok`), `kapak_desen_alani` (`kenar`: yalnız çerçeve dışı bant · `tam`), `kapak_desen_boyu` (karo, mm: 16), `kapak_desen_koyuluk` (0.16) | Kapak zeminine geometrik İslâmî desen (kapak rengiyle, yazı rengi çizgilerle); EPUB kapağına da yansır |
 | Kâğıt: `kagit_gramaj`, `kagit_hacim`, `sirt_ek` | Sırt hesabı |
+| Kitapçık: `kitapcik_kagit` (`a4` · `letter` · `a3`), `kitapcik_deste` (0 = tek deste; ör. 8 → her 8 yaprakta bir ayrı katlanan deste) | `yap … --kitapcik` ile evde basılacak kitapçık. Sayfalar kâğıdın yarısına ölçeklenir; kesim payı ve işaretleri bu dosyada olmaz |
 | Sert kapak: `mukavva`, `katlama_payi`, `oluk`, `somiz`, `somiz_kulak`, `somiz_on_kulak`, `somiz_arka_kulak` | Mukavva kaplama ve şömiz |
 
 ## 2. Kısımlar ve başlıklar
@@ -131,6 +132,20 @@ Sevelim sevilelim || Dünya kimseye kalmaz
 :::
 ```
 
+**Paralel** (iki dilli: Türkçe başlık | Arapça başlık | kaynak). Önce Arapça, `---` satırı, sonra Türkçe:
+```
+::: paralel 3. Hadis | الحديث الثالث | Nevevî, *el-Erbaûn*, nr. 3 (Şâmile neşri, s. 52)
+«عن أبي عبد الرحمن عبد الله بن عمر …» .
+
+رواه البخاري ومسلم.
+---
+Ebû Abdirrahmân Abdullah b. Ömer {rama} şöyle dedi: …
+
+Buhârî ve Müslim rivayet etmiştir.
+:::
+```
+PDF'te Türkçe sol (çift) sayfaya, Arapça karşısındaki sağ (tek) sayfaya dizilir; art arda gelen kısa kutular aynı açılımı paylaşır. Bir yüz sayfaya sığmazsa ve iki dilde paragraf sayısı eşitse kutu paragraf çiftlerinden bölünür; eşit değilse `not:` satırı uyarır. `---` yoksa Arapça ve Türkçe paragraflar harflerine göre ayrılır. Eşanlamlar: `iki_dilli`, `tercume`, `metin_tercume`. Kaynak dipnota düşer ve `kaynaklar` raporuna girer. Word'de iki sütunlu tablo (Türkçe solda), EPUB ve TXT'de önce Arapça sonra Türkçe.
+
 **Kavram** (terim), **not**, **uyari** (başlık isteğe bağlı) zeminli kutu; **alinti** (kaynak) girintili; **ortala** ortalı metin; **arapca** yalnız Arapça blok.
 
 ## 5. Dipnotlar
@@ -160,7 +175,7 @@ Sevelim sevilelim || Dünya kimseye kalmaz
 | `{ar:بسم الله}` | Satır içi Arapça (Amiri) |
 | `{kuran:…}` | Atıfsız Kur'ân ibaresi (denetlenmez; mümkünse `{ayet:…}` kullan) |
 | `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
-| `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (rh.a.) (c.c.) — biçimi künyeden |
+| `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rama}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (r.anhümâ) (rh.a.) (c.c.) — biçimi künyeden |
 | `{lugat:ubûdiyet\|kulluk, Allah'a kul olma}` | Metinde yalnız "ubûdiyet" görünür; kelime ve anlamı kitap sonundaki **Lügatçe**'ye alfabetik girer. Aynı kelime sonra `{lugat:ubûdiyet}` diye anlamsız da işaretlenebilir |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 

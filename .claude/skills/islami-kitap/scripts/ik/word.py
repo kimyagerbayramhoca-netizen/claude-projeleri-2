@@ -722,6 +722,38 @@ class WordYazar:
             self.kutu(b)
         elif t == "karekod":
             self.karekod(b["adres"], b["aciklama"], WD_ALIGN_PARAGRAPH.CENTER)
+        elif t == "paralel":
+            self.paralel(b)
+
+    def paralel(self, b):
+        """İki dilli çift: iki sütunlu kenarsız tablo; solda Türkçe, sağda Arapça (Word'de satır sayfa arasında bölünebilir)."""
+        tbl = self.doc.add_table(rows=1, cols=2)
+        tblPr = tbl._tbl.tblPr
+        kenar = OxmlElement("w:tblBorders")
+        for yan in ("top", "left", "bottom", "right", "insideH"):
+            kenar.append(_el(f"w:{yan}", **{"w:val": "nil"}))
+        kenar.append(_el("w:insideV", **{"w:val": "single", "w:sz": 2, "w:color": "BBBBBB"}))
+        tblPr.append(kenar)
+        bak = tblPr.find(qn("w:tblLook"))
+        if bak is not None:  # ilk sütun/satır vurgusu kapalı (yoksa Türkçe sütun kalın görünür)
+            for at in ("w:firstColumn", "w:firstRow", "w:lastColumn", "w:lastRow"):
+                bak.set(qn(at), "0")
+            bak.set(qn("w:val"), "0000")
+        sol, sag = tbl.cell(0, 0), tbl.cell(0, 1)
+        for h in (sol, sag):
+            h.paragraphs[0]._p.getparent().remove(h.paragraphs[0]._p)
+        if b.get("tr_baslik"):
+            self.p("Kutu Başlığı", hiza=WD_ALIGN_PARAGRAPH.CENTER, kosular=self.ic(b["tr_baslik"], b=True), hedef=sol)
+        son = len(b["tr"]) - 1
+        for j, metin in enumerate(b["tr"]):
+            ek = self.dipnot(b["dipnot"]) if (j == son and b.get("dipnot")) else []
+            self.p("Kutu Metni", kosular=self.ic(metin) + ek, hedef=sol).alignment = WD_ALIGN_PARAGRAPH.LEFT
+        boy = round(self.d.punto * 1.32, 1)
+        if b.get("ar_baslik"):
+            self.p("Arapça", rtl=True, hiza=WD_ALIGN_PARAGRAPH.CENTER, kosular=self.ic(b["ar_baslik"], b=True, ar_boyut=boy), hedef=sag)
+        for metin in b["ar"]:
+            self.p("Arapça", rtl=True, kosular=self.ic(metin, ar_boyut=boy), hedef=sag)
+        self.bosluk(6)
 
     def karekod(self, adres, aciklama, hiza):
         from . import karekod
@@ -869,7 +901,7 @@ class WordYazar:
         for an in ("adres", "iletisim"):
             if m[an]:
                 out.append((m[an], False, False))
-        telif = m["telif"] or (f"© {m['yayinevi'] or m['yazar']}, {m['yil']}. Bu kitabın bütün yayın hakları saklıdır. "
+        telif = m["telif"] or (f"© {m['yayinevi'] or m['hazirlayan'] or m['cevirmen'] or m['yazar']}, {m['yil']}. Bu kitabın bütün yayın hakları saklıdır. "
                                "Kaynak gösterilerek yapılacak kısa alıntılar dışında yayıncının izni olmaksızın "
                                "hiçbir yolla çoğaltılamaz." if (m["yayinevi"] or m["yazar"]) else "")
         if telif:

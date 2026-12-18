@@ -53,6 +53,7 @@ SAYGI = {
     "ra": ("(r.a.)", "(radıyallâhu anh)", "رَضِيَ اللهُ عَنْهُ"),
     "rha": ("(r.anhâ)", "(radıyallâhu anhâ)", "رَضِيَ اللهُ عَنْهَا"),
     "ram": ("(r.anhüm)", "(radıyallâhu anhüm)", "رَضِيَ اللهُ عَنْهُمْ"),
+    "rama": ("(r.anhümâ)", "(radıyallâhu anhümâ)", "رَضِيَ اللهُ عَنْهُمَا"),
     "rh": ("(rh.a.)", "(rahmetullâhi aleyh)", "رَحِمَهُ اللهُ"),
     "cc": ("(c.c.)", "(celle celâlühû)", "\uFDFB"),
 }

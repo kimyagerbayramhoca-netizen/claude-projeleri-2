@@ -21,6 +21,7 @@ Elle "(s.a.v.)" yazma; kısaltma kullan, biçimi künyeden tek elden değişsin:
 | `{ra}` | Erkek sahâbî | (r.a.) | (radıyallâhu anh) |
 | `{rha}` | Kadın sahâbî | (r.anhâ) | (radıyallâhu anhâ) |
 | `{ram}` | Birden çok sahâbî | (r.anhüm) | (radıyallâhu anhüm) |
+| `{rama}` | İki sahâbî ya da sahâbî baba-oğul (ör. İbn Ömer) | (r.anhümâ) | (radıyallâhu anhümâ) |
 | `{rh}` | Vefat etmiş âlim | (rh.a.) | (rahmetullâhi aleyh) |
 | `{cc}` | Allah | (c.c.) | (celle celâlühû) |
 

@@ -24,7 +24,7 @@ VARSAYILAN = {
     "arka_kapak": "", "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
     "kapak_desen": "yok", "kapak_desen_boyu": 16, "kapak_desen_koyuluk": 0.16, "kapak_desen_alani": "kenar",
     "acilis_sayfasi": True, "acilis_yeri": "ilk", "acilis_dosyasi": "",
-    "lugatce": True, "lugatce_baslik": "Lügatçe",
+    "lugatce": True, "lugatce_baslik": "Lügatçe", "kitapcik_kagit": "a4", "kitapcik_deste": 0,
     "kagit_gramaj": 70, "kagit_hacim": 1.25, "sirt_ek": 0.0,
     "mukavva": 2.5, "katlama_payi": 15, "oluk": 7, "somiz": False, "somiz_kulak": 80,
 }
@@ -32,9 +32,10 @@ VARSAYILAN = {
 EVET = {"evet", "e", "true", "yes", "1", "açık", "acik", "var"}
 HAYIR = {"hayır", "hayir", "h", "false", "no", "0", "kapalı", "kapali", "yok"}
 
-KUTULAR = {"ayet", "hadis", "soz", "kavram", "dua", "siir", "alinti", "not", "uyari", "ortala", "arapca"}
+KUTULAR = {"ayet", "hadis", "soz", "kavram", "dua", "siir", "alinti", "not", "uyari", "ortala", "arapca", "paralel"}
 KUTU_ESANLAM = {"âyet": "ayet", "söz": "soz", "şiir": "siir", "alıntı": "alinti", "uyarı": "uyari",
-                "arapça": "arapca", "ortali": "ortala", "ortalı": "ortala", "kuran": "ayet"}
+                "arapça": "arapca", "ortali": "ortala", "ortalı": "ortala", "kuran": "ayet",
+                "iki_dilli": "paralel", "ikidilli": "paralel", "metin_tercume": "paralel", "tercume": "paralel"}
 
 AR_HARF = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]")
 HARF = re.compile(r"[^\W\d_]", re.U)
@@ -188,7 +189,7 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
 def tum_metinler(k: Kitap):
     """Kitaptaki bütün satır içi metinler (paragraf, başlık, liste, tablo, kutu, dipnot)."""
     for b in k.bloklar:
-        for a in ("metin", "baslik", "kaynak", "aciklama"):
+        for a in ("metin", "baslik", "kaynak", "aciklama", "tr_baslik", "ar_baslik"):
             if isinstance(b.get(a), str):
                 yield b.get("satir"), b[a]
         for o in b.get("ogeler", []):
@@ -450,7 +451,44 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
     p_bitir()
 
 
+def _paralel(k, arg, icerik, no, kisim):
+    """::: paralel Türkçe başlık | Arapça başlık | kaynak
+    Arapça paragraflar, sonra '---' satırı, sonra Türkçe paragraflar. '---' yoksa diller kendiliğinden ayrılır."""
+    def paragraflar(satirlar):
+        out, g = [], []
+        for t in satirlar:
+            if t.strip():
+                g.append(t.strip())
+            elif g:
+                out.append(" ".join(g))
+                g = []
+        if g:
+            out.append(" ".join(g))
+        return out
+    ayrac = next((j for j, t in enumerate(icerik) if t.strip() == "---"), None)
+    if ayrac is not None:
+        ar, tr = paragraflar(icerik[:ayrac]), paragraflar(icerik[ayrac + 1:])
+    else:
+        hepsi = paragraflar(icerik)
+        ar = [p for p in hepsi if arapca_mi(p)]
+        tr = [p for p in hepsi if not arapca_mi(p)]
+    b = {"tur": "paralel", "kisim": kisim, "satir": no, "ar": ar, "tr": tr,
+         "tr_baslik": arg[0] if arg else "", "ar_baslik": arg[1] if len(arg) > 1 else "",
+         "kaynak": arg[2] if len(arg) > 2 else "", "ogeler": [("ar", x) for x in ar] + [("tr", x) for x in tr]}
+    if not ar or not tr:
+        k.hatalar.append(f"satır {no}: '::: paralel' kutusunda {'Arapça' if not ar else 'Türkçe'} kısım yok "
+                         "(Arapça paragraflar, '---', Türkçe paragraflar)")
+    for p in ar:
+        if not arapca_mi(p):
+            k.uyarilar.append(f"satır {no}: paralel kutunun Arapça kısmında Arapça olmayan paragraf var: {p[:40]}…")
+    if b["ar_baslik"] and not arapca_mi(b["ar_baslik"]):
+        k.uyarilar.append(f"satır {no}: paralel kutunun ikinci argümanı Arapça başlık olmalı: {b['ar_baslik']}")
+    return b
+
+
 def _kutu(k, tur, arg, icerik, no, kisim):
+    if tur == "paralel":
+        return _paralel(k, arg, icerik, no, kisim)
     b = {"tur": "kutu", "kutu": tur, "arg": arg, "ogeler": [], "kisim": kisim, "satir": no, "kaynak": ""}
     gruplar, g = [], []
     for t in icerik:
@@ -583,6 +621,11 @@ def _kaynaklari_bagla(k: Kitap):
         return
     n = 0
     for b in k.bloklar:
+        if b["tur"] == "paralel" and b.get("kaynak"):
+            n += 1
+            k.dipnotlar[f"__k{n}"] = [("p", b["kaynak"].rstrip(".") + ".")]
+            b["dipnot"] = f"__k{n}"
+            continue
         if b["tur"] != "kutu" or b["kisim"] == "acilis":  # açılış sayfasında kaynak kutunun altında kalır
             continue
         if b["kutu"] == "ayet":
@@ -638,6 +681,9 @@ def _ayetleri_coz(k: Kitap, depo):
         elif b["tur"] == "liste":
             for o in b["ogeler"]:
                 tara(o, yer)
+        elif b["tur"] == "paralel":
+            for o in b["ogeler"]:
+                tara(o[1], yer)
         elif b["tur"] == "kutu":
             for o in b["ogeler"]:
                 if isinstance(o[1], str):
@@ -736,6 +782,11 @@ def _dipnot_denetle(k: Kitap):
                         topla(x)
         elif b["tur"] == "baslik":
             topla(b["metin"])
+        elif b["tur"] == "paralel":
+            for o in b["ogeler"]:
+                topla(o[1])
+            topla(b["tr_baslik"])
+            topla(b["ar_baslik"])
     for c in cagrilar:
         if c not in k.dipnotlar:
             k.hatalar.append(f"[^{c}] dipnot çağrısı var ama '[^{c}]: …' tanımı yok")

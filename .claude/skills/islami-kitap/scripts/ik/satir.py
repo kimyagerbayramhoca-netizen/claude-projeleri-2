@@ -13,7 +13,7 @@ DESEN = re.compile(
     r"|\{kuran:(?P<kuran>[^}]*)\}"
     r"|\{ar:(?P<ar>[^}]*)\}"
     r"|\{\{(?P<dizin>[^}|]+)(?:\|(?P<dizinkey>[^}]+))?\}\}"
-    r"|\{(?P<saygi>sav|as|ra|rha|ram|rh|cc)\}"
+    r"|\{(?P<saygi>sav|as|rama|ra|rha|ram|rh|cc)\}"
     r"|\{lugat:(?P<lugat>[^}|]+)(?:\|(?P<lugatanlam>[^}]*))?\}"
 )
 LUGAT_RE = re.compile(r"\{lugat:([^}|]+)(?:\|([^}]*))?\}")

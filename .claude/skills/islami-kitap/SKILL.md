@@ -1,6 +1,6 @@
 ---
 name: islami-kitap
-description: "İslâmî kitabı baskıya hazır PDF (kesim payı, kesim işaretleri, gömülü yazı tipleri, sırtlı ve desenli dış kapak), düzenlenebilir Word (.docx), e-kitap (EPUB) ve düz metin (.txt) olarak dizer. Âyetler Medine Mushafı hattıyla, Arapçası, meali (9 Türkçe meal) ve istenirse okunuşu ile tilâvet kare kodu otomatik; lügatçe; hadis, âlim sözü, dua, şiir kutularda, kaynaklar dipnotta; Arapça metin ve Arapça dipnot desteği; içindekiler, dizin, künye, besmele sayfası. Kitap boyu (cep, roman/normal, A5, orta, büyük) ve cilt (karton/amerikan, iplik dikiş, sert kapak ciltli, tel dikiş, spiral) adıyla seçilir; kenar, forma ve kapak ölçüsü buna göre ayarlanır. Kullanıcı risâle, ilmihal, dua kitapçığı, vaaz derlemesi, şerh, tercüme, siyer gibi bir dinî kitap yazmak, dizmek, mizanpajlamak, matbaaya hazırlamak ya da elindeki metni (docx, pdf, txt) kitaplaştırmak istediğinde mutlaka kullan; 'kitap haline getir', 'baskıya hazırla', 'cilt boy', 'roman boy', 'kapak hazırla' dediğinde de."
+description: "İslâmî kitabı baskıya hazır PDF (kesim payı, gömülü yazı tipleri, sırtlı ve desenli dış kapak), Word (.docx), EPUB ve TXT olarak dizer; evde A4'e basılıp katlanacak kitapçık da çıkarır. Âyetler Medine Mushafı hattıyla, meali (9 Türkçe meal), okunuşu ve tilâvet kare kodu otomatik; hadis, söz, dua, şiir kutularda, kaynaklar dipnotta; lügatçe, içindekiler, dizin, künye. Klasik Arapça eserleri (Şâmile'den) iki dilli basar: sol sayfa Türkçe tercüme, sağ sayfa Arapça asıl metin. Kitap boyu (cep, roman, A5, orta, büyük) ve cilt (amerikan, iplik dikiş, sert kapak, tel dikiş, spiral) adıyla seçilir. Kullanıcı risâle, ilmihal, dua kitapçığı, vaaz derlemesi, şerh, tercüme, kırk hadis, siyer gibi bir dinî kitap yazmak, dizmek, mizanpajlamak, matbaaya hazırlamak, klasik bir eseri tercüme edip basmak ya da elindeki metni (docx, pdf, txt) kitaplaştırmak istediğinde mutlaka kullan; 'kitap haline getir', 'baskıya hazırla', 'roman boy', 'kapak hazırla', 'kitapçık yap', 'iki dilli' dediğinde de."
 ---
 
 # İslâmî Kitap: baskıya hazır PDF, Word, EPUB ve TXT
@@ -18,6 +18,8 @@ Ek imkânlar (künyeden açılır, ayrıntı `references/kaynak-bicimi.md`):
 - **Tilâvet kare kodu:** `ayet_karekod: evet` → âyet kutularının altında quran.com kare kodu; tek başına `[karekod https://… | açıklama]` satırı da olur.
 - **Lügatçe:** metinde `{lugat:kelime|anlamı}` → kelime metinde görünür, anlamı kitap sonundaki Lügatçe'ye alfabetik girer.
 - **Kapak deseni:** `kapak_desen: yildiz | sekizgen | gecme` → kapak zemininde geometrik İslâmî desen (varsayılan yalnız çerçeve dışında).
+- **İki dilli metin:** `::: paralel Türkçe başlık | Arapça başlık | kaynak` kutusu → PDF'te sol sayfada Türkçe, karşısındaki sağ sayfada Arapça; art arda kutular açılımlara yerleştirilir, sayfadan uzun olan paragraf paragraf bölünür, hiza basılı PDF'te denetlenir. Word'de iki sütun, EPUB/TXT'de alt alta.
+- **Evde basılan kitapçık:** `yap … --kitapcik` → `<ad>_kitapcik.pdf`: sayfalar A4 yatay yaprağa kitapçık sırasıyla ikişer yerleşir; çift taraflı (kısa kenardan çevir) basılıp ortadan katlanır, zımbalanır.
 
 Senin işin içeriği doğru ve kaynaklı yazmak, `kitap.md`'yi doldurmak ve betikleri çalıştırmaktır. Dizgiyi, âyet metnini ve meali betikler yapar.
 
@@ -37,7 +39,7 @@ Her zaman `python3 -I "$K" …` biçiminde çağır.
 | `yeni <klasör>` | Klasöre örnek `kitap.md` koyar: künye alanları açıklamalı, bütün kutu türlerinden örnek içerir. Yeni kitaba bu dosyadan başla. |
 | `boylar` | Kitap boylarını ve cilt türlerini açıklamalarıyla listeler. |
 | `denetle <kitap.md>` | Söz dizimi, âyet atıfları, dipnotlar, kaynaksız hadis, yazım birliği, elle yazılmış salavat, başlık sırası. `✗` kesin hatadır, derleme durur; `•` tek tek incelenir. |
-| `yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--onizleme]` | Denetler, sonra `cikti/` klasörüne üretir (varsayılan dört biçim). `--onizleme` seçili sayfaların küçük resimlerini `onizleme/` klasörüne koyar. |
+| `yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--kitapcik] [--onizleme]` | Denetler, sonra `cikti/` klasörüne üretir (varsayılan dört biçim). `--kitapcik` ayrıca A4'e (künyede `kitapcik_kagit: a4 \| letter \| a3`) evde basılacak kitapçık PDF'i yapar ve yazdırma ayarını söyler. `--onizleme` seçili sayfaların küçük resimlerini `onizleme/` klasörüne koyar. |
 | `kaynaklar <kitap.md>` | Hadis, âlim sözü, dua, alıntı ve şiirlerin listesini `cikti/kaynak-raporu.md` olarak çıkarır: Şâmile ile tek tek doğrulamak için. |
 | `kapak <kitap.md> [--sayfa N]` | Yalnız dış kapağı üretir (sayfa sayısını `cikti/` içindeki PDF'ten alır). |
 
@@ -63,6 +65,19 @@ Her kitabın ilk sayfasına, iç kapaktan önce, `assets/acilis.md` kendiliğind
 6. `yap kitap.md --kapak --onizleme` → önizleme resmini **Read ile aç ve bak**: bölüm başları, kutular, Arapça satırlar, dipnotlar, içindekiler. Taşan satır, boş kalan sayfa, yanlış yerde başlık varsa düzelt ve yeniden üret.
 7. **Teslim:** PDF, Word, EPUB, TXT ve kapak dosyalarını SendUserFile ile gönder (yoksa yolları yaz). Kısa özet: sayfa sayısı, boy, cilt, sırt kalınlığı, otomatik meal/okunuş kullanıldıysa hangisi, matbaa notları (`yap` çıktısındaki `not:` ve `•` satırları). Word dosyası açılınca "alanlar güncellensin mi?" sorusuna **Evet** denmesi gerektiğini söyle. EPUB doğrudan telefona/Kindle'a gönderilebilir.
 
+## Klasik eser tercümesi (Şâmile hattı)
+
+Kullanıcı bir klasik eseri (kırk hadis, metin, risâle, şerhten bölüm) tercümesiyle birlikte basmak isterse:
+
+1. **Metni Şâmile'den al.** `shamela_find` ile eseri bul (book_queries'e eserin Arapça adı, keywords'e ilk cümlesinden kısa bir ifade); `shamela_open_many` ile sayfaları sırayla aç. Arapçayı **harfi harfine** kopyala: düzeltme, tamamlama, ezberden ekleme yok. Aynı eserin birden çok neşri varsa birini seç ve bütün kitapta onda kal (harekeli neşir okunaklıdır, ama dizgi hatası varsa harekesizi yeğle). Neşrin sayfa linklerini not et.
+2. **Her birimi (hadis, fasıl, paragraf grubu) bir `::: paralel` kutusuna koy:** önce Arapça, `---`, sonra Türkçe. Kaynak: eser, numara ve neşrin sayfası (`Nevevî, *el-Erbaûn*, nr. 2 (Şâmile neşri, s. 48–51)`). Uzun birimlerde Arapça ve Türkçeyi **aynı sayıda paragrafa** böl; sayfaya sığmazsa betik paragraf çiftlerinden böler ve hiza korunur.
+3. **Tercümeyi sen yap:** metne sadık, sade Türkçe; anlamı açmak için eklediğin kelimeleri parantez içinde ver; salavat ve tarziye kısaltmalarla (`{sav}` `{ra}` `{rama}` …). Terimleri `{lugat:kelime|anlam}` ile Lügatçe'ye al. Rivayet bilgisini ("Buhârî ve Müslim rivayet etti") müellifin cümlesi olarak tercüme et, kendinden hüküm ekleme.
+4. **Künye:** `yazar:` müellif, `cevirmen:` kullanıcı verdiyse; `kunye_ek:` içine Arapça metnin neşri ve "Türkçe tercüme yapay zekâ yardımıyla hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir." satırı; `telif:` alanına uygun bir metin (klasik metin kamu malıdır; müellife telif yazılmaz). Ön kısma kısa bir "Bu kitapçık hakkında" (hangi neşir, nasıl tercüme edildi) koy; müellif hakkında kaynaksız bilgi yazma.
+5. `yap kitap.md --kapak --kitapcik --onizleme`; önizlemede her Türkçe sol sayfanın kendi Arapçasının karşısında durduğunu gör (`not: iki dilli düzen: …` satırı). `kaynaklar` raporu iki dilli kutuları da listeler.
+6. Teslimde tercümenin uzman kontrolünden geçmesi gerektiğini açıkça söyle.
+
+Hazır örnek (Nevevî, el-Erbaûn, ilk beş hadis): `assets/sablon/iki-dilli.md`; yeni kitabı bundan başlatabilirsin.
+
 ## İçerik kuralları (vazgeçilmez)
 
 Bu kurallar kitabın güvenilirliği içindir; okuyucu basılı kitaptaki âyet ve hadisi kaynak kabul eder.
@@ -72,7 +87,7 @@ Bu kurallar kitabın güvenilirliği içindir; okuyucu basılı kitaptaki âyet 
 - **Okunuş:** âyet okunuşunu elle yazma; `okunus` seçeneği yayımlanmış çeviriyazıyı getirir. Hadis ve dua okunuşu (`Okunuşu:` satırı) kaynaktaki Arapçadan dikkatle yazılır ve kullanıcıya gözden geçirmesi söylenir.
 - **Hadis:** Arapça metni ezberden yazma. Şâmile aracı (`shamela_find`) ya da güvenilir bir kaynaktan bul, kaynağını (kitap, bab, numara) aynen yaz. Bulamazsan Arapçayı koyma, Türkçesini kaynağıyla ver (denetim bunu `•` olarak hatırlatır). **Kaynaksız hadis kutusu derlenmez.** Sıhhat hükmü (sahih, hasen, zayıf) ancak kaynakta yazıyorsa ve kimin hükmü olduğuyla birlikte verilir. Uydurma ya da kaynağı bulunamayan söz hadis diye yazılmaz.
 - **Âlim sözü ve alıntı:** sözü söyleyene, kaynağı nakledene göre ver (`::: soz Fudayl b. İyâz | İbn Receb, Câmiu'l-ulûm, I, 72`). Kaynağı doğrulanamayan söz "rivayet edilir" diye bile kitaba girmez; kullanıcıya bildirilir.
-- **Salavat ve dualar** elle değil kısaltma ile: `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rh}` `{cc}`. Hepsi künyedeki `saygi_bicimi`'ne göre aynı biçimde basılır (s.a.v. / açık yazım / ﷺ).
+- **Salavat ve dualar** elle değil kısaltma ile: `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rama}` `{rh}` `{cc}`. Hepsi künyedeki `saygi_bicimi`'ne göre aynı biçimde basılır (s.a.v. / açık yazım / ﷺ).
 - **Yazım birliği:** bir kelime kitap boyunca tek türlü yazılır (Buhârî/Buhari, Kur'ân/Kuran karışmaz); denetim karışanları listeler. Kullanıcının metnini aktarıyorsan onun tercihi esastır.
 - Kitaba kaynakta olmayan âyet, hadis, tarih, sayı ekleme. Yazdırma işinde (konu verilip kitap istendiğinde) her nakli kaynağıyla yaz.
 

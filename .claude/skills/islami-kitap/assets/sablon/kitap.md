@@ -43,6 +43,7 @@ kapak_desen: yildiz     # yildiz (hâtem) · sekizgen · gecme · yok — kapak 
 kapak_desen_alani: kenar  # kenar (yalnız çerçeve dışı bant) | tam
 kagit_gramaj: 70
 kagit_hacim: 1.25       # 1.0 ince kâğıt · 1.25 1. hamur · 1.5–2.0 kitap kâğıdı (enso, şamua)
+kitapcik_kagit: a4      # yap --kitapcik: evde basılacak kitapçığın kâğıdı (a4 | letter | a3)
 # sert kapakta:  mukavva: 2.5 · katlama_payi: 15 · oluk: 7 · somiz: hayır (evet → şömiz de üretilir)
 ---
 

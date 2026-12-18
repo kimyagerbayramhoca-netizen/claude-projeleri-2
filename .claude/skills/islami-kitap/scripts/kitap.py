@@ -5,7 +5,7 @@
 Kullanım:
   python3 -I kitap.py yeni <klasör>                 # örnek kitap.md ile yeni çalışma klasörü
   python3 -I kitap.py denetle <kitap.md>            # yalnızca denetim (âyetleri de çözer)
-  python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--onizleme] [--zorla]
+  python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--kitapcik] [--onizleme] [--zorla]
   python3 -I kitap.py kapak <kitap.md> [--sayfa N]  # dış kapak (ön + sırt + arka, kesim paylı)
 
 Çıktılar kitap.md'nin yanındaki cikti/ klasörüne yazılır.
@@ -146,6 +146,14 @@ def komut_yap(a):
                     f"{'kapak resimli' if bilgi['kapak'] else 'kapaksız'})")
         for nt in bilgi["notlar"]:
             ozet.append(f"       not: {nt}")
+    if a.kitapcik:
+        from ik import kitapcik
+        hedef = cikti / f"{ad}_kitapcik.pdf"
+        bilgi = kitapcik.uret(k, hedef, k.meta.get("kitapcik_kagit") or "a4", k.meta.get("kitapcik_deste") or 0)
+        ozet.append(f"Kitapçık: {hedef}  ({bilgi['sayfa']} sayfa → {bilgi['kagit']} yaprak {str(k.meta.get('kitapcik_kagit') or 'a4').upper()}, "
+                    f"katlanınca {bilgi['kitap_olcu'][0]}×{bilgi['kitap_olcu'][1]} mm"
+                    + (f", {bilgi['deste']} deste" if bilgi["deste"] > 1 else "") + ")")
+        ozet.append("       yazdırırken: çift taraflı, KISA kenardan çevir, gerçek boyut (%100); yaprakları sırayla üst üste koyup ortadan katla, sırttan zımbala")
     if a.kapak:
         from ik import kapak
         sayfa = pdf_bilgi["sayfa"] if pdf_bilgi else None
@@ -222,12 +230,16 @@ def komut_kaynaklar(a):
     k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
     turler = {"hadis": "Hadis", "soz": "Söz", "dua": "Dua", "alinti": "Alıntı", "siir": "Şiir"}
     satirlar = []
+    kisa = lambda s, n=70: (s[:n] + "…") if len(s) > n else s  # noqa: E731
     for b in k.bloklar:
+        if b["tur"] == "paralel":  # iki dilli kutu: Arapça asıl metin kaynağıyla doğrulanır
+            satirlar.append((str(b["satir"]), "İki dilli metin", duz(b.get("tr_baslik") or "", k),
+                             kisa(" ".join(b["ar"])), kisa(duz(" ".join(b["tr"]), k)), b.get("kaynak") or ""))
+            continue
         if b["tur"] != "kutu" or b["kutu"] not in turler:
             continue
         ar = " ".join(o[1] for o in b["ogeler"] if o[0] == "ar")
         tr = " ".join(o[1] if isinstance(o[1], str) else " / ".join(o[1]) for o in b["ogeler"] if o[0] in ("tr", "misra", "beyit"))
-        kisa = lambda s, n=70: (s[:n] + "…") if len(s) > n else s  # noqa: E731
         yer = "açılış" if b["kisim"] == "acilis" else str(b["satir"])
         satirlar.append((yer, turler[b["kutu"]], duz(b.get("baslik") or "", k), kisa(ar), kisa(duz(tr, k)), b.get("kaynak") or ""))
     cikti = yol.parent / "cikti"
@@ -249,7 +261,7 @@ def komut_kaynaklar(a):
     for r in satirlar:
         sayim[r[1]] = sayim.get(r[1], 0) + 1
     print(f"Rapor: {rapor}")
-    print("  " + (", ".join(f"{v} {a.lower()}" for a, v in sayim.items()) or "doğrulanacak nakil yok"))
+    print("  " + (", ".join(f"{v} {a.replace('İ', 'i').lower()}" for a, v in sayim.items()) or "doğrulanacak nakil yok"))
     kaynaksiz = [r for r in satirlar if not r[5] and r[1] != "Şiir"]
     if kaynaksiz:
         print(f"  • {len(kaynaksiz)} nakilde kaynak yazılmamış: satır " + ", ".join(r[0] for r in kaynaksiz))
@@ -277,6 +289,7 @@ def main():
     b.add_argument("--bicim", default="pdf,docx,txt,epub")
     b.add_argument("--kapak", action="store_true")
     b.add_argument("--onizleme", action="store_true")
+    b.add_argument("--kitapcik", action="store_true", help="evde yazdırmak için A4'e 2'li kitapçık PDF'i de üret")
     b.add_argument("--zorla", action="store_true")
     b.add_argument("--cevrimdisi", action="store_true")
     b.set_defaults(f=komut_yap)
