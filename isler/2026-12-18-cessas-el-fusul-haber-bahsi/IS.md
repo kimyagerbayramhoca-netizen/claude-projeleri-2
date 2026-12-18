@@ -3,27 +3,20 @@ baslik: Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 durum: aktif
 baslangic: 2026-12-18
 guncelleme: 2026-12-18
-etiketler: kitap,tercume,usul,musteri
+etiketler: kitap,tercume,usul,kisisel
 ---
 
 # Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 
 ## Amaç
-Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı eserinin yalnız **haber/rivayet (hadis usulü) bahsini** Arapçasıyla birlikte Türkçeye tercüme edip, müşteriye **baskıya hazır iki dilli kitap** (sol sayfa Türkçe, sağ sayfa Arapça) olarak teslim etmek.
+Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı eserinin yalnız **haber/rivayet (hadis usulü) bahsini** Arapçasıyla birlikte Türkçeye tercüme edip, kullanıcının **kendi kullanımı için** (satış değil) **baskıya hazır iki dilli kitap** (sol sayfa Türkçe, sağ sayfa Arapça) olarak teslim etmek.
 
 ## Teslim edilecekler
-- [ ] Teklif (T-2026-NNN), müşteri onayı
-- [ ] Arapça metin: Şâmile neşrinden harfi harfine, bab bab (`notlar/` değil, depo dışı `kaynaklar/`)
+- [ ] Arapça metin: Şâmile neşrinden harfi harfine, bab bab (`kitap/` içindeki kaynak dosyalarda)
 - [ ] Türkçe tercüme (ağır metin yöntemi) + `tercume-notlari.md` + tahlil raporu
 - [ ] Baskıya hazır PDF (orta boy, amerikan cilt, kesim paylı, gömülü yazı tipi)
 - [ ] Dış kapak PDF'i (sırt kalınlığı sayfa sayısından)
-- [ ] `teslim-kontrolu` kapısı geçti (çıkış 0)
-- [ ] Teslim tutanağı
-
-## Ticari bilgiler
-<!-- Satılan işte doldurulur (teklif-ve-teslim skill'i). Yalnız no, tarih, durum. Tutar, müşteri adı ve kişisel veri yazılmaz (depo herkese açık). -->
-| Belge | No | Tarih | Durum |
-|---|---|---|---|
+- [ ] Son kalite kontrolü (`kitap.py denetle` + `tahlil`; isteğe bağlı `teslim-kontrolu`)
 
 ## Bu işe özel kurallar
 - **Kapsam yalnız haber bahsi:** 3. cilt s. 31 "Bâbü'l-kelâm fi'l-ahbâr" ile başlar, s. 214'te biter (s. 215 "Ef'âlü'n-Nebî" babı kapsam dışı). Öncesi ve sonrası (nesih, şerâi', ef'âl, icmâ…) çevrilmez.
@@ -32,8 +25,8 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - **İki cilt:** 1. cilt 3/31–3/112 (haberin kısımları, mütevâtir, haber-i vâhidin mûcebi); 2. cilt 3/113–3/214 (haber-i vâhidin kabul şartları, mürsel, ziyadeler, rivayet yolları, râvinin muhalefeti). Bölme yeri ilk dizgiden sonra sayfa dengesine göre kesinleşir.
 - **İzah katmanı var:** her iki dilli bölümün ardına `::: izah` (Ne yapıyor? / Akış / Kilit kavramlar / Neden önemli?); görüşler sahibine nispet, kaynaksız okuma "bize göre".
 - Boy: **orta**, cilt: **amerikan**. Biçim: yalnız baskıya hazır PDF + dış kapak (Word/EPUB/sesli/web istenmedi).
-- Müşteriye satılan iş: `ciktilar/`, `kaynaklar/`, `teklif/`, `teslim/` depoya girmez (klasördeki `.gitignore`). IS.md'ye tutar ve müşteri adı yazılmaz; müşteri "Vakıf-M" diye anılır.
-- Künyede: "Türkçe tercüme yapay zekâ yardımıyla hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir." Teslimde uzman kontrolü gerektiği açıkça söylenir.
+- **Kişisel iş, satış yok:** teklif ve teslim tutanağı hazırlanmaz. Kaynak dosyalar (`kitap/*.md`, `tercume-notlari.md`, raporlar) depoda tutulur; derlenen PDF'ler (`kitap/*/cikti/`) ve `.onbellek/` büyük olduğu için depoya girmez, kullanıcıya dosya olarak gönderilir ve Drive'a yüklenir. Arapça metin klasik eser olduğundan kamu malıdır.
+- Künyede: "Türkçe tercüme yapay zekâ yardımıyla hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir." Bitişte uzman kontrolü gerektiği açıkça söylenir.
 
 ## Bağlam ve kaynaklar
 - Şâmile: *el-Fusûl fi'l-usûl*, kitap no 676 (4 cilt; Kuveyt Evkaf neşri sayfalamasıyla). Haber bahsi: [3/31, sayfa 665](https://shamela.ws/book/676/665) → [3/214, sayfa 811](https://shamela.ws/book/676/811). Sonraki bab: [3/215 Ef'âlü'n-Nebî](https://shamela.ws/book/676/812).
@@ -45,22 +38,23 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 |---|---|---|
 | 2026-12-18 | Kapsam: 3/31 "Bâbü'l-kelâm fi'l-ahbâr" – 3/214 (Ef'âl babından önce) | Kullanıcı yalnız haber/rivayet kısmını istedi; eserde bu bahis bu sayfalar arasında |
 | 2026-12-18 | Orta boy, amerikan cilt; yalnız PDF + kapak | Kullanıcının seçimi |
-| 2026-12-18 | Müşteri vakıf; belge.py'de `tur: sirket` (özel hukuk tüzel kişisi) seçilecek, yetki maddesi konmayacak | belge.py'de vakıf türü yok; vakıf kamu kurumu değil, tacir olmayabilir (HMK 17) |
+| 2026-12-18 | İş satış değil, kullanıcının kendisi için; teklif/tutanak yok, kaynaklar depoda | Kullanıcı açıkça belirtti (ilk cevaptaki "müşteriye teslim" ve "vakıf" seçimleri geçersiz) |
 | 2026-12-18 | İzah katmanı eklenecek; iki cilt | Kullanıcının seçimi |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
 |---|---|---|
 | 2026-12-18 | İş açıldı; Şâmile'de eser (no 676) bulundu, haber bahsinin sınırları tespit edildi (3/31–3/214); klasör `.gitignore`'u yazıldı | Opus (ana oturum) |
+| 2026-12-18 | İş kişisel kullanım olarak yeniden düzenlendi: ticari bölüm ve teklif adımları kaldırıldı, `.gitignore` yalnız derleme çıktılarını dışlayacak şekilde değişti | Opus (ana oturum) |
 
 ## Sıradaki adımlar
-1. Kullanıcıdan teklif bilgileri: ücret/fiyatlama, teslim tarihi, sağlayıcı (kullanıcının kendi) bilgileri.
-2. `teklif-ve-teslim` ile teklif (önce `isler/_saglayici.json`), teslim kapısından geçir, kullanıcıya gönder.
-3. Teklif onayından sonra: Arapça metni bab bab Şâmile'den al (`kaynaklar/`), ilk babı tercüme edip örnek sayfa dizgisini müşteriye göster (üslup onayı).
+1. `kitap.py kontrol`, sonra `kitap.py yeni kitap/cilt1` ve `kitap/cilt2`; künye (orta boy, amerikan, `sozluk`, `kunye_ek`, iki dilli ayarlar).
+2. `references/agir-metin.md`'yi oku; 1. babın (3/31–3/34) Arapçasını Şâmile'den harfi harfine al, tahlil + tercüme + izah yap, `denetle` ve `yap --onizleme` ile örnek sayfaları kullanıcıya göster (üslup onayı).
+3. Onaydan sonra bab bab devam; her oturum sonunda IS.md'ye hangi sayfaya kadar gelindiğini yaz.
 
 ## Açık sorular
-- Ücret ve ödeme planı; teslim tarihi.
-- Kapakta/künyede yayıncı adı, ISBN, çevirmen/editör adı kim olacak?
+- Künye: yayıncı adı, ISBN (varsa), çevirmen/editör adı ne yazılacak? (Bilinmezse boş kalır.)
+- Bitiş için hedef tarih var mı?
 
 ## Elle kontroller
 <!-- teslim-kontrolu raporundaki ELLE satırları buraya eklenir; yalnız gerçekten yapılan kontrol [x] olur. -->

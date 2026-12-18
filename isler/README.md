@@ -7,7 +7,7 @@ Bu dizin `python3 .claude/skills/is-yonetimi/scripts/is.py dizin` ile otomatik �
 
 | Durum | İş | Son güncelleme | Etiketler |
 |---|---|---|---|
-| 🟢 Aktif | [Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı](2026-12-18-cessas-el-fusul-haber-bahsi/IS.md) | 2026-12-18 | kitap,tercume,usul,musteri |
+| 🟢 Aktif | [Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı](2026-12-18-cessas-el-fusul-haber-bahsi/IS.md) | 2026-12-18 | kitap,tercume,usul,kisisel |
 | 🟡 Beklemede | [PCB tasarım skill'inin onarımı](2026-12-18-pcb-tasarim-skillinin-onarimi/IS.md) | 2026-12-18 | pcb, skill, kicad |
 | ✅ Tamamlandı | [Çok modelli çalışma düzeni (Haiku + Sonnet + Opus)](2026-12-18-cok-modelli-calisma-duzeni-haiku-sonnet/IS.md) | 2026-12-18 | altyapi, claude-code |
 | ✅ Tamamlandı | [En yararlı 10 skill seçimi](2026-12-18-en-yararli-10-skill-secimi/IS.md) | 2026-12-18 | skill, arastirma |
