@@ -107,7 +107,7 @@ Test pedleri alt yüzdedir: TP1–TP20. Etiketler serigrafide (GND, 3V3, EN, IO9
 | `proje.kicad_pro/.kicad_pcb/.kicad_sch` | KiCad 7+ proje (kütüphaneler `MX1608_BMS.*`, 3D modeller `MX1608_BMS.3dshapes`) |
 | `gerber/` | F_Cu, In1_Cu, In2_Cu, B_Cu, F/B_Mask, F/B_SilkS, F_Paste, Edge_Cuts + `proje.drl` (Excellon) |
 | `BOM.csv` | 72 satır / 138 parça (Designator, Value, Footprint, MPN, LCSC, Quantity, Description) |
-| `CPL.csv` | 127 SMD parça (JLC formatı) |
+| `CPL.csv` | 129 SMD parça (JLC formatı) |
 | `montaj_ust.pdf`, `montaj_alt.pdf`, `sema.pdf` | Montaj çizimleri ve şema |
 
 Diğer notlar:
@@ -184,3 +184,11 @@ Diğer notlar:
   - BQ25798 VBUS / PMID / SYS 100 nF kondansatörleri pine 0.44–1.44 mm.
 - **H-köprü FET'leri (Q3–Q7) dren pedinde termal via yok.** Dren netleri (VSYS, M1A, M1B) üst katmanın geniş dökümlerinde; alt katmanda aynı net bakırı olmadığı için via ısıyı taşıyamaz. Hesap (8 A, VGS 5 V, 100 °C RDS): FET başına ≈ 0.6 W, Tj ≈ 70–75 °C (40 °C ortam). Motor çıkışındaki 2.1 mm boğazlar kısa (< 3 mm); 8 A'de ≈ 30 mW, ihmal edilebilir.
 
+## 9. CPL düzeltmesi (2026-12-18)
+
+- `NTC1` (FET bölgesi, BMS TS) ve `NTC2` (kart NTC'si, JP2 1-2 fabrika ayarı) BOM'da ve SMD olduğu hâlde `CPL.csv`'de yoktu; JLC dizgide bu iki parçayı yerleştirmeyecekti. CPL'ye eklendi (10k NTC B3380, R_0603, NCP18XH103F03RB, LCSC C77131):
+  - NTC1: X 54.5000 mm, Y 25.3000 mm, Top, 0°
+  - NTC2: X 18.6000 mm, Y 10.6000 mm, Top, 0°
+- Konumlar kart dosyasından alındı; diğer 127 satırla aynı orijin (X = x − 100, Y = 160 − y). R_0603 için dönüş düzeltmesi gerekmez. CPL artık 129 SMD parça.
+- Kök neden: CPL üreteci parçaları önek listesiyle süzüyordu ve `NTC` öneki listede yoktu.
+- Gerber, delik, BOM, kart ve şema dosyaları değişmedi.

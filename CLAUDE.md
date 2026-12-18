@@ -8,6 +8,7 @@ Kullanıcının her işi `isler/<YYYY-AA-GG>-<kisa-ad>/` klasöründe, kendi `IS
 
 - Yeni bir iş başlıyorsa önce iş klasörünü aç (`is-yonetimi`); tek soruluk sohbetler ve bu depo altyapısındaki küçük ayarlar için klasör açma.
 - Kullanıcı bir işten söz ediyorsa ya da "devam" diyorsa önce o işin `IS.md`'sini oku. Oradaki "Bu işe özel kurallar" bu dosyadaki genel kurallardan önce gelir.
+- **Müşteriye ya da satışa giden hiçbir çıktı `teslim-kontrolu` kapısından geçmeden teslim edilmez.** Yazılım işleri `yazilim-isi` akışıyla yürür.
 - Bir işte çalıştığın her oturumun sonunda `IS.md`'yi güncelle (ilerleme günlüğü, kararlar, sıradaki adımlar) ve dizini yenile. Bütün işlerin listesi: `isler/README.md`.
 
 ## Çok modelli çalışma: Haiku + Sonnet + Opus
