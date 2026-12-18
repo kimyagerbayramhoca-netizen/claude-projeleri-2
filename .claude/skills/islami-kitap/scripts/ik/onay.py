@@ -20,6 +20,10 @@ Bir kısım onaysızsa ya da onaydan sonra değiştiyse kitap TASLAK sayılır:
   - PDF'in (ve kitapçığın) her sayfasına soluk "TASLAK" filigranı basılır, dış kapağa "TASLAK" şeridi konur;
   - bütün biçimlerde (PDF, Word, EPUB, web, TXT, sesli) ön kısmın başına bir uyarı kutusu girer.
 Onayı yalnız uzmanın kendisi ya da kullanıcı (uzmanın onayını bildirerek) `kitap.py onay … --kaydet` ile yazar.
+
+Uzman bulunamıyorsa kullanıcı künyeye `uzman_onayi: yok` yazar: bu, kitabın uzman onayı olmadan yayımlanacağına dair
+bilinçli bir beyandır. TASLAK işareti basılmaz; fakat okuyucu bunu bilmelidir: künye notlarında (`kunye_ek`) uzmanın
+gözden geçirmediğini söyleyen bir cümle yoksa, standart beyan cümlesi künyeye otomatik eklenir. Onay kaydı uydurulmaz.
 """
 import datetime
 import hashlib
@@ -29,11 +33,28 @@ from pathlib import Path
 
 ONAY_ADI = "onay.yaml"
 GEREKLI = {"gerekli", "evet", "true", "zorunlu"}
+YOK = {"yok", "hayır", "hayir", "false", "no"}
+BEYAN = "Bu kitap bir uzman tarafından gözden geçirilmemiştir; hata görenlerin bildirmesi rica olunur."
+# "uzman ... gözden geçirilmemiş / incelenmemiş / onaylanmamış / okunmamış" gibi bir olumsuz beyan
+BEYAN_RE = re.compile(r"uzman\w*[^.;]*?(geçirilmemi|incelenmemi|onaylanmamı|okunmamı|bakılmamı|denetlenmemi)",
+                      re.IGNORECASE)
 
 
 def gerekli_mi(k):
     v = k.meta.get("uzman_onayi")
     return v is True or str(v or "").strip().lower() in GEREKLI
+
+
+def yok_mu(k):
+    v = k.meta.get("uzman_onayi")
+    return v is False or str(v or "").strip().lower() in YOK
+
+
+def beyan_var_mi(k):
+    ek = k.meta.get("kunye_ek") or []
+    if isinstance(ek, str):
+        ek = [ek]
+    return any(BEYAN_RE.search(str(x)) for x in ek)
 
 
 def _ozet(*parcalar):
@@ -119,6 +140,13 @@ def uygula(k):
     """kaynak.oku sonunda çağrılır: onay gerekiyorsa durumu hesaplar, taslaksa uyarı kutusunu ekler."""
     k.taslak = False
     k.onay = []
+    if yok_mu(k):
+        if not beyan_var_mi(k):
+            ek = k.meta.get("kunye_ek") or []
+            k.meta["kunye_ek"] = ([ek] if isinstance(ek, str) else list(ek)) + [BEYAN]
+            k.uyarilar.append("künye: uzman_onayi: yok, fakat künye notlarında uzmanın gözden geçirmediğini söyleyen "
+                              "bir cümle yok; standart beyan künyeye eklendi: " + BEYAN)
+        return
     if not gerekli_mi(k):
         return
     k.onay = durumlar(k)

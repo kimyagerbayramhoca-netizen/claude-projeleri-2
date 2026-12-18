@@ -130,6 +130,13 @@ Onaydan sonra kısımda tek harf değişse özet tutmaz ve onay düşer. Bir kı
 
 **Claude onay yazmaz.** `--kaydet`, yalnız kullanıcı bir uzmanın o kısmı onayladığını açıkça söylediğinde ve uzmanın adıyla çalıştırılır. Claude'un kendi denetimi ya da denetim ajanının sonucu onay sayılmaz.
 
+**Uzman yoksa: `uzman_onayi: yok`.** Kullanıcı uzman bulamadığını söyler ve kararı Claude'a bırakırsa onay kaydı uydurulmaz; künyeye `uzman_onayi: yok` yazılır. Bu, kitabın uzman onayı olmadan yayımlanacağına dair açık bir beyandır:
+
+- TASLAK filigranı, şerit ve uyarı kutusu basılmaz.
+- Okuyucu durumu bilmelidir. Künye notlarında (`kunye_ek`) "uzman tarafından gözden geçirilmemiştir" türünden bir cümle yoksa standart beyan künyeye otomatik eklenir ve `denetle` bunu bildirir. Kendi cümlenizi yazmak daha iyidir: neyin nasıl hazırlandığını (yapay zekâ yardımı, karşılaştırılan kaynaklar, bağımsız denetim) ve uzmanın bakmadığını söyleyin, hata bildirimi isteyin. "Bu Kitapçık Hakkında" metninde de aynı durum bir cümleyle söylenmelidir.
+- `{tereddut:}` notları baskıda görünmez. Uzman bakmayacağı için her tereddüt, yayımlamadan önce kaynaklarda bir kez daha aranır. Çözülürse dipnotla kaynağıyla yazılır. Çözülmezse okuyucuya görünen bir nota çevrilir: "bu cümle iki türlü okunabilir: …; tercümede birincisi seçildi". Not, iki dilli kutuya sığmazsa izahın ilgili maddesine konur. Böylece okuyucu, uzmanın vereceği kararı kendisi verebilir.
+- Sonradan bir uzman bulunursa künye `gerekli` yapılır ve onay kaydı normal işler.
+
 ## Sınırlar
 
 - İktibas taraması dört kelimenin altını yakalamaz. Kalıplaşmış ifadeler (`على كل شيء قدير`) çok yerde geçer; bunlar telmih olabilir, iktibas olmayabilir.

@@ -43,7 +43,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `ayet_karekod` | `evet` → her âyet kutusunun altına tilâvet kare kodu (quran.com, o âyetler); EPUB'da bağlantı, TXT'de adres |
 | `lugatce`, `lugatce_baslik` | `{lugat:…}` işaretlerinden kitap sonuna Lügatçe (evet; başlık "Lügatçe") |
 | `sozluk` | Ağır metin tercümesinde `tahlil` komutunun yükleyeceği terim sözlükleri: `[kelam, fikih, usul, mantik, belagat]` içinden seçilir (`kaliplar` her zaman yüklenir). Boşsa hepsi. Kitap klasöründeki `sozluk.yaml` ortak sözlüğün önüne geçer; biçimi `references/agir-metin.md`'de |
-| `uzman_onayi` | `gerekli` yazılırsa her iki dilli kısım ve her izah (ikisi yoksa her `#` bölüm) uzman onayı bekler; onaysız kısım varken bütün çıktılara TASLAK işareti basılır (`kitap.py onay`; ayrıntı `references/agir-metin.md` § Kontrol noktaları) |
+| `uzman_onayi` | `gerekli` yazılırsa her iki dilli kısım ve her izah (ikisi yoksa her `#` bölüm) uzman onayı bekler; onaysız kısım varken bütün çıktılara TASLAK işareti basılır (`kitap.py onay`; ayrıntı `references/agir-metin.md` § Kontrol noktaları). Uzman yoksa `yok` yazılır: TASLAK işareti basılmaz, künyede uzmanın gözden geçirmediğini söyleyen cümle yoksa standart beyan otomatik eklenir |
 | `muellif_kisa` | İzahta müellifi anan kısa ad (ör. `Gazâlî`); boşsa yazarın son kelimesi. `tahlil`'in müellife nispet taraması kullanır |
 | `yazim` | Sûre adları: `diyanet` (Âl-i İmrân 3/7) ya da `sade` (Al-i Imran 3/7) |
 | `saygi_bicimi` | `{sav}` vb.: `kisaltma` (s.a.v.), `acik` (sallallâhu aleyhi ve sellem), `arapca` (ﷺ) |

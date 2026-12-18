@@ -11,7 +11,7 @@ Bu notlar, `kitap.md`'deki *el-Mustasfâ* girişinin nasıl tercüme edildiğini
 
 Karşılaştırılan kitapların görüşleri Şâmile sayfa linkleriyle verilmiştir. Burada yazılan her görüş sahibine aittir; tercüman taraf tutmamıştır.
 
-**Durum:** Deneme. Tercüme ve izahlar bir uzman tarafından gözden geçirilmeden yayımlanmamalıdır. Açık tereddütler en alttaki listededir.
+**Durum:** Deneme. Uzman bulunamadı; kullanıcının kararıyla kitap uzman onayı olmadan yayımlanır (`uzman_onayi: yok`). Bu durum künyede ve "Bu Kitapçık Hakkında"da okuyucuya açıkça söylenir. Üç tereddüt okuyucuya görünen notlara çevrildi (8. bölüm).
 
 ## Metin ve kapsam
 
@@ -99,7 +99,7 @@ Karşılaştırılan kitapların görüşleri Şâmile sayfa linkleriyle verilmi
 
 Bu sırada tarayıcıda bir eksik görüldü ve düzeltildi. Kitabın sözlüğü, ortak sözlükteki bir terimi yalnız ilk Arapça biçimi aynıysa geçersiz kılıyordu. Örneğin kelâm sözlüğündeki "حادث، محدث، حدوث" terimi, kitabın "محدث" kaydına rağmen işlemeye devam ediyordu. Artık ortak her yazılış, ortak terimden alınıp kitabın terimine veriliyor.
 
-Son tarama (beş kısım): 37 birim, 181 eşleşme, 0 karşılıksız, 3 tereddüt. Yeni tutarsızlık: خاص ("özel" ve "husûsî/hâs"), bağlama göre bilinçli. Kalan uyarıların hepsi bilinçli:
+Son tarama (beş kısım): 37 birim, 181 eşleşme, 0 karşılıksız, 3 tereddüt (sonradan üçü de okuyucuya görünen notlara çevrildi; güncel tarama 0 tereddüt, bk. 8. bölüm). Yeni tutarsızlık: خاص ("özel" ve "husûsî/hâs"), bağlama göre bilinçli. Kalan uyarıların hepsi bilinçli:
 
 - **2 tutarsız:**
   - محدث: eş yazım.
@@ -199,15 +199,16 @@ Açık kalan: Denetçi, Tâceddîn'in İbnü's-Salâh'a *Ref'u'l-hâcib*'de de c
 
 **Kontrol noktaları.** Denetimden sonra izahlar için üç makine kontrolü ve bir onay kaydı kuruldu (`references/agir-metin.md` § Kontrol noktaları):
 
-- **Kaynak defteri** (`kaynak-defteri.yaml`): 18 kayıt. Her izah atfının dayandığı Arapça cümle ve Şâmile linki içinde. Sekiz kayıtta söz başkasınındır ve `soyleyen` ile işaretlendi: Şeyh Takıyyüddîn, Râzî, iman ehlinden, Yûsuf ed-Dımaşkî ve İmâdüddîn İbn Yûnus, İbnü's-Salâh (iki kayıt), Takıyyüddîn es-Sübkî, güvenilir kimseler. Bu defter denetim öncesi metne uygulandı. Sonuç: Semerkandî ve Sübkî atıflarındaki sayfa farkı kesin hata olarak yakalandı. Sübkî paragrafının söyleyeni ve İbnü's-Salâh'ın râvisi de uyarı olarak yakalandı.
+- **Kaynak defteri** (`kaynak-defteri.yaml`): 18 kayıt (sonradan Kâtib Çelebi kaydıyla 19). Her izah atfının dayandığı Arapça cümle ve Şâmile linki içinde. Sekiz kayıtta söz başkasınındır ve `soyleyen` ile işaretlendi: Şeyh Takıyyüddîn, Râzî, iman ehlinden, Yûsuf ed-Dımaşkî ve İmâdüddîn İbn Yûnus, İbnü's-Salâh (iki kayıt), Takıyyüddîn es-Sübkî, güvenilir kimseler. Bu defter denetim öncesi metne uygulandı. Sonuç: Semerkandî ve Sübkî atıflarındaki sayfa farkı kesin hata olarak yakalandı. Sübkî paragrafının söyleyeni ve İbnü's-Salâh'ın râvisi de uyarı olarak yakalandı.
 - **Müellife nispet taraması** (`tahlil`): Denetim öncesi metinde 5 satır buldu. "Ağaç" iki yerde geçiyordu, "mantık" da iki yerde; ikisi de denetçi bulgusuydu. "Sıfatları" ise yeni bir bulguydu: Gazâlî burada أوصاف der. Bu sonuncusu "vasıflar" diye düzeltildi. Ayrıca bir cümlede Gazâlî'nin kıyası "bir sonraki kısımda" saydığı açıkça yazıldı. Güncel metinde tarama boş. "Teşbih" bilinçli tasvir kelimesi olarak `sozluk.yaml`'da `izah_serbest`'e yazıldı.
-- **Uzman onayı:** Künyeye `uzman_onayi: gerekli` yazıldı. 12 kısmın (6 tercüme, 6 izah) hiçbiri onaylı değil. Bu yüzden PDF, kitapçık ve kapak TASLAK işaretli çıkar.
+- **Uzman onayı:** Önce künyeye `uzman_onayi: gerekli` yazıldı ve çıktılar TASLAK işaretli çıktı. Kullanıcı uzman bulamayacağını bildirince sahte onay kaydı yazılmadı; künye `uzman_onayi: yok` yapıldı. Künye notu artık tercümenin yapay zekâ yardımıyla hazırlandığını, bağımsız bir yapay zekâ denetiminden geçtiğini ve bir uzmanın gözden geçirmediğini söyler, hata bildirimi ister. TASLAK işareti kalktı.
 
-## 8. Açık tereddütler (3)
+## 8. Tereddütler: okuyucuya gösterildi (3)
 
-1. **Kitabın başı, "el-mukaddimetü lehâ":** Zamir "kutuplar"a mı gidiyor, usûl ilmine mi? Metin "(kutuplar) için" diye çevrildi.
-2. **Mertebe ¶2, "bi'l-envâ' ev bi'l-a'râz":** Bu bir soru mu ("türlerle mi yoksa arazlarla mı"), yoksa bir taksim mi ("kimi türlerle, kimi arazlarla")? Metin soru okumasıyla çevrildi.
+Uzman bakmayacağı için üç tereddüt Şâmile'de yeniden arandı. Usûl kitaplarında ve *el-Mustasfâ* üzerine yazılanlarda bu cümleleri doğrudan açıklayan bir yer bulunamadı. Bu yüzden `{tereddut:}` işaretleri kaldırıldı ve her biri iki okumasıyla birlikte okuyucuya gösterildi:
 
-3. **Mukaddimeyle ilgisi ¶5, "isticrârü'l-usûl ile'l-fürû'":** "usûl" kelâm, "fürû" usûl-i fıkıh mı? Metin lafzen çevrildi.
+1. **Kitabın başı, "el-mukaddimetü lehâ":** Zamir "kutuplar"a mı gidiyor, usûl ilmine mi? Metin "(kutuplar) için" diye çevrildi. Not, iki dilli kutuya sığmadığı için (dipnotla Türkçe yüz bir sayfayı aşıyordu) izahın "Mukaddime" maddesine kondu. Kâtib Çelebi cümleyi zamirsiz aktarır: "المقدمة للتوطئة والتمهيد" (*Keşfü'z-zunûn*, II, 1673; [Şâmile](https://shamela.ws/book/2118/1745)). Bu, kaynak defterine 19. kayıt olarak işlendi.
+2. **Mertebe ¶2, "bi'l-envâ' ev bi'l-a'râz":** Soru mu ("türlerle mi yoksa arazlarla mı"), taksim mi ("kimi türlerle, kimi arazlarla")? Metin soru okumasıyla çevrildi; iki okuma `[^envai]` dipnotunda.
+3. **Mukaddimeyle ilgisi ¶5, "isticrârü'l-usûl ile'l-fürû'":** Metin lafzen çevrildi. `[^isticrar]` dipnotu, "usûl" ile kelâmın, "fürû" ile usûl-i fıkhın kastedildiği okumasını verir. Dayanak olarak İbnü'n-Neccâr'ın, usûl-i fıkhın delillerin hüccet oluşu yönünden usûlü'd-dîne dayandığı sözü gösterilir (*Şerhu'l-Kevkebi'l-münîr*, I, 48–49; [Şâmile](https://shamela.ws/book/12019/36)). Dipnot, ifadeyi doğrudan açıklayan bir şerh bulunamadığını da söyler.
 
-Üç tereddüt de anlamın ana çizgisini değiştirmez. Yine de bir usûl ya da kelâm hocası bakmadan kesinleştirilmemelidir.
+Üç tereddüt de anlamın ana çizgisini değiştirmez.

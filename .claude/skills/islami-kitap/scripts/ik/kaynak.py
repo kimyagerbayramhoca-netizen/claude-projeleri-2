@@ -188,8 +188,10 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
     onaymod.uygula(k)
     n = len(re.findall(r"\{teredd[uü]t:", ham))
     if n:
+        son = ("Uzman onayı olmadan yayımlanacağı için bunları okuyucuya görünen bir dipnota çevirin "
+               "(\"bu cümle iki türlü okunabilir: …\")." if onaymod.yok_mu(k) else "Uzman bakmadan yayımlamayın.")
         k.uyarilar.append(f"{n} tereddüt işareti ({{tereddut:…}}) var: baskıda görünmez; 'tahlil' raporunda listelenir. "
-                          "Uzman bakmadan yayımlamayın.")
+                          + son)
     return k
 
 

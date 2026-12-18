@@ -361,7 +361,10 @@ def komut_onay(a):
             return 1
         print(f"Kaydedildi: {r['tur']} · {r['kisim']} · {r['uzman']} · {r['durum']} · özet {r['ozet']}")
         k = kaynak.oku(yol, cevrimdisi=True)
-    if not onay.gerekli_mi(k):
+    if onay.yok_mu(k):
+        print("Künyede 'uzman_onayi: yok': kitap uzman onayı olmadan yayımlanacak (bilinçli beyan). TASLAK işareti "
+              "basılmaz; künyede " + ("uzman beyanı var." if onay.beyan_var_mi(k) else "standart beyan otomatik eklenir."))
+    elif not onay.gerekli_mi(k):
         print("Not: künyede 'uzman_onayi: gerekli' yok; onay kaydı tutulur ama çıktılara TASLAK işareti basılmaz.")
     satirlar = onay.durumlar(k)
     if not satirlar:
@@ -372,7 +375,10 @@ def komut_onay(a):
         ek = f" — {r.get('uzman')}, {r.get('tarih')}" if r else ""
         print(f"  {isaret[d]} [{b['tur']}] {b['kisim']} (satır {b['satir']}, özet {b['ozet']}): {d}{ek}")
     n = sum(1 for x in satirlar if x[2] == "onaylı")
-    print(f"{n}/{len(satirlar)} kısım onaylı" + ("" if n == len(satirlar) else "; kitap TASLAK sayılır"))
+    if onay.yok_mu(k):
+        print(f"{n}/{len(satirlar)} kısım onaylı; uzman_onayi: yok olduğu için kitap TASLAK sayılmaz")
+    else:
+        print(f"{n}/{len(satirlar)} kısım onaylı" + ("" if n == len(satirlar) else "; kitap TASLAK sayılır"))
     return 0
 
 

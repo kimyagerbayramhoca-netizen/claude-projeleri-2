@@ -11,22 +11,14 @@ Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fı
 - Tercih ve şerh kalıbı: 12
 - İktibas adayı: 0
 - Birden çok karşılıkla çevrilen terim: 3
-- Tereddüt işareti: 3
+- Tereddüt işareti: 0
 - İzahta müellife nispet edilip Arapçada karşılığı bulunmayan terim: 0
-
-## Tereddütler
-
-| Satır | Not |
-|---|---|
-| 50 | "el-mukaddimetü lehâ": müennes zamir dilce en yakın çoğul olan "el-aktâb"a (kutuplar) gidiyor diye çevrildi. Zamirin, usûl ilmine ya da kitaba gitmesi de düşünülebilir; açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
-| 165 | "ve yübeyyinü enne'htilâfehâ bi'l-envâ' ev bi'l-a'râz": "türlerle mi yoksa arazlarla mı" diye soru gibi çevrildi; "ev" kelimesi, farklılığın kimi zaman türlerle kimi zaman arazlarla olduğunu bildiren bir taksim de olabilir. Açılan kaynaklarda bu cümleye dair açıklama bulunamadı. |
-| 398 | "isticrârü'l-usûl ile'l-fürû'": lafzen "usûlü fürûa çekmek" diye çevrildi. Bağlamda "usûl" ile kelâmın, "fürû" ile usûl-i fıkhın kastedilmiş olması muhtemeldir; çünkü mertebe bölümünde kelâm bütün dînî ilimlerin küllîsi, ötekiler cüz'îsi sayılmıştı. Açılan kaynaklarda bu ifadeye dair açıklama bulunamadı; uzman bakmalı. |
 
 ## Terim tutarlılığı
 
 Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir karşılık olmadan başka bir karşılıkla çevrilmiş. Bilinçli değilse birini seçin ya da ilk geçtiği yerde ikisini birlikte verin.
 
-- **محدث**: muhaddis (4 birim); hâdis (1 birim); muhdes (1 birim); muhdis (1 birim)
+- **محدث**: muhaddis (4 birim); muhdes (1 birim); hâdis (1 birim); muhdis (1 birim)
 - **مكروه**: kerâhet (2 birim); mekruh (2 birim)
 - **خاص**: özel (2 birim); hâs (1 birim)
 
