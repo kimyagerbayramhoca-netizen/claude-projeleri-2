@@ -50,7 +50,7 @@ Karşılaştırılan kitapların görüşleri Şâmile sayfa linkleriyle verilmi
 | إلَى قَدِيمٍ حَادِثٍ | "ve" düşmüş | "kadîm ve hâdis"; dipnot | Ardındaki "يَقْسِمُ الْمُحْدَثَ" ikili taksimi gösterir |
 | إلَى مُحْدِثٍ | İsm-i fâil: muhdis (var eden) | "bir muhdise (var edene)" | — |
 | اخْتِلَافَهَا بِالْأَنْوَاعِ أَوْ بِالْأَعْرَاضِ | "ev" soru mu, taksim mi? | Soru gibi; **tereddüt** | Açıklama bulunamadı |
-| مِمَّا يَسْتَقِلُّ الْعَقْلُ بِدَرَكِهِ | Olumsuzluk yok; "ve lâ yakdî eyzan" ile sonraki cümle olumsuzluğu gerektiriyor | "aklın tek başına idrak edemediği"; dipnot (önce tereddüttü, denetimden sonra çözüldü) | Gazâlî, *el-Maksadü'l-esnâ* ([s. 156](https://shamela.ws/book/6465/133)); Bikâ'î, *Masraʿu't-tasavvuf* ([I, 191](https://shamela.ws/book/8317/189)) |
+| مِمَّا يَسْتَقِلُّ الْعَقْلُ بِدَرَكِهِ | Olumsuzluk yok; "ve lâ yakdî eyzan" ile sonraki cümle olumsuzluğu gerektiriyor | "aklın tek başına idrak edemediği"; dipnot (önce tereddüttü, denetimden sonra çözüldü) | Gazâlî, *el-Maksadü'l-esnâ* ([s. 156](https://shamela.ws/book/6465/133)); Bikâî, *Masraʿu't-tasavvuf* ([I, 191](https://shamela.ws/book/8317/189)) |
 | بَلْ الْعَقْلُ يَدُلَّ | Harekede dizgi kusuru | Dipnotta topluca | — |
 | فَإِذَا أُخْبِرَ عَنْهُ | Meçhul fiil | "ondan bir haber verildiğinde" | — |
 | فَقَدْ عَرَفْتَ هَذَا أَنَّهُ | "bi-hâzâ" olmalı | "Bundan anladın ki"; dipnotta topluca | — |
@@ -147,7 +147,7 @@ Ek olarak:
 
 **Nispet kararları:**
 
-- Sübkî *Tabakât*'ta Gazâlî'nin mantık mukaddimesi için yapılan savunmayı **aktarır**. Bu savunma Sübkî'nin kendi görüşü diye sunulmadı.
+- Tâceddîn es-Sübkî *Tabakât*'ta İbnü's-Salâh'ın sözünü kabul etmediğini **kendi adına** söyler. Ardından savunma metnini **aktarır**. Bu metin babası Takıyyüddîn es-Sübkî'nin cevabıdır ve ona nispet edildi. İlk sürümde savunmanın sahibi belirtilmemişti; denetimde düzeltildi.
 - İbn Kayyim'in akıl hakkındaki iki sözü, onun nakline uygun olarak "iman ehlinden" diye verildi.
 - İzahlarda tercümedeki dipnotlara "(bk. tercümedeki dipnot)" diye atıf yapıldı; aynı kaynak tekrar edilmedi.
 
@@ -164,18 +164,38 @@ Ek olarak:
 | 4, 5 | Kutayî, *Kavâidü'l-usûl*, s. 48, 49 | Usûlün maksadının üç bâba ayrılması; hâkimin Allah olması | [s. 48](https://shamela.ws/book/19/45), [s. 49](https://shamela.ws/book/19/46) |
 | 5 | Süyûtî, *Mu'cemü mekâlîdi'l-ulûm*, s. 62 | Hükmün tarifi | [s. 62](https://shamela.ws/book/7039/34) |
 | 5 | İsnevî, *Nihâyetü's-sûl*, s. 54–55 | Hüsün-kubuh: Eş'arî ve Mu'tezile | [s. 54](https://shamela.ws/book/7332/63), [s. 55](https://shamela.ws/book/7332/64) |
-| 5 | Semerkandî, *Mîzânü'l-usûl*, s. 198–200 | Şeriattan önce hüküm ve tavakkuf | [s. 198](https://shamela.ws/book/19237/227), [s. 199](https://shamela.ws/book/19237/228), [s. 200](https://shamela.ws/book/19237/229) |
+| 5 | Semerkandî, *Mîzânü'l-usûl*, s. 198–201 | Şeriattan önce hüküm ve tavakkuf | [s. 198](https://shamela.ws/book/19237/227), [s. 199](https://shamela.ws/book/19237/228), [s. 200](https://shamela.ws/book/19237/229), [s. 201](https://shamela.ws/book/19237/230) |
 | 5 | İbn Teymiyye, *Şerhu'l-Akîdeti'l-İsfahâniyye*, s. 216 | Aklî hüsün ve kubhun mezheplerdeki savunucuları | [s. 216](https://shamela.ws/book/11248/212) |
 | 6 | Gazâlî, *el-Mustasfâ*, s. 10 | Mantık mukaddimesinin başı | [s. 10](https://shamela.ws/book/5459/8) |
 | 6 | İbnü's-Salâh, *Tabakâtü'l-fukahâi'ş-Şâfiiyye*, I, 252 | Mantık mukaddimesine itiraz | [I, 252](https://shamela.ws/book/6741/180) |
 | 6 | Zehebî, *Siyeru a'lâmi'n-nübelâ*, XIX, 329 | İbnü's-Salâh'ın "her sağlam zihinli kimse tabiatıyla mantıkçıdır" sözü | [XIX, 329](https://shamela.ws/book/10906/12025) |
 | 6 | Tâceddîn es-Sübkî, *Ref'u'l-hâcib*, I, 279–280 | İhtilafın kaydı; İbnü's-Salâh'ın itirazı ve fetvası | [I, 279](https://shamela.ws/book/6338/274), [I, 280](https://shamela.ws/book/6338/275) |
-| 6 | Sübkî, *Tabakâtü'ş-Şâfiiyye*, VI, 255–256 | Aktarılan savunma | [VI, 255](https://shamela.ws/book/6739/2178), [VI, 256](https://shamela.ws/book/6739/2179) |
+| 6 | Tâceddîn es-Sübkî, *Tabakâtü'ş-Şâfiiyye*, VI, 253–256 | Kendi görüşü; babası Takıyyüddîn'in savunması | [VI, 253](https://shamela.ws/book/6739/2176), [VI, 254](https://shamela.ws/book/6739/2177), [VI, 255](https://shamela.ws/book/6739/2178), [VI, 256](https://shamela.ws/book/6739/2179) |
 | 6 | İbn Bedrân, *el-Medhal*, s. 463–464 | *Ravza*'daki mantık mukaddimesinin çıkarılması | [s. 463](https://shamela.ws/book/6309/420), [s. 464](https://shamela.ws/book/6309/421) |
 
-**Baskı:** İzahlar kitabı 90 sayfaya çıkardı. Bu yüzden tel dikiş yerine `cilt: amerikan` seçildi. Bir paralel kısım her zaman sol sayfadan başlar. Bu yüzden önüne gelen izah tek sayıda sayfa tutarsa araya boş bir sayfa girer. İlk derlemede iki boş sayfa çıktı. Kaynaklı paragraflar eklenip bir izah kısaltılarak giderildi. Son derlemede `yap` boş sayfa bildirmiyor.
+**Baskı:** İzahlar kitabı 92 sayfaya çıkardı. Bu yüzden tel dikiş yerine `cilt: amerikan` seçildi. Bir paralel kısım her zaman sol sayfadan başlar. Bu yüzden önüne gelen izah tek sayıda sayfa tutarsa araya boş bir sayfa girer. İlk derlemede iki boş sayfa çıktı. Kaynaklı paragraflar eklenip bir izah kısaltılarak giderildi. Son derlemede `yap` boş sayfa bildirmiyor.
 
-**Denetim:** İzahlar bağımsız denetim ajanından **geçmedi**. `tahlil` taraması izahları saymaz. Nispetleri ve "bize göre" işaretli okumaları bir uzman gözden geçirmelidir.
+**Bağımsız denetim.** İzahları yazmamış tek bir denetçi ajan altı izahı okudu. Sekiz atfı Şâmile'den açtı: altısını doğru, ikisini kısmen doğru buldu. Bulgular uygulanmadan önce kaynakta ya da Gazâlî'nin Arapça metninde doğrulandı. `tahlil` taraması izahları saymaz.
+
+| # | Derece | Bulgu | Karar |
+|---|---|---|---|
+| 1 | orta | İzah 6: *Tabakât*'taki savunmanın sahibi belirtilmemiş; Tâceddîn'in kendi görüşü gizli kalmış | **Uygulandı.** [VI, 253](https://shamela.ws/book/6739/2176) ve [VI, 254](https://shamela.ws/book/6739/2177) açılıp doğrulandı. Savunma Takıyyüddîn'e, ret Tâceddîn'e nispet edildi. |
+| 2 | orta | İzah 5: "akıl hüküm koymaz" Gazâlî'nin cümlesini yumuşatıyor | **Uygulandı.** Metindeki "leyse vasfen li'l-fi'l ve lâ husne ve lâ kubha ve lâ medhale li'l-akli fîh" lafzına göre yazıldı. |
+| 3 | orta | İzah 3: "ayrım değer değil kapsam ayrımıdır" kaynaksız; Gazâlî kelâmı "rütbece en yüksek" sayar | **Uygulandı.** "el-ilmü'l-a'lâ fi'r-rütbe" ifadesine göre düzeltildi. |
+| 4 | orta | `ilimler.png`: sıra metne uymuyor (Gazâlî: müfessir, muhaddis, fakih, usûlcü) | **Uygulandı.** Kutular yer değiştirdi. Etiketler metindeki "hâssaten" cümlelerine göre yeniden yazıldı. "mukallittir" yerine "mukalliddir" yazıldı. |
+| 5 | küçük | İzah 3, Akış: Resûl'ün sözüyle ilgili gerekçe eksik | **Uygulandı.** Ayrı bir adım olarak eklendi. |
+| 6 | küçük | İzah 2: "iki şârih" yanlış; "Sübkî" belirsiz | **Uygulandı.** "İki usûlcü" ve "Takıyyüddîn es-Sübkî" yazıldı. |
+| 7 | küçük | İzah 2, Akış: dört delâlet yönü eksik | **Uygulandı.** Sîga, mefhûm, mecrâ, ma'kûl eklendi. |
+| 8 | küçük | İzah 5: Semerkandî'nin son sözü s. 201'de, ifadesi "akılla bilinemez" | **Uygulandı.** [s. 201](https://shamela.ws/book/19237/230) açılıp doğrulandı. "Ashâbü'l-hadîs"in kapsamıyla ilgili tereddüt: "ehl-i hadis" bırakıldı. |
+| 9 | küçük | İzah 6: İbn Bedrân, Ulsî olayını "sikât"tan nakleder | **Uygulandı.** [s. 464](https://shamela.ws/book/6309/421) açılıp doğrulandı. |
+| 10 | küçük | İzah 6: İbnü's-Salâh'ın râvisi (İmâdüddîn İbn Yûnus) atlanmış | **Uygulandı.** [I, 252](https://shamela.ws/book/6741/180) açılıp doğrulandı. |
+| 11 | küçük | İzah 4: "ağaç" Gazâlî'nin kelimesi değil, "müsmir" | **Uygulandı.** Metin ve şema başlığı "meyve teşbihi" oldu. Ağaç çizimi bize aittir. Şemadaki hüküm kutusuna metindeki "hüsün, kubh; sıhhat, fesâd" yazıldı. |
+| 12 | küçük | İzah 1: inşiâb/indirâc ayrımı kaynaksız | **Uygulandı.** "*Bize göre:*" eklendi. |
+| 13 | küçük | İzah 5'te "önce"; izah 6'da metinde geçmeyen "mantık" kelimesi | **Uygulandı.** "Önce" çıkarıldı. İzah 6'da "akılların idrak yolları" yazıldı; mantık adının s. 10'da geçtiği belirtildi. |
+| 14 | küçük | Sofestâiyye tanımı dar | **Uygulandı.** |
+| 15 | küçük | Yazım birliği; tanıtımda "beş kısım" sayımı | **Uygulandı.** "Bikâî" birleştirildi. Tanıtım "kitabın başı ve girişin beş kısmı" diye düzeltildi. "nas/nass" metinde bulunamadı. |
+
+Açık kalan: Denetçi, Tâceddîn'in İbnü's-Salâh'a *Ref'u'l-hâcib*'de de cevap vermiş olabileceğini söyledi; bu yer açılmadı. Denetim bir uzman kontrolünün yerini tutmaz.
 
 ## 8. Açık tereddütler (3)
 

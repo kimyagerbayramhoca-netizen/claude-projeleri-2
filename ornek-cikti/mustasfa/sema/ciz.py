@@ -54,7 +54,7 @@ def dort_kutup():
     W, H = 1800, 1520
     im = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(im)
-    yazi(d, (W // 2, 50), "Usûlün dört kutbu: ağaç teşbihi", f(54, kalin=True))
+    yazi(d, (W // 2, 50), "Usûlün dört kutbu: meyve teşbihi", f(54, kalin=True))
     yazi(d, (W // 2, 112), "قُطْبُ الثَّمَرَةِ ، الْمُثْمِرِ ، طُرُقِ الِاسْتِثْمَارِ ، الْمُسْتَثْمِرِ", f(40, ar=True), ORTA, ar=True)
 
     # ağaç: gövde ve kökler (kutup 2), taç ve meyveler (kutup 1)
@@ -87,7 +87,7 @@ def dort_kutup():
         yazi(d, (x + genis // 2, y + 48), baslik, f(40, kalin=True))
         satirlar(d, x + genis // 2, y + 88, alt, f(32), KOYU, 1.2)
 
-    etiket(1190, 200, 1, "Meyve (semere): hüküm", ["vâcib, mahzûr, mendûb,", "mübah, mekruh; sahih, fâsid…"])
+    etiket(1190, 200, 1, "Meyve (semere): hüküm", ["vâcib, mahzûr, mendûb, mübah,", "mekruh; hüsün, kubh; sıhhat, fesâd…"])
     etiket(1190, 1160, 4, "Devşiren: müçtehid", ["karşısında ona uyan", "mukallid bulunur"])
     etiket(1180, 455, 3, "Devşirme yolu: delâlet", ["manzûm, mefhûm,", "iktizâ, ma'kûl anlam"], genis=600)
     etiket(110, 1270, 2, "Meyve veren: delil", ["Kitap, Sünnet, icmâ"], genis=600)
@@ -109,10 +109,11 @@ def ilimler():
     yazi(d, (900, 250), "الْعِلْمُ الْكُلِّيُّ", f(40, ar=True), ORTA, ar=True)
     satirlar(d, 900, 300, ["En umumi olana, mevcuda bakar; Allah'ı, peygamber", "göndermeyi ve Resûl'ün doğruluğunu ispat eder."],
              f(32), KOYU, 1.2)
+    # Gazâlî'nin sayış sırası: müfessir, muhaddis, fakih, usûlcü
     alt = [("Tefsir", ["yalnız Kitab'ın", "anlamına bakar"]),
-           ("Hadis", ["yalnız Sünnet'in", "sübût yoluna bakar"]),
-           ("Usûl-i fıkıh", ["yalnız Resûl'ün sözünün", "delâlet yoluna bakar"]),
-           ("Fıkıh", ["yalnız mükellefin fiilinin", "hükmüne bakar"])]
+           ("Hadis", ["yalnız hadisin", "sübût yoluna bakar"]),
+           ("Fıkıh", ["yalnız mükelleflerin", "fiillerinin hükmüne bakar"]),
+           ("Usûl-i fıkıh", ["yalnız şer'î hükümlerin", "delillerine bakar"])]
     gen, ara, y0 = 390, 30, 600
     x = (W - (4 * gen + 3 * ara)) // 2
     for ad, acik in alt:
@@ -128,7 +129,7 @@ def ilimler():
     kutu(d, 300, 960, 1500, 1110, dolgu="white", cizgi=ACIK, kalinlik=3)
     satirlar(d, 900, 985, ["Aklî ilimler (tıp, hesap, hendese) de küllî ve cüz'î diye ayrılır;",
                            "fakat Gazâlî bunları bu kitabın konusu dışında bırakır."], f(32), ORTA, 1.25)
-    satirlar(d, 900, 1160, ["Cüz'î ilmin âlimi, ilminin mebde'lerinde mukallittir; mebde'lerin bürhanını aramak için",
+    satirlar(d, 900, 1160, ["Cüz'î ilmin âlimi, ilminin mebde'lerinde mukalliddir; mebde'lerin bürhanını aramak için",
                             "kelâma yükselirse kendi ilmini aşıp başka bir ilme geçmiş olur."], f(31, italik=True), KOYU, 1.25)
     im.save(BURA / "ilimler.png", dpi=(300, 300))
 
