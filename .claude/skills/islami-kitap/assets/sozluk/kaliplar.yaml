@@ -71,7 +71,7 @@ terimler:
     tur: tercih
     tanim: '"En açık görüşe göre"; Merâki''l-felâh''ta karşı görüşü (kîle) dışarıda bırakmak için kullanılır.'
   - ar: [قيل]
-    tr: ["denildi", "denilmiştir", "denmiştir", "bir görüşe göre", "kimine göre", "denir", "zayıf"]
+    tr: ["denildi", "denilmiştir", "denmiştir", "söylenmiştir", "bir görüşe göre", "kimine göre", "denir", "zayıf"]
     tur: tercih
     tanim: Edilgen "denildi"; fıkıh ve şerh dilinde çoğunlukla zayıf görüşe işaret eder.
     not: '"Bir görüşe göre" diye çevrilirse zayıflık dipnotla belirtilebilir. "Fe-in kîle" kalıbında itirazdır.'
@@ -126,6 +126,7 @@ terimler:
     not: Sıradan anlatımda "dedik" anlamına da gelir.
   - ar: [ان قلت]
     tr: ["dersen", "dersen ki", "denirse", "itiraz"]
+    not: 'Tefsirde (Keşşâf) "فإن قلت … قلت" sabit karşılığı: "Şayet "…?" dersen, şöyle derim:" (bk. klasik-tercume skill''i).'
     tur: kalip
     tanim: Farazî itiraz; cevabı "قلت" ile gelir.
   - ar: [لا يقال]

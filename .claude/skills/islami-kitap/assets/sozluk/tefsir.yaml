@@ -1,0 +1,174 @@
+# TASLAK: Claude hazırladı, uzman onayı gerekir.
+# Kaynak: Keşşâf Tefsiri tercümesinin (TYEK, 6 cilt, 2016-2020) incelemesi; ayrıntı klasik-tercume skill'inde
+# (references/kessaf-incelemesi.md). Tercümede nahiv, sarf, kıraat ve tefsir terimleri Türkçeleştirilmeden kullanılır;
+# "tr" listesindeki ilk karşılık bizim tercihimizdir, ötekiler Keşşâf'ta görülen ve kabul edilen biçimlerdir.
+# Belâgat terimleri (istiare, temsil, kinaye, iltifat, mecaz, isnad…) belagat.yaml'dadır; burada tekrarlanmaz.
+# Biçim için kelam.yaml'a bakın.
+alan: tefsir
+ad: Tefsir, nahiv, sarf ve kıraat
+terimler:
+  # --- nahiv ve sarf
+  - ar: [حذف, محذوف]
+    tr: [hazf, hazfed, mahzûf, mahzuf]
+    tanim: Sözde bir öğenin düşürülmesi; düşürülen öğe takdir edilir.
+  - ar: [تقدير, تقديره]
+    tr: [takdir]
+    tanim: Hazfedilmiş öğenin anlam ve i'rab için var sayılması ("… takdirindedir").
+    belirsiz: true
+    not: Kader anlamındaki takdirle karışmamalı; kelâm bağlamında kelam.yaml'daki قدر'a bakılır.
+  - ar: [متعلق, تعلق]
+    tr: [taalluk, ta'alluk, müteallak, ilişkili]
+    tanim: Harf-i cer ya da zarfın bağlı olduğu fiil veya fiil anlamlı kelime.
+    belirsiz: true
+  - ar: [مبتدا, ابتداء, ابتدا]
+    tr: [mübtedâ, mübteda, ibtidâ]
+    tanim: 'İsim cümlesinin hakkında hüküm verilen ilk öğesi. "الرفع على الابتداء" = mübtedâ olarak merfû''.'
+    belirsiz: true
+    not: ابتداء sıradan anlatımda "başlangıç" anlamındadır.
+  - ar: [حال]
+    tr: [hâl, hal]
+    tanim: Fâil ya da mef'ûlün fiil sırasındaki durumunu bildiren mansûb öğe.
+    belirsiz: true
+  - ar: [تمييز]
+    tr: [temyiz]
+    tanim: Kapalı bir sayı, ölçü ya da nispeti açıklayan nekre mansûb isim.
+  - ar: [بدل]
+    tr: [bedel]
+    tanim: Kendisinden önceki kelimenin yerine geçen ve onu açıklayan tâbi.
+    belirsiz: true
+  - ar: [عطف, معطوف]
+    tr: [atıf, atf, ma'tûf, ma'tuf, ma'tūf]
+    tanim: Bir öğenin atıf harfiyle bir öncekine bağlanması.
+    belirsiz: true
+  - ar: [مفعول به]
+    tr: ["mef'ûlün bih", "mef'ulün bih"]
+    tanim: Fiilin üzerine düştüğü öğe (nesne).
+  - ar: [مفعول له, مفعول لاجله]
+    tr: ["mef'ûlün leh", "mef'ulün leh"]
+    tanim: Fiilin sebebini bildiren mastar.
+  - ar: [مفعول فيه]
+    tr: ["mef'ûlün fîh", "mef'ûlün fih", zarf]
+    tanim: Fiilin zamanını ya da mekânını bildiren öğe.
+  - ar: [مفعول مطلق]
+    tr: ["mef'ûl-i mutlak", "mef'ûlün mutlak"]
+    tanim: Fiilin kendi mastarıyla tekidi ya da türünün bildirilmesi.
+  - ar: [اسم فاعل]
+    tr: [ism-i fâil, ism-i fail]
+    tanim: Fiili yapanı bildiren türemiş isim.
+  - ar: [اسم مفعول]
+    tr: [ism-i mef'ûl, ism-i meful]
+    tanim: Fiilin üzerine düştüğü kişiyi ya da şeyi bildiren türemiş isim.
+  - ar: [مصدر]
+    tr: [mastar, masdar]
+    tanim: Fiilin zamandan soyut anlamı.
+    belirsiz: true
+  - ar: [اضافه, مضاف, مضاف اليه]
+    tr: [izafet, muzâf, muzaf, tamlama]
+    tanim: İki ismin tamlama ilişkisi.
+    belirsiz: true
+  - ar: [نكره]
+    tr: [nekre]
+    tanim: Belirsiz isim.
+  - ar: [معرفه]
+    tr: [ma'rife, marife]
+    tanim: Belirli isim.
+    belirsiz: true
+    not: Kelâmda "bilgi, tanıma" anlamında geçer.
+  - ar: [مرفوع]
+    tr: [merfû', merfu]
+    tanim: Ref' hâlindeki kelime.
+    belirsiz: true
+    not: Hadis usûlünde "Hz. Peygamber'e ulaşan rivayet" anlamındadır.
+  - ar: [منصوب]
+    tr: [mansûb, mansub, mansūb, mansup]
+    tanim: Nasb hâlindeki kelime.
+  - ar: [مجرور]
+    tr: [mecrûr, mecrur]
+    tanim: Cer hâlindeki kelime.
+  - ar: [تاكيد, توكيد]
+    tr: [tekid, tekit, te'kid, pekiştir]
+    tanim: Sözün anlamını kuvvetlendirme.
+    belirsiz: true
+  - ar: [اعتراض, جمله معترضه]
+    tr: ["ara cümle", "i'tirâz", "cümle-i mu'tarıza"]
+    tanim: İki bağlı öğe arasına giren ve i'rabda yeri olmayan cümle.
+    belirsiz: true
+    not: Cedelde "itiraz" anlamında geçer.
+  - ar: [استءناف, مستانفه]
+    tr: [istînâf, istinaf, "yeni cümle", "yeni bir cümle"]
+    tanim: Öncesine i'rab bakımından bağlı olmayan, yeni başlayan cümle.
+    belirsiz: true
+  - ar: [ضمير الشان]
+    tr: ["zamîr-i şe'n", "zamir-i şe'n", "şe'n zamiri", "şan zamiri", "durum zamiri"]
+    tanim: Kendisinden sonraki cümleyle açıklanan, "durum şu ki" anlamında gâib zamiri.
+    not: Keşşâf tercümesinde dört ayrı karşılıkla geçer; kitapta biri seçilip sabit tutulmalı.
+  - ar: [صله, موصول]
+    tr: [sıla, mevsûl, mevsul]
+    tanim: İlgi zamiri ve onu tamamlayan cümle.
+    belirsiz: true
+  - ar: [اعراب]
+    tr: [i'râb, irab]
+    tanim: Kelimenin cümledeki görevine göre son harekesinin değişmesi; cümledeki konumu.
+  - ar: [مبني]
+    tr: [mebnî, mebni]
+    tanim: Son harekesi değişmeyen kelime.
+  - ar: [تنوين]
+    tr: [tenvin, tenvîn]
+    tanim: Kelime sonundaki nûn sesi.
+  - ar: [ادغام]
+    tr: [idgam, idğâm, idğam]
+    tanim: Bir harfin kendinden sonrakine katılarak okunması.
+  - ar: [تغليب]
+    tr: [tağlîb, taglib, tağlib]
+    tanim: İki şeyden birinin adını ikisine birden vermek.
+  - ar: [مشاكله]
+    tr: [müşâkele, müşakele]
+    tanim: Bir şeyi, yanında anılan başka bir şeyin lafzıyla anmak.
+  - ar: [تخييل]
+    tr: [tahyîl, tahyil, canlandırma]
+    tanim: Anlamı duyusal bir tabloyla zihinde canlandırma; Zemahşerî'nin müteşâbih te'vilinde sık kullandığı terim.
+    not: Keşşâf'ta "tasvir ve canlandırma [tahyîl]" (Bakara 255).
+  # --- kıraat
+  - ar: [قرءت, قرا, قراءه, قراءات]
+    tr: [okun, kıraat, okuyuş, okumuş]
+    tanim: Kıraat; "… şeklinde okunmuştur" kalıbı.
+    belirsiz: true
+  - ar: [شاذ, شواذ]
+    tr: [şâz, şaz]
+    tanim: Mütevâtir olmayan kıraat.
+    belirsiz: true
+  # --- tefsir ve Kur'ân ilimleri
+  - ar: [سبب النزول, اسباب النزول]
+    tr: ["sebeb-i nüzûl", "nüzul sebebi", "iniş sebebi"]
+    tanim: Âyetin inişine vesile olan olay.
+  - ar: [مكيه, مكي]
+    tr: [mekkî, mekki, "Mekke'de"]
+    tanim: Hicretten önce inen sûre ya da âyet.
+    belirsiz: true
+  - ar: [مدنيه, مدني]
+    tr: [medenî, medeni, "Medine'de"]
+    tanim: Hicretten sonra inen sûre ya da âyet.
+    belirsiz: true
+  - ar: [تفسير]
+    tr: [tefsir]
+    tanim: Âyetin anlamının açıklanması.
+    belirsiz: true
+  - ar: [حشويه]
+    tr: [Haşviyye]
+    tanim: Zemahşerî'nin hadisçi-zâhirî muhaliflerine verdiği aşağılayıcı ad.
+    tur: kisi
+    not: Keşşâf tercümesinde aynen bırakılır, gerekirse köşelide açılır ("Haşviyye [Boşkafalılar]", "nakilcilerin (Haşviyyenin)").
+  - ar: [مجبره]
+    tr: [Mücbire, Cebriyye]
+    tanim: Zemahşerî'nin kul fiillerinin Allah tarafından yaratıldığını söyleyenlere (Sünnî kelâmcılar dahil) verdiği ad.
+    tur: kisi
+    not: Keşşâf'ta aynen bırakılır; kimi kastettiği köşelide ya da dipnotta açılır (tr2 S.434 dipnot 69).
+  - ar: [مشبهه]
+    tr: [Müşebbihe]
+    tanim: Allah'ı yaratıklara benzetenler.
+    tur: kisi
+  - ar: [اهل العدل, العدليه, اهل العدل والتوحيد]
+    tr: ["Ehl-i Adl", "Ehl-i Adalet", "Ehl-i 'adl", "Mu'tezile"]
+    tanim: Mu'tezile'nin kendine verdiği ad.
+    tur: kisi
+    not: Okuyucu bunun Mu'tezile olduğunu bilmeyebilir; ilk geçişte köşelide açılır.
