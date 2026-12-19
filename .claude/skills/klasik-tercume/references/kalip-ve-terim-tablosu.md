@@ -105,3 +105,60 @@ Hepsi Türkçeleştirilmeden kullanılır. İlk geçişte, okurun bilmeyeceği t
 | Hadis kaynağı | [Beyhakī, Şu'abu'l-îmân, IV, 24]; [Tirmizî, "Fedâilu'l-Kur'ân", 11] | aynı biçim; bulunamazsa [kaynağı tespit edilemedi] |
 | Uzatma işareti | â î û ve ā ū (isti'lâ harflerinden sonra, tutarsız) | yazim-kilavuzu ne diyorsa; kitap içinde tek |
 | Sûre adı | Ğâfir / Gāfir, Kıyâme / Kıyâmet | DİA biçimi, kitap içinde tek |
+
+## 6. Usûl ve kelâm kalıpları (Müstasfâ tercümesine göre)
+
+Sıklıklar Apaydın tercümesinin OCR metninden, cilt 1 / cilt 2 (yaklaşık).
+
+| Arapça | Müstasfâ'daki karşılık (sıklık) | Bizim kararımız |
+|---|---|---|
+| فإن قيل | Denirse ki: (156 / 146), ayrı satırda, tırnaksız; yer yer "… söylenebilir" (c2: 19) | "Denirse ki:" her yerde; düz cümleye çevrilmez |
+| قلنا | Deriz ki: (223 / 177); "Cevap:" (~25 / 66) | "Deriz ki:"; iç içe zincirde gerekirse `[1.]` `[2.]` |
+| فإن قال قائل | (Denirse ki) | "Biri şöyle derse:" |
+| لا يقال … لأنا نقول | (seyrek) | "Denmesin ki: … Çünkü deriz ki: …" |
+| فماذا ترون / فما قولكم | Sizin bu konudaki görüşünüz nedir? | Aynen |
+| يجوز أن يقول قائل | Birinin çıkıp şöyle demesi mümkündür: "…" | Aynen, söz tırnakta |
+| اعلم | Bilesin ki (22 / 14); girişte atılmış | "Bil ki" / "Bilesin ki"; atılmaz |
+| ولا يخفى عليك | (girişte atılmış) | "Şu da sana gizli değildir ki" |
+| أعني | kastediyorum / kastediyoruz (9 / 23), yani | "kastediyorum" (müellif tek kişi konuşuyorsa) |
+| المختار / والمختار عندنا | bize göre (30 / 45); tercihe şayan olan (öznesiz, c2: 18); doğrusu (~22 / 17) | "bizim tercih ettiğimiz"; öznesiz bırakılmaz |
+| الصحيح | sahih olan, en sahih, doğrusu | "doğrusu"; الأصح "en doğrusu" (kaliplar.yaml) |
+| انقدح | "dikkate alınır" (kesinleşmiş) | "akla yatkın görünür / zihinde belirir" |
+| لا يبعد | yadırganmaz, yadırganacak bir şey değildir | Aynen |
+| فيه نظر | (tartışmalıdır) | "bu tartışmalıdır"; gerekçe şârihten dipnotta |
+| قال القاضي | Kadı (açılımsız) | "Kādî [Bâkıllânî]" ilk geçişte |
+| قال الشافعي رحمه الله | Şâfiî (dua cümlesiz) | "Şâfiî {rh}" |
+| رجم بالظن | karanlığa taş atmak | Deyim karşılığı serbest; lafzı gerekirse köşelide |
+| مسألة (başlıksız) | Mesele: (konu cümlesi) | Mesele [konu cümlesi] |
+
+## 7. Usûl terimleri (Müstasfâ'daki biçim ve bizim biçimimiz)
+
+| Arapça | Müstasfâ'daki biçim(ler) | Bizim biçimimiz | Not |
+|---|---|---|---|
+| حكم / أحكام | hüküm | hüküm | |
+| خطاب الشرع | Şer'in hitabı | şer'in hitabı | |
+| الشارع / الشرع / السمع | Şâri' / Şer' / Sem' (bilerek korunmuş) | Şâri', şer', sem' | ilk geçişte açıklama |
+| عام / خاص | umûm, âmm / hâss, husus | âmm / hâs; umûm | |
+| تخصيص | tahsis | tahsîs | |
+| مجمل / مبين | mücmel / mübeyyen | aynı | |
+| منطوق / مفهوم | mantûk / mefhûm | aynı | |
+| فحوى الخطاب | fahvâ | fahva'l-hitâb (mefhûm-ı muvâfakat) | |
+| دليل الخطاب | (mefhûm-ı muhâlefet) | delîlü'l-hitâb | |
+| اقتضاء | iktizâ | iktizâ | |
+| مناط | menât | menât | |
+| تحقيق / تنقيح / تخريج المناط | aynı | tahkîku'l-menât / tenkîhu'l-menât / tahrîcu'l-menât | |
+| مناسب / ملائم / غريب | münâsib / mülâim / garîb (açıklamasız) | aynı; ilk geçişte açıklama | garîb sıradan anlamda da geçer |
+| باعث | iç-itken, içsevkedici, iç yönlendirici | bâis | üç karşılık: uydurma, tek karşılık değil |
+| توقيف | üstbildirim, bildirme | tevkîf | |
+| عرض / جوهر | araz, ilinek / cevher | araz / cevher | "ilinek" kullanılmaz |
+| قائم بالمحل | "yer kaplayan" (hatalı) | bir mahalde bulunan (kâim bi'l-mahal) | tehayyüz cevherin vasfıdır |
+| الاستثمار / المستثمر | istismar metodu / müstesmir | istismâr (hükmü delilden devşirme) / müstesmir | "istismar" çağrışımı |
+| النظم | nazım | nazm (sözün dizilişi) | "nazım" şiir çağrıştırır |
+| حد | tanım (had) | tanım (hadd); mantık bölümünde hadd | |
+| مقدمة / نتيجة | mukaddime, öncül, önerme / netice, sonuç | mukaddime / netice (tek karşılık) | mantık bölümünde |
+| قضية | kaziyye (önerme) | kaziyye | |
+| المصلحة المرسلة / الاستصلاح | maslahat-ı mürsele / istıslah | aynı | |
+| الضروريات / الحاجيات / التحسينيات | zarûretler / ihtiyaçlar / güzelleştirme (tahsin) ve süsleme (tezyin) | zarûrât / hâcât / tahsînât | |
+| تصويب / مصيب / المصوبة | tasvib, musîb, Musavvibe (Tasvipçi grup) | tasvîb, musîb, musavvibe | |
+| شبهة | şüphe, muhaliflerin delilleri/gerekçeleri | bağlama göre; karar notta | belirsiz |
+| تعبد | teabbüd, mükellef tutmak, emretmek | bağlama göre; karar notta | belirsiz |

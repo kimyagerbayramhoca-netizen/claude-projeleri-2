@@ -2,7 +2,7 @@
 
 Bu rapor tercümenin mekanik denetimidir; doğruluk hükmü vermez. Her ✗ ve ? satırını metne dönerek inceleyin, her tercih ifadesinin Türkçede ağırlığıyla (zayıf görüş, sahih görüş, fetvâ) karşılandığını görün, iktibas adaylarını dipnotta kaynağıyla gösterin.
 
-Sözlükler: Belâgat, Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid (171 terim). Kur'ân taraması: açık.
+Sözlükler: Belâgat, Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid (175 terim). Kur'ân taraması: açık.
 
 ## Özet
 

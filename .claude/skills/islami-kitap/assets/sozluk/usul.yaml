@@ -122,3 +122,97 @@ terimler:
   - ar: [مجتهد]
     tr: [müctehid, müçtehit]
     tanim: İçtihat ehliyetine sahip âlim.
+  # --- Müstasfâ tercümesinin incelemesinden eklenenler (Şâfiî-kelâmcı usûl; klasik-tercume skill'i, references/mustasfa-incelemesi.md)
+  - ar: [تخصيص, مخصص]
+    tr: [tahsis, tahsîs, muhassıs, "özelleştir"]
+    tanim: Âmm lafzın kapsamındaki fertlerin bir kısmını hükmün dışında bırakmak.
+  - ar: [مبين]
+    tr: [mübeyyen, beyan, beyân, açıklanmış]
+    tanim: Kapalılığı giderilmiş, anlamı açıklanmış söz; açıklamanın kendisi.
+    belirsiz: true
+  - ar: [منطوق]
+    tr: [mantûk, mantuk]
+    tanim: Lafzın söylendiği yerde doğrudan delâlet ettiği anlam.
+  - ar: [مفهوم الموافقه, فحوي الخطاب, لحن الخطاب]
+    tr: ["mefhûm-ı muvâfakat", "fahva'l-hitâb", "lahnu'l-hitâb"]
+    tanim: Söylenmeyen durumun hükmünün söylenenle aynı (ya da daha kuvvetli) olarak anlaşılması.
+  - ar: [دليل الخطاب]
+    tr: ["delîlü'l-hitâb", "mefhûm-ı muhâlefet"]
+    tanim: Kayıtlı sözden, kaydın bulunmadığı durumda hükmün zıddının anlaşılması.
+  - ar: [تاويل]
+    tr: [te'vil, tevil]
+    tanim: Lafzı zâhir anlamından, onu destekleyen bir delille muhtemel bir anlama çevirmek.
+  - ar: [مناط]
+    tr: [menât, menat]
+    tanim: Hükmün bağlandığı vasıf; illet.
+  - ar: [تحقيق المناط]
+    tr: ["tahkîku'l-menât", "tahkikü'l-menat"]
+    tanim: Kabul edilmiş bir illetin yeni bir olayda bulunduğunu tespit.
+  - ar: [تنقيح المناط]
+    tr: ["tenkîhu'l-menât", "tenkihü'l-menat"]
+    tanim: Nasta hükümle birlikte anılan vasıflardan etkisizleri ayıklayıp illeti belirlemek.
+  - ar: [تخريج المناط]
+    tr: ["tahrîcu'l-menât", "tahricü'l-menat"]
+    tanim: Nasta illeti belirtilmemiş hükmün illetini istinbat yoluyla çıkarmak.
+  - ar: [مناسب, مناسبه]
+    tr: [münâsib, münasip, münâsebet]
+    tanim: Hükümle birlikte düşünüldüğünde akla bir maslahat getiren vasıf.
+    belirsiz: true
+  - ar: [ملاءم]
+    tr: [mülâim, mülayim]
+    tanim: Cinsinin şâriin tasarruflarında itibar gördüğü münâsib vasıf.
+  - ar: [غريب]
+    tr: [garîb, garip]
+    tanim: Şâriin itibar ettiğine dair bir şahit bulunmayan münâsib vasıf.
+    belirsiz: true
+    not: Sıradan anlatımda "alışılmadık, eşi görülmemiş" demektir (Müstasfâ'da tetarrus örneğinde iki anlam yan yana).
+  - ar: [السبر والتقسيم]
+    tr: ["sebr ve taksîm", "sebr ve taksim"]
+    tanim: Muhtemel illetleri sayıp biri dışındakileri iptal ederek illeti bulma yolu.
+  - ar: [الطرد والعكس, دوران]
+    tr: ["tard ve aks", devrân, deveran]
+    tanim: Vasıf bulununca hükmün bulunması, bulunmayınca bulunmaması.
+  - ar: [قياس الشبه, الشبه]
+    tr: ["kıyâs-ı şebeh", "şebeh"]
+    tanim: Münâsib olmayan ama hükümle ilgisi sezilen benzerliğe dayanan kıyas.
+    belirsiz: true
+  - ar: [المصلحه المرسله, الاستصلاح]
+    tr: ["maslahat-ı mürsele", "mesâlih-i mürsele", "istıslâh", istıslah]
+    tanim: Şâriin muayyen bir nasla ne itibar ettiği ne de reddettiği maslahat; ona dayanarak hüküm vermek.
+  - ar: [ضرورات, ضروريات]
+    tr: [zarûrât, zarûriyyât, zaruret]
+    tanim: Din, can, akıl, nesil ve malın korunmasına yönelik en güçlü maslahat mertebesi.
+    belirsiz: true
+  - ar: [حاجات, حاجيات]
+    tr: [hâcât, hâciyyât, ihtiyaç]
+    tanim: Yokluğu darlık doğuran, zaruret derecesinde olmayan maslahat mertebesi.
+    belirsiz: true
+  - ar: [تحسينات, تحسينيات]
+    tr: [tahsînât, tahsîniyyât, "güzelleştirme"]
+    tanim: Âdet ve muamelelerde en güzel yolu gözeten maslahat mertebesi.
+  - ar: [باعث]
+    tr: [bâis, "sevk eden sebep"]
+    tanim: Fiili yapmaya sevk eden saik.
+    not: Müstasfâ tercümesinde üç karşılıkla ("iç-itken", "içsevkedici", "iç yönlendirici") geçer; tek karşılıkta kalın.
+  - ar: [توقيف]
+    tr: [tevkîf, tevkif]
+    tanim: Bir şeyin ancak şâriin bildirmesiyle bilinmesi.
+    not: Müstasfâ tercümesinde "üstbildirim" ve "bildirme" diye iki karşılıkla geçer.
+  - ar: [تصويب, مصيب, مصوبه]
+    tr: [tasvîb, musîb, musib, musavvibe, isabet]
+    tanim: Her müctehidin isabet ettiği görüşü (musavvibe) ve buna ilişkin tartışma.
+  - ar: [شبهه]
+    tr: [şüphe, şübhe, gerekçe, "tutarsız delil"]
+    tanim: Gazâlî ve Cüveynî'de karşı tarafın yetersiz delili, gerekçesi.
+    belirsiz: true
+    not: Müstasfâ tercümesinde bağlama göre "muhaliflerin delilleri" ya da "muhaliflerin şüpheleri"; karar tercume-notlari.md'ye yazılır.
+  - ar: [تعبد]
+    tr: [teabbüd, "mükellef tut", "amel etmeyi iste", emret]
+    tanim: Kulu bir şeyle mükellef tutmak; usûlde "ta'abbüdî" hüküm, illeti akılla kavranmayan hüküm.
+    belirsiz: true
+  - ar: [سمعي]
+    tr: [sem'î, sem'i, nakli]
+    tanim: Duyma (nakil) yoluyla bilinen; aklî karşıtı.
+  - ar: [الشارع]
+    tr: [Şâri', Şari, Şâri]
+    tanim: Hüküm koyan; Allah, ya da O'nun adına tebliğ eden Peygamber.

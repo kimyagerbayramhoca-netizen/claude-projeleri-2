@@ -116,7 +116,7 @@ terimler:
     tanim: Ebû Hanîfe'nin iki talebesi Ebû Yûsuf ve Muhammed.
   # --- şerh kalıpları
   - ar: [فان قيل]
-    tr: ["denilirse", "itiraz", "denecek olursa"]
+    tr: ["denilirse", "denirse", "itiraz", "denecek olursa"]
     tur: kalip
     tanim: İtiraz kalıbı; cevabı çoğunlukla "قلنا" ile gelir.
   - ar: [قلنا]
@@ -163,3 +163,23 @@ terimler:
     tur: kalip
     tanim: Matnlerde çoğu kez zaman sırası değil söz sırası bildirir (ثم للترتيب الذكري).
     belirsiz: true
+  # --- Müstasfâ (Gazâlî) tercümesinin incelemesinden; klasik-tercume skill'i
+  - ar: [المختار, المختار عندنا, والمختار]
+    tr: ["seçtiğimiz", "tercih ettiğimiz", "bize göre", "tercihe şayan"]
+    tur: tercih
+    tanim: Müellifin kendi tercihini bildirir.
+    not: Öznesiz "tercihe şayan olan" yazılmaz; görüşün müellife ait olduğu Türkçede görünmeli ("Bizim tercih ettiğimiz görüş").
+  - ar: [عندنا]
+    tr: ["bize göre", "bizce", "bizim mezhebimize"]
+    tur: tercih
+    tanim: Müellifin ve mensup olduğu ekolün görüşü.
+    belirsiz: true
+  - ar: [انقدح]
+    tr: ["akla yatkın", "makul görün", "akla gel", "sezil"]
+    tur: tercih
+    tanim: Zihinde belirdi, akla yatkın göründü; kesin hüküm değil, ihtimal bildirir.
+    not: '"Dikkate alınır" gibi kesin bir fiille çevrilmez (Müstasfâ tercümesi, tetarrus örneği).'
+  - ar: [لا يبعد]
+    tr: ["uzak değil", "yadırganmaz", "pek yadırganmaz", "mümkündür", "olabilir"]
+    tur: tercih
+    tanim: Bir görüşü mümkün ve makul sayar; kesinlik bildirmez.

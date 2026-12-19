@@ -2,7 +2,7 @@
 
 Bu rapor tercümenin mekanik denetimidir; doğruluk hükmü vermez. Her ✗ ve ? satırını metne dönerek inceleyin, her tercih ifadesinin Türkçede ağırlığıyla (zayıf görüş, sahih görüş, fetvâ) karşılandığını görün, iktibas adaylarını dipnotta kaynağıyla gösterin.
 
-Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fıkıh usûlü, el-Mustasfâ girişi (193 terim). Kur'ân taraması: açık.
+Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fıkıh usûlü, el-Mustasfâ girişi (223 terim). Kur'ân taraması: açık.
 
 ## Özet
 
@@ -18,7 +18,7 @@ Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fı
 
 Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir karşılık olmadan başka bir karşılıkla çevrilmiş. Bilinçli değilse birini seçin ya da ilk geçtiği yerde ikisini birlikte verin.
 
-- **محدث**: muhaddis (4 birim); muhdes (1 birim); hâdis (1 birim); muhdis (1 birim)
+- **محدث**: muhaddis (4 birim); hâdis (1 birim); muhdes (1 birim); muhdis (1 birim)
 - **مكروه**: kerâhet (2 birim); mekruh (2 birim)
 - **خاص**: özel (2 birim); hâs (1 birim)
 
@@ -218,6 +218,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
 | الادله | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
+| السمعيه | سمعي | ✓ sem'î | Duyma (nakil) yoluyla bilinen; aklî karşıtı. |
 | الاحكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 | صفه | صفه | ✓ sıfat | Zâtla kâim olan nitelik. Kelâmda zâtî, sübûtî, fiilî ayrımı vardır. |
 | وحقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
@@ -286,6 +287,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 |---|---|---|---|
 | وللحكم | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 | حقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
+| الشارع | الشارع | ✓ Şâri' | Hüküm koyan; Allah, ya da O'nun adına tebliğ eden Peygamber. |
 | والعله | عله | ✓ illet | Hükmün bağlandığı vasıf. Tarayıcı "فعله" (fiili) kelimesini de bununla karıştırır. |
 | حد | حد | ✓ ta'rif | Zâtîlerle yapılan tanım. |
 | الواجب | واجب | ✓ vâcip | Hanefîlerde zannî delille sabit, yapılması kesin istenen; farzdan aşağı, sünnetten yukarı. *Not:* Şâfiîlerde farzla eş anlamlıdır; Şâfiî metinde "farz" diye çevrilebilir. Kelâmda "zorunlu" (vâcibü'l-vücûd) anlamına gelir. |
@@ -347,7 +349,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
-| ودليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
+| ودليل الخطاب | دليل الخطاب | ✓ delîlü'l-hitâb | Kayıtlı sözden, kaydın bulunmadığı durumda hükmün zıddının anlaşılması. |
 | القياس | قياس | ✓ kıyas | Hakkında nas bulunmayan meseleyi, ortak illet sebebiyle nassla hükmü belli olana bağlamak. |
 | احكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
@@ -358,6 +360,7 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 | المجتهد | مجتهد | ✓ müçtehit | İçtihat ehliyetine sahip âlim. |
 | صفات | صفه | ✓ sıfat | Zâtla kâim olan nitelik. Kelâmda zâtî, sübûtî, fiilî ayrımı vardır. |
 | الاجتهاد | اجتهاد | ✓ içtihat | Şer'î hükmü delillerinden çıkarmak için gücü sonuna kadar harcamak. |
+| تصويب | تصويب | ✓ tasvîb, isabet | Her müctehidin isabet ettiği görüşü (musavvibe) ve buna ilişkin tartışma. |
 | احكام | حكم | ✓ hüküm | Şâriin mükelleflerin fiilleriyle ilgili hitabı. |
 
 ### Mukaddimeyle İlgisi ¶1 (satır 377)
@@ -409,6 +412,8 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 
 | Arapça | Terim | Türkçede | Tanım |
 |---|---|---|---|
+| الغريب | غريب | ? (beklenen: garîb, garip) | Şâriin itibar ettiğine dair bir şahit bulunmayan münâsib vasıf. *Not:* Sıradan anlatımda "alışılmadık, eşi görülmemiş" demektir (Müstasfâ'da tetarrus örneğinde iki anlam yan yana). |
+| الضروريات | ضرورات | ? (beklenen: zarûrât, zarûriyyât, zaruret) | Din, can, akıl, nesil ve malın korunmasına yönelik en güçlü maslahat mertebesi. |
 | حقيقه | حقيقه | ✓ hakikat | Lafzın konulduğu anlamda kullanılması. |
 | والدليل | دليل | ✓ delil | Bilinmeyene götüren bilinen. |
 
