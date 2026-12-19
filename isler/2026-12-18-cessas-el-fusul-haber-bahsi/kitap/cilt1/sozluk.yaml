@@ -48,7 +48,7 @@ terimler:
     tanim: 'Fiil (getirmek/gelmek); "intehâ" kısaltması olan اهـ ile karışmasın.'
     tur: kalip
   - ar: [حادث, حدوث]
-    tr: [hâdis, hudûs, meydana gel, sonradan olan]
+    tr: [hâdis, hâdise, hudûs, meydana gel, sonradan olan]
     tanim: 'Bu bahiste çoğunlukla bilginin "meydana gelmesi" anlamında; kelâmdaki hudûs delili kastedilmez.'
     tur: terim
   - ar: [لانا نقول]
@@ -58,4 +58,12 @@ terimler:
   - ar: [علة, عله, العلة]
     tr: [illet, gerekçe, sebep, sebebi, gerekçeleri]
     tanim: 'Haber bahsinde çoğunlukla sözlük anlamıyla "sebep" (ör. gökteki bulut gibi engel); kıyas illeti anlamında geçmez.'
+    tur: terim
+  - ar: [رؤيه, رؤية]
+    tr: [görme, görülme, görülmesi]
+    tanim: 'Görme; Ramazan hilâlinin görülmesi bağlamında da geçer.'
+    tur: terim
+  - ar: [عام, العامي]
+    tr: [âm, genel, âmmî]
+    tanim: 'Usûlde "âm" (umûmî lafız); "el-âmmî" ise âlim olmayan kişi (âmmî).'
     tur: terim

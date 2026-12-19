@@ -60,17 +60,17 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-18 | Bağımsız tercüme denetimi: 16 bulgu; 14'ü kabul, 1'i kısmen, 1'i Şâmile'ye dönülerek reddedildi (ayrıntı `kitap/cilt1/tercume-notlari.md`). Düzeltmeler işlendi, PDF ve kapak yeniden derlendi | opus-danisman ajanı (denetim) + Opus (değerlendirme) |
 | 2026-12-18 | Tercüme III, 48–59'a ilerledi: `ceviri/09…14` (tevâtürün istidlâlle bilinen kısmı, sayı meselesi, tek kişinin haberi zarûrî bilgi vermez, gönül yatışması, ihtilaflı haberi reddedenler, masumun sözü). Altı paralel blok eklendi, okuma dipnotları 16–26; 2. bab bitti. `sozluk.yaml`'a yeni terim ve tercihler işlendi; yazım birliği (âdil, ilzâm, selâm) düzeltildi. `denetle`: kesin hata yok; `tahlil`: kalan ✗'ler bilinen yanlış alarm. PDF 112 sayfa + kapak, son sayfalar görsel olarak incelendi | Opus (ana oturum) |
 
-| 2026-12-19 | 3. bab tamamlandı (III, 63–71: `ceviri/15…17`, okuma 27–30); 4. bab başladı (III, 75–81: `ceviri/18…20`, okuma 31–36; Cessâs'ın zayıf bulduğu âyet delilleri dahil). Skill güncellemesi bütün bloklara işlendi (parantez dönüşümü, yazım birliği, "Bu Kitap Hakkında"ya işaret sistemi). Hadis tahrîci (10 hadis) ve vefat tarihleri (18 kişi) Şâmile'den çıkarıldı, kontrol edilip metne işlendi. `denetle`: kesin hata yok; `tahlil`: kalan ✗'ler yanlış alarm | Opus (ana oturum); tahrîc tablosu: sonnet-yardimci |
+| 2026-12-19 | 3. bab tamamlandı (III, 63–71: `ceviri/15…17`, okuma 27–30); 4. bab başladı (III, 75–92: `ceviri/18…27`, okuma 31–44; âyet, sünnet, icmâ ve nazar delilleri, reddedenlerin delilleri ve ilk cevaplar). Skill güncellemesi bütün bloklara işlendi (parantez dönüşümü, yazım birliği, "Bu Kitap Hakkında"ya işaret sistemi). Hadis tahrîci (iki tablo, 25 hadis) ve vefat tarihleri (30'u aşkın kişi) Şâmile'den çıkarıldı, kontrol edilip metne işlendi. `denetle`: kesin hata yok; `tahlil`: kalan ✗'ler yanlış alarm | Opus (ana oturum); tahrîc tablosu: sonnet-yardimci |
 
 ## Sıradaki adımlar
 Sıra (kullanıcı kararı): **Arapça metin (tamam) → tercüme (sürüyor) → izah.**
-1. Tercümeye III, 81'den devam (4. bab, sünnet delilleri): "قَالَ أَبُو بَكْرٍ: وَأَمَّا مَا يَدُلُّ عَلَى لُزُومِ خَبَرِ الْوَاحِدِ مِنْ جِهَةِ السُّنَّةِ" (arapca-metin.md 564. satır). Hadisler: "نضر الله امرأ", "ليبلغ الشاهد الغائب", eyyâm-ı teşrîk nidâsı, Hayber'de ehlî eşek etleri, "صلوا في رحالكم", bedevînin hilâl şahitliği…: her hadise kaynak `[Eser, no.]` (Şâmile'den doğrula). Sıradaki okuma dipnotu: okuma37.
+1. Tercümeye III, 92'den devam (4. bab, reddedenlere cevabın sürmesi): "وَأَمَّا قَوْلُهُ: إنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - لَمَّا لَمْ يَجِبْ قَبُولُهُ فِي الِابْتِدَاءِ" (arapca-metin.md yaklaşık 722. satır). Sıradaki okuma dipnotu: okuma45. Yeni hadislerde kaynak `[Eser, no.]` (Şâmile'den doğrula; Müslim için Fuad numarası).
    Yöntem: Türkçeyi `kitap/cilt1/ceviri/NN-ad.md`'ye yaz (1. satır başlangıç ifadesi, 2. satır bitiş ifadesi, varsa `ayet: s:a@k1-k2` satırları, boş satır, paragraflar), `python3 -I araclar/blok.py kitap/cilt1/arapca-metin.md <dosya> "<TR başlık> | <AR başlık> | Cessâs, *el-Fusûl fi'l-usûl*, III, x–y (Şâmile neşri, kitap nr. 676)"` ile bloğu kur, kitap.md'de `== SON KISIM ==` önüne ekle.
 2. Her parçadan sonra `denetle` + `tahlil`; ✗ satırları ya düzelt ya `sozluk.yaml`'a işle. Kişilere babdaki ilk anışta vefat tarihi (Şâmile'den); İbn Abbâs ve İbn Mes'ûd tarihleri eksik.
 3. 1. cilt III, 109'da biter; sonra `kitap.py yeni kitap/cilt2`, aynı yöntemle III, 113–211.
 4. Tercüme bitince izahlar (her paralel bloğun ardına), `klasik-tercume` § 7 kontrol listesi, kontrol listesini içeren istemle tek bağımsız denetim (opus-danisman), sonra baskı PDF'leri.
 
-**Gelinen yer:** III, 81 (4. bab), "…فِي إثْبَاتِ أَحْكَامِ الشَّرِيعَةِ." (âyet delilleri bitti). Sıradaki: sünnet delilleri, arapca-metin.md 564. satır. Cilt 1'de kalan: III, 81–109. PDF 166 sayfa (2026-12-19).
+**Gelinen yer:** III, 92 (4. bab), "…مِنْ الْآيَةِ الَّتِي ذَكَرَهَا." Sıradaki: "وَأَمَّا قَوْلُهُ: إنَّ خَبَرَ النَّبِيِّ…". Cilt 1'de kalan: III, 92–109. PDF 200 sayfa (2026-12-19).
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?

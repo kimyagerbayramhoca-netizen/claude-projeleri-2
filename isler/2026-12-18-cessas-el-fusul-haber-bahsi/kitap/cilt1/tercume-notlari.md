@@ -151,3 +151,13 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - "Birincisi" paragrafında (Enfâl 8/24 cevabı) özne düşük; köşeli eklemelerle "haber verenin çağrısı" diye tamamlandı.
 - Sayfa sonunda birleşen paragraf (III, 80/81: "وَأَيْضًا … وَذَكَرَ بَعْضُهُمْ") Türkçede de tek paragraf.
 - Yazım birliği: "şeriat" → "şerîat" (bütün bloklar).
+
+## III, 81–92 (4. bab: sünnet, icmâ ve nazar delilleri; reddedenlerin delilleri ve cevaplar)
+- Bloklar: `ceviri/21…27`. Okuma dipnotları 37–44 (بالغداء → بالنداء; لم يرفعها → لم يدفعها; فقيها → فقها; أخبر → أخلى; المستفتي/المفتي yer değişmesi; بثبوته → بنبوته; لم يتعدد → لم يبعد; أن نقبل → أن لا نقبل; يفضي → لا يفضي).
+- Âyetler: Tevbe 9/112 (7–14); İsrâ 17/36 (1–7); Bakara 2/169 (5–11); Zuhruf 43/86 (8–13); Nisâ 4/171 (7–12); Necm 53/28 (10–16); Mümtehine 60/10 (12–14); Yûsuf 12/81 (6–17).
+- Hadis kaynakları ikinci tahrîc tablosundan (`tahric-tablosu-2.md`, sonnet-yardimci); Müslim numaraları Şâmile'deki Türkiye baskısının (kitap 711) parantezli Fuad numaraları. Muâz'ın Yemen'e gönderilmesi hadisinde (III, 90) Buhârî ve Müslim'de bulunduğu görüldü, numarası Şâmile'de görülemedi: "[Buhârî; Müslim; numarası tespit edilemedi]". Hanzala haberi için numara yok.
+- "Eyyâm-ı teşrîk" hadisinde Cessâs'ın "وبعال" ziyadesi Müslim'de yok; atıfta belirtildi.
+- Tarziye: Arapçada Ali için "عليه السلام" var; Türkçede {as} ile verildi (metne sadakat). Ömer ve Abdurrahman b. Avf için "رضي الله عنه" → {ra}; sahâbe topluluğu için {ram}.
+- "فرقة فاجرة" yumuşatılmadan "fâcir bir fırka" diye çevrildi (skill kuralı).
+- Vefat tarihleri: Takrîb'den (sonnet-yardimci tablosu). Dahhâk b. Süfyân ve Hamel b. Mâlik için yıl bulunamadı; konmadı. Hanzala için yalnız "[Uhud'da şehit düşen]" (el-İsâbe).
+- Yazım birliği: hususî → husûsî, hadise → hâdise.
