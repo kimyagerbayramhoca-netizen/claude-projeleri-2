@@ -144,3 +144,10 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - Bab başlığı neşirde "قول أخبار الآحاد"; blok başlığında neşirdeki gibi bırakıldı, dipnotta "قبول" olması gerektiği yazıldı (okuma31).
 - Okuma dipnotları 31–33. Âyetler: Âl-i İmrân 3/187, Bakara 2/159, Tevbe 9/122, Hucurât 49/9–10, Nûr 24/2, Bakara 2/282–283, Talâk 65/2, Nûr 24/63; kelime aralıkları Kur'ân aracıyla doğrulandı.
 - Tahlil: yeni ✗ "لا يقال" yanlış alarm (metinde "قيل له: لا يخلو" var; لا يقال kalıbı yok).
+
+## III, 79–81 (Cessâs'ın zayıf bulduğu âyet delilleri)
+- Âyetler: Câsiye 45/21 (1–17), Secde 32/18 (1–8), Kalem 68/35 (1–3), Hucurât 49/6 (1–8 ve 4–8), Enfâl 8/24 (4–10), Tevbe 9/61 (5–15 ve 12–15); aralıklar quran-simple ile hesaplandı.
+- Okuma dipnotları 34–36: bozuk "لَا يَصِحُّ الِاحْتِجَاجُ خَاصَّةً مَوْجُودَةً"; taksimin düşen ikinci şıkkı ve "أَوْ خَبَرُ التَّفْرِقَةِ" (→ أَوْجَبْتُ التَّفْرِقَةَ); "ثَبَتَ أَنَّ" (→ ثَبِّتْ) ve muhakkik eklemesi "(مَدْعُوٌّ مِنْ)".
+- "Birincisi" paragrafında (Enfâl 8/24 cevabı) özne düşük; köşeli eklemelerle "haber verenin çağrısı" diye tamamlandı.
+- Sayfa sonunda birleşen paragraf (III, 80/81: "وَأَيْضًا … وَذَكَرَ بَعْضُهُمْ") Türkçede de tek paragraf.
+- Yazım birliği: "şeriat" → "şerîat" (bütün bloklar).
