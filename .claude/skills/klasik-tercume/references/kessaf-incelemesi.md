@@ -4,7 +4,7 @@ SKILL.md'deki kuralların dayandığı gözlemler. Kural koyarken ya da bir terc
 
 **İncelenen eser:** Zemahşerî, *el-Keşşâf 'an hakāiki ğavâmizi't-tenzîl* (Metin-Çeviri), ed. Murat Sülün, Türkiye Yazma Eserler Kurumu Başkanlığı Yayınları 70, Dinî İlimler Serisi 7, İstanbul 2016-2020, 6 cilt.
 
-**Yöntem:** Altı cildin metni `pdftotext -layout` ile çıkarıldı. Türkçe satırlar cilt cilt sayıldı. Cilt 2-4 ve 5-6 birer Sonnet ajanına tarandırıldı; ajanların sayıları ve sayfa atıfları grep ile yeniden kontrol edildi. Arapça metin PDF'te bozuk çıktığı için Şâmile'deki neşirden alındı (book 23627: Keşşâf, *el-İntisâf* ve *el-Kâfi'ş-şâf* ile). Şüpheli yerlerde basılı sayfanın görüntüsüne bakıldı. Cilt 2 ve 3'ten seçilen yedi pasaj ayrıca Arapçayla cümle cümle karşılaştırıldı (§ 4.6). Telifli metin depoya konmadı; aşağıdaki alıntılar inceleme için kısa parçalardır.
+**Yöntem:** Altı cildin metni `pdftotext -layout` ile çıkarıldı. Türkçe satırlar cilt cilt sayıldı. Cilt 2-4 ve 5-6 birer Sonnet ajanına tarandırıldı; ajanların sayıları ve sayfa atıfları grep ile yeniden kontrol edildi. Arapça metin PDF'te bozuk çıktığı için Şâmile'deki neşirden alındı (book 23627: Keşşâf, *el-İntisâf* ve *el-Kâfi'ş-şâf* ile). Şüpheli yerlerde basılı sayfanın görüntüsüne bakıldı. Cilt 2 ve 3'ten seçilen yedi pasaj ayrıca Arapçayla cümle cümle karşılaştırıldı (§ 4.6); öteki dört ciltten on yedi pasaj da (§ 4.7). Telifli metin depoya konmadı; aşağıdaki alıntılar inceleme için kısa parçalardır.
 
 ## 1. Künye ve ekip
 
@@ -178,6 +178,51 @@ Seçim ölçütü: mezhebî ve polemik yükü ağır, nahiv ya da belâgat tart�
 
 **Genel tablo (c2-c3):** Atlama yok; polemik hiçbir yerde yumuşatılmamış; nahiv bahisleri doğru; köşeli eklemelerin çoğu Tîbî ile uyumlu. Hatalar üç yerde toplanıyor: (1) mütercimin eklediği bilgi (tarih, köşeli tanım, parantez türü), (2) şiirde istişhâd kelimesinin kaybı, (3) notların sesi: bilgi yerine müellifin polemiğine katılma ya da övgü; neşirde hazır duran bağlam notlarının (İbn Hacer, İbnü'l-Münîr, Tîbî) kullanılmaması.
 
+### 4.7 Cilt 1, 4, 5, 6: Arapçayla derin karşılaştırma (on yedi pasaj)
+
+Aynı yöntemle on yedi pasaj daha karşılaştırıldı: c1 Bakara 2/26, 2/255, 2/275, Âl-i İmrân 3/7; c4 Kehf 18/29, Tâhâ 20/5-7, Hac 22/52, Nûr 24/35; c5 Ahzâb 33/72, Sâffât 37/96, Sâd 38/21-25, Zümer 39/67; c6 Rahmân 55/27, Kalem 68/42, Mutaffifîn 83/15, Fecr 89/22, İnsân 76/30. İlk karşılaştırmayı her cilt için bir Sonnet ajanı yaptı (raporlar oturumun çalışma klasöründe); aşağıdaki **kalın** bulguların Arapçası ana oturumda Şâmile'den yeniden okunup Türkçe metinle karşılaştırıldı. Öteki maddeler ajan raporundan, Arapça alıntısıyla birlikte; "şüpheli" işaretliler alınmadı.
+
+**Müellifin hükmünü taşıyan cümle kaydırılmış**
+- **Bakara 2/275 [1401]** ([323](https://shamela.ws/book/23627/323)): `وتخبط الشيطان من زعمات العرب … والخبط الضرب على غير استواء كخبط العشواء، فورد على ما كانوا يعتقدون` → "… Habtu'l-'aşvâ' yalpalamak … **Daha sonra habt kelimesi insanların inandıkları şeyler hakkında kullanılmıştır.**" Zemahşerî "[âyet] onların inandığı şeye göre vârid oldu" der: bütün bahsin hükmü budur (âyet cin çarpmasını tasdik etmez, Arapların zannıyla konuşur). Türkçe cümle bunu kelime tarihine çevirmiş. Aynı yerde `زعمات` her iki geçişte "asılsız iddialar" (Arapçada "iddia, zan"; "asılsız" İntisâf'ın değerlendirmesine yakın), `عجائب` "**enteresan** şeyler".
+
+**Nahiv terimi yanlış Türkçe kelimeyle**
+- **Sâffât 37/96 [1272]** ([2117](https://shamela.ws/book/23627/2117)): bütün tartışma `ما`nın **mevsûle** mi **masdariyye** mi olduğu üzerinedir; `موصولة` beş yerde "**bağlaç**" diye çevrilmiş. Bağlaç (harf-i atf) başka bir şeydir; okur tartışmayı izleyemez. Aynı paragrafta `فإن قلت: اجعلها موصولة حتى لا يلزمني ما ألزمت` ("bana yüklediğin [sonuç] bana lazım gelmesin diye onu mevsûl say") → "sana göre bağlayıcı olanın bana göre bağlayıcı olmayacağı teziyle … bağlaç kılabilir"; `بل الإلزامان في عنقك` ("iki ilzam da boynunda") → "her iki bağlayıcılığın boyunduruğu". Terim Türkçeleştirilmez kuralının (§ 4) en pahalı ihlali.
+
+**Somut ad, kurum, yer adı: yanlış ya da çağdaş**
+- **Kehf 18/29 [80]** ([1418](https://shamela.ws/book/23627/1418)): `السرادق، وهو الحجرة التي تكون حول الفسطاط` (büyük çadırın çevresindeki perde/çit) → "şehirlerin çevresini kuşatan **surlara**, duvarlara"; `بيت مسردق: ذو سرادق` → "bahçe duvarları ile çevrili ev".
+- **Hac 22/52 [982]** ([1612](https://shamela.ws/book/23627/1612)): `وهو في نادى قومه` → "kavminin eğleştiği yerde (**kulüp**)".
+- **Nûr 24/35 [1315]** ([1689](https://shamela.ws/book/23627/1689)): `كالمشترى والزهرة والمرّيخ وسهيل` → "**Jüpiter, Venüs, Mars, Canopus**". Türkçede bu yıldızların geleneksel adları var: Müşterî, Zühre, Merih, Süheyl.
+- **Kalem 68/42 [1800]** ([2660](https://shamela.ws/book/23627/2660)): `انقلبت شفته العليا` → "**ön** dudağı geri döndü" (üst dudak).
+- Ajan raporlarından: c1 [415] atasözü listesinde `الذباب` (sinek) → "sivrisinek", `قراد` (kene) → "balıkçıl"; c1 [440] `أخبصة` (helva türü tatlılar) → "değişik etler", `أخذ بمال عليه` (borcu yüzünden tutulmuş) → "malını çaldığı için"; c5 [1449] `الفحولة` (damızlık erkek hayvanlar) → "yavruları", `اضرب عنك الهموم طارقها` (sana gece uğrayan kaygıları savuştur) → "sıkıntıların sana ulaşacağı yolları tıka".
+
+**Zaman kipi**
+- **Tâhâ 20/7 [446]** ([1500](https://shamela.ws/book/23627/1500)): `وأخفى منه وهو ما ستسره فيها` (henüz aklına gelmemiş, **ileride** içinde gizleyeceğin şey) → "onun içerisinde bile **gizlemiş olduklarını**". "Daha gizli"nin anlamı Allah'ın gelecekteki sırrı da bilmesidir; geçmiş zaman bunu siliyor. Aynı yerde `وليس بذاك` (pek isabetli değil) → "Ancak bu doğru değildir" (ölçülü ret kesinleşmiş).
+
+**Rivayet karışmış**
+- **Kalem 68/42 [1802]** ([2660](https://shamela.ws/book/23627/2660)): `وفي الحديث: وتبقى أصلابهم طبقا واحدا، أى فقارة واحدة` → "Hadiste de '**Münafıkların sırtı sanki baston yutmuşlar gibi kat kat olur!**' [Buhārî, "Tefsîr", 68] -yani tek bir omur hâline gelir-". Türkçe, iki paragraf önceki başka rivayeti (`طبقا طبقا كأن فيها سفافيد`) tekrar etmiş; ardından gelen "tek omur" açıklaması kendi metniyle çelişiyor. İki yerde de aynı Buhârî atfı var; oysa Buhârî'deki Ebû Saîd hadisinin lafzı ikinci rivayetinkidir ("tek tabaka"), ilki İbn Mes'ûd'dandır (neşir notuna göre Hâkim'de, mevkûf). `سفافيد` (kebap şişleri) "baston" olmuş.
+
+**Müellifin kelimesine mezhep adı konmuş**
+- **Sâd 38/21-25 [1425]** ([2146](https://shamela.ws/book/23627/2146)): `وروى أنه حدث بذلك عمر بن عبد العزيز وعنده رجل من أهل الحق` → "yanında **Ehl-i Adl ve't-Tevhid'den** biri varken". Arapçada "hak ehlinden bir adam" (ajan basılı Arapça yüzde de `أهل الحق` gördü). Mütercim Mu'tezile'nin kendine verdiği adı, köşelisiz ve notsuz, müellifin cümlesine koymuş. Bu, Yûnus 10/26'daki köşeli tanımın tersi yönde aynı hatadır: mezhep bilgisi metne mütercim eliyle giriyor.
+
+**Şiir ve meal**
+- Kalem 68/42 [1798]: İbn Rukayyât beytinde istişhâd kelimesi `خدام` (halhal; baldırın açılması) "paçalar" olmuş; neşir notu beyti Cerîr'e de nispet eder, kullanılmamış. c1 [419] beyitte Arapçada olmayan "sivrisinek" eklenmiş.
+- Sâd 38/24: `فتن` mealde "ayartmak", tefsirde [1452] "sınamak"; nübüvvet bağlamında meal yanlış çağrışım yapıyor.
+- Mutaffifîn 83/15 meali "(mahrum)" parantezi ile müellifin te'vilini (rü'yetten değil rahmetten perdelenme) meale taşımış, not yok.
+
+**Neşir notları ve mezhebî bağlam (dört ciltte de)**
+- c1: (ع) notları (Vâsıl ve "eşyâ" = Mu'tezile; `تخليد الفساق` Mu'tezile mezhebi) ve İbn Hacer'in hadis hükümleri (Hz. Ali rivayeti için "metrûk râviler, İbnü'l-Cevzî mevzû dedi") kullanılmamış; tek istisna Âyetü'l-kürsî'de "[yani Mu'tezile'nin…]" köşelisi.
+- c4: Hac 22/52'de garânîk rivayeti Zemahşerî gibi hükümsüz aktarılmış; neşirdeki İbn Hacer tahrîci yok. Buna karşılık nebî-resûl ayrımına editör notu müellife itiraz ediyor ("bu tip kesin bir ayrım yapmanın biraz şüpheli olduğu"): not yönü tutarsız.
+- c5: Sâffât 37/96'da `المجبرة` için neşir notu "يريد أهل السنة" der, Türkçede not yok; Zümer 39/67'de İbnü'l-Münîr'in "tahyîl değil temsil" itirazı yok.
+- c6: Rahmân 55/27 (vech = zât), Mutaffifîn 83/15 (rü'yet inkârı), İnsân 76/30 (meşîetin "zorlayarak dileme" diye te'vili) te'villeri notsuz; İntisâf ve (ع) notları hiç kullanılmamış.
+
+**İyi uygulamalar**
+- c1 dipnot 19: müşâkele ile mukābele ayrımı açıklanmış; şiirin Zemahşerî'ye ait olduğu notla söylenmiş; `[tahyîl]`, `[cevher-i ferd]` köşelileri; Âl-i İmrân 3/7 meali Zemahşerî'nin vakf tercihine göre kurulmuş.
+- c4: Tâhâ 20/5'te `كناية` "kinaye" diye korunmuş (Mâide 5/64'teki kaymanın aksine); Mu'tezilî te'viller yumuşatılmamış; Kehf'te eksik mısra köşelide tamamlanmış.
+- c5: Sâd'da Zemahşerî'nin ismet savunması (Hz. Ali'nin "yüz altmış değnek" sözü, Ömer b. Abdülaziz'in cevabı) sertliğiyle verilmiş; fıkıh notları (/ ed.) yerinde; Zümer'de `tahyîl` köşelide korunmuş.
+- c6: kıraat farkları için editör notları; Müşebbihe ve ta'tîl notları (Kalem [1799] dn. 2, 5).
+
+**Genel tablo (beş cilt birlikte):** c2-c3'te görülen üç hata kümesi (mütercim eklemesi, şiirde istişhâd kaybı, notların sesi) bütün ciltlerde var. Bunlara iki küme eklendi: (4) somut ad ve kurumların yanlış ya da çağdaş karşılığı (sur, kulüp, Jüpiter, balıkçıl, yavru), (5) müellifin hükmünü taşıyan kısa cümlenin kayması (فورد على ما كانوا يعتقدون, ما ستسره, ليس بذاك). Neşirdeki hazır notlar (İntisâf, Kâfi'ş-şâf, (ع)) beş ciltte de neredeyse hiç kullanılmamış.
+
 ## 5. Görülen hatalar ve zaaflar
 
 Her madde SKILL.md'deki kontrol listesinde bir karşılık buldu.
@@ -211,6 +256,14 @@ Her madde SKILL.md'deki kontrol listesinde bir karşılık buldu.
 | 25 | Aynı âyet iki mealle: "algılayamaz" / "idrak edemez" (En'âm 6/103) | c2 [1252], [1668] | Âyet meali kitap boyunca tek; iç atıfta da aynı |
 | 26 | Çağdaş ve yabancı kelime: "enteresandır" (العجب), "pantolon" (سراويل) | c2 [370], c3 [928] | Üslup sayfasında kaçınılacak kelimeler |
 | 27 | Polemik beyte "Zemahşerî'nin kendisi" notu kaynaksız; karşı beyitler (İntisâf) anılmamış | c2 S.975 dn. 103 | Atıf notu da kaynak gösterir |
+| 28 | Müellifin hükmünü taşıyan kısa cümle kaymış: فورد على ما كانوا يعتقدون → "habt kelimesi … inandıkları şeyler hakkında kullanılmıştır" | c1 [1401] | Kontrol listesi: her paragrafın hüküm cümlesi Arapçayla karşılaştırılır |
+| 29 | Nahiv terimi yanlış Türkçe kelimeyle: موصولة → "bağlaç" (5 kez), الإلزامان → "bağlayıcılık" | c5 [1272] | Terim Türkçeleştirilmez (§ 4) |
+| 30 | Somut ad ve kurum: سرادق → "sur", نادي → "kulüp", المشترى… → "Jüpiter, Venüs…", شفته العليا → "ön dudak", قراد → "balıkçıl", الفحولة → "yavrular" | c1, c4, c5, c6 | Somut ad sözlükle; çağdaş kurum ve Batılı adlar girmez |
+| 31 | Zaman kipi: ما ستسره → "gizlemiş oldukları"; ölçülü ret (ليس بذاك) kesinleşmiş | c4 [446] | Kip ve tercih ağırlığı korunur |
+| 32 | Rivayet karışmış: ikinci hadisin yerine ilki tekrar edilmiş, açıklama metinle çelişiyor; Buhârî atfı lafızla örtüşmüyor | c6 [1802] | Aynı pasajdaki rivayetler ve atıfları tek tek eşlenir |
+| 33 | Müellifin sözüne mezhep adı konmuş: رجل من أهل الحق → "Ehl-i Adl ve't-Tevhid'den biri" | c5 [1425] | Mezhep bilgisi metne değil dipnota |
+| 34 | "Enteresan" (عجائب, العجب) birden çok ciltte | c1 [1401], c2 [370] | Üslup sayfasında kaçınılacak kelimeler |
+| 35 | Neşir notları (İntisâf, Kâfi'ş-şâf, (ع)) beş ciltte de neredeyse hiç kullanılmamış; garânîk rivayeti hükümsüz | c1-c6 | § 6: önce neşrin notları |
 
 **Uyarı, çıkarım artığı:** pdftotext kalın yazıyı kimi yerde iki kez çıkarır. c1 s.70'te metin dosyasında görülen "şöyle derim derim:" basılı sayfada yoktur. Bir tercümeyi PDF metninden denetlerken, hata diye yazmadan önce sayfanın görüntüsüne bak.
 

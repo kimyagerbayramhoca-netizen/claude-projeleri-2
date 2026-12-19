@@ -16,7 +16,8 @@ Zemahşerî'nin *el-Keşşâf* tefsirinin Türkçe tercümesini (TYEK, Metin-Çe
 - [x] `.claude/skills/klasik-tercume/references/kessaf-incelemesi.md`: künye, editör ilkeleri, sayımlar, Arapça-Türkçe örnek karşılaştırmalar, görülen hatalar, mütercim farkları
 - [x] `.claude/skills/klasik-tercume/references/kalip-ve-terim-tablosu.md`: kalıp, nahiv, belâgat, kıraat, saygı ve imla tablosu (Keşşâf karşılığı ve bizim kararımız)
 - [x] `.claude/skills/islami-kitap/assets/sozluk/tefsir.yaml`: 43 terimlik taslak sözlük (`kitap.py tahlil` makine denetimi için)
-- [x] Cilt 2 ve 3'ün Arapçayla derin karşılaştırması (yedi pasaj: Nisâ 4/93, Mâide 5/64, En'âm 6/103, A'râf 7/143, Yûnus 10/26, Hûd 11/106-108, Yûsuf 12/24): `kessaf-incelemesi.md` § 4.6, hata tablosu 16-27; yeni kurallar SKILL.md'de, kontrol listesi 19 madde; tefsir.yaml 45 terim
+- [x] Cilt 2 ve 3'ün Arapçayla derin karşılaştırması (yedi pasaj: Nisâ 4/93, Mâide 5/64, En'âm 6/103, A'râf 7/143, Yûnus 10/26, Hûd 11/106-108, Yûsuf 12/24): `kessaf-incelemesi.md` § 4.6, hata tablosu 16-27; yeni kurallar SKILL.md'de; tefsir.yaml 45 terim
+- [x] Cilt 1, 4, 5, 6'nın Arapçayla derin karşılaştırması (on yedi pasaj): `kessaf-incelemesi.md` § 4.7, hata tablosu 28-35; SKILL.md'ye somut ad, nahiv terimi, hüküm cümlesi, kip, rivayet eşleme, mezhep adının metne eklenmemesi kuralları; kontrol listesi 20 madde; kalıp tablosuna 6 satır
 - [x] Bağlantılar: islami-kitap SKILL.md (klasik eser ve ağır metin), agir-metin.md (kademe 4, sözlük listesi, denetim istemi), kaliplar.yaml (قيل, إن قلت), CLAUDE.md (tek satır)
 
 ## Ticari bilgiler
@@ -48,6 +49,8 @@ Satılan iş değil (depo altyapısı).
 | 2026-12-19 | Polemik adlar köşelide tanımlanmaz, kimin kastedildiği dipnotta; not müellifi ne över ne kınar | c3 [398] köşeli tanımlar okuru yanıltıyor; c3 [398] ve [800] notları polemiğe katılıyor |
 | 2026-12-19 | Şahit beyitte açıklanan kelime aynı karşılıkla ve transkripsiyonla | c3 [798] zefîr/şehîk, [923] hemme beyitte başka kelimeyle çevrilmiş |
 | 2026-12-19 | Önce neşrin kendi notları (İntisâf, Kâfi'ş-şâf, şevâhid şerhi) | Kimin kastedildiği, hadisin yeri orada hazır; tercüme kullanmamış |
+| 2026-12-19 | Somut ad, kurum, yıldız adlarında geleneksel Türkçe karşılık; çağdaş kurum ve Batılı ad yok | c1-c6'da sur, kulüp, Jüpiter, balıkçıl, yavru hataları |
+| 2026-12-19 | Her paragrafın hüküm cümlesi, kipi ve rivayet atfı ayrıca karşılaştırılır | c1 [1401], c4 [446], c6 [1802] |
 | 2026-12-19 | Müellifin terimi korunur; kitap adı / ıstılah şüphesinde şerhe bakılır | c2 [821] mecaz → "kinaye"; c2 [1667] صاحب الجمل → "Şu cümlelerin sahibi" |
 
 ## İlerleme günlüğü
@@ -59,11 +62,11 @@ Satılan iş değil (depo altyapısı).
 | 2026-12-19 | Arapça (Şâmile) ve Türkçe karşılaştırma: Fâtiha [11]-[14], [43]-[48]; Bakara 7; İhlâs; Kıyâme 75/23; sayfa görüntüsü kontrolleri (c1 s.70, s.164) | Opus |
 | 2026-12-19 | SKILL.md, iki başvuru dosyası, tefsir.yaml yazıldı; islami-kitap'a bağlandı; `kitap.py tahlil` üç örnekte hatasız çalıştı | Opus |
 | 2026-12-19 | Cilt 2-3'ten yedi pasaj Şâmile neşri, neşir notları ve Tîbî ile cümle cümle karşılaştırıldı; 12 yeni hata/zaaf, 4 iyi uygulama; SKILL.md, kalıp tablosu, tefsir.yaml güncellendi; `tahlil` iki örnekte hatasız | Opus (ana oturum, ajan yok) |
+| 2026-12-19 | Cilt 1, 4, 5, 6: on yedi pasaj dört ajanla karşılaştırıldı (Sonnet kullanım sınırına takılıp sınır sıfırlanınca devam etti); ana bulgular Şâmile'de yeniden okunarak doğrulandı (Bakara 2/275, Kehf 18/29, Tâhâ 20/7, Hac 22/52, Nûr 24/35, Sâffât 37/96, Sâd 38/21-25, Kalem 68/42); § 4.7 ve kurallar yazıldı | Sonnet (dört `sonnet-yardimci`, paralel) + Opus (doğrulama, yazım) |
 
 ## Sıradaki adımlar
-1. İstenirse aynı derin karşılaştırma cilt 1, 4-6 için de yapılabilir (ölçüt § 4.6'daki gibi: polemik, nahiv, şiir, hadis yükü ağır pasajlar).
-2. İlk gerçek tercüme işinde skill'i kullan; işe yaramayan ya da eksik kuralı SKILL.md'ye işle.
-3. tefsir.yaml ve kalıp tablosunu bir uzmana gösterme imkânı olursa düzeltmeleri işle.
+1. İlk gerçek tercüme işinde skill'i kullan; işe yaramayan ya da eksik kuralı SKILL.md'ye işle.
+2. tefsir.yaml ve kalıp tablosunu bir uzmana gösterme imkânı olursa düzeltmeleri işle.
 
 ## Açık sorular
 - Kullanıcının "şu an yapılan işler" derken kastettiği belirli bir tercüme işi var mı? Depoda açık tercüme işi yok.

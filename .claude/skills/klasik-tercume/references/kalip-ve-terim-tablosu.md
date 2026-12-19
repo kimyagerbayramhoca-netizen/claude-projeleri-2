@@ -36,6 +36,12 @@ Makine denetimi: terimler `islami-kitap/assets/sozluk/tefsir.yaml`, kalıplar `k
 | بحديث مرقوع | "(merkū') hadis yamamışlardır" + söz oyunu notu (c3 [398]) | Aynen + not: söz oyunu ve hadisin gerçek yeri (Müslim) |
 | والعجب من … | "… enteresandır!" (c2 [370]) | "… şaşılacak şeydir!" |
 | صاحب الجمل | "Şu cümlelerin sahibi" (c2 [1667]) | Şerhe göre (Tîbî: *el-Cümel* adlı kitabın yazarı ya da "akıl sahibi"); dipnotla |
+| فورد على ما كانوا يعتقدون | "habt kelimesi insanların inandıkları şeyler hakkında kullanılmıştır" (c1 [1401]) | "[Âyet] onların inandıkları şeye göre vârid olmuştur" |
+| وليس بذاك | "Ancak bu doğru değildir" (c4 [446]) | "Bu pek isabetli değildir" (ölçülü ret) |
+| زعمات العرب | "Arapların asılsız iddiaları" (c1 [1401]) | "Arapların zanları / iddiaları" |
+| موصولة / مصدرية (ما) | "bağlaç" / "mastar edatı" (c5 [1272]) | "mevsûl" / "masdariyye (masdar Mâ'sı)" |
+| الإلزام | "bağlayıcılık" (c5 [1272]); aynı ciltte "ilzam tarikiyle" de | "ilzam" (hasmı kendi sözüyle bağlama) |
+| أهل الحق | "Ehl-i Adl ve't-Tevhid" (c5 [1425]) | "hak ehli"; Mu'tezile'yi kastediyorsa dipnotta |
 | تعالى الله عن ذلك | Allah bundan münezzehtir | Aynen |
 
 ## 2. Nahiv ve sarf terimleri
