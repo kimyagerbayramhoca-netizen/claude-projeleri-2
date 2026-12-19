@@ -6,6 +6,10 @@ SKILL.md'deki kuralların dayandığı gözlemler. Kural koyarken ya da bir terc
 
 **Yöntem:** Altı cildin metni `pdftotext -layout` ile çıkarıldı. Türkçe satırlar cilt cilt sayıldı. Cilt 2-4 ve 5-6 birer Sonnet ajanına tarandırıldı; ajanların sayıları ve sayfa atıfları grep ile yeniden kontrol edildi. Arapça metin PDF'te bozuk çıktığı için Şâmile'deki neşirden alındı (book 23627: Keşşâf, *el-İntisâf* ve *el-Kâfi'ş-şâf* ile). Şüpheli yerlerde basılı sayfanın görüntüsüne bakıldı. Cilt 2 ve 3'ten seçilen yedi pasaj ayrıca Arapçayla cümle cümle karşılaştırıldı (§ 4.6); öteki dört ciltten on yedi pasaj da (§ 4.7). Telifli metin depoya konmadı; aşağıdaki alıntılar inceleme için kısa parçalardır.
 
+## Tercüme mantığı (özet)
+
+Ekip işi, **anlam birimiyle** tercüme. Okur tefsir okurudur: sûrenin meali başta verilir, açıklama ardından gelir ve Türkçe mealin sırasını izler. Arapça cümle bölünür, sıra değişir; paragraf numarası iki yüzde eşli kalır. Eklemeler köşelidedir ve çoğu Tîbî hâşiyesine dayanır, ama atıfsızdır. Nahiv ve belâgat terimleri korunur; kalıplar altı cilt boyunca sabittir. Notlar ilk ciltte az, son ciltte çoktur. **Bedeli:** On sekiz elin tutarlılığı ciltten cilde kayar (işaret, imla, terim). Hatalar somut adlarda, eş yazımlı kelimelerde, kipte ve hüküm cümlesinde toplanır. Dört tercümeyle karşılaştırma: `dort-tercume-karsilastirmasi.md`.
+
 ## 1. Künye ve ekip
 
 | Cilt | Kapsam (yaklaşık) | Mütercimler |

@@ -1,26 +1,91 @@
 ---
 name: klasik-tercume
-description: "Klasik Arapça eserlerin (tefsir, hadis şerhi, fıkıh, usûl, kelâm, fırak, nahiv, belâgat; matn, şerh, hâşiye) Türkçeye tercüme usulü. Dört yayımlanmış tercümenin Arapçayla karşılaştırılmasından çıkarıldı: TYEK Keşşâf (6 cilt), Apaydın'ın Müstasfâ'sı (2 cilt), TYEK Şerhu'l-Mevâkıf (3 cilt) ve İbn Hazm, el-Fasl (3 cilt). Kapsam: sabit kalıplar, parantez düzeni, matn/şerh ayrımı, terimlerin ve cedel terimlerinin korunması, çok sesli reddiyede konuşan ve muhatap, fırka listeleri, Kitab-ı Mukaddes alıntısı, şahit şiir, kıraat ve i'rab, âyet meali ve atıf denetimi, kişi ve hadis gösterimi, dipnot türleri, mezhebî ifadenin yumuşatılmaması, müellifin sesi ve hatalardan çıkarılmış kontrol listesi. Kullanıcı Arapça bir metni 'çevir', 'tercüme et', 'Türkçeye aktar', 'mealini çıkar' dediğinde ya da bir tercümeyi kontrol etmek, düzeltmek, redakte etmek, tercüme notu yazmak istediğinde kullan. islami-kitap'ın iki dilli ve ağır metin hattında tercümenin kendisini bu skill yönetir."
+description: "Ağır klasik Arapça metinlerin (tefsir, hadis şerhi, fıkıh, usûl, kelâm, fırak, mantık; matn, şerh, hâşiye) Türkçeye tercüme usulü; bize özel ev usulü. Dört yayımlanmış tercümenin Arapçayla karşılaştırılmasından çıkarıldı: TYEK Keşşâf, Apaydın'ın Müstasfâ'sı, TYEK Şerhu'l-Mevâkıf ve İbn Hazm, el-Fasl. Kapsam: okur ve müdahale dengesi, cümle iskeleti, matn/şerh ve konuşan-muhatap ayrımı, işaret sistemi, sabit kalıplar, kelâm ve cedel terimleri, fırka listeleri, âyet, hadis, şiir ve Kitab-ı Mukaddes alıntısı, dipnot türleri, mezhebî ifade, riskli yer ve âyet atfı betikleri, kontrol listesi. Kullanıcı Arapça bir metni 'çevir', 'tercüme et', 'Türkçeye aktar', 'mealini çıkar' dediğinde; bir tercümeyi kontrol etmek, düzeltmek, redakte etmek istediğinde ya da yayımlanmış bir tercümeyi 'incele, çeviri mantığını çıkar' dediğinde kullan. islami-kitap'ın ağır metin hattında tercümenin kendisini bu skill yönetir."
 ---
 
 # Klasik Arapça → Türkçe tercüme usulü
 
-Bu skill tercümenin **nasıl yazılacağını** söyler: kalıplar, parantezler, terimler, notlar. Kitabın dizgisi ve iki dilli basımı `islami-kitap` skill'indedir (`::: paralel`, `{lugat:}`, `{ar:}`, `{tereddut:}`). Ağır metnin kademeleri `islami-kitap/references/agir-metin.md`'dedir: tahlil, lafzî tercüme, Türkçeleştirme, şerhle sınama, tarama, bağımsız denetim. Üçü birlikte kullanılır. Bu skill o kademelerin "Türkçeleştir" ve "dipnotla" adımlarını ayrıntılandırır.
+Bu skill tercümenin **nasıl yazılacağını** söyler: kalıplar, parantezler, terimler, notlar. Kitabın dizgisi ve iki dilli basımı `islami-kitap` skill'indedir (`::: paralel`, `{lugat:}`, `{ar:}`, `{tereddut:}`). Ağır metnin kademeleri `islami-kitap/references/agir-metin.md`'dedir: tahlil, lafzî tercüme, Türkçeleştirme, şerhle sınama, tarama, bağımsız denetim. Üçü birlikte kullanılır. Bu skill o kademelerin "Türkçeleştir" ve "dipnotla" adımlarını ayrıntılandırır. Bizim tercüme ettiğimiz metinler ağır metinlerdir; § 0 bunun için konmuş ev usulümüzdür ve öteki bölümlerden önce gelir.
 
-Kaynaklar: (1) Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, editör Murat Sülün, 18 mütercim): tefsir, i'rab, kıraat, şiir; bulgular `references/kessaf-incelemesi.md`. (2) Gazâlî, *el-Mustasfâ* tercümesi (Yunus Apaydın, Rey Yayıncılık 1994, tek mütercim): usûl, kelâm, mantık; itiraz-cevap, müellifin sesi, terim politikası; bulgular `references/mustasfa-incelemesi.md`. (3) Cürcânî, *Şerhu'l-Mevâkıf* tercümesi (Ömer Türker, TYEK, iki dilli, matn kırmızı şerh siyah): matn/şerh örgüsü, cedel ve kelâm terimleri, önsözdeki usulün uygulanması; bulgular `references/mevakif-incelemesi.md`. (4) İbn Hazm, *el-Fasl* tercümesi (Halil İbrahim Bulut, TYEK, iki dilli): çok sesli reddiye, fırka listeleri, Tevrat ve İncil alıntıları, sert dil; bulgular `references/fasl-incelemesi.md`. Kalıp ve terim tablosu `references/kalip-ve-terim-tablosu.md`'dedir. Terimlerin makine denetimi için `islami-kitap/assets/sozluk/tefsir.yaml` hazırlandı, `usul.yaml` ve `kaliplar.yaml` Müstasfâ'dan çıkan terim ve kiplerle genişletildi. Künyede `sozluk: [tefsir, belagat]` ya da `sozluk: [usul, mantik, kelam]` gibi seçilir.
+Kaynaklar: (1) Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, editör Murat Sülün, 18 mütercim): tefsir, i'rab, kıraat, şiir; bulgular `references/kessaf-incelemesi.md`. (2) Gazâlî, *el-Mustasfâ* tercümesi (Yunus Apaydın, Rey Yayıncılık 1994, tek mütercim): usûl, kelâm, mantık; itiraz-cevap, müellifin sesi, terim politikası; bulgular `references/mustasfa-incelemesi.md`. (3) Cürcânî, *Şerhu'l-Mevâkıf* tercümesi (Ömer Türker, TYEK, iki dilli, matn kırmızı şerh siyah): matn/şerh örgüsü, cedel ve kelâm terimleri, önsözdeki usulün uygulanması; bulgular `references/mevakif-incelemesi.md`. (4) İbn Hazm, *el-Fasl* tercümesi (Halil İbrahim Bulut, TYEK, iki dilli): çok sesli reddiye, fırka listeleri, Tevrat ve İncil alıntıları, sert dil; bulgular `references/fasl-incelemesi.md`. Kalıp ve terim tablosu `references/kalip-ve-terim-tablosu.md`'dedir. Terimlerin makine denetimi için `islami-kitap/assets/sozluk/tefsir.yaml` hazırlandı, `usul.yaml` ve `kaliplar.yaml` Müstasfâ'dan çıkan terim ve kiplerle genişletildi. Künyede `sozluk: [tefsir, belagat]` ya da `sozluk: [usul, mantik, kelam]` gibi seçilir. Dört tercümenin mantığı yan yana ve bizim seçimlerimizin gerekçesi: `references/dort-tercume-karsilastirmasi.md`.
 
 ## Ne zaman, hangi dosya
 
 | İş | Oku |
 |---|---|
-| Her tercüme işi | Bu dosya, sonra `references/kalip-ve-terim-tablosu.md` |
+| Her tercüme işi | Bu dosya (önce § 0), sonra `references/kalip-ve-terim-tablosu.md` |
+| Usul kararının gerekçesi, "neden böyle?" | `references/dort-tercume-karsilastirmasi.md` |
 | Tefsir, i'rab, kıraat, şahit şiir içeren metin | Ayrıca `references/kessaf-incelemesi.md` § Örnek karşılaştırmalar |
 | Kitap olarak basılacak tercüme | `islami-kitap` SKILL.md § Klasik eser tercümesi |
 | Akaid, kelâm, fıkıh, usûl, mantık, belâgat metni | Ayrıca `islami-kitap/references/agir-metin.md` ve `references/mustasfa-incelemesi.md` |
 | Kelâm, cedel, matn-şerh metni (Mevâkıf, Mekâsıd, Akâid şerhleri) | Ayrıca § 3.2 ve `references/mevakif-incelemesi.md` |
 | Fırak, reddiye, dinler tarihi (Fasl, Milel, Fark) | Ayrıca § 3.2 ve `references/fasl-incelemesi.md` |
 | Âyet atıflarını denetleme | `python3 scripts/sure_kontrol.py dosya…` (sûre adı ile numarası uyuşmayan atıfları `dosya:satır` diye listeler) |
+| Tercümeden önce ve denetimde riskli yerler | `python3 -I scripts/riskli_cumle.py arapca.txt` ya da `kitap.md` (olumsuzluk, şart-taksim, nicelik, pekiştirici, cedel, konuşan-muhatap, kısa ad, şerh açımı, alıntı; paragraf paragraf kontrol listesi; `--ozet`, `--kategori`) |
+| Yayımlanmış bir tercümeyi incelemek | `references/tercume-inceleme-usulu.md`; iki dilli PDF için `python3 -I scripts/iki_dilli_ayir.py KITAP.pdf KLASOR` |
 | Başkasının tercümesini kontrol | Bu dosya § Kontrol listesi, dört incelemenin § Hata tabloları |
+
+## 0. Bizim usulümüz: ağır metin
+
+Bu bölüm dört incelemeden çıkan kararların özetidir. Gerekçesi ve dört mütercimin karşılaştırması `references/dort-tercume-karsilastirmasi.md`'dedir. Ayrıntı kuralları § 1-7'dedir.
+
+### 0.1 Okur ve denge
+
+- **Okur:** İlahiyat eğitimi almış, terimleri tanıyan, ama metni Arapçasından tek başına takip edemeyen okur. Başka bir okur hedefleniyorsa (uzman ya da genel okur) künyede yazılır ve § 0.5'teki ölçüler ona göre ayarlanır.
+- **İki ilke birlikte geçerlidir.** Metin sadıktır: hiçbir şey atlanmaz, cümlenin mantık iskeleti Arapçaya kelime kelime bağlıdır. Okura yardım metnin **dışında** verilir: kısa köşeli, dipnot, izah, sözlük. Metin okunmuyorsa çözüm metni serbestleştirmek değil, yardım katmanını güçlendirmektir. Türker yardımı hiç vermemiş (eklemeleri görünmez kalmış); Bulut yardımı metnin içine taşımış (pekiştiriciler ve listeler düşmüş). İkisinin hataları da bu dengenin bozulduğu yerdedir.
+
+### 0.2 Üç katman
+
+| Katman | Nerede | Ne içerir |
+|---|---|---|
+| **1. Tercüme** | `::: paralel` kutusunun Türkçe yüzü | Müellifin (ve şârihin) sözü; Arapçada olmayan her söz köşelide ve kısa |
+| **2. Okur yardımı** | Dipnot, `::: izah`, `::: not Bu bölümde`, terimler sözlüğü (islami-kitap) | Çeviri kararı (/ çev.), bilgi notu (kişi, hadis, âyet, fırka; kaynaklı), nüsha notu; delilin akışı; kilit kavramlar |
+| **3. Çalışma defteri** | `tercume-notlari.md` (basılmaz) | Riskli yer listesi, cümle iskeletleri, lafzî taslak, kararlar, tereddütler, denetçi bulguları |
+
+### 0.3 Cümle iskeleti
+
+Dört tercümede anlamı bozan hataların çoğu kelime seçiminde değil, cümlenin iskeletindedir: kim konuşuyor, neyi olumsuzluyor, hangi dala bağlanıyor, kaç kişi, ne kadar kesin. Bu yüzden **riskli her paragrafın iskeleti tercümeden önce** `tercume-notlari.md`'ye yazılır. Riskli paragraf: `riskli_cumle.py`'nin en yoğun listesindekiler; olumsuzluk ile şart ya da taksimin birlikte geçtiği her cümle; her cedel ve itiraz-cevap paragrafı; her liste. Biçim:
+
+```
+[430] İSKELET
+Ses: matn (Îcî) + şerh (Cürcânî: "أي دون الاتحاد", "كمذهب الأستاذ منا")
+Yargı: müessir = (1) Allah'ın kudreti | (2) kulun kudreti | (3) ikisi
+  (3) → (a) nesne bir [Üstâd, Neccâr] | (b) nesne bir DEĞİL (دونه) →
+         (b1) biri ötekine bağlı [İmâmü'l-Harameyn, filozoflar] | (b2) bağlı değil [Kâdî]
+Olumsuzluk: دون → (b) dalı; (b1)/(b2) ayrımı yalnız (b) içinde
+Nicelik/kesinlik: جمهور المعتزلة → "Mu'tezile'nin çoğunluğu"
+Kısa ad: الأستاذ → Üstâd [Ebû İshâk el-İsferâyînî]; القاضي → Kâdî [Bâkıllânî]
+Cedel: فإن قيل … قلنا → "Denirse ki … Deriz ki"
+```
+
+Türkçe yazıldıktan sonra iskeletin her satırı Türkçede bulunur. Mevâkıf tercümesindeki "nesnenin bir oluşu" hatası ([430]) bu karşılaştırmada görülürdü.
+
+### 0.4 İş akışı
+
+1. **Künye ve önsöz taslağı:** okur, işaret sistemi (§ 2), terim politikası ve sözlük (`sozluk:`), not türleri, renk ya da dizgi ayrımı. Önsözde ne söylenirse uygulamada denetlenir (§ 7 madde 26).
+2. **Arapça metin ve şerhi** (agir-metin.md kademe 1).
+3. **Riskli yer listesi:** `riskli_cumle.py` çıktısı `tercume-notlari.md`'ye.
+4. **Tahlil ve iskelet** (agir-metin.md kademe 2 ve § 0.3).
+5. **Lafzî tercüme, sonra Türkçeleştirme** (§ 1-6).
+6. **Riskli listenin işaretlenmesi:** her madde Türkçeyle yan yana okunup `[x]` yapılır; sorunlu bulunanlar düzeltilir ve not edilir.
+7. **Makine taraması:** `kitap.py tahlil`, `sure_kontrol.py`.
+8. **Bağımsız denetim** (agir-metin.md kademe 7; istemine riskli liste ve § 7 verilir).
+9. **Teslim:** `teslim-kontrolu`.
+
+### 0.5 Ölçüler (hızlı karar)
+
+| Soru | Karar |
+|---|---|
+| Köşeli ekleme ne kadar uzun olabilir? | Yaklaşık 6 kelimeye kadar. Daha uzunu dipnota ya da izaha |
+| Kısa ad, lakap (el-Kâdî, el-Üstâd, eş-Şeyh, el-Musannif)? | İlk geçişte köşelide açılır: "Kâdî [Bâkıllânî]". Matnın içine işaretsiz girmez |
+| Muhatap ve zamir? | Belirsizse köşelide: "sizler [müslümanlar]". Paragraf boyunca aynı açılım; notla çelişmez |
+| Matn/şerh renkle mi ayrılacak? | Renk + ikinci işaret (kalın/düz ya da yazı tipi). Renk tek işaret olmaz |
+| Terim Türkçeleştirilsin mi? | Varsayılan hayır: Arapça terim, ilk geçişte kısa açıklama. Künyede aksi kararlaştırılırsa bütün alt alanlarda (mantık dahil) aynı politika |
+| Misal, şahit beyit, Tevrat kelimesi? | Lafzıyla ve unsurlarıyla; delil o kelimedeyse Arapçası da verilir |
+| Hadis alıntısı? | Tırnakta ve kaynaklı; kaynak yoksa "tespit edilemedi" |
+| Nüsha farkı ya da neşir hatası? | Düzeltilerek çevrilir, dipnotta gerekçesi ve yazmanın varakıyla |
+| Çağdaş ölçü birimi ya da kelime? | Yalnız notla ve ölçü tartışmanın özü değilse (zirâ' → metre). "İnisiyatif", "sembol", "terminoloji" yok |
+| Not ne kadar? | Her tür için işin başında karar verilir ve `tercume-notlari.md`'ye yazılır; kitap boyunca aynı yoğunluk |
 
 ## 1. Temel ilkeler
 

@@ -6,6 +6,10 @@ SKILL.md'deki fırak/reddiye metinlerine dair kuralların dayanağı. Fasl çok 
 
 **Yöntem:** Kullanıcının verdiği üç cilt PDF'i `pdftotext` ile çıkarıldı. Türkçe sayfalar ayrıldı, sayımlar grep ile yapıldı. Yedi pasaj bir Sonnet ajanı tarafından Arapçayla (karşı sayfa görüntüsü + Şâmile book 6521) cümle cümle karşılaştırıldı. "Kesin" denen bulguların hepsi Opus tarafından Şâmile'de yeniden okunarak doğrulandı. Telifli metin depoya konmadı; aşağıdaki alıntılar inceleme için kısa tutuldu.
 
+## Tercüme mantığı (özet)
+
+**Çok müdahale, okura rehberlik.** Okur genel okurdur ve eser dinler tarihi açısından sunulur. Uzun cümle sadeleştirilir. Yoğun yuvarlak parantez (~7.500) muhatabı, terimin aslını ve kısa açıklamaları metnin içinde verir. Notlar bir bilgi deposudur: DİA, Kitab-ı Mukaddes yeri, hadis tahrîci, emin olunmayan tarihte `[?]`. Tevrat alıntıları İbn Hazm'ın Arapçasından çevrilir. **Bedeli:** Sadeleştirirken pekiştiriciler, kapanış kalıpları ve listedeki adlar düşer. Cedel terimleri gündelik kelime gibi okunur. Parantez açılımı bazen yanlış kişiye gider ve mütercimin kendi notuyla çelişir. Dört tercümeyle karşılaştırma: `dort-tercume-karsilastirmasi.md`.
+
 ## 1. Künye ve hazırlayanın ilkeleri (c1 önsöz)
 
 1. Esas baskı Mısır 1317. İbrâhim Nasr ve Abdurrahman Umeyre (Beyrut 1996) ile Sami Enver Cahin (Kahire 2010) neşirlerinden de yararlanılmış.

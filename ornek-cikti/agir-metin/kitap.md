@@ -57,9 +57,9 @@ O, başlangıcı olmaksızın kadîm, sonu olmaksızın dâimdir.[^kadim] Yok ol
 
 O, hiçbir ihtiyacı olmaksızın yaratan, hiçbir külfete girmeksizin rızık veren, hiçbir korkusu olmaksızın öldüren, hiçbir zahmet çekmeksizin diriltendir.
 
-O, mahlûkatını yaratmadan önce de sıfatlarıyla kadîm olagelmiştir; onların var olmasıyla, onlardan önce sahip olmadığı bir sıfat kazanmış değildir. Sıfatlarıyla ezelî olduğu gibi, ebedî olarak da onlar (sıfatları) üzere olmaya devam eder.
+O, mahlûkatını yaratmadan önce de sıfatlarıyla kadîm olagelmiştir; onların var olmasıyla, onlardan önce sahip olmadığı bir sıfat kazanmış değildir. Sıfatlarıyla ezelî olduğu gibi, ebedî olarak da onlar [sıfatları] üzere olmaya devam eder.
 
-O, "Hâlık" (Yaratan) ismini mahlûkatı yarattığı andan itibaren edinmiş değildir; "Bârî" (var eden) ismini de varlıkları meydana getirmesiyle edinmiş değildir.[^nesir] (Henüz) kendisine rab olunan (merbûb) hiçbir şey yokken rubûbiyyet (rab olma) anlamı, (henüz) yaratılmış hiçbir şey yokken "Hâlık" anlamı O'na aittir.[^halik]
+O, "Hâlık" (Yaratan) ismini mahlûkatı yarattığı andan itibaren edinmiş değildir; "Bârî" (var eden) ismini de varlıkları meydana getirmesiyle edinmiş değildir.[^nesir] [Henüz] kendisine rab olunan (merbûb) hiçbir şey yokken rubûbiyyet (rab olma) anlamı, [henüz] yaratılmış hiçbir şey yokken "Hâlık" anlamı O'na aittir.[^halik]
 
 Ölüleri dirilttikten sonra "ölüleri dirilten" olduğu gibi, onları diriltmeden önce de bu isme lâyıktı; aynı şekilde mahlûkatı var etmeden (inşâ) önce de "Hâlık" ismine lâyıktı.[^ihya] Bu, O'nun her şeye kadir olması, her şeyin O'na muhtaç, her işin O'na kolay olmasındandır.[^hac] O hiçbir şeye muhtaç değildir. "O'nun benzeri hiçbir şey yoktur. O, işitendir, görendir."[^sura]
 :::
@@ -81,11 +81,11 @@ Kendisiyle temizlemenin (tathîr) caiz olduğu sular yedidir: gök (yağmur) suy
 
 Sonra[^summe] sular beş kısımdır: Temiz, temizleyici ve mekruh olmayan su; bu, mutlak sudur. Temiz, temizleyici fakat mekruh olan su;[^kerahet] bu, kedinin ve benzerlerinin içtiği az miktardaki sudur.[^kedi]
 
-Temiz fakat temizleyici olmayan su; bu, hades gidermek ya da kurbet (Allah'a yakınlık) için kullanılmış sudur;[^kurbet] (kurbet) niyetiyle abdest üzerine abdest almak gibi.[^kisim]
+Temiz fakat temizleyici olmayan su; bu, hades gidermek ya da kurbet (Allah'a yakınlık) için kullanılmış sudur;[^kurbet] [kurbet] niyetiyle abdest üzerine abdest almak gibi.[^kisim]
 
 Su, bedenden ayrılır ayrılmaz müsta'mel (kullanılmış) olur.[^ayrilma]
 
-Ağaç ve meyve suyuyla (abdest) caiz olmaz; en açık (ezher) görüşe göre sıkılmadan kendiliğinden çıkmış olsa bile.[^ezher]{tereddut:Merâki'l-felâh'ın basılı metnindeki "lâ yecûzu" (bkz. dipnot) yazmalarla ya da başka bir neşirle karşılaştırılmalı.} Tabiatı, pişirilmekle ya da başka bir şeyin ona galip gelmesiyle bozulmuş suyla da caiz olmaz.[^tabiat]
+Ağaç ve meyve suyuyla [abdest] caiz olmaz; en açık (ezher) görüşe göre sıkılmadan kendiliğinden çıkmış olsa bile.[^ezher]{tereddut:Merâki'l-felâh'ın basılı metnindeki "lâ yecûzu" (bkz. dipnot) yazmalarla ya da başka bir neşirle karşılaştırılmalı.} Tabiatı, pişirilmekle ya da başka bir şeyin ona galip gelmesiyle bozulmuş suyla da caiz olmaz.[^tabiat]
 :::
 
 # Belâgat
@@ -105,15 +105,15 @@ Ağaç ve meyve suyuyla (abdest) caiz olmaz; en açık (ezher) görüşe göre s
 ---
 Fesâhat ile müfred (tek kelime), kelâm (söz) ve mütekellim (konuşan kişi) nitelenir. Belâgat ile ise yalnız son ikisi nitelenir.
 
-Müfredde fesâhat, onun tenâfürü'l-hurûftan (harflerin birbirine uymamasından), garâbetten (yabancılıktan) ve muhâlefetü'l-kıyâstan (sarf kuralına aykırılıktan) (bunların her birinden) uzak olmasıdır:[^hulluv]
+Müfredde fesâhat, onun tenâfürü'l-hurûftan (harflerin birbirine uymamasından), garâbetten (yabancılıktan) ve muhâlefetü'l-kıyâstan (sarf kuralına aykırılıktan) [bunların her birinden] uzak olmasıdır:[^hulluv]
 
 Tenâfür, şu mısradaki gibidir: {ar:غدائره مستشزرات إلى العلا} [Saç örgüleri yukarıya doğru kaldırılmıştır].[^gadair]
 
-Garâbet, şu mısradaki gibidir: {ar:وفاحما ومرسنا مسرّجا} [Kapkara bir saç ve "müserrec" bir burun]. Yani incelikte ve düzgünlükte Süreycî kılıç gibi, ya da parlaklıkta ve ışıltıda kandil gibi (bir burun).[^accac]
+Garâbet, şu mısradaki gibidir: {ar:وفاحما ومرسنا مسرّجا} [Kapkara bir saç ve "müserrec" bir burun]. Yani incelikte ve düzgünlükte Süreycî kılıç gibi, ya da parlaklıkta ve ışıltıda kandil gibi [bir burun].[^accac]
 
-(Kıyasa) aykırılık, şu mısradaki gibidir: {ar:الحمد لله العلىّ الأجلل} [Hamd, yüce ve pek ulu Allah'adır].[^ecell]
+[Kıyasa] aykırılık, şu mısradaki gibidir: {ar:الحمد لله العلىّ الأجلل} [Hamd, yüce ve pek ulu Allah'adır].[^ecell]
 
-Denildi ki: (Müfredde fesâhat) kulağa çirkin gelmekten de (uzak olmaktır); şu mısradaki gibi: {ar:كريم الجرشّى شريف النّسب} [Nefsi (cirişşâ) kerîm, nesebi şerefli]. Bunda nazar vardır (bu şart yerinde değildir).[^cirissa]
+Denildi ki: [Müfredde fesâhat] kulağa çirkin gelmekten de [uzak olmaktır]; şu mısradaki gibi: {ar:كريم الجرشّى شريف النّسب} [Nefsi (cirişşâ) kerîm, nesebi şerefli]. Bunda nazar vardır (bu şart yerinde değildir).[^cirissa]
 :::
 
 [^kadim]: İbn Ebi'l-İzz, "başlangıcı olmaksızın kadîm, sonu olmaksızın dâim" sözünün Allah'ın el-Evvel ve el-Âhir isimlerinin anlamı olduğunu söyler; Hadîd sûresinin 3. âyetini ve "Allah'ım, sen Evvel'sin, senden önce hiçbir şey yoktur; sen Âhir'sin, senden sonra hiçbir şey yoktur" duasını delil getirir (*Şerhu'l-Akîdeti't-Tahâviyye*, I, 75). el-Berrâk, "kadîm" kelimesinin sözlükte "hadîs"in (yeninin) zıddı olduğunu ve göreli öncelik için de kullanıldığını, bu yüzden Tahâvî'nin "başlangıcı olmaksızın" kaydını eklediğini söyler; buna "ezelî" de denir (*Şerhu'l-Akîdeti't-Tahâviyye*, s. 39). Bu sebeple kelime "eski" diye çevrilmemiş, terim olarak bırakılmıştır.

@@ -6,6 +6,10 @@ SKILL.md'deki matn-şerh ve kelâm/cedel metinlerine dair kuralların dayanağı
 
 **Yöntem:** Kullanıcının verdiği üç cilt PDF'i `pdftotext` ile çıkarıldı. Türkçe sayfalar ayrıldı, sayımlar grep ile yapıldı. Eser Şâmile'de bulunmadığı için Arapça yalnızca TYEK'in karşı sayfasından, sayfa görüntüsüyle okundu. Yedi pasaj bir Sonnet ajanı tarafından cümle cümle karşılaştırıldı. "Kesin" denen bulguların hepsi Opus tarafından Arapça sayfa görüntüsünde yeniden okunarak doğrulandı. Telifli metin depoya konmadı; aşağıdaki alıntılar inceleme için kısa tutuldu.
 
+## Tercüme mantığı (özet)
+
+**Az müdahale, metne güven.** Okur kelâm ve felsefe bilen okurdur. Şerh zaten matnı açtığı için mütercim ayrıca açıklamaz ve parantezi neredeyse hiç kullanmaz. Sadakatin birimi kelimenin aidiyetidir: cümle Türkçede yeniden kurulur, ama her kelime Arapçadaki sahibinin rengini taşır (matn kırmızı, şerh siyah). Terim politikası iki katmanlıdır: felsefe ve mantıkta çağdaş Türkçe ("bilgi", "zorunlu", "önbitişen"), kelâm ve cedelde Arapça terim (nakz, hill). Notlar az ve amaçlıdır: çeviri kararının gerekçesi ve nüsha düzeltmesi. **Bedeli:** Eklemeler görünmez kalır (kişi adları matnın içinde). Önsözdeki terim notu vaadi uygulanmamıştır. Hatalar uzun tanım ve tasnif cümlelerinin olumsuzluk ve dallarında toplanır. Dört tercümeyle karşılaştırma: `dort-tercume-karsilastirmasi.md`.
+
 ## 1. Künye ve mütercimin ilkeleri (c1 önsöz)
 
 1. Esas metinler: Bulak 1266 (mücerret) ve Kahire 1325/1907 (Hasan Çelebî ve Siyâlkûtî hâşiyeleriyle) baskıları.

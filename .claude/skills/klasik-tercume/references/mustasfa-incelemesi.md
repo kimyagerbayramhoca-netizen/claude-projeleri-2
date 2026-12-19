@@ -6,6 +6,10 @@ SKILL.md'deki usûl, kelâm ve mantık metinlerine dair kuralların ikinci dayan
 
 **Yöntem:** Kullanıcının verdiği iki OCR metni (djvu txt; yalnız Türkçe; OCR "c/e" karıştırır, şapkalı harfleri düşürür, hadislerin Arapçasını bozar) tarandı. Cilt 1 ve 2 birer Sonnet ajanına sayıldı; sayılar grep ile yeniden kontrol edildi (büyük-küçük harf duyarsız). Üç pasaj Arapçayla satır satır karşılaştırıldı: Arapça Şâmile'deki neşirden (book 5459, Dâru'l-kütübi'l-ilmiyye; Apaydın Bulak 1322 neşrini esas almıştır, iki neşir arasındaki küçük farklar kontrol edilmedi). Giriş kısmı ayrıca depodaki kendi tercümemizle (`ornek-cikti/mustasfa/`) karşılaştırıldı. Telifli metin depoya konmadı.
 
+## Tercüme mantığı (özet)
+
+Tek mütercim, **cümle birimiyle** ve bilerek ağır: "kolay anlaşılır eksik tercüme yerine nispeten zor anlaşılır doğru tercüme". Okur hukuk metodolojisi okurudur. Kenarda Bulak sayfası verilir. Terimler "terim (Türkçe)" çiftiyle korunur, açıklama kitabın sonundaki Kavramlar Sözlüğü'ne bırakılır. Eklemeler azdır ama işaretsizdir. **Bedeli:** Yer yer öztürkçe karşılık uydurulur ("iç-itken"). Müellifin tercihi öznesiz kalır, ihtimal kipi kesinleşir, dua cümleleri atılır. Dört tercümeyle karşılaştırma: `dort-tercume-karsilastirmasi.md`.
+
 ## 1. Mütercimin ilkeleri (önsöz ve "Tercümede izlenen metod")
 
 1. Esas metin: Bulak 1322-1324, *Fevâtihu'r-rahamût* ile birlikte. Kenarda Arapça baskının cilt ve sayfası verilir: "(I, 284)". Okur her yerde aslına dönebilir.
