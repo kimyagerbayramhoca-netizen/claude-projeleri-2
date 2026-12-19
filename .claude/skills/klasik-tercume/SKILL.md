@@ -1,13 +1,13 @@
 ---
 name: klasik-tercume
-description: "Klasik Arapça eserlerin (tefsir, hadis şerhi, fıkıh, usûl, kelâm, nahiv, belâgat; matn, şerh, hâşiye) Türkçeye tercüme usulü. İki yayımlanmış tercümenin incelemesinden çıkarıldı: TYEK Keşşâf Tefsiri (6 cilt) ve Yunus Apaydın'ın Gazâlî, el-Mustasfâ tercümesi (2 cilt). Kapsam: sabit kalıplar, parantez düzeni, terimlerin korunması, şahit şiir, kıraat ve i'rab, âyet meali, kişi ve hadis gösterimi, dipnot türleri, mezhebî ifadenin yumuşatılmaması, itiraz-cevap düzeni, müellifin sesi, ihtimal kipleri ve hatalardan çıkarılmış kontrol listesi. Kullanıcı Arapça bir metni 'çevir', 'tercüme et', 'Türkçeye aktar', 'mealini çıkar' dediğinde ya da bir tercümeyi kontrol etmek, düzeltmek, redakte etmek, tercüme notu yazmak istediğinde kullan. islami-kitap'ın iki dilli ve ağır metin hattında tercümenin kendisini bu skill yönetir."
+description: "Klasik Arapça eserlerin (tefsir, hadis şerhi, fıkıh, usûl, kelâm, fırak, nahiv, belâgat; matn, şerh, hâşiye) Türkçeye tercüme usulü. Dört yayımlanmış tercümenin Arapçayla karşılaştırılmasından çıkarıldı: TYEK Keşşâf (6 cilt), Apaydın'ın Müstasfâ'sı (2 cilt), TYEK Şerhu'l-Mevâkıf (3 cilt) ve İbn Hazm, el-Fasl (3 cilt). Kapsam: sabit kalıplar, parantez düzeni, matn/şerh ayrımı, terimlerin ve cedel terimlerinin korunması, çok sesli reddiyede konuşan ve muhatap, fırka listeleri, Kitab-ı Mukaddes alıntısı, şahit şiir, kıraat ve i'rab, âyet meali ve atıf denetimi, kişi ve hadis gösterimi, dipnot türleri, mezhebî ifadenin yumuşatılmaması, müellifin sesi ve hatalardan çıkarılmış kontrol listesi. Kullanıcı Arapça bir metni 'çevir', 'tercüme et', 'Türkçeye aktar', 'mealini çıkar' dediğinde ya da bir tercümeyi kontrol etmek, düzeltmek, redakte etmek, tercüme notu yazmak istediğinde kullan. islami-kitap'ın iki dilli ve ağır metin hattında tercümenin kendisini bu skill yönetir."
 ---
 
 # Klasik Arapça → Türkçe tercüme usulü
 
 Bu skill tercümenin **nasıl yazılacağını** söyler: kalıplar, parantezler, terimler, notlar. Kitabın dizgisi ve iki dilli basımı `islami-kitap` skill'indedir (`::: paralel`, `{lugat:}`, `{ar:}`, `{tereddut:}`). Ağır metnin kademeleri `islami-kitap/references/agir-metin.md`'dedir: tahlil, lafzî tercüme, Türkçeleştirme, şerhle sınama, tarama, bağımsız denetim. Üçü birlikte kullanılır. Bu skill o kademelerin "Türkçeleştir" ve "dipnotla" adımlarını ayrıntılandırır.
 
-Kaynaklar: (1) Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, editör Murat Sülün, 18 mütercim): tefsir, i'rab, kıraat, şiir; bulgular `references/kessaf-incelemesi.md`. (2) Gazâlî, *el-Mustasfâ* tercümesi (Yunus Apaydın, Rey Yayıncılık 1994, tek mütercim): usûl, kelâm, mantık; itiraz-cevap, müellifin sesi, terim politikası; bulgular `references/mustasfa-incelemesi.md`. Kalıp ve terim tablosu `references/kalip-ve-terim-tablosu.md`'dedir. Terimlerin makine denetimi için `islami-kitap/assets/sozluk/tefsir.yaml` hazırlandı, `usul.yaml` ve `kaliplar.yaml` Müstasfâ'dan çıkan terim ve kiplerle genişletildi. Künyede `sozluk: [tefsir, belagat]` ya da `sozluk: [usul, mantik, kelam]` gibi seçilir.
+Kaynaklar: (1) Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, editör Murat Sülün, 18 mütercim): tefsir, i'rab, kıraat, şiir; bulgular `references/kessaf-incelemesi.md`. (2) Gazâlî, *el-Mustasfâ* tercümesi (Yunus Apaydın, Rey Yayıncılık 1994, tek mütercim): usûl, kelâm, mantık; itiraz-cevap, müellifin sesi, terim politikası; bulgular `references/mustasfa-incelemesi.md`. (3) Cürcânî, *Şerhu'l-Mevâkıf* tercümesi (Ömer Türker, TYEK, iki dilli, matn kırmızı şerh siyah): matn/şerh örgüsü, cedel ve kelâm terimleri, önsözdeki usulün uygulanması; bulgular `references/mevakif-incelemesi.md`. (4) İbn Hazm, *el-Fasl* tercümesi (Halil İbrahim Bulut, TYEK, iki dilli): çok sesli reddiye, fırka listeleri, Tevrat ve İncil alıntıları, sert dil; bulgular `references/fasl-incelemesi.md`. Kalıp ve terim tablosu `references/kalip-ve-terim-tablosu.md`'dedir. Terimlerin makine denetimi için `islami-kitap/assets/sozluk/tefsir.yaml` hazırlandı, `usul.yaml` ve `kaliplar.yaml` Müstasfâ'dan çıkan terim ve kiplerle genişletildi. Künyede `sozluk: [tefsir, belagat]` ya da `sozluk: [usul, mantik, kelam]` gibi seçilir.
 
 ## Ne zaman, hangi dosya
 
@@ -17,7 +17,10 @@ Kaynaklar: (1) Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, edit
 | Tefsir, i'rab, kıraat, şahit şiir içeren metin | Ayrıca `references/kessaf-incelemesi.md` § Örnek karşılaştırmalar |
 | Kitap olarak basılacak tercüme | `islami-kitap` SKILL.md § Klasik eser tercümesi |
 | Akaid, kelâm, fıkıh, usûl, mantık, belâgat metni | Ayrıca `islami-kitap/references/agir-metin.md` ve `references/mustasfa-incelemesi.md` |
-| Başkasının tercümesini kontrol | Bu dosya § Kontrol listesi, iki incelemenin § Görülen hatalar tabloları |
+| Kelâm, cedel, matn-şerh metni (Mevâkıf, Mekâsıd, Akâid şerhleri) | Ayrıca § 3.2 ve `references/mevakif-incelemesi.md` |
+| Fırak, reddiye, dinler tarihi (Fasl, Milel, Fark) | Ayrıca § 3.2 ve `references/fasl-incelemesi.md` |
+| Âyet atıflarını denetleme | `python3 scripts/sure_kontrol.py dosya…` (sûre adı ile numarası uyuşmayan atıfları `dosya:satır` diye listeler) |
+| Başkasının tercümesini kontrol | Bu dosya § Kontrol listesi, dört incelemenin § Hata tabloları |
 
 ## 1. Temel ilkeler
 
@@ -71,6 +74,24 @@ Keşşâf mütercimleri aşağıdaki kalıpları 18 mütercim ve 6 cilt boyunca 
 - **Kısa adlar açılır:** Gazâlî'nin "el-Kādî"si Bâkıllânî'dir; Müstasfâ tercümesinde yalnız "Kadı" (yargıç kadıyla aynı yazılış) ve açılımı tek bir dipnotta. İlk geçişte köşelide açılır: "Kādî [Ebû Bekir el-Bâkıllânî (ö. 403/1013)]". "el-Üstâz" (İsferâyînî), "eş-Şeyh" (Eş'arî), "İmâmü'l-Haremeyn" de böyle.
 - Başlıksız `مسألة`'ya konu cümlesi eklenebilir (Müstasfâ'nın iyi uygulaması); mütercim başlığı olduğu için köşelide: "Mesele [Nimet verene şükür aklen vâcib midir?]".
 
+### 3.2 Kelâm, cedel ve fırak metninde (Mevâkıf ve Fasl'dan)
+
+- **Matn ile şerh her kelimede ayrı kalır.** Mevâkıf tercümesinde renk (matn kırmızı, şerh siyah) Türkçe söz dizimini değil, Arapçadaki kelimenin aidiyetini izler: منه بل منهما → "ondan [matn] hatta ikisinden [şerh]". Cümle Türkçede yeniden kurulsa da şârihin kelimesi şerh işaretiyle kalır. Renk basılamıyorsa aynı ayrım kalın/düz ya da başka bir yazı tipiyle yapılır. Renk ya da dizgi tek işaret olmaz: tırnak içinde toplanan matn ve şerh sözü renksiz baskıda bütünüyle matn sahibinin sözü gibi okunur.
+- **Şârihin ya da mütercimin eklediği ad matnın içine işaretsiz girmez.** Mevâkıf'ta فقال الأستاذ … وقال القاضي "Üstâd Ebû İshâk el-İsferâînî … Kâdî Ebû Bekir Bâkıllânî" diye matn renginde açılmış; ثم إنه أيّد "Sonra Îcî", القاضي الأرموي "Kâdî Sirâcüddîn Urmevî" olmuş. Tespitler doğru, ama okur adları Îcî'nin yazdığını sanır. Kısa ad köşelide açılır (§ 3.1): "Üstâd [Ebû İshâk el-İsferâyînî]".
+- **Çok seslilikte konuşan ve muhatap tespit edilir.** Reddiyede itirazcı, müellif ve nakledilen fırka aynı paragrafta konuşur. Her "siz" ve "biz" zamirinin kime gittiği Arapçadan tek tek bulunur. Muhatabı parantezle açmak iyidir ("sizler [müslümanlar]"), ama aynı paragrafta aynı zamire iki ayrı açılım verilmez ve açılım mütercimin kendi notuyla çelişmez. Fasl c1 [356]'da كان الفرض عليكم "size (yahudi ve hıristiyanlara)" olmuş: konuşan itirazcı, muhatap müslümanlardır.
+- **Fırka ve görüş listesinde her ad ve her nicelik sözü sayılır.** `كل`, `جميع`, `سائر`, `أكثر`, `بعض`, `طوائف من`, `وهو فلان` aynı ağırlıkla karşılanır. Fasl c2 [1386]'da والشيعة düşmüş, جميع الخوارج "Hâricîlerin çoğunluğu" olmuş; [465]'te بعض المعتزلة وهو الجبائي (tek kişi) "bazı kimseler" olmuş. Liste çevrildikten sonra adlar Arapçayla bire bir sayılır.
+- **Pekiştirici ve kapanış kalıpları atlanmaz.** `ألبتة`, `أصلا`, `مجرد`, `لعمري`, `وحقا أقول`, `وفي هذا ما فيه`, `فبطل قولهم` müellifin kesinlik ve ilzâm sesidir. Olumsuz cümlede `ألبتة` "asla, hiçbir şekilde" olur, "elbette" değil (Fasl c2 [717]).
+- **Cedel ve kelâm terimi terimle karşılanır.** `طرد` (ıttırâd: ilkeyi sonuna kadar uygulamak; Fasl c3 [724]'te "bile geçmiştir" olmuş), `سوء وضع` (sû'-i vaz': delilin yanlış kurgusu; "zelil eden kötülük" olmuş), `تنزّل` (tenezzül: tartışma gereği taviz; Mevâkıf c1 [118]'de "vazgeçecek olsa" olmuş), `إيجاب` (icâb: zorunlu sudûr; Mevâkıf c3 [427]'de "zorlama" olmuş), `منع` (men': kabul etmeme; "reddediyoruz" olmuş), `نقض`, `حلّ`, `مناقضة`, `معارضة`, `ملازمة`, `لازم`. Bu terimler `kelam.yaml`'da. Terim ilk geçtiği yerde tanımlanır; önsözde böyle bir vaat varsa her terimde uygulanır (Mevâkıf önsözü *Ta'rîfât* tanımlarını vaat eder, 493 notun hiçbirinde yoktur).
+- **Olumsuzluk ve şart dalları Arapçayla yan yana okunur.** En ağır hatalar tanım ve tasnif cümlelerinde: لا يتركّب من أجزاء هي أجسام "cisim olmayan parçalardan bileşen" olmuş (doğrusu "cisim olan parçalardan bileşmeyen", Mevâkıf c2 [1109]); أو دونه … وحينئذٍ فإما "nesnenin bir oluşu" olmuş (doğrusu "bir olmadığı hâlde", c3 [430]). Her `لا`, `غير`, `دون`'un neyi olumsuzladığı ve her `إما … أو`'nun hangi dala bağlandığı işaretlenir.
+- **Misal unsurlarıyla çevrilir.** Delilin gücü misalin ayrıntısındadır: شقّ البعوض بإبرته للبحر المحيط "sivrisineğin iğnesiyle kuşatan denizi yarması"dır, "iğne ucuyla denizi yarmak" değil (Mevâkıf c2 [1113]).
+- **Başlık müellifin kelimesine sadık kalır.** `شنع` "kınanacak / çirkin görüşler"dir, "rezillikler" ya da "günahlar" değil. `الكلام في الأحوال مع الأشعرية` "Ahvâl konusunda Eş'arîlerle tartışma"dır; `مع` "göre" olunca reddiye bir mezhep anlatımına döner (Fasl).
+- **Müslüman fırka İslâm dışına itilmez.** `المنكرين` (rü'yeti inkâr eden fırkalar) "inkârcılar" değil "[rü'yeti] inkâr edenler"; `المنتسبين إلى الملة` "din mensupları" değil "millete mensup olanlar / müslümanlar" (Mevâkıf c3 [329]-[330]).
+- **Kitab-ı Mukaddes alıntısı müellifin Arapçasından çevrilir.** Polemik o metne dayanır; bugünkü Türkçe Kitab-ı Mukaddes'ten alınırsa itiraz anlamsızlaşır. Bugünkü metin notta "Krş." ile verilir. Kelime farkına dayanan itirazda Arapça kelime metne konur: "(ke-sûratinâ)". Özel isimler tek sistemle yazılır: müellifin imlası [bugünkü imla], "Îsev [Esav]". Metin ile not aynı şeyi söylemeli: Fasl c1 [679]'da Tekvin 4:15 notta doğru, metinde "önder kılınacaktır" diye yanlış.
+- **Müellifin bir âlimi savunduğu cümle düşmez.** Fasl c2 [461]'de Mücâhid için söylenen وعذره في ذلك أن الخبر لم يبلغ إليه çevrilmemiş; geriye yalnız suçlama kalmış.
+- **Sessiz ad düzeltmesi yapılmaz.** Arapçada الحسن, سلمان yazıyorsa Türkçede notsuz "Hüseyin", "Süleyman" yazılmaz. Nüsha farkı ise notta söylenir; Mevâkıf'ın c2-c3 nüsha notları örnektir ("Tercümeye esas alınan baskıda yanlışlıkla … yazılmış; doğrusu …", yazmanın varak numarasıyla).
+- **Çağdaş ölçü ve kelime yalnız notla.** Mevâkıf c1 not 46'da zirâ' "metre" diye çevrilmiş ve gerekçesi notta: ölçü tartışmanın özü değil. Ölçü tartışmanın konusuysa (fıkıhta mesafe, nisap) asıl birim kalır. "İnisiyatif", "sembol" (شعائر), "terminoloji" (اصطلاح) gibi kelimeler kullanılmaz; § 7 madde 19.
+- **Hadis alıntısı alıntı olarak kalır.** Arapçadaki tırnak ve hadis işareti Türkçede de tırnakla ve kaynakla verilir: إذ النساء «ناقصات عقل ودين» düz hükme dönerse müellif kendi tespitini yapıyormuş gibi okunur. Mevâkıf c3'te 402 notun yalnız 1'i hadis kaynağıdır; bizde her hadise kaynak ya da "tespit edilemedi" notu düşülür (§ 5).
+
 ## 4. Terimler
 
 - **Nahiv, sarf, belâgat, kıraat terimleri Türkçeleştirilmez.** Keşşâf'ta "özne" ya da "yüklem" hiç geçmez. Şu terimler aynen kalır: hazf, takdir, taalluk, mübtedâ, haber, hâl, temyiz, bedel, sıfat, mef'ûlün bih / leh / fîh, ism-i fâil, izafet, nekre, ma'rife, merfû', mansûb, mecrûr, isti'âre, temsîl, tahyîl, kinâye, iltifat, müşâkele, tağlîb. Okuyucunun bilmeyebileceği terimin ilk geçişinde kısa açıklama yuvarlak paranteze girer: "müşâkele (lafız benzerliği)". Sonra yalnız terim kullanılır. Türkçe fiil kullanılabilir: "öne alınmıştır", "hazfedilmiştir", "atfedilmiştir".
@@ -118,7 +139,7 @@ Kurallar:
 
 ## 7. Kontrol listesi (teslimden önce)
 
-Keşşâf ve Müstasfâ tercümelerinde görülen hata türlerinden çıkarılmıştır (ayrıntı ve sayfalar iki incelemenin § Görülen hatalar tablolarında):
+Keşşâf, Müstasfâ, Şerhu'l-Mevâkıf ve el-Fasl tercümelerinde görülen hata türlerinden çıkarılmıştır (ayrıntı ve sayfalar dört incelemenin hata tablolarında):
 
 1. **Eş yazımlı kelime:** "عصابة" "sarık, baş bağı" anlamındayken "topluluk" diye çevrilmiş (Bakara 7, [183]). Vezin ya da örnek listesindeki kelimeler bağlama göre tek tek sınanır.
 2. **Metin çıkarımı artığı tercüme hatası sanılmasın:** PDF'ten `pdftotext` ile alınan metinde kalın yazılar iki kez çıkabilir (Keşşâf 1. cilt, s. 68-70: "derim derim" yalnız çıkarılan metinde var, basılı sayfada yok). Hata bildirmeden önce sayfanın görüntüsüne bak (Read, `pages`).
@@ -139,6 +160,13 @@ Keşşâf ve Müstasfâ tercümelerinde görülen hata türlerinden çıkarılm�
 17. **Mütercim eklemeleri:** eklenen vefat tarihi, köşeli tanım, iç atıf ayrıca sınandı mı? (Keşşâf'ta Ebü'l-Hüzeyl el-Allâf'a aynı satırdaki Vâsıl'ın tarihi [v. 131/748] verilmiş.) Ekleme köşeli yerine yuvarlak paranteze kaçmış mı ("Ehl-i 'Adl ve't-Tevhid (Mu'tezile)")?
 18. **Neşirle ayrılık:** çeviri Şâmile metninden ayrılıyorsa önce nüsha farkı mı diye bakıldı mı (En'âm 6/103: Şâmile `اللطف`, tercüme doğru olarak `اللف` "leff")? Tercih dipnotta mı?
 19. **Dil katmanı:** çağdaş ya da yabancı kelime ("enteresan", "pantolon", "kulüp", "Jüpiter", "nosyon") metnin dilini düşürüyor mu? `والعجب` "şaşılacak şeydir", `عجائب` "acayip şeyler". Keşşâf'ta "enteresan" birden çok ciltte geçer; kitabın üslup sayfasına kaçınılacak kelimeler listesi yazılır.
-20. **Bağımsız denetim:** tercümeyi yapmamış tek bir ajan (agir-metin.md § Denetim ajanı istemi). İstemde bu listeyi de ver.
+20. **Matn/şerh:** şârihin her kelimesi şerh işaretinde mi? Matnın içine şârihin ya da mütercimin eklediği ad, lakap, eser adı işaretsiz girmiş mi?
+21. **Konuşan ve muhatap:** reddiyede her zamirin mercii Arapçadan tespit edildi mi? Parantez açılımı mütercimin notuyla çelişiyor mu?
+22. **Liste ve nicelik:** fırka/görüş listelerindeki adlar Arapçayla bire bir sayıldı mı? `كل`, `جميع`, `أكثر`, `بعض`, `وهو فلان` aynı ağırlıkla mı?
+23. **Olumsuzluk, şart, pekiştirici:** tanım ve tasnif cümlelerinde her olumsuzluğun kapsamı ve her dalın bağlandığı yer doğru mu? `ألبتة`, `أصلا`, `مجرد`, `لعمري`, `وفي هذا ما فيه` çevrilmiş mi?
+24. **Cedel terimi:** icâb, tenezzül, ıttırâd, sû'-i vaz', men', nakz, münâkaza, muâraza, mülâzeme terimle karşılanmış mı? Önsözde vaat edilen terim notları gerçekten var mı?
+25. **Âyet atfı:** `python3 scripts/sure_kontrol.py` notlarda ve metinde çalıştırıldı mı? Uyuşmayan her atıfta adın mı numaranın mı yanlış olduğu âyetin metnine bakılarak çözüldü mü? (Mevâkıf'ta 9, Fasl'da 10 tutarsız atıf.)
+26. **Önsöz-uygulama uyumu:** künyede ve önsözde söylenen her usul (işaret sistemi, terim notları, nüsha notları, köşeli başlıklar) metnin her cildinde uygulanmış mı? Önsözde söylenmeyen bir işaret (köşeli mütercim başlıkları gibi) kullanılmışsa künyeye yazıldı mı?
+27. **Bağımsız denetim:** tercümeyi yapmamış tek bir ajan (agir-metin.md § Denetim ajanı istemi). İstemde bu listeyi de ver.
 
 Tercüme kullanıcıya teslim edilecek, satılacak ya da yayımlanacaksa `teslim-kontrolu` kapısından geçer. Uzman onayı kuralları `islami-kitap`'taki gibidir: Claude onay yazmaz.

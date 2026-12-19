@@ -173,3 +173,35 @@ Sıklıklar Apaydın tercümesinin OCR metninden, cilt 1 / cilt 2 (yaklaşık).
 | تصويب / مصيب / المصوبة | tasvib, musîb, Musavvibe (Tasvipçi grup) | tasvîb, musîb, musavvibe | |
 | شبهة | şüphe, muhaliflerin delilleri/gerekçeleri | bağlama göre; karar notta | belirsiz |
 | تعبد | teabbüd, mükellef tutmak, emretmek | bağlama göre; karar notta | belirsiz |
+
+## 8. Kelâm, cedel ve fırak kalıpları (Şerhu'l-Mevâkıf ve el-Fasl tercümelerine göre)
+
+Sıklıklar TYEK baskılarının Türkçe sayfalarından (yaklaşık). Ayrıntı `mevakif-incelemesi.md` ve `fasl-incelemesi.md`; terimler `islami-kitap/assets/sozluk/kelam.yaml`.
+
+| Arapça | Tercümedeki karşılık | Bizim kararımız |
+|---|---|---|
+| قال أبو محمد (Fasl) | "Ebû Muhammed şöyle dedi" (~1.474); 192 yerde "(Allah ondan razı olsun)" ekli | Aynen ve sabit; Arapçada رضي الله عنه varsa {ra}, yoksa eklenmez |
+| فإن قلتم … قلنا (Fasl) | "Eğer sizler (müslümanlar) … derseniz" | "Eğer '…' derseniz, deriz ki:"; muhatap açılımı köşelide ve paragraf boyunca aynı |
+| فإن قلت … قلت (Mevâkıf) | "dersen ben … şöyle derim" | Aynen (§ 3) |
+| فإن قيل … قلنا (Mevâkıf) | yer yer "dersen ben şöyle derim" | "Denirse ki: … Deriz ki: …"; فإن قلت kalıbıyla aynılaştırılmaz |
+| لا يقال | "Şöyle denemez" | "Denmesin ki: …" ya da "Şöyle denemez:"; kitap boyunca biri |
+| أي … (şerhte) | "yani …" (~1.724), şerh renginde | "yani"; şerh işaretinde |
+| المصنف | "Yazar" (~54) / "Îcî" (~113) | "Musannif" ya da müellifin adı; kitap boyunca biri. "Yazar" şârihi de çağrıştırır |
+| الأستاذ، القاضي، الشيخ، الإمام | ad açılmış, işaretsiz, matn renginde | İlk geçişte köşelide: "Üstâd [Ebû İshâk el-İsferâyînî]" |
+| جمهور | "cumhur" / "çoğunluk" | Tek karşılık |
+| ولا مشاحة في الاصطلاح | c1 "ıstılahta kısıtlama … yoktur", c2 "Terminolojide zorlama olmaz" | "Istılahta münakaşa olmaz"; tek karşılık |
+| اللازم / التالي / الملازمة | "Gereken", "bu sonuç" / "ardbitişen" / "gereklilik ilişkisi" | lâzım / tâlî / mülâzeme; ilk geçişte açıklama |
+| المقدم / التالي (şartlı önerme) | "önbitişen / ardbitişen" | mukaddem / tâlî; Türkçeleştirme politikası künyede |
+| النقض، الحل، المنع | "nakz", "hill", "reddediyoruz" | nakz, hall, men' ("kabul etmiyoruz"); ilk geçişte tanım |
+| بلا إيجاب بل باختيار | "zorlama olmaksızın, ihtiyarla" | "icâb olmaksızın (zorunlu sudûr değil), ihtiyârla" |
+| بعد تنزّله عن … | "vazgeçecek olsa" | "… [görüşünden] tenezzül ettikten (tartışma gereği taviz verdikten) sonra" |
+| لعمري لقد طرد أصل … | "temel görüşünü bile geçmiştir" | "Ömrüme andolsun, … ilkesini sonuna kadar götürmüştür (ıttırâd)" |
+| هذا سوء وضع | "zelil eden bir kötülük" | "Bu, delilin yanlış kurgulanmasıdır (sû'-i vaz')" |
+| ذكر شنع … | "… Rezilliklerinin Açıklanması" | "… Kınanacak Görüşlerinin Zikri" |
+| الكلام في … مع الأشعرية | "Eş'arîlere Göre …" | "… Konusunda Eş'arîlerle Tartışma" |
+| وفي هذا ما فيه | (atlanmış) | "Bunda olan olur / Bunun ne demek olduğu açık" |
+| ألبتة (olumsuzda) | "elbette" ya da atlanmış | "asla, hiçbir şekilde" |
+| المنكرين (rü'yet bahsi) | "inkârcılar" | "[rü'yeti] inkâr edenler" |
+| المنتسبين إلى الملة | "din mensupları" | "millete mensup olanlar / müslümanlar" |
+| الجزء الذي لا يتجزأ / الجوهر الفرد | "bölünmeyen parça" / "cevher-i ferd" | Aynı ayrım korunur (iyi uygulama) |
+| العلم المطلق | başlıkta "bilgi" (not 10), gövdede "mutlak bilgi" | Karar notta; iki kullanım da notla |

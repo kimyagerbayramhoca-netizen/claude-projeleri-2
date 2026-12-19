@@ -182,3 +182,53 @@ terimler:
     tr: [ortak, "şerik"]
     tanim: Ortak.
     belirsiz: true
+  # --- Cedel ve fırak terimleri (Şerhu'l-Mevâkıf ve el-Fasl tercümelerinin incelemesinden; klasik-tercume § 3.2) ---
+  - ar: [ايجاب, موجب بالذات]
+    tr: ["icâb", "zorunlu sudûr", "mûcib bi'z-zât"]
+    tanim: Fiilin failden irade ve ihtiyar olmaksızın zorunlu olarak çıkması; ihtiyârın karşıtı.
+    not: Mevâkıf c3 [427] "بلا إيجاب بل باختيار" "zorlama olmaksızın" diye çevrilmiş; zorlama ikrah ya da cebrdir, icâb değil.
+    belirsiz: true
+  - ar: [تنزل, تنزلا]
+    tr: ["tenezzül", "taviz", "tartışma gereği kabul"]
+    tanim: Cedelde kendi iddiasından tartışma uğruna geri inip hasmın öncülünü farazi olarak kabul etmek.
+    not: Mevâkıf c1 [118] "بعد تنزله عن كونه ضروريا" "vazgeçecek olsa" olmuş; iddia terk edilmez, kip de değişmez.
+    belirsiz: true
+  - ar: [طرد, اطراد]
+    tr: ["ıttırâd", "tutarlı uygulama", "sonuna kadar götürme", "tard"]
+    tanim: Bir ilkeyi istisnasız bütün fertlerine uygulamak; delilin her yerde aynı sonucu vermesi.
+    not: Fasl c3 [724] "لعمري لقد طرد أصل المعتزلة" "temel görüşünü bile geçmiştir" olmuş; anlam neredeyse ters.
+    belirsiz: true
+  - ar: [سوء وضع, سوء الوضع]
+    tr: ["sû'-i vaz'", "yanlış kurgu", "delilin yanlış kurulması"]
+    tanim: Delilin ya da sorunun yanlış kurgulanması; cedel kusuru.
+    not: Fasl c2 [462] "onu zelil eden bir kötülük" diye çevrilmiş.
+  - ar: [نقض]
+    tr: [nakz, "nakız"]
+    tanim: Delil bulunduğu hâlde hükmün bulunmadığı bir örnek göstererek delili çürütmek.
+    belirsiz: true
+  - ar: [مناقضه]
+    tr: ["münâkaza", "munâkaza"]
+    tanim: Hasmın delilindeki belli bir öncülü kabul etmemek (men').
+    not: Mevâkıf c1 [161] aynı paragrafta iki imla; tek imla seçilir.
+  - ar: [معارضه]
+    tr: ["muâraza"]
+    tanim: Hasmın delilinin sonucuna karşı, onun tersini gösteren başka bir delil getirmek.
+    belirsiz: true
+  - ar: [منع, ممنوع]
+    tr: [men', "kabul etmiyoruz", "kabul edilemez", "menetmek"]
+    tanim: Cedelde hasmın öncülünü delilsiz kabul etmemek ve delil istemek.
+    not: Mevâkıf c1 [103] "كلاهما ممنوعان" "her ikisini reddediyoruz" olmuş; men' red değil, kabul etmemektir.
+    belirsiz: true
+  - ar: [ملازمه]
+    tr: ["mülâzeme", "gereklilik ilişkisi", "telâzum"]
+    tanim: Şartlı önermede mukaddem ile tâlî arasındaki gerektirme bağı.
+    belirsiz: true
+  - ar: [لازم]
+    tr: ["lâzım", "gereken", "gerektirilen"]
+    tanim: Başka bir şeyin varlığından zorunlu olarak çıkan; şartlı kıyasta tâlî ile aynı yeri tutar.
+    not: Mevâkıf'ta "Gereken", "bu sonuç" ve "ardbitişen" (التالي) yan yana; kitap boyunca tek karşılık seçilir.
+    belirsiz: true
+  - ar: [شنع, شناعه, شناعات]
+    tr: ["çirkin görüş", "kınanacak görüş", "şenâat"]
+    tanim: Kınanacak, akla ve dine aykırı görüş. Ahlâkî "rezillik" değildir.
+    not: Fasl başlıkları "ذكر شنع الشيعة/المعتزلة" "Rezilliklerinin Açıklanması" diye çevrilmiş; bir yerde "günah" olmuş.
