@@ -157,16 +157,26 @@ terimler:
     tr: [Haşviyye]
     tanim: Zemahşerî'nin hadisçi-zâhirî muhaliflerine verdiği aşağılayıcı ad.
     tur: kisi
-    not: Keşşâf tercümesinde aynen bırakılır, gerekirse köşelide açılır ("Haşviyye [Boşkafalılar]", "nakilcilerin (Haşviyyenin)").
+    not: 'Aynen bırakılır; kimi kastettiği dipnotta açılır, köşelide sözlük tanımı verilmez. Keşşâf tercümesindeki "Haşviyye [Boşkafalılar]" türü açılımlar polemiği mütercime söyletir.'
   - ar: [مجبره]
     tr: [Mücbire, Cebriyye]
     tanim: Zemahşerî'nin kul fiillerinin Allah tarafından yaratıldığını söyleyenlere (Sünnî kelâmcılar dahil) verdiği ad.
     tur: kisi
-    not: Keşşâf'ta aynen bırakılır; kimi kastettiği köşelide ya da dipnotta açılır (tr2 S.434 dipnot 69).
+    not: 'Aynen bırakılır; kimi kastettiği dipnotta açılır (tr2 S.434 dipnot 69 iyi örnek). Yûnus 10/26''da (tr3 [398]) köşelide genel tanım verilmiş, kastedilenin Ehl-i Sünnet olduğu söylenmemiş: yapılmaz.'
   - ar: [مشبهه]
     tr: [Müşebbihe]
-    tanim: Allah'ı yaratıklara benzetenler.
+    tanim: Allah'ı yaratıklara benzetenler. Zemahşerî rü'yeti kabul eden Ehl-i Sünnet'i de bu adla anar.
     tur: kisi
+    not: 'Aynen bırakılır; rü''yet bahislerinde kimi kastettiği dipnotta, neşrin notuna dayanarak söylenir (Keşşâf, Yûnus 10/26, Şâmile 23627/1041 not 1).'
+  - ar: [نوابت, النوابت]
+    tr: [Nevâbit, "sonradan bitmeler"]
+    tanim: Zemahşerî'nin hadisçilere verdiği aşağılayıcı ad ("sonradan biten otlar").
+    tur: kisi
+    not: 'Keşşâf tercümesi "Sonradan bitmeler" + not "Ehl-i Hadis''in haşvîlerinden" (tr3 [800]). Anlam çevirisi de olur; kime işaret ettiği dipnotta.'
+  - ar: [مرقوع]
+    tr: [merkû']
+    tanim: '"Yamalı", uydurma hadis; merfû'' (Peygamber''e dayandırılan) kelimesiyle söz oyunu.'
+    not: 'Söz oyunu dipnotta açıklanır, hadisin gerçek yeri ve hükmü de verilir (Yûnus 10/26: Müslim, Suheyb''den).'
   - ar: [اهل العدل, العدليه, اهل العدل والتوحيد]
     tr: ["Ehl-i Adl", "Ehl-i Adalet", "Ehl-i 'adl", "Mu'tezile"]
     tanim: Mu'tezile'nin kendine verdiği ad.

@@ -30,7 +30,12 @@ Makine denetimi: terimler `islami-kitap/assets/sozluk/tefsir.yaml`, kalıplar `k
 | وهو مذهب فلان | Bu, Falanın görüşüdür | Aynen |
 | عند أصحابنا (Zemahşerî'de: Mu'tezile) | çeşitli | "bizim âlimlerimize göre [Mu'tezile]": kimin kastedildiği ilk geçişte köşelide |
 | أهل العدل والتوحيد | Ehl-i Adl ve't-Tevhid [yani Mu'tezile] | Aynen, ilk geçişte köşeli açıklama |
-| المجبرة / الحشوية / المشبهة | Mücbire, Haşviyye, Müşebbihe (aynen) | Aynen; kimin kastedildiği köşelide ya da dipnotta; hüküm cümlesi yok |
+| المجبرة / الحشوية / المشبهة / النوابت | Mücbire, Haşviyye, Müşebbihe (aynen); "Sonradan bitmeler" + not (c3 [800]); bir yerde köşelide genel tanım (c3 [398]) | Aynen; kimin kastedildiği dipnotta (rü'yet bahsinde Ehl-i Sünnet), köşelide sözlük tanımı yok; hüküm cümlesi yok |
+| حكاه سيبويه / حكى | "Bu görüşü Sîbeveyhi nakletmiştir" (c3 [923]) | "Sîbeveyhi [bu sözü Araplardan] nakletmiştir": söz nakli, görüş değil |
+| أورده / مما يورده | "… uydurmalarıdır" (c3 [928]) | "… aktardığı / getirdiği"; sertleştirme yok |
+| بحديث مرقوع | "(merkū') hadis yamamışlardır" + söz oyunu notu (c3 [398]) | Aynen + not: söz oyunu ve hadisin gerçek yeri (Müslim) |
+| والعجب من … | "… enteresandır!" (c2 [370]) | "… şaşılacak şeydir!" |
+| صاحب الجمل | "Şu cümlelerin sahibi" (c2 [1667]) | Şerhe göre (Tîbî: *el-Cümel* adlı kitabın yazarı ya da "akıl sahibi"); dipnotla |
 | تعالى الله عن ذلك | Allah bundan münezzehtir | Aynen |
 
 ## 2. Nahiv ve sarf terimleri
@@ -100,7 +105,7 @@ Hepsi Türkçeleştirilmeden kullanılır. İlk geçişte, okurun bilmeyeceği t
 | Müçtehit imamlar | Rahimehullāh (yalnız fıkıh ihtilafında) | {rh}, ilk anışta |
 | Allah | Allah Teâlâ (c5 0,63 → c6 0,20/sayfa) | Arapçada تعالى varsa "Allah Teâlâ", yoksa "Allah" |
 | Hz. | Hazret-i (c5) → Hz. (c6) | "Hz." |
-| Vefat tarihi | [v. 68/688] (c1-c5) / (v. 68/688) (c6), her anışta | (ö. 68/688) ilk anışta; DİA usulü (yazim-kilavuzu) |
+| Vefat tarihi | [v. 68/688] (c1-c5) / (v. 68/688) (c6), her anışta; bir yerde yanlış (Allâf'a Vâsıl'ın tarihi, c2 [1667]) | (ö. 68/688) ilk anışta; DİA usulü (yazim-kilavuzu); eklenen her tarih DİA'dan sınanır |
 | Âyet atfı | [Hûd 11/41] | [Hûd 11/41] |
 | Hadis kaynağı | [Beyhakī, Şu'abu'l-îmân, IV, 24]; [Tirmizî, "Fedâilu'l-Kur'ân", 11] | aynı biçim; bulunamazsa [kaynağı tespit edilemedi] |
 | Uzatma işareti | â î û ve ā ū (isti'lâ harflerinden sonra, tutarsız) | yazim-kilavuzu ne diyorsa; kitap içinde tek |

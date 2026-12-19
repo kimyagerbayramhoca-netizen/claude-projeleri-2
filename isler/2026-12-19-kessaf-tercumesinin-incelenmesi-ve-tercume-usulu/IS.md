@@ -16,6 +16,7 @@ Zemahşerî'nin *el-Keşşâf* tefsirinin Türkçe tercümesini (TYEK, Metin-Çe
 - [x] `.claude/skills/klasik-tercume/references/kessaf-incelemesi.md`: künye, editör ilkeleri, sayımlar, Arapça-Türkçe örnek karşılaştırmalar, görülen hatalar, mütercim farkları
 - [x] `.claude/skills/klasik-tercume/references/kalip-ve-terim-tablosu.md`: kalıp, nahiv, belâgat, kıraat, saygı ve imla tablosu (Keşşâf karşılığı ve bizim kararımız)
 - [x] `.claude/skills/islami-kitap/assets/sozluk/tefsir.yaml`: 43 terimlik taslak sözlük (`kitap.py tahlil` makine denetimi için)
+- [x] Cilt 2 ve 3'ün Arapçayla derin karşılaştırması (yedi pasaj: Nisâ 4/93, Mâide 5/64, En'âm 6/103, A'râf 7/143, Yûnus 10/26, Hûd 11/106-108, Yûsuf 12/24): `kessaf-incelemesi.md` § 4.6, hata tablosu 16-27; yeni kurallar SKILL.md'de, kontrol listesi 19 madde; tefsir.yaml 45 terim
 - [x] Bağlantılar: islami-kitap SKILL.md (klasik eser ve ağır metin), agir-metin.md (kademe 4, sözlük listesi, denetim istemi), kaliplar.yaml (قيل, إن قلت), CLAUDE.md (tek satır)
 
 ## Ticari bilgiler
@@ -44,6 +45,10 @@ Satılan iş değil (depo altyapısı).
 | 2026-12-19 | Mezhebî ifade aynen; bağlam ve karşı görüş dipnotta kaynağıyla; mezhebî meale ilk geçişte not | Keşşâf aynen çeviriyor (doğru) ama karşı görüşü ve mealin te'vilî olduğunu göstermiyor |
 | 2026-12-19 | Kaynağı bulunamayan hadis işaretsiz kalmaz; fazilet hadislerine hüküm notu | Keşşâf'ta `[KT.b]` yalnız 1. ciltte; fazilet hadislerine hiç not yok |
 | 2026-12-19 | Dipnot yoğunluğu işin başında kararlaştırılır | Keşşâf'ta "/ ed." 22'den 604'e çıkmış |
+| 2026-12-19 | Polemik adlar köşelide tanımlanmaz, kimin kastedildiği dipnotta; not müellifi ne över ne kınar | c3 [398] köşeli tanımlar okuru yanıltıyor; c3 [398] ve [800] notları polemiğe katılıyor |
+| 2026-12-19 | Şahit beyitte açıklanan kelime aynı karşılıkla ve transkripsiyonla | c3 [798] zefîr/şehîk, [923] hemme beyitte başka kelimeyle çevrilmiş |
+| 2026-12-19 | Önce neşrin kendi notları (İntisâf, Kâfi'ş-şâf, şevâhid şerhi) | Kimin kastedildiği, hadisin yeri orada hazır; tercüme kullanmamış |
+| 2026-12-19 | Müellifin terimi korunur; kitap adı / ıstılah şüphesinde şerhe bakılır | c2 [821] mecaz → "kinaye"; c2 [1667] صاحب الجمل → "Şu cümlelerin sahibi" |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -53,10 +58,12 @@ Satılan iş değil (depo altyapısı).
 | 2026-12-19 | Ajan sayıları ve sayfa atıfları grep ile doğrulandı; bir yanlış iddia (Tîbî'nin hiç anılmadığı) düzeltildi | Opus |
 | 2026-12-19 | Arapça (Şâmile) ve Türkçe karşılaştırma: Fâtiha [11]-[14], [43]-[48]; Bakara 7; İhlâs; Kıyâme 75/23; sayfa görüntüsü kontrolleri (c1 s.70, s.164) | Opus |
 | 2026-12-19 | SKILL.md, iki başvuru dosyası, tefsir.yaml yazıldı; islami-kitap'a bağlandı; `kitap.py tahlil` üç örnekte hatasız çalıştı | Opus |
+| 2026-12-19 | Cilt 2-3'ten yedi pasaj Şâmile neşri, neşir notları ve Tîbî ile cümle cümle karşılaştırıldı; 12 yeni hata/zaaf, 4 iyi uygulama; SKILL.md, kalıp tablosu, tefsir.yaml güncellendi; `tahlil` iki örnekte hatasız | Opus (ana oturum, ajan yok) |
 
 ## Sıradaki adımlar
-1. İlk gerçek tercüme işinde skill'i kullan; işe yaramayan ya da eksik kuralı SKILL.md'ye işle.
-2. tefsir.yaml ve kalıp tablosunu bir uzmana gösterme imkânı olursa düzeltmeleri işle.
+1. İstenirse aynı derin karşılaştırma cilt 1, 4-6 için de yapılabilir (ölçüt § 4.6'daki gibi: polemik, nahiv, şiir, hadis yükü ağır pasajlar).
+2. İlk gerçek tercüme işinde skill'i kullan; işe yaramayan ya da eksik kuralı SKILL.md'ye işle.
+3. tefsir.yaml ve kalıp tablosunu bir uzmana gösterme imkânı olursa düzeltmeleri işle.
 
 ## Açık sorular
 - Kullanıcının "şu an yapılan işler" derken kastettiği belirli bir tercüme işi var mı? Depoda açık tercüme işi yok.
