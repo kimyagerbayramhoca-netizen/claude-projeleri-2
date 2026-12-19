@@ -40,6 +40,7 @@ Satılan iş değil.
 | 2026-12-19 | Cümle iskeleti tercümeden önce yazılır | Dört tercümede anlamı bozan hataların çoğu iskelette (ses, olumsuzluk, dal, nicelik, kip), kelime seçiminde değil |
 | 2026-12-19 | Terim varsayılanı: Arapça terim + ilk geçişte açıklama; Türkçeleştirilirse bütün alt alanlarda aynı politika | Mevâkıf'taki iki katmanlı politika tutarsızlık doğurdu |
 | 2026-12-19 | Kendi örnek çıktılarımız da yeni kurala uyduruldu | Örnek yuvarlak ekleme gösterirse sonraki tercümeler onu taklit eder |
+| 2026-12-19 | Örnek çıktılardaki dua kalıpları ("(sallallahu aleyhi ve sellem)", "(rahimehullah)") yuvarlak parantezde kalır | Kullanıcı "Böyle kalsın" dedi |
 | 2026-12-19 | `riskli_cumle.py` hüküm vermez, kontrol listesi üretir; أمّا (konu edatı) إمّا'dan hemzeyle ayrılır; "ما" olumsuzluğu bilerek alınmadı | Belirsiz kelimede yanlış alarm listeyi işe yaramaz kılar |
 
 ## İlerleme günlüğü
@@ -53,6 +54,6 @@ Satılan iş değil.
 2. (İsteğe bağlı) `riskli_cumle.py`'ye Türkçe yüzle kaba karşılaştırma eklenebilir (Arapçadaki olumsuzluk sayısı ile Türkçedeki olumsuzluk ekleri).
 
 ## Açık sorular
-- Örnek çıktılardaki dua kalıpları ("(sallallahu aleyhi ve sellem)", "(rahimehullah)") yuvarlakta kaldı; § 5'e göre islami-kitap kısaltmalarına ({sav}, {rh}) çevrilmeleri gerekebilir. Kullanıcıya sorulmadı, dokunulmadı.
+- Yok.
 
 ## Elle kontroller
