@@ -2,7 +2,7 @@
 baslik: Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 durum: aktif
 baslangic: 2026-12-18
-guncelleme: 2026-12-18
+guncelleme: 2026-12-19
 etiketler: kitap,tercume,usul,kisisel
 ---
 
@@ -47,6 +47,8 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-18 | Arapça metin Şâmile'den betikle çekilir (`araclar/samile_cek.py`), bloklar `araclar/blok.py` ile kurulur | Harfi harfine aktarım; elle kopyalama hatası olmasın |
 | 2026-12-18 | Örnek bölüm kapsamı III, 31–36 (1. bab + 2. babın tevâtür kısmı) | Üslup ve sayfa düzeni onayı için yeterli, iki bab türünü de gösteriyor |
 | 2026-12-18 | "عليه السلام" Türkçede {sav}; neşir düzeltilmez, şüpheli yerler tereddüt notuyla | Skill kuralı; "Bu Kitap Hakkında"da açıklandı |
+| 2026-12-19 | Yenilenen `klasik-tercume` skill'i uygulandı: köşeli = ekleme, yuvarlak = terim/aslı; hadis kaynağı metin içinde `[Eser, no.]`; kişilere babdaki ilk anışta `(ö. h/m)`; az dipnot (yalnız okuma ve zorunlu bilgi) | Kullanıcı: "Skill yenilendi ona göre devam et". Ayrıntı `kitap/cilt1/tercume-notlari.md` |
+| 2026-12-19 | Arapçada tarziye yoksa Türkçeye {ra} eklenmez | Metne sadakat; neşirde III, 79'a kadar sahâbî adlarında tarziye yok |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -58,14 +60,17 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-18 | Bağımsız tercüme denetimi: 16 bulgu; 14'ü kabul, 1'i kısmen, 1'i Şâmile'ye dönülerek reddedildi (ayrıntı `kitap/cilt1/tercume-notlari.md`). Düzeltmeler işlendi, PDF ve kapak yeniden derlendi | opus-danisman ajanı (denetim) + Opus (değerlendirme) |
 | 2026-12-18 | Tercüme III, 48–59'a ilerledi: `ceviri/09…14` (tevâtürün istidlâlle bilinen kısmı, sayı meselesi, tek kişinin haberi zarûrî bilgi vermez, gönül yatışması, ihtilaflı haberi reddedenler, masumun sözü). Altı paralel blok eklendi, okuma dipnotları 16–26; 2. bab bitti. `sozluk.yaml`'a yeni terim ve tercihler işlendi; yazım birliği (âdil, ilzâm, selâm) düzeltildi. `denetle`: kesin hata yok; `tahlil`: kalan ✗'ler bilinen yanlış alarm. PDF 112 sayfa + kapak, son sayfalar görsel olarak incelendi | Opus (ana oturum) |
 
+| 2026-12-19 | 3. bab tamamlandı (III, 63–71: `ceviri/15…17`, okuma 27–30); 4. bab başladı (III, 75–79: `ceviri/18…19`, okuma 31–33). Skill güncellemesi bütün bloklara işlendi (parantez dönüşümü, yazım birliği, "Bu Kitap Hakkında"ya işaret sistemi). Hadis tahrîci (10 hadis) ve vefat tarihleri (18 kişi) Şâmile'den çıkarıldı, kontrol edilip metne işlendi. `denetle`: kesin hata yok; `tahlil`: kalan ✗'ler yanlış alarm | Opus (ana oturum); tahrîc tablosu: sonnet-yardimci |
+
 ## Sıradaki adımlar
 Sıra (kullanıcı kararı): **Arapça metin (tamam) → tercüme (sürüyor) → izah.**
-1. Tercümeye III, 63'teki 3. babla devam: "[باب القول في بيان موجب أخبار الآحاد وما في معناه]" (Şâmile 692, `kitap/cilt1/arapca-metin.md` 321. satır); kitap.md'ye `# ÜÇÜNCÜ BAB | …` başlığı ekle. Sonra III, 75 "[باب الكلام في قول أخبار الآحاد في أمور الديانات]" (456. satır) → `# DÖRDÜNCÜ BAB`. Yöntem: Türkçeyi `kitap/cilt1/ceviri/NN-ad.md`'ye yaz (1. satır başlangıç ifadesi, 2. satır bitiş ifadesi, varsa `ayet: s:a@k1-k2` satırları, boş satır, paragraflar), `python3 -I araclar/blok.py kitap/cilt1/arapca-metin.md <dosya> "<TR başlık> | <AR başlık> | Cessâs, *el-Fusûl fi'l-usûl*, III, x–y (Şâmile neşri, kitap nr. 676)"` ile bloğu kur, kitap.md'de `== SON KISIM ==` önüne ekle. Şüpheli okumalar `[^okumaN]` dipnotu (sıradaki: okuma27). Âyetler `{ayet:s:a@k1-k2}`.
-2. Her parçadan sonra `denetle` + `tahlil`; ✗ satırları ya düzelt ya `sozluk.yaml`'a işle.
+1. Tercümeye III, 79'dan devam (4. bab): "وَمِنْ النَّاسِ مَنْ يَحْتَجُّ لِقَبُولِ خَبَرِ الْوَاحِدِ" → "فِي إثْبَاتِ أَحْكَامِ الشَّرِيعَةِ" (III, 79–81; Câsiye 45/21, Secde 32/18, Kalem 68/35, Hucurât 49/6, Enfâl 8/24, Tevbe 9/61). Neşirde "لَا يَصِحُّ الِاحْتِجَاجُ خَاصَّةً" ve "أَوْ خَبَرُ التَّفْرِقَةِ" bozuk: okuma dipnotu (sıradaki: okuma34). Sonra III, 81'den itibaren sünnet delilleri ("نضر الله امرأ", "ليبلغ الشاهد الغائب"…): her hadise kaynak `[Eser, no.]`.
+   Yöntem: Türkçeyi `kitap/cilt1/ceviri/NN-ad.md`'ye yaz (1. satır başlangıç ifadesi, 2. satır bitiş ifadesi, varsa `ayet: s:a@k1-k2` satırları, boş satır, paragraflar), `python3 -I araclar/blok.py kitap/cilt1/arapca-metin.md <dosya> "<TR başlık> | <AR başlık> | Cessâs, *el-Fusûl fi'l-usûl*, III, x–y (Şâmile neşri, kitap nr. 676)"` ile bloğu kur, kitap.md'de `== SON KISIM ==` önüne ekle.
+2. Her parçadan sonra `denetle` + `tahlil`; ✗ satırları ya düzelt ya `sozluk.yaml`'a işle. Kişilere babdaki ilk anışta vefat tarihi (Şâmile'den); İbn Abbâs ve İbn Mes'ûd tarihleri eksik.
 3. 1. cilt III, 109'da biter; sonra `kitap.py yeni kitap/cilt2`, aynı yöntemle III, 113–211.
-4. Tercüme bitince izahlar (her paralel bloğun ardına), sonra son kontrol ve baskı PDF'leri.
+4. Tercüme bitince izahlar (her paralel bloğun ardına), `klasik-tercume` § 7 kontrol listesi, kontrol listesini içeren istemle tek bağımsız denetim (opus-danisman), sonra baskı PDF'leri.
 
-**Gelinen yer:** III, 59 (Şâmile 691), 2. babın sonu: "…فَأَغْنَى عَنْ إعَادَتِهِ." Sıradaki: III, 63, 3. bab. Cilt 1'de kalan: III, 63–109 (arapca-metin.md 321. satırdan sonu).
+**Gelinen yer:** III, 79 (4. bab), "…وَفَائِدَةُ الْآيَةِ ثَابِتَةٌ." Sıradaki: "وَمِنْ النَّاسِ مَنْ يَحْتَجُّ لِقَبُولِ خَبَرِ الْوَاحِدِ". Cilt 1'de kalan: III, 79–109 (arapca-metin.md yaklaşık 530. satırdan sonu).
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?

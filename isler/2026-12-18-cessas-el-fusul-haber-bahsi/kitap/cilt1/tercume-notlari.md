@@ -125,3 +125,22 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - "أبا العير" (okuma23): Ebü'l-Iber olabileceği yalnız ihtimal olarak yazıldı; kaynakla doğrulanmadı. İzah aşamasında Şâmile'den bakılacak.
 - "فصل" kelimesi III, 58'in başında tek başına durduğu için blokta yer almadı; fasıl başlığı blok başlığında var.
 - İzah aşamasında kullanılacak not: Cessâs'ın Hz. Peygamber'in haberini örnek verip "onun doğruluğunu bile istidlâlle bildik" demesi (III, 55), tek kişinin haberinin zarûrî bilgi vermediği tezinin ana dayanağıdır.
+
+## Skill güncellemesi (klasik-tercume) ve kitap boyu kararlar (2026-12-19)
+- **İşaret sistemi:** `[ … ]` Arapçada olmayan, mütercimin eklediği söz; `( … )` terim adı ya da aslı. Önceki bütün bloklarda yuvarlak eklemeler köşeliye çevrildi (109 dönüşüm). "Bu Kitap Hakkında"da açıklandı.
+- **Dipnot yoğunluğu:** az dipnot. Dipnot yalnız (1) neşirdeki şüpheli/bozuk okuma (`[^okumaN]`), (2) metnin anlaşılması için zorunlu kısa bilgi içindir. Açıklama, karşılaştırma ve görüş tarihi izah katmanına bırakılır.
+- **Hadis kaynağı:** metin içinde köşeli parantezle, eser + genel hadis numarası: `[Buhârî, no. 2179; Müslim, no. 1596]`. Numaralar yaygın numaralamadır (Buhârî ve Müslim için Fuad Abdülbâkī numarası; Ebû Dâvûd, Tirmizî, İbn Mâce için yaygın sünen numarası); başka neşirden alınan numarada neşir yazılır (*el-Muvatta'* Yahyâ rivayeti). Lafız farkı varsa "lafız farkıyla" denir. Bulunamazsa `[kaynağı tespit edilemedi]`.
+  - Tahrîc: sonnet-yardimci ajanı Şâmile'den tablo çıkardı; ana oturum kontrol etti. Ajanın verdiği "Müslim 4098 / 2452" el-Müsnedü'l-musannef'in kullandığı neşrin numarasıydı; Müslim 1596 Nevevî şerhinden doğrulandı, Buhârî 2179 ayrıca teyit edildi. Berîre hadisi için Buhârî 1495 ve 2577 el-Müsnedü'l-musannef'te görüldü.
+  - İbn Mes'ûd hadisinde Cessâs'ın lafzı "يترادان"; Ebû Dâvûd'daki lafız "يتتاركان". Bu yüzden "lafız farkıyla".
+  - Sa'd hadisi kütüb-i sittede bulunamadı; Ebû Ya'lâ 708 ve Abd b. Humeyd 1142 (Câbir'den, Mücâlid tarikiyle).
+- **Kişiler:** babdaki ilk anışta `(ö. h/m)`. Kaynak: Takrîbü't-tehzîb, Târîhu Bağdâd, Siyer (Şâmile). Kesin yıl yoksa aralık ya da iki kavil yazılır (Nazzâm 221-229; Übey 19 ya da 32; Zeyd b. Erkam 66 ya da 68). Tarih bulunamayanlara (Müseylime, İmruülkays, Berîre, Dihye, Zerdüşt) tarih konmadı. İbn Abbâs ve İbn Mes'ûd için kaynaklı tarih henüz alınmadı (sonraki oturum).
+- **Tarziye:** Arapça metinde sahâbî adından sonra "رضي الله عنه" yoksa Türkçeye {ra} eklenmez (III, 79'a kadar hiç yok). Arapçada olan yerde {ra} yazılır.
+
+## III, 63–71 (3. bab: âhâd haberin gerektirdiği şey)
+- Okuma dipnotları 27–30. İlm/amel karışıklığı (III, 63) bağlama göre "amel" okundu (okuma27).
+- Âyetler: Münâfikûn 63/8 (1–8), Nûr 24/27 (4–13), Nûr 24/28 (11–15).
+
+## III, 75–79 (4. bab başı: âhâd haberin dinî konularda kabulü, âyet delilleri)
+- Bab başlığı neşirde "قول أخبار الآحاد"; blok başlığında neşirdeki gibi bırakıldı, dipnotta "قبول" olması gerektiği yazıldı (okuma31).
+- Okuma dipnotları 31–33. Âyetler: Âl-i İmrân 3/187, Bakara 2/159, Tevbe 9/122, Hucurât 49/9–10, Nûr 24/2, Bakara 2/282–283, Talâk 65/2, Nûr 24/63; kelime aralıkları Kur'ân aracıyla doğrulandı.
+- Tahlil: yeni ✗ "لا يقال" yanlış alarm (metinde "قيل له: لا يخلو" var; لا يقال kalıbı yok).

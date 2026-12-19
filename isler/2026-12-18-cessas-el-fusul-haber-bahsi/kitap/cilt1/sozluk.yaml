@@ -40,7 +40,7 @@ terimler:
     tanim: 'Haber bahsinde çoğunlukla râvilerin ve topluluğun nitelikleri (vasıf); kelâmdaki ilâhî sıfat anlamında değil.'
     tur: terim
   - ar: [قلنا]
-    tr: [deriz, cevap, söyledik, dedik]
+    tr: [deriz, cevap, söyledik, dedik, söylememize, demiştik]
     tanim: 'Cevap kalıbı; anlatım içinde "dedik, söyledik" anlamında da geçer.'
     tur: kalip
   - ar: [اتي, أتى]
@@ -55,3 +55,7 @@ terimler:
     tr: [çünkü deriz, söylüyoruz]
     tanim: 'Cevap kalıbı: "çünkü biz ... söylüyoruz".'
     tur: kalip
+  - ar: [علة, عله, العلة]
+    tr: [illet, gerekçe, sebep, sebebi, gerekçeleri]
+    tanim: 'Haber bahsinde çoğunlukla sözlük anlamıyla "sebep" (ör. gökteki bulut gibi engel); kıyas illeti anlamında geçmez.'
+    tur: terim
