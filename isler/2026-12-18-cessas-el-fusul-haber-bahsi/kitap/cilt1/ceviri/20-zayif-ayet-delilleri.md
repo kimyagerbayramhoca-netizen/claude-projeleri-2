@@ -25,9 +25,9 @@ Ebû Bekir dedi ki: Bu, birkaç yönden bir şey değildir:
 
 Birincisi: [Âyetin] zâhirinin gerektirdiği, Peygamber'in {sav} onu yüz yüze çağırmasıdır. [Haber verenin çağrısı] ise gerçekte Peygamber'in {sav} çağrısı değildir; tıpkı [haber verenin] sözünün Peygamber'in {sav} sözü olmaması gibi. O hâlde Peygamber'den {sav} başkası ancak bir delille âyetin kapsamına girer.
 
-Denilirse ki: Örfte, kişi [birine] bir elçi göndermişken "Falan beni çağırdı" denmesi câiz olduğuna göre, âyetin lafzı Peygamber'in {sav} onları yüz yüze çağırmasını da, gönderdiği kimseyi onlara göndermek suretiyle çağırmasını da kapsar.
+Denilirse ki: Örfte, kişi [birine] yalnızca bir elçi göndermişken "Falan beni çağırdı" denmesi câiz olduğuna göre, âyetin lafzı Peygamber'in {sav} onları yüz yüze çağırmasını da, gönderdiği kimseyi onlara göndermek suretiyle çağırmasını da kapsar.
 
-Ona denir ki: Peygamber'in {sav} onları yüz yüze çağırmasının âyetle kastedildiğini biliyoruz; lafzın hakikati de budur. Senin zikrettiğin ise mecazdır; iki yönden lafzın kapsamına girmesi câiz değildir:
+Ona denir ki: Peygamber'in {sav} onları yüz yüze çağırmasının âyetle kastedildiğini biliyoruz; lafzın hakikati de budur. Senin zikrettiğin ise ancak mecazdır; iki yönden lafzın kapsamına girmesi câiz değildir:
 
 Birincisi: Mecaz ancak delilin ona delâlet ettiği yerde kullanılır.
 

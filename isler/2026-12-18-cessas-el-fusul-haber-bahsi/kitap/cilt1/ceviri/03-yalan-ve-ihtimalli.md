@@ -3,7 +3,7 @@
 
 Îsâ dedi ki: Yalan olduğu kesin olarak bilinen haber ise Müseylime ve benzeri yalancı peygamberlik iddiacılarının haberleri gibidir. Bunlar gelecekteki işlerden bazı şeyler haber verdiler, [haber verdikleri] yalan ve uydurma çıktı. Sahiplendikleri peygamberlik için delilleri bulunduğunu iddia ettiler, ama bunlardan hiçbirini getiremediler. Böylece yalanları açığa çıktı, iddialarının bâtıl olduğu ortaya çıktı.
 
-[Îsâ] dedi ki: Şu sözler de bu türdendir: "Hiçbir soydan gelmeden yaratılmış adamlar gördüm", "Onu inşa eden bir yapıcı olmadan meydana gelmiş bir ev gördüm", "Arefe günü Arafat'ta insanların birbirini öldürerek tükendiğini, geriye onlardan haber verecek kimse kalmadığını gördüm" diyen kimsenin sözü; üstelik Mekke'den gelenlerden hiçbiri onun haberinin benzerini haber vermiyorsa. Bu da şüphe götürmeyen yalanlardandır.
+[Îsâ] dedi ki: Birinin şu sözleri de bu türdendir: "Hiçbir soydan gelmeden yaratılmış adamlar gördüm", "Onu inşa eden bir yapıcı olmadan meydana gelmiş bir ev gördüm", "Arefe günü Arafat'ta insanların birbirini öldürerek tükendiğini, geriye onlardan haber verecek kimse kalmadığını gördüm." Üstelik Mekke'den gelenlerden hiçbiri onun haberinin benzerini haber vermiyorsa, bu da şüphe götürmeyen yalanlardandır.
 
 [Îsâ] dedi ki: Doğru da yalan da olması mümkün olan habere gelince, bu, tek kişinin haberi ile kendileriyle haberin tevâtür derecesine ulaşmadığı ve [yalan üzerinde] anlaşmaları mümkün olan topluluğun haberidir. Bunların haberinde doğruluk da yalan da mümkündür. Zâhiren âdil olan ve töhmet altında bulunmayan kimsenin haberi, zikredeceğimiz şartlarla, hükümlerde kabul edilir; ama biz onun doğruluğuna şahitlik etmeyiz ve haberin kendisi hakkında kesin hüküm vermeyiz.
 

@@ -17,7 +17,7 @@ Cessâs daha önce, âhâd haberle amelin delili olarak sahâbenin iki uygulamas
 
 ### Kilit kavramlar
 - **{lugat:Tevil|bir sözü ya da olayı zâhirinden başka bir ihtimale yorma}:** Cessâs muhatabın "başka yollardan da gelmiş olabilir" sözünü bir tevil olarak niteler ve onu nakille desteklenmeyen bir ihtimal sayar. Ona göre nakledilmemiş bir şeyi hükme sebep yapmak, bütün sünnetleri askıya alır (metin).
-- **{lugat:İlzam|muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini gösterme}:** *Bize göre* Cessâs'ın iki cevabı da bu türdendir: Birincisi muhatabın tevilini Mâiz ve Berîre hükümlerine taşır; ikincisi aynı tevili muhatabın kendi kabul ettiği iki kişilik habere uygular.
+- **{lugat:İlzâm|muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini gösterme}:** *Bize göre* Cessâs'ın iki cevabı da bu türdendir: Birincisi muhatabın tevilini Mâiz ve Berîre hükümlerine taşır; ikincisi aynı tevili muhatabın kendi kabul ettiği iki kişilik habere uygular.
 - **{lugat:Zabt|râvinin işittiğini doğru kavrayıp değiştirmeden aklında tutması}:** İtirazın asıl hedefi budur: Küçüğün işittiğini zabtedemeyeceği varsayılır. Cessâs zabtın ölçüsünü yaşa değil, haberin niteliğine ve rivayetin hâline bağlar: Böyle bir olayı on dört yaşındaki biri zabtedebilir; üstelik İbn Ömer onu büyüdükten sonra kesin bir dille rivayet etmiştir (metin).
 - **{lugat:Tahammül|hadisi işiterek ya da başka bir yolla alma}** ve **{lugat:Edâ|alınan hadisi başkasına rivayet etme}:** Cessâs bu iki terimi kullanmaz; fakat cevabı, işitme anı ile rivayet anını birbirinden ayırır. Hatîb el-Bağdâdî aynı ayrımı "küçükken hadis alıp büyüyünce rivayet eden" diye ifade eder (aşağıya bk.).
 

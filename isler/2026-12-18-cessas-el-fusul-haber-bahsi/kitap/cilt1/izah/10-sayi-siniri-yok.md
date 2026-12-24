@@ -13,7 +13,7 @@ Cessâs, sayı meselesinde kendi görüşünü ortaya koyar ve onu, karşı uçt
 
 ### Kilit kavramlar
 - **{lugat:Âdete bağlı iş|tecrübeyle bilinen ve kesin bir sınırla belirlenemeyen düzen}:** Cessâs'ın sayı meselesindeki tavrının dayanağı budur. Âdet, "çok" ile "az"ın uçlarını kesin olarak ayırır, ama aradaki sınırı tek bir sayıyla belirlemeye imkân vermez (metin).
-- **{lugat:Liân|kocanın karısına zina isnadında, şahidi yokken, karşılıklı yeminlerle yapılan lanetleşme}:** Cessâs'ın tek kişinin haberine karşı en güçlü delillerinden biridir. Şerîat iki taraftan birinin yalan söylediğini bildiği hâlde ikisine de yemin ettirir; bu, hiçbirinin sözünden zarûrî bilgi hâsıl olmadığını gösterir (metin).
+- **{lugat:Liân|kocanın karısına zina isnadında, şahidi yokken, karşılıklı yeminlerle yapılan lânetleşme}:** Cessâs'ın tek kişinin haberine karşı en güçlü delillerinden biridir. Şerîat iki taraftan birinin yalan söylediğini bildiği hâlde ikisine de yemin ettirir; bu, hiçbirinin sözünden zarûrî bilgi hâsıl olmadığını gösterir (metin).
 - **{lugat:Teenni|bir haberi kabulde acele etmeme, onu araştırma}:** Cessâs'a göre Allah'ın şahitliklerde teenniyi emretmesi, şahitliğin zarûrî bilgi vermediğinin delilidir (metin).
 - **{lugat:Musâdere ale'l-matlûb|ispatlanacak iddiayı delil yerine koyma}:** Cessâs, itirazcının "bilgiyi yaratan Allah'tır, dilerse bir kişinin haberinde yaratır" sözünü "meselenin ta kendisi" diye niteler. *Bize göre* bu, sonraki cedel literatüründe bu adla anılan hatanın açık bir tespitidir.
 

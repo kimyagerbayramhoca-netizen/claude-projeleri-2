@@ -14,7 +14,7 @@ Bunlardan biri Ali'den {as} (ö. 40/661) rivayet edilen şu sözdür: "Resûlull
 
 Ensâr içkinin haram kılınmasını tek kişinin haberiyle kabul etmiştir [Müslim, no. 1980].
 
-Mescid-i Kıbleteyn ehli de kıblenin neshi sırasında [tek kişinin haberini] kabul etmiş ve Kâbe'ye dönmüşlerdir [Buhârî, no. 403; Müslim, no. 526].
+Mescid-i Kıbleteyn ehli de kıblenin neshi sırasında [tek kişinin haberini] kabul etmiş ve Kâbe'ye dönmüşlerdir [Buhârî, no. 403; Müslim, no. 526; bu rivayetlerde Kubâ'da namaz kılanlar].
 
 Abdullah b. Ömer (ö. 73/692 ya da 74/693) şöyle demiştir: "Muhâberede (ortakçılık) bir sakınca görmezdik; nihayet Râfi' b. Hadîc (ö. 73/692 ya da 74/693) bize Peygamber'in {sav} onu yasakladığını haber verdi, biz de onu terk ettik." [Müslim, no. 1547; lafız farkıyla] Sahâbe Peygamber'in {sav} hanımlarına, bilgisinin çoğunlukla yalnız onlarda bulunduğu işleri sorardı.
 
