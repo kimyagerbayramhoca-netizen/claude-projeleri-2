@@ -16,9 +16,9 @@ Ensâr içkinin haram kılınmasını tek kişinin haberiyle kabul etmiştir [M�
 
 Mescid-i Kıbleteyn ehli de kıblenin neshi sırasında [tek kişinin haberini] kabul etmiş ve Kâbe'ye dönmüşlerdir [Buhârî, no. 403; Müslim, no. 526].
 
-Abdullah b. Ömer (ö. 73/692 ya da 74/693) şöyle demiştir: "Muhâberede (ortakçılık) bir sakınca görmezdik; nihayet Râfi' b. Hadîc (ö. 73/692 ya da 74/693) bize Peygamber'in {sav} onu yasakladığını haber verdi, biz de onu terk ettik." [Müslim, no. 1547; lafız farkıyla] Sahâbe Peygamber'in {sav} hanımlarına, çoğunlukla onların bilgisine sahip olmakla husûsî oldukları işleri sorardı.
+Abdullah b. Ömer (ö. 73/692 ya da 74/693) şöyle demiştir: "Muhâberede (ortakçılık) bir sakınca görmezdik; nihayet Râfi' b. Hadîc (ö. 73/692 ya da 74/693) bize Peygamber'in {sav} onu yasakladığını haber verdi, biz de onu terk ettik." [Müslim, no. 1547; lafız farkıyla] Sahâbe Peygamber'in {sav} hanımlarına, bilgisinin çoğunlukla yalnız onlarda bulunduğu işleri sorardı.
 
-Âhâd haberlerden kabul ettikleri bunun benzerleri onlardan yaygın olarak nakledilmiştir. Tâbiûnun ve onlardan sonrakilerin durumu da bu yolda cereyan etmiştir. Nihayet fıkhı az, şerîatın esaslarından habersiz, fâcir bir fırka türedi; bu hususta Kur'ân'ın delillerine, Peygamber'in {sav} sünnetlerine, selef ve halefin icmâına muhalefet ederek kendi re'ylerine yöneldi ve bunlara öyle bir nazarla karşı çıktı ki, o nazar, zikrettiğimiz delillerle çatışmaktan ayrı olarak tek başına kalsa bile onunla görüşlerini sahih kılmaları mümkün olmazdı.
+Âhâd haberlerden kabul ettikleri bunun benzerleri onlardan yaygın olarak nakledilmiştir. Tâbiûnun ve onlardan sonrakilerin durumu da bu yolda cereyan etmiştir. Nihayet fıkhı az, şerîatın esaslarından habersiz, fâcir bir fırka türedi. Bu fırka, bu hususta Kur'ân'ın delillerine, Peygamber'in {sav} sünnetlerine, selef ve halefin icmâına muhalefet ederek kendi re'ylerine yöneldi. Bunlara öyle bir nazarla karşı çıktılar ki, o nazar zikrettiğimiz delillerle çatışmasa ve tek başına ele alınsa bile, onunla görüşlerini sahih kılamazlardı.
 
 Selefin Resûlullah'tan {sav} [gelen] haberlerin kabulü üzerinde icmâ ettiğine delâlet eden şeylerden biri de şudur: Onlardan her biri, başkası değil yalnız kendisi belli bir şeyi rivayet etmekte teferrüd ediyor ve insanları onunla amel etmeye çağırıyordu. Eğer bu reddedilecek bir şey olsaydı, onu rivayet edenlere itiraz eder ve onları bundan men ederlerdi. Zira onlar, Allah Teâlâ'nın Kitab'ında vasfettiği gibiydiler: "İyiliği emreden, kötülükten alıkoyan ve Allah'ın sınırlarını koruyanlar." [Tevbe 9/112]
 
@@ -26,7 +26,7 @@ Biri şöyle derse: Âhâd haberlerin kabulü üzerinde icmâlarını ispat içi
 
 Ona denir ki: Buna cevap iki yöndendir:
 
-Birincisi: Bunun nakli, ümmet içinde yaygınlığı ve onların bunu kabulle karşılaması, ehl-i ilimden hiç kimseye gizli kalmayacak kadar meşhurdur; [bu da] haber-i vâhidin kabulü üzerinedir.
+Birincisi: Haber-i vâhidin kabulü hususunda bunun nakli, ümmet içinde yaygınlığı ve ümmetin onu kabulle karşılaması, ehl-i ilimden hiç kimseye gizli kalmayacak kadar meşhurdur.
 
 İkincisi: Her bir haberin bizzat sıhhatini kesin olarak söyleyemesek de bunun onlardan vâki ve mevcut olduğunu yakînen bildik. Nitekim az önce Peygamber'den {sav} rivayet edilen âhâd haberler hakkında da böyle söyledik: Hangisi olduğunu belli olarak bilmesek de bunların, haber verdikleri şeylerin bazısında doğruyu içerdiği zarûrî olarak bilinmektedir.
 

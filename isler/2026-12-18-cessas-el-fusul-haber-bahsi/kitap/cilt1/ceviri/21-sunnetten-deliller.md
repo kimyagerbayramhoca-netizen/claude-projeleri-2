@@ -5,7 +5,7 @@ Ebû Bekir dedi ki: Sünnet yönünden haber-i vâhidin bağlayıcı olduğuna d
 
 Bunlardan biri onun {sav} şu sözüdür: "Sözümü işitip belleyen, sonra onu işitecek olana ulaştıran kişinin Allah yüzünü ağartsın. Nice fıkıh taşıyan vardır ki kendisi fakih değildir; [taşıdığını] kendisinden daha fakih olana [ulaştırır]." [Ebû Dâvûd, no. 3660; İbn Mâce, no. 231; lafız farkıyla]
 
-Ve Veda Haccında söylediği şu sözü: "Burada bulunan, bulunmayana tebliğ etsin." [Müslim, no. 1679] Olur ki kendisine ulaştırılan kimselerden biri, onu belleme bakımından işitenlerden bazısından daha üstündür.
+Ve Veda Haccında söylediği şu sözü: "Burada bulunan, bulunmayana tebliğ etsin." [Müslim, no. 1679] Olur ki [sözün] ulaştırıldığı kimselerden biri, onu işitenlerin bazısından daha iyi bellemiş olur.
 
 Ve ondan {sav} rivayet edildiğine göre teşrîk günlerinde "Bu günler yeme, içme ve eşlerle birlikte olma günleridir" [Müslim, no. 1141, 1142; "eşlerle birlikte olma" ifadesi olmaksızın] diye nidâ edilmesini emretmiştir. Hayber günü ehlî [eşeklerin] etlerini yasakladığının nidâ edilmesini emretmiş [Müslim, no. 1940],[^okuma37] bazı yolculuklarında da "Konakladığınız yerlerde namaz kılın" [Müslim, no. 697] diye nidâ edilmesini emretmiştir.
 
@@ -21,7 +21,7 @@ Nidâ da böyledir: Münâdînin —ki o tek kişidir— sözüyle amel etmek l�
 
 Bunun bir başka türü de Peygamber'in {sav} ufuklardaki krallara gönderdiği elçilerdir. O {sav} bu krallardan her birine bir elçi ve bir mektup göndermiştir. Onlara yazdığı mektuplarda tevhide davet, risâleti tasdik [daveti] ve hükümlerden bazı toplu esaslar vardı. Eğer bunları kabul etmek ve içerdikleri hükümle amel etmek onlara lâzım olmasaydı, elçileri göndermenin ve onlarla birlikte mektuplar yazmanın bir anlamı olmazdı.
 
-Biri şöyle derse: Risâleti tasdik ve tevhid, hükmü haberle ilgili olan şeyler değildir. Ona denir ki: Tevhide gelince, ona inanmak, Peygamber'in {sav} davetinden önce, onu gerektiren delillerle lâzım olur. Risâlete gelince, Peygamber'in {sav} insanları kendisini tasdike çağırdığı ve onun elinde nübüvvetinin sıhhatini gerektiren mûcizelerin zuhur ettiği haberi onlara tevâtürle ulaşmıştı. Peygamber {sav} mektuplarının ve risâlelerinin içerdiği hükümler için elçileri göndermeden önce, onun işi ve davet ettiği şey, mûcizeleri ve nübüvvetinin delilleri üzerinde düşünmek onlara düşüyordu.
+Biri şöyle derse: Risâleti tasdik ve tevhid, hükmü haberle ilgili olan şeyler değildir. Ona denir ki: Tevhide gelince, ona inanmak, Peygamber'in {sav} davetinden önce, onu gerektiren delillerle lâzım olur. Risâlete gelince, Peygamber'in {sav} insanları kendisini tasdike çağırdığı ve onun elinde nübüvvetinin sıhhatini gerektiren mûcizelerin zuhur ettiği haberi onlara tevâtürle ulaşmıştı. Peygamber {sav} mektuplarının ve risâlelerinin içerdiği hükümler için elçileri göndermeden önce onun durumunu, neye davet ettiğini, mûcizelerini ve nübüvvetinin delillerini incelemek onlara düşüyordu.
 
 [Elçileri,] tevhide ve risâleti tasdike daveti önceden yaptıktan sonra [göndermişti].
 

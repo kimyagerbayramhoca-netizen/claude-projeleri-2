@@ -46,13 +46,18 @@ def buyuk_harf(s: str) -> str:
     return s.replace("i", "İ").replace("ı", "I").upper()
 
 
-def _ar_bol(s, b, i, cikti):
+def _ar_bol(s, b, i, cikti, bitisik=False):
+    """bitisik: s, Arapça/âyet/saygı parçasının hemen ardından geliyor; baştaki tırnak kapanıştır."""
     son = 0
+    if bitisik and s.startswith('"'):
+        s = "”" + s[1:]
     for m in AR_KOSU.finditer(s):
         if m.start() > son:
             cikti.append({"t": "yazi", "s": tipografi(s[son:m.start()]), "b": b, "i": i})
         cikti.append({"t": "ar", "s": m.group(0), "b": b, "i": False})
         son = m.end()
+        if s[son:son + 1] == '"':  # Arapça kelimeye bitişik tırnak kapanıştır
+            s = s[:son] + "”" + s[son + 1:]
     if son < len(s):
         cikti.append({"t": "yazi", "s": tipografi(s[son:]), "b": b, "i": i})
 
@@ -60,14 +65,15 @@ def _ar_bol(s, b, i, cikti):
 def cozumle(metin: str, kitap=None) -> list:
     """Parçalar: yazi / ar / kuran / dn / dizin / saygi."""
     parcalar = []
-    b = i = False
+    b = i = bitisik = False
     son = 0
     bicim = SAYGI_BICIM.get(str(kitap.meta.get("saygi_bicimi", "kisaltma")) if kitap else "kisaltma", 0)
     for m in DESEN.finditer(metin):
         if m.start() > son:
-            _ar_bol(metin[son:m.start()], b, i, parcalar)
+            _ar_bol(metin[son:m.start()], b, i, parcalar, bitisik)
         son = m.end()
         g = m.lastgroup
+        bitisik = g in ("ayet", "ayetpar", "kuran", "ar", "saygi", "lugat", "lugatanlam", "dizin", "dizinkey")
         # isteğe bağlı ikinci kısım (|…) eşleşince lastgroup onun adını verir: ana gruba çevir
         g = {"ayetpar": "ayet", "dizinkey": "dizin", "lugatanlam": "lugat"}.get(g, g)
         if g == "kacis":
@@ -100,7 +106,7 @@ def cozumle(metin: str, kitap=None) -> list:
             s = SAYGI[m.group("saygi")][bicim]
             parcalar.append({"t": "saygi", "s": s, "ar": bicim == 2})
     if son < len(metin):
-        _ar_bol(metin[son:], b, i, parcalar)
+        _ar_bol(metin[son:], b, i, parcalar, bitisik)
     return parcalar
 
 

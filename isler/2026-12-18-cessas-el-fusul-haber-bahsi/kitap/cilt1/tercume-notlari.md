@@ -182,6 +182,17 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - **Blok 3 son paragraf (yüksek):** "لا يوجب العلم … أحدهما يوجب العلم" kalıbı III, 63'teki gibi "العمل" okundu; "منه" haberlere döndürüldü, mütevâtirin ikinci kısmı "[istidlâlle bilinir]" diye eklendi. Önceki takdir "bilgi vermeyen mütevâtir" doğuruyordu. Dipnot `[^zaruri-takdir]` ve izah 03 (Akış 7, tablo) buna göre yenilendi. Arapça metinde bu kalıp yalnız iki yerde (III, 34 ve III, 63) var; ikisi de artık aynı kuralla okunuyor.
 - Türkçe netlik: "Zâhiren âdil olan ve töhmet altında bulunmayan", "Zâhiren fâsık olan ve yalanla itham edilen"; "ya tek bir kişinin ya da…"; غيره → "başkasının"; "zorunlu kılındığı" → "zarûrî olarak bildiği"; âmilin idaresindekiler; özne düzeltmesi (blok 27, معنى); "onun eliyle ortaya koyduğu mûcizeler"; liân → "lânetleşme (liân)"; كثير → "birçoğunda".
 - Neşir düzeltmesi dipnotsuzdu: الأذان → الإذن (`[^izin-okuma]`).
-- Tarziye: Arapçada olmayan "Îsâ {rh}" kaldırıldı (taramada başka fazlalık yok; köşeli ek içindeki "[Peygamber {sav}]" bırakıldı).
+- Tarziye: blok 3'te (III, 34 civarı; Arapça yalnız "قال عيسى") fazla olan "Îsâ {rh}" kaldırıldı. İlk uygulamada yanlışlıkla blok 2'deki (Arapçası "قال عيسى - رحمه الله -") değiştirilmişti; tam denetim geçişinde ikisi de düzeltildi (taramada başka fazlalık yok; köşeli ek içindeki "[Peygamber {sav}]" bırakıldı).
 - **Peygamber:** tercümede النبي → "Peygamber" (bloklar 27–32'deki 31 "Hz. Peygamber" birleştirildi); izahlarda "Hz." serbest.
 - Âişe: ilk geçişte (ö. 58/678); ikinci geçişteki tarih kaldırıldı.
+
+## Tam bağımsız denetim ve okunurluk geçişi (2026-12-24, dört opus-danisman ajanı; öteki 27 blok)
+- Dört rapordan 127 metin değişikliği işlendi (blok 1–2, 4–7: 41; 8–9, 11–14: 27; 15, 17–20: 29; 22–26, 28–32: 30). Bulgular ana oturumda Arapçayla karşılaştırıldı.
+- **Anlam düzeltmeleri (önemliler):** blok 9 `علمه` → `عمله` (hâkimin görev yeri) ve düşen `إلا`; blok 6 "benim benzerliğimin kendi üzerine bırakılması"; blok 15 zamir; blok 18 `لا يأمنوا` ve `قوله` → `قبوله`; Tevbe 9/122 meali.
+- **Tevbe 9/122:** Cessâs âyeti "dinde derin bilgi edinmek için [Peygamber'in yanına] çıkma" anlamıyla delil getirir; meal buna göre kuruldu ("sefere çıkma" değil), Diyanet meali kullanılmadı. Bloklar 17–18 ve 29'da aynı ifade.
+- **Yeni dipnotlar:** okuma52–68 (okuma21 yeniden yazıldı). Kural: her okuma düzeltmesi ve her muhakkik parantezi dipnotta gösterilir; belirsizse metin korunur, ihtimal dipnotta verilir (örnek: okuma67, أدلة / لغة).
+- **Okunurluk:** uzun cümleler paragraf içinde bölündü, "-diğine göre" zincirleri kırıldı; paragraf sınırları Arapçayla karşılıklı kaldı.
+- **Bekleyen küçük, dipnotsuz okumalar:** blok 4 `استدلال … بين ما علموه` (بين ihtimali) ve `عمن شاهدوه`; blok 4 `الأخبار`; blok 5 `من عرفوه`; blok 7 `يدركه`. Basılı Kuveyt neşriyle karşılaştırılınca karara bağlanır.
+- **Uygulanmayan öneriler:** III, 50 ve 51 civarında iki temkinli okuma önerisi (metin korundu); kaynak eklerinde italik birliği (Ahmed, *el-Müsned* vb.) yapılmadı.
+- **Kitap önü ve kapak:** "Bu Kitap Hakkında" ile arka kapaktaki sayfa düzeni cümlesi yeni düzene (sol Arapça, sağ Türkçe) göre düzeltildi.
+- **Araç (`islami-kitap`):** Arapça kelimeye bitişik kapanış tırnağı ters basılıyordu (`satir.py`); dipnottaki harekeli Arapça üst satıra değiyordu (`kitap.css`). İkisi de giderildi.

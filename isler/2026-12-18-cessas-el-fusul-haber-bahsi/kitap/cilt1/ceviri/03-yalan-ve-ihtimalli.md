@@ -1,7 +1,7 @@
 وَأَمَّا الْخَبَرُ الَّذِي يُعْلَمُ كَذِبُهُ
 فَأَمَّا الْمُتَوَاتِرُ: فَعَلَى ضَرْبَيْنِ
 
-Îsâ {rh} dedi ki: Yalan olduğu kesin olarak bilinen haber ise Müseylime ve benzeri yalancı peygamberlik iddiacılarının haberleri gibidir. Bunlar gelecekteki işlerden bazı şeyler haber verdiler, [haber verdikleri] yalan ve uydurma çıktı. Sahiplendikleri peygamberlik için delilleri bulunduğunu iddia ettiler, ama bunlardan hiçbirini getiremediler. Böylece yalanları açığa çıktı, iddialarının bâtıl olduğu ortaya çıktı.
+Îsâ dedi ki: Yalan olduğu kesin olarak bilinen haber ise Müseylime ve benzeri yalancı peygamberlik iddiacılarının haberleri gibidir. Bunlar gelecekteki işlerden bazı şeyler haber verdiler, [haber verdikleri] yalan ve uydurma çıktı. Sahiplendikleri peygamberlik için delilleri bulunduğunu iddia ettiler, ama bunlardan hiçbirini getiremediler. Böylece yalanları açığa çıktı, iddialarının bâtıl olduğu ortaya çıktı.
 
 [Îsâ] dedi ki: Şu sözler de bu türdendir: "Hiçbir soydan gelmeden yaratılmış adamlar gördüm", "Onu inşa eden bir yapıcı olmadan meydana gelmiş bir ev gördüm", "Arefe günü Arafat'ta insanların birbirini öldürerek tükendiğini, geriye onlardan haber verecek kimse kalmadığını gördüm" diyen kimsenin sözü; üstelik Mekke'den gelenlerden hiçbiri onun haberinin benzerini haber vermiyorsa. Bu da şüphe götürmeyen yalanlardandır.
 

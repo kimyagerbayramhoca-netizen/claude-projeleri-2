@@ -67,6 +67,7 @@ h1 .dn, h2 .dn, h3 .dn { font-size: 1rem; font-weight: normal; font-style: norma
 .dnp.dn-ar:first-child { display: block; }
 .dn-ar { font-family: "Amiri"; font-size: 10.5pt; line-height: 1.7; text-align: right; direction: rtl; }
 .dn .kuran-i { font-size: 11pt; }
+.dn .ar-i { font-size: 1.14em; line-height: 1.62; } /* harekeli Arapça üst satıra değmesin */
 
 /* Arapça */
 .ar-i { font-family: "Amiri"; font-size: 1.2em; line-height: 1; hyphens: none; font-style: normal; }
