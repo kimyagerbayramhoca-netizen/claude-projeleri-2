@@ -523,7 +523,7 @@ Bu, recm gibidir. Bir topluluk onu Allah Teâlâ'nın "Zina eden kadın ve zina 
 
 [Îsâ] dedi ki: İkinci vecih, sarf haberi ve mestler üzerine mesh haberi gibidir. Buna muhalefet edenin hata ettiğine hükmedilir, onun için günahtan korkulur, ama sapıklığına hükmedilmez. Çünkü İbn Abbâs sarf hadisine Üsâme b. Zeyd'in "Ribâ ancak veresiyededir" haberiyle karşı çıkmıştır; Hâricîler de icmâya muhalefet etmişlerdir. Mestler üzerine mesh haberini Peygamber'den {sav} büyük bir topluluk rivayet etmiştir; İbn Abbâs, Âişe (ö. 57/677) ve Ebû Hüreyre buna muhalefet etmiş ve "Mesh Mâide [sûresinin] inmesinden önceydi" demişlerdir. Hata etmişlerdir, ama sapıklıklarına hükmedilmemiştir; onlar için günahtan korkulur. Şahit ve yemin haberi de böyledir. Çünkü onu kabul eden kimse hakkında, [dayandığı haberin] hükmü sabit midir değil midir, bilinmez; onunla hüküm verenin hükmü bozulur [çünkü âyetin zâhiri onu reddeder].
 
-[Îsâ] dedi ki: Günahından korkulan ama sapıklığına hükmedilmeyenlerden biri de, [kasâmede] yemin edenlerin yeminlerinde yalancı olduklarını bildikleri hâlde kasâme ile kan hakkı kazanan kimsedir; bu Kitab'a muhaliftir.[^okuma17] Allah Teâlâ "Hakkında bilgin olmayan şeyin ardına düşme" [İsrâ 17/36] ve "Ancak bilerek hakka şahitlik edenler müstesna" [Zuhruf 43/86] buyurmuştur. Seleften bir topluluk da bunu inkâr etmiştir; Peygamber'den {sav} ve büyük sahâbîlerden bunun aksi rivayet edilmiştir.
+[Îsâ] dedi ki: Günahından korkulan ama sapıklığına hükmedilmeyenlerden biri de, [kasâmede] yemin edenlerin yeminlerinde yalancı olduklarını bildikleri hâlde kasâme ile kan hakkı kazanan kimsedir; bu Kitab'a muhaliftir.[^okuma17] Allah Teâlâ "Hakkında bilgin olmayan şeyin ardına düşme" [İsrâ 17/36] ve "Ancak bilerek hakka şahitlik edenler müstesnâ" [Zuhruf 43/86] buyurmuştur. Seleften bir topluluk da bunu inkâr etmiştir; Peygamber'den {sav} ve büyük sahâbîlerden bunun aksi rivayet edilmiştir.
 
 Îsâ b. Ebân {rh} dedi ki: Üçüncü vecih, nâsihini bilmediğimiz, ümmetin onlarla amel etmekte ihtilaf ettiği ve tevile ihtimali bulunan muhtelif haberlerde rivayet edilendir. Hayzın en azı ve en çoğu hakkındaki ihtilafları, Allah Teâlâ'nın "Eğer onun kardeşleri varsa" [Nisâ 4/11] sözü hakkındaki ihtilafları gibi: Bazıları "Kardeşler üçten az olmaz", diğerleri "İki [kişidir]" demiştir. [Namazın kısaltılmasında] yolculuğun miktarı hakkındaki ihtilafları ve buna benzeyenler de böyledir. Bunun yolu re'y içtihadıdır; bunda hata eden günahkâr olmaz ve sapıklığa düşmez.
 
@@ -1412,6 +1412,279 @@ Ayrıca şer'in haberleri hakikat bilgisini gerektiren şeyle sınırlı olsayd�
 [^okuma43]: Neşirde "لَوَجَبَ أَنْ نَقْبَلَ أَخْبَارَ الْمُعَامَلَاتِ" şeklindedir; bağlam gereği "أَنْ لَا نَقْبَلَ" okumasıyla tercüme edildi.
 
 [^okuma44]: Neşirde "لِأَنَّ الْقِيَاسَ الشَّرْعِيَّ يُفْضِيَ إلَى حَقِيقَةِ الْعِلْمِ" şeklindedir; bağlam gereği ve III, 89'daki benzer ifadeye göre "لَا يُفْضِي" okumasıyla tercüme edildi.
+
+::: paralel Hz. Peygamber'in Haberi ile Âhâd Haberler Arasındaki Fark | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 92–93 (Şâmile neşri, kitap nr. 676)
+وَأَمَّا قَوْلُهُ: إنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - لَمَّا لَمْ يَجِبْ قَبُولُهُ فِي الِابْتِدَاءِ إلَّا بِمُقَارَنَةِ الدَّلَائِلِ الْمُوجِبَةِ لِتَصْدِيقِهِ، فَكَانَ غَيْرُهُ بِمَثَابَتِهِ فِي امْتِنَاعِ جَوَازِ الِاقْتِصَارِ عَلَى خَبَرِهِ عَارِيًّا مِنْ دَلِيلٍ يُوجِبُ صِدْقَهُ. فَلَا مَعْنَى لَهُ، لِأَنَّهُ لَمْ يَجْمَعْ بَيْنَهُمَا مَعْنًى يَقْتَضِي الْجَمْعَ بَيْنَهُمَا.
+
+وَأَيْضًا: فَإِنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - بَدْءٌ فَإِنَّمَا كَانَ مَعَ دُعَائِهِ لِلنَّاسِ إلَى الْعِلْمِ بِصِدْقِهِ وَصِحَّةِ نُبُوَّتِهِ، وَكُلِّ مَنْ دَعَا إلَى الْعِلْمِ بِصِحَّةِ خَبَرِهِ، وَكَذَلِكَ نَقُولُ فِي (كُلِّ مَا) كَانَ سَبِيلُهُ وُقُوعَ الْعِلْمِ بِخَبَرِهِ مِنْ الْأَخْبَارِ، فَغَيْرُ جَائِزٍ الِاقْتِصَارُ بِهِ عَلَى الْخَبَرِ مُجَرَّدًا دُونَ مُقَارَنَةِ الدَّلَائِلِ الْمُوجِبَةِ لِصِحَّتِهِ. ثُمَّ إذَا صَحَّتْ نُبُوَّتُهُ بِالْمُعْجِزَاتِ الَّتِي أَظْهَرَهَا اللَّهُ لَهُ، صَارَتْ تِلْكَ الدَّلَائِلُ مُوجِبَةً لِصِدْقِ إخْبَارِهِ فِي جَمِيعِ مَا يُخْبِرُ بِهِ.
+
+وَأَمَّا أَخْبَارُ الْآحَادِ فِي أَحْكَامِ الشَّرْعِ، فَإِنَّمَا الَّذِي يَلْزَمُنَا بِهَا الْعَمَلُ دُونَ الْعِلْمِ.
+
+فَالْمُسْتَدِلُّ بِأَخْبَارِ النَّبِيِّ - عَلَيْهِ السَّلَامُ - عَلَى نَفْيِ خَبَرِ الْوَاحِدِ مُعْتَقِدٌ لِمَا وَصَفْنَا.
+
+وَأَيْضًا: فَإِنَّ هَذَا الْقَوْلَ مُنْتَقَضٌ عَلَى قَائِلِهِ فِي الشَّهَادَاتِ، وَأَخْبَارِ الْمُعَامَلَاتِ، فِي الْفُتْيَا، وَحُكْمِ الْحَاكِمِ، وَنَحْوِهَا، لِأَنَّ هَذِهِ الْأَخْبَارَ مَقْبُولَةٌ عِنْدَ الْجَمِيعِ، مَعَ تَفَرُّدِهَا مِنْ الدَّلَائِلِ الْمُوجِبَةِ لِصِحَّتِهَا، وَأَمَّا قَوْلُهُ: إنَّ ذَلِكَ يُوجِبُ كَوْنَ الْمُخْبِرِ أَعْلَى مَنْزِلَةً مِنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - فَلَيْسَ كَمَا ظَنَّ، لِأَنَّهُ إنَّمَا يَكُونُ كَذَلِكَ لَوْ قُلْنَا: إنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - لَا يُوجِبُ الْعِلْمَ بِمُجَرَّدِهِ، حَتَّى تُقَارِنَهُ دَلَائِلُ غَيْرِهِ تُوجِبُ صِحَّتَهُ، وَخَبَرُ غَيْرِهِ يُوجِبُ الْعِلْمَ بِمُجَرَّدِهِ، دُونَ مُقَارَنَةِ الدَّلَائِلِ لَهُ.
+
+فَأَمَّا إذَا قُلْنَا: إنَّمَا يُقْبَلُ خَبَرُ الْوَاحِدِ الْمُخْبِرِ غَيْرَهُ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - فِي لُزُومِ الْعَمَلِ بِهِ، دُونَ وُقُوعِ الْعِلْمِ بِصِحَّتِهِ، وَالْقَطْعِ عَلَى عَيْنِهِ.
+
+وَقُلْنَا: إنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - لَمَّا اقْتَضَى وُقُوعَ الْعِلْمِ بِصِحَّةِ خَبَرِهِ، وَمَا دَعَا إلَيْهِ، احْتَاجَ إلَى الدَّلَائِلِ الْمُوجِبَةِ لِصِدْقِهِ، فَلَمْ نَجْعَلْ الْمُخْبِرَ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - أَعْلَى مَنْزِلَةً مِنْهُ - عَلَيْهِ السَّلَامُ - فِي خَبَرِهِ، وَلَوْ كَانَ هَذَا كَمَا ظَنَّ السَّائِلُ لَلَزِمَهُ أَنْ يَكُونَ الْمُخْبِرُ بِأَخْبَارِ الْمُعَامَلَاتِ وَالشَّهَادَاتِ وَالْفُتْيَا وَالْحُكْمِ - أَعْلَى مَنْزِلَةً مِنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، لِقَبُولِ خَبَرِهِمْ بِلَا دَلَالَةٍ تُقَارِنُهُ مُوجِبَةٍ لِتَصْدِيقِهِ، وَامْتِنَاعِهِ مِنْ قَبُولِ خَبَرِ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، إلَّا بَعْدَ إقَامَةِ الدَّلَائِلِ عَلَى صِدْقِهِ.
+---
+Onun şu sözüne gelince: "Hz. Peygamber'in {sav} haberinin kabulü başlangıçta ancak onu tasdik etmeyi gerektiren delillerin eşlik etmesiyle vâcip olduğuna göre, başkası da doğruluğunu gerektiren bir delilden yalın olarak yalnız haberiyle yetinmenin câiz olmaması hususunda onun yerindedir." Bu sözün bir anlamı yoktur; çünkü o, ikisini birleştirmeyi gerektiren bir ortak mânâ ile bunları bir araya getirmemiştir.
+
+Ayrıca Hz. Peygamber'in {sav} haberi başlangıçta, ancak insanları onun doğruluğunu ve nübüvvetinin sıhhatini bilmeye davet etmesiyle birlikte idi. Haberinin doğruluğunu bilmeye davet eden herkes [de böyledir; davetini delille desteklemesi gerekir].[^okuma45] Bilgi hâsıl olması yolunu tutan her haber hakkında da biz aynı şeyi söyleriz: Onda, doğruluğunu gerektiren delillerin eşlik etmesi olmaksızın yalnız haberle yetinmek câiz değildir. Sonra Allah'ın ona gösterdiği mûcizelerle nübüvveti sabit olunca, bu deliller onun haber verdiği her şeyde haberlerinin doğru olmasını gerektirir hâle gelmiştir.
+
+Şer'î hükümlerdeki âhâd haberlere gelince, bunların bize gerektirdiği şey bilgi değil, ancak amel etmektir.
+
+Hz. Peygamber'in {sav} haberlerini haber-i vâhidi reddetmeye delil getiren kimse de [aslında] bizim anlattığımız şeye inanmaktadır.
+
+Ayrıca bu söz, şahitlikler, muâmelât haberleri, fetvâ, hâkimin hükmü ve benzerlerinde sahibi aleyhine bozulmaktadır; çünkü bu haberler, doğruluklarını gerektiren delillerden yalın olmalarına rağmen herkesin nazarında kabul edilir. Onun "Bu, haber verenin Hz. Peygamber'den {sav} daha yüksek mertebede olmasını gerektirir" sözüne gelince, durum onun sandığı gibi değildir. Çünkü bu ancak şöyle deseydik öyle olurdu: "Hz. Peygamber'in {sav} haberi, kendi başına, doğruluğunu gerektiren başka deliller ona eşlik etmedikçe bilgi gerektirmez; başkasının haberi ise delillerin eşlik etmesi olmaksızın kendi başına bilgi gerektirir."
+
+Hâlbuki biz şöyle diyoruz: Hz. Peygamber'den {sav} başkasına haber veren kimsenin haber-i vâhidi, doğruluğu hakkında bilgi hâsıl olması ve kendisi hakkında kesin hükme varılması bakımından değil, onunla amel etmenin gerekmesi bakımından kabul edilir.
+
+Ve şöyle diyoruz: Hz. Peygamber'in {sav} haberi, haberinin ve davet ettiği şeyin doğruluğu hakkında bilgi hâsıl olmasını gerektirdiği için, onun doğruluğunu gerektiren delillere ihtiyaç duymuştur. Böylece biz Hz. Peygamber'den {sav} haber vereni, haberi hususunda ondan {sav} daha yüksek mertebeye koymuş olmadık. Eğer bu, soranın sandığı gibi olsaydı, muâmelât haberlerini, şahitlikleri, fetvâyı ve hükmü haber veren kimselerin Hz. Peygamber'den {sav} daha yüksek mertebede olması ona lâzım gelirdi; çünkü o, bunların haberini onu tasdik etmeyi gerektiren ve ona eşlik eden bir delil olmaksızın kabul etmekte, Hz. Peygamber'in {sav} haberini ise ancak doğruluğuna delil getirildikten sonra kabul etmektedir.
+:::
+
+[^okuma45]: Neşirde "فَإِنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - بَدْءٌ فَإِنَّمَا كَانَ" şeklindedir; "بَدْءًا إنَّمَا كَانَ" (başlangıçta ancak … idi) anlamında tercüme edildi. Ardından gelen "وَكُلِّ مَنْ دَعَا إلَى الْعِلْمِ بِصِحَّةِ خَبَرِهِ" cümlesinin yüklemi düşmüş görünmektedir; köşeli parantez içindeki tamamlama takdirdir. Sonraki "(كُلِّ مَا)" ibaresi neşirde parantez içindedir; muhakkik eklemesidir.
+
+::: paralel Tâife Kelimesine Dayanan İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 94–95 (Şâmile neşri, kitap nr. 676)
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: جَمِيعُ مَا قَدَّمْنَا مِنْ الدَّلَائِلِ الْمُوجِبَةِ لِقَبُولِ خَبَرِ الْوَاحِدِ الَّذِي لَا دَلَالَةَ مَعَهُ مُوجِبُ الْعِلْمِ بِصِحَّةِ مُخْبِرِهِ فِي أُمُورِ الدِّينِ، مِنْ جِهَةِ الْكِتَابِ وَالسُّنَّةِ، وَاتِّفَاقِ الْأُمَّةِ، فَهُوَ دَالٌّ: عَلَى أَنَّهُ بَيْنَ خَبَرِ الْوَاحِدِ وَالِاثْنَيْنِ.
+
+وَقَدْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ: إلَى قَبُولِ خَبَرِ الِاثْنَيْنِ، وَرَدِّ خَبَرِ الْوَاحِدِ.
+
+وَاحْتَجَّ فِيهَا بِأَشْيَاءَ أَنَا ذَاكِرُهَا، وَمُبَيِّنٌ وَجْهَ الْقَوْلِ فِيهَا، إنْ شَاءَ اللَّهُ تَعَالَى.
+
+وَاعْتُرِضَ أَيْضًا عَلَى بَعْضِ مَا قَدَّمْنَا مِنْ الدَّلَائِلِ الْمُوجِبَةِ لِقَبُولِ أَخْبَارِ الْآحَادِ، وَأَنَا أَذْكُرُ مَوْضِعَ اعْتِرَاضَاتِهِ، وَأُبَيِّنُ عَنْ صِحَّةِ مَا قَدَّمْنَا فِي ذَلِكَ.
+
+فَمَا اُعْتُرِضَ بِهِ عَلَى اسْتِدْلَالِ مَنْ اسْتَدَلَّ بِقَوْلِهِ تَعَالَى: {ayet:9:122@6-12} .
+
+أَنَّ الطَّائِفَةَ اسْمٌ لِجَمَاعَةٍ، وَأَنَّ الْوَاحِدَ لَا يُسَمَّى طَائِفَةً، وَأَنَّ الْفِرْقَةَ الَّتِي أَمَرَ الطَّائِفَةَ بِالنُّفُورِ مِنْهَا يَجِبُ أَنْ تَكُونَ أَكْثَرَ مِنْ ثَلَاثَةٍ، كَمَا لَوْ قَالَ: فَلَوْ نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ جَمَاعَةٌ، عُلِمَ أَنَّ الْفِرْقَةَ الْمُرَادَةَ بِهَذَا الْقَوْلِ: أَكْثَرُ مِنْ ثَلَاثَةٍ.
+
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: أَمَّا قَوْلُهُ: إنَّ الطَّائِفَةَ اسْمٌ لِلْجَمَاعَةِ، فَلَا سَبِيلَ إلَى تَثْبِيتِهِ مِنْ أَدِلَّةٍ، وَلَا شَرْعٍ، بَلْ الدَّلَائِلُ مِنْ الْقُرْآنِ، وَقَوْلِ السَّلَفِ ظَاهِرَةٌ: أَنَّ الْوَاحِدَ قَدْ يَتَنَاوَلُ اسْمَ الطَّائِفَةِ، قَالَ اللَّهُ تَعَالَى: {ayet:24:2@22-26} . وَرُوِيَ فِي التَّفْسِيرِ: أَنَّ أَقَلَّهُ وَاحِدٌ. فَقَدْ تَأَوَّلَ السَّلَفُ اسْمَ الطَّائِفَةِ فِي هَذَا الْمَوْضِعِ عَلَى الْوَاحِدِ، وَلَوْلَا أَنَّهَا اسْمٌ لَهُ لَمَا تَأَوَّلَهَا عَلَيْهِ. وَقَالَ تَعَالَى: {ayet:49:9@1-7} ثُمَّ قَالَ فِي سِيَاقِ الْخِطَابِ {ayet:49:10@4-6} فَدَلَّ: أَنَّهُ قَدْ أَرَادَ بِالطَّائِفَةِ الْوَاحِدَ. وَمَوْجُودٌ أَيْضًا: فِي الْعُرْفِ وَالْعَادَةِ: أَنَّ اسْمَ الطَّائِفَةِ وَالْبَعْضِ وَالْخَبَرِ يَجْرِي مَجْرًى وَاحِدًا. أَلَا تَرَى أَنَّهُ لَوْ قَالَ: لِفُلَانٍ طَائِفَةٌ مِنْ هَذِهِ الدَّرَاهِمِ: أَنَّهُ يُعْطِيهِ مَا شَاءَ مِنْهَا، مِنْ قَلِيلٍ أَوْ كَثِيرٍ، كَمَا لَوْ قَالَ: لَهُ بَعْضُهَا، أَوْ جُزْءٌ مِنْهَا. وَإِذَا كَانَ كَذَلِكَ، كَانَتْ الطَّائِفَةُ بِمَعْنَى الْبَعْضِ، فَتَنَاوَلَ الْوَاحِدَ مِنْهَا.
+---
+Ebû Bekir {rh} dedi ki: Din işlerinde, yanında haber verdiği şeyin doğruluğuna dair bilgi gerektiren bir delil bulunmayan haber-i vâhidin kabulünü gerektiren ve Kitap, sünnet ve ümmetin ittifakı yönünden daha önce zikrettiğimiz delillerin hepsi, bir kişinin haberi ile iki kişinin haberi arasında [fark olmadığına] delâlet eder.[^okuma46]
+
+Ehl-i ilimden bazıları iki kişinin haberini kabul edip bir kişinin haberini reddetme görüşüne gitmiştir.
+
+[Bu kimse] bu hususta bazı şeylerle delil getirmiştir; inşallah onları zikredecek ve onlar hakkındaki sözün nasıl olması gerektiğini açıklayacağım.
+
+O, âhâd haberlerin kabulünü gerektiren ve daha önce zikrettiğimiz delillerin bazısına itiraz da etmiştir. Ben onun itirazlarının yerlerini zikredecek ve bu konuda daha önce söylediklerimizin doğruluğunu açıklayacağım.
+
+Allah Teâlâ'nın "Her fırkadan bir tâife [ilim öğrenmek için] yola çıkmalı değil miydi?" [Tevbe 9/122] sözüyle delil getirenin istidlâline yöneltilen itiraz şudur:
+
+Tâife bir topluluğun adıdır; bir kişiye tâife denmez. Tâifenin içinden yola çıkmakla emrolunduğu fırkanın da üçten fazla olması gerekir. Nitekim "Her fırkadan bir topluluk yola çıksaydı" deseydi, bu sözle kastedilen fırkanın üçten fazla olduğu anlaşılırdı.
+
+Ebû Bekir {rh} dedi ki: Onun "Tâife topluluğun adıdır" sözüne gelince, bunu ne delillerle ne de şerîatle ispat etmenin yolu yoktur. Aksine Kur'ân'dan ve seleften gelen deliller, tâife isminin bazen bir kişiyi de kapsadığını açıkça gösterir. Allah Teâlâ "Onlara uygulanan cezaya mü'minlerden bir tâife şahit olsun" [Nûr 24/2] buyurmuştur. Tefsirde bunun en azının bir kişi olduğu rivayet edilmiştir. Demek ki selef bu yerdeki tâife ismini bir kişi olarak tevil etmiştir; eğer bu isim onun adı olmasaydı onu buna göre tevil etmezlerdi. Allah Teâlâ "Eğer mü'minlerden iki tâife birbiriyle çarpışırsa aralarını düzeltin" [Hucurât 49/9] buyurmuş, sonra hitabın akışı içinde "İki kardeşinizin arasını düzeltin" [Hucurât 49/10] demiştir. Bu da tâife ile bir kişiyi kastettiğini gösterir. Örf ve âdette de tâife, ba'z (bir kısım) ve cüz' (parça)[^okuma47] isimlerinin aynı şekilde kullanıldığı görülür. Görmez misin ki biri "Bu dirhemlerden bir tâife filan kimsenindir" dese, ona bunlardan az ya da çok, dilediği kadarını verir; tıpkı "Bunların bir kısmı" ya da "bir parçası onundur" dediğinde olduğu gibi. Durum böyle olunca tâife ba'z (bir kısım) anlamında olur ve onlardan bir tekini de kapsar.
+:::
+
+[^okuma46]: Neşirde "فَهُوَ دَالٌّ: عَلَى أَنَّهُ بَيْنَ خَبَرِ الْوَاحِدِ وَالِاثْنَيْنِ" şeklindedir; ibarede "لَا فَرْقَ" gibi bir ifade düşmüş görünmektedir. Köşeli parantez içindeki tamamlama bağlama göre yapılmıştır.
+
+[^okuma47]: Neşirde "اسْمَ الطَّائِفَةِ وَالْبَعْضِ وَالْخَبَرِ" şeklindedir; cümlenin devamındaki "أَوْ جُزْءٌ مِنْهَا" ifadesine göre "وَالْجُزْءِ" okumasıyla tercüme edildi.
+
+::: paralel Edâ Emrine Dayanan İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 95–96 (Şâmile neşri, kitap nr. 676)
+وَقَالَ فِي أَمْرِ النَّبِيِّ - عَلَيْهِ السَّلَامُ - الْوَاحِدَ بِالْأَدَاءِ عَنْهُ: إنَّهُ لَا دَلَالَةَ فِيهِ عَلَى قَبُولِ خَبَرِهِ، لِأَنَّ الْأَمْرَ بِالْأَدَاءِ لَا يَخْتَصُّ بِالْعُدُولِ دُونَ الْفُسَّاقِ.
+
+وَإِذَا كَانَ الْفَاسِقُ مَأْمُورًا بِالْأَدَاءِ وَلَمْ يَدُلَّ ذَلِكَ عَلَى قَبُولِ خَبَرِهِ، وَالشَّاهِدُ الْوَاحِدُ مَأْمُورٌ بِإِقَامَةِ شَهَادَتِهِ، وَلَمْ يَدُلَّ ذَلِكَ عَلَى قَبُولِ شَهَادَتِهِ وَحْدَهُ، كَذَلِكَ لَيْسَ فِي أَمْرِ الْوَاحِدِ وَالْعَدْلِ بِأَدَاءِ مَا سَمِعَ مِنْ الْحُكْمِ - دَلَالَةٌ عَلَى قَبُولِ خَبَرِهِ وَحْدَهُ، وَإِنْ أُمِرَ بِالْأَدَاءِ لِيَنْتَشِرَ وَلِيَسْتَفِيضَ.
+
+قَالَ أَبُو بَكْرٍ: وَقَدْ تَكَلَّمْنَا فِي هَذَا الْمَعْنَى فِيمَا سَلَفَ.
+
+وَنَقُولُ أَيْضًا: إنَّ ظَاهِرَ الْأَمْرِ بِالْأَدَاءِ وَالْإِبْلَاغِ يَقْتَضِي قَبُولَ خَبَرِهِ، وَمَا يُؤَدِّيهِ، كَمَا اقْتَضَى قَوْله تَعَالَى: {ayet:2:282@52-55} ، وقَوْله تَعَالَى: {ayet:65:2@9-12} قَبُولَ شَهَادَتِهِمَا، هَذَا ظَاهِرُ مَا يَقْتَضِيهِ الْأَمْرُ بِالْأَدَاءِ، وَلَا يَمْتَنِعُ مَعَ ذَلِكَ قِيَامُ الدَّلَالَةِ عَلَى وُجُوبِ التَّثَبُّتِ فِي خَبَرِ بَعْضِ الْمَأْمُورِينَ بِالْأَدَاءِ، وَهُمْ الْفُسَّاقُ، كَمَا أَنَّ لِلشَّاهِدَيْنِ عَلَيْهِمَا إقَامَةَ الشَّهَادَةِ، وَإِنْ كَانَا فَاسِقَيْنِ، إذَا دُعِيَا لِلشَّهَادَةِ، (وَأَنَّهُ وَاجِبُ) التَّثَبُّتِ فِي شَهَادَتِهِمَا، وَلَا يَقْدَحُ وُجُوبُ التَّثَبُّتِ فِي شَهَادَةِ بَعْضِ الْمَأْمُورِينَ بِالْأَدَاءِ، فِي صِحَّةِ الِاسْتِدْلَالِ بِقَوْلِهِ تَعَالَى: {ayet:2:282@52-55} عَلَى قَبُولِ شَهَادَةِ الْعَدْلَيْنِ كَمَا يَقُولُ فِي الْعُمُومِ: إنَّهُ يُوجِبُ الْحُكْمَ بِمَا تَضَمَّنَهُ لَفْظُهُ، ثُمَّ لَا يَمْتَنِعُ قِيَامُ الدَّلَالَةِ عَلَى تَخْصِيصِ بَعْضِ مَا تَنَاوَلَهُ اللَّفْظُ مِنْ جُمْلَتِهِ.
+---
+[Bu kimse], Hz. Peygamber'in {sav} tek bir kişiye kendisinden [işittiğini] edâ etmesini emretmesi hakkında şöyle demiştir: Bunda onun haberinin kabul edileceğine delâlet yoktur; çünkü edâ emri fâsıkları bırakıp yalnız âdil kimselere mahsus değildir.
+
+Fâsık edâ ile emrolunduğu hâlde bu onun haberinin kabul edileceğine delâlet etmediğine ve tek şahit de şahitliğini edâ etmekle emrolunduğu hâlde bu onun tek başına şahitliğinin kabul edileceğine delâlet etmediğine göre, bir kişinin ve âdil kimsenin işittiği hükmü edâ etmekle emrolunmasında da onun tek başına haberinin kabul edileceğine delâlet yoktur. O, edâ ile emrolunmuş olsa da bu, [haberin] yayılması ve yaygınlaşması içindir.
+
+Ebû Bekir dedi ki: Bu mânâ hakkında daha önce söz etmiştik.
+
+Şunu da söyleriz: Edâ ve tebliğ emrinin zâhiri, onun haberinin ve edâ ettiği şeyin kabul edilmesini gerektirir. Nitekim Allah Teâlâ'nın "Erkeklerinizden iki şahit tutun" [Bakara 2/282] ve "İçinizden iki âdil kimseyi şahit tutun" [Talâk 65/2] sözleri de onların şahitliğinin kabul edilmesini gerektirir. Edâ emrinin gerektirdiğinin zâhiri budur. Bununla birlikte, edâ ile emrolunanların bir kısmının, yani fâsıkların haberini araştırmanın (tesebbüt) vâcip olduğuna delil bulunması da imkânsız değildir. Nitekim iki şahit fâsık olsalar bile şahitliğe çağrıldıklarında şahitliği edâ etmeleri üzerlerine borçtur; [bununla birlikte] onların şahitliğini araştırmak vâciptir.[^okuma48] Edâ ile emrolunanların bir kısmının şahitliğini araştırmanın vâcip olması, Allah Teâlâ'nın "Erkeklerinizden iki şahit tutun" [Bakara 2/282] sözüyle iki âdil kimsenin şahitliğinin kabul edileceğine istidlâl etmenin sıhhatine zarar vermez. Tıpkı umûm hakkında söylediğimiz gibi: Umûm, lafzının içerdiği şeyle hükmetmeyi gerektirir; sonra lafzın kapsadığı şeylerin bir kısmının bütünden tahsis edildiğine delil bulunması da imkânsız değildir.
+:::
+
+[^okuma48]: Neşirde "(وَأَنَّهُ وَاجِبُ) التَّثَبُّتِ فِي شَهَادَتِهِمَا" şeklindedir; parantez içi muhakkik eklemesidir. Aynı cümlenin başındaki "كَمَا أَنَّ لِلشَّاهِدَيْنِ عَلَيْهِمَا" ibaresi "كَمَا أَنَّ الشَّاهِدَيْنِ عَلَيْهِمَا" anlamında tercüme edildi.
+
+::: paralel Âmillerin Gönderilmesine Yöneltilen İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 96 (Şâmile neşri, kitap nr. 676)
+وَذَكَرَ: أَنَّهُ لَيْسَ تَوْجِيهُ النَّبِيِّ - عَلَيْهِ السَّلَامُ - الْعُمَّالَ عَلَى الْبُلْدَانِ وَاسْتِعْمَالُ السُّعَاةِ عَلَى الصَّدَقَاتِ - دَلِيلًا عَلَى لُزُومِ الْعَمَلِ بِخَبَرِ الْوَاحِدِ، لِأَنَّ الْوِلَايَةَ كَانَتْ تَثْبُتُ عِنْدَهُمْ بِالتَّوَاتُرِ.
+
+وَأَمَّا الْأَحْكَامُ فَإِنَّمَا تَثْبُتُ بِقَوْلِهِمْ، لِأَنَّ قَبُولَ حُكْمِ الْحَاكِمِ وَاجِب عَلَى رَعِيَّتِهِ، وَلَا يَصِحُّ لِأَحَدٍ مِنْهُمْ الِاجْتِهَادُ فِي مُخَالَفَةِ رَأْيِهِ.
+
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: لَمْ يُفَرِّقْ أَحَدٌ بَيْنَ قَبُولِ خَبَرِ الْوَاحِدِ إذَا رَوَاهُ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَبَيْنَ قَبُولِ أَخْبَارِ الْآحَادِ مِنْ غَيْرِهِ، وَإِذْ قَدْ وَافَقَ عَلَى أَنَّ الْحَاكِمَ إذَا قَالَ: إنَّ رَسُولَ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - قَدْ حَكَمَ بِكَذَا، أَوْ أَمَرَ بِكَذَا - يُوجِبُ الْعِلْمَ بِخَبَرِهِ، فَغَيْرُهُ مِنْ الْمُخْبِرِينَ بِمَنْزِلَتِهِ.
+
+وَمَعْلُومٌ أَنَّ الْوُلَاةَ الَّذِينَ كَانَ يَبْعَثُهُمْ النَّبِيُّ - عَلَيْهِ السَّلَامُ - لَمْ يَكُونُوا يَقْتَصِرُونَ فِي تَعْلِيمِ رَعَايَاهُمْ عَلَى مَا يَتَعَلَّقُ حُكْمُهُ بِالْوُلَاةِ وَالْحُكَّامِ، لِأَنَّ النَّبِيَّ - عَلَيْهِ السَّلَامُ - كَانَ يَتَقَدَّمُ إلَيْهِمْ بِدُعَاءِ النَّاسِ إلَى الْإِسْلَامِ، ثُمَّ إنْ أَجَابُوا أَمَرَهُمْ بِإِقَامَةِ الصَّلَاةِ، وَجُمَلِ الْفُرُوضِ وَالْعِبَادَاتِ الَّتِي يَحْتَاجُ إلَيْهَا الْكَافَّةُ، فَدَلَّ عَلَى أَنَّ رَعَايَا الْوُلَاةِ لَمْ يَلْزَمْهَا قَبُولُ أَخْبَارِ الْوُلَاةِ مِنْ حَيْثُ كَانُوا حُكَّامًا عَلَيْهِمْ يَلْزَمُهُمْ الْتِزَامُ أَحْكَامِهِمْ، وَإِنَّمَا لَزِمَهَا ذَلِكَ مِنْ حَيْثُ أَخْبَرَتْ بِهِ الْوُلَاةُ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -.
+---
+[Bu kimse] şunu da zikretmiştir: Hz. Peygamber'in {sav} âmilleri şehirlere göndermesi ve zekât memurlarını sadakalar üzerine görevlendirmesi, haber-i vâhidle amel etmenin gerektiğine delil değildir; çünkü velâyet (görevlendirme) onların nazarında tevâtürle sabit oluyordu.
+
+Hükümlere gelince, bunlar ancak onların sözüyle sabit olur; çünkü hâkimin hükmünü kabul etmek, idaresi altındakilere vâciptir ve onlardan hiç kimsenin onun görüşüne muhalefet etmek için içtihat etmesi sahih değildir.
+
+Ebû Bekir {rh} dedi ki: Hiç kimse, bir kişi Hz. Peygamber'den {sav} rivayet ettiğinde onun haber-i vâhidini kabul etmek ile başkasından gelen âhâd haberleri kabul etmek arasında fark gözetmemiştir. Madem o, hâkim "Resûlullah {sav} şöyle hükmetti" ya da "şunu emretti" dediğinde bunun onun haberiyle amel etmeyi gerektirdiğini[^okuma49] kabul etmiştir, o hâlde haber veren diğer kimseler de onun yerindedir.
+
+Bilinmektedir ki Hz. Peygamber'in {sav} gönderdiği valiler, idareleri altındakilere [bir şey] öğretirken yalnız hükmü valilere ve hâkimlere taalluk eden şeylerle yetinmiyorlardı. Çünkü Hz. Peygamber {sav} onlara, insanları İslâm'a davet etmelerini, sonra kabul ederlerse onlara namazı kılmalarını ve herkesin ihtiyaç duyduğu farzların ve ibadetlerin bütününü emretmelerini önceden bildiriyordu. Bu da gösterir ki valilerin idaresi altındakilere, valilerin haberlerini kabul etmek, onların kendileri üzerinde hükümlerine uymaları gereken hâkimler olmaları bakımından gerekmemişti; bu ancak valilerin onu Hz. Peygamber'den {sav} haber vermeleri bakımından gerekmişti.
+:::
+
+[^okuma49]: Neşirde "يُوجِبُ الْعِلْمَ بِخَبَرِهِ" şeklindedir; itiraz sahibinin hükümlerin valilerin sözüyle sabit olduğunu söylemesine ve Cessâs'ın âhâd haberin bilgi değil amel gerektirdiği görüşüne göre "يُوجِبُ الْعَمَلَ بِخَبَرِهِ" okumasıyla tercüme edildi.
+
+::: paralel Kıble Haberi ve Küçük Yaştaki Sahâbînin Rivayeti | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 96–98 (Şâmile neşri, kitap nr. 676)
+وَذُكِرَ فِي شَأْنِ مَسْجِدِ الْقِبْلَتَيْنِ وَتَحْرِيمِ الْخَمْرِ: أَنَّهُ جَائِزٌ قَدْ كَانَ تَقَدَّمَ عِنْدَهُمْ الْخَبَرُ بِذَلِكَ مِنْ جِهَاتٍ أُخْرَى، غَيْرِ خَبَرِ الْمُخْبِرِ الَّذِي حَكَى إخْبَارَهُ، فَلَا دَلَالَةَ فِيهِ عَلَى أَنَّهُمْ عَمِلُوا لِخَبَرِ الْوَاحِدِ.
+
+وَهَذَا عِنْدَنَا لَا يَصِحُّ، وَلَا يَحْتَمِلُ مَا رُوِيَ فِيهِ، لِأَنَّهُ لَوْ كَانَ هُنَاكَ مُخْبِرٌ آخَرُ وَقَدْ أَخْبَرَهُمْ بِذَلِكَ لَنُقِلَ، فَلَمَّا لَمْ يُنْقَلْ إلَّا خَبَرُ مُخْبِرٍ وَاحِدٍ، وَأَنَّ الصَّحَابَةَ صَارَتْ إلَى حُكْمِ خَبَرِهِ، عَلِمْنَا أَنَّهُ لَمْ يَبْلُغْهُمْ ذَلِكَ مِنْ جِهَةِ غَيْرِهِ.
+
+وَلَوْ سَاغَ هَذَا التَّأْوِيلُ لَجَازَ أَنْ يُقَالَ: إنَّ النَّبِيَّ - عَلَيْهِ السَّلَامُ - لَمْ يَرْجُمْ مَاعِزًا بِإِقْرَارِهِ، وَإِنَّمَا رَجَمَهُ بِشَهَادَةِ أَرْبَعِ شُهُودٍ عَلَيْهِ بِالزِّنَا، وَإِنْ لَمْ يُنْقَلْ إلَيْنَا، وَلَجَازَ أَنْ يُقَالَ: إنَّهُ لَمْ يَرْجُمْهُ لِلزِّنَا وَحْدَهُ، وَلَكِنْ؛ لِأَنَّهُ كَانَ قَبِلَ عَنْ ذَلِكَ، فَلِذَلِكَ اسْتَحَقَّ الرَّجْمَ، وَلَجَازَ أَنْ يُقَالَ: إنَّهُ لَمْ يُخْبِرْ بَرِيرَةَ لِلْعِتْقِ فَحَسْبُ، لَكِنْ لِأَنَّ زَوْجَهَا خَيَّرَهَا بَعْدَ الْعِتْقِ، وَإِنْ لَمْ يُنْقَلْ ذَلِكَ إلَيْنَا، وَلُزُومُ هَذَا الِاعْتِبَارِ يُؤَدِّي إلَى إبْطَالِ السُّنَنِ كُلِّهَا، لِأَنَّهُ جَائِزٌ فِي حُكْمٍ رُوِيَ أَنَّ النَّبِيَّ - عَلَيْهِ السَّلَامُ - حَكَمَ بِهِ لِحُدُوثِ حَادِثَةٍ - أَنْ يَكُونَ وُجُوبُهُ كَانَ مُتَعَلِّقًا بِأَسْبَابٍ أُخْرَى لَمْ تُنْقَلْ إلَيْنَا.
+
+وَعَلَى أَنَّ الْقَائِلَ بِخَبَرِ الِاثْنَيْنِ لَا يَصِحُّ لَهُ الِاحْتِجَاجُ بِفِعْلِ أَبِي بَكْرٍ وَعُمَرَ وَغَيْرِهِمَا، لِأَنَّهُ جَائِزٌ أَنْ يَكُونَ إنَّمَا قَبِلَ خَبَرَ جَمَاعَةٍ بِتَوَاتُرِ الْخَبَرِ عِنْدَهُمْ، وَإِنْ لَمْ يُنْقَلْ إلَيْنَا إلَّا خَبَرُ الِاثْنَيْنِ فِي نَحْوِ تَوْرِيثِ الْجَدَّةِ السُّدُسَ.
+
+وَذُكِرَ: أَنَّ رَاوِيَ خَبَرِ تَحْوِيلِ الْقِبْلَةِ: عَبْدُ اللَّهِ بْنُ عُمَرَ، وَكَانَ صَغِيرًا يَوْمئِذٍ، لِأَنَّهُ بَلَغَ عَامَ الْخَنْدَقِ، فَلَمْ يَكُنْ مِمَّنْ يَضْبِطُ ذَلِكَ.
+
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَهَذَا لَا مُتَعَلِّقَ لَهُ فِيهِ، لِأَنَّ خَبَرَ مَسْجِدِ قُبَاءَ قَدْ رَوَاهُ أَيْضًا أَنَسُ بْنُ مَالِكٍ، وَهُوَ مَشْهُورٌ عَنْهُ.
+
+وَأَيْضًا: فَإِنَّ كَوْنَ هَذِهِ الْقِصَّةِ أَشْهَرَ فِي الْأُمَّةِ مِنْ أَنْ تَحْتَاجَ إلَى إسْنَادٍ، حَتَّى قَدْ صَارَ يُسَمَّى مَسْجِدَ الْقِبْلَتَيْنِ إلَى يَوْمِنَا هَذَا، لِأَنَّهُمْ صَلَّوْا فِيهِ بَعْضَ صَلَاتِهِمْ إلَى بَيْتِ الْمَقْدِسِ، وَبَعْضَهَا إلَى الْكَعْبَةِ، فِي صَلَاةٍ وَاحِدَةٍ.
+
+وَعَلَى أَنَّ ابْنَ عُمَرَ كَانَ صَغِيرًا يَوْمَئِذٍ - فَإِنَّهُ لَمْ يَكُنْ مِنْ الصِّغَرِ فِي حَدٍّ لَا يَضْبِطُ مِثْلُهُ فِي ذَلِكَ، لِأَنَّ سِنَّهُ فِي وَقْتِ تَحْوِيلِ الْقِبْلَةِ كَانَ أَرْبَعَ عَشْرَةَ سَنَةً وَنَحْوَهَا، لِأَنَّ الْقِبْلَةَ حُوِّلَتْ قَبْلَ وَقْعَةِ بَدْرٍ بِشَهْرَيْنِ، وَكَانَ سِنُّ ابْنِ عُمَرَ يَوْمَئِذٍ أَرْبَعَ عَشْرَةَ سَنَةً، لِأَنَّهُ قَالَ: عُرِضْت يَوْمَ بَدْرٍ عَلَى النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَلِي أَرْبَعَ عَشْرَةَ سَنَةً، فَلَمْ يُجِزْنِي، وَأَجَازَنِي يَوْمَ أُحُدٍ، وَبِي خَمْسَ عَشْرَةَ سَنَةً.
+
+وَمَنْ رَوَى: أَنَّ سِنَّهُ كَانَتْ يَوْمَ أُحُدٍ أَرْبَعَ عَشْرَةَ سَنَةً، وَيَوْمَ الْخَنْدَقِ خَمْسَ عَشْرَةَ فَقَدْ غَلِطَ، لِأَنَّ بَيْنَ أُحُدٍ وَالْخَنْدَقِ سَنَتَيْنِ، وَعَلَى أَنَّ ابْنَ عُمَرَ قَدْ رَوَى قِصَّةَ تَحْوِيلِ الْقِبْلَةِ بَعْدَ مَوْتِ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - وَلَوْ كَانَ عِنْدَهُ: أَنَّهَا غَيْرُ مَضْبُوطَةٍ لَمَا رَوَاهَا، وَلَا قَطَعَ بِهَا، وَكَثِيرٌ مِنْ الصَّحَابَةِ إنَّمَا يَرْوِي مَا يَرْوِيهِ مِمَّا سَمِعَهُ مِنْ غَيْرِهِ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، أَوْ مِنْهُ فِي حَالِ صِغَرِهِ، هَذَا ابْنُ عَبَّاسٍ فِي الذُّرْوَةِ الْعُلْيَا مِنْ الْعِلْمِ وَالرِّوَايَةِ، وَيُقَالُ: إنَّ مَا يَرْوِيهِ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - سَمَاعًا بِضْعَةَ عَشَرَ حَدِيثًا، وَالْبَاقِي سَمَاعًا مِنْ غَيْرِهِ، وَلَمْ يُطْعَنْ فِي رِوَايَتِهِ لِمَا رَوَاهُ سَمَاعًا عَنْ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - فِي صِغَرِهِ، بَلْ قَدْ قَبِلَهُ النَّاسُ وَجَعَلُوهُ أُصُولًا.
+
+رَوَى عَنْ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - فِي صِفَةِ صَلَاةِ اللَّيْلِ، وَأَحْكَامِهَا، فِي اللَّيْلَةِ الَّتِي بَاتَ فِيهَا عِنْدَ مَيْمُونَةَ زَوْجَةِ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - وَهِيَ خَالَتُهُ - لِيَعْرِفَ صَلَاتَهُ بِاللَّيْلِ، وَكَانَ أَصْلًا يُعْمَلُ عَلَيْهِ فِي أَحْكَامِ صَلَاةِ اللَّيْلِ وَغَيْرِهَا، وَلَمْ يَمْتَنِعْ أَحَدٌ مِنْ قَبُولِهِ وَالْعَمَلِ بِهِ مِنْ أَجْلِ صِغَرِهِ.
+
+وَمِمَّنْ كَانَ صَغِيرًا فِي حَيَاةِ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَرَوَى عَنْهُ الرِّوَايَاتِ الْكَثِيرَةَ، فَلَمْ يُفَرِّقْ أَحَدٌ بَيْنَهُ وَبَيْنَ رِوَايَتِهِ، وَبَيْنَ رِوَايَاتِ غَيْرِهِ: زَيْدُ بْنُ أَرْقَمَ، وَرَافِعُ بْنُ خَدِيجٍ، وَالنُّعْمَانُ بْنُ بَشِيرٍ، وَابْنُ الزُّبَيْرِ، فِي آخَرِينَ مِنْهُمْ، فَلَا اعْتِبَارَ إذًا فِيمَا يَرْوِيهِ الصَّحَابِيُّ بِالسِّنِّ فِي وَقْتِ الْقِصَّةِ الَّتِي يَحْكِيهَا.
+---
+Mescid-i Kıbleteyn ve şarabın haram kılınması meselesi hakkında da şu zikredilmiştir: Onlara bunun haberi, hikâye edilen haberi veren kimsenin haberinden başka yönlerden daha önce ulaşmış olabilir; dolayısıyla bunda onların haber-i vâhid sebebiyle amel ettiklerine delâlet yoktur.
+
+Bu, bize göre sahih değildir ve bu hususta rivayet edilen şey de bunu ihtimal dâhilinde bırakmaz. Çünkü orada onlara bunu haber veren başka biri olsaydı nakledilirdi. Tek bir haber verenin haberinden başkası nakledilmeyip sahâbe de onun haberinin hükmüne uyunca, onlara bunun başkası yönünden ulaşmadığını bildik.
+
+Bu tevil câiz olsaydı şöyle denebilirdi: Hz. Peygamber {sav} Mâiz'i [Buhârî, no. 6815; Müslim, no. 1691] ikrarıyla recmetmedi; onu, aleyhine zina ile şahitlik eden dört şahidin şahitliğiyle recmetti, bu bize nakledilmemiş olsa da. Şu da denebilirdi: Onu yalnız zina sebebiyle recmetmedi; daha önce [adam] öldürmüş olduğu için recmi hak etti. Şu da denebilirdi: Berîre'yi [Müslim, no. 1504] yalnız azat sebebiyle muhayyer bırakmadı; kocası onu azattan sonra muhayyer bıraktığı için [öyle yaptı], bu bize nakledilmemiş olsa da.[^okuma50] Bu itibarın gerekli görülmesi bütün sünnetleri iptal etmeye götürür; çünkü bir hâdise meydana gelmesi üzerine Hz. Peygamber'in {sav} onunla hükmettiği rivayet edilen her hükümde, onun vücûbunun bize nakledilmeyen başka sebeplere bağlı olmuş olması mümkündür.
+
+Ayrıca iki kişinin haberini kabul eden kimsenin Ebû Bekir'in, Ömer'in ve başkalarının fiilini delil getirmesi sahih olmaz. Çünkü ninenin altıda bire mirasçı kılınması gibi meselelerde bize yalnız iki kişinin haberi nakledilmiş olsa da, [onun] ancak kendi nazarında haber tevâtür derecesine ulaştığı için bir topluluğun haberini kabul etmiş olması mümkündür.
+
+Şu da zikredilmiştir: Kıblenin çevrilmesi haberinin râvisi Abdullah b. Ömer'dir; o, o gün küçüktü, zira Hendek yılında buluğa ermişti. Dolayısıyla bunu zabtedebilecek kimselerden değildi.
+
+Ebû Bekir {rh} dedi ki: Bunda onun için tutunacak bir şey yoktur; çünkü Kubâ Mescidi haberini Enes b. Mâlik (ö. 92/711 ya da 93/712) de rivayet etmiştir ve bu, ondan meşhurdur [Müslim, no. 527; Ahmed, el-Müsned, no. 14034; bu rivayetlerde Enes'in haberi Benû Seleme hakkındadır].
+
+Ayrıca bu kıssa, ümmet arasında isnada ihtiyaç duyulmayacak kadar meşhurdur; öyle ki [o mescide] bugüne kadar Mescid-i Kıbleteyn (İki Kıbleli Mescid) denir. Çünkü orada [cemaat] tek bir namazda namazlarının bir kısmını Beytülmakdis'e, bir kısmını Kâbe'ye doğru kılmıştır.
+
+Bir de İbn Ömer o gün küçük idiyse de, böyle bir hususta benzerini zabtedemeyecek kadar küçük değildi. Çünkü kıblenin çevrildiği vakitte yaşı on dört civarındaydı; zira kıble Bedir vakasından iki ay önce çevrilmişti ve İbn Ömer'in o günkü yaşı on dörttü. Nitekim o şöyle demiştir: "Bedir günü on dört yaşımdayken Hz. Peygamber'e {sav} arz edildim, bana izin vermedi; on beş yaşımdayken Uhud günü bana izin verdi." [Buhârî, no. 2664; Müslim, no. 1868; bu kaynaklarda "Uhud günü on dört, Hendek günü on beş" şeklinde]
+
+Onun yaşının Uhud günü on dört, Hendek günü on beş olduğunu rivayet eden kimse yanılmıştır; çünkü Uhud ile Hendek arasında iki yıl vardır. Ayrıca İbn Ömer kıblenin çevrilmesi kıssasını Hz. Peygamber'in {sav} vefatından sonra rivayet etmiştir; eğer onun nazarında bu kıssa zabtedilmiş olmasaydı onu rivayet etmez ve ona kesin olarak hükmetmezdi. Sahâbenin çoğu rivayet ettiği şeyi, ya başkasından Hz. Peygamber'den {sav} işittiği ya da küçüklüğünde ondan işittiği şekilde rivayet eder. İşte İbn Abbâs, ilim ve rivayetin en yüksek zirvesindedir. Onun Hz. Peygamber'den {sav} bizzat işiterek rivayet ettiği şeyin on küsur hadis olduğu, geri kalanının ise başkasından işittiği şeyler olduğu söylenir. Küçüklüğünde Hz. Peygamber'den {sav} işiterek rivayet ettiği şeyler sebebiyle rivayeti hakkında tenkitte bulunulmamış; aksine insanlar onu kabul etmiş ve [hükümlerde] asıl kılmışlardır.
+
+O, Hz. Peygamber'in {sav} hanımı ve kendi teyzesi olan Meymûne'nin (ö. 51/671) yanında, onun gece namazını öğrenmek için geceyi geçirdiği gecede, Hz. Peygamber'den {sav} gece namazının sıfatı ve hükümleri hakkında rivayette bulunmuştur [Müslim, no. 763]. Bu, gece namazının ve başka şeylerin hükümlerinde üzerine amel edilen bir asıl olmuştur; hiç kimse, onun küçüklüğü sebebiyle bunu kabul etmekten ve onunla amel etmekten kaçınmamıştır.
+
+Hz. Peygamber'in {sav} hayatında küçük olup ondan çok rivayette bulunan ve hiç kimsenin onların rivayetleriyle başkalarının rivayetleri arasında fark gözetmediği kimselerden bazıları şunlardır: Zeyd b. Erkam, Râfi' b. Hadîc, Nu'mân b. Beşîr (ö. 65/684) ve İbn Zübeyr (ö. 73/692); onlardan başka kimseler de vardır. O hâlde sahâbînin rivayet ettiği şeyde, anlattığı kıssa vaktindeki yaşına itibar yoktur.
+:::
+
+::: izah Kıble Haberi ve Küçük Yaştaki Sahâbînin Rivayeti
+### Ne yapıyor?
+Cessâs daha önce, âhâd haberle amelin delili olarak sahâbenin iki uygulamasını getirmişti: Kıblenin Kâbe'ye çevrildiğini tek bir kişiden duyan cemaatin namaz içinde dönmesi ve şarabın yasaklandığını tek bir kişiden duyan Ensâr'ın içkilerini dökmesi. Bu kısımda, adını vermediği bir muhatabın bu iki delile yönelttiği iki itirazı cevaplar. Birinci itiraz şudur: Haber onlara başka yollardan da gelmiş olabilir; öyleyse tek kişinin haberiyle amel etmiş olmazlar. İkinci itiraz yalnız kıble haberine yöneliktir: Bu haberin râvisi İbn Ömer o gün küçüktü, dolayısıyla haberi zabtedebilecek biri değildi. Cessâs birinci itirazı ilzamla, ikincisini hem rivayetin başka bir yolunu hem de sahâbenin genç râvilerini örnek göstererek cevaplar.
+
+### Akış
+1. **Birinci itiraz:** Kıble ve şarap haberleri onlara, nakledilen haber verenden başka yollardan da ulaşmış olabilir.
+2. **Cevap:** Orada başka bir haber veren olsaydı nakledilirdi. Nakledilen tek bir haber verendir ve sahâbe onun haberine göre davranmıştır; öyleyse haber onlara başka yoldan ulaşmamıştır.
+3. **Birinci ilzam:** Bu tevil caiz olsaydı, sabit hükümlerin hepsinde nakledilmemiş bir sebep varsayılabilirdi: Mâiz ikrarıyla değil dört şahidin şahitliğiyle recmedilmiştir, ya da daha önce adam öldürdüğü için recmedilmiştir; Berîre azat sebebiyle değil kocası onu muhayyer bıraktığı için muhayyer olmuştur (okumalar için bk. tercümedeki dipnot). Bu ölçü bütün sünnetleri iptal etmeye götürür.
+4. **İkinci ilzam:** Muhatap iki kişinin haberini kabul eder. Fakat aynı tevil ona da döner: Ebû Bekir'e ninenin mirası hakkında iki kişi haber vermiş olsa da, onun nazarında haber tevâtür derecesine ulaşmış olabilir. O hâlde muhatap da Ebû Bekir'in ve Ömer'in uygulamasını delil getiremez.
+5. **İkinci itiraz:** İbn Ömer kıblenin çevrildiği gün küçüktü; Hendek yılında buluğa ermişti.
+6. **Cevap (a), başka bir râvi:** Kubâ Mescidi haberini Enes b. Mâlik de rivayet etmiştir ve bu, ondan meşhurdur.
+7. **Cevap (b), kıssanın şöhreti:** Kıssa ümmet arasında isnada ihtiyaç bırakmayacak kadar meşhurdur; o mescide bugün de "İki Kıbleli Mescid" denir.
+8. **Cevap (c), İbn Ömer'in yaşı:** İbn Ömer zabtedemeyecek kadar küçük değildi. Kıble Bedir'den iki ay önce çevrilmişti; İbn Ömer Bedir günü on dört yaşındaydı. Uhud günü on dört, Hendek günü on beş yaşında olduğunu söyleyen rivayeti Cessâs galat sayar, çünkü Uhud ile Hendek arasında iki yıl vardır.
+9. **Cevap (d), rivayetin zamanı:** İbn Ömer bu kıssayı Hz. Peygamber'in {sav} vefatından sonra rivayet etmiş ve ona kesin olarak hükmetmiştir; zabtetmemiş olsaydı rivayet etmezdi.
+10. **Cevap (e), sahâbenin genç râvileri:** İbn Abbâs'ın Hz. Peygamber'den {sav} bizzat işittiği hadislerin on küsur olduğu söylenir; küçükken işittiği gece namazı rivayeti ise asıl kabul edilmiştir. Zeyd b. Erkam, Râfi' b. Hadîc, Nu'mân b. Beşîr ve İbn Zübeyr de küçükken işittiklerini rivayet etmiş, rivayetleri başkalarınınkinden ayrılmamıştır.
+11. **Sonuç:** Sahâbînin rivayetinde, anlattığı kıssa vaktindeki yaşına itibar edilmez.
+
+### Kilit kavramlar
+- **{lugat:Tevil|bir sözü ya da olayı zâhirinden başka bir ihtimale yorma}:** Cessâs muhatabın "başka yollardan da gelmiş olabilir" sözünü bir tevil olarak niteler ve onu nakille desteklenmeyen bir ihtimal sayar. Ona göre nakledilmemiş bir şeyi hükme sebep yapmak, bütün sünnetleri askıya alır (metin).
+- **{lugat:İlzam|muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini gösterme}:** *Bize göre* Cessâs'ın iki cevabı da bu türdendir: Birincisi muhatabın tevilini Mâiz ve Berîre hükümlerine taşır; ikincisi aynı tevili muhatabın kendi kabul ettiği iki kişilik habere uygular.
+- **{lugat:Zabt|râvinin işittiğini doğru kavrayıp değiştirmeden aklında tutması}:** İtirazın asıl hedefi budur: Küçüğün işittiğini zabtedemeyeceği varsayılır. Cessâs zabtın ölçüsünü yaşa değil, haberin niteliğine ve rivayetin hâline bağlar: Böyle bir olayı on dört yaşındaki biri zabtedebilir; üstelik İbn Ömer onu büyüdükten sonra kesin bir dille rivayet etmiştir (metin).
+- **{lugat:Tahammül|hadisi işiterek ya da başka bir yolla alma}** ve **{lugat:Edâ|alınan hadisi başkasına rivayet etme}:** Cessâs bu iki terimi kullanmaz; fakat cevabı, işitme anı ile rivayet anını birbirinden ayırır. Hatîb el-Bağdâdî aynı ayrımı "küçükken hadis alıp büyüyünce rivayet eden" diye ifade eder (aşağıya bk.).
+
+### Cessâs'ın andığı genç râviler
+Cessâs'ın bu kısımda adını verdiği ve küçük yaşta işittiklerini rivayet eden sahâbîler, metindeki bilgilerle şöyledir:
+
+| Sahâbî | Cessâs'ın verdiği bilgi |
+|---|---|
+| Abdullah b. Ömer | Kıble haberinin râvisi; kıblenin çevrildiği gün on dört yaş civarında. Kıssayı Hz. Peygamber'in {sav} vefatından sonra rivayet etmiştir. |
+| Abdullah b. Abbâs | Hz. Peygamber'den {sav} bizzat işittiğinin on küsur hadis olduğu söylenir. Teyzesi Meymûne'nin yanında geçirdiği gecede gece namazını rivayet etmiştir; bu, asıl kabul edilmiştir. |
+| Zeyd b. Erkam, Râfi' b. Hadîc, Nu'mân b. Beşîr, İbn Zübeyr | Hz. Peygamber'in {sav} hayatında küçük oldukları hâlde ondan çok rivayette bulunmuşlardır; rivayetleri başkalarınınkinden ayrılmamıştır. |
+
+### Neden önemli?
+**Küçükken işitme sonraki usûlde ayrı bir bab olmuştur.** Hatîb el-Bağdâdî "Küçüğün işitmesinin sıhhati" diye bir bab açar. Tâbiûn döneminde ve ona yakın zamanda hadisi çoğunlukla buluğa ermiş ve âlimlerin meclisine oturabilecek hâle gelmiş kimselerin yazdığını, Kûfelilerin yirmi yaşını doldurmadan hadis dinlemediğinin söylendiğini, bazılarının sınırı on beş, bazılarının on üç saydığını aktarır; sonra şöyle der: "Âlimlerin cumhuru, yaşı bundan küçük olanın işitmesinin sahih olduğunu söyler; bize göre doğru olan budur" (Hatîb el-Bağdâdî, *el-Kifâye*, s. 54). Hatîb başka bir yerde, sahâbenin kadınların, kölelerin ve "küçükken hadis alıp büyüyünce rivayet eden" kimselerin haberiyle amel ettiğini kabul eder; ancak bunu, sahâbenin onların hâlini sınayıp doğruluklarını bildikten sonra yaptığı şartına bağlar (Hatîb el-Bağdâdî, *el-Kifâye*, s. 82–83). Cessâs ise burada yaş sınırı tartışmasına girmez; meseleyi sahâbe uygulaması üzerinden kapatır: Ümmet İbn Abbâs'ın ve diğerlerinin rivayetlerini yaşlarına bakmadan asıl kabul etmiştir.
+
+**Muhatap kimdir?** Cessâs muhatabının adını vermez; onu yalnız "iki kişinin haberini kabul eden kimse" diye niteler. Sonraki usûl eserleri bu görüşü Mu'tezile'den Ebû Ali el-Cübbâî'ye nispet eder. Zerkeşî, Cübbâî'den yapılan nakillerin en sağlamının Ebü'l-Hüseyin el-Basrî'nin *el-Mu'temed*'deki nakli olduğunu söyler. Bu nakle göre Cübbâî şöyle demiştir: "İki kişi bir haberi rivayet ederse onunla amel vâcib olur. Yalnız bir kişi rivayet ederse, onu bir zâhir, sahâbeden bazılarının onunla ameli ya da bir içtihat desteklemedikçe, yahut haber yaygın olmadıkça [onunla amel] caiz olmaz" (Zerkeşî, *el-Bahru'l-muhît*, VI, 216). Zerkeşî, Kādî Ebü't-Tayyib'den de Cübbâî'nin bunu Ebû Bekir ile Ömer'in mezhebi saydığını, çünkü ikisinin râvilerde ziyade istediğini nakleder (Zerkeşî, *el-Bahru'l-muhît*, VI, 215). Ebû Bekir'in ziyade istemesine örnek, Cessâs'ın da andığı nine meselesidir. Kabîsa b. Züeyb'in rivayetine göre Muğîre b. Şu'be ninenin altıda bir aldığını haber verince Ebû Bekir "Seninle başka biri var mı?" diye sormuş, Muhammed b. Mesleme de aynı şeyi söyleyince hükmü uygulamıştır (Hatîb el-Bağdâdî, *el-Kifâye*, s. 26). Cessâs'ın ikinci ilzamı tam bu delile yöneliktir. *Bize göre* metinde Cessâs'ın muhatabını Cübbâî olarak belirleyen bir ifade yoktur; burada gösterilen yalnız, Cessâs'ın cevap verdiği görüşün sonraki literatürde kime nispet edildiğidir.
+
+**Uhud ve Hendek ihtilafı.** İbn Ömer'in arz edilmesi hadisi Buhârî ve Müslim'de "Uhud günü on dört yaşında, Hendek günü on beş yaşında" şeklindedir (bk. tercümedeki atıf). Cessâs ise "Bedir günü on dört, Uhud günü on beş" der ve öbür rivayeti, Uhud ile Hendek arasında iki yıl bulunduğu gerekçesiyle galat sayar. *Bize göre* Cessâs'ın asıl cevabı bu ihtilafa bağlı değildir: Sahîhayn'daki rivayet esas alınsa bile İbn Ömer kıblenin çevrildiği sırada on iki ile on dört yaş arasındadır; bu da Cessâs'ın "böyle bir olayı zabtedemeyecek kadar küçük değildi" sözünü bozmaz. Aynı şekilde Cessâs'ın "Kubâ Mescidi haberini Enes de rivayet etmiştir" sözü, Müslim'deki Enes rivayetiyle tam örtüşmez: Orada Enes'in haberi Kubâ cemaati hakkında değil, Benû Seleme hakkındadır (bk. tercümedeki atıf). İki rivayet de bir cemaatin namaz içinde tek bir haber verenin sözüyle kıbleyi değiştirdiğini anlattığı için Cessâs'ın delili bakımından sonuç değişmez.
+
+::: not Sıradaki kısım
+Aynı muhatabın sahâbe haberlerine yönelttiği diğer itirazlar: Ensâr'ın şarabı ihtiyaten dökmüş olabileceği; Dahhâk b. Süfyân'ın haberini rivayet eden Saîd b. el-Müseyyeb'in küçüklüğü; Ömer'in Mecûsîlerden cizye haberini başkasından da duymuş olabileceği; Zeyd b. Sâbit'in, hayızlı kadının veda tavafı meselesinde başkasından da işitmiş olabileceği.
+:::
+:::
+
+[^okuma50]: Neşirde "لِأَنَّهُ كَانَ قَبِلَ عَنْ ذَلِكَ" şeklindedir; bağlama göre "لِأَنَّهُ كَانَ قَتَلَ قَبْلَ ذَلِكَ" okumasıyla tercüme edildi. Aynı cümledeki "إنَّهُ لَمْ يُخْبِرْ بَرِيرَةَ" ibaresi de "لَمْ يُخَيِّرْ بَرِيرَةَ" okumasıyla tercüme edildi.
+
+::: paralel Sahâbe Haberlerine Yöneltilen Diğer İtirazlar | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 98–100 (Şâmile neşri, kitap nr. 676)
+وَذُكِرَ: أَنَّ الْأَنْصَارَ يَجُوزُ أَنْ يَكُونُوا أَرَاقُوا شَرَابَهُمْ حِينَ أَخْبَرَهُمْ مُخْبِرٌ بِتَحْرِيمِ الْخَمْرِ، عَلَى وَجْهِ التَّنَزُّهِ وَالِاحْتِيَاطِ، كَمَا كَسَرُوا الْأَوَانِيَ.
+
+قَالَ أَبُو بَكْرٍ: وَهَذَا تَأْوِيلٌ لَا يَجُوزُ حَمْلُ أَمْرِهِمْ عَلَيْهِ، لِأَنَّ ذَلِكَ الشَّرَابَ كَانَ مَالًا لَهُمْ قَبْلَ سَمَاعِ الْخَبَرِ، فَلَوْ لَمْ يَكُنْ الْخَبَرُ قَدْ أَوْجَبَ عِنْدَهُمْ تَحْرِيمَهُ لَمَّا أَسْرَعُوا إلَى إتْلَافِهِ، وَإِنَّمَا كَسَرُوا الْجِرَارَ تَأْكِيدًا لِأَمْرِ التَّحْرِيمِ، وَلِلْمُبَالَغَةِ فِي قَطْعِ الْعَادَةِ فِي شُرْبِهَا، كَمَا أَمَرَ النَّبِيُّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِشَقِّ رَوَايَا الْخَمْرِ بَعْدَ تَحْرِيمِهَا، وَلَمْ يَقْتَصِرْ عَلَى صَبِّهَا، تَأْكِيدًا لِأَمْرِ تَحْرِيمِهَا، وَتَغْلِيظًا عَلَيْهِمْ فِي قَطْعِ عَادَاتِهِمْ عَنْهَا.
+
+وَذُكِرَ فِي قَبُولِ عُمَرَ - رَضِيَ اللَّهُ عَنْهُ - خَبَرَ الضَّحَّاكِ بْنِ سُفْيَانَ فِي «تَوْرِيثِ الْمَرْأَةِ مِنْ دِيَةِ زَوْجِهَا» : أَنَّهُ رِوَايَةُ سَعِيدِ بْنِ الْمُسَيِّبِ، وَكَانَ صَغِيرًا فِي عَهْدِ عُمَرَ. وَمَعَ ذَلِكَ إنَّ الضَّحَّاكَ ذَكَرَ: أَنَّ ذَلِكَ كَانَ فِي قِصَّةٍ مَشْهُورَةٍ فِي رَجُلٍ مَعْرُوفٍ، فَلَمَّا لَمْ يَظْهَرْ مِنْ وَاحِدٍ النَّكِيرُ عَلَيْهِ فِي رِوَايَتِهِ اسْتَدَلَّ عُمَرُ بِذَلِكَ عَلَى صِدْقِهِ.
+
+قَالَ أَبُو بَكْرٍ: أَمَّا كَوْنُ سَعِيدِ بْنِ الْمُسَيِّبِ صَغِيرًا فِي عَهْدِ عُمَرَ فَإِنَّهُ لَا يَقْدَحُ فِي صِحَّةِ رِوَايَتِهِ، عَلَى نَحْوِ مَا بَيَّنَّا فِي رِوَايَةِ الْأَحْدَاثِ مِنْ الصَّحَابَةِ، وَلَيْسَ يَقُولُ هَذَا إلَّا مَنْ لَا يَعْرِفُ مَحَلَّ سَعِيدِ بْنِ الْمُسَيِّبِ مِنْ الْعِلْمِ وَالرِّوَايَةِ، وَقَدْ كَانَ سَعِيدُ بْنُ الْمُسَيِّبِ يُسَمَّى رَاوِيَةَ عُمَرَ، وَكَانَ يُقَالُ فِي ذَلِكَ الْعَصْرِ: مَا أَحَدٌ أَعْلَمُ بِقَضَايَا عُمَرَ مِنْ سَعِيدِ بْنِ الْمُسَيِّبِ. وَعَلَى أَنَّ عَامَّةَ الْفُقَهَاءِ مُتَّفِقُونَ عَلَى اسْتِعْمَالِ هَذَا الْحَدِيثِ، وَالْمَصِيرِ إلَى حُكْمِهِ. فَدَلَّ عَلَى صِحَّةِ مَخْرَجِهِ.
+
+وَأَمَّا قَوْلُهُ: إنَّ الضَّحَّاكَ حَكَى لِعُمَرَ: أَنَّ ذَلِكَ كَانَ فِي قِصَّةٍ مَشْهُورَةٍ فِي رَجُلٍ مَعْرُوفٍ، فَإِنَّ الَّذِينَ كَانَ فِيهِمْ هَذِهِ الْقِصَّةُ لَمْ يَكُونُوا حَضَرُوا عِنْدَ عُمَرَ وَقْتَ رِوَايَةِ الضَّحَّاكِ لِذَلِكَ، إنَّمَا كَانُوا فِي قَبَائِلِهِمْ وَدِيَارِهِمْ، وَالضَّحَّاكُ إنَّمَا ذَكَرَ: أَنَّ النَّبِيَّ - عَلَيْهِ السَّلَامُ - كَتَبَ إلَيْهِ بِذَلِكَ، فَكَانَ غَائِبًا عَنْ حَضْرَةِ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، فَلَا مَعْنَى إذًا لِاعْتِبَارِ شُهْرَةِ الْقِصَّةِ، وَتَرْكِ النَّكِيرِ مِمَّنْ كَانَتْ فِيهِمْ عَلَى رَاوِي الْخَبَرِ، إذْ لَمْ يَثْبُتْ أَنَّ أَهْلَهَا الَّذِينَ كَانَتْ الْقِصَّةُ فِيهِمْ كَانُوا حَضَرُوا عِنْدَهُ وَقْتَ رِوَايَتِهِ.
+
+وَذُكِرَ فِي خَبَرِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ - رَحِمَهُ اللَّهُ - فِي أَخْذِ الْجِزْيَةِ مِنْ مَجُوسِ هَجَرَ: أَنَّ عُمَرَ لَمْ يَقْضِ بِخَبَرِ عَبْدِ الرَّحْمَنِ، لِأَنَّهُ قَدْ كَانَ سَمِعَ ذَلِكَ مِنْ وُلَاةِ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِالْبَحْرَيْنِ.
+
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَهَذَا تَظَنِّي وَحُسْبَانٌ، وَلَا يَجُوزُ الْقَوْلُ بِهِ، وَلَا بِرِوَايَتِهِ، وَلَا نَعْلَمُ أَنَّ أَحَدًا ذَكَرَ: أَنَّ عُمَرَ أَخْبَرَهُ عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ بِذَلِكَ، وَلَا يَجُوزُ إثْبَاتُ الْأَخْبَارِ إلَّا بِرِوَايَةٍ، وَذَكَرَ: أَنَّ رُجُوعَ زَيْدِ بْنِ ثَابِتٍ إلَى قَوْلِ ابْنِ عَبَّاسٍ: إنَّ الْحَائِضَ تَنْفِرُ قَبْلَ طَوَافِ الصَّدْرِ، حِينَ سَأَلَ أُمَّ سَلَمَةَ فَأَخْبَرَتْهُ عَنْ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِذَلِكَ: أَنَّهُ جَائِزٌ أَنْ يَكُونَ سَمِعَ مِنْ غَيْرِهَا أَيْضًا، وَلِأَنَّ ابْنَ عَبَّاسٍ وَأُمَّ سَلَمَةَ قَدْ أَخْبَرَاهُ جَمِيعًا.
+
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَقَدْ أَفْسَدْنَا عَلَيْهِ هَذَا الِاعْتِبَارَ. وَهُوَ يَرْجِعُ عَلَيْهِ أَيْضًا فِي جَمِيعِ مَا يَسْتَدِلُّ بِهِ عَلَى قَبُولِ خَبَرِ الِاثْنَيْنِ مِمَّا يَرْوِيهِ عَنْ الصَّحَابَةِ، لِأَنَّهُ يُقَالُ لَهُ: جَائِزٌ أَنْ يَكُونُوا جَمَاعَةً تَوَاتَرَ الْخَبَرُ عِنْدَهُمْ بِهَا، فَلِذَلِكَ حَكَمُوا بِهِ، فَأَمَّا قَوْلُهُ: إنَّ ابْنَ عَبَّاسٍ قَدْ أَخْبَرَهُ مَعَ أُمِّ سَلَمَةَ، فَإِنَّ ابْنَ عَبَّاسٍ لَمْ يَرْوِهِ لَهُ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَإِنَّمَا أَفْتَى بِهِ.
+---
+Şu da zikredilmiştir: Ensâr'ın, bir haber veren onlara şarabın haram kılındığını haber verdiği zaman içkilerini, kapları kırdıkları gibi, sakınma ve ihtiyat yoluyla dökmüş olmaları mümkündür.
+
+Ebû Bekir dedi ki: Bu, onların davranışını ona hamletmenin câiz olmadığı bir tevildir. Çünkü o içki, haberi işitmeden önce onların malı idi; eğer haber onların nazarında onun haramlığını gerektirmiş olmasaydı onu telef etmeye koşmazlardı. Testileri ise ancak haram kılınma emrini pekiştirmek ve onu içme âdetini kesmede mübalağa etmek için kırmışlardı. Nitekim Hz. Peygamber {sav} de şarabın haram kılınmasından sonra, haramlık emrini pekiştirmek ve onlardan bu âdeti kesmede onlara sert davranmak için yalnız dökülmesiyle yetinmeyip şarap tulumlarının yarılmasını emretmiştir [Ahmed, el-Müsned, no. 5390].
+
+Ömer'in {ra}, "kadının kocasının diyetinden mirasçı kılınması" hususunda Dahhâk b. Süfyân'ın haberini kabul etmesi hakkında da şu zikredilmiştir: Bu, Saîd b. el-Müseyyeb'in rivayetidir ve o, Ömer'in zamanında küçüktü. Bununla birlikte Dahhâk, bunun meşhur bir kıssada, tanınmış bir adam hakkında olduğunu zikretmiştir; [orada bulunanlardan] hiçbirinden onun rivayetine karşı bir itiraz zâhir olmayınca Ömer bununla onun doğruluğuna istidlâl etmiştir.
+
+Ebû Bekir dedi ki: Saîd b. el-Müseyyeb'in Ömer'in zamanında küçük olmasına gelince, sahâbenin gençlerinin rivayeti hakkında açıkladığımız şekilde, bu onun rivayetinin sıhhatine zarar vermez. Bunu ancak Saîd b. el-Müseyyeb'in ilim ve rivayetteki yerini bilmeyen kimse söyler. Saîd b. el-Müseyyeb'e "Ömer'in râvisi" denirdi ve o asırda "Ömer'in kazâlarını (verdiği hükümleri) Saîd b. el-Müseyyeb'den daha iyi bilen kimse yoktur" denirdi. Ayrıca fakihlerin geneli bu hadisi kullanmak ve onun hükmüne uymak üzerinde ittifak etmiştir. Bu da onun çıkış yerinin (mahrec) sahih olduğuna delâlet eder.
+
+Onun "Dahhâk Ömer'e bunun meşhur bir kıssada, tanınmış bir adam hakkında olduğunu anlatmıştı" sözüne gelince, bu kıssanın içinde geçtiği kimseler, Dahhâk'ın onu rivayet ettiği vakitte Ömer'in yanında hazır bulunmuyorlardı; onlar ancak kendi kabilelerinde ve yurtlarındaydılar. Dahhâk da ancak Hz. Peygamber'in {sav} kendisine bunu yazdığını zikretmişti; yani Hz. Peygamber'in {sav} huzurundan uzakta idi. O hâlde kıssanın meşhur olmasına ve kıssanın içinde geçtiği kimselerin haberin râvisine itiraz etmemesine itibar etmenin bir anlamı yoktur; zira kıssanın içinde geçtiği kimselerin onun rivayeti sırasında yanında hazır bulunduğu sabit olmamıştır.
+
+Abdurrahman b. Avf'ın {rh}, Hecer Mecûsîlerinden cizye alınması hakkındaki haberi [Buhârî, no. 3156–3157; Ebû Dâvûd, no. 3043] hususunda da şu zikredilmiştir: Ömer, Abdurrahman'ın haberiyle hükmetmemiştir; çünkü bunu Resûlullah'ın {sav} Bahreyn'deki valilerinden de işitmişti.
+
+Ebû Bekir {rh} dedi ki: Bu, bir zan ve tahmindir; bunu söylemek de rivayet etmek de câiz değildir. Ömer'in kendisine bunu Abdurrahman b. Avf'tan başka birinin haber verdiğini zikreden birini de bilmiyoruz.[^okuma51] Haberleri ise ancak rivayetle ispat etmek câizdir. [Bu kimse] şunu da zikretmiştir: Zeyd b. Sâbit'in (ö. 45/665 ya da 48/668), İbn Abbâs'ın "Hayızlı kadın veda tavafından (tavâfü's-sadr) önce [Mekke'den] ayrılabilir" sözüne, Ümmü Seleme'ye (ö. 62/681 ya da 61/680) sorup onun kendisine bunu Resûlullah'tan {sav} haber vermesi üzerine dönmesi [Müslim, no. 1328; Nesâî, es-Sünenü'l-kübrâ, no. 4187; bu kaynaklarda soru ensârî bir kadına (başka rivayetlerde Ümmü Süleym'e) sorulur, Ümmü Seleme adı geçmez] hususunda, onun bunu başkasından da işitmiş olması mümkündür; ayrıca İbn Abbâs ile Ümmü Seleme ona bunu birlikte haber vermişlerdi.
+
+Ebû Bekir {rh} dedi ki: Bu itibarın bozukluğunu ona karşı ortaya koymuştuk. Bu, sahâbeden rivayet ettiği ve iki kişinin haberinin kabul edileceğine delil getirdiği her şeyde de aleyhine döner. Çünkü ona denir ki: Onların, nazarlarında haberin tevâtür derecesine ulaştığı bir topluluk olmaları ve bu sebeple onunla hükmetmiş olmaları mümkündür. Onun "İbn Abbâs ona Ümmü Seleme ile birlikte haber vermişti" sözüne gelince, İbn Abbâs bunu ona Hz. Peygamber'den {sav} rivayet etmemiş, ancak bununla fetvâ vermiştir.
+:::
+
+::: izah Sahâbe Haberlerine Yöneltilen Diğer İtirazlar
+### Ne yapıyor?
+Cessâs, âhâd haberle amel konusunda sahâbeden getirilen örneklere aynı muhatabın yönelttiği dört itirazı daha ele alır. Bu itirazların ortak yapısı şudur: Sahâbe tek bir kişinin haberiyle amel etmiş görünüyorsa, ya o amel haberin gereği değildi (ihtiyattı), ya haberin râvisi zayıftı, ya da haber onlara başka biri yoluyla da ulaşmıştı. Cessâs her birine ayrı cevap verir ve son itirazda muhatabın kendi ölçüsünün yine kendisine döndüğünü gösterir.
+
+### Akış
+1. **Şarabın dökülmesi:** Muhatap, Ensâr'ın içkilerini, testileri kırdıkları gibi ihtiyaten dökmüş olabileceğini söyler. Cessâs'ın cevabı: Şarap haberden önce onların malıydı; haber onların nazarında haramlığı gerektirmeseydi malı telef etmeye koşmazlardı. Testileri kırmaları ise haramlığı pekiştirmek ve âdeti kesmek içindir; nitekim Hz. Peygamber {sav} de şarap tulumlarının yalnız dökülmesiyle yetinmeyip yarılmasını emretmiştir.
+2. **Dahhâk'ın haberi:** Ömer, kadının kocasının diyetinden mirasçı olacağı hükmünü Dahhâk b. Süfyân'ın haberiyle kabul etmişti. Muhatabın iki itirazı vardır: Haberin râvisi Saîd b. el-Müseyyeb Ömer'in zamanında küçüktü; ayrıca kıssa meşhur bir kıssa, söz konusu kişi tanınmış biriydi, kimse itiraz etmeyince Ömer doğruluğuna istidlal etti.
+3. **Cevap (a):** Saîd'in küçüklüğü, sahâbenin gençleri hakkında açıklanan sebeple rivayetine zarar vermez. Saîd'e "Ömer'in râvisi" denirdi; Ömer'in hükümlerini ondan iyi bilen yoktu. Fakihlerin geneli bu hadisle amel etmiştir; bu, hadisin mahrecinin sahih olduğunu gösterir.
+4. **Cevap (b):** Kıssanın içinde geçen kimseler, Dahhâk rivayet ederken Ömer'in yanında değildi; kendi yurtlarındaydılar. Dahhâk da yalnız Hz. Peygamber'in {sav} kendisine bunu yazdığını söylemişti. Öyleyse "kimse itiraz etmedi" diye bir delil kurulamaz.
+5. **Mecûsîlerden cizye:** Muhatap, Ömer'in Abdurrahman b. Avf'ın haberiyle hükmetmediğini, bunu Bahreyn'deki valilerden de işittiğini söyler. Cessâs'ın cevabı: Bu bir zan ve tahmindir; Ömer'e bunu Abdurrahman'dan başka birinin haber verdiğini zikreden yoktur (okuma için bk. tercümedeki dipnot). Haberler ancak rivayetle ispat edilir.
+6. **Zeyd b. Sâbit'in dönüşü:** Zeyd, hayızlı kadının veda tavafından önce ayrılabileceği hususunda İbn Abbâs'ın sözüne, Ümmü Seleme'ye sorup ondan haber alınca dönmüştü. Muhatap, Zeyd'in bunu başkasından da işitmiş olabileceğini ve İbn Abbâs ile Ümmü Seleme'nin ona birlikte haber verdiğini söyler.
+7. **Cevap:** "Başkasından da işitmiş olabilir" ölçüsünün bozukluğu daha önce gösterilmiştir; bu ölçü muhatabın iki kişilik habere delil getirdiği her örneğe de döner: Orada da haber verenler, nazarlarında tevâtür oluşan bir topluluk olabilir. İbn Abbâs ise bunu Hz. Peygamber'den {sav} rivayet etmemiş, yalnız fetvâ vermiştir; dolayısıyla haber veren yine tek kişidir.
+
+### Kilit kavramlar
+- **{lugat:İhtiyat|bir şeyin haram olma ihtimaline karşı ondan sakınma}:** Muhatap, Ensâr'ın davranışını vücûba değil ihtiyata hamleder. Cessâs'ın cevabı malın telefine dayanır: İçki haberden önce onların malıydı; haber onların nazarında haramlığı gerektirmeseydi onu telef etmeye koşmazlardı (metin).
+- **{lugat:Mahrec|hadisin çıkış yeri; geldiği kaynak ve yol}:** Cessâs, fakihlerin geneli bir hadisle amel edince bunun hadisin mahrecinin sahih olduğuna delâlet ettiğini söyler. Burada hadisin kabulünde ümmetin ameli bir karine olarak kullanılır (metin).
+- **{lugat:Rivayet|bir sözü Hz. Peygamber'e ya da başka birine nispet ederek aktarma}** ve **{lugat:Fetvâ|bir müftünün kendi görüşü olarak verdiği hüküm}:** Son cevabın dayandığı ayrım budur. İbn Abbâs'ın sözü bir fetvâdır, rivayet değildir; bu yüzden Zeyd'e Hz. Peygamber'den {sav} haber veren iki kişi değil, tek kişidir.
+- **{lugat:Zan ve tahmin|delile dayanmayan ihtimal}:** Cessâs, "Ömer bunu valilerden de duymuştu" sözünü bu şekilde niteler. Ona göre haberler ancak rivayetle sabit olur; nakledilmemiş bir râvi farz edilemez (metin).
+
+### İtirazlar ve cevaplar
+| Örnek | Muhatabın itirazı | Cessâs'ın cevabı |
+|---|---|---|
+| Ensâr'ın şarabı dökmesi | İhtiyaten dökmüş olabilirler. | Haram olduğuna inanmasalar malı telef etmezlerdi; testileri kırmak pekiştirme içindir. |
+| Dahhâk'ın diyet haberi | Râvi Saîd küçüktü; kıssa meşhurdu, kimse itiraz etmedi. | Saîd "Ömer'in râvisi"dir; fakihler bu hadisle amel etmiştir. Kıssanın tarafları orada değildi. |
+| Abdurrahman'ın Mecûs haberi | Ömer bunu Bahreyn valilerinden de duymuştu. | Bu bir tahmindir; başka birinin haber verdiği nakledilmemiştir. |
+| Zeyd'in Ümmü Seleme'ye sorması | Başkasından da duymuş olabilir; İbn Abbâs ile Ümmü Seleme birlikte haber vermişti. | Bu ölçü muhataba da döner. İbn Abbâs rivayet etmemiş, fetvâ vermiştir. |
+
+### Neden önemli?
+**Aynı örnekler başka mezheplerin usûl eserlerinde de delildir.** Zeyd b. Sâbit kıssası, Şâfiî'nin haber-i vâhidin hücciyetine getirdiği örneklerdendir. Hatîb el-Bağdâdî'nin Şâfiî'den naklettiğine göre Şâfiî bu kıssa hakkında şöyle der: Zeyd, hacılardan hiç kimsenin son işi Beyt'i tavaf olmadıkça ayrılmayacağına dair yasağı işitmişti ve hayızlı kadını da bu yasağa dâhil sayıyordu. İbn Abbâs ona ayrılabileceğini söyleyince Zeyd itiraz etti; İbn Abbâs ona, Resûlullah'ın {sav} bunu emrettiği kadını haber verince Zeyd ona sordu, kadın da haber verdi; Zeyd kadını tasdik etti ve İbn Abbâs'a muhalefetten dönmesi gerektiğini gördü. Şâfiî'nin vardığı sonuç şudur: "İbn Abbâs'ın bir kadının haberinden başka delili yoktu" (Hatîb el-Bağdâdî, *el-Fakîh ve'l-mütefakkıh*, I, 367–368). Bu, Cessâs'ın son cevabıyla aynı noktaya varır: Hükmü taşıyan haber tek bir kadının haberidir; İbn Abbâs'ın sözü ayrı bir rivayet değildir. Şâfiî'nin naklettiği rivayette soru "falanca ensârî kadına" sorulur; Cessâs ise Ümmü Seleme'yi anar (bk. tercümedeki atıf).
+
+**Ömer'in Abdurrahman'ın haberiyle hükmetmesi.** Muhatabın "Ömer bunu valilerden de duymuştu" itirazına karşı Cessâs'ın "başka birinin haber verdiğini zikreden yok" cevabını destekleyen açık bir rivayet vardır. Hatîb'in Bücâle'den naklettiğine göre: "Ömer, Abdurrahman b. Avf Resûlullah'ın {sav} Hecer Mecûsîlerinden cizye aldığına şahitlik edinceye kadar Mecûsîlerden cizye almamıştı" (Hatîb el-Bağdâdî, *el-Kifâye*, s. 27). Rivayetin ifadesi, hükmün Abdurrahman'ın şahitliğine bağlandığını gösterir.
+
+**Muhatabın ölçüsü neden kendisine döner?** Muhatabın mezhebi, sonraki literatürde Ebû Ali el-Cübbâî'ye nispet edildiği şekliyle, iki kişinin haberiyle ameli vâcib görmek, tek kişinin haberini ise bir zâhir, sahâbenin ameli ya da yaygınlık gibi bir destek bulunca kabul etmektir (bk. önceki kısmın izahı; Zerkeşî, *el-Bahru'l-muhît*, VI, 216). *Bize göre* Cessâs'ın bu kısımdaki son hamlesi, bu mezhebin sahâbe örneklerine dayanma imkânını ortadan kaldırmayı hedefler: Tek kişinin haberinde "başkasından da duymuş olabilir" denebiliyorsa, iki kişinin haberinde de "nazarlarında tevâtür oluşmuş olabilir" denebilir. Böylece muhatap, iki kişiyi yeterli saymak için getirdiği sahâbe örneklerini, tek kişiyi reddetmek için kullandığı ölçüyle kendisi düşürmüş olur.
+
+::: not Sıradaki kısım
+Cessâs, haber-i vâhidi kabul edenlerin getirdiği başka haberleri ve muhatabın bunlara itirazlarını ele alır; ardından "Bir fâsık size bir haber getirirse..." [Hucurât 49/6] âyetinden yapılan istidlal gelir.
+:::
+:::
+
+[^okuma51]: Neşirde "وَلَا نَعْلَمُ أَنَّ أَحَدًا ذَكَرَ: أَنَّ عُمَرَ أَخْبَرَهُ عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ بِذَلِكَ" şeklindedir; ibarede bir eksiklik bulunduğu anlaşılmaktadır. Cessâs itiraz sahibinin "Ömer bunu Bahreyn valilerinden de işitmişti" sözüne cevap verdiği için, bağlama göre "Ömer'e bunu Abdurrahman b. Avf'tan başka birinin haber verdiğini" anlamında tercüme edildi.
 
 == SON KISIM ==
 

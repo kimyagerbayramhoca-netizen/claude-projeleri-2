@@ -161,3 +161,12 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - "فرقة فاجرة" yumuşatılmadan "fâcir bir fırka" diye çevrildi (skill kuralı).
 - Vefat tarihleri: Takrîb'den (sonnet-yardimci tablosu). Dahhâk b. Süfyân ve Hamel b. Mâlik için yıl bulunamadı; konmadı. Hanzala için yalnız "[Uhud'da şehit düşen]" (el-İsâbe).
 - Yazım birliği: hususî → husûsî, hadise → hâdise.
+
+## III, 92–100 (4. bab: Hz. Peygamber'in haberi ile âhâd; itirazlar ve cevaplar)
+- Bloklar: `ceviri/28…33`. Okuma dipnotları 45–51: düşen "لا فرق" (okuma46); الخبر → الجزء (okuma47); muhakkik parantezi "(وأنه واجب)" ve للشاهدين (okuma48); يوجب العلم → العمل (okuma49); قبل عن ذلك → قتل قبل ذلك ve لم يخبر → لم يخيّر (okuma50); "أن عمر أخبره عن عبد الرحمن" ibaresindeki eksiklik, bağlama göre "Abdurrahman'dan başka biri" (okuma51).
+- Âyetler: Tevbe 9/122 (6–12), Nûr 24/2 (22–26), Hucurât 49/9 (1–7) ve 49/10 (4–6), Bakara 2/282 (52–55), Talâk 65/2 (9–12).
+- Tahrîc (Şâmile'de görülerek): Mâiz Buhârî 6815, Müslim 1691; Berîre Müslim 1504; İbn Ömer'in arz edilmesi Buhârî 2664, Müslim 1868 (Sahîhayn'da "Uhud on dört, Hendek on beş"; Cessâs "Bedir on dört, Uhud on beş" der ve öbürünü galat sayar; atıfta ve izahta belirtildi); Enes'in kıble haberi Müslim 527, Ahmed 14034 (Benû Seleme hakkında); Meymûne gecesi Müslim 763; tulumların yarılması Ahmed 5390; Hecer Mecûsîleri Buhârî 3156–3157, Ebû Dâvûd 3043; Zeyd b. Sâbit Müslim 1328, Nesâî Kübrâ 4187 (bu kaynaklarda Ümmü Seleme değil "ensârî bir kadın"/Ümmü Süleym).
+- Vefat tarihleri Takrîb'den: Enes 92/93, Meymûne 51, Nu'mân b. Beşîr 65, İbn Zübeyr 73, Zeyd b. Sâbit 45/48, Ümmü Seleme 62/61. Saîd b. el-Müseyyeb için Takrîb maddesi görülemedi; tarih konmadı.
+- Sözlük: قلنا → "diyoruz, deseydik"; خبر الواحد → "bir kişinin haberi" eklendi. تثبت maddesi eş yazım çakışması yüzünden geri alındı; التثبت "araştırmak".
+- Yazım birliği: câiz, zina, azat, veda, buluğa.
+- İzahlar (yeni yöntem): `izah/32…`, `izah/33…`. Cessâs'ın muhatabı metinde adsızdır; izahta yalnız bu görüşün sonraki literatürde Cübbâî'ye nispet edildiği (Zerkeşî) söylendi, muhatap Cübbâî diye belirlenmedi.

@@ -2,7 +2,7 @@
 baslik: Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 durum: aktif
 baslangic: 2026-12-18
-guncelleme: 2026-12-19
+guncelleme: 2026-12-24
 etiketler: kitap,tercume,usul,kisisel
 ---
 
@@ -24,6 +24,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Arapça metin tek neşirden, harfi harfine; düzeltme/tamamlama yok. Neşrin sayfası her birimin kaynağında.
 - **İki cilt:** 1. cilt 3/31–3/112 (haberin kısımları, mütevâtir, haber-i vâhidin mûcebi); 2. cilt 3/113–3/214 (haber-i vâhidin kabul şartları, mürsel, ziyadeler, rivayet yolları, râvinin muhalefeti). Bölme yeri ilk dizgiden sonra sayfa dengesine göre kesinleşir.
 - **İzah katmanı var:** her iki dilli bölümün ardına `::: izah` (Ne yapıyor? / Akış / Kilit kavramlar / Neden önemli?); görüşler sahibine nispet, kaynaksız okuma "bize göre".
+- **İzahlar geniş ve her konu başlığının sonunda** (kullanıcı, 2026-12-24: "İzah kısmını geniş tut ve konu başlığının sonuna koy devam et"). Her `::: paralel` bloğunun hemen ardına kendi izahı gelir; ölçü `ornek-cikti/mustasfa/` izahları (kaynaklı "Neden önemli?", gerekirse tablo). Atıflar `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla girer. Yazılmış bloklara da sonradan eklenir.
 - Boy: **orta**, cilt: **amerikan**. Biçim: yalnız baskıya hazır PDF + dış kapak (Word/EPUB/sesli/web istenmedi).
 - **Kişisel iş, satış yok:** teklif ve teslim tutanağı hazırlanmaz. Kaynak dosyalar (`kitap/*.md`, `tercume-notlari.md`, raporlar) depoda tutulur; derlenen PDF'ler (`kitap/*/cikti/`) ve `.onbellek/` büyük olduğu için depoya girmez, kullanıcıya dosya olarak gönderilir ve Drive'a yüklenir. Arapça metin klasik eser olduğundan kamu malıdır.
 - Künyede: "Türkçe tercüme yapay zekâ yardımıyla hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir." Bitişte uzman kontrolü gerektiği açıkça söylenir.
@@ -49,6 +50,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-18 | "عليه السلام" Türkçede {sav}; neşir düzeltilmez, şüpheli yerler tereddüt notuyla | Skill kuralı; "Bu Kitap Hakkında"da açıklandı |
 | 2026-12-19 | Yenilenen `klasik-tercume` skill'i uygulandı: köşeli = ekleme, yuvarlak = terim/aslı; hadis kaynağı metin içinde `[Eser, no.]`; kişilere babdaki ilk anışta `(ö. h/m)`; az dipnot (yalnız okuma ve zorunlu bilgi) | Kullanıcı: "Skill yenilendi ona göre devam et". Ayrıntı `kitap/cilt1/tercume-notlari.md` |
 | 2026-12-19 | Arapçada tarziye yoksa Türkçeye {ra} eklenmez | Metne sadakat; neşirde III, 79'a kadar sahâbî adlarında tarziye yok |
+| 2026-12-24 | İzahlar tercüme bittikten sonra toplu değil, her konu başlığının (iki dilli bloğun) sonunda ve geniş yazılır | Kullanıcı talimatı |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -61,16 +63,17 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-18 | Tercüme III, 48–59'a ilerledi: `ceviri/09…14` (tevâtürün istidlâlle bilinen kısmı, sayı meselesi, tek kişinin haberi zarûrî bilgi vermez, gönül yatışması, ihtilaflı haberi reddedenler, masumun sözü). Altı paralel blok eklendi, okuma dipnotları 16–26; 2. bab bitti. `sozluk.yaml`'a yeni terim ve tercihler işlendi; yazım birliği (âdil, ilzâm, selâm) düzeltildi. `denetle`: kesin hata yok; `tahlil`: kalan ✗'ler bilinen yanlış alarm. PDF 112 sayfa + kapak, son sayfalar görsel olarak incelendi | Opus (ana oturum) |
 
 | 2026-12-19 | 3. bab tamamlandı (III, 63–71: `ceviri/15…17`, okuma 27–30); 4. bab başladı (III, 75–92: `ceviri/18…27`, okuma 31–44; âyet, sünnet, icmâ ve nazar delilleri, reddedenlerin delilleri ve ilk cevaplar). Skill güncellemesi bütün bloklara işlendi (parantez dönüşümü, yazım birliği, "Bu Kitap Hakkında"ya işaret sistemi). Hadis tahrîci (iki tablo, 25 hadis) ve vefat tarihleri (30'u aşkın kişi) Şâmile'den çıkarıldı, kontrol edilip metne işlendi. `denetle`: kesin hata yok; `tahlil`: kalan ✗'ler yanlış alarm | Opus (ana oturum); tahrîc tablosu: sonnet-yardimci |
+| 2026-12-24 | Tercüme III, 92–100'e ilerledi: `ceviri/28…33` (Hz. Peygamber'in haberi ile âhâd farkı; tâife, edâ emri ve âmiller itirazları; kıble haberi ve küçük yaştaki sahâbînin rivayeti; sahâbe haberlerine diğer itirazlar), okuma dipnotları 45–51. Hadis tahrîci ve 7 kişinin vefat tarihi Şâmile'den (Sahîhayn, Ahmed, Takrîb) doğrulandı. Kullanıcı talimatıyla izah yöntemi değişti: her bloğun ardına geniş izah. İlk iki geniş izah yazıldı (`kitap/cilt1/izah/32…`, `33…`; Hatîb *el-Kifâye*, *el-Fakîh ve'l-mütefakkıh*, Zerkeşî *el-Bahru'l-muhît*'ten 7 yeni defter kaydı). `denetle`: kesin hata yok; `tahlil`: izahta müellife nispet temiz. PDF 232 sayfa + kapak, izah sayfaları görsel olarak incelendi | Opus (ana oturum); sonnet-yardimci haftalık sınırda olduğu için kullanılamadı |
 
 ## Sıradaki adımlar
-Sıra (kullanıcı kararı): **Arapça metin (tamam) → tercüme (sürüyor) → izah.**
-1. Tercümeye III, 92'den devam (4. bab, reddedenlere cevabın sürmesi): "وَأَمَّا قَوْلُهُ: إنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - لَمَّا لَمْ يَجِبْ قَبُولُهُ فِي الِابْتِدَاءِ" (arapca-metin.md yaklaşık 722. satır). Sıradaki okuma dipnotu: okuma45. Yeni hadislerde kaynak `[Eser, no.]` (Şâmile'den doğrula; Müslim için Fuad numarası).
-   Yöntem: Türkçeyi `kitap/cilt1/ceviri/NN-ad.md`'ye yaz (1. satır başlangıç ifadesi, 2. satır bitiş ifadesi, varsa `ayet: s:a@k1-k2` satırları, boş satır, paragraflar), `python3 -I araclar/blok.py kitap/cilt1/arapca-metin.md <dosya> "<TR başlık> | <AR başlık> | Cessâs, *el-Fusûl fi'l-usûl*, III, x–y (Şâmile neşri, kitap nr. 676)"` ile bloğu kur, kitap.md'de `== SON KISIM ==` önüne ekle.
-2. Her parçadan sonra `denetle` + `tahlil`; ✗ satırları ya düzelt ya `sozluk.yaml`'a işle. Kişilere babdaki ilk anışta vefat tarihi (Şâmile'den); İbn Abbâs ve İbn Mes'ûd tarihleri eksik.
-3. 1. cilt III, 109'da biter; sonra `kitap.py yeni kitap/cilt2`, aynı yöntemle III, 113–211.
-4. Tercüme bitince izahlar (her paralel bloğun ardına), `klasik-tercume` § 7 kontrol listesi, kontrol listesini içeren istemle tek bağımsız denetim (opus-danisman), sonra baskı PDF'leri.
+Sıra (kullanıcı kararları): Arapça metin (tamam) → tercüme (sürüyor); **izahlar artık her konu başlığının (paralel bloğun) hemen ardına, geniş olarak** (2026-12-24).
+1. **Eksik izahlar (yeni bloklar):** 28–31 numaralı bloklara (`Hz. Peygamber'in Haberi…`, `Tâife…`, `Edâ Emri…`, `Âmiller…`) geniş izah yaz. İzah metni `kitap/cilt1/izah/NN-ad.md`'de durur; kitap.md'de ilgili `::: paralel` bloğunun kapanış `:::` satırının hemen ardına eklenir. Ölçü: `ornek-cikti/mustasfa/` ve `izah/32…`, `izah/33…` (Ne yapıyor? / Akış / Kilit kavramlar / [tablo] / Neden önemli? / `::: not Sıradaki kısım`). Her atıf `kaynak-defteri.yaml`'a (link + Arapça alıntı + soyleyen/nakil) işlenir.
+2. **Tercümeye III, 100'den devam:** "قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَذَكَرَ أَخْبَارًا أُخَرَ اسْتَدَلَّ بِهَا مُثْبِتُو خَبَرِ الْوَاحِدِ" (arapca-metin.md ~817. satır); ardından Hucurât 49/6 ve Velîd b. Ukbe. Sıradaki dosya `ceviri/34-…`, sıradaki dipnot okuma52. Her yeni blok izahıyla birlikte eklenir. 1. cilt III, 109'da biter.
+3. **Eski bloklara geriye doğru izah:** 1. babın başından itibaren izahı olmayan 26 bloğa (iki bloğun izahı var) aynı ölçüde izah.
+4. Her 2–3 blokta: `denetle`, `tahlil` (izahta müellife nispet bölümü dâhil), PDF (`yap … --bicim pdf --kapak`; izah + paralel çift sayfa mı), görsel kontrol, IS.md, commit/push, Drive.
+5. Sonra 2. cilt (`kitap.py yeni kitap/cilt2`, III, 113–211), aynı yöntemle; bitişte `klasik-tercume` § 7 kontrol listesi, izah kontrol noktalarını da içeren tek bağımsız denetim (opus-danisman), baskı PDF'leri.
 
-**Gelinen yer:** III, 92 (4. bab), "…مِنْ الْآيَةِ الَّتِي ذَكَرَهَا." Sıradaki: "وَأَمَّا قَوْلُهُ: إنَّ خَبَرَ النَّبِيِّ…". Cilt 1'de kalan: III, 92–109. PDF 200 sayfa (2026-12-19).
+**Gelinen yer:** III, 100 (4. bab), "…وَإِنَّمَا أَفْتَى بِهِ." Sıradaki: "وَذَكَرَ أَخْبَارًا أُخَرَ…". Cilt 1'de kalan: III, 100–109. PDF 232 sayfa (2026-12-24).
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?
