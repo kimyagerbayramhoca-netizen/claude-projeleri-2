@@ -45,12 +45,12 @@ Birincisi, vekilin haberi ve zikrettiğimiz diğer şeyler, yani hediye hususund
 
 İkincisi, haber veren elçi olmadığında vekâletten azil haberi gibidir. Ona göre haber verenler, âdil olmasalar da iki erkek ya da bir erkek ve iki kadın olmadıkça ya da haber veren âdil bir erkek olmadıkça bu söz sabit olmaz. Böylece bunda şahitliğin iki vasfından biri, yani sayı ya da adalet şart koşulmuştur.
 
-Efendisine kölesinin işlediği bir cinayet haber verilip de onu azat eden efendi hakkında da aynı şeyi söylemiştir: Kendisine haber verenler âdil olmasalar da iki erkek ya da bir erkek ve iki kadın ya da âdil bir erkek olmadıkça, [diyeti] seçmiş sayılmaz ve diyet ona lâzım gelmez.
+Kölesinin işlediği bir cinayet kendisine haber verilip de köleyi azat eden efendi hakkında da aynı şeyi söylemiştir: Kendisine haber verenler âdil olmasalar da iki erkek ya da bir erkek ve iki kadın ya da âdil bir erkek olmadıkça, [diyeti] seçmiş sayılmaz ve diyet ona lâzım gelmez.
 
 Şahitliklerde asıl, içlerindeki sayıların zikredilen sıralaması üzere Kitab'ın nassının getirdiği şeydir. Zikrettiğimiz vasıflarının bir kısmı sünnetten alınmıştır, bir kısmı icmâdır, bir kısmı da [şer'î] asılların delilleri yönündendir. Bunlar hakkında konuşmamıza gerek yoktur; çünkü bunların usûl-i fıkıhla bir ilgisi yoktur.
 
 Muâmelât haberlerine gelince, bunların kabulünde asıl Allah Teâlâ'nın "Kendi evlerinizden başka evlere, izin alıp ev halkına selâm vermedikçe girmeyin" [Nûr 24/27] sözünden "Eğer size 'Dönün' denirse dönün" [Nûr 24/28] sözüne kadar olan kısımdır. [Allah] önce izin alınmadıkça girmeyi yasaklamış, sonra insanlardan kim olursa olsun [birinin] izniyle onu mubah kılmıştır. Bu da bunda sayının ve haber verenin vasfının dikkate alınmadığına delâlet eder.
 
-Sünnet yönünden ise şudur: "Âişe, Berîre hakkında 'Ona sadaka veriliyor, o da onu [bize] hediye ediyor' diye sorduğunda Peygamber {sav} ona 'O, onun için sadaka, bizim için hediyedir' buyurdu." [Buhârî, no. 1493, 2578; Müslim, no. 1075] Böylece onun "Ona sadaka veriliyor" sözünü kabul etmiştir. Hâlbuki ona sadaka olarak verilen şey daha önce başkasının mülküydü; [Peygamber] sadaka yoluyla onun mülküne geçtiği hususunda onu tasdik etmiştir.
+Sünnet yönünden ise şudur: "Âişe, Berîre hakkında 'Ona sadaka veriliyor, o da bunu [bize] hediye ediyor' diye sorduğunda Peygamber {sav} Âişe'ye 'Bu, onun için sadaka, bizim için hediyedir' buyurdu." [Buhârî, no. 1493, 2578; Müslim, no. 1075] Böylece [Âişe'nin] "Ona sadaka veriliyor" sözünü kabul etmiştir. Hâlbuki [Berîre'ye] sadaka olarak verilen şey daha önce başkasının mülküydü; [Peygamber] bunun sadaka yoluyla ona geçtiği hususunda [Âişe'yi] tasdik etmiştir.
 
 Peygamber'den {sav} şöyle buyurduğu rivayet edilmiştir: "Adamın adama elçisi, onun iznidir." [Ebû Dâvûd, no. 5189]

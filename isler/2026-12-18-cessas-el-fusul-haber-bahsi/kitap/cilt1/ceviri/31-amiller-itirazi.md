@@ -3,7 +3,7 @@
 
 [Bu kimse] şunu da zikretmiştir: Peygamber'in {sav} âmilleri şehirlere göndermesi ve zekât memurlarını sadakalar üzerine görevlendirmesi, haber-i vâhidle amel etmenin gerektiğine delil değildir; çünkü velâyet (görevlendirme) onların nazarında tevâtürle sabit oluyordu.
 
-Hükümlere gelince, bunlar ancak onların sözüyle sabit olur; çünkü hâkimin hükmünü kabul etmek, idaresi altındakilere vâciptir ve onlardan hiç kimsenin onun görüşüne muhalefet etmek için içtihat etmesi sahih değildir.
+Hükümlere gelince, bunlar ancak [âmillerin] sözüyle sabit olur; çünkü hâkimin hükmünü kabul etmek, idaresi altındakilere vâciptir ve onlardan hiç kimsenin hâkimin görüşüne muhalefet etmek için içtihat etmesi sahih değildir.
 
 Ebû Bekir {rh} dedi ki: Hiç kimse, bir kişi Peygamber'den {sav} rivayet ettiğinde onun haber-i vâhidini kabul etmek ile başkasından gelen âhâd haberleri kabul etmek arasında fark gözetmemiştir. Madem o, hâkim "Resûlullah {sav} şöyle hükmetti" ya da "şunu emretti" dediğinde bunun onun haberiyle amel etmeyi gerektirdiğini[^okuma49] kabul etmiştir, o hâlde haber veren diğer kimseler de onun yerindedir.
 

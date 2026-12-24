@@ -13,14 +13,32 @@ AYRI_KELIMELER = {"hala", "ala", "alem", "kar", "adet", "aşık", "hal", "dahi",
                   "amin", "ilah", "evladı", "hakim", "hakime", "yar", "imam", "nasıl", "alim", "hüküm", "şura"}
 SADE = str.maketrans({"â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "Â": "a", "Î": "i", "Û": "u",
                       "’": "'", "‘": "'"})
+TR_BUYUK = str.maketrans({"İ": "i", "I": "ı"})
 KELIME = re.compile(r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîûĀāĪīŪūḤḥṢṣḌḍṬṭẒẓ’']+")
 SAYGI_ELLE = re.compile(r"\((?:s\.?a\.?v\.?|sav|s\.a\.s\.?|a\.s\.m\.?|a\.s\.?|r\.a\.?|c\.c\.?|k\.s\.?|rh\.?a?\.?)\)", re.I)
 METIN_ATIF = re.compile(r"\(\s*([A-ZÂÎÛÇĞİÖŞÜ][\w’'\-âîûāūī]*(?:\s[\w’'\-âîûāūī]+)?)\s+(\d{1,3})\s*/\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?\s*\)")
 
 
+AR_BOZUK = [(ad, re.compile(desen)) for ad, desen in (
+    ("Farsça yâ (ی yerine ي ya da ى)", "[\u0621-\u064A]\u06CC|\u06CC[\u0621-\u0652]"),
+    ("Farsça kâf (ک yerine ك)", "[\u0621-\u0652]\u06A9|\u06A9[\u0621-\u0652]"),
+    ("kelime içinde uzatma çizgisi (tatvîl)", "[\u0621-\u0652]\u0640+[\u0621-\u064A]"),
+    ("görünmez işaret", "[\u0621-\u0652][\u200B-\u200F\u202A-\u202E\u2066-\u2069\uFEFF]+[\u0621-\u0652]"),
+    ("sunum biçimi harf (kopyalanan PDF'den)", "[\uFB50-\uFD3D\uFD50-\uFDCF\uFE70-\uFEFC]"))]
+
+
+def _kucuk(s):
+    return s.translate(TR_BUYUK).lower()
+
+
+def _birlik(s):
+    """Yazım birliği anahtarı: şapkasız, kesmesiz, küçük harfli kelime."""
+    return _kucuk(s).translate(SADE).replace("'", "").replace("-", "")
+
+
 def _sade(s):
-    s = s.lower().translate(SADE).replace("'", "").replace("-", "")
-    return re.sub(r"^(el|es|en|et|er|ez|eş|ed)(?=[a-zçğıöşü])", "", s)
+    """Ad karşılaştırma anahtarı: ayrıca harf-i tarif (el-, en-…) atılır."""
+    return re.sub(r"^(el|es|en|et|er|ez|eş|ed)(?=[a-zçğıöşü])", "", _birlik(s))
 
 
 SURE_SADE = {_sade(ad): i + 1 for i, ad in enumerate(SURELER)}
@@ -65,21 +83,32 @@ def denetle(k):
     gruplar = defaultdict(Counter)
     for m in metinler:
         for w in KELIME.findall(duz(m, k)):
-            if len(w) < 3:
-                continue
-            w2 = w.replace("’", "'")
-            kok = _sade(w2)
-            if kok in AYRI_KELIMELER:
-                continue
-            gruplar[kok][w2 if not w2[0].isupper() else w2] += 1
-    for kok, sayac in gruplar.items():
-        bicimler = {}
+            if len(w) >= 3 and _birlik(w) not in AYRI_KELIMELER:
+                gruplar[_birlik(w)][w.replace("’", "'")] += 1
+    ayri_olabilir = []
+    for sayac in gruplar.values():
+        bicimler, ozel = Counter(), {}
         for w, n in sayac.items():
-            anahtar = w.lower().replace("'", "")
-            bicimler[anahtar] = bicimler.get(anahtar, 0) + n
+            anahtar = _kucuk(w).replace("'", "")
+            bicimler[anahtar] += n
+            ozel[anahtar] = ozel.get(anahtar, True) and w[0].isupper()  # hep büyük harfle: özel ad olabilir (Zeyd b. Sâbit)
         if len(bicimler) > 1:
-            ornek = " / ".join(f"{w} ({n})" for w, n in sorted(bicimler.items(), key=lambda x: -x[1])[:4])
-            bulgular.append(f"yazım birliği: aynı kelime farklı yazılmış → {ornek}")
+            ornek = " / ".join(f"{w} ({n})" for w, n in bicimler.most_common(4))
+            sonda = {w[:-1] for w in bicimler if w[-1] in "iî"}  # dini (dîn+i) / dinî: çoğu ayrı kelimedir
+            if len(set(ozel.values())) > 1 or (len(sonda) == 1 and all(w[-1] in "iî" for w in bicimler)):
+                ayri_olabilir.append(ornek)
+            else:
+                bulgular.append(f"yazım birliği: aynı kelime farklı yazılmış → {ornek}")
+    if ayri_olabilir:
+        bulgular.append("yazım birliği: şunlar ayrı kelime ya da özel ad olabilir, bir kez göz atın → " + "; ".join(ayri_olabilir))
+    # Arapça karakter sağlığı: gözle görülmeyen, aramayı ve dizgiyi bozan harf ve işaretler
+    for no, s in enumerate((k.kaynak_dosya.read_text(encoding="utf-8") if k.kaynak_dosya else "").splitlines(), 1):
+        bozuk = [ad for ad, desen in AR_BOZUK if desen.search(s)]
+        if bozuk:
+            bulgular.append(f"satır {no}: Arapça metinde {', '.join(bozuk)}")
+    # Arapça ile Türkçe arasında sayılabilen farklar (ayrıntısı ve ipuçları: tahlil komutu)
+    from .karsilastir import KESIN, karsilastir
+    bulgular += [f"satır {satir}: {d}: {m}" for _, satir, d, i, m in karsilastir(k)["bulgular"] if i == KESIN]
     # 2) elle yazılmış saygı ifadeleri
     elle = Counter()
     for m in metinler:

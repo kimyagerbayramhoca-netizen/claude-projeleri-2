@@ -13,6 +13,7 @@ Sözlükler: Belâgat, Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid (17
 - Birden çok karşılıkla çevrilen terim: 1
 - Tereddüt işareti: 2
 - İzahta müellife nispet edilip Arapçada karşılığı bulunmayan terim: 0
+- Mekanik karşılaştırma: 0 sayılabilen fark (✗), 0 ipucu (?)
 
 ## Tereddütler
 
@@ -26,6 +27,14 @@ Sözlükler: Belâgat, Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid (17
 Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir karşılık olmadan başka bir karşılıkla çevrilmiş. Bilinçli değilse birini seçin ya da ilk geçtiği yerde ikisini birlikte verin.
 
 - **خالق**: yaratan (2 birim); hâlık (2 birim)
+
+## Mekanik karşılaştırma
+
+Arapça ile Türkçe paragraf paragraf sayılarak karşılaştırıldı. **✗** sayılabilen farktır, hemen bakın. **?** ipucudur: Arapçasını açın, cümle doğruysa dokunmayın; doğal Türkçeyi ipucunu susturmak için bozmayın. Bakılıp doğru bulunanı `sozluk.yaml` içindeki `karsilastirma_tamam` listesine yazın.
+
+### Arapça ile Türkçe arasında: 0
+
+### Türkçe cümle: 0
 
 ## Birim birim
 

@@ -13,6 +13,7 @@ Sözlükler: Fıkıh, Tercih ve şerh kalıpları, Kelâm ve akaid, Mantık, Fı
 - Birden çok karşılıkla çevrilen terim: 3
 - Tereddüt işareti: 0
 - İzahta müellife nispet edilip Arapçada karşılığı bulunmayan terim: 0
+- Mekanik karşılaştırma: 0 sayılabilen fark (✗), 7 ipucu (?)
 
 ## Terim tutarlılığı
 
@@ -21,6 +22,27 @@ Aynı Arapça terim bir yerde bir karşılıkla, başka bir yerde ortak hiçbir 
 - **محدث**: muhaddis (4 birim); muhdes (1 birim); hâdis (1 birim); muhdis (1 birim)
 - **مكروه**: kerâhet (2 birim); mekruh (2 birim)
 - **خاص**: özel (2 birim); hâs (1 birim)
+
+## Mekanik karşılaştırma
+
+Arapça ile Türkçe paragraf paragraf sayılarak karşılaştırıldı. **✗** sayılabilen farktır, hemen bakın. **?** ipucudur: Arapçasını açın, cümle doğruysa dokunmayın; doğal Türkçeyi ipucunu susturmak için bozmayın. Bakılıp doğru bulunanı `sozluk.yaml` içindeki `karsilastirma_tamam` listesine yazın.
+
+### Arapça ile Türkçe arasında: 2
+
+| | Yer | Satır | Denetim | Bulgu |
+|---|---|---|---|---|
+| ? | Bu İlmin Mertebesi ve İlimlere Nispeti ¶8 | 177 | istisna | إلا 1, Türkçede karşılığı 0: إلا وله مباد تؤخذ مسلمة بالتقليد… |
+| ? | Bütün Kısımların Dört Kutbun Altına Girmesi ¶9 | 326 | olumsuzluk | olumsuzluk Arapçada en az 2, Türkçede 1: لا مجال للاجتهاد فيه… |
+
+### Türkçe cümle: 5
+
+| | Yer | Satır | Denetim | Bulgu |
+|---|---|---|---|---|
+| ? | Kitabın Başı | 50 | uzun cümle | 51 kelime “Kitabın başında önce usûl-i fıkhın anlamını, tarifini (hadd) ve…” |
+| ? | Usûl-i Fıkhın Tarifi ¶3 | 94 | zamir | 2 zamir (o 2); kime döndüğü belli mi? “Zira fıkıhtan olan ilm-i hilâf da hükümlerin delillerini ve…” |
+| ? | Usûl-i Fıkhın Tarifi ¶4 | 96 | zamir | 4 zamir (onda 1, bunu 1, bunlar 2); kime döndüğü belli mi? “Bilakis onda Kitap, Sünnet ve icmâ aslına, bunların sıhhat…” |
+| ? | Bu İlmin Mertebesi ve İlimlere Nispeti ¶3 | 167 | isim-fiil | 6 isim-fiil (-ması, -dığı) art arda “Sonra kadîme bakar ve onun çoğalmadığını, hâdislerin bölündüğü gibi…” |
+| ? | Bu İlmin Mertebesi ve İlimlere Nispeti ¶4 | 169 | uzun cümle | 47 kelime “Sonra fiilin aslının O’nun hakkında caiz olduğunu; âlemin O’nun…” |
 
 ## Birim birim
 

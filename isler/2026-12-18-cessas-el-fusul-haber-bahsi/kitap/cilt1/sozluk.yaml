@@ -57,7 +57,7 @@ terimler:
     tur: kalip
   - ar: [علة, عله, العلة]
     tr: [illet, gerekçe, sebep, sebebi, gerekçeleri]
-    tanim: 'Haber bahsinde çoğunlukla sözlük anlamıyla "sebep" (ör. gökteki bulut gibi engel); kıyas illeti anlamında geçmez.'
+    tanim: 'Bir şeyi doğuran ya da engelleyen sebep; "illet" diye çevrilir. "بالسماء علة" (gökte bulut gibi bir engel) geçişinde "sebep" denir.'
     tur: terim
   - ar: [رؤيه, رؤية]
     tr: [görme, görülme, görülmesi]
@@ -67,3 +67,47 @@ terimler:
     tr: [âm, genel, âmmî]
     tanim: 'Usûlde "âm" (umûmî lafız); "el-âmmî" ise âlim olmayan kişi (âmmî).'
     tur: terim
+# Mekanik karşılaştırmanın (tahlil) bakılıp doğru bulunan ipuçları (2026-12-24). Kelimeler metinde durdukça yeniden sorulmaz.
+karsilastirma_tamam:
+  - olumsuzluk: "çokluğu herkesçe bilinen benzeri şeyler"          # مما لا يخفى كثرة
+  - niceleme: "temyiz gücü olanla olmayan bu konuda ayrılmaz"       # سائر الناس: "insanlardan"
+  - hasr: "Bu hususta en fazla söylenebilecek şey şudur"            # وإنما أكثر ما فيه
+  - hasr: "bilgisi ancak selefin icmâının ona destek olması"        # iki إنما, biri "yoluyla değil, … sebebiyle"
+  - olumsuzluk: "hâlbuki onlar bilgi ve kesinlik üzere değil"       # iki olumsuz tek "değil" ile
+  - hasr: "topluluğun tamamının değil sonuncu tek kişinin sözü"     # إنما … دون
+  - niceleme: "sayının da adaletin de dikkate alınmadığı"           # جميعا: "da … da"
+  - olumsuzluk: "nazar ve istidlâl etmeyen kimse"                   # iki لم tek "etmeyen" ile
+  - istisna: "Hangisi olduğunu belli olarak bilmesek de"            # okuma61
+  - saygı: "mertebesi Peygamber'in"                                 # aynı cümlede ikinci anış, bilerek
+  - istisna: "bize yalnız iki kişinin haberi nakledilmiş olsa bile" # إنما: "aslında"
+  - hasr: "ya Peygamber'den s a v başkası aracılığıyla ya da"       # إنما: "ya … ya da"
+  - zamir: "Bu hususta yardımı Allah'tan dileriz"
+  - uzun cümle: "Dünyada Mekke'nin, Medine'nin ve Horasan'ın bulunduğunu"
+  - isim-fiil: "İnkâr ettiği şeyin öyle bir şey olduğu ortaya konur"
+  - uzun cümle: "Bu sebeple zikrettiğimiz vasıfta gelen ve"
+  - zamir: "Bozuk mezheplerden birine inanmaya gelince"
+  - zamir: "orada bulunan bir adama bunu yaptığını görünce"
+  - zamir: "âyetini indirinceye kadar böyle sürdü"
+  - zamir: "Eğer bunu ilk nakledenler, Mesîh'in öldürülüp asıldığı zannında"
+  - uzun cümle: "Eğer bunu ilk nakledenler, Mesîh'in öldürülüp asıldığı zannında"
+  - zamir: "Allah katından olduğu doğru delillerle sabit olan"
+  - uzun cümle: "mestler üzerine meshin benzerleri şunlardır"
+  - uzun cümle: "Haber-i vâhidin zarûrî bilgi gerektirdiğini söyleyen kimse ise"
+  - isim-fiil: "Haber-i vâhidin zarûrî bilgi gerektirdiğini söyleyen kimse ise"
+  - uzun cümle: "kendiliğinden bilgi gerektiriyorsa şöyle olması gerekirdi"
+  - isim-fiil: "kendiliğinden bilgi gerektiriyorsa şöyle olması gerekirdi"
+  - uzun cümle: "aleyhine bir hakka şahitlik ettiklerinde adaletleri dikkate alınmamalı"
+  - uzun cümle: "evden çıkan yaşlı kadına soru soran bu kimseye"
+  - isim-fiil: "topluluğun tamamının değil sonuncu tek kişinin sözü"
+  - zamir: "Eğer bunu ayrı ayrı haber vermişlerse"
+  - zamir: "böyle şeyleri gizlemenin ağır gelmesini"
+  - zamir: "Bunun benzerini gizlemek mümkün olsaydı"
+  - uzun cümle: "Kur'ân'ın bir haber vereni haberinde tasdik ederek inmesine gelince"
+  - uzun cümle: "Kölesinin işlediği bir cinayet kendisine haber verilip de"
+  - zamir: "Âişe, Berîre hakkında"
+  - zamir: "O'nun hükmünün açıklanmış olacağını haber vermektedir"
+  - zamir: "haber onlarla tevâtür derecesine ulaşsın ve onların haberiyle"
+  - uzun cümle: "Tek tek kişilerin pek çok hükümdeki rivayetlerinin"
+  - zamir: "Mescid-i Kıbleteyn ve şarabın haram kılınması meselesi hakkında"
+  - zamir: "Çünkü o içki, haberi işitmeden önce onların malı idi"
+  - zamir: "Dahhâk Ömer'e bunun meşhur bir kıssada"
