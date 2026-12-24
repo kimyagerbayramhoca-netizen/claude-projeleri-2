@@ -562,6 +562,42 @@ Mecûsîlere gelince, onların Zerdüşt'ün alâmetleri hakkında iddia ettikle
 Zerdüşt'ün, Allah'ın mülkünde O'nunla mücadele eden bir zıddı bulunduğu sözü ve ona nispet ettikleri, Allah Teâlâ'nın peygamberlerinin inanmayacağına dair akli delillerin kâim olduğu çirkin ve hayâsızca şeyler sebebiyle, onun yalancı ve hurafeci olduğunu ve Allah Teâlâ'nın onun eliyle mûcizeler göstermeyeceğini anladık.
 :::
 
+::: izah Mesîh ve Zerdüşt Haberleri: Cevabın Tamamı
+### Ne yapıyor?
+Cessâs, kalabalık toplulukların yalan bir haberde birleştiğine örnek gösterilen iki haberi bitirir. Mesîh haberinde ikinci ve daha derin bir cevap verir: Nakledenler yalan üzerinde anlaşamayacak bir topluluk olsa bile, haberleri en fazla "öldürülmüş ve asılmış bir şahıs gördük" bilgisini verir; o şahsın Mesîh olduğunu ise kesin olarak bildirmez. Çünkü gördükleri şeyin dayanağı bir benzerliktir ve benzerlik zan doğurur. Zerdüşt haberinde ise bir dinî haberin küçük bir zümreden çıkıp güç ve gelenekle nasıl yayıldığını adım adım anlatır.
+
+### Akış
+1. **Varsayım üzerine cevap:** Mesîh'in öldürülüp asıldığını nakledenler, yalan üzerinde anlaşamayacak bir topluluk olsa bile, gördükleri şey öldürülmüş ve asılmış bir şahıstır. Bu kadarı doğrudur ve bize de bilgi verir. Ama o şahsın Mesîh mi başkası mı olduğu kesin değildir; çünkü Allah, göz açıp kapayıncaya kadar Mesîh'in sûretinde bir şahıs yaratmaya kadirdir.
+2. **Rivayet:** Yahudiler onu aramaya geldiğinde Mesîh arkadaşlarına, kimin onun benzerliğini üzerine alıp öldürülmeyi ve karşılığında cenneti seçeceğini sormuş, biri bunu seçmiştir.
+3. **İlke:** Haberin aslı kesinliğe ve zarûrî bilgiye değil zanna dayanıyorsa, nakledenler kalabalık olsa da bilgi vermez. Bilgi gerektiren haberin şartı, haber verenlerin zarûrî olarak bildikleri bir şeyi görmüş olmalarıdır.
+4. **İtiraz:** Bir peygamberin benzerliği, bakan onu ayırt edemeyecek şekilde başkasının üzerine nasıl bırakılır?
+5. **Cevap:** Peygamberlerin zamanlarında âdetlerin değişmesi ve bozulması mümkündür. Cebrâil Dihye el-Kelbî sûretinde görülürdü; İblîs bir defa Necidli bir ihtiyar, bir defa da Sürâka b. Mâlik sûretine girmiştir. Bunlar peygamberlerin zamanı dışında mümkün değildir. Peygamber {sav} zamanında Dihye sûretinde birini gören, onun Dihye olduğuna kesin hüküm veremez; Cebrâil olabileceğini de hesaba katmalıdır.
+6. **Kur'ân'ın beyanı:** Doğru şahitlerle Allah katından olduğu sabit olan Kur'ân "Onu öldürmediler ve onu asmadılar, fakat onlara [başkası] ona benzetildi" [Nisâ 4/157] deyince, haberin aslının bu yönlerden biri üzere cereyan ettiği anlaşılmıştır.
+7. **Zerdüşt haberinin doğuşu:** Mecûsîlerin Zerdüşt'e nispet ettikleri alâmetler kadın ve çocukların anlattığı hurafeler gibidir. En büyüğü, hükümdarın atının ayaklarını onun karnına sokup çıkardığı, atın da sağlam hâline döndüğüdür. Bu haberin dayanağı hükümdar ve yakın adamlarıdır; bunların yalanda anlaşması mümkündür.
+8. **Yayılışı:** Hükümdar, Zerdüşt'ün şerîatının rükünlerinden birinin hükümdarlara itaat ve onları yüceltmek olması şartıyla onunla anlaştı. Haberi yakınlarına söyledi, onlar kabul etti ve haber yayıldı. Sonra insanları kılıçla bu dine girmeye zorladı. Zamanla küçük onunla büyüdü, büyük onunla ihtiyarladı; buna alıştılar. Dini sahiplenenler onu ilaveler yaparak naklettiler. Fars hükümdarları zamanında ilimler belli bir zümreye mahsustu; insanlar bu haberleri ancak o zümreden alabiliyordu.
+9. **Aklî delil:** Zerdüşt'ün, Allah'ın mülkünde O'nunla mücadele eden bir zıddı olduğu sözü ve ona nispet edilen çirkin şeyler sebebiyle, onun yalancı olduğu ve Allah'ın onun eliyle mûcize göstermeyeceği bilinir.
+
+### Kilit kavramlar
+- **{lugat:Haberin dayanağı|haber verenlerin bilgisinin kaynağı: görme mi, zan mı}:** Cessâs'a göre kalabalık bir topluluğun haberinin değeri, haber verenlerin sayısından önce, bildirdikleri şeyi nasıl bildiklerine bağlıdır. Gördükleri şey bir benzerlikten ibaretse, kalabalık bir topluluk da yalnızca kendi zannını nakletmiş olur (metin).
+- **{lugat:Âdetin bozulması|Allah'ın cârî kıldığı düzenin olağanüstü bir hâlde değişmesi}:** Bir önceki kısımda tevâtürün dayanağı olarak sunulan "âdet", burada sınırıyla birlikte görünür: Âdet peygamberlerin zamanında bozulabilir. Cessâs bunun örneklerini Cebrâil'in Dihye sûretine, İblîs'in de başka sûretlere girmesinde bulur ve bunu peygamberlerin zamanına has kılar (metin).
+- **{lugat:Zümreye mahsus bilgi|bir haberin yalnız belirli bir sınıfın elinde bulunması}:** Zerdüşt haberinin tevâtüre ulaşamamasının bir sebebi de budur: Haber, yalan üzerinde anlaşması mümkün tek bir zümreden yayılmıştır. Sonraki nesillerin kalabalığı bu ilk darlığı gidermez (metin).
+
+### İki haberin zaafı
+| Haber | İlk dayanak | Zaafın yeri |
+|---|---|---|
+| Mesîh'in öldürülmesi | Onu öldürmeyi üstlenen az sayıda kişi ve onlara Mesîh'i gösteren Yehûzâ | Görülen şahsın Mesîh olduğu zanna dayanır; Allah ona benzeyen bir şahıs yaratmaya kadirdir. |
+| Zerdüşt'ün alâmetleri | Hükümdar ve yakın adamları | Haber anlaşmaya açık bir zümreden doğmuş, güç ve gelenekle yayılmıştır; iddianın kendisi de akla aykırıdır. |
+
+### Neden önemli?
+**Aynı iki örneğe kelâmcıların cevabı.** Bâkıllânî, Hıristiyanların Mesîh'in öldürülüp asıldığını naklettikleri itirazına iki cevap aktarır. Birincisine göre bu nakil dört havârîye dayanır ve dört kişinin yalan söylemesi mümkündür. İkincisine göre onlar ve öncülleri, bir şahsın öldürülüp asıldığını haber vermekte doğrudur; ama onun Mesîh olduğunu vehmetmişlerdir, çünkü öldürülenin sûreti değişir ve onun hakkında şüphe doğar. Bâkıllânî'nin vardığı ilke Cessâs'ınkiyle aynıdır: Haber, nakledenler haber verdikleri şeyi zarûrî olarak bilmedikçe ve şüphe ortadan kalkmadıkça bilgi gerektirmez (Bâkıllânî, *Temhîdü'l-evâil*, s. 203). Zerdüşt hakkında ise Bâkıllânî iki ihtimal zikreder: Ya bu alâmetler aslında âhâddan alınmıştır, ya da Zerdüşt sâdık bir peygamberdi ve Mecûsîler, ona ikilik (tesniye) inancını nispet ederek onun hakkında yalan söylemişlerdir (Bâkıllânî, *Temhîdü'l-evâil*, s. 203). *Bize göre* burada Cessâs ile Bâkıllânî ayrılır: Cessâs, Zerdüşt'e nispet edilen sözlerden hareketle onun yalancı olduğunu kesin olarak söyler; Bâkıllânî ise o sözlerin ona sonradan nispet edilmiş olabileceğini hesaba katar. Ancak ikisi de tevâtür bakımından aynı noktada buluşur: Haberin aslı tevâtür vasfında değildir.
+
+**Hanefî usûlünde.** Pezdevî de Yahudilerin haberinin âhâda döndüğünü söyler: Mesîh'in yanına girenler yedi kişiydi; asılmış birinin sûreti değiştiği için âdeten iyice incelenmez; üstelik Allah'ın anlattığı gibi onun benzerliği arkadaşlarından birinin üzerine bırakılmıştır. Şârih Abdülazîz el-Buhârî, Zerdüşt'ün iki ezelî asıldan gönderildiğini iddia ettiğini, bu iddianın aklî ve kesin delillerle bâtıl olduğunu söyler. Ona göre böyle açıkça bâtıl bir iddia sahibinin elinde olağanüstü bir şey görülse bile bu, bir istidrâc olabilir ve iddiasının doğruluğuna delâlet etmez (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 366). *Bize göre* bu, Cessâs'ın son cümlesiyle aynı yere varan farklı bir yoldur: Cessâs, Allah'ın böyle birinin eliyle mûcize göstermeyeceğini söyler; Buhârî ise olağanüstü bir şey görülse bile onun delil olmayacağını. İkisi de, iddianın akılla bâtıl olduğunun bilinmesini, nakledilen haberlerden önce gelen bir ölçü sayar.
+
+::: not Sıradaki kısım
+Cessâs, haberin dinde hüccet oluşunun dayanağını ve tevâtür bilgisinin neden zarûrî olduğunu açıklar.
+:::
+:::
+
 ::: paralel Haberin Hüccet Oluşu ve Tevâtür Bilgisinin Zarûrî Oluşu | الإخبار بالكذب عن شيء واحد | Cessâs, *el-Fusûl fi'l-usûl*, III, 46–48 (Şâmile neşri, kitap nr. 676)
 فَإِنْ قَالَ قَائِلٌ: كَيْفَ يَكُونُ الْإِخْبَارُ حُجَّةً وَالْمُخْبِرُونَ بِهَا هُمْ الَّذِينَ تَوَلَّوْهَا، وَمَتَى شَاءُوا اخْتَرَعُوهَا، وَأَخْبَرُوا بِهَا، وَإِنَّمَا الْحُجَّةُ فِيمَا يَعْجِزُ الْخَلْقُ عَنْهُ، فَأَمَّا مَا كَانَ فِي مَقْدُورِهِمْ وَيُمْكِنُهُمْ اخْتِرَاعُهُ وَالْإِخْبَارُ بِهِ كَيْفَ شَاءُوا، فَإِنَّهُ غَيْرُ مَوْثُوقٍ بِهِ وَلَا حُجَّةَ فِيهِ.
 
@@ -604,6 +640,50 @@ Ayrıca ona dair bilgi kesbî olsaydı, bu haberler işitildiği hâlde diğer k
 Ebû Bekir dedi ki: Zikrettiğimiz bu [açıklamalar], doğruluğunu zarûrî olarak bildiğimiz tevâtürü ispat eden yeterli bir özettir.
 :::
 
+::: izah Haber Neden Hüccettir ve Tevâtür Bilgisi Neden Zarûrîdir?
+### Ne yapıyor?
+Cessâs, tevâtür bahsinin ilk bölümünü iki meseleyle kapatır. Birincisi hüccetin kaynağıdır: Haberi insanlar söyler ve diledikleri gibi uydurabilirler; o hâlde haber nasıl Allah'ın kulları üzerinde bir hüccet olabilir? İkincisi bilginin türüdür: Tevâtürle hâsıl olan bilgi zarûrî midir, yoksa nazar ve istidlâlle kazanılan (kesbî) bir bilgi mi? Cessâs birincisinde hücceti haberin kendisine değil, Allah'ın haber verenlerde cârî kıldığı âdete bağlar; ikincisinde bilginin zarûrî olduğunu üç delille savunur.
+
+### Akış
+1. **Birinci itiraz:** Haber verenler, haberi yapanların ta kendileridir; diledikleri zaman uydurup haber verirler. Hüccet ise yaratılmışların âciz kaldığı şeyde olur; insanların gücü dâhilindeki şeyde hüccet olmaz.
+2. **Cevap:** Haberler, haber oldukları için bilgi gerektirmez. Bilgi, haberlere haber verenlerin fiilinden olmayan, Allah'ın koyduğu hâller eşlik ettiğinde hâsıl olur: Allah onların sebeplerini farklı kılmış ve gördüklerini söyledikleri bir şeyde hakikati olmayan bir haberin onlardan çıkmasının imkânsızlığını âdet olarak cârî kılmıştır. Hüccet bu yöndendir.
+3. **İkinci itiraz:** Yalan uydurmak her biri için mümkünse, hepsinin aynı haberi vermesi onların yalan söylemediğinden bizi emin kılmaz.
+4. **Cevap (tecrübe):** Bu hüküm görünen âlemden ve insanların hâllerinin sınanmasından alınır. Âdetler cârî iken, vasfedilen toplulukların gördükleri belirli bir şeyde yalan uydurmasının imkânsız olduğu görülmüştür; aynı âdete göre tek kişinin yalanı mümkündür. Her iki hükümde de âdet esas alınmıştır.
+5. **Cevap (çokluk ile azlığın farkı):** Çokluğun hükmü azlığınki gibi olsaydı, alfabenin her harfini söyleyebilen kimsenin Kur'ân'ın nazmında ve tertibinde bir benzerini getirebilmesi; İmruülkays'ın şiirindeki her kelimeyi söyleyebilenin onun kasidelerinin benzerini söyleyebilmesi; bir tahmininde isabet edenin bütün tahminlerinde isabet edebilmesi gerekirdi. Bunların olamayacağı zarûrî olarak bilinir.
+6. **Kesbî diyenler:** Bazıları, mütevâtir haberlerin doğruluğunun bilgisinin zarûrî değil {lugat:kesbî} olduğunu söyler.
+7. **Zarûrî olduğunun delilleri:**
+   - Ayırt etme gücü olan yetişkinle çocuklar bu bilgide eşittir; çocukken dedelerimizin ve atalarımızın varlığını şimdi bildiğimiz gibi biliyorduk.
+   - Bu bilgi kesbî olsaydı, ona istidlâl etmeyen bazı kimselerin onu bilmemesi mümkün olurdu; çünkü bilinme yolu istidlâl olan şeyi istidlâl etmeyen bilmez.
+   - Kesbî olsaydı, diğer kesbî bilgilerde olduğu gibi bu haberler işitildikten sonra da onda ihtilaf ve şüphe mümkün olurdu. Böyle bir şey görülmez; bunları inkâr eden, duyusuyla algıladığı şeyi inkâr eden gibidir.
+8. **Sonuç:** Cessâs bunların, doğruluğu zarûrî olarak bilinen tevâtürü ispat için yeterli bir özet olduğunu söyler.
+
+### Kilit kavramlar
+- **{lugat:Hüccet|kulların aleyhine ya da lehine bağlayıcı delil}:** İtirazcı, hücceti mûcize gibi yalnız insanların âciz kaldığı şeylerde arar. Cessâs ise haberde hüccetin kaynağını, insanların değil Allah'ın fiili olan bir âdete, yani haber verenlerin sebeplerinin farklı kılınmasına bağlar. Böylece haberin hücceti de, nihayetinde, kulların gücü dışındaki bir şeye dayanmış olur (metin).
+- **{lugat:Görünen âlem (şâhid)|duyularla ve tecrübeyle bilinen dünya}:** Cessâs, kalabalığın yalan söyleyemeyeceği hükmünü aklî bir zorunluluktan değil, görünen âlemde insanların hâllerinin sınanmasından çıkarır. Aynı ölçü tek kişinin yalanının mümkün olduğunu da gösterir (metin).
+- **{lugat:kesbî}:** Nazar ve istidlâlle kazanılan bilgi. Cessâs'ın delillerinin ortak noktası şudur: Kesbî bilgi, istidlâl gücüne ve istidlâl edip etmemeye bağlıdır; tevâtür bilgisi ise çocukta da istidlâl etmeyende de bulunur.
+
+### Bütün ve parçaları
+*Bize göre* Cessâs'ın ikinci itiraza verdiği cevabın özü, bir bütünün hükmünün parçalarının hükmünden farklı olabileceğidir. Tablo bunu Cessâs'ın kendi örnekleriyle gösterir:
+
+| Parçalar tek tek mümkün | Bütünü mümkün değil |
+|---|---|
+| Her harfi söylemek | Kur'ân'ın nazmında bir benzerini getirmek |
+| İmruülkays'ın her kelimesini söylemek | Onun kasidelerinin benzerini söylemek |
+| Bir tahminde isabet etmek | Bütün tahminlerde isabet etmek |
+| Her bir kişinin yalan söylemesi | Büyük bir topluluğun anlaşmadan aynı yalanı söylemesi |
+
+### Neden önemli?
+**Karşı görüşün kendi delilleri.** Semerkandî, tevâtürün kesin bilgi verdiğini söyleyenlerin kendi aralarında ayrıldığını aktarır: Çoğunluğa göre bu bilgi zarûrîdir; Ka'bî ise onun istidlâlî bir bilgi olduğunu söylemiştir, bu da Mu'tezile'nin sonrakilerinden bazılarının görüşüdür. Semerkandî, tevâtürün hiç bilgi vermediği görüşünü ise Nazzâm'a nispet eder ve delillerini sayar: Yahudilerin Mesîh'in öldürüldüğünü, Mecûsîlerin de Zerdüşt'ün atının ayaklarını karnına soktuğunu tevâtürle nakletmesi; ve şu aklî delil: "Mütevâtir haber, bir araya gelmiş âhâd haberlerden başka bir şey değildir; her birinin haberi tek başına ihtimallidir ve bilgi gerektirmez; bir araya gelince de ihtimal kalkmaz" (Semerkandî, *Mîzânü'l-usûl*, s. 424). Bu, Cessâs'ın bu kısımdaki ikinci itirazının neredeyse aynısıdır; önceki iki kısımda cevapladığı Mesîh ve Zerdüşt örnekleri de aynı listededir. *Bize göre* Cessâs'ın harfler ve İmruülkays örnekleri, tam bu "parçalar ihtimalliyse bütün de ihtimallidir" akıl yürütmesine yöneliktir.
+
+**Hanefî usûlünde aynı açıklama.** Debûsî de tevâtürün bilgi verişini Cessâs'ınkine çok yakın bir açıklamayla temellendirir: Allah insanları farklı himmetler üzere yaratmıştır; onlardan bir söz ya da fiil tek bir yol üzere çıkmaz, çünkü farklı illetlerden doğan olayların farklı olması kaçınılmazdır. Bu yüzden onlar aynı haberi verdiklerinde, bu haberin kendi uydurmaları olmadığı, onları bir araya getiren bir asıldan, yani ya uydukları bir işitmeden ya da yaptıkları bir anlaşmadan geldiği bilinir; anlaşma ihtimali ortadan kalkınca geriye işitme kalır (Debûsî, *Takvîmü'l-edille*, s. 208). Cessâs'ın "sebeplerin ve illetlerin farklılığı" ilkesi, bu şekilde sonraki Hanefî usûlünde de tevâtürün temel açıklaması olarak kalmıştır.
+
+**Ölçünün tersinden kullanılışı.** Cessâs'ın üçüncü delili, yani "kesbî olsaydı onda ihtilaf ve şüphe olurdu" sözü, sonraki usûlde ters yönden de kullanılmıştır. Gazâlî şu soruyu ele alır: Biri, "Bu bilgi zarûrî olsaydı onun zarûrî olduğunu da zarûrî olarak bilirdik ve onda ihtilaf tasavvur edilmezdi" diyerek tevâtür bilgisinin zarûrî olmadığına istidlâl etse, bu istidlâl sahih midir? Gazâlî'nin cevabı "zarûrî" ile neyin kastedildiğine bağlıdır: Zarûrî, insanın kendini ona mecbur bulduğu bilgi ise, buna mecbur olduğumuzu kendimizde zarûrî olarak biliriz. Aracısız hâsıl olan bilgi kastediliyorsa, bir bilginin bu türden olduğunu tanımak düşünmeye muhtaç olabilir ve onda şüphe doğabilir; tıpkı insanın bir şeye kesin olarak inanıp da bu inancının gerçek bir bilgi olup olmadığında tereddüt edebilmesi gibi (Gazâlî, *el-Mustasfâ*, s. 107). *Bize göre* bu ayrım, Cessâs ile tevâtür bilgisini kesbî sayanlar arasındaki ihtilafın bir kısmının ıstılaha dayandığını gösterir. Cessâs'ın delilleri bu bilginin herkeste ve düşünmeden bulunduğunu ispat eder; ama bilginin zihinde hazır bulunan hiçbir öncüle dayanmadan hâsıl olduğunu ispat etmek ayrı bir iddiadır. Gazâlî'nin "bu bilginin zarûrî diye adlandırılıp adlandırılmayacağı ıstılaha göre değişebilir" sözü de buna işaret eder.
+
+::: not Sıradaki kısım
+Cessâs, tevâtürün ikinci kısmına geçer: doğruluğu zarûrî olarak değil, istidlâlle bilinen mütevâtir haber.
+:::
+:::
+
 [^okuma14]: Neşirde "وَخَبَرُ إنَّ الْعَادَةُ" şeklindedir; ibare bozuk görünüyor. "وَجَرَتْ بِهِ الْعَادَةُ" (âdetin cereyan ettiği şey) okumasıyla tercüme edilmiştir.
 
 [^okuma15]: Bu paragrafın neşirdeki metni yer yer bozuktur ("وَتَكَلُّمُهُ مِنْ عَرَضِ الْكَلَامِ", "لَوَجَبَ أَنْ يَكُونَ الْمُعْجَمُ الَّذِي يُمْكِنُهُ …", "وَيَنْتَبِهَ مُبْتَدِئًا بِهِ"). Tercüme, delilin açık olan genel akışına göre yapılmıştır: Tek tek mümkün olan şeyin toplu hâlde de mümkün olacağı varsayılırsa, harfleri söyleyebilen herkesin Kur'ân'ın, kelimeleri söyleyebilen herkesin İmruülkays'ın şiirinin benzerini getirebilmesi gerekirdi.
@@ -644,6 +724,43 @@ Bu, recm gibidir. Bir topluluk onu Allah Teâlâ'nın "Zina eden kadın ve zina 
 Îsâ b. Ebân {rh} dedi ki: Üçüncü vecih, nâsihini bilmediğimiz, ümmetin onlarla amel etmekte ihtilaf ettiği ve tevile ihtimali bulunan muhtelif haberlerde rivayet edilendir. Hayzın en azı ve en çoğu hakkındaki ihtilafları, Allah Teâlâ'nın "Eğer onun kardeşleri varsa" [Nisâ 4/11] sözü hakkındaki ihtilafları gibi: Bazıları "Kardeşler üçten az olmaz", diğerleri "İki [kişidir]" demiştir. [Namazın kısaltılmasında] yolculuğun miktarı hakkındaki ihtilafları ve buna benzeyenler de böyledir. Bunun yolu re'y içtihadıdır; bunda hata eden günahkâr olmaz ve sapıklığa düşmez.
 
 Ebû Bekir {rh} dedi ki: Îsâ'nın burada haberlerin gerektirdiği hükmün mertebelerini taksim ederken zikrettiği şey, tevâtür haberi hakkında ondan naklettiğimiz, tevâtürün tek kısım olduğu ve zarûrî bilgi gerektiren haber olduğu görüşüne aykırı değildir. Çünkü ona göre recm haberi bilgiyi tevâtür yoluyla değil, ümmetin selefiyle halefiyle onunla amel etmesi sebebiyle gerektirmiştir; Hâricîler [bu hususta] muhalif sayılmaz. Yani bu haberlerin vücûbunun bilgisi, selefin icmâının ona destek olması sebebiyle gerekir. Mestler üzerine mesh haberini ve sarf haberini bundan aşağı saymıştır. Çünkü selefe karşı muhalefeti dikkate alınan bir topluluk bu ikisine muhalif görüşe gitmiştir. Ancak onların topluluğun rivayet ettiği şeye dönmeleri gerekirdi; bunu terk etmekle hata ettiler, ama sapıklık mertebesine ulaşmadılar.
+:::
+
+::: izah İstidlâlle Bilinen Tevâtür ve Îsâ b. Ebân'ın Üç Mertebesi
+### Ne yapıyor?
+Cessâs, taksiminde mütevâtirin ikinci kısmı olarak andığı "doğruluğu istidlâlle bilinen mütevâtir"i açıklar. Önce bu kısmın Hanefî imamlarında bir dayanağı olduğunu gösterir: Kerhî'nin Ebû Yûsuf'tan naklettiği bir söz bu ayrımı gerektirir. Sonra örneklerini sayar: mestler üzerine mesh, altı sınıfta ribâ, mut'aya izin verilip sonra yasaklanması ve recm haberleri. Ardından Îsâ b. Ebân'ın haberleri, onlara muhalefet edenin hükmüne göre üç mertebeye ayırdığı pasajı uzunca aktarır. Son olarak bu pasajın Îsâ'nın "mütevâtir yalnız zarûrî bilgi verendir" görüşüyle çelişmediğini, Îsâ'ya göre recm haberinin bilgiyi tevâtürden değil icmâdan aldığını söyleyerek gösterir.
+
+### Akış
+1. **Ebû Yûsuf'un sözü:** Kerhî, Ebû Yûsuf'tan şunu naklederdi: Kur'ân'ın sünnetle neshi ancak, mestler üzerine mesh haberi gibi bilgi gerektiren mütevâtir haberle câizdir. Cessâs'a göre bu söz, istidlâlle bilinen bir mütevâtirin varlığını gösterir; çünkü meshin sübûtu hakkında kimse zarûrî bilgi iddia edemez.
+2. **Îsâ'nın görüşü hatırlatılır:** Ona göre mütevâtir yalnız zarûrî bilgi gerektirendir.
+3. **Örnekler:** Altı sınıfta fazlalığın haramlığı, mut'aya izin verilip sonra yasaklanması, recm haberleri ve benzerleri. Bunları önceden anlaşması, yanılması ya da hata etmesi imkânsız bir topluluk nakletmiştir. Durumlarını düşünerek sahih olduklarını biliriz; düşünmeseydik ve istidlâl etmeseydik bize bilgi hâsıl olmazdı.
+4. **İbn Abbâs örneği:** İbn Abbâs altı sınıfta fazlalığı câiz görür ve buna Üsâme'nin "Ribâ ancak veresiyededir" haberiyle karşı çıkardı. Düşünüp haber onun nezdinde tevâtür derecesine ulaşınca görüşünden döndü.
+5. **Îsâ'nın birinci mertebesi:** Terk eden sapıklığa düşer, günahkâr olur, aleyhine bid'at ve hata ile hükmedilir; örneği recm haberidir. Onu Nûr 24/2 âyetiyle reddedenler tekfir edilmez; çünkü Allah'ı ve Resûlü'nü reddetmemiş, nakledenlere muhalefet etmiş ve tevilde hata etmişlerdir.
+6. **İkinci mertebe:** Muhalefet edenin hata ettiğine hükmedilir ve onun için günahtan korkulur, ama sapıklığına hükmedilmez. Örnekleri sarf ve mesh haberleridir; İbn Abbâs sarfa, İbn Abbâs, Âişe ve Ebû Hüreyre de meshe muhalefet etmiştir. Şahit ve yemin haberi ile kasâme de bu mertebede anılır.
+7. **Üçüncü mertebe:** Nâsihi bilinmeyen, ümmetin onunla amelde ihtilaf ettiği ve tevile ihtimali olan muhtelif haberler. Örnekler: hayzın en azı ve en çoğu, "Eğer onun kardeşleri varsa" [Nisâ 4/11] âyetindeki kardeşlerin sayısı, namazın kısaltıldığı yolculuğun miktarı. Bunların yolu içtihaddır; hata eden günahkâr olmaz.
+8. **Cessâs'ın uzlaştırması:** Bu taksim, Îsâ'nın "tevâtür tek kısımdır" görüşüne aykırı değildir. Îsâ'ya göre recm haberi bilgiyi tevâtürden değil, ümmetin selefiyle halefiyle onunla amel etmesinden, yani selefin icmâının desteğinden alır; Hâricîlerin muhalefeti dikkate alınmaz. Mesh ve sarf haberleri bundan aşağıdadır; çünkü muhalefeti dikkate alınan bir topluluk onlara muhalefet etmiştir.
+
+### Kilit kavramlar
+- **{lugat:Kur'ân'ın sünnetle neshi|Kur'ân'daki bir hükmün Peygamber'in sünnetiyle kaldırılması}:** Ebû Yûsuf'un sözü, bu mesele vesilesiyle bir haber türünü tanımlar: Kur'ân'ı neshedebilecek haber, bilgi gerektiren mütevâtirdir. Mesh haberi bu niteliği taşıdığı hâlde zarûrî bilgi vermediğine göre, Cessâs'a göre bilgi gerektiren ama istidlâlle bilinen bir mütevâtir türü vardır (metin).
+- **{lugat:Tadlîl, tahtie ve te'sîm|birini sapıklıkla, hatayla ve günahla nitelemek}:** Îsâ'nın üç mertebesi, haberin kendisine değil, ona muhalefet edenin dinî hükmüne göre kurulmuştur. Aynı taksim, haberlerin bağlayıcılık derecelerinin bir ölçüsüdür (metin).
+- **{lugat:Sarf|altın ve gümüşün birbiriyle ya da kendi cinsiyle peşin mübadelesi}:** İbn Abbâs'ın bu konudaki görüşü ve ondan dönüşü, Cessâs'ın "istidlâlle bilinen mütevâtir"inin örneğidir: Haber ancak İbn Abbâs onun durumunu düşündükten sonra onun nezdinde tevâtür derecesine ulaşmıştır (metin).
+- **{lugat:İcmâın desteği|haberin, ümmetin onunla ameliyle güçlenmesi}:** Cessâs'ın Îsâ'yı yorumlayışının anahtarıdır. Recm haberinin gücü nakledenlerin sayısından değil, ümmetin ona dayanan amelinden gelir (metin).
+
+### Îsâ b. Ebân'ın üç mertebesi
+| Mertebe | Muhalefet edenin hükmü | Örnek | Gerekçe |
+|---|---|---|---|
+| 1 | Sapıklık, günah ve bid'at; tekfir yok | Recm | Selefin icmâı |
+| 2 | Hata ve günahından korkulur; sapıklık yok | Mesh, sarf; şahit ve yemin; kasâme | Selefte dikkate alınan bir muhalefet var |
+| 3 | Günah da sapıklık da yok | Hayız müddeti, kardeşlerin sayısı, sefer mesafesi | İçtihad yeri |
+
+### Neden önemli?
+**Bu ayrımın pratik sonucu: inkâr edenin hükmü.** Semerkandî, meşhur haberi inkâr eden hakkında Hanefîler arasında ihtilaf olduğunu aktarır: Bazı meşâyih onu tekfir eder; Îsâ b. Ebân'dan ise onun sapıklıkla nitelendiği ama tekfir edilmediği rivayet edilmiştir. Semerkandî Îsâ'nın görüşünü doğru bulur ve farkı şöyle açıklar: Mütevâtiri inkâr etmek Resûlullah'ı {sav} yalanlamaktır, çünkü mütevâtir ondan işitilmiş gibidir. Meşhuru inkâr etmek ise, onu kabul eden ikinci nesildeki ulemâyı hataya ve yeterince düşünmemeye nispet etmektir; bu küfür değil, bid'at ve sapıklıktır (Semerkandî, *Mîzânü'l-usûl*, s. 430). Fenârî ise Cessâs'ın görüşünün sonucunu sorgular: Cessâs'a göre bu haber, zarûrî olarak değil ama istidlâlle kesin bilgi verir ve bunun semeresi inkâr edenin tekfiri olmalıdır; oysa Serahsî inkâr edenin ittifakla tekfir edilmediğini söylemiştir, dolayısıyla ihtilafın bir semeresi kalmaz (Fenârî, *Fusûlü'l-bedâyi'*, II, 243). *Bize göre* Cessâs'ın bu kısımda Îsâ'yı yorumlayışı bu eleştiriyi önceden karşılar: Cessâs, recm haberini reddedenin tekfir edilmediğini Îsâ'dan nakleder ve buna itiraz etmez; yani "kesin bilgi verir" demek ile "inkâr eden kâfir olur" demek onun nazarında birbirini gerektirmez.
+
+**Şâfiî tarafından bir itiraz.** Sem'ânî, Debûsî'nin taksimini ve Ebû Bekir er-Râzî'nin, yani Cessâs'ın, meşhuru "tevâtürün iki kısmından biri" saydığını aktarır: Çünkü her ikisinde de bilgiyi içimizde buluruz; birincisi zarûrî olarak, ikincisi istidlâlle (Sem'ânî, *Kavâti'u'l-edille*, I, 396). Ardından kendi görüşünü söyler: Bize göre sahih haber, hadis ehlinin sahih olduğuna hükmettiği haberdir. Bir haberin meşhur mu garîb mi olduğu fakihler arasındaki şöhretine göre bilinmez; nice haber fakihler arasında meşhurdur da hadis ehli onun sahih olduğuna hükmetmez; "Vârise vasiyet yoktur" haberi gibi (Sem'ânî, *Kavâti'u'l-edille*, I, 397). Bu itiraz, Cessâs'ın burada ölçü olarak kullandığı "ümmetin amel etmesi" ile hadisçilerin isnad tenkidi arasındaki temel yöntem farkını gösterir.
+
+::: not Sıradaki kısım
+Cessâs, tevâtürün gerçekleşmesi için belirli bir sayının şart olup olmadığı meselesini ele alır.
+:::
 :::
 
 [^okuma16]: Neşirde "لِأَنَّا لَمْ نَتَأَمَّلْ … لِمَا وَقَعَ لَنَا الْعِلْمُ" şeklindedir. Cevaptaki "لَمَا" şart edatını gerektirdiği için "لِأَنَّا [لَوْ] لَمْ نَتَأَمَّلْ" okumasıyla tercüme edilmiştir.
@@ -708,6 +825,42 @@ Onlardan diğerleri ise şöyle demiştir: Beş ve daha fazla kişinin haberi s�
 Dediler ki: Durum böyle olunca, haber verenler dörtten fazla olduktan sonra, haber veren topluluğun bir kısmının, dört ya da daha az olsalar bile, haber verdiği şeyin bilgisinin hâsıl olması imkânsız değildir.
 :::
 
+::: izah Tevâtürde Sayı Meselesi ve Zina Şahitleri Delili
+### Ne yapıyor?
+Cessâs bu kısımda iki şey yapar. Önce istidlâlle bilinen tevâtüre bir örnek daha ekler: Bir topluluk her biri kendisi hakkında ayrı bir şey haber verdiğinde, hepsinin yalancı olamayacağı, içlerinde doğru söyleyenlerin bulunduğu bilinir. Sonra asıl meseleye geçer: Tevâtür için belirli bir sayı şart mıdır? Ashâbı ve Îsâ b. Ebân bir sayı sınırı koymamıştır. Bir grup ise dört kişinin haberinin asla bilgi vermediğini, çünkü Allah'ın bizi zina şahitlerinin iç yüzünü bilmeden hüküm vermekle mükellef kıldığını söyler. Cessâs bu delili tersine çevirir: Zina şahitlerinin haberinin bilgi vermemesi sayılarının azlığından değil, şahitliğin toplu hâlde ve birbirinden haberdar olarak yapılması şartından, yani önceden anlaşma imkânından kaynaklanır.
+
+### Akış
+1. **İstidlâlle bilinen tevâtürün bir çeşidi:** Bir belde halkının her birinin kendisinin Müslüman olduğunu, ya da büyük bir topluluğun her birinin kendisinin Hıristiyan olduğunu haber vermesi. Açığa vurdukları şeyin aksini gizlemekte birleşemeyecek sayıya ulaştıklarında, içlerinde doğru söyleyen bir topluluk bulunduğu bilinir. Râvilerin her birinin ayrı bir şey rivayet ettiği âhâd haberler de böyledir: Hepsinin yalancı olmadığı bilinir, ama doğru söyleyen diğerlerinden ayırt edilemez.
+2. **Sayı sınırı yoktur:** Ashâbımız tevâtür için bir sayı sınırı koymamıştır; Îsâ da haberi, görüşleri ve himmetleri farklı ve önceden anlaşması mümkün olmayan bir topluluk naklettiğinde onu tevâtür saymıştır.
+3. **Dört kişi görüşü:** Bir grup ilim ehli, dört kişinin haberinin, doğruluğuna başka bir delil yoksa, hiçbir şekilde bilgi vermediğini söyler. Delilleri: Allah bizi, zina şahitliği yapan dört kişinin şahitliğiyle hüküm verirken onların iç yüzü hakkında kesin hüküm vermemekle mükellef kılmıştır; onların yalan söylemesi ya da yanılması mümkündür. Haberlerinin doğruluğu bilinseydi, bu mükellefiyet onunla çelişirdi. Dörtten fazlası ise habere eşlik eden hâllere bağlıdır.
+4. **Cessâs'ın cevabı:** Bu, onların aleyhine delildir. Zina şahitliğinin sıhhat şartı, şahitlerin toplu hâlde ve birbirinden haberdar olarak gelmesidir; bunların benzerlerinin anlaşması mümkündür. On ya da yirmi kişi de toplu hâlde ve birbirinden haberdar olarak gelse, anlaşmaları mümkün görüldükçe bilgi vermez. Cessâs, Bağdat çarşılarının ehlinden yirmi ya da daha fazla kişinin karşılıklı şahitlik için anlaştığını gördüğünü söyler.
+5. **İtiraz:** Dört kişi ayrı ayrı gelse? *Cevap:* Hepsine had vurulur; çünkü şahitliğin şartı toplu hâlde edadır, aksi hâlde iftiracı (kâzif) olurlar. Şa'bî de, Rebîa ve Mudar kadar kişi ayrı ayrı şahitlik etse hepsine had vuracağını söylemiştir.
+6. **İtiraz:** On ya da daha fazla kişi bir ikrara ayrı ayrı şahitlik etse ve bundan bilgi hâsıl olsa, fâsık olsalar da şahitlikleriyle hüküm verilir mi? *Cevap:* Bilginin hâsıl olması imkânsız değildir; ama âdil olmadıkça hükümde dikkate alınmaz. Nitekim hâkim bir hakkı bilir de onunla hüküm veremeyebilir: Görevden önce ya da görev yeri dışında bilmesi, ya da had gerektiren bir şeyi bilmesi gibi. O zaman o da şahitlerden biri gibi olur.
+7. **Şahitlikte sayı:** Haklarda iki kişi ile fazlası, zinada dört kişi ile fazlası eşittir; burada sayının çokluğu dikkate alınmaz.
+8. **Dörtten fazlasını şart koşanların ihtilafı:** Bazılarına göre bilgi hâsıl olduysa, doğru söyleyen ve zarûrî olarak bilen dörtten fazla kişi mutlaka vardır. Diğerlerine göre ise bilgi, beş ve daha fazla kişinin haberi sırasında, içlerinden dört ya da daha az kişinin, hatta bir kişinin doğruluğuyla da hâsıl olabilir; çünkü bilgiyi kalpte yaratan, haber veren değil, âdetini öyle cârî kılan Allah'tır.
+
+### Kilit kavramlar
+- **{lugat:Kendisi hakkında haber|haber verenin kendi inancı ya da hâli hakkında verdiği haber}:** Bir belde halkının her birinin "Ben Müslümanım" demesi, her birinin ayrı bir şey (kendi inancını) haber verdiği bir durumdur. Cessâs'a göre burada tek tek haberlerden hiçbiri kesin değildir; ama hepsinin birden yalan olmadığı istidlâlle bilinir (metin). *Bize göre* bu, sonraki literatürde lafızları farklı haberlerin ortak bir anlamda buluşması diye açıklanan tevâtür türüne yakındır.
+- **{lugat:Toplu hâlde şahitlik|şahitlerin aynı mecliste birlikte şahitlikte bulunması}:** Cessâs'ın cevabının dayanağıdır. Hanefîlere göre zina şahitleri ayrı ayrı gelirse kâzif olur. Bu şart, şahitlerin birbirinden haberdar olmasını gerektirir; bu da önceden anlaşma imkânını açık bırakır (metin).
+- **{lugat:Hâkimin ilmi|hâkimin, şahitlik olmadan, bir davanın konusunu kendi bilgisiyle bilmesi}:** Cessâs, bilginin hâsıl olması ile hükmün buna dayanabilmesinin ayrı şeyler olduğunu bu örnekle gösterir. Bilgi hâsıl olsa bile hüküm, şerîatın koyduğu şartlara (adalet, sayı) bağlıdır (metin).
+
+### Dört kişi meselesi
+| | Dört kişi görüşü | Cessâs |
+|---|---|---|
+| Zina şahitlerinin haberi neden bilgi vermez? | Sayıları dörttür; dört kişinin haberi bilgi vermez. | Toplu hâlde ve birbirinden haberdar olarak gelirler; anlaşmaları mümkündür. |
+| Yirmi kişi toplu gelirse? | (Habere eşlik eden hâllere bağlıdır.) | Anlaşmaları mümkünse yine bilgi vermez. |
+| Sonuç | Dört kişi asla bilgi vermez. | Sayı değil, anlaşma imkânının bulunup bulunmaması ölçüdür. |
+
+### Neden önemli?
+**Aynı delil sonraki usûlde.** Cessâs'ın adını vermeden aktardığı "dört kişi" görüşü, sonraki usûl eserlerinde Kādî Ebû Bekir el-Bâkıllânî'nin görüşü olarak anılır. Rehûnî, Kādî Ebû Bekir'in dört kişinin haberinin bilgi vermekten eksik kaldığını kesin olarak söylediğini, aksi hâlde zina şahitliğinde dört şahidin tezkiyesine gerek kalmayacağını öne sürdüğünü ve beş kişide tereddüt ettiğini aktarır (Rehûnî, *Tuhfetü'l-mes'ûl*, II, 327). İsnevî bu delili şöyle açar: Dört doğru kişinin haberi bilgi verseydi, doğru olan her dört kişinin haberi bilgi verirdi. O zaman zina şahitleri doğruysa onlardan bilgi hâsıl olur ve tezkiyeye gerek kalmaz; bilgi hâsıl olmazsa yalan söyledikleri kesinleşir ve yine tezkiyeye gerek kalmaz. Oysa tezkiye ittifakla vâciptir (İsnevî, *Nihâyetü's-sûl*, s. 261). Cessâs'ın burada aktardığı delil, mükellefiyet üzerinden kurulmuş olmakla birlikte, aynı noktaya dayanır.
+
+**Cessâs'ın cevabı sonraki itirazlarda da yaşar.** İsnevî, Kādî'nin görüşünün iki yönden reddedildiğini aktarır. Birincisi: Tevâtür haberinin ardından bilginin hâsıl olması Allah'ın fiilidir; bu yüzden onun her dört kişide aynı şekilde gerçekleşmesi gerekmez, Allah bilgiyi bir dört kişinin haberinde yaratıp başka birininkinde yaratmayabilir. İkincisi: Rivayet ile şahitlik arasında fark vardır; şahitlik kendine has bir şart gerektirir ve onda, şahitlerin aleyhine şahitlik ettikleri kişiye düşmanlık sebebiyle birleşmeleri uzak değildir (İsnevî, *Nihâyetü's-sûl*, s. 261). Rehûnî de Kādî Ebû Bekir'e karşı aynı farkı daha kısa söyler: Şahitlikte bir araya gelmek, önceden anlaşma ihtimalinin bulunduğu bir durumdur (Rehûnî, *Tuhfetü'l-mes'ûl*, II, 327). *Bize göre* bu iki cevap, Cessâs'ın bu kısımdaki iki düşüncesinin sonraki karşılığıdır: İkincisi Cessâs'ın zina şahitlerinin toplu hâlde gelmesine dayanan cevabıyla, birincisi de bu kısmın sonunda aktarılan "bilgiyi kalpte yaratan, âdetini öyle cârî kılan Allah'tır" görüşüyle örtüşür.
+
+::: not Sıradaki kısım
+Cessâs, haberde bilgi gerektiren belirli bir sayının bulunmadığını kendi delilleriyle gösterir.
+:::
+:::
+
 [^okuma18]: Neşirde "وَلَمْ يَجِدْ أَصْحَابُنَا … عَدَدًا" şeklindedir; bağlam "لَمْ يَحُدَّ" (sınır koymadı) okumasını gerektirir. Aynı paragraftaki "(إذَا أَدْلَى)" ibaresi de açık değildir; "(bir sayıya) ulaştıklarında" diye anlamına göre tercüme edilmiştir.
 
 [^okuma19]: Neşirde "إذْ الْغَلَطُ وَالسَّهْوُ" ve "وَإِنْ أَمْضَيَا الْحُكْمَ" şeklindedir; "أَوْ الْغَلَطُ" ve "وَإِنْ أَمْضَيْنَا" okumasıyla tercüme edilmiştir.
@@ -744,6 +897,50 @@ Biri şöyle derse: Bilgi bazı insanların haberiyle hâsıl olur, bazıların�
 Ona denir ki: "Bu haber sırasında dinleyene bilgiyi yaratmayı üstlenen Allah Teâlâ'dır" sözün, meselenin ta kendisidir ve ihtilafın konusudur. Çünkü biz, haber verenlerden hiçbirinin haberi sırasında Allah'ın dinleyene bilgi yaratmadığını söylüyoruz. O hâlde bunu bazı insanlara has kılıp bazılarına has kılmaman manasızdır. Kaldı ki ona yönelttiğimiz ilzâm yerinde durmaktadır. Çünkü her dinleyen, ancak Allah Teâlâ'nın haber sırasında kendisi için yarattığı bilgiyle hüccete bağlanır: Kendisi için bilgi yaratılmazsa haberin doğruluğuna hükmetmesi gerekmez; yaratırsa doğruluğuna hükmedilir. Bu durumda bunu nazar ve tartışmayla açıklamaya çalışmanın bir anlamı yoktur; her insanın ancak bilmeye zorunlu kılındığı şeyle hükmetmesi gerekir, başkasıyla değil. Bu [görüşe] göre haber verenin haber verdiği şeyi zarûrî olarak bilmiş olup olmamasının bir farkı olmamalıdır. Çünkü haber verilen şeyin doğruluğunun bilgisi, Allah Teâlâ'nın onda yaratacağı şeye bağlıdır. Kaldı ki Allah Teâlâ bize bütün şahitliklerde teenni ile davranmamızı ve onların doğruluğuna kesin hüküm vermememizi emretmiştir. Şahitlerin haberi herhangi bir hâlde zarûrî bilgi gerektirseydi, o hâlde, zarûrî olarak bildiğimiz şeyin doğruluğuna kesin hüküm vermemekle emrolunmamız mümkün olmazdı.
 
 Biri şöyle derse: Tek kişinin haberi ancak kendisine sebepler eşlik ettiğinde ve gözle görmeye dayanarak haber verildiğinde zarûrî bilgi gerektirir. Ona denir ki: Habere eşlik eden sebepler arasında, Peygamber'in {sav} haberlerine eşlik eden ve onu tasdik etmeyi gerektiren sebeplerden daha kuvvetli ve daha sabit bir şey yoktur. Bununla birlikte o, Cebrâil'i {as} gördüğünü, onun kendisine hitap ettiğini, Beytülmakdis'e ve göğe yürütüldüğünü haber verdiğinde, haberinin doğruluğunu ancak istidlâlle bildik.[^okuma22] Dünyada zarûrî bilgi gerektiren tek kişinin haberi bulunsaydı, Peygamber'in {sav} haberi buna haberlerin en lâyığı olurdu. Bunu Peygamber'in {sav} haberlerinde bulamayınca, bu sözü söyleyenin görüşünün batıl olduğunu anladık.
+:::
+
+::: izah Sayı Sınırı Yoktur; Tek Kişinin Haberi Zarûrî Bilgi Vermez
+### Ne yapıyor?
+Cessâs, sayı meselesinde kendi görüşünü ortaya koyar ve onu, karşı uçtaki bir görüşe karşı savunur. Kendi görüşü şudur: Bilgi veren haberin belirli bir sayısı yoktur; ama az sayının haberiyle bilginin hâsıl olmadığı, önceden anlaşması mümkün olmayan çok sayının haberiyle ise hâsıl olduğu tecrübeyle kesin olarak bilinir. Karşı uçtaki görüş ise tek bir kişinin haberinin de zarûrî bilgi verebileceğidir. Cessâs bu görüşü iki ihtimale ayırır ve her birinin şerîatın kurduğu muhakeme düzenini (beyyine, yemin, liân, şahitlerin adaleti) anlamsız kılacağını gösterir. Son olarak, habere eşlik eden sebeplerin en kuvvetlisinin Peygamber'in {sav} haberine eşlik ettiğini, buna rağmen onun haberlerinin doğruluğunu bile istidlâlle bildiğimizi hatırlatır.
+
+### Akış
+1. **Cessâs'ın görüşü:** Bilgi veren haberin bilinen bir sayısı yoktur. Az sayının haberi bilgi vermez; anlaşması âdeten mümkün olmayan çok sayıdaki kişiler ayrı ayrı geldiklerinde bilgi verir. Aynı sayıdaki bir topluluğun haberi, habere eşlik eden hâllere göre bir yerde bilgi verip başka bir yerde vermeyebilir. Âdete bağlı işleri en küçük farkla sınırlandırmanın yolu yoktur.
+2. **Bir ve iki kişi:** Doğruluklarına haber dışında bir delil yoksa, bir ve iki kişinin haberiyle bilginin hâsıl olmadığı kesin olarak bilinir; insanların hâlleri sınandığında az sayının haberinin bilgi verdiği görülmemiştir.
+3. **Tek kişinin haberinin zarûrî bilgi verdiğini söyleyen** iki şeyden birini söyler: Ya haber veren, haber verdiği şeyi zarûrî olarak bildiği takdirde haberi kendiliğinden bilgi verir; ya da ancak doğruluğunu gerektiren sebepler ona eşlik ettiğinde.
+4. **Birinci ihtimale cevap:** Öyle olsaydı her dinleyen, gördüğünü haber veren herkesin doğrusunu yalancısından ayırırdı ve kendisinde zarûrî bilgi hâsıl olmayınca haber vereni yalancı sayardı. Davacının ve davalının doğrusu bilinir, davacı beyyineye, davalı yemine muhtaç olmazdı. Karısına zina iftirası atan kocanın doğru mu yalancı mı olduğu bilinir, liâna gerek kalmazdı. Oysa Allah liânı meşru kılmış ve yalan olduğu bilinen bir şeye yemin ettirmemiştir. Şahitlerin adaleti de dikkate alınmaz, hüküm hâkimde zarûrî bilgi hâsıl olup olmamasına bağlanırdı.
+5. **İtiraz:** Bilgiyi haber sırasında dinleyende yaratan Allah olduğuna göre, bunu bazı insanların haberinde yapıp bazılarınınkinde yapmaması imkânsız değildir.
+6. **Cevap:** Bu, meselenin ta kendisidir; biz Allah'ın tek kişinin haberinde bilgi yaratmadığını söylüyoruz. Üstelik ilzâm yerinde durur: Bu görüşe göre herkes yalnız kendisinde yaratılan bilgiyle bağlanır, nazar ve tartışmanın bir anlamı kalmaz, haber verenin haber verdiği şeyi zarûrî olarak bilip bilmemesinin de bir farkı olmaz. Allah ise bütün şahitliklerde teenniyi ve doğruluklarına kesin hüküm vermemeyi emretmiştir; şahitlik zarûrî bilgi verseydi, zarûrî olarak bildiğimiz bir şeyde kesin hüküm vermemekle emrolunmamız mümkün olmazdı.
+7. **İkinci ihtimale cevap:** Habere eşlik eden sebeplerin en kuvvetlisi Peygamber'in {sav} haberlerine eşlik edenlerdir. Buna rağmen o, Cebrâil'i gördüğünü, onun kendisine hitap ettiğini, Beytülmakdis'e ve göğe yürütüldüğünü haber verdiğinde, bunun doğruluğunu ancak istidlâlle bildik. Zarûrî bilgi veren tek kişinin haberi olsaydı, buna en lâyık olan Peygamber'in haberi olurdu.
+
+### Kilit kavramlar
+- **{lugat:Âdete bağlı iş|tecrübeyle bilinen ve kesin bir sınırla belirlenemeyen düzen}:** Cessâs'ın sayı meselesindeki tavrının dayanağı budur. Âdet, "çok" ile "az"ın uçlarını kesin olarak ayırır, ama aradaki sınırı tek bir sayıyla belirlemeye imkân vermez (metin).
+- **{lugat:Liân|kocanın karısına zina isnadında, şahidi yokken, karşılıklı yeminlerle yapılan lanetleşme}:** Cessâs'ın tek kişinin haberine karşı en güçlü delillerinden biridir. Şerîat iki taraftan birinin yalan söylediğini bildiği hâlde ikisine de yemin ettirir; bu, hiçbirinin sözünden zarûrî bilgi hâsıl olmadığını gösterir (metin).
+- **{lugat:Teenni|bir haberi kabulde acele etmeme, onu araştırma}:** Cessâs'a göre Allah'ın şahitliklerde teenniyi emretmesi, şahitliğin zarûrî bilgi vermediğinin delilidir (metin).
+- **{lugat:Musâdere ale'l-matlûb|ispatlanacak iddiayı delil yerine koyma}:** Cessâs, itirazcının "bilgiyi yaratan Allah'tır, dilerse bir kişinin haberinde yaratır" sözünü "meselenin ta kendisi" diye niteler. *Bize göre* bu, sonraki cedel literatüründe bu adla anılan hatanın açık bir tespitidir.
+
+### Cessâs'ın ilzâmları
+Cessâs'ın birinci ihtimale verdiği cevap, bir dizi ilzâmdan oluşur. Her biri, tek kişinin haberinin zarûrî bilgi verdiği kabul edilirse şerîatın bir hükmünün anlamsız kalacağını gösterir:
+
+| Tek kişinin haberi zarûrî bilgi verseydi… | Oysa şerîatta… |
+|---|---|
+| Dinleyen, gördüğünü haber veren herkesin doğrusunu yalancısından ayırırdı. | Bütün şahitliklerde teenni ve kesin hüküm vermemek emredilmiştir. |
+| Davacının sözünün doğru olup olmadığı bilinirdi. | Davacıdan beyyine istenir. |
+| Davalının sözünün doğru olup olmadığı bilinirdi. | Davalıya yemin verilir. |
+| Karısına zina isnad eden kocanın doğru mu yalancı mı olduğu bilinirdi. | Karı kocaya liân meşru kılınmıştır; ikisine de yemin ettirilir. |
+| Hüküm, hâkimde zarûrî bilgi hâsıl olup olmamasına bağlanırdı. | Şahitlerin adaleti şart koşulmuştur. |
+| Herkes yalnız kendisinde yaratılan bilgiyle bağlanırdı. | Haberler nazar ve tartışmayla değerlendirilir. |
+| Peygamber'in {sav} haberleri, ona eşlik eden kuvvetli sebeplerle, zarûrî bilgi verirdi. | Cebrâil'i görmesi ve Mi'rac haberlerinin doğruluğu istidlâlle bilinir. |
+
+*Bize göre* son satır, Cessâs'ın delilinin en dikkat çekici kısmıdır: Peygamber'in haberini tasdik etmek vâciptir ve onun doğruluğu kesindir; ama bu kesinlik, haberin kendisinden değil, mûcizeye dayanan bir istidlâlden gelir. Böylece "kesin bilgi" ile "zarûrî bilgi" arasındaki ayrım, Cessâs'ın taksiminin başından beri koruduğu bir ayrım olarak burada bir kez daha görünür.
+
+### Neden önemli?
+**Sayı ve karîneler.** Gazâlî, tevâtür için gereken en az sayının bize bilinmediğini, sayının tamamlandığını zarûrî bilginin hâsıl olmasından anladığımızı, yoksa sayının tamamlanmasından bilginin hâsıl olduğuna istidlâl etmediğimizi söyler. Kādî Ebû Bekir el-Bâkıllânî'nin, bir olayda bilgi veren sayının her olayda ve onu işiten herkes için bilgi vermesi gerektiği görüşünü aktarır. Gazâlî'ye göre bu ancak haber karînelerden soyutlanmışsa doğrudur; habere doğruluğa delâlet eden karîneler eşlik ederse olaylar ve kişiler farklılaşabilir. Kādî'nin karînelere bir etki tanımamasını beğenmez: Karîneler haberlere eklenir ve bazı karîneler, haber verenlerin sayısının bir kısmının yerine geçebilir (Gazâlî, *el-Mustasfâ*, s. 108). Bu, Cessâs'ın "bir topluluğun haberiyle bazı hâllerde bilgi hâsıl olur, başka hâlde, haberlerine eşlik eden hâllere göre, hâsıl olmaz" sözüyle aynı yöndedir.
+
+**Tek kişinin haberi hakkında sonraki görüşler.** Fenârî, âhâd haberin bilgi verip vermediği hakkındaki görüşleri sayarken, onun karînelerle bilgi verdiğini söyleyenleri, karîne olmadan da verdiğini söyleyenleri ve bu son grubun içinde onun zarûrî ve her zaman (muttarid) bilgi verdiğini, istidlâlî bilgi verdiğini ya da her zaman olmayan bir bilgi verdiğini söyleyenleri ayrı ayrı anar. Ardından çoğunluğun görüşü için iki delil getirir: Âhâd haber bilgi verseydi, âdeten verirdi ve tevâtür gibi her zaman verirdi, oysa kendimizde böyle bir süreklilik bulmayız; ayrıca iki âdil kişi birbirine zıt iki haber verdiğinde birbirine zıt iki şeyin bilinmesi gerekirdi (Fenârî, *Fusûlü'l-bedâyi'*, II, 243). *Bize göre* Fenârî'nin ikinci delili, Cessâs'ın davacı ile davalı ve liân örneklerinin soyut bir ifadesidir: Şerîatın, iki tarafın birbirine zıt sözlerini aynı mecliste dinlemesi, hiçbirinin sözünün kendiliğinden bilgi vermediğini gösterir.
+
+::: not Sıradaki kısım
+Cessâs, gönül yatışmasının ve zannın ağır basmasının bilgi olmadığını, bir haberin doğruluğuna gönlün yatışmasının o haberi doğru kılmadığını açıklar.
+:::
 :::
 
 ::: paralel Gönül Yatışması Bilgi Değildir; Belirli Sayı Şartının Reddi | القسم الثاني من قسمي التواتر وهو ما يعلم صحته بالاستدلال | Cessâs, *el-Fusûl fi'l-usûl*, III, 55–57 (Şâmile neşri, kitap nr. 676)
