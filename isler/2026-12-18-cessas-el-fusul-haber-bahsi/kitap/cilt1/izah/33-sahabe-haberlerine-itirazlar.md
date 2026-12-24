@@ -4,7 +4,7 @@ Cessâs, âhâd haberle amel konusunda sahâbeden getirilen örneklere aynı muh
 
 ### Akış
 1. **Şarabın dökülmesi:** Muhatap, Ensâr'ın içkilerini, testileri kırdıkları gibi ihtiyaten dökmüş olabileceğini söyler. Cessâs'ın cevabı: Şarap haberden önce onların malıydı; haber onların nazarında haramlığı gerektirmeseydi malı telef etmeye koşmazlardı. Testileri kırmaları ise haramlığı pekiştirmek ve âdeti kesmek içindir; nitekim Hz. Peygamber {sav} de şarap tulumlarının yalnız dökülmesiyle yetinmeyip yarılmasını emretmiştir.
-2. **Dahhâk'ın haberi:** Ömer, kadının kocasının diyetinden mirasçı olacağı hükmünü Dahhâk b. Süfyân'ın haberiyle kabul etmişti. Muhatabın iki itirazı vardır: Haberin râvisi Saîd b. el-Müseyyeb Ömer'in zamanında küçüktü; ayrıca kıssa meşhur bir kıssa, söz konusu kişi tanınmış biriydi, kimse itiraz etmeyince Ömer doğruluğuna istidlal etti.
+2. **Dahhâk'ın haberi:** Ömer, kadının kocasının diyetinden mirasçı olacağı hükmünü Dahhâk b. Süfyân'ın haberiyle kabul etmişti. Muhatabın iki itirazı vardır: Haberin râvisi Saîd b. el-Müseyyeb Ömer'in zamanında küçüktü; ayrıca kıssa meşhur bir kıssa, söz konusu kişi tanınmış biriydi, kimse itiraz etmeyince Ömer doğruluğuna istidlâl etti.
 3. **Cevap (a):** Saîd'in küçüklüğü, sahâbenin gençleri hakkında açıklanan sebeple rivayetine zarar vermez. Saîd'e "Ömer'in râvisi" denirdi; Ömer'in hükümlerini ondan iyi bilen yoktu. Fakihlerin geneli bu hadisle amel etmiştir; bu, hadisin mahrecinin sahih olduğunu gösterir.
 4. **Cevap (b):** Kıssanın içinde geçen kimseler, Dahhâk rivayet ederken Ömer'in yanında değildi; kendi yurtlarındaydılar. Dahhâk da yalnız Hz. Peygamber'in {sav} kendisine bunu yazdığını söylemişti. Öyleyse "kimse itiraz etmedi" diye bir delil kurulamaz.
 5. **Mecûsîlerden cizye:** Muhatap, Ömer'in Abdurrahman b. Avf'ın haberiyle hükmetmediğini, bunu Bahreyn'deki valilerden de işittiğini söyler. Cessâs'ın cevabı: Bu bir zan ve tahmindir; Ömer'e bunu Abdurrahman'dan başka birinin haber verdiğini zikreden yoktur (okuma için bk. tercümedeki dipnot). Haberler ancak rivayetle ispat edilir.
@@ -33,6 +33,6 @@ Cessâs, âhâd haberle amel konusunda sahâbeden getirilen örneklere aynı muh
 **Muhatabın ölçüsü neden kendisine döner?** Muhatabın mezhebi, sonraki literatürde Ebû Ali el-Cübbâî'ye nispet edildiği şekliyle, iki kişinin haberiyle ameli vâcib görmek, tek kişinin haberini ise bir zâhir, sahâbenin ameli ya da yaygınlık gibi bir destek bulunca kabul etmektir (bk. önceki kısmın izahı; Zerkeşî, *el-Bahru'l-muhît*, VI, 216). *Bize göre* Cessâs'ın bu kısımdaki son hamlesi, bu mezhebin sahâbe örneklerine dayanma imkânını ortadan kaldırmayı hedefler: Tek kişinin haberinde "başkasından da duymuş olabilir" denebiliyorsa, iki kişinin haberinde de "nazarlarında tevâtür oluşmuş olabilir" denebilir. Böylece muhatap, iki kişiyi yeterli saymak için getirdiği sahâbe örneklerini, tek kişiyi reddetmek için kullandığı ölçüyle kendisi düşürmüş olur.
 
 ::: not Sıradaki kısım
-Cessâs, haber-i vâhidi kabul edenlerin getirdiği başka haberleri ve muhatabın bunlara itirazlarını ele alır; ardından "Bir fâsık size bir haber getirirse..." [Hucurât 49/6] âyetinden yapılan istidlal gelir.
+Cessâs, haber-i vâhidi kabul edenlerin getirdiği başka haberleri ve muhatabın bunlara itirazlarını ele alır; ardından "Bir fâsık size bir haber getirirse..." [Hucurât 49/6] âyetinden yapılan istidlâl gelir.
 :::
 :::
