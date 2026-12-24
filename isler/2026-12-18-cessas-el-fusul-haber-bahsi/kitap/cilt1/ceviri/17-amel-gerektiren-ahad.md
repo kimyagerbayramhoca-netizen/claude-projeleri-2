@@ -41,16 +41,16 @@ Bunlardan biri, hangi vasıfta olursa olsun tek kişinin sözünün kabul edildi
 
 Bir diğeri, haber veren, haberinde şahitliğin iki vasfından birini taşımadıkça sözünün kabul edilmediği kısımdır.
 
-Birincisi, vekilin haberi ve zikrettiğimiz diğer şeyler, yani hediye hususunda elçinin haberi ve izin haberi ile benzerleri gibidir.
+Birincisi, vekilin haberi ve zikrettiğimiz diğer şeyler, yani hediye hususunda elçinin haberi ve izin haberi[^izin-okuma] ile benzerleri gibidir.
 
 İkincisi, haber veren elçi olmadığında vekâletten azil haberi gibidir. Ona göre haber verenler, âdil olmasalar da iki erkek ya da bir erkek ve iki kadın olmadıkça ya da haber veren âdil bir erkek olmadıkça bu söz sabit olmaz. Böylece bunda şahitliğin iki vasfından biri, yani sayı ya da adalet şart koşulmuştur.
 
 Efendisine kölesinin işlediği bir cinayet haber verilip de onu azat eden efendi hakkında da aynı şeyi söylemiştir: Kendisine haber verenler âdil olmasalar da iki erkek ya da bir erkek ve iki kadın ya da âdil bir erkek olmadıkça, [diyeti] seçmiş sayılmaz ve diyet ona lâzım gelmez.
 
-Şahitliklerde asıl, içlerindeki sayıların zikredilen sıralaması üzere Kitab'ın nassının getirdiği şeydir. Zikrettiğimiz vasıflarının bir kısmı sünnetten alınmıştır, bir kısmı icmâdır, bir kısmı da asılların delilleri yönündendir. Bunlar hakkında konuşmamıza gerek yoktur; çünkü bunların usûl-i fıkıhla bir ilgisi yoktur.
+Şahitliklerde asıl, içlerindeki sayıların zikredilen sıralaması üzere Kitab'ın nassının getirdiği şeydir. Zikrettiğimiz vasıflarının bir kısmı sünnetten alınmıştır, bir kısmı icmâdır, bir kısmı da [şer'î] asılların delilleri yönündendir. Bunlar hakkında konuşmamıza gerek yoktur; çünkü bunların usûl-i fıkıhla bir ilgisi yoktur.
 
 Muâmelât haberlerine gelince, bunların kabulünde asıl Allah Teâlâ'nın "Kendi evlerinizden başka evlere, izin alıp ev halkına selâm vermedikçe girmeyin" [Nûr 24/27] sözünden "Eğer size 'Dönün' denirse dönün" [Nûr 24/28] sözüne kadar olan kısımdır. [Allah] önce izin alınmadıkça girmeyi yasaklamış, sonra insanlardan kim olursa olsun [birinin] izniyle onu mubah kılmıştır. Bu da bunda sayının ve haber verenin vasfının dikkate alınmadığına delâlet eder.
 
-Sünnet yönünden ise şudur: "Âişe (ö. 57/677), Berîre hakkında 'Ona sadaka veriliyor, o da onu [bize] hediye ediyor' diye sorduğunda Peygamber {sav} ona 'O, onun için sadaka, bizim için hediyedir' buyurdu." [Buhârî, no. 1495, 2577; Ebû Dâvûd, no. 1655] Böylece onun "Ona sadaka veriliyor" sözünü kabul etmiştir. Hâlbuki ona sadaka olarak verilen şey daha önce başkasının mülküydü; [Peygamber] sadaka yoluyla onun mülküne geçtiği hususunda onu tasdik etmiştir.
+Sünnet yönünden ise şudur: "Âişe, Berîre hakkında 'Ona sadaka veriliyor, o da onu [bize] hediye ediyor' diye sorduğunda Peygamber {sav} ona 'O, onun için sadaka, bizim için hediyedir' buyurdu." [Buhârî, no. 1495, 2577; Ebû Dâvûd, no. 1655] Böylece onun "Ona sadaka veriliyor" sözünü kabul etmiştir. Hâlbuki ona sadaka olarak verilen şey daha önce başkasının mülküydü; [Peygamber] sadaka yoluyla onun mülküne geçtiği hususunda onu tasdik etmiştir.
 
 Peygamber'den {sav} şöyle buyurduğu rivayet edilmiştir: "Adamın adama elçisi, onun iznidir." [Ebû Dâvûd, no. 5189]

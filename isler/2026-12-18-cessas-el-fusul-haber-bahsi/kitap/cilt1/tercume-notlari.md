@@ -177,3 +177,11 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - **علة** → "illet" (أسباب وعلل: "sebepler ve illetler"; لهذه العلة: "bu illetten dolayı"). İstisna: بالسماء علة (hilâl) → "sebep" (görmeye engel). Blok 14'te 3 yer düzeltildi.
 - **صفة الصلاة** → "namazın kılınışı" (blok 31).
 - Yazım: bâtıl (26 yer), sâlih, aklî, edâ, hâlinde, ilzâm, Ebû İshâk. Bilinçli farklar: dini (din + belirtme eki) / dinî; zâhiri (iyelik) / zâhirî; hâli / hâlî; Benî / beni; ehlî (eşek).
+
+## Örnek bağımsız denetim (2026-12-24, opus-danisman; bloklar 3, 10, 16, 21, 27)
+- **Blok 3 son paragraf (yüksek):** "لا يوجب العلم … أحدهما يوجب العلم" kalıbı III, 63'teki gibi "العمل" okundu; "منه" haberlere döndürüldü, mütevâtirin ikinci kısmı "[istidlâlle bilinir]" diye eklendi. Önceki takdir "bilgi vermeyen mütevâtir" doğuruyordu. Dipnot `[^zaruri-takdir]` ve izah 03 (Akış 7, tablo) buna göre yenilendi. Arapça metinde bu kalıp yalnız iki yerde (III, 34 ve III, 63) var; ikisi de artık aynı kuralla okunuyor.
+- Türkçe netlik: "Zâhiren âdil olan ve töhmet altında bulunmayan", "Zâhiren fâsık olan ve yalanla itham edilen"; "ya tek bir kişinin ya da…"; غيره → "başkasının"; "zorunlu kılındığı" → "zarûrî olarak bildiği"; âmilin idaresindekiler; özne düzeltmesi (blok 27, معنى); "onun eliyle ortaya koyduğu mûcizeler"; liân → "lânetleşme (liân)"; كثير → "birçoğunda".
+- Neşir düzeltmesi dipnotsuzdu: الأذان → الإذن (`[^izin-okuma]`).
+- Tarziye: Arapçada olmayan "Îsâ {rh}" kaldırıldı (taramada başka fazlalık yok; köşeli ek içindeki "[Peygamber {sav}]" bırakıldı).
+- **Peygamber:** tercümede النبي → "Peygamber" (bloklar 27–32'deki 31 "Hz. Peygamber" birleştirildi); izahlarda "Hz." serbest.
+- Âişe: ilk geçişte (ö. 58/678); ikinci geçişteki tarih kaldırıldı.
