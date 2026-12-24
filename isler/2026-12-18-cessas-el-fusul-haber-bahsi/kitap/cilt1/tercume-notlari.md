@@ -193,6 +193,6 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - **Yeni dipnotlar:** okuma52–68 (okuma21 yeniden yazıldı). Kural: her okuma düzeltmesi ve her muhakkik parantezi dipnotta gösterilir; belirsizse metin korunur, ihtimal dipnotta verilir (örnek: okuma67, أدلة / لغة).
 - **Okunurluk:** uzun cümleler paragraf içinde bölündü, "-diğine göre" zincirleri kırıldı; paragraf sınırları Arapçayla karşılıklı kaldı.
 - **Bekleyen küçük, dipnotsuz okumalar:** blok 4 `استدلال … بين ما علموه` (بين ihtimali) ve `عمن شاهدوه`; blok 4 `الأخبار`; blok 5 `من عرفوه`; blok 7 `يدركه`. Basılı Kuveyt neşriyle karşılaştırılınca karara bağlanır.
-- **Uygulanmayan öneriler:** III, 50 ve 51 civarında iki temkinli okuma önerisi (metin korundu); kaynak eklerinde italik birliği (Ahmed, *el-Müsned* vb.) yapılmadı.
+- **Uygulanmayan öneriler:** blok 11'de (III, 55–57) iki temkinli öneri (metin korundu); kaynak eklerinde italik birliği (Ahmed, *el-Müsned* vb.) yapılmadı.
 - **Kitap önü ve kapak:** "Bu Kitap Hakkında" ile arka kapaktaki sayfa düzeni cümlesi yeni düzene (sol Arapça, sağ Türkçe) göre düzeltildi.
 - **Araç (`islami-kitap`):** Arapça kelimeye bitişik kapanış tırnağı ters basılıyordu (`satir.py`); dipnottaki harekeli Arapça üst satıra değiyordu (`kitap.css`). İkisi de giderildi.
