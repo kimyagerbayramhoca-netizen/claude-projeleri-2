@@ -516,7 +516,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
         notlar.extend(pnot)
         acilim = sum(len(v) for v in k.paralel_plan.values())
         notlar.append(f"iki dilli düzen: {sum(1 for b in k.bloklar if b['tur'] == 'paralel' and b.get('parca', 1) == 1)} çift, {acilim} karşılıklı açılım "
-                      "(sol sayfa Türkçe, sağ sayfa Arapça)")
+                      f"({paralelmod.sira_metni(k)})")
         notlar.extend(izah_bosluklari(k, belge))
     gerek_ikinci = bool(y1.dizin)
     forma = d.forma

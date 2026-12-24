@@ -17,6 +17,7 @@ acilis_sayfasi: evet
 acilis_yeri: ilk
 besmele_sayfasi: evet
 icindekiler: evet
+paralel_sira: ar-tr   # sol sayfa Arapça, sağ sayfa Türkçe (kullanıcı isteği, 2026-12-24)
 
 # ── Ağır metin ──
 sozluk: [usul, kelam]

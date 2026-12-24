@@ -199,7 +199,7 @@ section.acilis .kaynak { font-size: 0.82em; }
 .karekod.orta { text-align: center; margin: 0.8em 0; }
 .karekod.orta img { width: 18mm; height: 18mm; }
 .karekod.orta .kk-yazi { font-size: 7.5pt; }
-/* İki dilli karşılıklı sayfa: sol sayfa Türkçe, sağ sayfa Arapça (paralel.py yerleştirir) */
+/* İki dilli karşılıklı sayfa: varsayılan sol sayfa Türkçe, sağ sayfa Arapça; paralel_sira: ar-tr ise tersi (paralel.py yerleştirir) */
 .paralel-kos { break-after: page; }
 .p-sol { break-before: left; }
 .p-sag { break-before: right; }

@@ -9,7 +9,7 @@ etiketler: kitap,tercume,usul,kisisel
 # Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 
 ## Amaç
-Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı eserinin yalnız **haber/rivayet (hadis usulü) bahsini** Arapçasıyla birlikte Türkçeye tercüme edip, kullanıcının **kendi kullanımı için** (satış değil) **baskıya hazır iki dilli kitap** (sol sayfa Türkçe, sağ sayfa Arapça) olarak teslim etmek.
+Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı eserinin yalnız **haber/rivayet (hadis usulü) bahsini** Arapçasıyla birlikte Türkçeye tercüme edip, kullanıcının **kendi kullanımı için** (satış değil) **baskıya hazır iki dilli kitap** (sol sayfa Arapça, sağ sayfa Türkçe) olarak teslim etmek.
 
 ## Teslim edilecekler
 - [ ] Arapça metin: Şâmile neşrinden harfi harfine, bab bab (`kitap/` içindeki kaynak dosyalarda)
@@ -51,6 +51,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-19 | Yenilenen `klasik-tercume` skill'i uygulandı: köşeli = ekleme, yuvarlak = terim/aslı; hadis kaynağı metin içinde `[Eser, no.]`; kişilere babdaki ilk anışta `(ö. h/m)`; az dipnot (yalnız okuma ve zorunlu bilgi) | Kullanıcı: "Skill yenilendi ona göre devam et". Ayrıntı `kitap/cilt1/tercume-notlari.md` |
 | 2026-12-19 | Arapçada tarziye yoksa Türkçeye {ra} eklenmez | Metne sadakat; neşirde III, 79'a kadar sahâbî adlarında tarziye yok |
 | 2026-12-24 | İzahlar tercüme bittikten sonra toplu değil, her konu başlığının (iki dilli bloğun) sonunda ve geniş yazılır | Kullanıcı talimatı |
+| 2026-12-24 | Sayfa düzeni: sol sayfa Arapça, sağ sayfa Türkçe (künyede `paralel_sira: ar-tr`; `islami-kitap` aracına bu seçenek eklendi, varsayılan değişmedi) | Kullanıcı: "Önce Arapça metin sonra ön çeviri gelsin" (sayfa düzeni olarak teyit etti) |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
