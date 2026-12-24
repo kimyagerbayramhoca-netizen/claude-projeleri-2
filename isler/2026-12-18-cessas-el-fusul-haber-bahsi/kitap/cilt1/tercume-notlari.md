@@ -170,3 +170,10 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - Sözlük: قلنا → "diyoruz, deseydik"; خبر الواحد → "bir kişinin haberi" eklendi. تثبت maddesi eş yazım çakışması yüzünden geri alındı; التثبت "araştırmak".
 - Yazım birliği: câiz, zina, azat, veda, buluğa.
 - İzahlar (yeni yöntem): `izah/32…`, `izah/33…`. Cessâs'ın muhatabı metinde adsızdır; izahta yalnız bu görüşün sonraki literatürde Cübbâî'ye nispet edildiği (Zerkeşî) söylendi, muhatap Cübbâî diye belirlenmedi.
+
+## Terim ve yazım birliği geçişi (2026-12-24)
+- **خبر الواحد** → terim olarak "haber-i vâhid" (ilk geçtiği yerde "(tek kişinin haberi)" açıklamasıyla); çoğul **أخبار الآحاد** → "âhâd haberler", **من طريق الآحاد** → "âhâd yoluyla". Arapça sayıyı vurguluyorsa "tek/bir kişinin haberi" kalır: خبر الواحد/خبر الاثنين karşıtlığı (blok 28), خبر الواحد والجماعة (blok 3), belirsiz خبر واحد / مخبر واحد ("tek bir haber/haber veren"), قول الواحد ("tek kişinin sözü"). Bloklar 10, 11, 14'te 6 yer düzeltildi.
+- **ظاهر** → terimde "zâhir"; ظاهر الفساد, دلالة ظاهرة gibi terim olmayan kullanımda "açık" (bilinçli).
+- **علة** → "illet" (أسباب وعلل: "sebepler ve illetler"; لهذه العلة: "bu illetten dolayı"). İstisna: بالسماء علة (hilâl) → "sebep" (görmeye engel). Blok 14'te 3 yer düzeltildi.
+- **صفة الصلاة** → "namazın kılınışı" (blok 31).
+- Yazım: bâtıl (26 yer), sâlih, aklî, edâ, hâlinde, ilzâm, Ebû İshâk. Bilinçli farklar: dini (din + belirtme eki) / dinî; zâhiri (iyelik) / zâhirî; hâli / hâlî; Benî / beni; ehlî (eşek).
