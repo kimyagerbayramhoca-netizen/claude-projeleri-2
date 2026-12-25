@@ -13,7 +13,7 @@ Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen bir
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
-- [x] Kitap taslağı (PDF, v2, 5 sayfa), kullanıcının onayını bekliyor
+- [x] Kitap taslağı (PDF, v3, 5 sayfa); yazmaya başlama onayı bekleniyor
 - [ ] Mezhepler tarihi kısmı, akıl haritalarıyla
 - [ ] Numune konu
 - [ ] On dört konu, genel mukayese tablosu, imamlar ve eserleri, lügatçe, dizin
@@ -38,13 +38,34 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 
 - **Fihrist:** 1 akıl ve nakil · 2 Allah'ı bilmenin vücûbu · 3 tevhid ve zâtî sıfatlar · 4 fiilî sıfatlar ve tekvîn · 5 haberî sıfatlar · 6 kelâmullah · 7 rü'yetullah · 8 kader, irade, kesb · 9 hüsün ve kubuh · 10 iman · 11 büyük günah ve tekfir · 12 peygamberlik, mûcize, kerâmet · 13 âhiret · 14 sahâbe ve imâmet
 - **Selef:** *el-Fıkhü'l-ebsat* 6387, *el-Fıkhü'l-ekber* 6388, Ahmed b. Hanbel 6418, Müzenî 6484, Tahâvî 574, Ebû Ubeyd 11316, İbn Ebî Şeybe 7767, Harb el-Kirmânî 121
-- **Dört imam:** İbn Abdülber, *el-İntikâ* 6733 (Mâlik 25–30 / s. 32–37, Şâfiî 71–75 / s. 79–83, Ebû Hanîfe 154–156 / s. 163–165); Lâlekâî 9200 (Mâlik 1913, 943; Ahmed 1970); İbn Ebî Hâtim 1485; Beyhakī *Menâkıbü'ş-Şâfiî* 22797; Mâlik'in istivâ sözü *el-Milel* I, 93. İlk taramada sözü görülen konular: Ebû Hanîfe 3–8 ve 10–14; Mâlik 1, 5–8, 10, 14; Şâfiî 1, 6–8, 10, 14; Ahmed 1, 6–8, 10, 11, 13, 14. Dördünün de sözü olan: 6, 7, 8, 10, 14. Hiçbirinde görülmeyen: 2, 9 (aranacak)
-- **İmanda imamlar arası fark:** *el-Fıkhü'l-ekber* s. 55 (6388/27): ikrar ve tasdik; öbür üçü: söz ve amel, artar ve eksilir. Mâlik'ten iki rivayet var: İbn Vehb'e göre eksilme hakkında susar (s. 33), Abdullah b. Nâfi'e göre artar ve eksilir (s. 36)
+- **Dört imam, kaynaklar:** F *el-Fıkhü'l-ekber* 6388 · İ İbn Abdülber, *el-İntikâ* 6733 · K Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, IV, 234 (9062/1354) · T Kādî İyâz, *Tertîbü'l-medârik*, II (31215, sayfa kimliği = basılı + 222) · B Beyhakī, *Menâkıbü'ş-Şâfiî*, I (22797, kimlik = basılı + 42) · Z Zehebî, *el-Arş*, II, 293 (7350/645) · U Ahmed, *Usûlü's-sünne* 6418 · A Temîmîlerin Ahmed akîdesi (1049; 265–290 Rizkullah, 293–308 Ebü'l-Fazl; Ahmed'in kendi metni değil, "şöyle derdi" diye aktarım). Ayrıca Lâlekâî 9200 (Mâlik 1913, 943; Ahmed 1970), İbn Ebî Hâtim 1485
+
+| Konu | Ebû Hanîfe | Mâlik | Şâfiî | Ahmed |
+|---|---|---|---|---|
+| 1 | İ 163–164 (dolaylı) | İ 34, T 39 | İ 80 | U 14–17 |
+| 2 | K 234 | – | – | A 281 |
+| 3 | F 16–18 | – | B 399–401, 403–406, Z 293 | A 270, 293, 295 |
+| 4 | F 16–18 | – | – | A 269–270 |
+| 5 | F 27 | T 39, 44 | Z 293 | A 265, 294, 296 |
+| 6 | F 20–26 | İ 35, T 43–44 | İ 79, 82, B 407–411 | U 22 |
+| 7 | F 53 | İ 36, T 42 | İ 79, 81–82, B 419–421 | U 19–23 |
+| 8 | F 29–35, İ 163–165 | İ 34 | İ 80–81, B 412–418 | U 17–20, A 268–269, 300 |
+| 9 | – | – | – | A 268, 300 |
+| 10 | F 55, İ 165 | İ 33–36, T 42–43 | İ 81, B 387–397 | U 34, A 301–302 |
+| 11 | F 43–49, İ 163 | T 49 | B 427–429 | U 35, 50–52, 60, A 266–267, 303 |
+| 12 | F 37–39, 51 | – | B 422–426 | A 278, 302, 304, 306 |
+| 13 | F 61–65 | – | B 416, 423 | U 25–32, 59, A 270–271, 303–304 |
+| 14 | F 41–43, İ 163 | İ 35–36, T 45–46 | İ 82–83, B 432–434 | U 36–46, 54, A 272–274, 304 |
+
+- Boş kutular (–) yazarken bir kez daha aranır, çıkmazsa "nakil bulamadık" denir.
+- **Konu 2, Ebû Hanîfe'nin sözü** Hâkim eş-Şehîd'in *el-Müntekā*'sından, Ebû Yûsuf rivayetidir. Buhâra âlimleri "peygamber gönderildikten sonra" diye anlar (*Teysîrü't-Tahrîr*, II, 152, 6327/537). Ayrıca Zerkeşî, *el-Bahr*, I, 186 (21593/184).
+- **İmanda imamlar arası fark:** F 55 (6388/27): ikrar ve tasdik; inanılacak şeyler bakımından artmaz ve eksilmez, yakîn ve tasdik bakımından artar ve eksilir (cümle eksiltilmeden aktarılır). Öbür üçü: söz ve amel, artar ve eksilir. Mâlik'ten iki rivayet daha: eksilmesinde durur (İ 33, T 43); "Biz müminiz deyip susun" (T 42). Beyhakī, Şâfiî'nin sözünü imanın kemâline hamleder (B 394).
+- **Konu 12'nin karşı görüşleri:** Berâhime peygamberliği inkâr eder (*el-Milel*, III, 95–96, 11812/590–591; *el-Fasl*, I, 63, 6521/55; *Temhîd*, 126, 6389/104). Mu'tezile velînin kerâmetini inkâr eder (*el-Fark*, 334–335, 6520/332–333). Nazzâm, Kur'ân'ın nazmındaki i'câzı inkâr eder (*el-Fark*, 114, 6520/113).
 - **Mâtürîdî:** *Kitâbü't-Tevhîd* 6365, *Te'vîlât* 95590, Gaznevî 6371, Ömer en-Nesefî *et-Teysîr* 2063
 - **Eş'arî:** *el-İbâne* 8178, *Risâle ilâ ehli's-sagr* 11214, Bâkıllânî 6389, Cüveynî 6398, Gazzâlî 9217 ve 6397, Râzî 6372, Halîmî 18567
 - **Fırkalar:** Şehristânî, *el-Milel* 11812: Mu'tezile 45–52, Cebriyye ve Cehmiyye 96–100, Sıfâtiyye ve selef 106–108, Müşebbihe ve Kerrâmiyye 120–129, Hâricîler 130–133, Mürcie 162–172 (Ebû Hanîfe bahsi 166), Şîa 173–176, tarih 27–31. Bu neşirde dizgi hataları var; alıntılanacak cümle sınanır. Eş'arî, *Makâlât* 37614: on sınıf 5, Hâricîler 86, Mürcie 132, Mu'tezile 155 ve beş esas 278, Cehm 279, ehl-i hadis 290–298. Bağdâdî 6520, İbn Hazm 6521
 - **Orta yol haritası:** Tahâvî 574/154–155
-- **Tarihler (Zehebî, *Siyer* 10906):** Ma'bed el-Cühenî 80'de asıldı, Halîfe'ye göre 90'dan önce öldü (3340); Vâsıl 80–131 (4236–4237, vefat "kîle" ile); Cehm (4276–4277); Mihne 218 (6532); Mütevekkil mihneyi kaldırdı (7520), 234 (7523); Eş'arî ö. 324 (9357). Mâtürîdî ö. 333: 1130/610. **Sıffîn'in tarihi ve Cehm'in vefat yılı kaynaktan henüz alınmadı.**
+- **Tarihler (Zehebî, *Siyer* 10906):** Ma'bed el-Cühenî 80'de asıldı, Halîfe'ye göre 90'dan önce öldü (3340); Vâsıl 80–131 (4236–4237, vefat "kîle" ile); Cehm (4276–4277); Mihne 218 (6532); Mütevekkil mihneyi kaldırdı (7520), 234 (7523); Eş'arî ö. 324 (9357). Mâtürîdî ö. 333: 1130/610. Sıffîn 37 (Fesevî, *el-Ma'rife ve't-târîh*, III, 313, 12403/1864). Cehm'in vefat yılı bulunamadı; "Emevîlerin sonunda Merv'de öldürüldü" yazılır (*el-Milel*, I, 86).
 - **Mâtürîdî–Eş'arî farkları:** Sübkî, *Tabakāt* 6739/1052–1061 (III, 378–387), on üç mesele. Lafzî yedi: istisnâ (10), saadet ve şekavet (8), kâfire nimet (8), vefattan sonra risâlet (12, Eş'arî'ye iftira der), irade ve rızâ (8), mukallidin imanı (2), kesb (8). Mânevî altı: itaat edene azap (9), marifetullahın vücûbu (2), fiilî sıfatların kıdemi (4), mushafta yazılan (6), güç yetirilemeyenin teklifi (9), peygamberden küçük günah (12). Parantezdeki sayı konu numarasıdır.
 - **73 fırka hadisi:** Ebû Dâvûd 4596 (1726/6314), Tirmizî 2640 "hasen sahîh" (7895/4607), 2641 "müfesser, garîb" (7895/4608)
 
@@ -55,8 +76,9 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Arapça metin ve kendi tercümemiz | Kullanıcının isteği |
 | 2026-12-25 | Konu sonunda "Claude'un yorumu" | Kullanıcının isteği |
 | 2026-12-25 | Mezhepler akıl haritalarıyla tanıtılır | Kullanıcının isteği: okuyucuya kolaylık |
-| 2026-12-25 | Mezhepler tarihi kitabın başında ayrı kısım | Kullanıcının verdiği iki seçenekten Claude seçti; onay bekliyor |
-| 2026-12-25 | Dört mezhep imamının görüşleri eklenir; yeri her konunun selef kısmının başı, sonda toplu tablo | Eklenmesi kullanıcının isteği; yeri Claude'un önerisi, onay bekliyor |
+| 2026-12-25 | Mezhepler tarihi kitabın başında ayrı kısım | Kullanıcının verdiği iki seçenekten Claude seçti; itiraz gelmedi |
+| 2026-12-25 | Dört mezhep imamının görüşleri eklenir; yeri her konunun selef kısmının başı, sonda toplu tablo | Eklenmesi kullanıcının isteği; yeri Claude'un önerisi, kullanıcı "olur" dedi |
+| 2026-12-25 | On dört konuluk fihrist; talebe için | Taslakta varsayılan olarak yazıldı, kullanıcı "olur" dedi |
 | 2026-12-25 | Önce taslak, yazım onaydan sonra | Kullanıcının isteği |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -66,17 +88,16 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Şâmile sayımı ve klasik akaid eserleri listesi hazırlandı | ana oturum |
 | 2026-12-25 | Mezhepler tarihi kaynakları toplandı, dört sayfalık taslak hazırlanıp gönderildi | ana oturum |
 | 2026-12-25 | Dört mezhep imamı taslağa eklendi, hangi konuda sözleri olduğu tarandı (v2) | ana oturum |
+| 2026-12-25 | Dört imam tablosu tamamlandı, konu 12'nin karşı görüşleri ve Sıffîn tarihi bulundu, taslak v3 gönderildi | ana oturum |
 
 ## Sıradaki adımlar
-1. Kullanıcının taslak hakkındaki cevabını al, taslağı düzelt.
-2. "Yaz" denince mezhepler tarihi kısmıyla, ardından bir numune konuyla başla.
-3. Konu 12'nin karşı görüşlerini kaynaktan belirle; Hanefî–Mâtürîdî kaynaklarının ihtilaf sayımına da bak.
+1. Kullanıcıdan yazmaya başlama onayını al. Onaysız metin ve harita üretilmez.
+2. Onay gelince mezhepler tarihi kısmını yaz (Görsel Stüdyo haritalarıyla), gönder.
+3. Numune konu: İman. Üslup bunun üzerinde kararlaştırılır, sonra kalan on üç konu.
+4. Hanefî–Mâtürîdî kaynaklarının ihtilaf sayımına da bak (Sübkî Eş'arî'dir).
 
 ## Açık sorular
-- Kitap kimin için? (varsayılan: talebe)
 - Satılacak mı, iç baskı renkli mi? (varsayılan: siyah-beyaz)
-- Fihristte eklenecek ya da çıkacak konu var mı?
-- Dört imam her konunun içinde mi, ayrı kısımda mı? (varsayılan: konunun içinde)
 - "Claude'un yorumu" bir görüşü tercih etsin mi? (varsayılan: gerekçesiyle eder)
 - Kitabın adı, hazırlayan adı, uzman okuması
 
