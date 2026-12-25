@@ -3,7 +3,7 @@
 
 Zikrettiğimiz şeye nazar yönünden de şu delâlet eder: Ehl-i ilim, müftînin hâdisenin hükmüne dair haber verdiği şeyle amel etmenin müstaftîye lâzım olduğunda ittifak etmiştir. Yine hâkim aleyhine bir hükümle hükmettiğinde ve bunun kendi mezhebi olduğunu söylediğinde, aleyhine hükmedilenin hâkimin hükmüne uyması gerektiğinde de ittifak etmişlerdir. Bu [hüküm], aleyhine uyguladığı hükümdeki inancından ve mezhebinden haber vermeyi içermektedir. Bilinmektedir ki eğer onun inancı açığa vurduğunun aksine olsaydı, hükmü câiz olmazdı. Herkes onun inancı hakkındaki haberini kabul etmiştir; bu da din işlerinden bir şeydir. Böylece bu, kabulünün vâcip olduğu şartlar dâhilinde, din işine dair olan hususlarda haber-i vâhidin kabulü için bir asıl olmuştur.
 
-Müftî ile hâkim kendi re'y ve inançlarından haber verdiklerinde, müstaftînin müftînin sözünü, aleyhine hükmedilenin de hâkimin hükmünü kabul etmesi lâzımdır. Öyleyse [onlardan biri] bir hususta Peygamber'in {sav} hükmünü haber verdiğinde [onu kabul etmek], ikisinin [kendi görüşlerine dair] haberini kabul etmekten daha evlâdır.
+Müftî ile hâkim kendi re'y ve inançlarından haber verdiklerinde, müstaftînin müftînin sözünü kabul etmesi, aleyhine hükmedilenin de hâkimin hükmüne uyması lâzımdır. Öyleyse kendisine o hususta Peygamber'in {sav} hükmü haber verildiğinde [onu kabul etmek], ikisinin [kendi görüşlerine dair] haberini kabul etmekten daha evlâdır.
 
 Görmez misin ki müftî "Bu, Peygamber'den {sav} bir eserdir; o da şöyle şöyledir" dediğinde, onu kabul etmek ve onunla amel etmek müstaftîye lâzım olur. Aynı şekilde bunu müstaftî olmayan birine söylediğinde de onun hükmü ve onunla amel etmek dinleyene lâzım olur.
 
@@ -15,4 +15,4 @@ Derse ki: Müstaftîye müftînin haberini kabul etmek ancak şu sebeple lâzım
 
 Ona denir ki: Şer'î kıyas bizi hükmün hakikatini bilmeye ulaştırmaz; o ancak galip zandır. Eser ise âhâd yoluyla gelmiş olsa da ondan önce gelir. Çünkü haber veren "Bu, Allah Teâlâ'nın hükmüdür" der; içtihadda ise bunun benzerini söylemesi mümkün değildir.
 
-Ayrıca sahâbe, hâdisenin hükmünde Resûl'den {sav} bir eser bulunmadığında ancak kıyasa ve re'y içtihadına başvururdu; eser varken nazarı kullanmazdı. Hepsinin bunda ittifak etmesiyle biz de eseri ona takdim ettik.
+Ayrıca sahâbe kıyasa ve re'y içtihadına, ancak hâdisenin hükmünde Resûl'den {sav} bir eser bulunmadığında başvururdu; eser varken nazarı kullanmazdı. Hepsi bunda ittifak ettiği için biz de eseri nazardan önce tuttuk.

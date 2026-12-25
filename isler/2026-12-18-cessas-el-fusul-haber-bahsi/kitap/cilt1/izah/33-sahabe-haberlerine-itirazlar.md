@@ -14,7 +14,7 @@ Cessâs, âhâd haberle amel konusunda sahâbeden getirilen örneklere aynı muh
 ### Kilit kavramlar
 - **{lugat:İhtiyat|bir şeyin haram olma ihtimaline karşı ondan sakınma}:** Muhatap, Ensâr'ın davranışını vücûba değil ihtiyata hamleder. Cessâs'ın cevabı malın telefine dayanır: İçki haberden önce onların malıydı; haber onların nazarında haramlığı gerektirmeseydi onu telef etmeye koşmazlardı (metin).
 - **{lugat:Mahrec|hadisin çıkış yeri; geldiği kaynak ve yol}:** Cessâs, fakihlerin geneli bir hadisle amel edince bunun hadisin mahrecinin sahih olduğuna delâlet ettiğini söyler. Burada hadisin kabulünde ümmetin ameli bir karine olarak kullanılır (metin).
-- **{lugat:Rivayet|bir sözü Hz. Peygamber'e ya da başka birine nispet ederek aktarma}** ve **{lugat:Fetvâ|bir müftünün kendi görüşü olarak verdiği hüküm}:** Son cevabın dayandığı ayrım budur. İbn Abbâs'ın sözü bir fetvâdır, rivayet değildir; bu yüzden Zeyd'e Hz. Peygamber'den {sav} haber veren iki kişi değil, tek kişidir.
+- **{lugat:Rivayet|bir sözü Hz. Peygamber'e ya da başka birine nispet ederek aktarma}** ve **{lugat:Fetvâ|bir müftînin kendi görüşü olarak verdiği hüküm}:** Son cevabın dayandığı ayrım budur. İbn Abbâs'ın sözü bir fetvâdır, rivayet değildir; bu yüzden Zeyd'e Hz. Peygamber'den {sav} haber veren iki kişi değil, tek kişidir.
 - **{lugat:Zan ve tahmin|delile dayanmayan ihtimal}:** Cessâs, "Ömer bunu valilerden de duymuştu" sözünü bu şekilde niteler. Ona göre haberler ancak rivayetle sabit olur; nakledilmemiş bir râvi farz edilemez (metin).
 
 ### İtirazlar ve cevaplar

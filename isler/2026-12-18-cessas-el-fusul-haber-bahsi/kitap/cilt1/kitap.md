@@ -1737,7 +1737,7 @@ Bu ise uyarının ve onunla sakınmayı vâcip kılmanın faydasını düşürme
 
 **Neden sakınılacak?** Cessâs'a göre dinleyenler, tâifenin bildirdiğine muhalefet edince gelecek cezadan sakınır. Râzî aynı yere kelimenin tanımından varır: Sakınmak zarardan korunmaktır. Haber-i vâhidin yasakladığı fiil dünyada zararlı olmayabilir; öyleyse zarar âhirettedir, âhiretteki zarar da cezadan başka bir şey değildir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 360). Cessâs, burada örnek verdiği Nûr 24/63'ü tefsirinde de böyle anlar: Allah'ın emirleri vücûb bildirir, çünkü âyet emre aykırı davrananı kınamış ve ona ceza gerektirmiştir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 201).
 
-**"Araştırsınlar diye" itirazı.** Son itirazın bir benzeri Râzî'nin kitabında da sorulur: Dinleyenin o fiili bırakması belki yalnız ihtiyat içindir; sonra halktan biriyse müftüye sorar, müctehidse öteki delillere bakar (Fahreddin er-Râzî, *el-Mahsûl*, IV, 359–360). Cessâs'ın cevabı bir ölçüye bağlanır: Uyarının faydasını düşürmeye götüren şey düşer, âyetin faydası ise sabittir. *Bize göre* bu ölçü, fıkıhta sonradan şu kaideyle söylenen anlayışın aynısıdır: "Kelâmın i'mâli ihmâlinden evlâdır." Yani bir söze anlam vermek mümkün oldukça o söz boşa çıkarılmaz (*Mecelle*, md. 60).
+**"Araştırsınlar diye" itirazı.** Son itirazın bir benzeri Râzî'nin kitabında da sorulur: Dinleyenin o fiili bırakması belki yalnız ihtiyat içindir; sonra halktan biriyse müftîye sorar, müctehidse öteki delillere bakar (Fahreddin er-Râzî, *el-Mahsûl*, IV, 359–360). Cessâs'ın cevabı bir ölçüye bağlanır: Uyarının faydasını düşürmeye götüren şey düşer, âyetin faydası ise sabittir. *Bize göre* bu ölçü, fıkıhta sonradan şu kaideyle söylenen anlayışın aynısıdır: "Kelâmın i'mâli ihmâlinden evlâdır." Yani bir söze anlam vermek mümkün oldukça o söz boşa çıkarılmaz (*Mecelle*, md. 60).
 
 ::: not Sıradaki kısım
 Cessâs, başkalarının haber-i vâhid için delil getirdiği başka âyetleri inceler ve bunları yeterli bulmaz.
@@ -2297,7 +2297,7 @@ Cessâs nazara, yani akıl yürütmeye geçer: Halk müftînin sözüne, davalı
 ---
 Zikrettiğimiz şeye nazar yönünden de şu delâlet eder: Ehl-i ilim, müftînin hâdisenin hükmüne dair haber verdiği şeyle amel etmenin müstaftîye lâzım olduğunda ittifak etmiştir. Yine hâkim aleyhine bir hükümle hükmettiğinde ve bunun kendi mezhebi olduğunu söylediğinde, aleyhine hükmedilenin hâkimin hükmüne uyması gerektiğinde de ittifak etmişlerdir. Bu [hüküm], aleyhine uyguladığı hükümdeki inancından ve mezhebinden haber vermeyi içermektedir.[^okuma63] Bilinmektedir ki eğer onun inancı açığa vurduğunun aksine olsaydı, hükmü câiz olmazdı. Herkes onun inancı hakkındaki haberini kabul etmiştir; bu da din işlerinden bir şeydir. Böylece bu, kabulünün vâcip olduğu şartlar dâhilinde, din işine dair olan hususlarda haber-i vâhidin kabulü için bir asıl olmuştur.
 
-Müftî ile hâkim kendi re'y ve inançlarından haber verdiklerinde, müstaftînin müftînin sözünü, aleyhine hükmedilenin de hâkimin hükmünü kabul etmesi lâzımdır. Öyleyse [onlardan biri] bir hususta Peygamber'in {sav} hükmünü haber verdiğinde [onu kabul etmek], ikisinin [kendi görüşlerine dair] haberini kabul etmekten daha evlâdır.[^okuma64]
+Müftî ile hâkim kendi re'y ve inançlarından haber verdiklerinde, müstaftînin müftînin sözünü kabul etmesi, aleyhine hükmedilenin de hâkimin hükmüne uyması lâzımdır. Öyleyse kendisine o hususta Peygamber'in {sav} hükmü haber verildiğinde [onu kabul etmek], ikisinin [kendi görüşlerine dair] haberini kabul etmekten daha evlâdır.[^okuma64]
 
 Görmez misin ki müftî "Bu, Peygamber'den {sav} bir eserdir; o da şöyle şöyledir" dediğinde, onu kabul etmek ve onunla amel etmek müstaftîye lâzım olur. Aynı şekilde bunu müstaftî olmayan birine söylediğinde de onun hükmü ve onunla amel etmek dinleyene lâzım olur.
 
@@ -2307,16 +2307,84 @@ Ona denir ki: Kur'ân haber-i vâhidle sabit olmaz; çünkü Kur'ân ancak bilgi
 
 Derse ki: Müstaftîye müftînin haberini kabul etmek ancak şu sebeple lâzım olmuştur: Âmmînin hükmü bilmeye bu yönden başka yolu yoktur. Ehl-i ilme gelince, onlar hükmü ispatta mütevâtir haberi bulamadıklarında nazar ve içtihadı kullanmaya dönerler.
 
-Ona denir ki: Şer'î kıyas bizi hükmün hakikatini bilmeye ulaştırmaz; o ancak galip zandır. Eser ise âhâd yoluyla gelmiş olsa da ondan önce gelir. Çünkü haber veren "Bu, Allah Teâlâ'nın hükmüdür" der; içtihadda ise bunun benzerini söylemesi mümkün değildir.
+Ona denir ki: Şer'î kıyas bizi hükmün hakikatini bilmeye ulaştırmaz; o ancak galip zandır. Eser ise âhâd yoluyla gelmiş olsa da ondan önce gelir. Çünkü haber veren "Bu, Allah Teâlâ'nın hükmüdür" der;[^okuma80] içtihadda ise bunun benzerini söylemesi mümkün değildir.
 
-Ayrıca sahâbe, hâdisenin hükmünde Resûl'den {sav} bir eser bulunmadığında ancak kıyasa ve re'y içtihadına başvururdu; eser varken nazarı kullanmazdı. Hepsinin bunda ittifak etmesiyle biz de eseri ona takdim ettik.
+Ayrıca sahâbe kıyasa ve re'y içtihadına, ancak hâdisenin hükmünde Resûl'den {sav} bir eser bulunmadığında başvururdu; eser varken nazarı kullanmazdı. Hepsi bunda ittifak ettiği için biz de eseri nazardan önce tuttuk.
+:::
+
+::: izah Nazar: Müftîye Uyan, Hadise Neden Uymasın?
+### Ne yapıyor?
+Cessâs Kur'ân, sünnet ve icmâdan sonra dördüncü delile geçer: nazar, yani akıl yürütme. Herkesin kabul ettiği iki işten yola çıkar. Soru soran kişi müftînin cevabına, aleyhine hüküm verilen kişi hâkimin hükmüne uyar. Müftî de hâkim de tek kişidir ve kendi görüşünü haber verir. Öyleyse tek kişinin Peygamber'den {sav} getirdiği habere uymak daha evlâdır. Ardından bu kıyasa yöneltilen iki itirazı cevaplar.
+
+### Akış
+1. **Birinci asıl, müftî:** Ehl-i ilim, soru soranın müftînin haber verdiği hükümle amel etmesi gerektiğinde ittifak etmiştir.
+2. **İkinci asıl, hâkim:** Hâkim hükmedip bunun kendi mezhebi olduğunu söylediğinde, aleyhine hükmedilen kişinin uyması gerektiğinde de ittifak vardır. Bu hüküm, hâkimin kendi inancını haber vermesini içerir. İnancı açıkladığının aksine olsaydı hükmü câiz olmazdı.
+3. **Sonuç:** Herkes hâkimin inancı hakkındaki haberini kabul etmiştir; bu da din işlerindendir. O hâlde bu, şartlarını taşıyan haber-i vâhidin din işlerinde kabulü için bir asıldır.
+4. **Daha evlâ olan:** Kendi görüşünü haber verene uyuluyorsa, Peygamber'in {sav} hükmü haber verildiğinde uymak daha evlâdır.
+5. **Müftî hadis naklederse:** "Bu, Peygamber'den {sav} bir eserdir" dediğinde soru soranın onunla amel etmesi gerekir. Aynı sözü, soru sormayan birine söylediğinde de dinleyenin uyması gerekir.
+6. **Birinci itiraz:** Müftî "Bu hüküm Kur'ân'dadır" dese sözü yine kabul edilir. Oysa sen Kur'ân'ı haber-i vâhidle ispat etmiyorsun.
+7. **Cevap:** Kur'ân ancak bilgi gerektiren bir haberle sabit olur. Müftînin sözüyle sabit olan Kur'ân değil, hükümdür; tartışma da hüküm hakkındadır.
+8. **İkinci itiraz:** Halktan birinin hükmü bilmek için müftîden başka yolu yoktur; bu yüzden ona uyar. İlim ehli ise mütevâtir haber bulamayınca nazara ve içtihada döner.
+9. **Cevap:** Kıyas hükmün hakikatine ulaştırmaz, galip zan verir. Eser âhâd yoldan gelse de ondan önce gelir: Haber veren "Bu, Allah'ın hükmüdür" der, içtihad eden bunu diyemez. Sahâbe de eser varken nazara başvurmazdı.
+
+### Kilit kavramlar
+- **{lugat:Müstaftî|fetvâ soran kişi}** ve **{lugat:Âmmî|içtihad edecek ilmi olmayan, halktan kişi}:** Cessâs'a göre âmmî, başına gelen meseleyi ilim ehline sormakla yükümlüdür. Rastgele birine de soramaz; araştırır, en güvenilir ve en bilgili bulduğu kişiye sorar (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282).
+- **{lugat:Mezhep|bir kimsenin bir meselede tuttuğu görüş}:** Metindeki "bunun kendi mezhebi olduğunu söylediğinde" sözü bir fıkıh okulundan değil, hâkimin kendi görüşünden söz eder. Cessâs aynı örneği başka bir eserinde "re'y" kelimesiyle anlatır (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 51–52).
+- **{lugat:Evleviyet|bir hüküm daha zayıf olanda kabul ediliyorsa, daha kuvvetli olanda öncelikle kabul edilmesi}:** Metinde "daha evlâdır" sözüyle geçer. Delilin omurgası budur (metin).
+
+### Kim, neyi haber veriyor?
+| Haber veren | Ne der? | Şüphe nerede? | Dinleyen ne yapar? |
+|---|---|---|---|
+| Müftî | "Benim görüşüm budur" | Görüşte | Soru soran uyar |
+| Hâkim | "Hükmüm de görüşüm de budur" | Görüşte | Aleyhine hükmedilen uyar |
+| Müftî | "Bu, Peygamber'den {sav} bir eserdir" | Nakilde | Soru soran da başkası da uyar |
+| Müftî | "Bu hüküm Kur'ân'dadır" | Nakilde | Hükme uyar; bu söz Kur'ân'ı ispat etmez |
+| Râvi | "Peygamber {sav} şöyle hükmetti" | Nakilde | Uyması daha evlâdır |
+| Kıyas yapan | "Bu mesele şuna benzer" | Kıyasın mânâsında | Eser yoksa buna başvurur |
+
+Üçüncü sütun Serahsî'nin ayrımına dayanır (Serahsî, *Usûl*, I, 328); aşağıda açıklanacaktır.
+
+### Neden önemli?
+**Delil gündelik bir işten başlıyor.** Cessâs, halktan birinin neden bilene sormak zorunda olduğunu başka yerde anlatır. Başına gelen meseleyi ihmal edemez. "İçtihad etmeyi öğren" de denemez; buna gücü yetmez, belki ömrü o dereceye varmadan biter. Soran kişi yeni buluğa ermiş bir genç ya da gördüğü kanın hayız olup olmadığından emin olmayan bir kadın olabilir; ikisinin de bekleyecek vakti yoktur (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282). *Bize göre* örneğin gücü, herkesin onu yaşıyor olmasındadır. Kimse müftînin cevabını, ikinci bir müftî de aynısını söyleyinceye kadar bekletmez.
+
+**Hâkim örneği ne ekliyor?** Cessâs bunu başka bir eserinde açar. Ümmet, hükümleri yürütmekte tek hâkimle yetinmenin câiz olduğunda ittifak etmiştir; yanına ikinci bir kişi aranmaz. Hâkim ihtilaflı bir meselede görüşlerden biriyle hükmedip "Bu [benim] görüşümdür" dediğinde sözü kabul edilir, hükmü geçerli olur. Hak bildiğinin aksine hükmetmiş olsaydı hükmü geçerli olmazdı (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 51–52). *Bize göre* örneğin inceliği buradadır: Hükmün geçerliliği hâkimin içindeki inanca bağlıdır, onu da yalnız kendisi haber verebilir. Yine de herkes bu tek kişinin sözüyle yetinir.
+
+**Nazara neden gerek var?** Önceki kısımda "Âhâd haberi âhâd haberle ispat ediyorsun" itirazı vardı. *Bize göre* nazar delili bu itiraza kapalıdır; çünkü rivayetlere değil, herkesin gözü önündeki iki uygulamaya dayanır. Serahsî de örnek haberler yerine "duyularla bilinene benzeyen" delillerle uğraşmayı seçer. Onun kurduğu nazar, Cessâs'ınkini tamamlar: Sahâbe, nass bulunmayan yerde kıyasla amel etmenin câiz olduğunda ittifak etmiştir. Haber-i vâhid ise kıyastan kuvvetlidir. Öyleyse onunla amel etmek öncelikle câizdir (Serahsî, *Usûl*, I, 328).
+
+**Kendi görüşünü söyleyen mi, duyduğunu aktaran mı?** Gazâlî delilin bu yanını öne çıkarır: Müftî bazen kendi zannını haber verir, râvi ise şüphe etmediği bir işitmeyi. İkisi de yanılabilir, ama yanılmak râviden daha uzaktır; çünkü müctehid, incelemesini eksik bıraktığı hâlde tamamladığını sanabilir (Gazâlî, *el-Mustasfâ*, s. 121). Serahsî ise müftîye neden güvenildiğini açıklar: Yanılması da yalan söylemesi de mümkündür. Fakat fıkhı isabet ihtimalini, adaleti doğruluk ihtimalini ağır bastırır. Âdil râvinin haberinde de adaleti aynı işi görür (Serahsî, *Usûl*, I, 328).
+
+**Soru sormayan neden uysun?** Cessâs'ın beşinci adımı küçük görünür, ama delilin düğümü oradadır. Müftînin kendi görüşü, bilmediği için soranı bağlar. Âlimin durumu başkadır. Cessâs'ın Ebü'l-Hasan el-Kerhî'den naklettiğine göre Ebû Yûsuf ile Muhammed, içtihad ehli olan kimsenin başkasını taklit etmesini câiz görmez. Ebû Hanîfe'ye göre ise kendinden bilgili olanı taklit edebilir, kendi re'yiyle de amel edebilir (Cessâs, *el-Fusûl fi'l-usûl*, IV, 283). *Bize göre* müftî "Bu, Peygamber'den {sav} bir eserdir" dediğinde bu fark ortadan kalkar. Söz, gücünü artık söyleyenin ilminden değil, nakledilen hükümden alır; soranı da sormayanı da bağlar.
+
+**İkisi de zansa fark nerede?** Haber-i vâhid de kıyas da kesin bilgi vermez. Serahsî farkı şöyle açıklar: Haberde amel edilen şey, Resûlullah'ın {sav} sözüdür. Onda şüphe yoktur; şüphe yalnız o sözün bize ulaştığı yoldadır. Kıyasta ise şüphe, amel edilen mânânın kendisindedir (Serahsî, *Usûl*, I, 328). *Bize göre* bunu şöyle düşünebiliriz: Râvi doğru söylemişse hüküm bellidir. Kıyas yapan ise her adımı dikkatle atsa bile, hükmün gerçekten o mânâya bağlandığından emin olamaz.
+
+**Bu kıyasa itiraz edenler.** Basrî bu kıyası yeterli bulmaz. Ona göre bunu yapanlar, iki durumu birleştiren illeti göstermemiştir. Âmmînin müftîye uyması, kendisi müctehid olmadığı için olabilir; nitekim âlimin fetvâya uyması gerekmez. Şahitliğe yapılan kıyas da böyledir: Tek kişinin şahitliği ile tek kişinin haberi, öne sürülen illette ortaktır, ama kabul edilmekte ayrılırlar (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 122–123). Gazâlî ise bunun zannî bir kıyas sayılmasını kabul etmez: Haber-i vâhidle amel nikâhta geçerliyse alışverişte de kesinlikle geçerlidir. Müftî ile râvi arasında da değişen yalnız haberin konusudur; biri kendi zannını, öteki başkasının sözünü haber verir (Gazâlî, *el-Mustasfâ*, s. 121). *Bize göre* Basrî'nin itirazı, Cessâs'ın burada cevapladığı ikinci itirazla aynı yerden gelir. Cessâs da âmmî ile âlimi eşit saymaz. Âlimin elinde başka bir yol olduğunu kabul eder, ama o yolun haberden zayıf olduğunu söyler.
+
+**Halktan biri gerçekten mecbur mu?** Gazâlî, "Âmmî müftîye uymak zorundadır, âlim değildir" sözünü de reddeder. Ona göre böyle bir zorunluluk yoktur: Âmmî, yükümlülük bulunmadığı aslına dönebilirdi. Karşı taraf zaten, tek kişinin haberini duyan müftînin böyle yapması gerektiğini söylüyordu (Gazâlî, *el-Mustasfâ*, s. 121). Cessâs ise bu kapıyı kapalı tutar; ona göre âmmî, meseleyi eskiden olduğu gibi bırakamaz (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282). *Bize göre* itiraza başka yoldan cevap vermesi de bundandır.
+
+**Aynı kıyas başka bir tartışmada.** Haberi ancak iki râviden kabul edenlere karşı da fetvâ örnek gösterilmiştir. Ebû Alî el-Cübbâî iki râvi şart koşar. Şîrâzî buna şöyle karşılık verir: Bu, şer'î bir hükmü haber vermektir; fetvâ gibi onun da tek kişiden kabulü câizdir (Şîrâzî, *el-Lüma'*, s. 73). Ebû Ya'lâ'ya göre de müftînin sözünü kabul ederken aranmayan şart, Peygamber'in {sav} sözünü kabul ederken de aranmaz (Ebû Ya'lâ el-Ferrâ, *el-Udde*, III, 873). Cessâs iki râvi şartını babın sonunda ele alacaktır.
+
+**Kur'ân sabit olmadı, hüküm sabit oldu.** Bu ayrımın fıkıhta bir örneği vardır. Yemin kefâreti orucu üç gündür [Mâide 5/89]. İbn Mes'ûd'un kıraatinde bu üç gün için "peş peşe" kaydı da bulunur. Cessâs'a göre bu kelime bugün Kur'ân'da yoktur, Kur'ân diye okunamaz, ondan olduğu da kesin söylenemez (Cessâs, *el-Fusûl fi'l-usûl*, II, 254). Yine de Hanefîlere göre oruç peş peşe tutulur: Peş peşelik sabit olmuş, tilâvet sabit olmamıştır. Mâlik ile Şâfiî ise ayrı günlerde tutulmasını yeterli görür (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 121). Yalnız bir fark vardır. Cessâs orada haber-i vâhide değil, bu kıraatin o devirde Kûfe'de yaygın oluşuna dayanır. İbrâhîm en-Nehaî, çocukken mektepte kendilerine Zeyd'in kıraati gibi Abdullah'ın kıraatinin de öğretildiğini anlatır (Cessâs, *el-Fusûl fi'l-usûl*, I, 198–199). *Bize göre* dayanak değişse de ayrım aynıdır: Bir sözün Kur'ân'dan olduğunu ispatlamak başka, bildirdiği hükümle amel etmek başkadır.
+
+**"Bu, Allah'ın hükmüdür" diyebilmek.** Cessâs bu delili ileride daha açık kurar. Âdil, doğru sözlü ve zabtı sağlam râvi bize "Bu, hükmün nassıdır" der. Kıyas yapan ise vardığı sonucun gerçekten Allah'ın hükmü olduğunu ileri süremez (Cessâs, *el-Fusûl fi'l-usûl*, III, 141). Ömer'den nakledilen bir olay bunu güzel anlatır. Kâtibi, kendisine sorulan bir yargı meselesini yazarken "Bu, Allah'ın Ömer'e gösterdiğidir" der. Ömer bunu sildirir, "Bu, Ömer'in görüşüdür" yazdırır (Cessâs, *el-Fusûl fi'l-usûl*, IV, 337). Cessâs'a göre Ömer ilk ifadeden, hükmün nassa dayandığını düşündürdüğü için kaçınmıştır (Cessâs, *el-Fusûl fi'l-usûl*, IV, 339).
+
+**Eser gelince re'y geri çekilir.** Cessâs, sahâbe hakkındaki sözünün örneklerini başka bahislerde verir. Ömer, başına bir mesele geldiğinde "İçinizde bu konuda Resûlullah'tan {sav} bir şey bilen var mı?" diye sorardı. Bir eser nakledilirse onu kabul eder, ne istişareye ne içtihada gerek duyardı (Cessâs, *el-Fusûl fi'l-usûl*, II, 319). Ebû Bekir ile İbn Mes'ûd da kendi görüşlerine aykırı bir sünnet bulunmasından endişe ederdi. Sahâbe görüşlerini birbirine, orada böyle bir sünnet bilen var mı diye açardı. "Çünkü sünnet varken re'yin payı yoktur" (Cessâs, *el-Fusûl fi'l-usûl*, IV, 338).
+
+**Her haber kıyastan önce mi gelir?** Burada söz geneldir. Cessâs haberin önceliğini "ashâbımızın mezhebi" diye de kaydeder (Cessâs, *el-Fusûl fi'l-usûl*, I, 211). Ama ileride bir sınır çizer. Öncelik, selefin rivayetlerine karşı çıkmadığı âdil ve güvenilir râvinin haberi içindir. Selefin, rivayetini ihtiyatla karşılayıp kıyasla karşılaştırdığı ya da zabtıyla tanınmayan bir râvi ise böyle değildir; onun haberinde kıyası öne almak içtihada açıktır. İbn Abbâs, Ebû Hüreyre'nin ateşte pişen şeyden abdest gerektiğini bildiren haberine böyle itiraz etmiştir: "Biz sıcak suyla abdest alıyoruz, o da ateşte kaynatılmıştır" (Cessâs, *el-Fusûl fi'l-usûl*, III, 140–141). *Bize göre* bu kayıt buradaki delili bozmaz; çünkü Cessâs baştan "kabulünün vâcip olduğu şartlar dâhilinde" demiştir. O şartların ayrıntısı ikinci ciltte gelecektir.
+
+**Örnekler bir daha kullanılacak.** Cessâs biraz sonra, din haberlerini alışveriş haberlerinden ayıranlara cevap verirken bu iki örneğe döner. Dinde kesin bilgi olmadan hiçbir haber kabul edilmeyecekse, soru soran müftînin sözünü, aleyhine hükmedilen de hâkimin ihtilaflı bir meseledeki hükmünü kabul edemezdi. Yanlarına bir örnek daha koyar: "Hayızdan temizlendim" diyen kadının sözü (Cessâs, *el-Fusûl fi'l-usûl*, III, 92). Bu üç haberin de gerçeği kesin olarak bilinmez, ama üçü de kabul edilir.
+
+::: not Sıradaki kısım
+Cessâs kendi delillerini tamamladı. Şimdi sözü, haber-i vâhidi kabul etmeyenlere bırakır: "Bilgin olmayan şeyin ardına düşme" diyen âyetler varken, bilgi vermeyen bir habere nasıl uyulur?
+:::
 :::
 
 [^okuma40]: Neşirde "لَوْ قَالَ الْمُسْتَفْتِي لِلْمُفْتِي" şeklindedir; bağlam gereği "لَوْ قَالَ الْمُفْتِي لِلْمُسْتَفْتِي" okumasıyla tercüme edildi.
 
-[^okuma63]: Neşirde "وَقَدْ ضَمِنَ ذَلِكَ مِنْ الْأَخْبَارِ عَنْ اعْتِقَادِهِ، وَمَذْهَبُهُ الْحُكْمُ" şeklindedir; "تَضَمَّنَ ذَلِكَ الْإِخْبَارَ عَنْ اعْتِقَادِهِ وَمَذْهَبِهِ فِي الْحُكْمِ" okumasıyla tercüme edilmiştir.
+[^okuma63]: Neşirde "وَقَدْ ضَمِنَ ذَلِكَ مِنْ الْأَخْبَارِ عَنْ اعْتِقَادِهِ، وَمَذْهَبُهُ الْحُكْمُ" şeklindedir; "تَضَمَّنَ ذَلِكَ الْإِخْبَارَ عَنْ اعْتِقَادِهِ وَمَذْهَبِهِ فِي الْحُكْمِ" okumasıyla tercüme edilmiştir. Müellif aynı örneği ileride "فَأَخْبَرَ عَنْ اعْتِقَادِهِ وَمَذْهَبِهِ فِيهِ" sözleriyle tekrarlar (Cessâs, *el-Fusûl fi'l-usûl*, III, 92).
 
 [^okuma64]: Neşirde "(مِنْ قَبُولِ)" parantez içindedir; muhakkik eklemesidir.
+
+[^okuma80]: Neşirde "هَذَا حُكْمُ اللَّهِ تَعَالَى، أَيْضًا" şeklindedir; "أَيْضًا" (yine) burada yerine oturmadığı için tercümeye alınmamıştır. Müellif aynı delili ileride "هَذَا نَصُّ الْحُكْمِ" (bu, hükmün nassıdır) diye kurduğundan (Cessâs, *el-Fusûl fi'l-usûl*, III, 141), aslının "نَصًّا" olması muhtemeldir.
 
 ::: paralel Âhâd Haberi Reddedenlerin Delilleri | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 89–90 (Şâmile neşri, kitap nr. 676)
 وَاحْتَجَّ مَنْ أَبَى قَبُولَ خَبَرِ الْوَاحِدِ بِقَوْلِهِ تَعَالَى: {ayet:17:36@1-7} وَبِقَوْلِهِ تَعَالَى: {ayet:2:169@5-11} وَبِقَوْلِهِ تَعَالَى: {ayet:43:86@8-13} وَبِقَوْلِهِ تَعَالَى: {ayet:4:171@7-12} وَخَبَرُ الْوَاحِدِ لَا يُوجِبُ الْعِلْمَ، فَانْتَفَى قَبُولُهُ بِظَاهِرِ هَذِهِ الْآيَاتِ، وَقَالَ تَعَالَى: {ayet:53:28@10-16} .
@@ -2662,7 +2730,7 @@ Cessâs, âhâd haberle amel konusunda sahâbeden getirilen örneklere aynı muh
 ### Kilit kavramlar
 - **{lugat:İhtiyat|bir şeyin haram olma ihtimaline karşı ondan sakınma}:** Muhatap, Ensâr'ın davranışını vücûba değil ihtiyata hamleder. Cessâs'ın cevabı malın telefine dayanır: İçki haberden önce onların malıydı; haber onların nazarında haramlığı gerektirmeseydi onu telef etmeye koşmazlardı (metin).
 - **{lugat:Mahrec|hadisin çıkış yeri; geldiği kaynak ve yol}:** Cessâs, fakihlerin geneli bir hadisle amel edince bunun hadisin mahrecinin sahih olduğuna delâlet ettiğini söyler. Burada hadisin kabulünde ümmetin ameli bir karîne olarak kullanılır (metin).
-- **{lugat:Rivayet|bir sözü Hz. Peygamber'e ya da başka birine nispet ederek aktarma}** ve **{lugat:Fetvâ|bir müftünün kendi görüşü olarak verdiği hüküm}:** Son cevabın dayandığı ayrım budur. İbn Abbâs'ın sözü bir fetvâdır, rivayet değildir; bu yüzden Zeyd'e Hz. Peygamber'den {sav} haber veren iki kişi değil, tek kişidir.
+- **{lugat:Rivayet|bir sözü Hz. Peygamber'e ya da başka birine nispet ederek aktarma}** ve **{lugat:Fetvâ|bir müftînin kendi görüşü olarak verdiği hüküm}:** Son cevabın dayandığı ayrım budur. İbn Abbâs'ın sözü bir fetvâdır, rivayet değildir; bu yüzden Zeyd'e Hz. Peygamber'den {sav} haber veren iki kişi değil, tek kişidir.
 - **{lugat:Zan ve tahmin|delile dayanmayan ihtimal}:** Cessâs, "Ömer bunu valilerden de duymuştu" sözünü bu şekilde niteler. Ona göre haberler ancak rivayetle sabit olur; nakledilmemiş bir râvi farz edilemez (metin).
 
 ### İtirazlar ve cevaplar
