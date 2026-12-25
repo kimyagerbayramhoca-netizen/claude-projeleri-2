@@ -3,9 +3,9 @@
 
 Ebû Bekir dedi ki: Sünnet yönünden haber-i vâhidin bağlayıcı olduğuna delâlet eden şeye gelince, bu, Peygamber'den {sav} rivayet edilen ve hükümlerde haber-i vâhidin kabulünü çeşitli yönlerden gerektiren haberlerdir.
 
-Bunlardan biri onun {sav} şu sözüdür: "Sözümü işitip belleyen, sonra onu işitecek olana ulaştıran kişinin Allah yüzünü ağartsın. Nice fıkıh taşıyan vardır ki kendisi fakih değildir; [taşıdığını] kendisinden daha fakih olana [ulaştırır]." [Ebû Dâvûd, no. 3660; İbn Mâce, no. 231; lafız farkıyla]
+Bunlardan biri onun {sav} şu sözüdür: "Allah, sözümü işitip belleyen, sonra onu işitecek olana ulaştıran kişinin yüzünü ağartsın. Nice fıkıh taşıyan vardır ki kendisi fakih değildir; [taşıdığını] kendisinden daha fakih olana [ulaştırır]." [Ebû Dâvûd, no. 3660; İbn Mâce, no. 231; lafız farkıyla]
 
-Ve onun {sav} Veda Haccında söylediği şu sözü: "Burada bulunan, bulunmayana tebliğ etsin." [Müslim, no. 1679] Olur ki [sözün] ulaştırıldığı kimselerden biri, onu işitenlerin bazısından daha iyi bellemiş olur.
+Ve onun {sav} Veda Haccında söylediği şu sözü: "Burada bulunan, bulunmayana tebliğ etsin. Olur ki [sözün] ulaştırıldığı kimselerden biri, onu işitenlerin bazısından daha iyi bellemiş olur." [Müslim, no. 1679]
 
 Ve ondan {sav} rivayet edildiğine göre teşrîk günlerinde "Bu günler yeme, içme ve eşlerle birlikte olma günleridir" [Müslim, no. 1141, 1142; "eşlerle birlikte olma" ifadesi olmaksızın] diye nidâ edilmesini emretmiştir. Hayber günü ehlî [eşeklerin] etlerini yasakladığının nidâ edilmesini emretmiş [Müslim, no. 1940],[^okuma37] bazı yolculuklarında da "Konakladığınız yerlerde namaz kılın" [Müslim, no. 697] diye nidâ edilmesini emretmiştir.
 
