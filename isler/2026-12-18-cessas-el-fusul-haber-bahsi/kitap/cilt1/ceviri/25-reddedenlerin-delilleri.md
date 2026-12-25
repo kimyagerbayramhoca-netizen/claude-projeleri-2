@@ -6,7 +6,7 @@ ayet: 43:86@8-13
 ayet: 4:171@7-12
 ayet: 53:28@10-16
 
-Haber-i vâhidi kabul etmeyi reddedenler Allah Teâlâ'nın şu sözleriyle ihticac etmişlerdir: "Hakkında bilgin olmayan şeyin ardına düşme" [İsrâ 17/36], "Allah hakkında bilmediğiniz şeyleri söylemenizi [emreder]" [Bakara 2/169], "Ancak bilerek hakka şahitlik edenler müstesnâ" [Zuhruf 43/86] ve "Allah hakkında haktan başkasını söylemeyin" [Nisâ 4/171]. Haber-i vâhid ise bilgi gerektirmez; öyleyse bu âyetlerin zâhiriyle onun kabulü nefyedilmiştir. Allah Teâlâ şöyle de buyurmuştur: "Zan ise haktan hiçbir şey ifade etmez." [Necm 53/28]
+Haber-i vâhidi kabul etmeyi reddedenler Allah Teâlâ'nın şu sözleriyle ihticac etmişlerdir: "Hakkında bilgin olmayan şeyin ardına düşme" [İsrâ 17/36], "[Şeytan] Allah hakkında bilmediğiniz şeyleri söylemenizi [emreder]" [Bakara 2/169], "Ancak bilerek hakka şahitlik edenler müstesnâ" [Zuhruf 43/86] ve "Allah hakkında haktan başkasını söylemeyin" [Nisâ 4/171]. Haber-i vâhid ise bilgi gerektirmez; öyleyse bu âyetlerin zâhiriyle onun kabulü nefyedilmiştir. Allah Teâlâ şöyle de buyurmuştur: "Zan ise haktan hiçbir şey ifade etmez." [Necm 53/28]
 
 Haber-i vâhid, onu kabul edenlere göre râvisi hakkındaki hüsn-i zanna bağlıdır.
 
