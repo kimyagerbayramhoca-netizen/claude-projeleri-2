@@ -49,11 +49,18 @@ INLINE_AYET = re.compile(r"\{ayet:([^}|]+)(?:\|([^}]*))?\}")
 
 
 def arapca_mi(metin: str) -> bool:
+    """Harflerinin %60'ından çoğu Arapça olan paragraf Arapçadır (sağdan sola dizilir). Uzun Arapça alıntı taşıyan ama
+    Türkçe cümleyle başlayan paragraf (okuma dipnotu gibi) Arapça sayılmaz."""
     harfler = HARF.findall(metin)
     if not harfler:
         return False
-    ar = sum(1 for h in harfler if AR_HARF.match(h))
-    return ar / len(harfler) > 0.6
+    oran = sum(1 for h in harfler if AR_HARF.match(h)) / len(harfler)
+    if oran <= 0.6:
+        return False
+    if oran > 0.9:
+        return True
+    ilk = HARF.search(re.sub(r"\{[^}]*\}|\[[^\]]*\]", " ", metin))
+    return bool(ilk and AR_HARF.match(ilk.group(0)))
 
 
 def _deger(v):
