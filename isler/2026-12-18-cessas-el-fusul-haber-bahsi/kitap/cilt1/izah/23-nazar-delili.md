@@ -14,9 +14,9 @@ Cessâs Kur'ân, sünnet ve icmâdan sonra dördüncü delile geçer: nazar, yan
 9. **Cevap:** Kıyas hükmün hakikatine ulaştırmaz, galip zan verir. Eser âhâd yoldan gelse de ondan önce gelir: Haber veren "Bu, Allah'ın hükmüdür" der, içtihad eden bunu diyemez. Sahâbe de eser varken nazara başvurmazdı.
 
 ### Kilit kavramlar
-- **{lugat:Müstaftî|fetvâ soran kişi}** ve **{lugat:Âmmî|içtihad edecek ilmi olmayan, halktan kişi}:** Cessâs'a göre âmmî, başına gelen meseleyi ilim ehline sormakla yükümlüdür. Rastgele birine de soramaz; araştırır, en güvenilir ve en bilgili bulduğu kişiye sorar (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282).
-- **{lugat:Mezhep|bir kimsenin bir meselede tuttuğu görüş}:** Metindeki "bunun kendi mezhebi olduğunu söylediğinde" sözü bir fıkıh okulundan değil, hâkimin kendi görüşünden söz eder. Cessâs aynı örneği başka bir eserinde "re'y" kelimesiyle anlatır (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 51–52).
-- **{lugat:Evleviyet|bir hüküm daha zayıf olanda kabul ediliyorsa, daha kuvvetli olanda öncelikle kabul edilmesi}:** Metinde "daha evlâdır" sözüyle geçer. Delilin omurgası budur (metin).
+- **{lugat:Müstaftî|fetvâ soran kişi}** ve **{lugat:Âmmî|içtihad edecek ilmi olmayan, halktan kişi}:** Müstaftî fetvâ soran kişidir; âmmî ise içtihad edecek ilmi olmayan, halktan kişidir. Cessâs'a göre âmmî, başına gelen meseleyi ilim ehline sormakla yükümlüdür. Rastgele birine de soramaz; araştırır, en güvenilir ve en bilgili bulduğu kişiye sorar (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282).
+- **{lugat:Mezhep|bir kimsenin bir meselede tuttuğu görüş}:** Burada, bir kimsenin bir meselede tuttuğu görüştür. Metindeki "bunun kendi mezhebi olduğunu söylediğinde" sözü bir fıkıh okulundan değil, hâkimin kendi görüşünden söz eder. Cessâs aynı örneği başka bir eserinde "re'y" kelimesiyle anlatır (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 51–52).
+- **{lugat:Evleviyet|bir hüküm daha zayıf olanda kabul ediliyorsa, daha kuvvetli olanda öncelikle kabul edilmesi}:** Bir hüküm daha zayıf olanda kabul ediliyorsa, daha kuvvetli olanda öncelikle kabul edilmesidir. Metinde "daha evlâdır" sözüyle geçer. Delilin omurgası budur (metin).
 
 ### Kim, neyi haber veriyor?
 | Haber veren | Ne der? | Şüphe nerede? | Dinleyen ne yapar? |

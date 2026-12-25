@@ -11,10 +11,10 @@ Cessâs bir önceki kısımda saydığı, delille bilgi veren âhâd haber türl
 6. **İtiraz ve cevap:** "Hüküm haberle değil icmâla sabit olmuş, râvi de hata etmiş olabilir" denirse: Selefin bu hükümlere ancak haberleri işitince gittiği, onlarla ihticac ettiği ve onlara teslim olduğunu kendilerinin haber verdiği bilinmektedir; "başka bir yoldan icmâ ettiler" demek anlamsız bir hatadır.
 
 ### Kilit kavramlar
-- **{lugat:Tasdik}:** Bir önceki kısımda tanımlandı. Burada üç kaynağı vardır: Peygamber, Kur'ân ve ümmet. Her biri, kendisi kesin olduğu için onayladığı habere de kesinlik kazandırır (metin).
-- **{lugat:Çıkış yeri|bir hadisin geldiği kaynak ve yol}:** Metindeki مخرج kelimesinin karşılığıdır. Cessâs, fakihlerin bir hadisle amelde ittifak etmesinin onun çıkış yerinin sıhhatine delâlet ettiğini söyler (metin).
-- **{lugat:Şâz|icmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimse}:** Cessâs, bu haberlere muhalefet eden topluluğun şâz olduğunu ve icmâda onlara itibar edilmediğini söyler (metin).
-- **{lugat:Asıllara arz|bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmak}:** Selefin âhâd haberlere karşı bilinen tutumudur. Cessâs'ın delili, bu tutumun bazı haberlerde terk edilmesine dayanır (metin).
+- **{lugat:Tasdik}:** Bir haberin doğru olduğunu onaylamaktır. Burada üç kaynağı vardır: Peygamber {sav}, Kur'ân ve ümmet. Her biri, kendisi kesin olduğu için onayladığı habere de kesinlik kazandırır (metin).
+- **{lugat:Çıkış yeri|bir hadisin geldiği kaynak ve yol}:** Bir hadisin geldiği kaynak ve yoldur; metindeki مخرج kelimesinin karşılığıdır. Cessâs'a göre fakihlerin bir hadisle amelde ittifak etmesi, onun çıkış yerinin sıhhatine delâlet eder (metin).
+- **{lugat:Şâz|icmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimse}:** İcmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimsedir. Cessâs bu haberlere muhalefet eden topluluğu böyle niteler; icmâda onlara itibar edilmez (metin).
+- **{lugat:Asıllara arz|bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmak}:** Bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmaktır. Selefin âhâd haberler karşısındaki bilinen tutumu budur. Cessâs'ın delili, bu tutumun bazı haberlerde bırakılmasına dayanır (metin).
 
 ### Örnekler ve dayandıkları delil
 | Haber | Kaynağı | Kesinliği sağlayan |

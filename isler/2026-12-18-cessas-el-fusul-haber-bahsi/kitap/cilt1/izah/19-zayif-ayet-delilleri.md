@@ -10,8 +10,8 @@ Haber-i vâhidi kabul edenler başka âyetleri de delil getirmiştir. Cessâs bu
 5. **"Kulak" âyeti [Tevbe 9/61]:** Peygamber {sav}, söyleneni kabul ettiği için övülmüştür. Cevap: Cessâs'a göre anılanların en zayıfı budur. Peygamber {sav} dinin hükümlerini kimseden almazdı; şahitlikler ise belirli sayılara bağlıdır. Geriye muâmelât haberleri kalır, onların kabulünde de ihtilaf yoktur.
 
 ### Kilit kavramlar
-- **{lugat:Mücmel|neyin kastedildiği, açıklaması gelmeden bilinemeyen söz}:** Cessâs buna "Hayır işleyin" [Hac 22/77] âyetini örnek verir: Emir vücûb içinse her hayır kastedilmiş olamaz; hangisinin kastedildiği de lafızdan anlaşılmaz (Cessâs, *el-Fusûl fi'l-usûl*, I, 71).
-- **{lugat:Özellikle anma|hükmün, yalnız bir şeyin ya da bir vasfın adı anılarak bildirilmesi}:** Metindeki المخصوص بالذكر ifadesinin karşılığıdır. Tartışma, anılmayanın hükmünün bundan çıkıp çıkmayacağıdır.
+- **{lugat:Mücmel|neyin kastedildiği, açıklaması gelmeden bilinemeyen söz}:** Neyin kastedildiği, açıklaması gelmeden bilinemeyen sözdür. Cessâs buna "Hayır işleyin" [Hac 22/77] âyetini örnek verir: Emir vücûb içinse her hayır kastedilmiş olamaz; hangisinin kastedildiği de lafızdan anlaşılmaz (Cessâs, *el-Fusûl fi'l-usûl*, I, 71).
+- **{lugat:Özellikle anma|hükmün, yalnız bir şeyin ya da bir vasfın adı anılarak bildirilmesi}:** Hükmün, yalnız bir şeyin ya da bir vasfın adı anılarak bildirilmesidir; metindeki المخصوص بالذكر ifadesinin karşılığıdır. Tartışma, anılmayanın hükmünün bundan çıkıp çıkmayacağıdır.
 - **{lugat:Hakikat ve mecaz|lafzın konulduğu anlamda ve onun dışında kullanılması}:** Hakikat, dilde konulduğu yerde kullanılan lafızdır; mecaz, o yerden başkasına çevrilen lafızdır (Cessâs, *el-Fusûl fi'l-usûl*, I, 46).
 
 ### Dört delil ve eksiği

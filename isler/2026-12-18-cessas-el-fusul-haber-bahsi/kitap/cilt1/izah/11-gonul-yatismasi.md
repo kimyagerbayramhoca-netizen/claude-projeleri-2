@@ -13,9 +13,9 @@ Cessâs, tek kişinin haberinin karînelerle zarûrî bilgi verdiğini savunanla
 8. **Belirli sayılar:** On iki, yirmi ve yetmişi esas almanın delili yoktur. Nakîblerin on iki ile sınırlanmasında, yirmi kişiye cihadın emredilmesinde ve Mûsâ ile birlikte yetmiş kişinin seçilmesinde bunların haberle ilgisini gösteren bir şey yoktur.
 
 ### Kilit kavramlar
-- **{lugat:Gönül yatışması|bir şeye, kesin bilgi olmaksızın kalbin güven duyması}:** Cessâs'ın bu kısımdaki ana ayrımıdır. Gönül yatışması kişiden kişiye değişir, araştırmayla ya da bir uyarıyla bozulabilir; zarûrî bilgi ise ardından zıddı gelemeyen bilgidir (metin).
-- **{lugat:Karîne|habere eşlik eden ve doğruluğuna işaret eden durum}:** İtirazcının dayandığı cenaze tabutu, feryat, külah gibi durumlardır. Cessâs, karînelerin insanlar tarafından kasten hazırlanabileceğini, bu yüzden kesinliğin alâmeti sayılamayacağını söyler (metin).
-- **{lugat:Âdetin cereyanı|Allah'ın bilgiyi belirli şartlarda yaratmasındaki süreklilik}:** Hem topluluğun haberinin bilgi vermesi hem de tek kişinin haberinin bilgi vermemesi âdete dayanır. Cessâs'a göre iki hüküm de haberlerin ve haber verenlerin hâllerinin sınanmasıyla bilinir (metin).
+- **{lugat:Gönül yatışması|bir şeye, kesin bilgi olmaksızın kalbin güven duyması}:** Kesin bilgi olmaksızın kalbin bir şeye güven duymasıdır. Cessâs'ın bu kısımdaki ana ayrımı budur: Gönül yatışması kişiden kişiye değişir, araştırmayla ya da bir uyarıyla bozulabilir. Zarûrî bilginin ise ardından zıddı gelemez (metin).
+- **{lugat:Karîne|habere eşlik eden ve doğruluğuna işaret eden durum}:** Habere eşlik eden ve doğruluğuna işaret eden durumdur. İtirazcı cenaze tabutu, feryat, külah gibi örneklere dayanır. Cessâs, insanların karîneleri kasten hazırlayabileceğini, bu yüzden bunların kesinliğin alâmeti sayılamayacağını söyler (metin).
+- **{lugat:Âdetin cereyanı|Allah'ın bilgiyi belirli şartlarda yaratmasındaki süreklilik}:** Allah'ın bilgiyi belirli şartlarda yaratmasındaki sürekliliktir. Topluluğun haberinin bilgi vermesi de tek kişinin haberinin bilgi vermemesi de âdete dayanır. Cessâs'a göre iki hüküm de haberlerin ve haber verenlerin hâllerinin sınanmasıyla bilinir (metin).
 
 ### Belirli sayılar ve dayanakları
 | Sayı | Dayandığı söylenen yer | Cessâs'ın cevabı |

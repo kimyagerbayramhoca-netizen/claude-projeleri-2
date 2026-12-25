@@ -14,9 +14,9 @@ Cessâs, kalabalık toplulukların yalan bir haberde birleştiğine örnek göst
 9. **Aklî delil:** Zerdüşt'ün, Allah'ın mülkünde O'nunla mücadele eden bir zıddı olduğu sözü ve ona nispet edilen çirkin şeyler sebebiyle, onun yalancı olduğu ve Allah'ın onun eliyle mûcize göstermeyeceği bilinir.
 
 ### Kilit kavramlar
-- **{lugat:Haberin dayanağı|haber verenlerin bilgisinin kaynağı: görme mi, zan mı}:** Cessâs'a göre kalabalık bir topluluğun haberinin değeri, haber verenlerin sayısından önce, bildirdikleri şeyi nasıl bildiklerine bağlıdır. Gördükleri şey bir benzerlikten ibaretse, kalabalık bir topluluk da yalnızca kendi zannını nakletmiş olur (metin).
-- **{lugat:Âdetin bozulması|Allah'ın cârî kıldığı düzenin olağanüstü bir hâlde değişmesi}:** Bir önceki kısımda tevâtürün dayanağı olarak sunulan "âdet", burada sınırıyla birlikte görünür: Âdet peygamberlerin zamanında bozulabilir. Cessâs bunun örneklerini Cebrâil'in Dihye sûretine, İblîs'in de başka sûretlere girmesinde bulur ve bunu peygamberlerin zamanına has kılar (metin).
-- **{lugat:Zümreye mahsus bilgi|bir haberin yalnız belirli bir sınıfın elinde bulunması}:** Zerdüşt haberinin tevâtüre ulaşamamasının bir sebebi de budur: Haber, yalan üzerinde anlaşması mümkün tek bir zümreden yayılmıştır. Sonraki nesillerin kalabalığı bu ilk darlığı gidermez (metin).
+- **{lugat:Haberin dayanağı|haber verenlerin bilgisinin kaynağı: görme mi, zan mı}:** Haber verenlerin bilgisinin kaynağıdır: Gördüler mi, sandılar mı? Cessâs'a göre bir topluluğun haberinin değeri, sayısından önce, bildirdiği şeyi nasıl bildiğine bağlıdır. Gördükleri bir benzerlikten ibaretse, kalabalık bir topluluk da yalnızca kendi zannını nakletmiş olur (metin).
+- **{lugat:Âdetin bozulması|Allah'ın cârî kıldığı düzenin olağanüstü bir hâlde değişmesi}:** Allah'ın cârî kıldığı düzenin olağanüstü bir hâlde değişmesidir. Bir önceki kısımda tevâtürün dayanağı olan "âdet" burada sınırıyla görünür: Peygamberlerin zamanında bozulabilir. Cessâs, Cebrâil'in Dihye sûretine, İblîs'in de başka sûretlere girmesini örnek verir; bunu peygamberlerin zamanına has sayar (metin).
+- **{lugat:Zümreye mahsus bilgi|bir haberin yalnız belirli bir sınıfın elinde bulunması}:** Bir haberin yalnız belirli bir sınıfın elinde bulunmasıdır. Zerdüşt haberinin tevâtüre ulaşamamasının bir sebebi de budur: Haber, yalan üzerinde anlaşması mümkün tek bir zümreden yayılmıştır. Sonraki nesillerin kalabalığı bu ilk darlığı gidermez (metin).
 
 ### İki haberin zaafı
 | Haber | İlk dayanak | Zaafın yeri |

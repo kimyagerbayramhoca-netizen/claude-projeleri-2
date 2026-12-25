@@ -12,10 +12,10 @@ Dördüncü bab başlar. Cessâs önce babın planını verir: Bilgi gerektirmey
 7. **İtiraz: Uyarma emri bütün tâifelere birden verilmiştir.** Üç cevap: "Kavimlerine döndüklerinde" sözü, her tâifenin yalnız kendi kavmine gittiğini gösterir. Hepsi birlikte dolaşsaydı bile önceden anlaşmaları mümkün olurdu. Böyle bir şart bulunsaydı Peygamber {sav} onu emrederdi; hâlbuki o, her kavim için kendi tâifesinin ve elçisinin naklettiğiyle yetinmiştir.
 
 ### Kilit kavramlar
-- **{lugat:Husûsî işler|herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işler}:** Metindeki الأمور الخاصة ifadesinin karşılığıdır. Tanım Cessâs'ın tefsirinden alınmıştır (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
-- **{lugat:Açıklama (beyân)|bir hükmün muhatabına, onu yerine getirebileceği biçimde bildirilmesi}:** Birinci delil bu kelimeye dayanır: Dinleyene hiçbir şey gerektirmeyen söze açıklama denmez (metin).
-- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** Tâife dilde "bir kısım, parça" gibidir; bu da tek kişide bulunur (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
-- **{lugat:Uyarı (inzâr)|korkulacak bir şeyi haber verme}:** Âyette uyarının amacı dinleyenlerin sakınmasıdır; Allah'ın bunu istemesi emirdir, emir de sakınmayı vâcip kılar (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 372).
+- **{lugat:Husûsî işler|herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işler}:** Herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işlerdir; metindeki الأمور الخاصة ifadesinin karşılığıdır. Tanım Cessâs'ın tefsirinden alınmıştır (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+- **{lugat:Açıklama (beyân)|bir hükmün muhatabına, onu yerine getirebileceği biçimde bildirilmesi}:** Bir hükmün muhatabına, onu yerine getirebileceği biçimde bildirilmesidir. Birinci delil bu kelimeye dayanır: Dinleyene hiçbir şey gerektirmeyen söze açıklama denmez (metin).
+- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** Fırka en az üç kişilik topluluk, tâife onun bir parçasıdır. Tâife dilde "bir kısım, parça" gibidir; bu da tek kişide bulunur (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+- **{lugat:Uyarı (inzâr)|korkulacak bir şeyi haber verme}:** Korkulacak bir şeyi haber vermektir. Âyette uyarının amacı dinleyenlerin sakınmasıdır; Allah'ın bunu istemesi emirdir, emir de sakınmayı vâcip kılar (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 372).
 
 ### "Tâife" kaç kişidir?
 | Görüşün sahibi | Tâife |

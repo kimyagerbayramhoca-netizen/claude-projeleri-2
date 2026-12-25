@@ -9,10 +9,10 @@ Cessâs bu kısa fasılda, haberlerden yalnız üzerinde ittifak edilenleri kabu
 4. **Üçüncü cevap (Yahudilere ilzâm):** Bu ölçü, Yahudilerin Mûsâ'nın {as} alâmetlerinden hiçbirini sabit saymamalarını gerektirir; çünkü Seneviyye, Mecûsîler ve diğer mülhidler onları inkâr eder. Mûsâ'nın alâmetleri, önceden anlaşmanın imkânsız olduğu mütevâtir nakille sahih olduğuna göre, aynı nitelikteki her haberin sabit olması ve ona muhalefet edenin muhalefetinin zarar vermemesi gerekir.
 
 ### Kilit kavramlar
-- **{lugat:İhtilaflı haber|doğruluğu hakkında bir grubun muhalefet ettiği haber}:** Cessâs'ın burada reddettiği ölçünün konusudur. Muhalefetin varlığı tek başına haberin bilgi verip vermediğini belirlemez (metin).
-- **{lugat:Delilin kâim olması|bir hükmün doğruluğunu gösteren delilin bulunması}:** Fasıl bu kavram üzerine kuruludur. Cessâs'a göre aklî konularda da haberlerde de ölçü budur; icmâ ve ihtilaf ise sonradan gelir (metin).
-- **{lugat:Seneviyye|âlemin nur ve zulmet gibi iki ezelî asıldan meydana geldiğini söyleyen düalist fırkalar}:** Cessâs, Mûsâ'nın alâmetlerini inkâr edenler arasında bunları Mecûsîler ve diğer mülhidlerle birlikte sayar (metin).
-- **{lugat:Alâmet|bir peygamberin doğruluğuna delil olan olağanüstü hâl}:** Metindeki أعلام kelimesinin karşılığıdır. Yahudiler Mûsâ'nın alâmetlerini nakil yoluyla bildiklerini kabul ederler; Cessâs'ın ilzâmı bu kabulden hareket eder (metin).
+- **{lugat:İhtilaflı haber|doğruluğu hakkında bir grubun muhalefet ettiği haber}:** Doğruluğu hakkında bir grubun muhalefet ettiği haberdir. Cessâs burada muhalefetin ölçü sayılmasını reddeder: Bir haberin bilgi verip vermediğini muhalefetin varlığı tek başına belirlemez (metin).
+- **{lugat:Delilin kâim olması|bir hükmün doğruluğunu gösteren delilin bulunması}:** Bir hükmün doğruluğunu gösteren delilin bulunmasıdır. Fasıl bu kavram üzerine kuruludur. Cessâs'a göre aklî konularda da haberlerde de ölçü budur; icmâ ve ihtilaf sonradan gelir (metin).
+- **{lugat:Seneviyye|âlemin nur ve zulmet gibi iki ezelî asıldan meydana geldiğini söyleyen düalist fırkalar}:** Âlemin nur ve zulmet gibi iki ezelî asıldan meydana geldiğini söyleyen fırkalardır. Cessâs onları, Mûsâ'nın alâmetlerini inkâr edenler arasında, Mecûsîler ve diğer mülhidlerle birlikte sayar (metin).
+- **{lugat:Alâmet|bir peygamberin doğruluğuna delil olan olağanüstü hâl}:** Bir peygamberin doğruluğuna delil olan olağanüstü hâldir; metindeki أعلام kelimesinin karşılığıdır. Yahudiler Mûsâ'nın alâmetlerini nakil yoluyla bildiklerini kabul eder. Cessâs onlara bu kabullerinden hareketle cevap verir (metin).
 
 ### Cessâs'ın üç cevabı
 | Cevap | Dayandığı kabul | Muhataba yüklenen sonuç |

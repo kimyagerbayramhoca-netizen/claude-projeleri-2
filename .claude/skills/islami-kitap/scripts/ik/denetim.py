@@ -5,7 +5,7 @@ import shutil
 import subprocess
 from collections import Counter, defaultdict
 
-from .satir import duz
+from .satir import LUGAT_RE, duz
 from .veri import AYET_SAYILARI, SURELER
 
 # İki ayrı kelime olup yalnızca düzeltme işaretiyle ayrılanlar: birlikte görünmeleri yazım hatası değildir.
@@ -76,6 +76,30 @@ def _tum_metin(k):
     return parcalar
 
 
+def _kokler(s):
+    """Anlamlı kelimelerin ilk beş harfi: Türkçe ekler karşılaştırmayı bozmasın."""
+    return {_birlik(w)[:5] for w in KELIME.findall(s) if len(w) >= 4}
+
+
+def _tanimsiz_kavramlar(k):
+    """İzahın "Kilit kavramlar" maddesinde tanım ilk cümlede geçmiyorsa okur onu ancak kitap sonundaki Lügatçe'de bulur."""
+    bulgular, kavramlar = [], False
+    for b in k.bloklar:
+        if b["tur"] == "baslik":
+            kavramlar = _birlik(b["metin"].strip()) == "kilit kavramlar"
+        elif b["tur"] == "liste" and kavramlar:
+            for oge in b["ogeler"]:
+                ilk = _kokler(re.split(r"(?<=[^\s.]{3})[.](?=\s)", LUGAT_RE.sub(" ", oge), maxsplit=1)[0])
+                eksik = []
+                for m in LUGAT_RE.finditer(oge):
+                    tanim = _kokler((m.group(2) or "").strip() or k.lugat.get(m.group(1).strip(), ""))
+                    if tanim and len(tanim & ilk) * 3 < len(tanim):
+                        eksik.append(m.group(1).strip())
+                if eksik:
+                    bulgular.append(f"satır {b['satir']}: kilit kavramın tanımı ilk cümlede yok, okur onu yalnız Lügatçe'de bulur → {', '.join(eksik)}")
+    return bulgular
+
+
 def denetle(k):
     bulgular = []
     metinler = _tum_metin(k)
@@ -143,7 +167,9 @@ def denetle(k):
             onceki = izah_oncesi
     if not any(b["tur"] == "baslik" and b["seviye"] == 1 for b in k.bloklar):
         bulgular.append("kitapta hiç '#' bölüm başlığı yok: içindekiler ve üst başlıklar boş kalır")
-    # 5) izahlar: kaynak defteri ve nakil uyarısı
+    # 5) kilit kavramlar: lugat işareti sayfada yalnız kelimeyi gösterir, tanım satır içinde de yazılmalıdır
+    bulgular.extend(_tanimsiz_kavramlar(k))
+    # 6) izahlar: kaynak defteri ve nakil uyarısı
     from . import defter
     dh, du = defter.denetle(k)
     k.hatalar.extend(dh)

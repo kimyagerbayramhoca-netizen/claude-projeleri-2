@@ -16,9 +16,9 @@ Cessâs, tevâtür bahsinin ilk bölümünü iki meseleyle kapatır. Birincisi h
 8. **Sonuç:** Cessâs bunların, doğruluğu zarûrî olarak bilinen tevâtürü ispat için yeterli bir özet olduğunu söyler.
 
 ### Kilit kavramlar
-- **{lugat:Hüccet|kulların aleyhine ya da lehine bağlayıcı delil}:** İtirazcı, hücceti mûcize gibi yalnız insanların âciz kaldığı şeylerde arar. Cessâs ise haberde hüccetin kaynağını, insanların değil Allah'ın fiili olan bir âdete, yani haber verenlerin sebeplerinin farklı kılınmasına bağlar. Böylece haberin hücceti de, nihayetinde, kulların gücü dışındaki bir şeye dayanmış olur (metin).
-- **{lugat:Görünen âlem (şâhid)|duyularla ve tecrübeyle bilinen dünya}:** Cessâs, kalabalığın yalan söyleyemeyeceği hükmünü aklî bir zorunluluktan değil, görünen âlemde insanların hâllerinin sınanmasından çıkarır. Aynı ölçü tek kişinin yalanının mümkün olduğunu da gösterir (metin).
-- **{lugat:kesbî}:** Nazar ve istidlâlle kazanılan bilgi. Cessâs'ın delillerinin ortak noktası şudur: Kesbî bilgi, istidlâl gücüne ve istidlâl edip etmemeye bağlıdır; tevâtür bilgisi ise çocukta da istidlâl etmeyende de bulunur.
+- **{lugat:Hüccet|kulların aleyhine ya da lehine bağlayıcı delil}:** Kulların lehine ya da aleyhine bağlayıcı delildir. İtirazcı onu, mûcize gibi, yalnız insanların âciz kaldığı şeylerde arar. Cessâs ise haberdeki hücceti Allah'ın fiili olan bir âdete bağlar: Haber verenlerin sebepleri farklı kılınmıştır. Böylece haberin hücceti de sonunda kulların gücü dışındaki bir şeye dayanır (metin).
+- **{lugat:Görünen âlem (şâhid)|duyularla ve tecrübeyle bilinen dünya}:** Duyularla ve tecrübeyle bilinen dünyadır. Cessâs, kalabalığın yalan söyleyemeyeceği hükmünü aklî bir zorunluluktan değil, insanların görünen âlemdeki hâllerinin sınanmasından çıkarır. Aynı ölçü tek kişinin yalan söyleyebileceğini de gösterir (metin).
+- **{lugat:kesbî}:** Nazar ve istidlâlle kazanılan bilgidir. Cessâs'ın delillerinin ortak noktası şudur: Kesbî bilgi, istidlâl gücüne ve istidlâl edip etmemeye bağlıdır; tevâtür bilgisi ise çocukta da istidlâl etmeyende de bulunur (metin).
 
 ### Bütün ve parçaları
 *Bize göre* Cessâs'ın ikinci itiraza verdiği cevabın özü, bir bütünün hükmünün parçalarının hükmünden farklı olabileceğidir. Tablo bunu Cessâs'ın kendi örnekleriyle gösterir:

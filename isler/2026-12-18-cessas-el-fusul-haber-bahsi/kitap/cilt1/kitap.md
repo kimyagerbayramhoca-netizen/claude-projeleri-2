@@ -290,10 +290,10 @@ Bu kısım iki parçadan oluşur. İlk parçada Cessâs, Îsâ b. Ebân'ın üç
 7. **Mütevâtirin alt kısımları ve mütevâtir olmayan haber:** Mütevâtirin bir kısmı, eşlik eden deliller sebebiyle nazar ve istidlâl olmaksızın zarûrî bilgi gerektirir; diğer kısmı istidlâlle bilinir. Haberlerin bir çeşidi ise bilgi gerektirmez; bu da ikidir: biri amel gerektirir, diğeri gerektirmez (bu cümlenin okuması için bk. tercümedeki dipnot).
 
 ### Kilit kavramlar
-- **{lugat:Tevâtu' ve tevâfuk|önceden anlaşma ve tesadüfen birleşme}:** Cessâs'ın mütevâtir tarifi iki imkânı birlikte dışarıda bırakır: Nakledenlerin, aslı olmayan bir haberi uydurmak için önceden anlaşması da tesadüfen aynı yalanda birleşmesi de âdet gereği mümkün olmamalıdır. Mütevâtir olmayan haberde ise bu iki imkândan biri açıktır (metin).
-- **{lugat:Yalanı kesin haber|yalan olduğu delille kesin olarak bilinen haber}:** Îsâ'nın örneklerinde yalan üç yoldan bilinir: haber verilen şeyin gerçekleşmemesi (yalancı peygamberlerin gelecek haberleri), iddia edilen delilin getirilememesi ve haber verilen şeyin âdetin dışında olması ya da herkesin duyması gereken bir olayı başkalarının haber vermemesi (Arefe örneği). Son örnekteki kayıt dikkat çekicidir: Haberi yalan kılan, olayın imkânsızlığı değil, Mekke'den gelenlerin hiçbirinin onu haber vermemesidir (metin). *Bize göre* bu, sonraki usûlde de rastlanan bir ilkeye benzer: Yaygın olması gereken bir olayı tek bir kişinin haber vermesi, o haberin zayıflığına delildir.
-- **{lugat:Zâhiri adalet|kişinin görünen hâlinin doğruluk ve dindarlık üzere olması}:** Îsâ, ihtimalli haberin kabulünü râvinin zâhiri adaletine bağlar. Bu kabul hükümlerde amel içindir; haberin doğruluğuna şahitlik etmek anlamına gelmez (metin). Âhâd haberin "amel gerektirir, bilgi gerektirmez" diye özetlenen hükmü, bu kitapta ilk kez burada dile gelir; Cessâs bunu üçüncü babda ayrıntılı olarak ele alacaktır.
-- **{lugat:Zarûrî bilgi}** ve **{lugat:İstidlâlî bilgi|deliller üzerinde düşünerek elde edilen bilgi}:** Cessâs mütevâtiri bu iki bilgi türüne göre ayırır. Bu ayrım, Cessâs'ı Îsâ'dan ayıran noktadır (bk. aşağıda "Neden önemli?").
+- **{lugat:Tevâtu' ve tevâfuk|önceden anlaşma ve tesadüfen birleşme}:** Tevâtu' önceden anlaşma, tevâfuk tesadüfen birleşmedir. Cessâs'ın mütevâtir tarifi ikisini birden dışarıda bırakır: Nakledenler, aslı olmayan bir haberi uydurmak için ne önceden anlaşmış ne de tesadüfen aynı yalanda birleşmiş olabilir; âdet buna imkân vermez. Mütevâtir olmayan haberde ise bu iki imkândan biri açıktır (metin).
+- **{lugat:Yalanı kesin haber|yalan olduğu delille kesin olarak bilinen haber}:** Yalan olduğu delille kesin olarak bilinen haberdir. Îsâ'nın örneklerinde yalan birkaç yoldan anlaşılır: Haber verilen şey gerçekleşmez (yalancı peygamberlerin gelecek haberleri), iddia edilen delil getirilemez ya da haber verilen şey âdete sığmaz. Arefe örneğinde ise haberi yalan kılan, olayın imkânsızlığı değil, Mekke'den gelenlerin hiçbirinin onu haber vermemesidir (metin). *Bize göre* sonraki usûlde de buna benzer bir ilke vardır: Yaygın olması gereken bir olayı tek kişinin haber vermesi, o haberin zayıflığına delildir.
+- **{lugat:Zâhiri adalet|kişinin görünen hâlinin doğruluk ve dindarlık üzere olması}:** Kişinin görünen hâlinin doğruluk ve dindarlık üzere olmasıdır. Îsâ, ihtimalli haberin kabulünü râvinin zâhiri adaletine bağlar. Bu kabul hükümlerde amel içindir; haberin doğru olduğuna şahitlik etmek anlamına gelmez (metin). Âhâd haberin "amel gerektirir, bilgi gerektirmez" diye özetlenen hükmü bu kitapta ilk kez burada geçer; Cessâs onu üçüncü babda ayrıntılı olarak ele alacaktır.
+- **{lugat:Zarûrî bilgi}** ve **{lugat:İstidlâlî bilgi|deliller üzerinde düşünerek elde edilen bilgi}:** Zarûrî bilgi, kişinin şüphe ve tereddütle kendinden uzaklaştıramadığı bilgidir; istidlâlî bilgi ise deliller üzerinde düşünerek elde edilir. Cessâs mütevâtiri bu iki bilgi türüne göre ayırır. Onu Îsâ'dan ayıran nokta da budur (bk. aşağıda "Neden önemli?").
 
 ### İki taksim yan yana
 | | Îsâ b. Ebân | Cessâs |
@@ -393,10 +393,10 @@ Cessâs, ilk babda görüşlerini aktardığı ve hiçbir haberden bilgi hâsıl
 9. **Doğru ile yalanın farkı:** Doğru haberde topluluğu bir araya getiren bir sebep vardır: olayı görmüş olmaları ve büyük olayları gizlemenin tabiatlarına ağır gelmesi. Yalanda böyle ortak bir sebep yoktur. Böylece haberler yoluyla hüccet ulaşacağı yere ulaşır.
 
 ### Kilit kavramlar
-- **{lugat:mükâbere}:** Cessâs'a göre zarûrî bilginin inkârı bir delil eksikliği değil, bir inattır. Bu yüzden ona istidlâlle değil, inkâr ettiği şeyin herkesin bildiği şeyler türünden olduğunu göstererek cevap verilir (metin).
-- **{lugat:Âdet|Allah'ın varlıklarda cârî kıldığı ve aksi beklenmeyen düzen}:** Cessâs'ın tevâtür açıklamasının merkezindeki kavramdır. Topluluğun yalan üzerinde birleşemeyişi aklî bir imkânsızlık olarak değil, Allah'ın insanların tabiatlarında cârî kıldığı bir âdet olarak sunulur (metin).
-- **{lugat:Sebep ve illet|bir haberin nakline çağıran ve onu tetikleyen etken}:** Haber, ancak onu nakletmeye çağıran bir sebep bulunduğunda nakledilir. Doğru haberde bu sebep ortaktır (görmüş olmak); yalanda ise her kişinin sebebi ayrıdır. Cessâs'ın doğru ile yalan arasında kurduğu asimetri buna dayanır (metin).
-- **{lugat:Zannın ağır basması ve gönlün yatışması|kesinliğe ulaşmayan güçlü kanaat}:** İnkârcının tevâtür bilgisini indirgemek istediği hâldir. Cessâs bu iddiayı burada kısaca cevaplar; gönül yatışmasının bilgi olmadığı meselesi ileride ayrı bir başlıkta ele alınır.
+- **{lugat:mükâbere}:** Bilinen bir gerçeği inatla inkâr etmektir. Cessâs'a göre zarûrî bilgiyi inkâr edenin eksiği delil değildir; inat etmektedir. Bu yüzden ona istidlâlle değil, inkâr ettiği şeyin herkesin bildiği şeylerden olduğu gösterilerek cevap verilir (metin).
+- **{lugat:Âdet|Allah'ın varlıklarda cârî kıldığı ve aksi beklenmeyen düzen}:** Allah'ın varlıklarda cârî kıldığı ve aksi beklenmeyen düzendir. Cessâs tevâtürü bununla açıklar: Topluluğun yalan üzerinde birleşemeyişi aklî bir imkânsızlık değildir; Allah'ın insanların tabiatında cârî kıldığı bir âdettir (metin).
+- **{lugat:Sebep ve illet|bir haberin nakline çağıran ve onu tetikleyen etken}:** Bir haberin nakline çağıran ve onu tetikleyen etkendir. Doğru haberde bu sebep ortaktır: Hepsi olayı görmüştür. Yalanda ise her kişinin sebebi ayrıdır. Cessâs'ın doğru ile yalan arasında gördüğü fark buna dayanır (metin).
+- **{lugat:Zannın ağır basması ve gönlün yatışması|kesinliğe ulaşmayan güçlü kanaat}:** Kesinliğe ulaşmayan güçlü kanaattir. İnkârcı, tevâtürden doğan bilgiyi buna indirmek ister. Cessâs burada kısaca cevap verir; gönül yatışmasının bilgi olmadığını ileride ayrı bir başlıkta ele alacaktır.
 
 ### İtirazlar ve cevaplar
 | İnkârcının iddiası | Cessâs'ın cevabı |
@@ -517,9 +517,9 @@ Cessâs bir önceki kısımda, kalabalık bir topluluğun önceden anlaşmadan a
 9. **İtiraz:** Bu caizse, tanınmış bir adamı öldürülmüş gören kalabalığın haberi de bilgi vermezdi; Mesîh'i diri görenler ile öldürülmüş görenler aynı kişilerdir. *Cevap:* Varlık haberinde haberin doğruluğuna engel olan bir sebep ve şüphenin girebileceği bir yol yoktur; öldürme haberinde ise ilk halkanın kalabalık olmasına engel olan sebepler vardır. En fazla şu söylenebilir: Mesîh'i kaybettiler, asılmış birini gördüler, biri "Bu Mesîh'tir" dedi; onlar da araştırmadan buna inandılar.
 
 ### Kilit kavramlar
-- **{lugat:İlki sonuncusu gibi|haberin her nesilde aynı tevâtür vasfını taşıması}:** Cessâs'ın Mesîh örneğine cevabının dayanağı budur. Bir haber sonraki nesillerde ne kadar kalabalık bir toplulukça nakledilirse nakledilsin, ilk halkası dar ise bilgi vermez. Şîrâzî de tevâtürün şartları arasında haber verenlerin sayısının "iki ucunda ve ortasında eşit olmasını" ve haberin aslının gözleme ya da işitmeye dayanmasını sayar (Şîrâzî, *el-Lüma'*, s. 71–72).
-- **{lugat:Bozuk mezhep|aslı olmayan bir inanç}:** Cessâs haberle inancı ayırır. İnanç bir davetçinin çağrısıyla ya da bir şüpheyle yayılabilir; ama haber, gözle görülen bir şeyden verildiği için böyle yayılmaz (metin).
-- **{lugat:Taklit|bir sözü doğruluğunu araştırmadan başkasına uyarak kabul etme}:** Metne göre sonraki nesiller Mesîh'in öldürülmesi haberinde ilk nakledenlere bu hususta uymuş ve onlardan nakletmiştir. Kalabalık taklitçiler, ilk halkanın darlığını gidermez (metin).
+- **{lugat:İlki sonuncusu gibi|haberin her nesilde aynı tevâtür vasfını taşıması}:** Haberin her nesilde aynı tevâtür vasfını taşımasıdır. Cessâs'ın Mesîh örneğine cevabı buna dayanır: Bir haberi sonraki nesillerde ne kadar kalabalık bir topluluk naklederse nakletsin, ilk halkası darsa o haber bilgi vermez. Şîrâzî de tevâtürün şartları arasında haber verenlerin sayısının "iki ucunda ve ortasında eşit olmasını", haberin aslının da gözleme ya da işitmeye dayanmasını sayar (Şîrâzî, *el-Lüma'*, s. 71–72).
+- **{lugat:Bozuk mezhep|aslı olmayan bir inanç}:** Aslı olmayan bir inançtır. Cessâs haberle inancı ayırır. İnanç bir davetçinin çağrısıyla ya da bir şüpheyle yayılabilir; ama haber, gözle görülen bir şeyden verildiği için böyle yayılmaz (metin).
+- **{lugat:Taklit|bir sözü doğruluğunu araştırmadan başkasına uyarak kabul etme}:** Bir sözü, doğruluğunu araştırmadan, başkasına uyarak kabul etmektir. Metne göre sonraki nesiller Mesîh'in öldürülmesi haberinde ilk nakledenlere uymuş, haberi onlardan nakletmiştir. Taklit edenlerin kalabalığı, ilk halkanın darlığını gidermez (metin).
 
 ### İtirazlar ve cevaplar
 | İtiraz | Cessâs'ın cevabı |
@@ -583,9 +583,9 @@ Cessâs, kalabalık toplulukların yalan bir haberde birleştiğine örnek göst
 9. **Aklî delil:** Zerdüşt'ün, Allah'ın mülkünde O'nunla mücadele eden bir zıddı olduğu sözü ve ona nispet edilen çirkin şeyler sebebiyle, onun yalancı olduğu ve Allah'ın onun eliyle mûcize göstermeyeceği bilinir.
 
 ### Kilit kavramlar
-- **{lugat:Haberin dayanağı|haber verenlerin bilgisinin kaynağı: görme mi, zan mı}:** Cessâs'a göre kalabalık bir topluluğun haberinin değeri, haber verenlerin sayısından önce, bildirdikleri şeyi nasıl bildiklerine bağlıdır. Gördükleri şey bir benzerlikten ibaretse, kalabalık bir topluluk da yalnızca kendi zannını nakletmiş olur (metin).
-- **{lugat:Âdetin bozulması|Allah'ın cârî kıldığı düzenin olağanüstü bir hâlde değişmesi}:** Bir önceki kısımda tevâtürün dayanağı olarak sunulan "âdet", burada sınırıyla birlikte görünür: Âdet peygamberlerin zamanında bozulabilir. Cessâs bunun örneklerini Cebrâil'in Dihye sûretine, İblîs'in de başka sûretlere girmesinde bulur ve bunu peygamberlerin zamanına has kılar (metin).
-- **{lugat:Zümreye mahsus bilgi|bir haberin yalnız belirli bir sınıfın elinde bulunması}:** Zerdüşt haberinin tevâtüre ulaşamamasının bir sebebi de budur: Haber, yalan üzerinde anlaşması mümkün tek bir zümreden yayılmıştır. Sonraki nesillerin kalabalığı bu ilk darlığı gidermez (metin).
+- **{lugat:Haberin dayanağı|haber verenlerin bilgisinin kaynağı: görme mi, zan mı}:** Haber verenlerin bilgisinin kaynağıdır: Gördüler mi, sandılar mı? Cessâs'a göre bir topluluğun haberinin değeri, sayısından önce, bildirdiği şeyi nasıl bildiğine bağlıdır. Gördükleri bir benzerlikten ibaretse, kalabalık bir topluluk da yalnızca kendi zannını nakletmiş olur (metin).
+- **{lugat:Âdetin bozulması|Allah'ın cârî kıldığı düzenin olağanüstü bir hâlde değişmesi}:** Allah'ın cârî kıldığı düzenin olağanüstü bir hâlde değişmesidir. Bir önceki kısımda tevâtürün dayanağı olan "âdet" burada sınırıyla görünür: Peygamberlerin zamanında bozulabilir. Cessâs, Cebrâil'in Dihye sûretine, İblîs'in de başka sûretlere girmesini örnek verir; bunu peygamberlerin zamanına has sayar (metin).
+- **{lugat:Zümreye mahsus bilgi|bir haberin yalnız belirli bir sınıfın elinde bulunması}:** Bir haberin yalnız belirli bir sınıfın elinde bulunmasıdır. Zerdüşt haberinin tevâtüre ulaşamamasının bir sebebi de budur: Haber, yalan üzerinde anlaşması mümkün tek bir zümreden yayılmıştır. Sonraki nesillerin kalabalığı bu ilk darlığı gidermez (metin).
 
 ### İki haberin zaafı
 | Haber | İlk dayanak | Zaafın yeri |
@@ -663,9 +663,9 @@ Cessâs, tevâtür bahsinin ilk bölümünü iki meseleyle kapatır. Birincisi h
 8. **Sonuç:** Cessâs bunların, doğruluğu zarûrî olarak bilinen tevâtürü ispat için yeterli bir özet olduğunu söyler.
 
 ### Kilit kavramlar
-- **{lugat:Hüccet|kulların aleyhine ya da lehine bağlayıcı delil}:** İtirazcı, hücceti mûcize gibi yalnız insanların âciz kaldığı şeylerde arar. Cessâs ise haberde hüccetin kaynağını, insanların değil Allah'ın fiili olan bir âdete, yani haber verenlerin sebeplerinin farklı kılınmasına bağlar. Böylece haberin hücceti de, nihayetinde, kulların gücü dışındaki bir şeye dayanmış olur (metin).
-- **{lugat:Görünen âlem (şâhid)|duyularla ve tecrübeyle bilinen dünya}:** Cessâs, kalabalığın yalan söyleyemeyeceği hükmünü aklî bir zorunluluktan değil, görünen âlemde insanların hâllerinin sınanmasından çıkarır. Aynı ölçü tek kişinin yalanının mümkün olduğunu da gösterir (metin).
-- **{lugat:kesbî}:** Nazar ve istidlâlle kazanılan bilgi. Cessâs'ın delillerinin ortak noktası şudur: Kesbî bilgi, istidlâl gücüne ve istidlâl edip etmemeye bağlıdır; tevâtür bilgisi ise çocukta da istidlâl etmeyende de bulunur.
+- **{lugat:Hüccet|kulların aleyhine ya da lehine bağlayıcı delil}:** Kulların lehine ya da aleyhine bağlayıcı delildir. İtirazcı onu, mûcize gibi, yalnız insanların âciz kaldığı şeylerde arar. Cessâs ise haberdeki hücceti Allah'ın fiili olan bir âdete bağlar: Haber verenlerin sebepleri farklı kılınmıştır. Böylece haberin hücceti de sonunda kulların gücü dışındaki bir şeye dayanır (metin).
+- **{lugat:Görünen âlem (şâhid)|duyularla ve tecrübeyle bilinen dünya}:** Duyularla ve tecrübeyle bilinen dünyadır. Cessâs, kalabalığın yalan söyleyemeyeceği hükmünü aklî bir zorunluluktan değil, insanların görünen âlemdeki hâllerinin sınanmasından çıkarır. Aynı ölçü tek kişinin yalan söyleyebileceğini de gösterir (metin).
+- **{lugat:kesbî}:** Nazar ve istidlâlle kazanılan bilgidir. Cessâs'ın delillerinin ortak noktası şudur: Kesbî bilgi, istidlâl gücüne ve istidlâl edip etmemeye bağlıdır; tevâtür bilgisi ise çocukta da istidlâl etmeyende de bulunur (metin).
 
 ### Bütün ve parçaları
 *Bize göre* Cessâs'ın ikinci itiraza verdiği cevabın özü, bir bütünün hükmünün parçalarının hükmünden farklı olabileceğidir. Tablo bunu Cessâs'ın kendi örnekleriyle gösterir:
@@ -746,10 +746,10 @@ Cessâs, taksiminde mütevâtirin ikinci kısmı olarak andığı "doğruluğu i
 8. **Cessâs'ın uzlaştırması:** Bu taksim, Îsâ'nın "tevâtür tek kısımdır" görüşüne aykırı değildir. Îsâ'ya göre recm haberi bilgiyi tevâtürden değil, ümmetin selefiyle halefiyle onunla amel etmesinden, yani selefin icmâının desteğinden alır; Hâricîlerin muhalefeti dikkate alınmaz. Mesh ve sarf haberleri bundan aşağıdadır; çünkü muhalefeti dikkate alınan bir topluluk onlara muhalefet etmiştir.
 
 ### Kilit kavramlar
-- **{lugat:Kur'ân'ın sünnetle neshi|Kur'ân'daki bir hükmün Peygamber'in sünnetiyle kaldırılması}:** Ebû Yûsuf'un sözü, bu mesele vesilesiyle bir haber türünü tanımlar: Kur'ân'ı neshedebilecek haber, bilgi gerektiren mütevâtirdir. Mesh haberi bu niteliği taşıdığı hâlde zarûrî bilgi vermediğine göre, Cessâs'a göre bilgi gerektiren ama istidlâlle bilinen bir mütevâtir türü vardır (metin).
-- **{lugat:Tadlîl, tahtie ve te'sîm|birini sapıklıkla, hatayla ve günahla nitelemek}:** Îsâ'nın üç mertebesi, haberin kendisine değil, ona muhalefet edenin dinî hükmüne göre kurulmuştur. Aynı taksim, haberlerin bağlayıcılık derecelerinin bir ölçüsüdür (metin).
-- **{lugat:Sarf|altın ve gümüşün birbiriyle ya da kendi cinsiyle peşin mübadelesi}:** İbn Abbâs'ın bu konudaki görüşü ve ondan dönüşü, Cessâs'ın "istidlâlle bilinen mütevâtir"inin örneğidir: Haber ancak İbn Abbâs onun durumunu düşündükten sonra onun nezdinde tevâtür derecesine ulaşmıştır (metin).
-- **{lugat:İcmâın desteği|haberin, ümmetin onunla ameliyle güçlenmesi}:** Cessâs'ın Îsâ'yı yorumlayışının anahtarıdır. Recm haberinin gücü nakledenlerin sayısından değil, ümmetin ona dayanan amelinden gelir (metin).
+- **{lugat:Kur'ân'ın sünnetle neshi|Kur'ân'daki bir hükmün Peygamber'in sünnetiyle kaldırılması}:** Kur'ân'daki bir hükmün Peygamber'in {sav} sünnetiyle kaldırılmasıdır. Ebû Yûsuf'un sözü, bu mesele vesilesiyle bir haber türünü tanımlar: Kur'ân'ı neshedebilecek haber, bilgi gerektiren mütevâtirdir. Mesh haberi böyledir, ama zarûrî bilgi vermez. Demek ki Cessâs'a göre bilgi gerektiren, fakat istidlâlle bilinen bir mütevâtir türü de vardır (metin).
+- **{lugat:Tadlîl, tahtie ve te'sîm|birini sapıklıkla, hatayla ve günahla nitelemek}:** Sırasıyla birini sapıklıkla, hatayla ve günahla nitelemektir. Îsâ üç mertebesini haberin kendisine göre değil, ona muhalefet edenin dinî hükmüne göre kurar. Bu taksim, haberlerin ne ölçüde bağlayıcı olduğunu da gösterir (metin).
+- **{lugat:Sarf|altın ve gümüşün birbiriyle ya da kendi cinsiyle peşin mübadelesi}:** Altın ve gümüşün birbiriyle ya da kendi cinsiyle peşin mübadelesidir. İbn Abbâs'ın bu konudaki görüşü ve ondan dönüşü, Cessâs'ın "istidlâlle bilinen mütevâtir" için verdiği örnektir: Haber, ancak İbn Abbâs onun durumunu düşündükten sonra onun nezdinde tevâtür derecesine ulaşmıştır (metin).
+- **{lugat:İcmâın desteği|haberin, ümmetin onunla ameliyle güçlenmesi}:** Haberin, ümmetin onunla amel etmesiyle güçlenmesidir. Cessâs, Îsâ'nın sözünü bununla açıklar: Recm haberi gücünü nakledenlerin sayısından değil, ümmetin ona dayanan amelinden alır (metin).
 
 ### Îsâ b. Ebân'ın üç mertebesi
 | Mertebe | Muhalefet edenin hükmü | Örnek | Gerekçe |
@@ -845,9 +845,9 @@ Cessâs bu kısımda iki şey yapar. Önce istidlâlle bilinen tevâtüre bir ö
 8. **Dörtten fazlasını şart koşanların ihtilafı:** Bazılarına göre bilgi hâsıl olduysa, doğru söyleyen ve zarûrî olarak bilen dörtten fazla kişi mutlaka vardır. Diğerlerine göre ise bilgi, beş ve daha fazla kişinin haberi sırasında, içlerinden dört ya da daha az kişinin, hatta bir kişinin doğruluğuyla da hâsıl olabilir; çünkü bilgiyi kalpte yaratan, haber veren değil, âdetini öyle cârî kılan Allah'tır.
 
 ### Kilit kavramlar
-- **{lugat:Kendisi hakkında haber|haber verenin kendi inancı ya da hâli hakkında verdiği haber}:** Bir belde halkının her birinin "Ben Müslümanım" demesi, her birinin ayrı bir şey (kendi inancını) haber verdiği bir durumdur. Cessâs'a göre burada tek tek haberlerden hiçbiri kesin değildir; ama hepsinin birden yalan olmadığı istidlâlle bilinir (metin). *Bize göre* bu, sonraki literatürde lafızları farklı haberlerin ortak bir anlamda buluşması diye açıklanan tevâtür türüne yakındır.
-- **{lugat:Toplu hâlde şahitlik|şahitlerin aynı mecliste birlikte şahitlikte bulunması}:** Cessâs'ın cevabının dayanağıdır. Hanefîlere göre zina şahitleri ayrı ayrı gelirse kâzif olur. Bu şart, şahitlerin birbirinden haberdar olmasını gerektirir; bu da önceden anlaşma imkânını açık bırakır (metin).
-- **{lugat:Hâkimin ilmi|hâkimin, şahitlik olmadan, bir davanın konusunu kendi bilgisiyle bilmesi}:** Cessâs, bilginin hâsıl olması ile hükmün buna dayanabilmesinin ayrı şeyler olduğunu bu örnekle gösterir. Bilgi hâsıl olsa bile hüküm, şeriatın koyduğu şartlara (adalet, sayı) bağlıdır (metin).
+- **{lugat:Kendisi hakkında haber|haber verenin kendi inancı ya da hâli hakkında verdiği haber}:** Haber verenin, kendi inancı ya da hâli hakkında verdiği haberdir. Bir belde halkının her biri "Ben Müslümanım" derse, her biri ayrı bir şeyi, kendi inancını haber vermiş olur. Cessâs'a göre bu haberlerin hiçbiri tek başına kesin değildir; ama hepsinin birden yalan olmadığı istidlâlle bilinir (metin). *Bize göre* bu, sonraki kitaplarda lafızları farklı haberlerin ortak bir anlamda buluşması diye açıklanan tevâtür türüne yakındır.
+- **{lugat:Toplu hâlde şahitlik|şahitlerin aynı mecliste birlikte şahitlikte bulunması}:** Şahitlerin aynı mecliste birlikte şahitlikte bulunmasıdır. Cessâs'ın cevabı buna dayanır. Hanefîlere göre zina şahitleri ayrı ayrı gelirse kâzif olur. Birlikte gelmeleri istenince birbirlerinden haberdar olurlar; bu da önceden anlaşma imkânını açık bırakır (metin).
+- **{lugat:Hâkimin ilmi|hâkimin, şahitlik olmadan, bir davanın konusunu kendi bilgisiyle bilmesi}:** Hâkimin bir davanın konusunu, şahitlik olmadan, kendi bilgisiyle bilmesidir. Cessâs bu örnekle, bilginin hâsıl olması ile hükmün ona dayanabilmesinin ayrı şeyler olduğunu gösterir. Bilgi hâsıl olsa bile hüküm, şeriatın koyduğu şartlara (adalet, sayı) bağlıdır (metin).
 
 ### Dört kişi meselesi
 | | Dört kişi görüşü | Cessâs |
@@ -922,10 +922,10 @@ Cessâs, sayı meselesinde kendi görüşünü ortaya koyar ve onu, karşı uçt
 7. **İkinci ihtimale cevap:** Habere eşlik eden sebeplerin en kuvvetlisi Peygamber'in {sav} haberlerine eşlik edenlerdir. Buna rağmen o, Cebrâil'i gördüğünü, onun kendisine hitap ettiğini, Beytülmakdis'e ve göğe yürütüldüğünü haber verdiğinde, bunun doğruluğunu ancak istidlâlle bildik. Zarûrî bilgi veren tek kişinin haberi olsaydı, buna en lâyık olan Peygamber'in haberi olurdu.
 
 ### Kilit kavramlar
-- **{lugat:Âdete bağlı iş|tecrübeyle bilinen ve kesin bir sınırla belirlenemeyen düzen}:** Cessâs'ın sayı meselesindeki tavrının dayanağı budur. Âdet, "çok" ile "az"ın uçlarını kesin olarak ayırır, ama aradaki sınırı tek bir sayıyla belirlemeye imkân vermez (metin).
-- **{lugat:Liân|kocanın karısına zina isnadında, şahidi yokken, karşılıklı yeminlerle yapılan lânetleşme}:** Cessâs'ın tek kişinin haberine karşı en güçlü delillerinden biridir. Şeriat iki taraftan birinin yalan söylediğini bildiği hâlde ikisine de yemin ettirir; bu, hiçbirinin sözünden zarûrî bilgi hâsıl olmadığını gösterir (metin).
-- **{lugat:Teenni|bir haberi kabulde acele etmeme, onu araştırma}:** Cessâs'a göre Allah'ın şahitliklerde teenniyi emretmesi, şahitliğin zarûrî bilgi vermediğinin delilidir (metin).
-- **{lugat:Musâdere ale'l-matlûb|ispatlanacak iddiayı delil yerine koyma}:** Cessâs, itirazcının "bilgiyi yaratan Allah'tır, dilerse bir kişinin haberinde yaratır" sözünü "meselenin ta kendisi" diye niteler. *Bize göre* bu, sonraki cedel literatüründe bu adla anılan hatanın açık bir tespitidir.
+- **{lugat:Âdete bağlı iş|tecrübeyle bilinen ve kesin bir sınırla belirlenemeyen düzen}:** Tecrübeyle bilinen ve kesin bir sınırla belirlenemeyen düzendir. Cessâs'ın sayı meselesindeki tavrı buna dayanır: Âdet "çok" ile "az"ın uçlarını kesin olarak ayırır, ama aradaki sınırı tek bir sayıyla belirlemeye imkân vermez (metin).
+- **{lugat:Liân|kocanın karısına zina isnadında, şahidi yokken, karşılıklı yeminlerle yapılan lânetleşme}:** Karısına zina isnad eden, ama şahidi olmayan kocanın karısıyla karşılıklı yeminle lânetleşmesidir. Cessâs'ın, tek kişinin haberi zarûrî bilgi verir diyenlere karşı en güçlü delillerinden biridir. Şeriat ikisinden birinin yalan söylediğini bildiği hâlde ikisine de yemin ettirir; demek ki hiçbirinin sözünden zarûrî bilgi hâsıl olmaz (metin).
+- **{lugat:Teenni|bir haberi kabulde acele etmeme, onu araştırma}:** Bir haberi kabulde acele etmemek, onu araştırmaktır. Cessâs'a göre Allah'ın şahitliklerde teenniyi emretmesi, şahitliğin zarûrî bilgi vermediğinin delilidir (metin).
+- **{lugat:Musâdere ale'l-matlûb|ispatlanacak iddiayı delil yerine koyma}:** İspatlanacak iddiayı delil yerine koymaktır. Cessâs, itirazcının "Bilgiyi yaratan Allah'tır, dilerse bir kişinin haberinde yaratır" sözünü "meselenin ta kendisi" diye niteler. *Bize göre* bu, sonraki cedel kitaplarında bu adla anılan hatanın açık bir tespitidir.
 
 ### Cessâs'ın ilzâmları
 Cessâs'ın birinci ihtimale verdiği cevap, bir dizi ilzâmdan oluşur. Her biri, tek kişinin haberinin zarûrî bilgi verdiği kabul edilirse şeriatın bir hükmünün anlamsız kalacağını gösterir:
@@ -1017,9 +1017,9 @@ Cessâs, tek kişinin haberinin karînelerle zarûrî bilgi verdiğini savunanla
 8. **Belirli sayılar:** On iki, yirmi ve yetmişi esas almanın delili yoktur. Nakîblerin on iki ile sınırlanmasında, yirmi kişiye cihadın emredilmesinde ve Mûsâ ile birlikte yetmiş kişinin seçilmesinde bunların haberle ilgisini gösteren bir şey yoktur.
 
 ### Kilit kavramlar
-- **{lugat:Gönül yatışması|bir şeye, kesin bilgi olmaksızın kalbin güven duyması}:** Cessâs'ın bu kısımdaki ana ayrımıdır. Gönül yatışması kişiden kişiye değişir, araştırmayla ya da bir uyarıyla bozulabilir; zarûrî bilgi ise ardından zıddı gelemeyen bilgidir (metin).
-- **{lugat:Karîne|habere eşlik eden ve doğruluğuna işaret eden durum}:** İtirazcının dayandığı cenaze tabutu, feryat, külah gibi durumlardır. Cessâs, karînelerin insanlar tarafından kasten hazırlanabileceğini, bu yüzden kesinliğin alâmeti sayılamayacağını söyler (metin).
-- **{lugat:Âdetin cereyanı|Allah'ın bilgiyi belirli şartlarda yaratmasındaki süreklilik}:** Hem topluluğun haberinin bilgi vermesi hem de tek kişinin haberinin bilgi vermemesi âdete dayanır. Cessâs'a göre iki hüküm de haberlerin ve haber verenlerin hâllerinin sınanmasıyla bilinir (metin).
+- **{lugat:Gönül yatışması|bir şeye, kesin bilgi olmaksızın kalbin güven duyması}:** Kesin bilgi olmaksızın kalbin bir şeye güven duymasıdır. Cessâs'ın bu kısımdaki ana ayrımı budur: Gönül yatışması kişiden kişiye değişir, araştırmayla ya da bir uyarıyla bozulabilir. Zarûrî bilginin ise ardından zıddı gelemez (metin).
+- **{lugat:Karîne|habere eşlik eden ve doğruluğuna işaret eden durum}:** Habere eşlik eden ve doğruluğuna işaret eden durumdur. İtirazcı cenaze tabutu, feryat, külah gibi örneklere dayanır. Cessâs, insanların karîneleri kasten hazırlayabileceğini, bu yüzden bunların kesinliğin alâmeti sayılamayacağını söyler (metin).
+- **{lugat:Âdetin cereyanı|Allah'ın bilgiyi belirli şartlarda yaratmasındaki süreklilik}:** Allah'ın bilgiyi belirli şartlarda yaratmasındaki sürekliliktir. Topluluğun haberinin bilgi vermesi de tek kişinin haberinin bilgi vermemesi de âdete dayanır. Cessâs'a göre iki hüküm de haberlerin ve haber verenlerin hâllerinin sınanmasıyla bilinir (metin).
 
 ### Belirli sayılar ve dayanakları
 | Sayı | Dayandığı söylenen yer | Cessâs'ın cevabı |
@@ -1062,10 +1062,10 @@ Cessâs bu kısa fasılda, haberlerden yalnız üzerinde ittifak edilenleri kabu
 4. **Üçüncü cevap (Yahudilere ilzâm):** Bu ölçü, Yahudilerin Mûsâ'nın {as} alâmetlerinden hiçbirini sabit saymamalarını gerektirir; çünkü Seneviyye, Mecûsîler ve diğer mülhidler onları inkâr eder. Mûsâ'nın alâmetleri, önceden anlaşmanın imkânsız olduğu mütevâtir nakille sahih olduğuna göre, aynı nitelikteki her haberin sabit olması ve ona muhalefet edenin muhalefetinin zarar vermemesi gerekir.
 
 ### Kilit kavramlar
-- **{lugat:İhtilaflı haber|doğruluğu hakkında bir grubun muhalefet ettiği haber}:** Cessâs'ın burada reddettiği ölçünün konusudur. Muhalefetin varlığı tek başına haberin bilgi verip vermediğini belirlemez (metin).
-- **{lugat:Delilin kâim olması|bir hükmün doğruluğunu gösteren delilin bulunması}:** Fasıl bu kavram üzerine kuruludur. Cessâs'a göre aklî konularda da haberlerde de ölçü budur; icmâ ve ihtilaf ise sonradan gelir (metin).
-- **{lugat:Seneviyye|âlemin nur ve zulmet gibi iki ezelî asıldan meydana geldiğini söyleyen düalist fırkalar}:** Cessâs, Mûsâ'nın alâmetlerini inkâr edenler arasında bunları Mecûsîler ve diğer mülhidlerle birlikte sayar (metin).
-- **{lugat:Alâmet|bir peygamberin doğruluğuna delil olan olağanüstü hâl}:** Metindeki أعلام kelimesinin karşılığıdır. Yahudiler Mûsâ'nın alâmetlerini nakil yoluyla bildiklerini kabul ederler; Cessâs'ın ilzâmı bu kabulden hareket eder (metin).
+- **{lugat:İhtilaflı haber|doğruluğu hakkında bir grubun muhalefet ettiği haber}:** Doğruluğu hakkında bir grubun muhalefet ettiği haberdir. Cessâs burada muhalefetin ölçü sayılmasını reddeder: Bir haberin bilgi verip vermediğini muhalefetin varlığı tek başına belirlemez (metin).
+- **{lugat:Delilin kâim olması|bir hükmün doğruluğunu gösteren delilin bulunması}:** Bir hükmün doğruluğunu gösteren delilin bulunmasıdır. Fasıl bu kavram üzerine kuruludur. Cessâs'a göre aklî konularda da haberlerde de ölçü budur; icmâ ve ihtilaf sonradan gelir (metin).
+- **{lugat:Seneviyye|âlemin nur ve zulmet gibi iki ezelî asıldan meydana geldiğini söyleyen düalist fırkalar}:** Âlemin nur ve zulmet gibi iki ezelî asıldan meydana geldiğini söyleyen fırkalardır. Cessâs onları, Mûsâ'nın alâmetlerini inkâr edenler arasında, Mecûsîler ve diğer mülhidlerle birlikte sayar (metin).
+- **{lugat:Alâmet|bir peygamberin doğruluğuna delil olan olağanüstü hâl}:** Bir peygamberin doğruluğuna delil olan olağanüstü hâldir; metindeki أعلام kelimesinin karşılığıdır. Yahudiler Mûsâ'nın alâmetlerini nakil yoluyla bildiklerini kabul eder. Cessâs onlara bu kabullerinden hareketle cevap verir (metin).
 
 ### Cessâs'ın üç cevabı
 | Cevap | Dayandığı kabul | Muhataba yüklenen sonuç |
@@ -1108,15 +1108,15 @@ Cessâs, haberin doğruluğunun ancak masumun sözüyle bilinebileceğini söyle
 5. **İtiraz ve cevabın yeri:** "Masum olmayan her bir kişi için hata ve yalan mümkün olduğuna göre, onların topluluğu için de mümkündür." Cessâs bu itirazın cevabının, haberlerin sıhhatini kökten reddedenlere karşı daha önce verildiğini söyler.
 
 ### Kilit kavramlar
-- **{lugat:Masum|Allah tarafından hata ve günahtan korunmuş kimse}:** Cessâs görüş sahiplerini adlandırmaz; yalnız "masumun sözü" ifadesini kullanır. Sonraki usûl kitapları bu şartı Şîa'ya, Râfızîlere ve İbnü'r-Râvendî'ye nispet eder (aşağıya bakınız).
-- **{lugat:Dârülharp|Müslümanların hâkimiyeti dışındaki, savaş hâlinde olunan ülke}:** Cessâs'ın ilk ilzâmında örnek olarak seçilir: Orada masum bulunmadığında herkes hemfikirdir, yine de oranın halkı kendi tarihini bilir (metin).
-- **{lugat:Hüccet}:** Üçüncü ilzâmın konusudur. Din işlerinde hüccet haberle ulaştığı için, haber masuma bağlanırsa masumu görmeyen kimseye hüccet ulaşmamış olur (metin).
+- **{lugat:Masum|Allah tarafından hata ve günahtan korunmuş kimse}:** Allah'ın hatadan ve günahtan koruduğu kimsedir. Cessâs bu görüşün sahiplerini adlandırmaz; yalnız "masumun sözü" der. Sonraki usûl kitapları bu şartı Şîa'ya, Râfızîlere ve İbnü'r-Râvendî'ye nispet eder (aşağıya bakınız).
+- **{lugat:Dârülharp|Müslümanların hâkimiyeti dışındaki, savaş hâlinde olunan ülke}:** Müslümanların hâkimiyeti dışındaki, savaş hâlinde olunan ülkedir. Cessâs ilk ilzâmında onu örnek seçer: Orada masum bulunmadığında herkes hemfikirdir, yine de oranın halkı kendi tarihini bilir (metin).
+- **{lugat:Hüccet}:** Kulların lehine ya da aleyhine bağlayıcı delildir. Üçüncü ilzâmın konusudur: Din işlerinde hüccet haberle ulaşır. Haber masuma bağlanırsa, masumu görmeyen kimseye hüccet ulaşmamış olur (metin).
 
 ### Cessâs ile sonraki usûlün ilzâmları
 | İlzâm | Cessâs | Sonraki usûlde |
 |---|---|---|
 | Kâfirlerin haberleri | Rumlar ve dârülharp halkı kendi tarihlerini bilir. | Âmidî: Kâfir beldesi halkı hükümdarlarının öldürüldüğünü haber verse bilgi hâsıl olur. |
-| Masumu görmeyen | Uzak beldeleri ve geçmiş ümmetleri bilmezdi. | Gazâlî: Başka bir şehirde emirin ölümü ya da bir fitne bilinmezdi. |
+| Masumu görmeyen | Uzak beldeleri ve geçmiş ümmetleri bilmezdi. | Gazâlî: Başka bir şehirde emîrin ölümü ya da bir fitne bilinmezdi. |
 | Hüccet | Masumu görmeyene din işlerinde hüccet olmazdı. | Gazâlî: İmamın hücceti yalnız onu gören ve dinleyen belde halkına geçerli olurdu. |
 | Şartın faydası | — | Râzî ve Âmidî: Bilgi o zaman tevâtürden değil masumun sözünden doğar. |
 
@@ -1125,7 +1125,7 @@ Cessâs, haberin doğruluğunun ancak masumun sözüyle bilinebileceğini söyle
 
 **Şart, tevâtürü gereksiz kılar.** Râzî, İbnü'r-Râvendî'nin bu şartını tek cümleyle düşürür: O zaman bilgiyi veren, tevâtür ehlinin haberi değil masumun sözü olur (Râzî, *el-Mahsûl*, IV, 269). Âmidî de aynı şeyi söyler: Masumun bulunması şart olsaydı, bilgi onu işiten kimse için masumun sözüyle hâsıl olurdu, tevâtürle değil (Âmidî, *el-İhkâm*, II, 29). Gazâlî bunu daha keskin bir örnekle anlatır: Bu şart, Resûlullah'ın {sav} Cebrâil'den {as} verdiği haberle bilgi hâsıl olmasını gerektirir, çünkü o masumdur; öyleyse başkasının haberine ne ihtiyaç vardır? (Gazâlî, *el-Mustasfâ*, s. 112). *Bize göre* Cessâs bu noktaya açıkça değinmez; ama onun ilzâmları da aynı sonucu doğurur: Masum şartı kabul edilirse, haber nakli bir bilgi yolu olmaktan çıkar ve her şey masumla doğrudan karşılaşmaya bağlanır.
 
-**Aynı ilzâmlar, daha geniş bir liste.** Gazâlî'nin bu şarta yönelttiği ilzâmlar Cessâs'ınkilerle örtüşür ve onları genişletir: Râfızîlerin kendilerinin tevâtürle naklettiklerini söyledikleri Hz. Ali'ye nas da bilinmezdi, çünkü o nakilcilerin arasında masum yoktur; imamın hücceti yalnız onu gören ve ondan dinleyen belde halkı için geçerli olurdu; imamın emirlerinin, dâilerinin, elçilerinin ve kadılarının sözüyle hüccet kâim olmazdı, çünkü onlar masum değildir; başka bir şehirde bir emirin öldüğü ya da bir fitnenin çıktığı bilinmezdi (Gazâlî, *el-Mustasfâ*, s. 112). Gazâlî'nin "imamın hücceti yalnız onu görene geçerli olurdu" ilzâmı, Cessâs'ın "masumla karşılaşmamış kimse aleyhine din işlerinde hüccet olmazdı" ilzâmının aynısıdır. Âmidî de Cessâs'ın birinci ilzâmını tekrar eder: Kâfir beldelerinden birinin halkı hükümdarlarının öldürüldüğünü ya da bir şehrin alındığını haber verse, kâfir oldukları ve masum imam aralarında bulunmadığı hâlde onların haberiyle bilgi hâsıl olur (Âmidî, *el-İhkâm*, II, 29).
+**Aynı ilzâmlar, daha geniş bir liste.** Gazâlî'nin bu şarta yönelttiği ilzâmlar Cessâs'ınkilerle örtüşür ve onları genişletir: Râfızîlerin kendilerinin tevâtürle naklettiklerini söyledikleri Hz. Ali'ye nas da bilinmezdi, çünkü o nakilcilerin arasında masum yoktur; imamın hücceti yalnız onu gören ve ondan dinleyen belde halkı için geçerli olurdu; imamın emirlerinin, dâilerinin, elçilerinin ve kadılarının sözüyle hüccet kâim olmazdı, çünkü onlar masum değildir; başka bir şehirde bir emîrin öldüğü ya da bir fitnenin çıktığı bilinmezdi (Gazâlî, *el-Mustasfâ*, s. 112). Gazâlî'nin "imamın hücceti yalnız onu görene geçerli olurdu" ilzâmı, Cessâs'ın "masumla karşılaşmamış kimse aleyhine din işlerinde hüccet olmazdı" ilzâmının aynısıdır. Âmidî de Cessâs'ın birinci ilzâmını tekrar eder: Kâfir beldelerinden birinin halkı hükümdarlarının öldürüldüğünü ya da bir şehrin alındığını haber verse, kâfir oldukları ve masum imam aralarında bulunmadığı hâlde onların haberiyle bilgi hâsıl olur (Âmidî, *el-İhkâm*, II, 29).
 
 **Cüveynî'nin sorusu.** Cüveynî, İmâmiyye'ye karşı asıl cevabın onların masum imam aslını çürütmek olduğunu, ama burada buna girmeyeceğini söyler. Ardından onlara bir soru yöneltir: Bağdat halkı gördükleri bir şeyi nakletse zarûrî bilgi hâsıl olur mu? "Olur, çünkü imamın aralarında bulunması mümkündür" derlerse, onun aralarında bulunduğuna kesin hüküm verip vermedikleri sorulur. Kesin hüküm vermiyorlarsa, mezheplerinin bâtıl olduğu ortaya çıkar; çünkü zarûrî bilgi kesin olarak hâsıl olmuştur, kendi asıllarına göre onu gerektiren şey ise şüphelidir. İmamın aralarında bulunduğunu kesin olarak söylerlerse, dünyanın her büyük şehrinin halkı gördüklerini haber verdiğinde aynı zarûrî bilgi hâsıl olur; bunu inkâr ederlerse tevâtürün aslını inkâr etmiş olurlar ve onlarla tartışma Sümeniyye ile tartışma gibi olur (Cüveynî, *et-Telhîs*, II, 304). Cüveynî'nin sorusu Cessâs'ın uzak beldeler ilzâmını bir ikilem hâline getirir.
 
@@ -1235,10 +1235,10 @@ Bu kısımla birlikte haber bahsinin üçüncü babı başlar. Cessâs önce âh
 8. **Ashâbın şartı:** Bu sebeple ashâbımız, âhâd haberin insanların genel ihtiyaç duyduğu bir konuda gelmemesini şart koşmuştur. Böyle bir hükmü Peygamber'in {sav} herkese bildirmesi gerekir; bildirmişse, nakletmeyi vâcip saymaları ve umdukları sevap sebebiyle insanların onu nakletmeyi terk etmeleri mümkün değildir.
 
 ### Kilit kavramlar
-- **{lugat:Âhâd haber|tevâtür derecesine ulaşmayan, bir ya da birkaç kişinin naklettiği haber}:** Cessâs'ta âhâd haber, sırf sayıyla değil, verdiği sonuçla tanımlanır: Delille bilgi verebilir, yalnız amel gerektirebilir ya da hiçbirini gerektirmeyebilir (metin).
-- **{lugat:Kesbî bilgi|nazar ve istidlâlle kazanılan bilgi}:** Peygamber'in haberinin doğruluğu bu türdendir. Cessâs bunu, aynı haberi işiten herkesin aynı bilgiye ulaşmamasıyla ispat eder; zarûrî bilgide ise işitenler eşittir (metin).
-- **{lugat:Tasdik|bir haberin doğru olduğunu onaylama}:** Peygamber'in, Kur'ân'ın ya da icmâın bir haberi onaylaması, o habere tek başına sahip olmadığı kesinliği kazandırır (metin).
-- **{lugat:Genel ihtiyaç|herkesin karşılaştığı ve hükmünü bilmeye muhtaç olduğu durum}:** Metindeki حاجة عامة ifadesinin karşılığıdır. Sonraki usûlde bu mesele "umûmü'l-belvâ" (عموم البلوى) adıyla tartışılır.
+- **{lugat:Âhâd haber|tevâtür derecesine ulaşmayan, bir ya da birkaç kişinin naklettiği haber}:** Tevâtür derecesine ulaşmayan, bir ya da birkaç kişinin naklettiği haberdir. Cessâs onu sırf sayıyla değil, verdiği sonuçla tanımlar: Delille bilgi verebilir, yalnız amel gerektirebilir ya da hiçbirini gerektirmeyebilir (metin).
+- **{lugat:Kesbî bilgi|nazar ve istidlâlle kazanılan bilgi}:** Nazar ve istidlâlle kazanılan bilgidir. Peygamber'in {sav} haberinin doğruluğu bu yolla bilinir. Cessâs bunu, aynı haberi işiten herkesin aynı bilgiye ulaşmamasıyla ispat eder; zarûrî bilgide ise işitenler eşittir (metin).
+- **{lugat:Tasdik|bir haberin doğru olduğunu onaylama}:** Bir haberin doğru olduğunu onaylamaktır. Peygamber'in {sav}, Kur'ân'ın ya da icmâın onayı, habere tek başına sahip olmadığı kesinliği kazandırır (metin).
+- **{lugat:Genel ihtiyaç|herkesin karşılaştığı ve hükmünü bilmeye muhtaç olduğu durum}:** Herkesin karşılaştığı ve hükmünü bilmeye muhtaç olduğu durumdur; metindeki حاجة عامة ifadesinin karşılığıdır. Sonraki usûlde bu mesele "umûmü'l-belvâ" (عموم البلوى) adıyla tartışılır.
 
 ### Cessâs ile Gazâlî: Doğruluğu bilinen haberler
 | Cessâs | Gazâlî | Ortak gerekçe |
@@ -1338,10 +1338,10 @@ Cessâs bir önceki kısımda saydığı, delille bilgi veren âhâd haber türl
 6. **İtiraz ve cevap:** "Hüküm haberle değil icmâla sabit olmuş, râvi de hata etmiş olabilir" denirse: Selefin bu hükümlere ancak haberleri işitince gittiği, onlarla ihticac ettiği ve onlara teslim olduğunu kendilerinin haber verdiği bilinmektedir; "başka bir yoldan icmâ ettiler" demek anlamsız bir hatadır.
 
 ### Kilit kavramlar
-- **{lugat:Tasdik}:** Bir önceki kısımda tanımlandı. Burada üç kaynağı vardır: Peygamber, Kur'ân ve ümmet. Her biri, kendisi kesin olduğu için onayladığı habere de kesinlik kazandırır (metin).
-- **{lugat:Çıkış yeri|bir hadisin geldiği kaynak ve yol}:** Metindeki مخرج kelimesinin karşılığıdır. Cessâs, fakihlerin bir hadisle amelde ittifak etmesinin onun çıkış yerinin sıhhatine delâlet ettiğini söyler (metin).
-- **{lugat:Şâz|icmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimse}:** Cessâs, bu haberlere muhalefet eden topluluğun şâz olduğunu ve icmâda onlara itibar edilmediğini söyler (metin).
-- **{lugat:Asıllara arz|bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmak}:** Selefin âhâd haberlere karşı bilinen tutumudur. Cessâs'ın delili, bu tutumun bazı haberlerde terk edilmesine dayanır (metin).
+- **{lugat:Tasdik}:** Bir haberin doğru olduğunu onaylamaktır. Burada üç kaynağı vardır: Peygamber {sav}, Kur'ân ve ümmet. Her biri, kendisi kesin olduğu için onayladığı habere de kesinlik kazandırır (metin).
+- **{lugat:Çıkış yeri|bir hadisin geldiği kaynak ve yol}:** Bir hadisin geldiği kaynak ve yoldur; metindeki مخرج kelimesinin karşılığıdır. Cessâs'a göre fakihlerin bir hadisle amelde ittifak etmesi, onun çıkış yerinin sıhhatine delâlet eder (metin).
+- **{lugat:Şâz|icmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimse}:** İcmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimsedir. Cessâs bu haberlere muhalefet eden topluluğu böyle niteler; icmâda onlara itibar edilmez (metin).
+- **{lugat:Asıllara arz|bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmak}:** Bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmaktır. Selefin âhâd haberler karşısındaki bilinen tutumu budur. Cessâs'ın delili, bu tutumun bazı haberlerde bırakılmasına dayanır (metin).
 
 ### Örnekler ve dayandıkları delil
 | Haber | Kaynağı | Kesinliği sağlayan |
@@ -1488,12 +1488,12 @@ Cessâs, bilgi gerektiren âhâd haberleri bitirdi; şimdi bilgi gerektirmediği
 7. **Deliller:** Şahitlikteki sayıların aslı Kitab'ın nassıdır; şahitte aranan vasıfların bir kısmı sünnetten, bir kısmı icmâdan, bir kısmı asılların delillerinden alınmıştır. Muâmelâtın aslı ise izin âyetleridir [Nûr 24/27–28]: Allah eve girmeyi izinden önce yasaklamış, izinden sonra mubah kılmış, izin verenin kim olduğuna bakmamıştır. Berîre hadisi ile "Adamın adama elçisi, onun iznidir" hadisi bunu destekler.
 
 ### Kilit kavramlar
-- **{lugat:Muâmelât haberi|alım satım, vekâlet, hediye, izin gibi günlük işlerde verilen haber}:** Cessâs bunu tanımlamaz, örnekle gösterir. Ayırıcı özelliği, haber verende şahitliğin vasıflarının aranmamasıdır (metin).
-- **{lugat:Şüphenin düşürdüğü hak|şüphe bulununca cezası uygulanmayan had ve kısas}:** Metindeki ما تسقطه الشبهة ifadesinin karşılığıdır. Cessâs sayı ve erkeklik şartını en ağır hâliyle bu konularda zikreder (metin).
-- **{lugat:Kazf haddi|iffetli birine zina isnad edip dört şahit getiremeyene uygulanan ceza}:** Kur'ân, bu cezayı alanların şahitliğinin kabul edilmemesini emreder [Nûr 24/4].
-- **{lugat:Şahitliğin iki vasfı|sayı ve adalet}:** Ebû Hanîfe'nin azil haberinde birini yeterli gördüğü iki şart (metin).
-- **{lugat:Diyeti seçmek|cinayet işleyen kölenin efendisinin, köleyi vermek yerine cinayetin bedelini üstlenmesi}:** Efendi ikisi arasında muhayyerdir. Cinayeti bildiği hâlde köleyi satarsa bedeli üstlenmeyi seçmiş olur; bilmiyorsa seçmiş sayılmaz, kölenin kıymeti ile cinayet bedelinden az olanı öder (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 74). Metindeki azat etme de böyledir; bu yüzden haberin efendiye nasıl ulaştığı önemlidir.
-- **{lugat:Fuzûlî|elçi ya da vekil olmadığı hâlde kendiliğinden haber getiren kimse}:** Metinde "haber veren elçi olmadığında" diye anlatılır; kelime sonraki Hanefî kitaplarının terimidir.
+- **{lugat:Muâmelât haberi|alım satım, vekâlet, hediye, izin gibi günlük işlerde verilen haber}:** Alım satım, vekâlet, hediye, izin gibi günlük işlerde verilen haberdir. Ayırıcı özelliği, haber verende şahitliğin vasıflarının aranmamasıdır (metin).
+- **{lugat:Şüphenin düşürdüğü hak|şüphe bulununca cezası uygulanmayan had ve kısas}:** Şüphe bulununca cezası uygulanmayan had ve kısastır; metindeki ما تسقطه الشبهة ifadesinin karşılığıdır. Cessâs sayı ve erkeklik şartını en ağır hâliyle bu konularda zikreder (metin).
+- **{lugat:Kazf haddi|iffetli birine zina isnad edip dört şahit getiremeyene uygulanan ceza}:** İffetli birine zina isnad edip dört şahit getiremeyene uygulanan cezadır. Kur'ân, bu cezayı alanların şahitliğinin kabul edilmemesini emreder [Nûr 24/4].
+- **{lugat:Şahitliğin iki vasfı|sayı ve adalet}:** Sayı ve adalettir. Ebû Hanîfe azil haberinde bu iki şarttan birini yeterli görür (metin).
+- **{lugat:Diyeti seçmek|cinayet işleyen kölenin efendisinin, köleyi vermek yerine cinayetin bedelini üstlenmesi}:** Cinayet işleyen kölenin efendisinin, köleyi vermek yerine cinayetin bedelini üstlenmesidir. Cinayeti bildiği hâlde köleyi satarsa bedeli üstlenmeyi seçmiş olur; bilmiyorsa seçmiş sayılmaz, kölenin kıymeti ile cinayet bedelinden az olanı öder (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 74). Metindeki azat etme de böyledir; bu yüzden haberin efendiye nasıl ulaştığı önemlidir.
+- **{lugat:Fuzûlî|elçi ya da vekil olmadığı hâlde kendiliğinden haber getiren kimse}:** Elçi ya da vekil olmadığı hâlde kendiliğinden haber getiren kimsedir. Kelime sonraki Hanefî kitaplarının terimidir.
 
 ### Haberin konusu ve aranan şart
 | Konu | Kimin haberi yeter? |
@@ -1510,11 +1510,11 @@ Cessâs, bilgi gerektiren âhâd haberleri bitirdi; şimdi bilgi gerektirmediği
 
 **Vasıfların dayanağı.** Cessâs vasıflar için burada yalnız sünneti, icmâı ve asılları anar; başka eserinde âyetlerden de delil getirir. Çocuğun şahitliği, "erkeklerinizden iki şahit" ve "razı olduğunuz şahitlerden" [Bakara 2/282] kayıtlarına uymadığı için kabul edilmez (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 108). Hürriyet, borçlanma âyetinin muhatabından anlaşılır: O akitleri kendi adına yapabilenler hürlerdir. Adalet de "razı olduğunuz şahitlerden" ve "İçinizden adalet sahibi iki kişiyi şahit tutun" [Talâk 65/2] sözlerinden çıkar (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 109). Kendine kazanç sağlamamak ve kendinden zararı savmamak şartı ise hainin, kin güdenin ve töhmet altındakinin şahitliğini geçersiz sayan hadise dayanır; Cessâs'a göre bu hadis, şahitliğin töhmet ve şüphe sebebiyle reddedileceğini gösterir. Şahidin gözlerinin görmesi de şahitliğin yakîne ve görmeye dayanması gerektiği içindir; istidlâlle şahitlik edilmez (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 56). *Bize göre* bu son gerekçe, Cessâs'ın tevâtürde aradığı şartın benzeridir: Orada da haber verenlerin, haber verdikleri şeyi zarûrî olarak bilmiş olmaları gerekiyordu.
 
-**Azil haberinin gerekçesi.** Cessâs burada azil haberinin şartını söyler ama gerekçesini vermez. Gerekçe de *Şerhu Muhtasari't-Tahâvî*'dedir. Orada önce tartışmanın yerini daraltır: Vekâletin tek kişinin haberiyle, azlin de müvekkilin gönderdiği elçiyle sabit olacağında ihtilaf yoktur; ihtilaf, elçi olmayan birinin verdiği azil haberindedir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 268). Elçide adalet aranmaz, çünkü elçi sözü iletmede gönderenin yerine geçer; mektup da yazanın yerine geçer. Peygamber {sav} hükümdarlara mektup yazmış, elçiler göndermiş, mektubu ve elçisi onun yerini tutmuştur (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 269). Ebû Hanîfe'nin azil haberinde daha çoğunu istemesinin sebebi ise şudur: Vekil, sorumluluk altına girmeden tasarruf hakkı kazanmıştır; azil haberi sonraki tasarruflarını ona ödetir. Öyleyse bu haber vekâlet haberinden daha kuvvetli olmalıdır; bu yüzden şahitliğin iki vasfından biriyle pekiştirilmiştir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 269–270).
+**Azil haberinin gerekçesi.** Cessâs burada azil haberinin şartını söyler, gerekçesini ise başka eserinde verir. Orada önce tartışmanın yerini daraltır: Vekâletin tek kişinin haberiyle, azlin de müvekkilin gönderdiği elçiyle sabit olacağında ihtilaf yoktur; ihtilaf, elçi olmayan birinin verdiği azil haberindedir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 268). Elçide adalet aranmaz, çünkü elçi sözü iletmede gönderenin yerine geçer; mektup da yazanın yerine geçer. Peygamber'in {sav} hükümdarlara gönderdiği mektuplar ve elçiler de onun yerini tutmuştur (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 269). Ebû Hanîfe'nin azil haberinde daha çoğunu istemesinin sebebi ise şudur: Vekil, sorumluluk altına girmeden tasarruf hakkı kazanmıştır; azil haberi sonraki tasarruflarını ona ödetir. Öyleyse bu haber vekâlet haberinden daha kuvvetli olmalıdır; bu yüzden şahitliğin iki vasfından biriyle pekiştirilmiştir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 269–270).
 
 **Haberlerin mertebeleri.** Cessâs buradan genel bir ilkeye geçer: Haberlerin, konularının farklılığına göre mertebelere konması asıllara aykırı değildir. Peygamber'den {sav} hükümler hakkında gelen haberler de böyledir: Kiminde tek âdil kişinin haberi kabul edilir, kiminde haberin yaygınlaşması ve insanların onu kabul etmesi, kiminde de bilgi gerektiren tevâtür şart koşulur (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 270). *Bize göre* bu cümle üçüncü babın da özetidir: Şahitlik ile muâmelât arasındaki derece farkı, Cessâs'ın hadislerde gördüğü derece farkının günlük hayattaki karşılığıdır.
 
-**Ebû Hanîfe ile iki talebesi.** Cessâs bu ayrımı Ebû Hanîfe'ye nispet eder, ötekilerin görüşünü anmaz. Kudûrî onları da verir: Ebû Yûsuf'a göre kölenin cinayetini efendiye çocuk, kadın, kâfir ya da fâsık da haber vermiş olsa, haber doğru çıktığı takdirde köleyi azat eden efendi seçmiş sayılır; Muhammed'in görüşü de budur. İkisine göre bu da muâmelât haberlerinden biridir ve öteki haberler gibidir. Hasan b. Ziyâd ise Ebû Hanîfe'den iki âdil erkek şartını rivayet etmiştir; Züfer ile Hasan bu görüştedir. Ebû Hanîfe'nin meşhur görüşü iki yönlü bir benzerliğe dayanır: Bu haber sorumluluk doğurduğu için şahitliğe, şahitlik lafzı aranmadığı için de sıradan habere benzer; iki asıldan da payını alsın diye şartlardan yalnız biri aranır (Kudûrî, *Şerhu Muhtasari'l-Kerhî*, VII, 37–38). Sonraki usûlcüler aynı ayrımı haberin bağlayıcı olup olmaması üzerinden kurar: Serahsî kul haklarını tam bağlayıcı olanlar, hiç bağlayıcı olmayanlar ve bir yönden bağlayıcı olanlar diye üçe ayırır; azil haberi üçüncüsündendir (Serahsî, *Usûl*, I, 334–337). Abdülazîz el-Buhârî de bunu, iki benzerliğe de payını vermek diye ifade eder (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, III, 37).
+**Ebû Hanîfe ile iki talebesi.** Cessâs bu ayrımı Ebû Hanîfe'ye nispet eder, ötekilerin görüşünü anmaz. Kudûrî onları da verir: Ebû Yûsuf'a göre kölenin cinayetini efendiye çocuk, kadın, kâfir ya da fâsık da haber vermiş olsa, haber doğru çıktığı takdirde köleyi azat eden efendi seçmiş sayılır; Muhammed'in görüşü de budur. İkisine göre bu da muâmelât haberlerinden biridir ve öteki haberler gibidir. Hasan b. Ziyâd ise Ebû Hanîfe'den iki âdil erkek şartını rivayet etmiştir; Züfer ile Hasan bu görüştedir. Ebû Hanîfe'nin meşhur görüşü iki yönlü bir benzerliğe dayanır: Bu haber sorumluluk doğurduğu için şahitliğe, şahitlik lafzı aranmadığı için de sıradan habere benzer; iki asıldan da payını alsın diye şartlardan yalnız biri aranır (Kudûrî, *Şerhu Muhtasari'l-Kerhî*, VII, 37–38). Sonraki usûlcüler aynı ayrımı haberin bağlayıcı olup olmaması üzerinden kurar: Serahsî kul haklarını tam bağlayıcı olanlar, hiç bağlayıcı olmayanlar ve bir yönden bağlayıcı olanlar diye üçe ayırır; azil haberi üçüncüsündendir (Serahsî, *Usûl*, I, 334–337).
 
 **"Âdil olmasalar da" kaydı.** Sonraki Hanefîler bir noktada ihtilaf etmiştir: Haberi iki kişi verirse onlarda da adalet aranır mı? İhtilaf, Muhammed'in, efendinin ticarete izin verdiği kölesinden bu izni kaldırmasına dair bir sözünden doğar: Haberi efendinin göndermediği biri getirirse, Ebû Hanîfe'nin kıyasına göre "iki adam ya da kölenin tanıdığı âdil bir adam haber verinceye kadar" izin kalkmış olmaz. "Âdil" kaydı yalnız ikincisine mi, ikisine birden mi aittir? (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, III, 35). Abdülazîz el-Buhârî, kaydın yalnız tek kişiye ait olduğu görüşünü "daha doğru" diye niteler; çünkü sayının çokluğu da gönlün yatışmasında etkilidir, hatta adaletten daha etkilidir (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, III, 36). *Bize göre* Cessâs'ın iki kişi hakkındaki "âdil olmasalar da" sözü, bu görüşü sonraki tartışmadan önce açıkça söylemiş olur.
 
@@ -1525,8 +1525,6 @@ Cessâs, bilgi gerektiren âhâd haberleri bitirdi; şimdi bilgi gerektirmediği
 **Fâsığın haberi âyetiyle ilişkisi.** Fâsığın haberini araştırmayı emreden âyet [Hucurât 49/6] muâmelât haberlerini de içine alır gibi görünür. Cessâs bunu tefsirinde cevaplar: Muâmelât, âyetin genel hükmünden delille ayrılmıştır; âyetin kastettiği, şahitlikler, hakların bağlayıcı kılınması ve din hükümlerinin ispatıdır. Delillerinden biri burada da zikrettiği Berîre hadisidir; orada kabul edilen haberin Berîre'nin haberi olduğunu açıkça söyler (Cessâs, *Ahkâmü'l-Kur'ân*, V, 279).
 
 **Zilhicce hilâli.** Cessâs Zilhicce hilâlini Şevval hilâliyle birlikte anar. Abdülazîz el-Buhârî'ye göre bu, zâhirü'r-rivâyedir, yani mezhebin meşhur rivayetidir; çünkü onda kurban etleriyle bolluğa kavuşmak gibi insanlara ait bir menfaat vardır. *Nevâdir*'de ise Ebû Hanîfe'den, Zilhicce hilâlinin Ramazan hilâli gibi olduğu rivayet edilmiştir; çünkü onunla hac vakti gibi dinî bir iş belli olur (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, III, 35). Ramazan hilâlinde Cessâs'a göre âdil kişinin haberi yeter; hür ile köle, kadın ile erkek arasında fark yoktur (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 271). *Bize göre* bu örnek üçlü taksimi iyi açıklar: Aynı gök olayının haberi, insanların hakkına bağlanınca şahitlik, ibadete bağlanınca diyânet haberi olur.
-
-**Sonraki bab için hazırlık.** Cessâs bu kısımda kurduğu zemini, âhâd haberi reddedenlere cevap verirken delil olarak kullanır: Müslümanlar, yasağı mubah ve mubahı yasak kılan muâmelât haberlerini, hakikatlerini bilmedikleri hâlde kabul etmekte ittifak etmişlerdir; bilgi gerektirmeyen haberi kabul etmemek bunların hepsini düşürür (bk. "Reddedenlere Cevap: Bilginin İki Türü").
 
 ::: not Sıradaki kısım
 Dördüncü bab başlar: Cessâs, dinî konularda âhâd haberle amel etmenin gerekliliğini önce âyetlerle ispat eder.
@@ -1622,10 +1620,10 @@ Dördüncü bab başlar. Cessâs önce babın planını verir: Bilgi gerektirmey
 7. **İtiraz: Uyarma emri bütün tâifelere birden verilmiştir.** Üç cevap: "Kavimlerine döndüklerinde" sözü, her tâifenin yalnız kendi kavmine gittiğini gösterir. Hepsi birlikte dolaşsaydı bile önceden anlaşmaları mümkün olurdu. Böyle bir şart bulunsaydı Peygamber {sav} onu emrederdi; hâlbuki o, her kavim için kendi tâifesinin ve elçisinin naklettiğiyle yetinmiştir.
 
 ### Kilit kavramlar
-- **{lugat:Husûsî işler|herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işler}:** Metindeki الأمور الخاصة ifadesinin karşılığıdır. Tanım Cessâs'ın tefsirinden alınmıştır (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
-- **{lugat:Açıklama (beyân)|bir hükmün muhatabına, onu yerine getirebileceği biçimde bildirilmesi}:** Birinci delil bu kelimeye dayanır: Dinleyene hiçbir şey gerektirmeyen söze açıklama denmez (metin).
-- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** Tâife dilde "bir kısım, parça" gibidir; bu da tek kişide bulunur (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
-- **{lugat:Uyarı (inzâr)|korkulacak bir şeyi haber verme}:** Âyette uyarının amacı dinleyenlerin sakınmasıdır; Allah'ın bunu istemesi emirdir, emir de sakınmayı vâcip kılar (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 372).
+- **{lugat:Husûsî işler|herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işler}:** Herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işlerdir; metindeki الأمور الخاصة ifadesinin karşılığıdır. Tanım Cessâs'ın tefsirinden alınmıştır (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+- **{lugat:Açıklama (beyân)|bir hükmün muhatabına, onu yerine getirebileceği biçimde bildirilmesi}:** Bir hükmün muhatabına, onu yerine getirebileceği biçimde bildirilmesidir. Birinci delil bu kelimeye dayanır: Dinleyene hiçbir şey gerektirmeyen söze açıklama denmez (metin).
+- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** Fırka en az üç kişilik topluluk, tâife onun bir parçasıdır. Tâife dilde "bir kısım, parça" gibidir; bu da tek kişide bulunur (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+- **{lugat:Uyarı (inzâr)|korkulacak bir şeyi haber verme}:** Korkulacak bir şeyi haber vermektir. Âyette uyarının amacı dinleyenlerin sakınmasıdır; Allah'ın bunu istemesi emirdir, emir de sakınmayı vâcip kılar (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 372).
 
 ### "Tâife" kaç kişidir?
 | Görüşün sahibi | Tâife |
@@ -1710,9 +1708,9 @@ Bu ise uyarının ve onunla sakınmayı vâcip kılmanın faydasını düşürme
 6. **İtiraz: Sakınmak, haberi tevâtürle bilinceye kadar araştırmaktır.** Cevap: O zaman uyarının varlığı ile yokluğu bir olur; kendisine hiçbir şey rivayet edilmemiş birine "haberleri araştır" demekten farkı kalmaz. Uyarıyı faydasız bırakan açıklama geçersizdir.
 
 ### Kilit kavramlar
-- **{lugat:Şahitliğin edâsı|şahidin bildiğini hâkim huzurunda söylemesi}:** Cessâs şahidin iki kez çağrıldığını söyler: önce belgeye şahit yazılmak, sonra hâkimin huzurunda şahitlik etmek için (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
-- **{lugat:Farz-ı kifâye|bir kısım insanın yerine getirmesiyle ötekilerden düşen farz}:** Cessâs şahitliği üstlenmeyi de edâ etmeyi de cihad ve cenaze namazı gibi farz-ı kifâye sayar (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
-- **{lugat:Sakınma (hazer)|zarar verecek bir şeyden korunma}:** Tanım Râzî'nindir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 360).
+- **{lugat:Şahitliğin edâsı|şahidin bildiğini hâkim huzurunda söylemesi}:** Şahidin, bildiğini hâkimin huzurunda söylemesidir. Cessâs şahidin iki kez çağrıldığını söyler: önce belgeye şahit yazılmak, sonra hâkimin huzurunda şahitlik etmek için (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
+- **{lugat:Farz-ı kifâye|bir kısım insanın yerine getirmesiyle ötekilerden düşen farz}:** Bir kısım insan yerine getirince ötekilerden düşen farzdır. Cessâs şahitliği üstlenmeyi de edâ etmeyi de cihad ve cenaze namazı gibi farz-ı kifâye sayar (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
+- **{lugat:Sakınma (hazer)|zarar verecek bir şeyden korunma}:** Zarar verecek bir şeyden korunmaktır. Tanım Râzî'nindir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 360).
 
 ### Haber ile şahitlik
 | | Dinî haber | Şahitlik |
@@ -1842,8 +1840,8 @@ Haber-i vâhidi kabul edenler başka âyetleri de delil getirmiştir. Cessâs bu
 5. **"Kulak" âyeti [Tevbe 9/61]:** Peygamber {sav}, söyleneni kabul ettiği için övülmüştür. Cevap: Cessâs'a göre anılanların en zayıfı budur. Peygamber {sav} dinin hükümlerini kimseden almazdı; şahitlikler ise belirli sayılara bağlıdır. Geriye muâmelât haberleri kalır, onların kabulünde de ihtilaf yoktur.
 
 ### Kilit kavramlar
-- **{lugat:Mücmel|neyin kastedildiği, açıklaması gelmeden bilinemeyen söz}:** Cessâs buna "Hayır işleyin" [Hac 22/77] âyetini örnek verir: Emir vücûb içinse her hayır kastedilmiş olamaz; hangisinin kastedildiği de lafızdan anlaşılmaz (Cessâs, *el-Fusûl fi'l-usûl*, I, 71).
-- **{lugat:Özellikle anma|hükmün, yalnız bir şeyin ya da bir vasfın adı anılarak bildirilmesi}:** Metindeki المخصوص بالذكر ifadesinin karşılığıdır. Tartışma, anılmayanın hükmünün bundan çıkıp çıkmayacağıdır.
+- **{lugat:Mücmel|neyin kastedildiği, açıklaması gelmeden bilinemeyen söz}:** Neyin kastedildiği, açıklaması gelmeden bilinemeyen sözdür. Cessâs buna "Hayır işleyin" [Hac 22/77] âyetini örnek verir: Emir vücûb içinse her hayır kastedilmiş olamaz; hangisinin kastedildiği de lafızdan anlaşılmaz (Cessâs, *el-Fusûl fi'l-usûl*, I, 71).
+- **{lugat:Özellikle anma|hükmün, yalnız bir şeyin ya da bir vasfın adı anılarak bildirilmesi}:** Hükmün, yalnız bir şeyin ya da bir vasfın adı anılarak bildirilmesidir; metindeki المخصوص بالذكر ifadesinin karşılığıdır. Tartışma, anılmayanın hükmünün bundan çıkıp çıkmayacağıdır.
 - **{lugat:Hakikat ve mecaz|lafzın konulduğu anlamda ve onun dışında kullanılması}:** Hakikat, dilde konulduğu yerde kullanılan lafızdır; mecaz, o yerden başkasına çevrilen lafızdır (Cessâs, *el-Fusûl fi'l-usûl*, I, 46).
 
 ### Dört delil ve eksiği
@@ -1961,9 +1959,9 @@ Cessâs âyetlerden sonra sünnete geçer. Delilleri iki türdür: Peygamber'in 
 8. **İtiraz: Tevhid ve risâlet haberle bilinmez.** Cevap: Tevhide inanmak, davetten önce, delilleriyle gerekir. Peygamber'in {sav} daveti ve mûcizeleri ise krallara tevâtürle ulaşmıştı. Elçiler bundan sonra, mektuplardaki hükümler için gönderilmiştir.
 
 ### Kilit kavramlar
-- **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Hz. Peygamber'den aktardığı haber}:** Cessâs, mezhebinin sahâbe ve tâbiîn mürsellerini kabul ettiğini söyler. Îsâ b. Ebân'ın "Mürsel bence müsnedden daha kuvvetlidir" sözünü de nakleder (Cessâs, *el-Fusûl fi'l-usûl*, III, 145–146).
-- **{lugat:Kabulle karşılama|bir haberin ümmetçe benimsenip onunla amel edilmesi}:** Cessâs'a göre insanlar haber-i vâhidi kabulle karşılayınca o, tevâtür gibi olur; Kur'ân'ın zâhiri onunla tahsis edilebilir (Cessâs, *el-Fusûl fi'l-usûl*, I, 183).
-- **{lugat:Nidâ|bir hükmün münâdî eliyle halka yüksek sesle duyurulması}:** Onu delil yapan, münâdînin tek kişi olmasıdır.
+- **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Hz. Peygamber'den aktardığı haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Hz. Peygamber'den {sav} aktardığı haberdir. Cessâs, mezhebinin sahâbe ve tâbiîn mürsellerini kabul ettiğini söyler. Îsâ b. Ebân'ın "Mürsel bence müsnedden daha kuvvetlidir" sözünü de nakleder (Cessâs, *el-Fusûl fi'l-usûl*, III, 145–146).
+- **{lugat:Kabulle karşılama|bir haberin ümmetçe benimsenip onunla amel edilmesi}:** Ümmetin bir haberi benimseyip onunla amel etmesidir. Cessâs'a göre insanlar haber-i vâhidi kabulle karşılayınca o, tevâtür gibi olur; Kur'ân'ın zâhiri onunla tahsis edilebilir (Cessâs, *el-Fusûl fi'l-usûl*, I, 183).
+- **{lugat:Nidâ|bir hükmün münâdî eliyle halka yüksek sesle duyurulması}:** Bir hükmün münâdî eliyle halka yüksek sesle duyurulmasıdır. Onu delil yapan, münâdînin tek kişi olmasıdır.
 
 ### Üç nidâ
 | Nidâ | Ne zaman? | Kim duyurdu? |
@@ -2065,9 +2063,9 @@ Cessâs sünnetten iki delil daha getirir. Birincisi, Peygamber'in {sav} uzak b�
 8. **Sonuç:** Demek ki Peygamber {sav} bazı hükümleri yalnız o olayla karşılaşan kimseye bildirmiş, herkese yaymamıştır. O kimsenin haberiyle amel gerekmeseydi hükmü yayardı. Nass bulunan yerde insanları kendi içtihadlarına da bırakmazdı.
 
 ### Kilit kavramlar
-- **{lugat:Âmil|Hz. Peygamber'in bir bölgeye vali ya da zekât memuru olarak gönderdiği kişi}:** Cessâs aynı kişiler için "vali" kelimesini de kullanır.
-- **{lugat:Nass|bir hükmü açıkça bildiren âyet ya da hadis}:** Cessâs'ın tarifi şudur: Belirli bir şeyi, mânâsı açık ve maksadı belli bir hükümle kapsayan her söz nasstır (Cessâs, *el-Fusûl fi'l-usûl*, I, 59).
-- **{lugat:İçtihad|kesin bir delili bulunmayan bir meselede hükmü bulmak için bütün gücünü harcama}:** Cessâs'a göre bu kelime örfte, arananın bilgisine ulaştıran bir delilin bulunmadığı olayların hükümlerine mahsustur (Cessâs, *el-Fusûl fi'l-usûl*, IV, 11).
+- **{lugat:Âmil|Hz. Peygamber'in bir bölgeye vali ya da zekât memuru olarak gönderdiği kişi}:** Hz. Peygamber'in {sav} bir bölgeye vali ya da zekât memuru olarak gönderdiği kişidir. Cessâs aynı kişiler için "vali" kelimesini de kullanır.
+- **{lugat:Nass|bir hükmü açıkça bildiren âyet ya da hadis}:** Bir hükmü açıkça bildiren âyet ya da hadistir. Cessâs'ın tarifi şudur: Belirli bir şeyi, mânâsı açık ve maksadı belli bir hükümle kapsayan her söz nasstır (Cessâs, *el-Fusûl fi'l-usûl*, I, 59).
+- **{lugat:İçtihad|kesin bir delili bulunmayan bir meselede hükmü bulmak için bütün gücünü harcama}:** Kesin delili bulunmayan bir meselede hükmü bulmak için bütün gücünü harcamaktır. Cessâs'a göre bu kelime örfte, arananın bilgisine ulaştıran bir delilin bulunmadığı olayların hükümlerine mahsustur (Cessâs, *el-Fusûl fi'l-usûl*, IV, 11).
 
 ### Kim, nereye, hangi görevle?
 | Görevli | Yer | Görev |
@@ -2209,9 +2207,9 @@ Cessâs, Kur'ân'dan ve sünnetten sonra icmâa geçer. Ona göre sahâbe ve onl
 9. **Îsâ b. Ebân'ın son delili:** Kadınlar, kendilerine has bir işin hükmünü kocalarının ya da yakınlarının Peygamber'e {sav} sorup getirdiği haberden öğrenirdi. Peygamber {sav} onları bunun için huzuruna gelmekle yükümlü tutmazdı.
 
 ### Kilit kavramlar
-- **{lugat:Sadr-ı evvel|İslâm'ın ilk nesli; sahâbe}:** Cessâs onların ardından sonraki nesilleri de sayar. Böylece delil yalnız sahâbeye değil, onları izleyenlere de dayanır.
-- **{lugat:Muhâbere|tarlayı ya da bahçeyi, çıkacak ürünün bir payı karşılığında birine işletme}:** Cessâs, dilci İbnü'l-A'râbî'nin bu kelimeyi Hayber'e bağladığını nakleder. Peygamber'in {sav} Hayber halkıyla anlaşması daha çok hurmalıklar üzerine olduğundan, kelimenin yalnız tarlayı değil bahçeyi de kapsadığını söyler (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 418–419).
-- **{lugat:Cenin diyeti|ana karnındaki çocuğun ölümüne sebep olanın ödediği bedel}:** Hadislerde buna gurre denir: bir köle ya da bir câriye [Müslim, no. 1683].
+- **{lugat:Sadr-ı evvel|İslâm'ın ilk nesli; sahâbe}:** İslâm'ın ilk nesli, yani sahâbedir. Cessâs onların ardından sonraki nesilleri de sayar. Böylece delil yalnız sahâbeye değil, onları izleyenlere de dayanır.
+- **{lugat:Muhâbere|tarlayı ya da bahçeyi, çıkacak ürünün bir payı karşılığında işletmesi için birine verme}:** Tarlayı ya da bahçeyi, çıkacak ürünün bir payı karşılığında işletmesi için birine vermektir. Cessâs, dilci İbnü'l-A'râbî'nin bu kelimeyi Hayber'e bağladığını nakleder. Peygamber'in {sav} Hayber halkıyla anlaşması daha çok hurmalıklar üzerine olduğundan, kelimenin yalnız tarlayı değil bahçeyi de kapsadığını söyler (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 418–419).
+- **{lugat:Cenin diyeti|ana karnındaki çocuğun ölümüne sebep olanın ödediği bedel}:** Ana karnındaki çocuğun ölümüne sebep olanın ödediği bedeldir. Hadislerde buna gurre denir: bir köle ya da bir câriye [Müslim, no. 1683].
 
 ### Haber gelince ne değişti?
 | Kim? | Haberi veren | Haberden önce | Haberden sonra |
@@ -2328,9 +2326,9 @@ Cessâs Kur'ân, sünnet ve icmâdan sonra dördüncü delile geçer: nazar, yan
 9. **Cevap:** Kıyas hükmün hakikatine ulaştırmaz, galip zan verir. Eser âhâd yoldan gelse de ondan önce gelir: Haber veren "Bu, Allah'ın hükmüdür" der, içtihad eden bunu diyemez. Sahâbe de eser varken nazara başvurmazdı.
 
 ### Kilit kavramlar
-- **{lugat:Müstaftî|fetvâ soran kişi}** ve **{lugat:Âmmî|içtihad edecek ilmi olmayan, halktan kişi}:** Cessâs'a göre âmmî, başına gelen meseleyi ilim ehline sormakla yükümlüdür. Rastgele birine de soramaz; araştırır, en güvenilir ve en bilgili bulduğu kişiye sorar (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282).
-- **{lugat:Mezhep|bir kimsenin bir meselede tuttuğu görüş}:** Metindeki "bunun kendi mezhebi olduğunu söylediğinde" sözü bir fıkıh okulundan değil, hâkimin kendi görüşünden söz eder. Cessâs aynı örneği başka bir eserinde "re'y" kelimesiyle anlatır (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 51–52).
-- **{lugat:Evleviyet|bir hüküm daha zayıf olanda kabul ediliyorsa, daha kuvvetli olanda öncelikle kabul edilmesi}:** Metinde "daha evlâdır" sözüyle geçer. Delilin omurgası budur (metin).
+- **{lugat:Müstaftî|fetvâ soran kişi}** ve **{lugat:Âmmî|içtihad edecek ilmi olmayan, halktan kişi}:** Müstaftî fetvâ soran kişidir; âmmî ise içtihad edecek ilmi olmayan, halktan kişidir. Cessâs'a göre âmmî, başına gelen meseleyi ilim ehline sormakla yükümlüdür. Rastgele birine de soramaz; araştırır, en güvenilir ve en bilgili bulduğu kişiye sorar (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282).
+- **{lugat:Mezhep|bir kimsenin bir meselede tuttuğu görüş}:** Burada, bir kimsenin bir meselede tuttuğu görüştür. Metindeki "bunun kendi mezhebi olduğunu söylediğinde" sözü bir fıkıh okulundan değil, hâkimin kendi görüşünden söz eder. Cessâs aynı örneği başka bir eserinde "re'y" kelimesiyle anlatır (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 51–52).
+- **{lugat:Evleviyet|bir hüküm daha zayıf olanda kabul ediliyorsa, daha kuvvetli olanda öncelikle kabul edilmesi}:** Bir hüküm daha zayıf olanda kabul ediliyorsa, daha kuvvetli olanda öncelikle kabul edilmesidir. Metinde "daha evlâdır" sözüyle geçer. Delilin omurgası budur (metin).
 
 ### Kim, neyi haber veriyor?
 | Haber veren | Ne der? | Şüphe nerede? | Dinleyen ne yapar? |
@@ -2816,7 +2814,7 @@ Cessâs babın başında söz verdiği ikinci işe geçer: iki kişinin haberini
 8. **Sonuç:** Tâife "bir kısım" demektir; tek bir kişi de topluluğun bir kısmıdır.
 
 ### Kilit kavramlar
-- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** En az üç kişilik topluluk ve onun bir parçasıdır. Cessâs böyle tanımlar; muhatap ise tâifenin de topluluk olmasını ister (metin).
+- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** Fırka en az üç kişilik topluluk, tâife onun bir parçasıdır. Cessâs böyle tanımlar; muhatap ise tâifenin de topluluk olmasını ister (metin).
 - **{lugat:Selef|İslâm'ın ilk nesillerinin âlimleri; sahâbe ve tâbiûn}:** İslâm'ın ilk nesillerinin âlimleri, yani sahâbe ve tâbiûndur. Cessâs onların tefsirini, kelimenin neye elverdiğine delil sayar (metin).
 - **{lugat:Sözün akışı (siyâk)|bir sözün, öncesi ve sonrasıyla birlikte gidişi}:** Bir sözün, öncesi ve sonrasıyla birlikte gidişidir. Cessâs "iki tâife"yi, devamındaki "iki kardeşiniz" sözüyle açıklar (metin).
 - **{lugat:Örf|insanların konuşmada ve işlerinde yerleşmiş alışkanlığı}:** İnsanların konuşmada ve işlerinde yerleşmiş alışkanlığıdır. Dirhem örneği buna dayanır (metin).
@@ -3117,10 +3115,10 @@ Cessâs daha önce, âhâd haberle amelin delili olarak sahâbenin iki uygulamas
 11. **Sonuç:** Sahâbînin rivayetinde, anlattığı kıssa vaktindeki yaşına itibar edilmez.
 
 ### Kilit kavramlar
-- **{lugat:Tevil|bir sözü ya da olayı zâhirinden başka bir ihtimale yorma}:** Cessâs muhatabın "başka yollardan da gelmiş olabilir" sözünü bir tevil olarak niteler ve onu nakille desteklenmeyen bir ihtimal sayar. Ona göre nakledilmemiş bir şeyi hükme sebep yapmak, bütün sünnetleri askıya alır (metin).
-- **{lugat:İlzâm|muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini gösterme}:** *Bize göre* Cessâs'ın iki cevabı da bu türdendir: Birincisi muhatabın tevilini Mâiz ve Berîre hükümlerine taşır; ikincisi aynı tevili muhatabın kendi kabul ettiği iki kişilik habere uygular.
-- **{lugat:Zabt|râvinin işittiğini doğru kavrayıp değiştirmeden aklında tutması}:** İtirazın asıl hedefi budur: Küçüğün işittiğini zabtedemeyeceği varsayılır. Cessâs zabtın ölçüsünü yaşa değil, haberin niteliğine ve rivayetin hâline bağlar: Böyle bir olayı on dört yaşındaki biri zabtedebilir; üstelik İbn Ömer onu büyüdükten sonra kesin bir dille rivayet etmiştir (metin).
-- **{lugat:Tahammül|hadisi işiterek ya da başka bir yolla alma}** ve **{lugat:Edâ|alınan hadisi başkasına rivayet etme}:** Cessâs bu iki terimi kullanmaz; fakat cevabı, işitme anı ile rivayet anını birbirinden ayırır. Hatîb el-Bağdâdî aynı ayrımı "küçükken hadis alıp büyüyünce rivayet eden" diye ifade eder (aşağıya bk.).
+- **{lugat:Tevil|bir sözü ya da olayı zâhirinden başka bir ihtimale yorma}:** Bir sözü ya da olayı zâhirinden başka bir ihtimale yormaktır. Cessâs, muhatabın "başka yollardan da gelmiş olabilir" sözünü böyle niteler ve nakille desteklenmeyen bir ihtimal sayar. Ona göre nakledilmemiş bir şeyi hükme sebep yapmak bütün sünnetleri askıya alır (metin).
+- **{lugat:İlzâm|muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini gösterme}:** Muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini göstermektir. *Bize göre* Cessâs'ın iki cevabı da bu türdendir: Birincisi muhatabın tevilini Mâiz ve Berîre hükümlerine taşır; ikincisi aynı tevili muhatabın kendi kabul ettiği iki kişilik habere uygular.
+- **{lugat:Zabt|râvinin işittiğini doğru kavrayıp değiştirmeden aklında tutması}:** Râvinin işittiğini doğru kavrayıp değiştirmeden aklında tutmasıdır. Muhatap, küçüğün işittiğini zabtedemeyeceğini varsayar. Cessâs ise ölçüyü yaşa değil, haberin niteliğine ve rivayetin hâline bağlar: Böyle bir olayı on dört yaşındaki biri zabtedebilir; üstelik İbn Ömer onu büyüdükten sonra kesin bir dille rivayet etmiştir (metin).
+- **{lugat:Tahammül|hadisi işiterek ya da başka bir yolla alma}** ve **{lugat:Edâ|alınan hadisi başkasına rivayet etme}:** Tahammül, hadisi işiterek ya da başka bir yolla almak; edâ ise alınan hadisi başkasına rivayet etmektir. Cessâs bu iki terimi kullanmaz, ama cevabı işitme anı ile rivayet anını birbirinden ayırır. Hatîb el-Bağdâdî aynı ayrımı "küçükken hadis alıp büyüyünce rivayet eden" diye ifade eder (aşağıya bk.).
 
 ### Cessâs'ın andığı genç râviler
 Cessâs'ın bu kısımda adını verdiği ve küçük yaşta işittiklerini rivayet eden sahâbîler, metindeki bilgilerle şöyledir:
@@ -3193,10 +3191,10 @@ Cessâs, âhâd haberle amel konusunda sahâbeden getirilen örneklere aynı muh
 7. **Cevap:** "Başkasından da işitmiş olabilir" ölçüsünün bozukluğu daha önce gösterilmiştir; bu ölçü muhatabın iki kişilik habere delil getirdiği her örneğe de döner: Orada da haber verenler, nazarlarında tevâtür oluşan bir topluluk olabilir. İbn Abbâs ise bunu Hz. Peygamber'den {sav} rivayet etmemiş, yalnız fetvâ vermiştir; dolayısıyla haber veren yine tek kişidir.
 
 ### Kilit kavramlar
-- **{lugat:İhtiyat|bir şeyin haram olma ihtimaline karşı ondan sakınma}:** Muhatap, Ensâr'ın davranışını vücûba değil ihtiyata hamleder. Cessâs'ın cevabı malın telefine dayanır: İçki haberden önce onların malıydı; haber onların nazarında haramlığı gerektirmeseydi onu telef etmeye koşmazlardı (metin).
-- **{lugat:Mahrec|hadisin çıkış yeri; geldiği kaynak ve yol}:** Cessâs, fakihlerin geneli bir hadisle amel edince bunun hadisin mahrecinin sahih olduğuna delâlet ettiğini söyler. Burada hadisin kabulünde ümmetin ameli bir karîne olarak kullanılır (metin).
-- **{lugat:Rivayet|bir sözü Hz. Peygamber'e ya da başka birine nispet ederek aktarma}** ve **{lugat:Fetvâ|bir müftînin kendi görüşü olarak verdiği hüküm}:** Son cevabın dayandığı ayrım budur. İbn Abbâs'ın sözü bir fetvâdır, rivayet değildir; bu yüzden Zeyd'e Hz. Peygamber'den {sav} haber veren iki kişi değil, tek kişidir.
-- **{lugat:Zan ve tahmin|delile dayanmayan ihtimal}:** Cessâs, "Ömer bunu valilerden de duymuştu" sözünü bu şekilde niteler. Ona göre haberler ancak rivayetle sabit olur; nakledilmemiş bir râvi farz edilemez (metin).
+- **{lugat:İhtiyat|bir şeyin haram olma ihtimaline karşı ondan sakınma}:** Bir şeyin haram olma ihtimaline karşı ondan sakınmaktır. Muhatap, Ensâr'ın davranışını vücûba değil ihtiyata yorar. Cessâs'ın cevabı malın telef edilmesine dayanır: İçki haberden önce onların malıydı; haber onların nazarında haramlığı gerektirmeseydi onu telef etmeye koşmazlardı (metin).
+- **{lugat:Mahrec|hadisin çıkış yeri; geldiği kaynak ve yol}:** Hadisin çıkış yeri, yani geldiği kaynak ve yoldur. Cessâs'a göre fakihlerin geneli bir hadisle amel edince, bu onun mahrecinin sahih olduğuna delâlet eder. Burada ümmetin ameli, hadisin kabulünde bir karîne olarak kullanılır (metin).
+- **{lugat:Rivayet|bir sözü Hz. Peygamber'e ya da başka birine nispet ederek aktarma}** ve **{lugat:Fetvâ|bir müftînin kendi görüşü olarak verdiği hüküm}:** Rivayet, bir sözü Hz. Peygamber'e {sav} ya da başka birine nispet ederek aktarmaktır; fetvâ ise müftînin kendi görüşü olarak verdiği hükümdür. Son cevap bu ayrıma dayanır: İbn Abbâs'ın sözü bir fetvâdır, rivayet değildir. Bu yüzden Zeyd'e Hz. Peygamber'den {sav} haber veren iki kişi değil, tek kişidir.
+- **{lugat:Zan ve tahmin|delile dayanmayan ihtimal}:** Delile dayanmayan ihtimaldir. Cessâs, "Ömer bunu valilerden de duymuştu" sözünü böyle niteler. Ona göre haberler ancak rivayetle sabit olur; nakledilmemiş bir râvi farz edilemez (metin).
 
 ### İtirazlar ve cevaplar
 | Örnek | Muhatabın itirazı | Cessâs'ın cevabı |

@@ -13,7 +13,7 @@ Cessâs babın başında söz verdiği ikinci işe geçer: iki kişinin haberini
 8. **Sonuç:** Tâife "bir kısım" demektir; tek bir kişi de topluluğun bir kısmıdır.
 
 ### Kilit kavramlar
-- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** En az üç kişilik topluluk ve onun bir parçasıdır. Cessâs böyle tanımlar; muhatap ise tâifenin de topluluk olmasını ister (metin).
+- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** Fırka en az üç kişilik topluluk, tâife onun bir parçasıdır. Cessâs böyle tanımlar; muhatap ise tâifenin de topluluk olmasını ister (metin).
 - **{lugat:Selef|İslâm'ın ilk nesillerinin âlimleri; sahâbe ve tâbiûn}:** İslâm'ın ilk nesillerinin âlimleri, yani sahâbe ve tâbiûndur. Cessâs onların tefsirini, kelimenin neye elverdiğine delil sayar (metin).
 - **{lugat:Sözün akışı (siyâk)|bir sözün, öncesi ve sonrasıyla birlikte gidişi}:** Bir sözün, öncesi ve sonrasıyla birlikte gidişidir. Cessâs "iki tâife"yi, devamındaki "iki kardeşiniz" sözüyle açıklar (metin).
 - **{lugat:Örf|insanların konuşmada ve işlerinde yerleşmiş alışkanlığı}:** İnsanların konuşmada ve işlerinde yerleşmiş alışkanlığıdır. Dirhem örneği buna dayanır (metin).

@@ -13,10 +13,10 @@ Bu kısımla birlikte haber bahsinin üçüncü babı başlar. Cessâs önce âh
 8. **Ashâbın şartı:** Bu sebeple ashâbımız, âhâd haberin insanların genel ihtiyaç duyduğu bir konuda gelmemesini şart koşmuştur. Böyle bir hükmü Peygamber'in {sav} herkese bildirmesi gerekir; bildirmişse, nakletmeyi vâcip saymaları ve umdukları sevap sebebiyle insanların onu nakletmeyi terk etmeleri mümkün değildir.
 
 ### Kilit kavramlar
-- **{lugat:Âhâd haber|tevâtür derecesine ulaşmayan, bir ya da birkaç kişinin naklettiği haber}:** Cessâs'ta âhâd haber, sırf sayıyla değil, verdiği sonuçla tanımlanır: Delille bilgi verebilir, yalnız amel gerektirebilir ya da hiçbirini gerektirmeyebilir (metin).
-- **{lugat:Kesbî bilgi|nazar ve istidlâlle kazanılan bilgi}:** Peygamber'in haberinin doğruluğu bu türdendir. Cessâs bunu, aynı haberi işiten herkesin aynı bilgiye ulaşmamasıyla ispat eder; zarûrî bilgide ise işitenler eşittir (metin).
-- **{lugat:Tasdik|bir haberin doğru olduğunu onaylama}:** Peygamber'in, Kur'ân'ın ya da icmâın bir haberi onaylaması, o habere tek başına sahip olmadığı kesinliği kazandırır (metin).
-- **{lugat:Genel ihtiyaç|herkesin karşılaştığı ve hükmünü bilmeye muhtaç olduğu durum}:** Metindeki حاجة عامة ifadesinin karşılığıdır. Sonraki usûlde bu mesele "umûmü'l-belvâ" (عموم البلوى) adıyla tartışılır.
+- **{lugat:Âhâd haber|tevâtür derecesine ulaşmayan, bir ya da birkaç kişinin naklettiği haber}:** Tevâtür derecesine ulaşmayan, bir ya da birkaç kişinin naklettiği haberdir. Cessâs onu sırf sayıyla değil, verdiği sonuçla tanımlar: Delille bilgi verebilir, yalnız amel gerektirebilir ya da hiçbirini gerektirmeyebilir (metin).
+- **{lugat:Kesbî bilgi|nazar ve istidlâlle kazanılan bilgi}:** Nazar ve istidlâlle kazanılan bilgidir. Peygamber'in {sav} haberinin doğruluğu bu yolla bilinir. Cessâs bunu, aynı haberi işiten herkesin aynı bilgiye ulaşmamasıyla ispat eder; zarûrî bilgide ise işitenler eşittir (metin).
+- **{lugat:Tasdik|bir haberin doğru olduğunu onaylama}:** Bir haberin doğru olduğunu onaylamaktır. Peygamber'in {sav}, Kur'ân'ın ya da icmâın onayı, habere tek başına sahip olmadığı kesinliği kazandırır (metin).
+- **{lugat:Genel ihtiyaç|herkesin karşılaştığı ve hükmünü bilmeye muhtaç olduğu durum}:** Herkesin karşılaştığı ve hükmünü bilmeye muhtaç olduğu durumdur; metindeki حاجة عامة ifadesinin karşılığıdır. Sonraki usûlde bu mesele "umûmü'l-belvâ" (عموم البلوى) adıyla tartışılır.
 
 ### Cessâs ile Gazâlî: Doğruluğu bilinen haberler
 | Cessâs | Gazâlî | Ortak gerekçe |

@@ -104,7 +104,7 @@ Ağır metin karşılıklı sayfada lafzî kalır. Okuyucu metni yine de takip e
 **Sabit şablon** (her izahta aynı sıra, `###` başlıklarla):
 1. **Ne yapıyor?** Bölümün amacı, iki üç cümle.
 2. **Akış:** Delilin ya da taksimin adımları, numaralı liste.
-3. **Kilit kavramlar:** Her madde `**{lugat:Terim|kısa tanım}:** satır içi açıklama` biçiminde yazılır. Lügat işareti metinde yalnız kelimeyi gösterir. Bu yüzden açıklama satır içinde ayrıca yazılmalıdır. Künyeye `lugatce_baslik: "Terimler Sözlüğü"` konursa terimler kitap sonunda toplanır.
+3. **Kilit kavramlar:** Her madde `**{lugat:Terim|kısa tanım}:** satır içi açıklama` biçiminde yazılır. Lügat işareti metinde yalnız kelimeyi gösterir. Bu yüzden tanım maddenin ilk cümlesinde ayrıca yazılır; `denetle` ilk cümlesinde tanım bulamadığı maddeyi bildirir. Sonraki cümleler kavramın bu metindeki yerini söyler. Künyeye `lugatce_baslik: "Terimler Sözlüğü"` konursa terimler kitap sonunda toplanır.
 4. **Neden önemli?** Sonraki âlimlerin bu yeri nasıl okuduğu. Her söz kaynağıyla birlikte verilir.
 
 **İlkeler:**

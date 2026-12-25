@@ -11,9 +11,9 @@
 6. **İtiraz: Sakınmak, haberi tevâtürle bilinceye kadar araştırmaktır.** Cevap: O zaman uyarının varlığı ile yokluğu bir olur; kendisine hiçbir şey rivayet edilmemiş birine "haberleri araştır" demekten farkı kalmaz. Uyarıyı faydasız bırakan açıklama geçersizdir.
 
 ### Kilit kavramlar
-- **{lugat:Şahitliğin edâsı|şahidin bildiğini hâkim huzurunda söylemesi}:** Cessâs şahidin iki kez çağrıldığını söyler: önce belgeye şahit yazılmak, sonra hâkimin huzurunda şahitlik etmek için (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
-- **{lugat:Farz-ı kifâye|bir kısım insanın yerine getirmesiyle ötekilerden düşen farz}:** Cessâs şahitliği üstlenmeyi de edâ etmeyi de cihad ve cenaze namazı gibi farz-ı kifâye sayar (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
-- **{lugat:Sakınma (hazer)|zarar verecek bir şeyden korunma}:** Tanım Râzî'nindir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 360).
+- **{lugat:Şahitliğin edâsı|şahidin bildiğini hâkim huzurunda söylemesi}:** Şahidin, bildiğini hâkimin huzurunda söylemesidir. Cessâs şahidin iki kez çağrıldığını söyler: önce belgeye şahit yazılmak, sonra hâkimin huzurunda şahitlik etmek için (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
+- **{lugat:Farz-ı kifâye|bir kısım insanın yerine getirmesiyle ötekilerden düşen farz}:** Bir kısım insan yerine getirince ötekilerden düşen farzdır. Cessâs şahitliği üstlenmeyi de edâ etmeyi de cihad ve cenaze namazı gibi farz-ı kifâye sayar (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
+- **{lugat:Sakınma (hazer)|zarar verecek bir şeyden korunma}:** Zarar verecek bir şeyden korunmaktır. Tanım Râzî'nindir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 360).
 
 ### Haber ile şahitlik
 | | Dinî haber | Şahitlik |

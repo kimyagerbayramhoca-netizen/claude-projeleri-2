@@ -14,9 +14,9 @@ Cessâs, Kur'ân'dan ve sünnetten sonra icmâa geçer. Ona göre sahâbe ve onl
 9. **Îsâ b. Ebân'ın son delili:** Kadınlar, kendilerine has bir işin hükmünü kocalarının ya da yakınlarının Peygamber'e {sav} sorup getirdiği haberden öğrenirdi. Peygamber {sav} onları bunun için huzuruna gelmekle yükümlü tutmazdı.
 
 ### Kilit kavramlar
-- **{lugat:Sadr-ı evvel|İslâm'ın ilk nesli; sahâbe}:** Cessâs onların ardından sonraki nesilleri de sayar. Böylece delil yalnız sahâbeye değil, onları izleyenlere de dayanır.
-- **{lugat:Muhâbere|tarlayı ya da bahçeyi, çıkacak ürünün bir payı karşılığında birine işletme}:** Cessâs, dilci İbnü'l-A'râbî'nin bu kelimeyi Hayber'e bağladığını nakleder. Peygamber'in {sav} Hayber halkıyla anlaşması daha çok hurmalıklar üzerine olduğundan, kelimenin yalnız tarlayı değil bahçeyi de kapsadığını söyler (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 418–419).
-- **{lugat:Cenin diyeti|ana karnındaki çocuğun ölümüne sebep olanın ödediği bedel}:** Hadislerde buna gurre denir: bir köle ya da bir câriye [Müslim, no. 1683].
+- **{lugat:Sadr-ı evvel|İslâm'ın ilk nesli; sahâbe}:** İslâm'ın ilk nesli, yani sahâbedir. Cessâs onların ardından sonraki nesilleri de sayar. Böylece delil yalnız sahâbeye değil, onları izleyenlere de dayanır.
+- **{lugat:Muhâbere|tarlayı ya da bahçeyi, çıkacak ürünün bir payı karşılığında işletmesi için birine verme}:** Tarlayı ya da bahçeyi, çıkacak ürünün bir payı karşılığında işletmesi için birine vermektir. Cessâs, dilci İbnü'l-A'râbî'nin bu kelimeyi Hayber'e bağladığını nakleder. Peygamber'in {sav} Hayber halkıyla anlaşması daha çok hurmalıklar üzerine olduğundan, kelimenin yalnız tarlayı değil bahçeyi de kapsadığını söyler (Cessâs, *Şerhu Muhtasari't-Tahâvî*, III, 418–419).
+- **{lugat:Cenin diyeti|ana karnındaki çocuğun ölümüne sebep olanın ödediği bedel}:** Ana karnındaki çocuğun ölümüne sebep olanın ödediği bedeldir. Hadislerde buna gurre denir: bir köle ya da bir câriye [Müslim, no. 1683].
 
 ### Haber gelince ne değişti?
 | Kim? | Haberi veren | Haberden önce | Haberden sonra |

@@ -14,10 +14,10 @@ Cessâs, ilk babda görüşlerini aktardığı ve hiçbir haberden bilgi hâsıl
 9. **Doğru ile yalanın farkı:** Doğru haberde topluluğu bir araya getiren bir sebep vardır: olayı görmüş olmaları ve büyük olayları gizlemenin tabiatlarına ağır gelmesi. Yalanda böyle ortak bir sebep yoktur. Böylece haberler yoluyla hüccet ulaşacağı yere ulaşır.
 
 ### Kilit kavramlar
-- **{lugat:mükâbere}:** Cessâs'a göre zarûrî bilginin inkârı bir delil eksikliği değil, bir inattır. Bu yüzden ona istidlâlle değil, inkâr ettiği şeyin herkesin bildiği şeyler türünden olduğunu göstererek cevap verilir (metin).
-- **{lugat:Âdet|Allah'ın varlıklarda cârî kıldığı ve aksi beklenmeyen düzen}:** Cessâs'ın tevâtür açıklamasının merkezindeki kavramdır. Topluluğun yalan üzerinde birleşemeyişi aklî bir imkânsızlık olarak değil, Allah'ın insanların tabiatlarında cârî kıldığı bir âdet olarak sunulur (metin).
-- **{lugat:Sebep ve illet|bir haberin nakline çağıran ve onu tetikleyen etken}:** Haber, ancak onu nakletmeye çağıran bir sebep bulunduğunda nakledilir. Doğru haberde bu sebep ortaktır (görmüş olmak); yalanda ise her kişinin sebebi ayrıdır. Cessâs'ın doğru ile yalan arasında kurduğu asimetri buna dayanır (metin).
-- **{lugat:Zannın ağır basması ve gönlün yatışması|kesinliğe ulaşmayan güçlü kanaat}:** İnkârcının tevâtür bilgisini indirgemek istediği hâldir. Cessâs bu iddiayı burada kısaca cevaplar; gönül yatışmasının bilgi olmadığı meselesi ileride ayrı bir başlıkta ele alınır.
+- **{lugat:mükâbere}:** Bilinen bir gerçeği inatla inkâr etmektir. Cessâs'a göre zarûrî bilgiyi inkâr edenin eksiği delil değildir; inat etmektedir. Bu yüzden ona istidlâlle değil, inkâr ettiği şeyin herkesin bildiği şeylerden olduğu gösterilerek cevap verilir (metin).
+- **{lugat:Âdet|Allah'ın varlıklarda cârî kıldığı ve aksi beklenmeyen düzen}:** Allah'ın varlıklarda cârî kıldığı ve aksi beklenmeyen düzendir. Cessâs tevâtürü bununla açıklar: Topluluğun yalan üzerinde birleşemeyişi aklî bir imkânsızlık değildir; Allah'ın insanların tabiatında cârî kıldığı bir âdettir (metin).
+- **{lugat:Sebep ve illet|bir haberin nakline çağıran ve onu tetikleyen etken}:** Bir haberin nakline çağıran ve onu tetikleyen etkendir. Doğru haberde bu sebep ortaktır: Hepsi olayı görmüştür. Yalanda ise her kişinin sebebi ayrıdır. Cessâs'ın doğru ile yalan arasında gördüğü fark buna dayanır (metin).
+- **{lugat:Zannın ağır basması ve gönlün yatışması|kesinliğe ulaşmayan güçlü kanaat}:** Kesinliğe ulaşmayan güçlü kanaattir. İnkârcı, tevâtürden doğan bilgiyi buna indirmek ister. Cessâs burada kısaca cevap verir; gönül yatışmasının bilgi olmadığını ileride ayrı bir başlıkta ele alacaktır.
 
 ### İtirazlar ve cevaplar
 | İnkârcının iddiası | Cessâs'ın cevabı |
