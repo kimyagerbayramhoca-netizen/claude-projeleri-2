@@ -198,7 +198,7 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 | `{ayet:2:255}` | Âyetin tamamı, satır içinde ﴿ … ﴾, Mushaf hattıyla |
 | `{ayet:67:2@5-8}` | Âyetin 5-8. kelimeleri |
 | `{ayet:2:255\|اللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ}` | Elle verilen parça (Mushaf metninde var mı diye denetlenir) |
-| `{ar:بسم الله}` | Satır içi Arapça (Amiri) |
+| `{ar:بسم الله}` | Satır içi Arapça (Amiri). Düz yazılan Arapça da kendiliğinden tanınır; ibare, içindeki parantez, köşeli ayraç ve üç noktayla tek parça dizilir |
 | `{kuran:…}` | Atıfsız Kur'ân ibaresi (denetlenmez; mümkünse `{ayet:…}` kullan) |
 | `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
 | `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rama}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (r.anhümâ) (rh.a.) (c.c.) — biçimi künyeden |

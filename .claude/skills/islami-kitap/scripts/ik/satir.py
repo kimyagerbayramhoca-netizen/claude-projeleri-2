@@ -26,7 +26,37 @@ def tr_sira(s: str) -> str:
                                               "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""}))
 
 AR = "\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF"
-AR_KOSU = re.compile(rf"[{AR}](?:[{AR}\s\u200c\u200f،؛؟.!:«»\-]*[{AR}])?")
+_AR_ARA = rf"{AR}\s\u200c\u200f،؛؟.!:«»\-"
+AR_KOSU = re.compile(rf"[{AR}](?:[{_AR_ARA}]*[{AR}])?")
+AR_IBARE = re.compile(rf"(?:(?<![^\s\"“])…\s*)?[(\[]?[{AR}](?:[{_AR_ARA}()\[\]…]*[{AR}])?[)\]]?(?:\s*…(?=[\"”]))?")
+_ES = {")": "(", "]": "["}
+
+
+def _denk(k: str) -> bool:
+    """Ayraçların hepsi eşli mi?"""
+    yigin = []
+    for h in k:
+        if h in "([":
+            yigin.append(h)
+        elif h in _ES and (not yigin or yigin.pop() != _ES[h]):
+            return False
+    return not yigin
+
+
+def ar_ibareleri(s: str):
+    """Satırdaki Arapça ibarelerin (baş, son) yerleri. İbare, içindeki parantez, köşeli ayraç ve üç noktayla bir bütündür:
+    parçalara bölünürse Türkçe satırda parçalar soldan sağa sıralanır ve ibare ters okunur. Bütünü saran ayraç dışarıda
+    kalır; eşi olmayan ayraç varsa ibare ayraçlardan bölünür."""
+    for m in AR_IBARE.finditer(s):
+        bas, son = m.span()
+        if s[bas] in "([" and (s[son - 1] in _ES and _denk(s[bas + 1:son - 1]) or not _denk(s[bas:son]) and _denk(s[bas + 1:son])):
+            bas += 1
+        if s[son - 1] in _ES and not _denk(s[bas:son]):
+            son -= 1
+        if _denk(s[bas:son]):
+            yield bas, son
+        else:
+            yield from (k.span() for k in AR_KOSU.finditer(s, bas, son))
 
 
 def tipografi(s: str) -> str:
@@ -51,11 +81,11 @@ def _ar_bol(s, b, i, cikti, bitisik=False):
     son = 0
     if bitisik and s.startswith('"'):
         s = "”" + s[1:]
-    for m in AR_KOSU.finditer(s):
-        if m.start() > son:
-            cikti.append({"t": "yazi", "s": tipografi(s[son:m.start()]), "b": b, "i": i})
-        cikti.append({"t": "ar", "s": m.group(0), "b": b, "i": False})
-        son = m.end()
+    for bas, bit in ar_ibareleri(s):
+        if bas > son:
+            cikti.append({"t": "yazi", "s": tipografi(s[son:bas]), "b": b, "i": i})
+        cikti.append({"t": "ar", "s": s[bas:bit], "b": b, "i": False})
+        son = bit
         if s[son:son + 1] == '"':  # Arapça kelimeye bitişik tırnak kapanıştır
             s = s[:son] + "”" + s[son + 1:]
     if son < len(s):
