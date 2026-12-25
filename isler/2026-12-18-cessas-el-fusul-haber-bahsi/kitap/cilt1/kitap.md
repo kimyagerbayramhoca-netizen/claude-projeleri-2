@@ -108,6 +108,59 @@ Nazzâm (ö. 221-229/836-844 arasında) da şöyle demiştir: Haber-i vâhidde (
 Doğru yol, önce fakihlerin mezheplerine göre haberlerin türlerini ve mertebelerini ve bu konuda {lugat:ashâbımız|Cessâs'ın dilinde Hanefî mezhebinin imamları}ın görüşlerinden bizce [onlara ait olduğu] sabit olanı zikretmek, sonra da bunlara muhalif olan ve bunların dışına çıkan görüşlerin bozukluğunu göstermektir.
 :::
 
+::: izah Haber Bahsine Giriş: Aykırı Görüşler
+### Ne yapıyor?
+Cessâs haber bahsine, haberden bilgi elde edilip edilemeyeceği hakkındaki aykırı görüşleri sıralayarak girer. Bir kısmı Müslüman olmayanların, bir kısmı Müslümanlar içinde ümmetin genelinden ayrılanların görüşüdür. Burada hiçbirine cevap vermez, yalnız ne dediklerini bildirir. Sonunda yolunu çizer: Önce fakihlere ve Hanefî imamlara göre haberin türlerini anlatacak, sonra bu görüşlerin bozukluğunu gösterecektir.
+
+### Akış
+1. **Giriş:** İlim ehli bu konuda hem dine muhalif olanlara hem de ümmetin çoğunluğundan ayrılanlara karşı yeterince söz söylemiştir. Cessâs ana hatları verecek, ardından fakihlerin ihtilaf ettiği alt meselelere geçecektir.
+2. **Haberi kökten reddedenler:** Hiçbir haberin sahih olmadığını ve hiçbirinden bilgi hâsıl olmadığını söylerler.
+3. **Yahudiler:** Yalnız içinde ihtilaf bulunmayan haberi kabul ederler.
+4. **Haber verende özel vasıf arayanlar:** Bir grup, haber verenin masum olmasını şart koşar. Başka bir grup, haber verenlerin âdil ve Allah'ın velîsi olmasını ister; bunlar belirli kişiler değildir.
+5. **Ebü'l-Hüzeyl:** Dört ve daha az kişinin haberiyle bir şey bilinmez. Dörtten fazlasından yirmiye kadar olanlarınkiyle bilinebilir de bilinmeyebilir de. İçi dışı bir olan yirmi velînin haberi ise kesin bilgi verir.
+6. **Nazzâm:** Tek kişi gözüyle gördüğünü haber verir, sebepler de habere eşlik ederse, dinleyen onu zarûrî olarak bilir.
+7. **Başka sayılar:** On iki ve yetmiş kişiyi şart koşanlar.
+8. **Hüküm ve plan:** Bu görüşlerin bir kısmı Müslümanların görüşlerinin dışındadır, bir kısmı ümmetin tamamına aykırıdır. Doğru yol, haberin türlerinden ve mertebelerinden başlamaktır.
+
+### Kilit kavramlar
+- **{lugat:Haber|doğru ya da yalan olma ihtimali taşıyan söz}:** Doğru ya da yalan olma ihtimali taşıyan sözdür (Hatîb el-Bağdâdî, *el-Kifâye*, s. 16). Cessâs burada tarif vermez, doğrudan haberin bilgi verip vermediği sorusuna geçer.
+- **{lugat:Zarûrî bilgi|kişinin şüphe ve tereddütle kendinden uzaklaştıramadığı bilgi}:** Kişinin şüphe ve tereddütle kendinden uzaklaştıramadığı bilgidir (Şîrâzî, *el-Lüma'*, s. 71). Nazzâm'ın "bilmeye zorunlu olarak sevk edilir" sözü bunu anlatır: Dinleyen, bilip bilmemekte serbest değildir.
+- **Şüzûz:** Ümmetin genelinin yolundan ayrılan aykırı görüştür. Cessâs listedeki görüşlerin bir kısmını bu adla anar. Öteki kısım zaten Müslümanların görüşlerinin dışındadır.
+- **Ashâbımız:** Cessâs'ın dilinde Hanefî mezhebinin imamlarıdır. Nitekim icmâ bahsinde "ashâbımızın ve fakihlerin genelinin mezhebi"ni verir, sonra Muhammed b. el-Hasan'dan nakil yapar (Cessâs, *el-Fusûl fi'l-usûl*, III, 271).
+
+### Hangi görüşe nerede cevap verilir?
+| Görüş | Bilgi neye bağlı? | Cevabın yeri |
+|---|---|---|
+| Haberi kökten reddedenler | Haber hiç bilgi vermez | "Haberden Bilgi Çıkmayacağını Söyleyenlere Cevap" |
+| Yahudiler | Haberde ihtilaf bulunmamasına | "İhtilaflı Haberleri Reddedenlere Cevap" |
+| Masum şartını koyanlar | Haber verenin masum olmasına | "Haberin Ancak Masumun Sözüyle Bilineceğini Söyleyenlere Cevap" |
+| Velî şartını koyanlar | Haber verenlerin velî olmasına | İkinci babda ayrı bir cevap yoktur |
+| Ebü'l-Hüzeyl | Sayıya ve velîliğe | Dört için "Tevâtürde Sayı Meselesi", yirmi için "Gönül Yatışması Bilgi Değildir" |
+| Nazzâm | Görmeye ve eşlik eden sebeplere | "Haberde Sayı Sınırı Yoktur" ve "Gönül Yatışması Bilgi Değildir" |
+| On iki ve yetmiş diyenler | Sayıya | "Gönül Yatışması Bilgi Değildir" |
+
+Cevapların hepsi ikinci babdadır. Cessâs orada Ebü'l-Hüzeyl'in ve Nazzâm'ın adını anmaz, yalnız görüşü ele alır. Sıra da listedeki sıra değildir: Önce haberi kökten reddedenlere, sonra sayı ve tek kişi meselesine, en sonda ihtilaflı haber ile masum şartına cevap verir.
+
+### Neden önemli?
+**Görüşler neye bakarak ayrılıyor?** *Bize göre* listedekiler aynı soruya verilmiş ayrı cevaplardır: Haber ne zaman bilgi verir? Yahudiler haberin kendisine bakar, ihtilaf bulunmasın ister. Masum ve velî şartını koyanlar haber verene, on iki ve yetmiş diyenler sayıya, Nazzâm habere eşlik eden sebeplere bakar. Ebü'l-Hüzeyl iki ölçüyü birleştirir: sayı ve velîlik. Cessâs'ın kendi ölçüsü bunların hiçbiri değildir. Ona göre mütevâtir, çokluğu sebebiyle asılsız bir haberi uydurmakta âdeten birleşemeyecek ve anlaşamayacak bir topluluğun naklettiği haberdir (Cessâs, *el-Fusûl fi'l-usûl*, III, 37).
+
+**Haberi kökten reddedenler kimdir?** Cessâs bu grubun adını vermez. Sonrakiler verir, ama aynı adı vermezler. Şîrâzî, hiçbir haberle bilgi hâsıl olmayacağı görüşünü Berâhime'ye nispet eder ve "Bu cehalettir" der (Şîrâzî, *el-Lüma'*, s. 71). Râzî ise Sümeniyye'yi anar ve onlardan iki görüş nakleder: Bir kısmına göre tevâtür, zamanımızdaki şeyler hakkında kesin bilgi değil güçlü zan verir. Bir kısmı bunlarda bilgiyi kabul eder, geçmiş asırlara dair haberde kabul etmez (Fahreddin er-Râzî, *el-Mahsûl*, IV, 228). Serahsî bu sözün, "peygamberlerin risaletini inkâr edenlerden bir grubun" sözü olduğunu söyler (Serahsî, *Usûl*, I, 283). Şehristânî de Berâhime'yi nübüvveti kökten reddetmeleriyle tanıtır (Şehristânî, *el-Milel ve'n-nihal*, III, 95). *Bize göre* Serahsî'nin sözü bu inkârın nereye vardığını gösterir: Haber hiç bilgi vermezse, peygamberlerin haberi de bize bilgi olarak ulaşmaz.
+
+**İnsan doğduğunu nereden bilir?** Serahsî'nin bu gruba cevabı kısadır: Bunu söyleyen, kendini, dinini, anasını ve babasını tanımadığını iddia etmiş olur. İnsan kendisinin doğmuş olduğunu haberle bilir; çocuğunun doğduğunu gözüyle görüp bildiği gibi (Serahsî, *Usûl*, I, 283). Cessâs da cevabında benzer bir yol tutacak, göğün bizden önce var olduğunu haberden başka bir yolla bilmediğimizi hatırlatacaktır.
+
+**"Birleştiğimiz haber" delili.** Yahudilerin ölçüsü bir tartışma usulüne dayanır. Safedî, Ebü'l-Hüzeyl'in on beş yaşındayken Basra'ya gelen bir Yahudi ile tartışmasını onun ağzından nakleder. Yahudi şöyle derdi: "Mûsâ'nın nübüvvetinde birleştik. Muhammed'in nübüvvetini bize ispat edin ki onu da kabul edelim." Ebü'l-Hüzeyl'in cevabı, ittifakın kendisini sorgular: Muhammed'i {sav} haber veren Mûsâ'yı kabul ederim, onu haber vermeyen bir Mûsâ'yı ise tanımam (Safedî, *Nektü'l-himyân*, s. 264–265). *Bize göre* bu konuşma, "ihtilafsız haber" ölçüsünün neye yaradığını gösterir: Herkesin kabul ettiğini delil sayar, ihtilaflı olanı baştan dışarıda bırakır.
+
+**Belirli olmayan velîler.** Cessâs bu şartı sahibini söylemeden anar. Şehristânî'nin Ka'bî'den naklettiğine göre Ebü'l-Hüzeyl de yeryüzünde her zaman masum, yalan söylemeyen bir velîler topluluğu bulunduğunu, hüccetin tevâtür değil onlar olduğunu söylemiştir (Şehristânî, *el-Milel ve'n-nihal*, I, 53). *Bize göre* listedeki velîlik şartı ile yirmi kişilik şart bu yüzden birbirine yakındır.
+
+**Dayı ile yeğen iki uçta.** Nazzâm, Ebü'l-Hüzeyl'in kız kardeşinin oğludur (Safedî, *el-Vâfî bi'l-vefeyât*, VI, 12). Haber meselesinde ise dayı yirmi kişi ister, yeğen tek kişiyi yeterli bulabilir. Abdülkâhir el-Bağdâdî, Ebü'l-Hüzeyl'in yirmi için Enfâl 8/65'e dayandığını aktarır ve delili ona çevirir: O vakit tek Müslüman on müşrikle savaşabiliyordu. Savaşabilmek hüccet olmayı gösteriyorsa, tek kişinin haberi de bilgi veren bir hüccet olmalıdır (Bağdâdî, *el-Fark beyne'l-firak*, s. 109–110). Cessâs'ın yirmi sayısına ileride vereceği cevap daha sadedir: Cihad bir ve iki kişiye de gerekli olabilir, bu emrin haberle ilgisi yoktur.
+
+**Nazzâm'da ölçü sayı değildir.** Bağdâdî, Nazzâm'a yan yana iki görüş nispet eder: Sayılamayacak kadar çok, himmetleri ve sebepleri farklı kimselerin naklettiği haber bile yalan olabilir. Buna karşılık âhâd haberlerin bir kısmı zarûrî bilgi verir (Bağdâdî, *el-Fark beyne'l-firak*, s. 128). *Bize göre* iki söz birbirini tamamlar: Bilgiyi doğuran sayı değil, habere eşlik eden sebeplerdir. Serahsî, Nazzâm'ın örneğini de nakleder: Bir kapının önünden geçen kişi ölü yıkama izlerini görür, evden çıkan yaşlı kadının "Falan öldü" dediğini işitir ve ölümü zarûrî olarak bilir (Serahsî, *Usûl*, I, 330). Cessâs bu örneğin benzerini ileride, sahibini söylemeden bir itiraz olarak getirecek ve gönül yatışması ile bilgi arasındaki farka dayanarak cevaplayacaktır. Mâzerî de Nazzâm'dan iki nakil bulunduğunu söyler: Biri kayıtsızdır, öteki "karîne eklenirse" kaydını taşır. Cüveynî ikincisini Nazzâm'a daha uygun bulmuştur (Mâzerî, *Îzâhu'l-Mahsûl*, s. 424). Cessâs'ın nakli de bu ikincisine uyar.
+
+::: not Sıradaki kısım
+Cessâs haberlerin türlerini, Îsâ b. Ebân'ın Bişr el-Merîsî'ye reddiyesindeki taksimi özetleyerek vermeye başlayacak.
+:::
+:::
+
 [^okuma1]: "وليسوا بأعيانهم" — "bunlar belirli kişiler değildir" diye okundu; masumun belirli bir kişi olduğu önceki görüşten ayırmak için söylendiği düşünüldü. "Kendi şahıslarıyla değil" anlamı da muhtemel.
 
 [^okuma2]: "ومتى علمه اضطرارا عند مقاربة أسبابه": "متى" cevapsız görünüyor; "onu zarûrî olarak bildiği an, sebeplerinin yanında bulunduğu andır" diye isim cümlesi olarak da okunabilir. İki okuma da aynı anlama çıkar; tercüme bu anlama göre yapıldı. Ebû Ya'lâ'nın naklindeki "إذا قارنه أمارة" ile örtüşür. "علمه" fiilinin öznesi haber veren de olabilir; o takdirde söz, haber verenin haber verdiği şeyi zarûrî olarak bilmesini ikinci bir şart yapar (krş. III, 53'teki "إذَا كَانَ الْمُخْبِرُ قَدْ عَلِمَ مَا أَخْبَرَ عَنْهُ بِاضْطِرَارٍ").
@@ -121,36 +174,6 @@ Doğru yol, önce fakihlerin mezheplerine göre haberlerin türlerini ve mertebe
 [^nazzam]: Kādî Ebû Ya'lâ, Nazzâm'ın görüşünü şöyle aktarır: "Haber-i vâhid, kendisine bir alâmet (emâre) eşlik ettiğinde zarûrî bilgi gerektirebilir." Bk. Ebû Ya'lâ, *el-Udde fî usûli'l-fıkh*, III, 901.
 
 [^sayi]: Ebû İshâk eş-Şîrâzî de tevâtür sayısını on iki, yetmiş, üç yüz ve daha fazla kişiyle sınırlayan görüşleri sahiplerini anmadan aktarır ve "bilginin hâsıl olması bunlardan hiçbirine bağlı değildir" diyerek hepsini reddeder. Bk. Şîrâzî, *el-Lüma' fî usûli'l-fıkh*, s. 72.
-
-::: izah Haber Bahsine Giriş: Aykırı Görüşler
-### Ne yapıyor?
-Cessâs haber bahsine, haberlerden bilgi elde edilip edilemeyeceği konusunda ileri sürülmüş görüşleri sıralayarak girer. Bu görüşlerin bir kısmını İslâm dışından, bir kısmını Müslümanlar içinden aykırı düşenlerden aktarır. Sonunda bundan sonra izleyeceği yolu bildirir: önce fakihlere ve Hanefî imamlara göre haberin türlerini verecek, sonra aykırı görüşleri çürütecektir.
-
-### Akış
-1. Giriş: Konu öteden beri konuşulmuştur; Cessâs önce ana hatları, sonra fakihlerin ihtilaf ettiği alt meseleleri ele alacaktır.
-2. Hiçbir haberden bilgi çıkmayacağını söyleyen grup.
-3. Yahudiler: yalnız içinde ihtilaf bulunmayan haberi kabul ederler.
-4. Haberin, ancak masum bir haber vericiden gelirse bilineceğini söyleyenler.
-5. Haber verenlerin âdil ve Allah'ın velîleri olmasını şart koşanlar; bunlar belirli kişiler değildir.
-6. Ebü'l-Hüzeyl: dört ve daha az kişinin haberi hiç bilgi vermez; dörtten yirmiye kadar bilgi verebilir de vermeyebilir de; zâhiri ve bâtını bir olan yirmi velî kesin bilgi verir.
-7. Nazzâm: gözle görülen bir şeyi haber veren tek kişinin haberi, sebepleri eşlik edince zarûrî bilgi verir.
-8. On iki ve yetmiş sayısını şart koşanlar.
-9. Hüküm: Bu görüşlerin bir kısmı millet dışı, bir kısmı ümmete aykırıdır. Doğru yol, fakihlerin ve Hanefî imamların görüşünden başlamaktır.
-
-### Kilit kavramlar
-- **{lugat:Haber|doğru ya da yalan olma ihtimali taşıyan söz}:** Hatîb el-Bağdâdî haberi "doğruluğun ya da yalanın girmesi mümkün olan söz" diye tarif eder ve tevâtür haberi ile âhâd haberi diye iki kısma ayırır (Hatîb el-Bağdâdî, *el-Kifâye*, s. 16).
-- **{lugat:Zarûrî bilgi|kişinin şüphe ve tereddütle kendinden uzaklaştıramadığı bilgi}:** Şîrâzî, tevâtürle hâsıl olan bilginin zarûrî olduğunu söyler; gerekçesi, bu bilginin kişinin kendinden şüphe ve tereddütle uzaklaştırılamamasıdır (Şîrâzî, *el-Lüma'*, s. 71).
-- **Ashâbımız:** Cessâs "ashâbımız" derken Hanefî imamları kasteder. Nitekim icmâ bahsinde "ashâbımızın ve fakihlerin genelinin mezhebi"ni verdikten sonra Muhammed b. el-Hasan'dan nakil yapar (Cessâs, *el-Fusûl fi'l-usûl*, III, 271).
-
-### Neden önemli?
-Cessâs'ın kısaca andığı görüşler, sonraki makâlât ve usûl eserlerinde daha ayrıntılı yer alır. Abdülkâhir el-Bağdâdî, Ebü'l-Hüzeyl'in yirmi kişilik şartını onun "rezaletleri" arasında sayar ve bu şartla şer'î hükümlere dair haberleri işlevsiz bırakmak istediğini söyler (Bağdâdî, *el-Fark beyne'l-firak*, s. 109–110). Şehristânî ise Ka'bî'den, Ebü'l-Hüzeyl'in hücceti tevâtürde değil, yeryüzünden eksik olmayan masum velîler topluluğunda gördüğünü nakleder (Şehristânî, *el-Milel ve'n-nihal*, I, 53). Bize göre bu nakil, Cessâs'ın beşinci sırada adını vermeden andığı "belirli olmayan âdil velîler" görüşüyle örtüşmektedir.
-
-Nazzâm'ın görüşü sonraki usûl eserlerinde de anılır: Kādî Ebû Ya'lâ, bilgi veren dört tür âhâd haberinden elde edilen bilginin nazar ve istidlâlle kazanıldığını söyler, ardından Nazzâm'ın "emâre eşlik edince zarûrî bilgi" görüşünü aktarır ve kendi delilini getirir (Ebû Ya'lâ, *el-Udde*, III, 901). Şîrâzî ise hiçbir haberden bilgi çıkmayacağı görüşünü Berâhime'ye nispet eder ve bunu "cehalet" diye niteler (Şîrâzî, *el-Lüma'*, s. 71).
-
-::: not Sıradaki kısım
-Cessâs haberlerin türlerini, Îsâ b. Ebân'ın Bişr el-Merîsî'ye reddiyesindeki taksimi özetleyerek vermeye başlayacak.
-:::
-:::
 
 # İKİNCİ BAB | Haberlerin Türleri, Mertebeleri ve Hükümleri
 
@@ -204,6 +227,54 @@ Peygamber'in {sav} haber verdiği ve çokluğu herkesçe bilinen benzeri şeyler
 Yine bunun benzeri olarak zikrettiği şudur: Cuma günü insanları [cuma] toplantısının yolundan dönerken görsek,[^cami] önlerine çıkıp nereden geldiklerini sorsak, onlar da "Câmiden geliyoruz, namazı kıldık" deseler; bazılarının kendisi hakkında verdiği haberde yalan söylemesi mümkün olmakla birlikte, haberlerinin doğruyu ihtiva ettiğini zarûrî olarak biliriz. Aynı şekilde hacılar kafilesi Mekke yolundan dönerken önlerine çıkıp onlara sorsak, onlar da "Haccettik ve Arafat'ta vakfe yaptık" deseler; bazılarının kendisi hakkında verdiği haberde yalancı olması mümkün olmakla birlikte, haberlerinin doğruyu ihtiva ettiğini zarûrî olarak biliriz.
 :::
 
+::: izah Îsâ b. Ebân'ın Taksimi ve Tevâtür
+### Ne yapıyor?
+Cessâs haberin türlerini anlatmaya kendi cümleleriyle değil, Îsâ b. Ebân'ın Bişr el-Merîsî'ye yazdığı reddiyeyi özetleyerek başlar. Îsâ haberleri üçe ayırır: doğruluğu kesin bilinen, yalanı kesin bilinen ve ikisi de mümkün olan. Bu kısımda yalnız birincisi işlenir. Tevâtürle gelen haber buradadır; Kur'ân'ın ve Peygamber'in {sav} verip de haber verildiği gibi gerçekleşen gelecek haberleri de buradadır.
+
+### Akış
+1. **Kaynak ve yöntem:** Cessâs, Îsâ'nın lafzını değil anlamını, ihtiyaç duyulan kadarıyla aktaracağını söyler.
+2. **Üç kısım:** Doğruluğu kesin bilinen, yalanı kesin bilinen, ikisi de mümkün olan haber.
+3. **Birinci kısmın tarifi:** Tevâtürle gelen, haber verenlerinin yalan üzerinde anlaşması da tesadüfen birleşmesi de mümkün olmayan haber. Mekke'nin, Medine'nin ve Horasan'ın varlığı, Peygamber'in {sav} daveti ve emrettiği ibadetler böyle bilinir.
+4. **Reddedenin durumu:** Bu bilgi zarûrîdir. Bu şeriatlardan birini reddeden, Peygamber'den {sav} işittiği sözü reddetmiş gibidir ve kâfir olur (cümle neşirde eksik görünüyor; bk. tercümedeki dipnot).
+5. **Sayı sınırı yok:** Bilgi veren haberin belirli bir sayısı yoktur. On ve yirmi kişinin haberi tevâtüre ulaşmayabilir. Cessâs bunu, toplu ve birbirinden haberdar gelen kişiler diye açıklar.
+6. **Ölçü:** Bakılan şey sayı değil, bizde hâsıl olan ve şüpheye yer bırakmayan bilgidir.
+7. **Gelecek haberleri:** Kur'ân'ın ve Peygamber'in {sav} gelecekle ilgili haberleri, haber verildiği gibi gerçekleşmiştir.
+8. **Günlük hayattan iki örnek:** Cumadan dönen kalabalık ve Mekke yolundan dönen hac kafilesi.
+
+### Kilit kavramlar
+- **Tevâtür:** Yalan üzerinde birleşmeleri imkânsız sayıda kişinin aynı şeyi haber vermesidir. Şîrâzî üç şart sayar: Haber verenler yalan üzerinde anlaşamayacak sayıda olmalı, bu sayı baştan sona korunmalı ve haber aslında görmeye ya da işitmeye dayanmalıdır (Şîrâzî, *el-Lüma'*, s. 71–72).
+- **Tevâtu':** Birden çok kişinin bir şey üzerinde, özellikle yalan üzerinde önceden anlaşmasıdır. Kalabalık olmak bu ihtimali tek başına kaldırmaz: Toplu gelen on ya da yirmi kişi önceden anlaşmış olabilir (metin).
+- **{lugat:Zarûrî bilgi}:** Kişinin şüphe ve tereddütle kendinden uzaklaştıramadığı bilgidir. Îsâ onu duyularla algılanan şeylerin bilgisine ve bizden önce de insanların yaşadığını bilmemize benzetir (metin).
+
+### Kur'ân'ın üç haberi
+| Âyet | Haber verdiği şey | Cessâs'ın tefsirindeki açıklaması |
+|---|---|---|
+| [Rûm 30/1–4] | Yenilen Rumların birkaç yıl içinde galip geleceği | Âyetler inince Hz. Ebû Bekir müşriklerle bahse girdi. Peygamber {sav} ona bahsi büyütmesini ve süreyi uzatmasını söyledi. Bahis sonra kumarın haram kılınmasıyla kaldırıldı (Cessâs, *Ahkâmü'l-Kur'ân*, II, 11). |
+| [Fetih 48/27] | Mescid-i Harâm'a güven içinde girileceği | Maksat, oraya ihramla ve güven içinde gireceklerini bildirmektir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 276). |
+| [Nûr 24/55] | İman edenlerin yeryüzünde halife kılınacağı | Haber verildiği gibi gerçekleşti. Bu hem nübüvvetin hem de dört halifenin imametinin sahih olduğuna delildir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 190–191). |
+
+### Neden önemli?
+**Taksimi kim yazdı?** Şîrâzî, Îsâ b. Ebân için "hadis ehlindendi, sonra re'y ona galip geldi" der (Şîrâzî, *Tabakātü'l-fukahâ*, s. 137). Hatîb el-Bağdâdî bu değişimi Muhammed b. Semâa'dan nakleder. Îsâ, Muhammed b. el-Hasan'ın meclisine çağrılınca gitmez, "Bunlar hadise muhalefet eden kimseler" derdi. Bir gün getirilince Muhammed b. el-Hasan ona "Bizi dinlemeden aleyhimize şahitlik etme" dedi. Sonra onun yirmi beş hadis babı hakkındaki sorularını, mensuh olanları ve delilleri göstererek cevapladı. Îsâ çıkarken "Nur ile aramda bir perde vardı, kalktı" dedi ve ona bağlandı. Yıllar sonra, Ebû Hanîfe'nin torunu İsmâil b. Hammâd'ın yerine Basra kadısı oldu (Hatîb el-Bağdâdî, *Târîhu Bağdâd*, XII, 480–481).
+
+**Kime karşı yazdı?** Bişr el-Merîsî de aynı çevredendir. Kureşî onun fıkhı Ebû Yûsuf'tan aldığını yazar; Saymerî'den de kelâma daldığı için insanların ondan yüz çevirdiğini ve Ebû Yûsuf'un onu yerdiğini nakleder (Kureşî, *el-Cevâhirü'l-mudıyye*, I, 164). Cessâs başka bir yerde bu kitabı "Bişr el-Merîsî'ye ve Şâfiî'ye haberler konusunda reddiye" diye anar (Cessâs, *el-Fusûl fi'l-usûl*, I, 103). *Bize göre* taksimin arkasında Îsâ'nın kendi yolculuğu da vardır: Hadis ehlinden gelip re'y ehline katılan bir fakih, hangi haberin ne kadar bağladığını ölçüye bağlar.
+
+**Bu haberi reddeden kimi reddetmiş olur?** Îsâ onu, sözü Peygamber'den {sav} işitip de reddeden kimseye benzetir. Serahsî benzer bir benzetme yapar ve sebebini açıklar: Nakilde kopukluk şüphesi kalkınca haber, Resûlullah'tan {sav} işitilmiş söz gibi olur. İnsanların istekleri birbirinden farklıdır; onları tek bir sözde birleştiren, ya uydurmada anlaşmaları ya da aynı sözü işitmeleridir. Sayıları çok, yerleri birbirinden uzak olunca uydurma ihtimali kalkar, geriye işitme kalır (Serahsî, *Usûl*, I, 283). *Bize göre* Îsâ'nın hükmü buradan anlaşılır: Haberin geliş yolunda şüphe kalmayınca red artık nakledenlere değil, sözün sahibine yönelir.
+
+**"Tevâtür" kelimesi ne söylüyor?** Serahsî kelimeyi "mektuplar art arda, birbirine bitişik geldi" sözünden alır (Serahsî, *Usûl*, I, 282). Râzî ise aralığı öne çıkarır: Tevâtür, aralarında bir süre bulunarak birer birer gelmektir. Delili "Sonra peygamberlerimizi ardı ardına gönderdik" [Mü'minûn 23/44] âyetidir. Haber verenlerin tevâtürü de bitişik olarak gelmemeleridir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 227). *Bize göre* Râzî'nin açıklaması, Cessâs'ın on ve yirmi kişi hakkındaki yorumuna iyi uyar. Cessâs'a göre bu sayı, kişiler toplu hâlde ve birbirinden haberdar geldiği için yetmez. Ayrı ayrı gelenlerin önceden anlaşmış olması ise uzaktır. Cessâs bunu ileride, Bağdat çarşılarında toplu şahitlik edenlerin örneğiyle açacaktır.
+
+**Îsâ'nın öteki kitabında aynı ölçü.** Îsâ haberin yayılmasına yalnız bu reddiyede bakmaz. Cessâs onun *el-Hucecü's-sagīr* adlı kitabından şunu nakleder: Kur'ân'ın mânâsı açık bir hükmünü tahsis eden ya da nesheden özel bir haber, insanların tanıyıp bildiği açık bir yolla gelmedikçe kabul edilmez. "Vârise vasiyet yoktur" ve "Kadın, halasının üzerine nikâhlanmaz" [Müslim, no. 1408] haberleri böyle gelmiştir; bu şekilde gelen haber kabul edilir, çünkü benzeri vehim olmaz (Cessâs, *el-Fusûl fi'l-usûl*, I, 156). *Bize göre* bu nakil, haberleri derecelere ayırmanın neye yaradığını gösterir: Haberin nasıl geldiği, onunla ne yapılabileceğini belirler.
+
+**Gelecek haberleri neden bu kısımda?** Îsâ bunları nakledenlerin çokluğu için değil, haber verilen şey gerçekleştiği için anar. *Bize göre* bu, birinci kısmın tevâtürden geniş olduğunu gösterir. Bir haberin doğruluğu bazen onu verenlerin hâlinden, bazen de haber verdiği şeyin gerçekleşmesinden bilinir. Taksimin ikinci kısmı bunun tersidir: Müseylime ve benzerlerinin gelecek haberleri yalan çıkmıştır.
+
+**Tek tek yalan mümkün, toplu yalan değil.** Cumadan ve hacdan dönenlerden her biri kendisi hakkında yalan söylemiş olabilir. Ama haberlerinin bir doğruyu ihtiva ettiği, yani hepsinin birden yalan söylemediği zarûrî olarak bilinir. *Bize göre* taksimin inceliği buradadır: Tevâtürde güvenilen şey fertlerin tek tek doğruluğu değil, topluluğun yalanda birleşmesinin imkânsızlığıdır.
+
+**Sonraki usûlde sayı ve bilgi.** Îsâ'nın "belirli bir sayısı yoktur" sözü sonraki usûlcülerin genel tavrına uyar. Şîrâzî, on iki, yetmiş ya da üç yüz gibi sayı şartı koyanları reddeder; çünkü bilginin hâsıl olması bunlardan hiçbirine bağlı değildir (Şîrâzî, *el-Lüma'*, s. 72). Bilginin türünde ise ihtilaf vardır. Şîrâzî onu zarûrî sayar. Mu'tezile'den Belhî'nin (Ka'bî) ve Ebû Bekir ed-Dekkâk'ın aksi görüşte olduğunu aktarır ve "Bu hatadır" der (Şîrâzî, *el-Lüma'*, s. 71).
+
+::: not Sıradaki kısım
+Îsâ b. Ebân'ın taksiminin ikinci kısmı, yalanı kesin olarak bilinen haber: Müseylime ve benzeri yalancı peygamberlerin haberleri.
+:::
+:::
+
 [^okuma3]: "في موضع من كتابه" — "kitabının bir yerinde"; bağlam "dağınık yerlerde" (مواضع) okumasına da uygun düşebilir.
 
 [^okuma4]: Cümlenin ikinci yarısı neşirde eksik görünüyor ("لما ذكرنا من جملة هذه الشرائع، ردا على النبي"); parantezdeki "birini reddetmek" ve "O kimse" ifadeleri takdirdir.
@@ -213,34 +284,6 @@ Yine bunun benzeri olarak zikrettiği şudur: Cuma günü insanları [cuma] topl
 [^cami]: Neşirde "مِنْ طَرِيقِ الْجَمْعِ" diye geçer. Hemen sonraki "جِئْنَا مِنْ الْجَامِعِ" (câmiden geldik) sözü, kelimenin aslının "الْجَامِع" (câmi) olabileceğini düşündürür. Anlam değişmez.
 
 [^eksik]: Neşirde "لِأَنَّ الْعِلْمَ كَانَ عِلْمٌ ضَرُورِيٌّ" şeklindedir; "kâne"nin haberi olarak "عِلْمًا" olması beklenir. Metin değiştirilmemiştir.
-
-::: izah Îsâ b. Ebân'ın Taksimi ve Tevâtür
-### Ne yapıyor?
-Cessâs, haberlerin türlerini kendi cümleleriyle değil, Îsâ b. Ebân'ın Bişr el-Merîsî'ye yazdığı reddiyeden özetleyerek aktarır. Îsâ haberleri üçe ayırır: doğruluğu kesin bilinen, yalanı kesin bilinen ve ikisi de mümkün olan. Bu kısımda yalnız birinci kısım, yani tevâtür yoluyla gelen ve zarûrî bilgi veren haber işlenir.
-
-### Akış
-1. Kaynak ve yöntem: Cessâs, Îsâ'nın lafzını değil anlamını, ihtiyaç duyulan kadarıyla aktaracağını söyler.
-2. Üç kısım: doğruluğu kesin, yalanı kesin, ikisi de mümkün.
-3. Birinci kısmın tarifi: Tevâtürle gelen ve yalan üzerinde anlaşma imkânı bulunmayan haber. Örnekler: Mekke, Medine ve Horasan'ın varlığı; Peygamber'in daveti ve getirdiği ibadetler.
-4. Bu bilgi zarûrîdir; bunlardan birini reddeden, Peygamber'i reddetmiş gibi olur ve kâfir olur (metin bu yerde eksik görünüyor; cümle takdirle anlaşılmıştır).
-5. Tevâtürün belirli bir sayısı yoktur; on ya da yirmi kişi tevâtür için yetmeyebilir. Cessâs bunu, bir araya gelip anlaşabilecek durumda olan kişiler diye açıklar.
-6. Ölçü sayı değil, hâsıl olan zarûrî bilgidir.
-7. Örnekler: Kur'ân'ın gelecekle ilgili haberleri, Peygamber'in haber verip gerçekleşen sözleri, cumadan dönen kalabalık ve hac kafilesi.
-
-### Kilit kavramlar
-- **{lugat:tevâtür}:** Metinde, yalan üzerinde anlaşmanın ve birleşmenin imkânsız olduğu yolla gelmek diye tarif edilir. Şîrâzî tevâtürün şartlarını şöyle sayar: Haber verenler yalan üzerinde anlaşamayacak sayıda olmalı, bu sayı baştan sona aynı kalmalı ve haber aslında gözlem ya da işitmeye dayanmalıdır (Şîrâzî, *el-Lüma'*, s. 71–72).
-- **{lugat:tevâtu'}:** Birden çok kişinin önceden anlaşması. Cessâs, on ve yirmi kişinin tevâtür için yetmeyebileceği sözünü, bunların bir araya gelip birbirinden haberdar olarak gelmesi hâline yorar; bu hâlde yalan üzerinde anlaşmaları mümkündür (metin).
-- **{lugat:Zarûrî bilgi}:** Îsâ, tevâtürle hâsıl olan bilgiyi duyularla algılanan şeylerin ve geçmiş nesillerin varlığının bilgisine benzetir. Ölçünün sayı değil, şüpheye yer bırakmayan bu bilgi olduğunu söyler (metin).
-
-### Neden önemli?
-Îsâ'nın "tevâtürün belirli bir sayısı yoktur" sözü, sonraki usûlcülerin genel tavrıyla örtüşür. Şîrâzî tevâtür için on iki, yetmiş ya da üç yüz gibi sayı şartı koyanları reddeder; çünkü bilginin hâsıl olması bu sayılardan hiçbirine bağlı değildir (Şîrâzî, *el-Lüma'*, s. 72). Şîrâzî tevâtürle gelen bilginin zarûrî olduğunu da savunur; Mu'tezile'den Belhî'nin aksi görüşünü ve bunun Ebû Bekir ed-Dekkâk'ın da görüşü olduğunu aktarır ve "bu hatadır" der (Şîrâzî, *el-Lüma'*, s. 71).
-
-Cuma ve hac kafilesi örnekleri, bize göre taksimin inceliğini gösterir: Tek tek her bireyin yalan söylemesi mümkün olduğu hâlde, topluluğun haberinin bir doğruluk ihtiva ettiği, yani hepsinin birden yalan söylemediği zarûrî olarak bilinir. Tevâtürde güvenilen şey bireylerin tek tek doğruluğu değil, topluluğun yalan üzerinde birleşmesinin imkânsızlığıdır.
-
-::: not Sıradaki kısım
-Îsâ b. Ebân'ın taksiminin ikinci kısmı, yalanı kesin olarak bilinen haber: Müseylime ve benzeri yalancı peygamberlerin haberleri.
-:::
-:::
 
 ::: paralel Taksimin Diğer İki Kısmı ve Cessâs'ın Taksimi | الأخبار على ضربين متواتر وغير متواتر | Cessâs, *el-Fusûl fi'l-usûl*, III, 36–37 (Şâmile neşri, kitap nr. 676)
 قَالَ عِيسَى: وَأَمَّا الْخَبَرُ الَّذِي يُعْلَمُ كَذِبُهُ حَقِيقَةً، فَكَنَحْوِ أَخْبَارِ مُسَيْلِمَةَ وَإِضْرَابِهِ مِنْ الْمُتَنَبِّئِينَ الْكَذَّابِينَ، أَخْبَرُوا بِأَشْيَاءَ مِنْ الْأُمُورِ الْمُسْتَقْبَلَةِ فَكَانَتْ كَذِبًا وَزُورًا، وَادَّعَوْا أَنَّ لَهُمْ دَلَائِلَ عَلَى مَا انْتَحَلُوهُ مِنْ النُّبُوَّةِ، فَلَمْ يَأْتُوا بِشَيْءٍ مِنْهَا، فَبَانَ كَذِبُهُمْ، وَانْكَشَفَ بُطْلَانُ دَعْوَاهُمْ.
@@ -3268,6 +3311,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Kelvezânî, Ebü'l-Hattâb, *et-Temhîd fî usûli'l-fıkh* (14103).
 - Kudûrî, *Şerhu Muhtasari'l-Kerhî* (30052).
 - Kûrânî, *ed-Dürerü'l-levâmi' fî şerhi Cem'i'l-cevâmi'* (132415).
+- Mâzerî, *Îzâhu'l-Mahsûl min Burhâni'l-usûl* (16974).
 - *Mecelle-i Ahkâm-ı Adliyye*, Arapça metin (8502).
 - Mergînânî, *el-Hidâye fî şerhi Bidâyeti'l-mübtedî* (11820).
 - Nesefî, Ebü'l-Berekât, *Medârikü't-tenzîl ve hakāiku't-te'vîl* (1394).
@@ -3308,9 +3352,13 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Nevevî, *Şerhu Sahîhi Müslim* (*el-Minhâc*) (1711).
 - Tirmizî, *es-Sünen*, Ahmed Muhammed Şâkir neşri (1435).
 
-## Vefat tarihleri için başlıca başvurulan eserler {-}
+## Tabakat ve tarih kaynakları {-}
 
 - Hatîb el-Bağdâdî, *Târîhu Bağdâd*, Beşşâr Avvâd Ma'rûf neşri (736).
 - İbn Hacer el-Askalânî, *Takrîbü't-Tehzîb* (8609).
 - Kâtib Çelebi, *Süllemü'l-vüsûl ilâ tabakāti'l-fuhûl* (19199).
+- Kureşî, Abdülkādir, *el-Cevâhirü'l-mudıyye fî tabakāti'l-Hanefiyye* (6725).
+- Safedî, *Nektü'l-himyân fî nüketi'l-umyân* (28182).
+- Safedî, *el-Vâfî bi'l-vefeyât* (6677).
+- Şîrâzî, Ebû İshâk, *Tabakātü'l-fukahâ* (1031).
 - Zehebî, *Siyeru a'lâmi'n-nübelâ*, Risâle neşri (10906).
