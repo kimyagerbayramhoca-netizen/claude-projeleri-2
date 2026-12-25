@@ -11,7 +11,7 @@ Ayrıca iki kişinin haberini kabul eden kimsenin Ebû Bekir'in, Ömer'in ve ba�
 
 Şu da zikredilmiştir: Kıblenin çevrilmesi haberinin râvisi Abdullah b. Ömer'dir; o, o gün küçüktü, zira Hendek yılında buluğa ermişti. Dolayısıyla bunu zabtedebilecek kimselerden değildi.
 
-Ebû Bekir {rh} dedi ki: Bunda onun için tutunacak bir şey yoktur; çünkü Kubâ Mescidi haberini Enes b. Mâlik (ö. 92/711 ya da 93/712) de rivayet etmiştir ve bu, ondan meşhurdur [Müslim, no. 527; Ahmed, el-Müsned, no. 14034; bu rivayetlerde Enes'in haberi Benû Seleme hakkındadır].
+Ebû Bekir {rh} dedi ki: Bunda onun için tutunacak bir şey yoktur; çünkü Kubâ Mescidi haberini Enes b. Mâlik (ö. 92/711 ya da 93/712) de rivayet etmiştir ve bu, ondan meşhurdur [Müslim, no. 527; Ahmed b. Hanbel, *el-Müsned*, no. 14034; bu rivayetlerde Enes'in haberi Benû Seleme hakkındadır].
 
 Ayrıca bu kıssa, ümmet arasında isnada ihtiyaç duyulmayacak kadar meşhurdur; öyle ki [o mescide] bugüne kadar Mescid-i Kıbleteyn (İki Kıbleli Mescid) denir. Çünkü orada [cemaat] tek bir namazda namazlarının bir kısmını Beytülmakdis'e, bir kısmını Kâbe'ye doğru kılmıştır.
 

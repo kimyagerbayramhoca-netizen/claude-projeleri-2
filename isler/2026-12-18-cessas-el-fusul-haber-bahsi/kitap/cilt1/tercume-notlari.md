@@ -196,3 +196,40 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - **Uygulanmayan öneriler:** blok 11'de (III, 55–57) iki temkinli öneri (metin korundu); kaynak eklerinde italik birliği (Ahmed, *el-Müsned* vb.) yapılmadı.
 - **Kitap önü ve kapak:** "Bu Kitap Hakkında" ile arka kapaktaki sayfa düzeni cümlesi yeni düzene (sol Arapça, sağ Türkçe) göre düzeltildi.
 - **Araç (`islami-kitap`):** Arapça kelimeye bitişik kapanış tırnağı ters basılıyordu (`satir.py`); dipnottaki harekeli Arapça üst satıra değiyordu (`kitap.css`). İkisi de giderildi.
+
+## Mekanik karşılaştırma, ikinci ve üçüncü bağımsız denetim, kaynak geçişi (2026-12-24/25)
+**Yöntem.** `islami-kitap` aracına Arapça ile Türkçeyi paragraf paragraf sayarak karşılaştıran bir denetim eklendi (`scripts/ik/karsilastir.py`; `tahlil` ile çalışır): âyet numaraları, Allah/Peygamber saygı ifadeleri, sayılar, hasr ("ancak"), olumsuzluk, atlanan cümle. Ardından iki tur bağımsız okuma yapıldı (opus-danisman). Bulgular ana oturumda Arapçaya dönülerek tek tek değerlendirildi.
+
+**Araç neyi ne kadar yakalıyor?** Bilerek hata sokularak ölçüldü: Arapça kelime silme 14/14; Arapça âyet işareti 14/14; Türkçe âyet numarası 13/14; saygı ifadesi 28/30; sayı 31/34; "ancak" silme 21/30; cümle silme 10/14; olumsuzluk 15/30. Yani olumsuzluk ve anlam hataları için bağımsız okuma şarttır.
+
+**Düzeltme sayıları.** Mekanik karşılaştırma ve ilk tarama 58 + 1; ikinci denetim 23; kaynak numarası 3; okunurluk 19; Berîre zamiri ve iki eksik hadis numarası 3; üçüncü denetim 15 + 1; kaynak gösterme biçimi 7. Arapça metin hiçbirinde değişmedi (15.243 kelime, 63 âyet; `arapca-metin.md` ile aynı).
+
+**Üçüncü denetimin 14 bulgusu (hepsi kabul edildi):**
+| Yer | Karar |
+|---|---|
+| 1 ¶6 | "sebepleri [habere] eşlik ettiğinde onu zarûrî olarak bilir"; okuma2'ye علم fiilinin öznesi haber veren olabilir notu (krş. III, 53) |
+| 4 ¶1 | "gözle görülen şeylerdeki haber bilgilerini reddetme"; okuma5'e الخبر / الحسّ ihtimali |
+| 5 ¶5 | "kendilerini ona çağırmasıyla … kendilerine ârız olan" (zamirler) |
+| 8 ¶3 | "sahih olduklarını biliriz" (düşük fiil) |
+| 10 ¶3 | Paragraf başı şart cümlesi olarak kuruldu: "haber verdiği şeyi zarûrî olarak bilmiş olduğu takdirde" |
+| 10 ¶3, izah 10 | "zina iftirası atan" → "zina isnad eden" (قذف, liân bağlamında henüz iftira hükmü yok) |
+| 11 ¶8 | "[dinleyende]"; neşirdeki جَوَّزُوا, جَوِّزُوا okundu (okuma70) |
+| 14 ¶13 | "[engelleyen]"; yarım kalan cümle tamamlandı |
+| 14 ¶16 | "[Asıl] peygamber ondan başkasıydı, ümmet onu gizledi ve nübüvvetin başka birine ait olduğunu iddia etti" |
+| 14 ¶16 | "zihinlerde ne kadar büyük ve gönüllerde ne kadar yüce" |
+| 14 ¶16 | "Resûl'ün dünyada [varlığını] gizlemede" |
+| 15 ¶4 | "Bu haber topluluğa ulaşır, topluluk da onu inkâr etmez; ya da [haber veren] onu topluluğun huzurunda anar, topluluk da hoşnutsuzluk göstermez" (iki ayrı hâl) |
+| 16 ¶22 | "haber verildikten sonra köleyi azat eden efendi"; [Ebû Hanîfe] ve [efendi diyeti] ekleri |
+| 16 ¶25 | "Böylece [Berîre'nin] … sözünü kabul etmiştir": zamir önce [Âişe] diye açılmıştı. Cessâs aynı delili *Ahkâmü'l-Kur'ân*'da (V, 279) "Berîre'nin haberini kabul etti" diye kurar; öteki ihtimal okuma69'da |
+
+**Ders:** Belirsiz zamirin mercii seçilmeden önce müellifin öteki eserlerindeki aynı delile bakılır.
+
+**Hadis numaraları.** Buhârî ve Müslim numaralarının tümü metinleriyle, Sünen ve Müsned numaralarının çoğu Şâmile'de yeniden açılarak doğrulandı. "Numarası tespit edilemedi" denen iki hadis bulundu: Muâz'ın Yemen'e gönderilmesi (Buhârî 1395, Müslim 19) ve Hanzala (İbn Hibbân 7025, Hâkim 4917). Bu geçişte yeniden açılmayanlar: Ahmed 14034 ve 5390, Ebû Dâvûd 3043, Nesâî *Kübrâ* 4187 (ilk tahrîcde görülmüşlerdi).
+
+**Kaynak gösterme.** "Ahmed, el-Müsned" → "Ahmed b. Hanbel, *el-Müsned*"; "Nesâî, *es-Sünenü'l-kübrâ*"; "el-Bahrü'l-muhît" tek yazım oldu. "Bu Kitap Hakkında"ya hadis kaynaklarının tercümeye eklendiği yazıldı.
+
+**Kaynakça.** Altı eserden 52'ye çıkarıldı (tercüme edilen eser; 35 usûl, kelâm, tefsir ve fıkıh eseri; 12 hadis kaynağı; vefat tarihleri için 4 eser). Eser adları ve kitap numaraları Şâmile sayfalarıyla karşılaştırıldı. Kural: yeni izahta ilk kez atıf yapılan her eser aynı gün kaynakçaya eklenir. `denetle` artık buna bakıyor (`scripts/ik/defter.py`, `kaynakca_denetle`); bilerek silinen dört kaynağın dördünü de buldu.
+
+**İzah 16.** Şahitlik ve muâmelât izahı yazıldı; `kaynak-defteri.yaml`'a 23 kayıt eklendi (toplam 81), hepsi Şâmile'de açılıp okundu. Rivayet ile şahitliğin farkı (Karâfî, Mâzerî) blok 18'in izahına bırakıldı. `tahlil`deki "izahta müellife nispet" ipuçlarının dördü de yanlış alarm (izah 06 "mûcize"; izah 16 "sûresinden", "görmeye engel", "mubah").
+
+**Yazım.** Yaygın yazım hataları kitap içi tarama ile arandı; TDK'nın yazım dizini kullanılmadı.

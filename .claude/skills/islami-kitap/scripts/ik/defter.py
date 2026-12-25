@@ -19,6 +19,9 @@ Denetimler:
   - kayıtta link ya da alıntı eksikse, kayıt hiç kullanılmıyorsa: uyarı
   - alıntıda nakil kelimesi (قال، حكى، نقل، سمعت، روى، كتب إلي…) var ama `soyleyen` ya da `nakil: yok` yoksa: uyarı
   - `soyleyen` yazılıysa ama atfın geçtiği paragrafta bu ad yoksa: uyarı (söz yazara nispet edilmiş olabilir)
+
+Kaynakça: kitapta cilt, sayfa ya da hadis numarasıyla atıf yapılan bir eser "# Kaynakça" bölümünde yoksa uyarı
+(`kaynakca_denetle`; defter olmasa da çalışır).
 """
 import re
 from pathlib import Path
@@ -130,6 +133,53 @@ def _nakil_kelimesi(alinti):
         if f" {kalip} " in s or f" و{kalip} " in s or f" ف{kalip} " in s:
             return kalip
     return None
+
+
+# "Yazar, *Eser*, III, 45" / "*Eser*, s. 12" / "Yazar, *Eser*, no. 708"; ayrıca eser adı yazılmayan "Buhârî, no. 403"
+ESER_ATFI = re.compile(r"(?:((?:\bb\.|[^,;.:()\[\]*\"“”])+),\s*)?\*([^*\n]+)\*(?:\s*\([^()]*\))?,\s*"
+                       r"(?:[IVXLC]+\s*,\s*)?(?:s\.\s*|no\.\s*)?\d")
+HADIS_ATFI = re.compile(r"[\[;(]\s*([^\W\d_][^,;.:()\[\]*]*),\s*no\.\s*\d")
+HARFITARIF = re.compile(r"^(el|es|eş|en|er|et|ed|ez)–")
+
+
+def _kaynakca_maddeleri(k):
+    """"# Kaynakça" başlığının altındaki maddeler (sade yazımla); başlık yoksa None."""
+    out, acik = None, False
+    for b in k.bloklar:
+        if b["tur"] == "baslik" and b["seviye"] == 1:
+            acik = _tr(b["metin"]).startswith("kaynakça")
+            if acik:
+                out = out or []
+        elif acik and b["tur"] == "liste":
+            out.extend(_tr(o.replace("*", "")) for o in b["ogeler"])
+    return out
+
+
+def _anilan_eserler(k):
+    """Kitapta yeriyle atıf yapılan eserler: {(yazar, eser)}. Hadis kitabı eser adı olmadan anılmışsa eser boştur."""
+    from .kaynak import tum_metinler
+    out = set()
+    for _, m in tum_metinler(k):
+        out |= {(y.strip(), e.strip()) for y, e in ESER_ATFI.findall(m)}
+        out |= {(y.strip(), "") for y in HADIS_ATFI.findall(m)}
+    return out
+
+
+def kaynakca_denetle(k):
+    """Atıf yapılan ama kaynakçada bulunmayan eserler için uyarı."""
+    maddeler = _kaynakca_maddeleri(k)
+    if maddeler is None:
+        return ["izahlarda eserlere atıf var ama '# Kaynakça' bölümü yok (bk. references/yazim-kilavuzu.md)"] if atiflar(k) else []
+    eksik = []
+    for yazar, eser in sorted(_anilan_eserler(k)):
+        if eser:  # aynı adlı iki eser olabilir (iki ayrı el-Mahsûl): yazarın son adı da maddede aranır
+            ad, soyad = HARFITARIF.sub("", _tr(eser)), HARFITARIF.sub("", _tr(yazar).split(" ")[-1])
+            var = any(ad in m and soyad in m for m in maddeler)
+        else:
+            var = any(m.startswith(_tr(yazar)) for m in maddeler)
+        if not var:
+            eksik.append(", ".join(x for x in (yazar, eser and f"*{eser}*") if x))
+    return [f"kaynakça: atıf yapılan şu eserler '# Kaynakça' bölümünde yok → {'; '.join(eksik)}"] if eksik else []
 
 
 def denetle(k):

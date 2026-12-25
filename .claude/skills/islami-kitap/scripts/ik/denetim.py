@@ -148,6 +148,7 @@ def denetle(k):
     dh, du = defter.denetle(k)
     k.hatalar.extend(dh)
     bulgular.extend(du)
+    bulgular.extend(defter.kaynakca_denetle(k))
     for a in ("yazar", "yayinevi", "yil"):
         if not k.meta.get(a):
             bulgular.append(f"künye: '{a}' boş (iç kapak ve künye sayfasında eksik görünür)")

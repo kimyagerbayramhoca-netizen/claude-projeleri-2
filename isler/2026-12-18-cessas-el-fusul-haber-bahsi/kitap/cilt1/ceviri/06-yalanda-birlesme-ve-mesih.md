@@ -11,7 +11,7 @@ Birincisi: Biz her iki hususta da insanların hâllerini sınamaya başvurduk. V
 
 İkinci yön: Biz onlardan aslı olmayan bir haberin uydurulmasının meydana gelmesini, zikrettiğimiz gibi himmetlerinin, sebeplerinin ve onları harekete geçiren şeylerin farklı olması sebebiyle imkânsız saydık. Ayrıca topluluktaki her bir kişinin, arkadaşının aklına geldiği aynı anda, aslı olmayan bir şey hakkında haber uydurmaya başlamayı aklından geçirmesi muhaldir. Durumları bu olunca, onu nakletme ve haber verme hususunda sebeplerinin birleşmesi mümkün olmaz. Çünkü topluluklarının aklına aynı anda gelmesi mümkün olmayan bir şeyi haber vermek ve nakletmek imkân bakımından daha da uzaktır. Bu yüzden onlardan bunun meydana gelmesi sahih olmamıştır.
 
-Bozuk mezheplerden birine inanmaya gelince, onlar böyle bir mezhebe ancak bir davetçinin kendilerini çağırmasıyla ya da o mezhebe inanılabileceği hususunda ârız olan bir şüphe sebebiyle yönelir ve onda birleşirler; böylece ona inanırlar.
+Bozuk mezheplerden birine inanmaya gelince, onlar böyle bir mezhebe ancak bir davetçinin kendilerini ona çağırmasıyla ya da o mezhebe inanılabileceği hususunda kendilerine ârız olan bir şüphe sebebiyle yönelir ve onda birleşirler; böylece ona inanırlar.
 
 Haberlerde bunun benzeri şudur: Biri onları aslı olmayan bir haberi uydurmak üzere önceden anlaşmaya çağırır ve bir araya getirir. Böyle bir şey olabilir; ancak durumlarını vasfettiğimiz kimselerde olmaz. Bir topluluktan önceden anlaşma meydana gelse de bunun işinin ortaya çıkması ve yayılması kaçınılmazdır, sönüp gitmesi ve bâtıl olması da kaçınılmazdır. İşte bu yüzden haberlerin hükmü ile inançların hükmü farklı olmuştur.
 
