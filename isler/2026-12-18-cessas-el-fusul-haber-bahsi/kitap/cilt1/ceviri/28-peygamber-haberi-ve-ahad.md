@@ -7,7 +7,7 @@ Ayrıca Peygamber'in {sav} haberi başlangıçta, ancak insanları onun doğrulu
 
 Şer'î hükümlerdeki âhâd haberlere gelince, bunların bize gerektirdiği şey bilgi değil, ancak amel etmektir.
 
-Peygamber'in {sav} haberlerini haber-i vâhidi reddetmeye delil getiren kimse de [aslında] bizim anlattığımız şeye inanmaktadır.
+Peygamber'in {sav} haberlerini haber-i vâhidi reddetmeye delil getiren kimse, anlattığımız şeyi gözden kaçırmaktadır.
 
 Ayrıca bu söz, şahitlikler, muâmelât haberleri, fetvâ, hâkimin hükmü ve benzerlerinde sahibi aleyhine bozulmaktadır; çünkü bu haberler, doğruluklarını gerektiren delillerden yalın olmalarına rağmen herkesin nazarında kabul edilir. Onun "Bu, haber verenin Peygamber'den {sav} daha yüksek mertebede olmasını gerektirir" sözüne gelince, durum onun sandığı gibi değildir. Çünkü bu ancak şöyle deseydik öyle olurdu: "Peygamber'in {sav} haberi, kendi başına, doğruluğunu gerektiren başka deliller ona eşlik etmedikçe bilgi gerektirmez; başkasının haberi ise delillerin eşlik etmesi olmaksızın kendi başına bilgi gerektirir."
 

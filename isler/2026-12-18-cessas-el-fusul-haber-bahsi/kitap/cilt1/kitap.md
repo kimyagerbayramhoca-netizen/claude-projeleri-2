@@ -1995,7 +1995,7 @@ Abdülazîz el-Buhârî bu adları valilerle ve zekât memurlarıyla birlikte sa
 
 **Bir hilâl haberi, iki tek kişi.** Bedevî "Hilâli gördüm" deyince Peygamber {sav} ona kelime-i şehâdeti sormuş, "Evet" cevabını alınca Bilâl'e, insanların ertesi gün oruç tutmasını duyurmasını emretmiştir [Ebû Dâvûd, no. 2340; İbn Mâce, no. 1652]. *Bize göre* bu olay iki delili birleştirir: Haberi getiren de duyuran da tek kişidir. Ebû Dâvûd, aynı haberi bir topluluğun İkrime'den mürsel olarak rivayet ettiğini de belirtir [Ebû Dâvûd, no. 2341]. Metinde "şahitlik" denir, ama Cessâs onu haber hükmünde görür: Hilâl din işidir; onda da, Peygamber'den {sav} gelen haber-i vâhidde olduğu gibi, haber verenin âdil olması aranır. Köle ile kadının sözü de bu yüzden yeterlidir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, II, 453). Şevval ve Zilhicce hilâlinde insanların hakları vardır, orada şahitlikteki gibi sayı aranır. Ramazan hilâli ise insanlara yalnız bir farz yükler (Cessâs, *Şerhu Muhtasari't-Tahâvî*, II, 456).
 
-**Şâfiî'nin delili.** Şâfiî de haber-i vâhidin hüccet oluşunu anlatmaya bu hadisle başlar (Şâfiî, *er-Risâle*, s. 401). Ona göre Peygamber {sav} sözünün ulaştırılmasını tek bir kişiden istemiştir; ancak ulaştığı kimseye karşı hüccet olacak bir şeyin nakledilmesini emreder. Çünkü ondan nakledilen helâldir, sakınılacak haramdır, uygulanacak haddir, alınıp verilecek maldır, din ve dünya için öğüttür (Şâfiî, *er-Risâle*, s. 402–403). Şâfiî ulaştırma emrinden yürür, Cessâs "fıkıh" kelimesinden. Serahsî ikinci yolu kısaca söyler: Tek kişinin haber verdiği şey fıkıhtır; dinde fıkıh da hüccet olandır (Serahsî, *Usûl*, I, 325).
+**Şâfiî'nin delili.** Şâfiî de haber-i vâhidin hüccet oluşunu anlatmaya bu hadisle başlar (Şâfiî, *er-Risâle*, s. 401). Ona göre Peygamber {sav} sözünün ulaştırılmasını tek bir kişiden istemiştir; ancak ulaştığı kimseye karşı hüccet olacak bir şeyin nakledilmesini emreder. Çünkü ondan nakledilen helaldir, sakınılacak haramdır, uygulanacak haddir, alınıp verilecek maldır, din ve dünya için öğüttür (Şâfiî, *er-Risâle*, s. 402–403). Şâfiî ulaştırma emrinden yürür, Cessâs "fıkıh" kelimesinden. Serahsî ikinci yolu kısaca söyler: Tek kişinin haber verdiği şey fıkıhtır; dinde fıkıh da hüccet olandır (Serahsî, *Usûl*, I, 325).
 
 **Gazâlî'nin çekincesi.** Gazâlî bu hadise dayanmayı zayıf bulur. Tek şahit de bildiğini söylemekle yükümlüdür; ama onun sözüyle tek başına amel edilsin diye değil, başkası da eklenince amel edilsin diye. Ulaştırma emri de böyle anlaşılabilir (Gazâlî, *el-Mustasfâ*, s. 121). *Bize göre* Cessâs'ın "fıkıh" kelimesine dayanması bu çekinceyi karşılamaya daha elverişlidir: Hadis yalnız ulaştırmayı istemez, ulaştırılan şeyin ne olduğunu da söyler.
 
@@ -2604,6 +2604,71 @@ Ayrıca şer'in haberleri hakikat bilgisini gerektiren şeyle sınırlı olsayd�
 İkinci yön ise önceden zikrettiğimiz şeydir: Haber-i vâhid, açıkladığımız şekilde bir tür bilgi gerektirir. Dolayısıyla soranın zikrettiği âyetle yaptığı muaraza ona itiraz teşkil etmez.
 :::
 
+::: izah Din Haberi, Alışveriş Haberinden Farklı mı?
+### Ne yapıyor?
+Muhatap geri çekilmez, yeni bir ayrım getirir: Şahitlik ve alışveriş haberleri, din haberine örnek olamaz. Şahitlikte bilmemiz istenen, şahitliğin yapıldığıdır; dinde ise haber verilen şeyin kendisidir. Cessâs iki cevap verir. Birincisi: Bu bakımdan ikisi birdir, çünkü din işlerinin hepsinde kesin bilgi istenmez. Bunu hediye ve vekâlet haberleriyle, müftînin ve hâkimin sözüyle, kadının hayız haberiyle ve kıyasla gösterir. İkincisi kısadır: Haber-i vâhid zaten bir tür bilgi verir.
+
+### Akış
+1. **İtiraz:** Şahitlikte ve ikrarda bizden istenen, bunların yapıldığını bilmek ve onlarla hüküm vermektir. İkrar edilen şeyin aslını, şahitlik edilen hakkın gerçeğini bilmemiz istenmez.
+2. **Mümtehine âyeti de böyledir:** Kadınlarda imanın göründüğünü bilmemiz istenmiştir, içlerinde sakladıklarını değil [Mümtehine 60/10].
+3. **Dinde durum başkadır:** Muhataba göre orada haber verilen şeyin kendisini bilmekle yükümlüyüz. Dayanağı, reddedenlerin okuduğu âyetlerdir [Bakara 2/169; Nisâ 4/171; Necm 53/28].
+4. **Birinci cevap:** İkisi birdir. Din işlerinin bir kısmında galip zanla yetiniriz; âhâd haberle kabul ettiklerimiz de bunlardandır. Okunan âyetler buna engel değildir.
+5. **Hediye ve vekâlet haberleri:** Bunlara da din işi bağlıdır: Mubah olan yasaklanır, yasak olan mubah olur. Bu haberler kabul edildiğine göre, din işlerinin hepsinde kesin bilgi istenmemiştir.
+6. **Fetvâ ve hâkim hükmü:** Muhatabın sözü doğru olsaydı, soru soran müftînin cevabını, aleyhine hükmedilen de hâkimin ihtilaflı meseledeki hükmünü kabul edemezdi.
+7. **Kadının haberi:** "Temizlendim" ya da "Hayız gördüm" diyen kadının sözü de kabul edilemezdi. Hâlbuki cinsî yakınlığın mubah ya da yasak olması bu söze bağlıdır.
+8. **Kıyas:** Şer'î kıyas da kesin bilgi vermez. Kesinlik şart olsaydı yeni olayların hükmü akıl yürütmeyle bulunamazdı.
+9. **İkinci cevap:** Haber-i vâhid, önceki kısımda anlatıldığı gibi bir tür bilgi verir. Öyleyse okunan âyet ona karşı çıkarılamaz.
+
+### Kilit kavramlar
+- **{lugat:İkrar|kişinin, üzerinde başkasına ait bir hak bulunduğunu haber vermesi}:** Kişinin, üzerinde başkasına ait bir hak bulunduğunu haber vermesidir. Muhatap onu şahitlikle birlikte anar: Hüküm vermek için ikrarın yapıldığını bilmek yeter (metin).
+- **{lugat:Din işi (diyânet)|helal, haram ve ibadet gibi, kul ile Allah arasındaki iş}:** Helal, haram ve ibadet gibi, kul ile Allah arasındaki iştir. Cessâs, hediye ve vekâlet gibi günlük işlerin de bir yanıyla buna bağlandığını gösterir (metin).
+- **{lugat:Re'yin ağır basan tarafı (ekserü'r-re'y)|bir meselede kanaatin en çok yattığı taraf}:** Bir meselede kanaatin en çok yattığı taraftır. Cessâs onu galip zanla yan yana kullanır; şer'î kıyasın verdiği de budur (metin).
+- **{lugat:Muaraza|bir delilin karşısına, onun sonucuna aykırı başka bir delil çıkarmak}:** Bir delilin karşısına, onun sonucuna aykırı başka bir delil çıkarmaktır. Muhatap bunu okuduğu âyetle yapar; ikinci cevap, âyetin haber-i vâhide dokunmadığını söyler (metin).
+
+### Altı haber: Kesin olmayan nedir, hangi din işine varır?
+| Haber | Kesin bilinmeyen | Ona bağlanan din işi |
+|---|---|---|
+| "Bunu sana falan hediye etti" | Malı gerçekten onun gönderdiği | Malı almanın helal olması |
+| "Ben falanın vekiliyim" | Vekâletin gerçekten verildiği | Ondan alınan malın helal olması |
+| "Bu su temizdir" (Debûsî) | Suyun gerçekten temiz olduğu | Suyu kullanmanın helal olması |
+| "Hayızdan temizlendim" | Hayzın gerçekten bittiği | Cinsî yakınlığın helal olması |
+| Müftînin fetvâsı | Hükmün hakikati | Soranın onunla amel etmesi |
+| Hâkimin ihtilaflı meseledeki hükmü | Hükmün hakikati | Aleyhine hükmedilenin ona uyması |
+
+### Neden önemli?
+**Hak kimin?** Cessâs'ın muhatabı yalnız "Neyi bilmemiz isteniyor?" diye sorar. Sonraki usûl kitaplarında reddedenlerin ayrımı başka bir soruya dayanır: Hak kimin? Debûsî onların sözünü şöyle aktarır: Kul haklarını kullar kendi tasarruflarıyla doğurur. Bunlara muhtaçtırlar, ama her birini şüphe bırakmayan bir delille ortaya koyamazlar. Din ise Allah'ın hakkıdır; O, hakkını kesin bilgi veren bir delille göstermeye kadirdir (Debûsî, *Takvîmü'l-edille*, s. 170). Serahsî de onlardan aynı delili aktarır (Serahsî, *Usûl*, I, 321–322). *Bize göre* Cessâs'ın birinci cevabı bu ikinci soruyu da karşılar: Hediye haberi kulların işidir, ama vardığı yer helal ve haramdır.
+
+**Helal ve haram zaten dindir.** Debûsî bunu gündelik cümlelerle gösterir. Biri "Bu su temizdir", "Bu hediyeyi sana falan gönderdi" ya da "Ben falanın vekiliyim" der. Ona inanırsan helal olduğuna inanmış olursun, inanmazsan haram olduğuna. Helal ve harama inanmak ise dindir, insanların haklarından değildir. Üstelik malın gerçek sahibi de kesin bilinemez: "Sana satan belki de onu gasbetmiştir" (Debûsî, *Takvîmü'l-edille*, s. 173). Serahsî aynı örneklerden sonra sonucu kısaca söyler: Helal ve haram, Allah'ın hakkındandır (Serahsî, *Usûl*, I, 326).
+
+**Mecûsî hizmetçinin getirdiği et.** Bu iç içelik fıkıhta ayrı bir soru doğurmuştur. Hanefîlere göre muâmelâtta kâfirin sözü de kabul edilir, din işinde ise kabul edilmez. Peki Mecûsî bir hizmetçi çarşıdan et getirip "Bunu bir Müslümandan aldım" derse, o et yenir mi? Yenir. Zeylaî şöyle açıklar: Onun sözü alışveriş hakkında kabul edilmiştir; helallik de bunun içinde, ona bağlı olarak sabit olur. Aynı kişi yalnız "Bu helaldir" deseydi sözü kabul edilmezdi (Zeylaî, *Tebyînü'l-hakâik*, VI, 12). *Bize göre* bu mesele iki tarafın da hakkını verir. Alışveriş haberi din işinden ayrılamaz; Cessâs'ın dediği budur. Ama haber verende aranan vasıf iki alanda aynı değildir; ayrımın doğru yanı da budur.
+
+**Şahitlikle hükmetmek de din işidir.** "Din işleri, insanların kendi haklarındaki işlerden büyüktür" itirazı Debûsî'de de vardır. O, cevap verirken hâkimi gösterir: Hâkimin şahitlikle hükmetmesi Allah'ın farzlarından biridir; bunu terk ederse fâsık olur. Kulun hakkı burada yalnız sebeptir. Zekât da malın sebebiyle, ama Allah hakkı olarak farz olur (Debûsî, *Takvîmü'l-edille*, s. 172). Serahsî bir örnek daha ekler: İçki, hırsızlık ve zina hadleri Allah'ın hakkıdır; bunlara da şahitlikle hükmedilir (Serahsî, *Usûl*, I, 326).
+
+**Hangi din işinde kesinlik aranır?** Cessâs "Din işlerinin hepsinde değil" der; demek ki bir kısmında aranır. Bunu içtihad bahsinde açar. Sahâbe fetvâ meselelerindeki ihtilafı hoş görmüş, bazı meselelerdeki ihtilafı ise reddetmiştir; bu yüzden birbirinden uzaklaşmış, savaşmıştır da. Çünkü bu ikincilerde hükmün delili ortadaydı ve onlardan hakikate isabet etmeleri istenmişti (Cessâs, *el-Fusûl fi'l-usûl*, IV, 20). Adl ve cebr, tevhid ve teşbih gibi konularda da hakikat birdir ve bellidir (Cessâs, *el-Fusûl fi'l-usûl*, IV, 378). Debûsî sınırı daha kısa çizer. Kesinlik, bizden amel değil yalnız inanç isteyen şeylere mahsustur: Allah'ı ve sıfatlarını, âhiret hükümlerini ve peygamberliği bilmek, bir de dinin bir rüknünün onsuz yıkılacağı öteki asıllar (Debûsî, *Takvîmü'l-edille*, s. 173).
+
+**Kesinlik şartı masum imama götürür.** "Din işlerinin hepsi kesin bilgiye dayanmalı" sözü Cessâs'ın karşısına başka bir tartışmada da çıkar. Her çağda masum bir imam gerektiğini söyleyenler buna dayanır: Böyle bir imam yoksa hatadan emin olunamaz. Cessâs'ın cevabı yine şahitlerdir: Öyleyse onların da masum olması gerekirdi. "İmam, şahitlerin doğru söyleyip söylemediğini bilir" denirse, o zaman imamdan başkası şahit dinleyemez; onun hâkimleri ve görevlileri de masum olmalıdır. Böyle olmadığına göre, din işlerinin birçoğu içtihada ve galip zanna dayanabilir (Cessâs, *Ahkâmü'l-Kur'ân*, II, 240). *Bize göre* iki tartışmanın kökü birdir: Her din işinde kesinlik aranınca, onu sağlayacak masum biri de aranır.
+
+**Kadının sözü neden yeter?** Cessâs bunu tefsirinde âyetten çıkarır. Allah, kadınların rahimlerinde olanı gizlemesini yasaklar [Bakara 2/228]. Sözleri kabul edilmeyecek olsaydı "Gizlemeyin" diye öğüt verilmezdi. Öyleyse kadın "Hayızlıyım" derse yakınlık kocasına helal olmaz, "Temizlendim" derse helal olur (Cessâs, *Ahkâmü'l-Kur'ân*, II, 64). Cessâs başka bir yerde bunu genel bir kurala bağlar: Kişi, başkasının göremeyeceği bir hâlini haber verirse sözüne inanılır (Cessâs, *Ahkâmü'l-Kur'ân*, V, 328). Kendisine bir şey emanet edilen kimse de böyledir; "Kayboldu" ya da "Geri verdim" derse sözü geçerlidir. Ama kadının sözünün bir sınırı vardır. Kocası "Hayız görürsen kölem hürdür" dese, kadının "Gördüm" demesiyle köle hür olmaz; çünkü bu, başkası hakkında bir hükümdür (Cessâs, *Ahkâmü'l-Kur'ân*, II, 65).
+
+**Günlük hayattan bir liste.** Sem'ânî aynı delili örneklerle çoğaltır. Kapıcının izniyle eve girilir; "Bunu sana falan gönderdi" diyen elçinin getirdiği alınır; devecinin ve hizmetçinin sözü tutulur. Peygamber {sav} işleri için Enes b. Mâlik'i daha çocukken gönderirdi. Hicrette, o sırada Müslüman olmayan İbn Uraykıt'ı kılavuz tutmuş ve ona güvenmiştir [Buhârî, no. 2263]. Kur'ân öğrenen de hocasının sözüyle yetinir. Bunların bir kısmında din haberindekinden daha kolay davranılır, ama Sem'ânî'ye göre bu, delili bozmaz. Delilin dayandığı nokta iki alanda da vardır: Yanılması ve yalan söylemesi mümkün olan birinin sözüyle iş yapılır (Sem'ânî, *Kavâti'u'l-edille*, I, 339).
+
+**Peygamber'in {sav} sofrası.** Alışveriş haberine din işinin bağlandığını en iyi bu örnek gösterir. Serahsî ile Debûsî'nin anlattığına göre Peygamber {sav} yediğini kendisi ekip biçmezdi. Ona hediye gelirdi, davet edilirdi; yediğinin helal olduğunu getirenin sözüyle bilirdi. Selmân'ın bir tabak taze hurma getirdiği, Berîre'nin de hediyeler verdiği rivayet edilir. Hâlbuki peygamberlere temiz olanı yemek emredilmiştir [Mü'minûn 23/51]. Her yemekte vahiy beklediği de söylenemez: Kızartılmış bir koyundan lokma almış, yutamayınca sebebini sormuş, öğrenince etin sadaka olarak verilmesini emretmiştir (Serahsî, *Usûl*, I, 325–326; Debûsî, *Takvîmü'l-edille*, s. 172). *Bize göre* Cessâs'ın cevabı burada elle tutulur hâle gelir: Helal yeme emri her gün, doğruluğu kesin bilinmeyen haberlerle yerine getirilmiştir.
+
+**İhtiyaç dinde de vardır.** Kul haklarındaki kolaylık ihtiyaca bağlanıyorsa, aynı ihtiyaç dinde de bulunur. Serahsî'ye göre dinin hükümlerini bilmeye ihtiyacımız, Peygamber'in {sav} yanında olup ondan işitenlerin ihtiyacı gibidir. Üzerinden uzun zaman geçince de her hükümde mütevâtir haber bulunmaz (Serahsî, *Usûl*, I, 327). Debûsî kesin yolun ne kadar dar olduğunu gösterir: O yol yalnız Kitab'ın muhkem âyetleridir; bunlar da azdır, çünkü âyetlerin çoğu te'vile açıktır ya da tahsis edilmiştir. Hırsızın cezası âyetle sabitken bile hangi hırsızın elinin kesileceğinde ihtilaf edilmiş, ama kimse ötekini sapıklıkla suçlamamıştır (Debûsî, *Takvîmü'l-edille*, s. 173).
+
+**Haberden kaçan kıyasa sığınır.** Cessâs'a göre kesinlik şartı kıyası da düşürür. Serahsî bunu tersinden sorar: Haber-i vâhidle ameli câiz görmeyen, hükmü kıyasta arar. Hâlbuki kıyas haberden aşağıdadır ve yanılma ihtimali onda daha açıktır. İhtimal taşıyor diye kuvvetliyi bırakıp, ihtimali daha açık olan zayıfa sığınmak nasıl doğru olur? (Serahsî, *Usûl*, I, 327). *Bize göre* bu delil yalnız kıyası kabul edeni bağlar. Kıyası da reddeden muhataba karşı hediye, fetvâ ve hayız örnekleri kalır.
+
+**Ayrım, sahibinin aleyhine de döner.** Muhatap "Şahitlikte istenen, şahitliğin yapıldığını bilmek ve onunla hükmetmektir" diyordu. *Bize göre* aynı cümle haber-i vâhid için de kurulabilir: Bizden istenen, âdil râvinin bunu naklettiğini bilmek ve onunla amel etmektir. Cessâs da sonraki kısımda buna yakın bir şey söyler: Âhâd haberlerin bize gerekli kıldığı, bilgi değil ameldir (Cessâs, *el-Fusûl fi'l-usûl*, III, 93).
+
+**Fark hiç mi yok?** Cessâs "Bu yönden ikisi birdir" der, "her yönden" demez. Muhammed b. el-Hasan'a göre âdil bir kadın evli bir çifte "İkinizi de emzirdim" dese, kadın kocasına haram olmaz. Debûsî sebebini açıklar: Bu haramlık ancak kocanın hakkı ortadan kalkınca sabit olur; haber-i vâhid ise insanların haklarını düşürmekte de doğurmakta da hüccet değildir (Debûsî, *Takvîmü'l-edille*, s. 174). *Bize göre* bu örnek ile yukarıdaki köle örneği aynı şeyi öğretir. Sorulacak soru yalnız "Bu haber dinle mi, alışverişle mi ilgili?" değildir; haberin kimin hakkını değiştirdiğine de bakılır.
+
+**Arapça sayfada iki cümle ters okunur.** Bu kısmın iki cümlesi neşirde Cessâs'ın maksadının tersini söyler. Biri "Muâmelât haberlerini kabul etmemiz gerekirdi" der, öteki "Şer'î kıyas hakikat bilgisine ulaştırır". İkisinde de olumsuzluk edatı düşmüş görünür. İlkinde delil "Hâlbuki bu haberler kabul edilir" diye devam eder; cümle neşirdeki gibi okunursa ortada delil kalmaz. İkincisinde Cessâs'ın kendi sözü elimizdedir. Birkaç sayfa önce "Şer'î kıyas bizi hükmün hakikatine dair bilgiye ulaştırmaz; o ancak galip zandır" demişti (Cessâs, *el-Fusûl fi'l-usûl*, III, 89). Tercümede iki yer de buna göre düzeltilmiş, neşirdeki şekilleri dipnotta verilmiştir.
+
+::: not Sıradaki kısım
+Geriye reddedenlerin son delili kalır: Peygamber'in {sav} haberi bile ancak delillerle birlikte kabul edilmişti. Başkasının haberi neden delilsiz kabul edilsin?
+:::
+:::
+
 [^okuma43]: Neşirde "لَوَجَبَ أَنْ نَقْبَلَ أَخْبَارَ الْمُعَامَلَاتِ" şeklindedir; bağlam gereği "أَنْ لَا نَقْبَلَ" okumasıyla tercüme edildi.
 
 [^okuma44]: Neşirde "لِأَنَّ الْقِيَاسَ الشَّرْعِيَّ يُفْضِيَ إلَى حَقِيقَةِ الْعِلْمِ" şeklindedir; bağlam gereği ve III, 89'daki benzer ifadeye göre "لَا يُفْضِي" okumasıyla tercüme edildi.
@@ -2631,7 +2696,7 @@ Ayrıca Peygamber'in {sav} haberi başlangıçta, ancak insanları onun doğrulu
 
 Şer'î hükümlerdeki âhâd haberlere gelince, bunların bize gerektirdiği şey bilgi değil, ancak amel etmektir.
 
-Peygamber'in {sav} haberlerini haber-i vâhidi reddetmeye delil getiren kimse de [aslında] bizim anlattığımız şeye inanmaktadır.
+Peygamber'in {sav} haberlerini haber-i vâhidi reddetmeye delil getiren kimse, anlattığımız şeyi gözden kaçırmaktadır.[^okuma81]
 
 Ayrıca bu söz, şahitlikler, muâmelât haberleri, fetvâ, hâkimin hükmü ve benzerlerinde sahibi aleyhine bozulmaktadır; çünkü bu haberler, doğruluklarını gerektiren delillerden yalın olmalarına rağmen herkesin nazarında kabul edilir. Onun "Bu, haber verenin Peygamber'den {sav} daha yüksek mertebede olmasını gerektirir" sözüne gelince, durum onun sandığı gibi değildir. Çünkü bu ancak şöyle deseydik öyle olurdu: "Peygamber'in {sav} haberi, kendi başına, doğruluğunu gerektiren başka deliller ona eşlik etmedikçe bilgi gerektirmez; başkasının haberi ise delillerin eşlik etmesi olmaksızın kendi başına bilgi gerektirir."
 
@@ -2640,7 +2705,9 @@ Hâlbuki biz şöyle diyoruz: Başkasına Peygamber'den {sav} haber veren kimsen
 Ve şöyle diyoruz: Peygamber'in {sav} haberi, haberinin ve davet ettiği şeyin doğruluğu hakkında bilgi hâsıl olmasını gerektirdiği için, onun doğruluğunu gerektiren delillere ihtiyaç duymuştur. Böylece biz Peygamber'den {sav} haber vereni, haberi hususunda ondan {sav} daha yüksek mertebeye koymuş olmadık. Eğer bu, soranın sandığı gibi olsaydı, muâmelât haberlerini, şahitlikleri, fetvâyı ve hükmü haber veren kimseleri Peygamber'den {sav} daha yüksek mertebede sayması ona lâzım gelirdi. Çünkü [soran], bunların haberini, habere eşlik eden ve onu tasdik etmeyi gerektiren bir delil olmaksızın kabul etmekte, Peygamber'in {sav} haberini ise ancak doğruluğuna delil getirildikten sonra kabul etmektedir.
 :::
 
-[^okuma45]: Neşirde "فَإِنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - بَدْءٌ فَإِنَّمَا كَانَ" şeklindedir; "بَدْءًا إنَّمَا كَانَ" (başlangıçta ancak … idi) anlamında tercüme edildi. Ardından gelen "وَكُلِّ مَنْ دَعَا إلَى الْعِلْمِ بِصِحَّةِ خَبَرِهِ" cümlesinin yüklemi düşmüş görünmektedir; köşeli parantez içindeki tamamlama takdirdir. Sonraki "(كُلِّ مَا)" ibaresi neşirde parantez içindedir; muhakkik eklemesidir.
+[^okuma45]: Neşirde "فَإِنَّ خَبَرَ النَّبِيِّ - عَلَيْهِ السَّلَامُ - بَدْءٌ فَإِنَّمَا كَانَ" şeklindedir; "بَدْءًا إنَّمَا كَانَ" (başlangıçta ancak … idi) anlamında tercüme edildi. Ardından gelen "وَكُلِّ مَنْ دَعَا إلَى الْعِلْمِ بِصِحَّةِ خَبَرِهِ" cümlesinin yüklemi ya düşmüştür ya da araya giren "وَكَذَلِكَ نَقُولُ" cümlesinden sonraki "فَغَيْرُ جَائِزٍ" sözüdür; anlam iki durumda da aynıdır, köşeli parantez içindeki tamamlama buna göre yapıldı. Sonraki "(كُلِّ مَا)" ibaresi neşirde parantez içindedir; muhakkik eklemesidir.
+
+[^okuma81]: Neşirde "مُعْتَقِدٌ لِمَا وَصَفْنَا" (anlattığımız şeye inanmaktadır) şeklindedir. Bu anlam bağlama uymadığı için "مُغْفِلٌ" (gözden kaçıran) okumasıyla tercüme edildi. Müellif başka eserlerinde de muhatabına bu kalıpla cevap verir: "فَالْمُسْتَدِلُّ بِهَذِهِ الْآيَةِ عَلَى مَا ذَكَرَ مُغْفِلٌ لِحُكْمِهَا" (Cessâs, *Ahkâmü'l-Kur'ân*, V, 228); "فالمستدل به على نفيها: مغفل لحكم الدلالة" (Cessâs, *Şerhu Muhtasari't-Tahâvî*, I, 199).
 
 ::: paralel Tâife Kelimesine Dayanan İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 94–95 (Şâmile neşri, kitap nr. 676)
 قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: جَمِيعُ مَا قَدَّمْنَا مِنْ الدَّلَائِلِ الْمُوجِبَةِ لِقَبُولِ خَبَرِ الْوَاحِدِ الَّذِي لَا دَلَالَةَ مَعَهُ مُوجِبُ الْعِلْمِ بِصِحَّةِ مُخْبِرِهِ فِي أُمُورِ الدِّينِ، مِنْ جِهَةِ الْكِتَابِ وَالسُّنَّةِ، وَاتِّفَاقِ الْأُمَّةِ، فَهُوَ دَالٌّ: عَلَى أَنَّهُ بَيْنَ خَبَرِ الْوَاحِدِ وَالِاثْنَيْنِ.
@@ -2941,6 +3008,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Tûfî, *Şerhu Muhtasari'r-Ravza* (10781).
 - Zencânî, *Tahrîcü'l-furû' ale'l-usûl* (6298).
 - Zerkeşî, *el-Bahrü'l-muhît fî usûli'l-fıkh*, Kütübî neşri (21593).
+- Zeylaî, Osman b. Ali, *Tebyînü'l-hakâik şerhu Kenzi'd-dekâik* (23023).
 
 ## Hadis ve râvi kaynakları {-}
 
