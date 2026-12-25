@@ -2361,7 +2361,7 @@ Cessâs Kur'ân, sünnet ve icmâdan sonra dördüncü delile geçer: nazar, yan
 
 **Halktan biri gerçekten mecbur mu?** Gazâlî, "Âmmî müftîye uymak zorundadır, âlim değildir" sözünü de reddeder. Ona göre böyle bir zorunluluk yoktur: Âmmî, yükümlülük bulunmadığı aslına dönebilirdi. Karşı taraf zaten, tek kişinin haberini duyan müftînin böyle yapması gerektiğini söylüyordu (Gazâlî, *el-Mustasfâ*, s. 121). Cessâs ise bu kapıyı kapalı tutar; ona göre âmmî, meseleyi eskiden olduğu gibi bırakamaz (Cessâs, *el-Fusûl fi'l-usûl*, IV, 281–282). *Bize göre* itiraza başka yoldan cevap vermesi de bundandır.
 
-**Aynı kıyas başka bir tartışmada.** Haberi ancak iki râviden kabul edenlere karşı da fetvâ örnek gösterilmiştir. Ebû Alî el-Cübbâî iki râvi şart koşar. Şîrâzî buna şöyle karşılık verir: Bu, şer'î bir hükmü haber vermektir; fetvâ gibi onun da tek kişiden kabulü câizdir (Şîrâzî, *el-Lüma'*, s. 73). Ebû Ya'lâ'ya göre de müftînin sözünü kabul ederken aranmayan şart, Peygamber'in {sav} sözünü kabul ederken de aranmaz (Ebû Ya'lâ el-Ferrâ, *el-Udde*, III, 873). Cessâs iki râvi şartını babın sonunda ele alacaktır.
+**Aynı kıyas başka bir tartışmada.** Haberi ancak iki râviden kabul edenlere karşı da fetvâ örnek gösterilmiştir. Ebû Ali el-Cübbâî iki râvi şart koşar. Şîrâzî buna şöyle karşılık verir: Bu, şer'î bir hükmü haber vermektir; fetvâ gibi onun da tek kişiden kabulü câizdir (Şîrâzî, *el-Lüma'*, s. 73). Ebû Ya'lâ'ya göre de müftînin sözünü kabul ederken aranmayan şart, Peygamber'in {sav} sözünü kabul ederken de aranmaz (Ebû Ya'lâ el-Ferrâ, *el-Udde*, III, 873). Cessâs iki râvi şartını babın sonunda ele alacaktır.
 
 **Kur'ân sabit olmadı, hüküm sabit oldu.** Bu ayrımın fıkıhta bir örneği vardır. Yemin kefâreti orucu üç gündür [Mâide 5/89]. İbn Mes'ûd'un kıraatinde bu üç gün için "peş peşe" kaydı da bulunur. Cessâs'a göre bu kelime bugün Kur'ân'da yoktur, Kur'ân diye okunamaz, ondan olduğu da kesin söylenemez (Cessâs, *el-Fusûl fi'l-usûl*, II, 254). Yine de Hanefîlere göre oruç peş peşe tutulur: Peş peşelik sabit olmuş, tilâvet sabit olmamıştır. Mâlik ile Şâfiî ise ayrı günlerde tutulmasını yeterli görür (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 121). Yalnız bir fark vardır. Cessâs orada haber-i vâhide değil, bu kıraatin o devirde Kûfe'de yaygın oluşuna dayanır. İbrâhîm en-Nehaî, çocukken mektepte kendilerine Zeyd'in kıraati gibi Abdullah'ın kıraatinin de öğretildiğini anlatır (Cessâs, *el-Fusûl fi'l-usûl*, I, 198–199). *Bize göre* dayanak değişse de ayrım aynıdır: Bir sözün Kur'ân'dan olduğunu ispatlamak başka, bildirdiği hükümle amel etmek başkadır.
 
@@ -2801,11 +2801,79 @@ Tâife bir topluluğun adıdır; bir kişiye tâife denmez. Tâifenin içinden y
 Ebû Bekir {rh} dedi ki: Onun "Tâife topluluğun adıdır" sözüne gelince, bunu ne dil ne de şeriat yönünden ispat etmenin yolu yoktur.[^okuma67] Aksine Kur'ân'dan ve seleften gelen deliller, tâife isminin bazen bir kişiyi de kapsadığını açıkça gösterir. Allah Teâlâ "Onlara uygulanan cezaya mü'minlerden bir tâife şahit olsun" [Nûr 24/2] buyurmuştur. Tefsirde bunun en azının bir kişi olduğu rivayet edilmiştir. Demek ki selef bu yerdeki tâife ismini bir kişi olarak tevil etmiştir; eğer bu isim bir kişiye de verilen bir ad olmasaydı onu bu şekilde tevil etmezlerdi. Allah Teâlâ "Eğer mü'minlerden iki tâife birbiriyle çarpışırsa aralarını düzeltin" [Hucurât 49/9] buyurmuş, sonra hitabın akışı içinde "İki kardeşinizin arasını düzeltin" [Hucurât 49/10] demiştir. Bu da tâife ile bir kişiyi kastettiğini gösterir. Örf ve âdette de tâife, ba'z (bir kısım) ve cüz' (parça)[^okuma47] isimlerinin aynı şekilde kullanıldığı görülür. Görmez misin ki biri "Bu dirhemlerden bir tâife filan kimsenindir" dese, ona bunlardan az ya da çok, dilediği kadarını verir; tıpkı "Bunların bir kısmı" ya da "bir parçası onundur" dediğinde olduğu gibi. Durum böyle olunca tâife ba'z (bir kısım) anlamında olur ve onlardan bir tekini de kapsar.
 :::
 
+::: izah Bir Kişiye "Tâife" Denir mi?
+### Ne yapıyor?
+Cessâs babın başında söz verdiği ikinci işe geçer: iki kişinin haberini kabul edip bir kişininkini reddedenlere cevap vermek. Önce yeni muhatabı tanıtır. Bu kimsenin kendi delilleri vardır; ayrıca buraya kadar getirilen delillerin bazısına itiraz eder. İlk itirazı tâife âyetinedir [Tevbe 9/122]: Tâife topluluğun adıdır, bir kişiye tâife denmez. Cessâs bu iddiayı üç yoldan çürütür: selefin tefsiri, Kur'ân'ın kendi dili ve insanların günlük konuşması.
+
+### Akış
+1. **Geçiş:** Kitap, sünnet ve ümmetin ittifakından getirilen delillerin hepsi, bir kişinin haberi ile iki kişinin haberi arasında fark olmadığını gösterir.
+2. **Yeni muhatap:** Ehl-i ilimden bazıları iki kişinin haberini kabul eder, bir kişininkini reddeder. Cessâs onun hem delillerini hem itirazlarını ele alacağını söyler.
+3. **İtiraz:** Tâife bir topluluğun adıdır. Öyleyse içinden çıktığı fırka da üçten fazla olmalıdır. "Her fırkadan bir topluluk yola çıksaydı" denseydi, fırkanın üçten fazla olduğu anlaşılırdı.
+4. **Cevabın özü:** Bu iddia ne dil ne de şeriat yönünden ispat edilebilir. Deliller, tâife adının bazen bir kişiyi de kapsadığını açıkça gösterir.
+5. **Selefin tefsiri:** Cezaya şahit olacak tâifenin [Nûr 24/2] en azının bir kişi olduğu rivayet edilmiştir. Bu ad bir kişiye verilmeseydi selef onu böyle tevil etmezdi.
+6. **Kur'ân'ın dili:** Allah "mü'minlerden iki tâife" [Hucurât 49/9] buyurmuş, sözün devamında "iki kardeşiniz" [Hucurât 49/10] demiştir. Demek ki tâife ile bir kişiyi de kastetmiştir.
+7. **Günlük konuşma:** Tâife, "bir kısım" ve "parça" gibi kullanılır. "Bu dirhemlerden bir tâife filanındır" diyen, ona az ya da çok, dilediği kadarını verir.
+8. **Sonuç:** Tâife "bir kısım" demektir; tek bir kişi de topluluğun bir kısmıdır.
+
+### Kilit kavramlar
+- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** En az üç kişilik topluluk ve onun bir parçasıdır. Cessâs böyle tanımlar; muhatap ise tâifenin de topluluk olmasını ister (metin).
+- **{lugat:Selef|İslâm'ın ilk nesillerinin âlimleri; sahâbe ve tâbiûn}:** İslâm'ın ilk nesillerinin âlimleri, yani sahâbe ve tâbiûndur. Cessâs onların tefsirini, kelimenin neye elverdiğine delil sayar (metin).
+- **{lugat:Sözün akışı (siyâk)|bir sözün, öncesi ve sonrasıyla birlikte gidişi}:** Bir sözün, öncesi ve sonrasıyla birlikte gidişidir. Cessâs "iki tâife"yi, devamındaki "iki kardeşiniz" sözüyle açıklar (metin).
+- **{lugat:Örf|insanların konuşmada ve işlerinde yerleşmiş alışkanlığı}:** İnsanların konuşmada ve işlerinde yerleşmiş alışkanlığıdır. Dirhem örneği buna dayanır (metin).
+
+### "Tâife" için ne dediler?
+| Müellif | İnsanlar hakkında kullanılınca |
+|---|---|
+| Zeccâc | Topluluk; en azı iki kişi |
+| Kaffâl eş-Şâşî | Topluluk; en azı üç kişi |
+| İbn Fâris | Topluluk, belli bir sayısı yok; bir ve iki kişi de kastedilir |
+| İbn Kuteybe | Çoğul bir söz; bir ve iki kişi de kastedilir |
+| Râgıb el-İsfahânî | Topluluk; bir kişi de kastedilebilir |
+| İbn Hazm | Bir kişi ve yukarısı |
+
+### Neden önemli?
+**Önceki deliller neden yeterli?** Cessâs bu kısma bir hatırlatmayla başlar: Buraya kadar getirilen deliller bir kişinin haberi için de geçerlidir. Gerçekten de kıblenin değiştiğini namazdaki cemaate bildiren tek kişiydi. Şarabın yasaklandığı haberini Ensâr'a getiren de öyle. *Bize göre* bu yüzden yeni muhatap yalnız kendi delilini getirmekle yetinemez; önce bu örnekleri açıklaması gerekir. İtirazlarının tâife âyetinden başlayıp sahâbe haberlerine kadar uzanması bundandır.
+
+**Bu defa sayı önemlidir.** Babın başında Cessâs delilini tâifenin sayısına bağlamamıştı: Durum hangi şekilde olursa olsun tâife, haberi tevâtür derecesine ulaşmayanları da kapsar (Cessâs, *el-Fusûl fi'l-usûl*, III, 76). Tevâtür isteyene karşı bu yeterliydi. Yeni muhatap ise iki kişinin haberini zaten kabul eder. *Bize göre* bu yüzden sayı artık belirleyicidir. Tâifenin en azı iki kişi olsaydı âyet, muhatabın aleyhine değil lehine olurdu.
+
+**Muhatap kimdir?** Cessâs onun adını vermez, "ehl-i ilimden bazıları" der. Sonraki usûl eserleri bu görüşü Mu'tezile'den Ebû Ali el-Cübbâî'ye nispet eder. Basrî onun sözünü şöyle nakleder: İki âdil râvinin haberiyle amel vâciptir. Haberi yalnız bir kişi rivayet etmişse onunla amel ancak bir destek bulununca câizdir. Bu destek bir zâhir, sahâbeden bazılarının ameli, bir içtihad ya da haberin yayılmış olmasıdır (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138). Zerkeşî, Cübbâî'den yapılan nakillerin en sağlamının bu olduğunu söyler (Zerkeşî, *el-Bahrü'l-muhît*, VI, 216). Kelvezânî de Cübbâî'ye cevap verirken önce bu âyeti anar: Tâife bir kişiye de denir (Kelvezânî, *et-Temhîd*, III, 75). *Bize göre* görüşler örtüşür, ama metinde muhatabın Cübbâî olduğunu gösteren bir ifade yoktur.
+
+**Aynı hesap iki yönde.** Cessâs babın başında fırkadan tâifeye inmişti: Fırka topluluğun adıdır, topluluğun en azı üçtür. Tâife onun bir parçasıdır; öyleyse üçten azın haberiyle de amel gerekir (Cessâs, *el-Fusûl fi'l-usûl*, III, 76). Muhatap ters yönde yürür: Tâife topluluktur, öyleyse fırka üçten fazladır. *Bize göre* ikisi de aynı kurala dayanır: Parça bütünden azdır. Ayrıldıkları nokta, hesaba hangi kelimeden başladıklarıdır. Bu yüzden Cessâs fırkayı tartışmaz, doğrudan "tâife" kelimesine döner.
+
+**Fırka kaç kişidir?** Fırkanın üç kişi sayılması da itirazsız kalmamıştır. Râzî bu itirazı kendisi anlatır: Her üç kişi bir fırkaysa Şâfiîlere neden "bir fırka" denir? Cevabı şudur: Fırka, "kıt'a" gibi, ayrılmış her şeye denir; dilde tek kişiye bile söylenir. Âyette onu üç kişiyle sınırlarız, çünkü içinden bir tâife çıkabilmelidir. Şâfiîler ise mezhep olarak bir, kişi olarak çok fırkadır (Fahreddin er-Râzî, *el-Mahsûl*, IV, 362–363). Bir itiraz daha vardır: O zaman her üç kişiden birinin yola çıkması gerekirdi. Beyzâvî'nin cevabı kısadır: Nas bu noktada tahsis edilmiştir (İsnevî, *Nihâyetü's-sûl*, s. 264).
+
+**Dilciler ne der?** Cessâs'ın karşısındaki iddia sahipsiz değildir. Zeccâc, "Tâife bir kişidir" diyenin dil âlimlerinin bildiğine aykırı konuştuğunu söyler. Ona göre tâife topluluk anlamındadır, topluluğun en azı da ikidir. Cezaya şahit olanların bir topluluk olmasını da bu yüzden ister: Kelimede ağır basan anlam topluluktur (Zeccâc, *Me'âni'l-Kur'ân ve i'râbüh*, IV, 28–29). *Bize göre* iki kişinin haberini kabul edip bir kişininkini reddeden kimse, dilde kendisine bundan uygun bir dayanak bulamazdı. İbn Hacer bu görüşe verilen cevabı da aktarır: Tâife dilde bir şeyin parçasıdır, onda belli bir sayı aranmaz (İbn Hacer, *Fethu'l-bârî*, XIII, 234). İbn Hazm ise kelimenin bir kişiye ve yukarısına denmesinde dilciler arasında ihtilaf bulunmadığını söyler (İbn Hazm, *el-İhkâm*, I, 109). *Bize göre* iki taraf da dilcileri kendi yanında saydığı için, Cessâs'ın önce selefin tefsirine ve Kur'ân'ın kullanımına başvurması yerindedir.
+
+**Çoğul bir söz, bir kişi.** İbn Fâris'in iki eseri meseleyi aydınlatır. Birinde tâifeyi, bir şeyin çevresini saran topluluk diye açıklar ve Arapların ona belli bir sayı koymadığını söyler (İbn Fâris, *Mekâyîsü'l-luga*, III, 432–433). Ötekinde aynı kelimeyi, çoğul söylenip bir ve iki kişinin kastedildiği sözlere örnek verir (İbn Fâris, *es-Sâhibî*, s. 161). İbn Kuteybe de öyle yapar ve Katâde'nin bir sözünü ekler: "Sizden bir tâifeyi affetsek de" [Tevbe 9/66] âyetinde kastedilen bir kişidir, Allah ona tâife demiştir (İbn Kuteybe, *Te'vîlü müşkili'l-Kur'ân*, s. 173). *Bize göre* iki açıklama birbirini bozmaz: Kelime topluluk bildiren bir kalıptadır, ama kullanımı bir kişiye kadar iner. Cessâs'ın delili için ikincisi yeterlidir; çünkü o, tâifenin yalnız "bazen" bir kişiyi kapsadığını söyler.
+
+**Eşyada parça, insanda topluluk mu?** Kaffâl eş-Şâşî, Cessâs'ın dirhem örneğini zayıflatabilecek bir ayrım yapar. Eşyada tâife parçadır: "Kumaştan bir tâife" denir. İnsan gibi bir cins hakkında söylenince ise topluluk kastedilir, onun da en azı üçtür (Zerkeşî, *el-Bahrü'l-muhît*, IV, 131). *Bize göre* Cessâs'ın delil sırası bu itirazı karşılar: Dirhem örneğini en sona koyar; ondan önce getirdiği iki âyet insanlar hakkındadır.
+
+**Selefin tefsiri neden dile delildir?** Cessâs'ın kuralı tek cümledir: Kelime o anlama elvermeseydi selef onu böyle tevil etmezdi. Tefsirinde bu kurala birkaç yerde dayanır. "Boşamaya karar verirlerse" [Bakara 2/227] sözünü açıklarken gerekçesini de söyler: Selef dili ve kelimelerin neye elverdiğini bilen kimselerdi (Cessâs, *Ahkâmü'l-Kur'ân*, II, 50). "Yoldan geçenler" [Nisâ 4/43] sözünü Ali ile İbn Abbâs yolcu diye açıklamıştır; bu ad yolcuya verilmeseydi öyle açıklamazlardı (Cessâs, *Ahkâmü'l-Kur'ân*, III, 170). Şafağa kimi kızıllık, kimi beyazlık demiştir; demek ki kelime ikisini de kapsar. Cessâs kuralın sınırını da burada çizer: Bu yol, kelimenin neye gelebileceğini gösterir; âyette hangisinin kastedildiğine ayrıca delil aranır (Cessâs, *Ahkâmü'l-Kur'ân*, III, 260).
+
+**Selef bu kelimede ihtilaf etmemiş miydi?** Tâife için Muhammed b. Kâ'b bir, Atâ iki, Zührî üç, Hasan on kişi demişti. Muhatap bu ihtilafı kendi lehine kullanabilir. Serahsî ise tersini yapar: Bu ihtilaf, kelimenin bu sayıların her birini kapsayabileceğinde birleştiklerini gösterir (Serahsî, *Usûl*, I, 323). *Bize göre* bu, Cessâs'ın şafak hakkındaki kuralının aynısıdır: İki farklı tefsir, kelimenin ikisine de elverdiğinin delilidir.
+
+**Kelime başka, maksat başka.** Cessâs, Nûr âyetindeki tâife hakkında Mücâhid'in sözünü de nakleder: Bir adamdan bin kişiye kadardır. Ama kendisi, cezada bir topluluğun bulunmasını daha uygun görür. Dayanağı Katâde'nin sözüdür: Maksat ibrettir; haber yayılmalı, insanlar sakınmalıdır (Cessâs, *Ahkâmü'l-Kur'ân*, V, 106). Taberî de kelimenin bir kişiye denildiğini kabul eder, ama dört kişiden az olmamasını müstehap görür; dört kişi olunca emrin yerine geldiğinde ihtilaf kalmaz (Taberî, *Câmi'u'l-beyân*, XVII, 149). Şâfiî'nin korku namazında tâifenin üçten az olmamasını müstehap görmesi de buna benzer (Zerkeşî, *el-Bahrü'l-muhît*, IV, 130). *Bize göre* burada iki ayrı soru vardır: Kelime en az kaç kişiye denir? Bu iş için kaç kişi uygundur? İkincisinin cevabı birincisini değiştirmez.
+
+**İki adam, iki tâife.** Serahsî, Hucurât âyetinde bir ayrıntıya dikkat çeker: "Aralarını düzeltin" sözünde çoğul değil, ikil zamir vardır; ardından da "iki kardeşiniz" denmiştir. Ona göre böylece iki adama iki tâife adı verilmiştir (Serahsî, *Usûl*, I, 322–323). *Bize göre* zamir tek başına yetmez, çünkü iki topluluk için de ikil kullanılır. Daha güçlü ipucu, âyetin iniş sebebidir. Katâde, bir hak yüzünden çekişen iki adamı anlatır; biri kabilesinin çokluğuna güvenmiş, iş nalınlarla vuruşmaya varmıştır. Hasan ise bir topluluğun, Mücâhid Evs ile Hazrec'in kavgasından söz eder (Cessâs, *Ahkâmü'l-Kur'ân*, V, 279). Cessâs bu ihtilafa bağlı kalmayan bir dayanak da verir: İki kişi çarpışırsa âyetin hükmüne girdiklerinde ihtilaf yoktur (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+
+**Buhârî aynı delili daha önce kurmuştu.** Buhârî haber-i vâhid bölümüne tâife âyetiyle başlar ve hemen ekler: "Bir adama da tâife denir." Dayanağı Cessâs'ınkiyle aynıdır: İki adam çarpışsa, "mü'minlerden iki tâife" âyetinin mânâsına girer (Buhârî, *el-Câmiu's-sahîh*, Ahbârü'l-âhâd, 1). İbn Hacer bundan, Buhârî'nin kelimeyi belli bir sayıya bağlamadığı sonucunu çıkarır (İbn Hacer, *Fethu'l-bârî*, XIII, 234). *Bize göre* bu, delilin Hanefîlere özgü olmadığını gösterir.
+
+**Dirhem örneğinin hükmü bellidir.** Cessâs'ın örneği, Hanefî fıkhında hükmü bilinen bir sözdür. "Filana bir şey borçluyum" diyen kimse miktarı kendisi söyler; ona ancak sözüne girdiğinden emin olduğumuz kadarı yüklenir. Birine malından "bir şey" vasiyet edenin vârisleri de dilediği kadarını verir; çünkü bu ad aza da çoğa da denir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, IV, 162–163). Serahsî aynı hükmü "cüz", "tâife" ve "ba'z" kelimelerini birlikte anarak verir (Serahsî, *el-Mebsût*, XXVIII, 88). *Bize göre* örneğin gücü buradadır: Tâifenin dilde bir alt sınırı olsaydı, vârisler o sınırdan azını veremezdi.
+
+**Kelimenin sonundaki "tâ".** Arapçada "tâife" dişil bir kalıptadır. Bir erkeğe bu ekle nasıl tâife denir? Serahsî'ye göre Araplar bu eki, erkek olsun kadın olsun, tek kişinin sıfatında da kullanır; "yükü ağır olan kimse" [Fâtır 35/18] sözündeki kelime de böyledir (Serahsî, *Usûl*, I, 322–323). Râgıb kelimeyi "râviye" (çok rivayet eden) ve "allâme" (çok bilen) sözlerine benzetir (Râgıb el-İsfahânî, *el-Müfredât*, s. 531–532). Bunlar da "tâ" ile biter ve bir erkek hakkında söylenir.
+
+**Arapça sayfada iki kelime.** Bu kısmın neşrinde "Ne *delil* ne de şeriat yönünden" ve "tâife, ba'z ve *haber*" yazılıdır. Tercümede birincisi "dil", ikincisi "cüz'" diye okundu. İkisini de müellifin tefsiri destekler; orada tâifenin dilde "bir kısım" ve "bir şeyin parçası" demek gibi olduğunu söyler (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+
+::: not Sıradaki kısım
+Muhatap bu defa Peygamber'in {sav} tek bir kişiye verdiği "İşittiğini ulaştır" emrine yönelir: Bu emir fâsığa da verilmiştir, tek şahide de şahitlik emredilir. Öyleyse emir, haberin kabul edileceğini nasıl gösterir?
+:::
+:::
+
 [^okuma46]: Neşirde "فَهُوَ دَالٌّ: عَلَى أَنَّهُ بَيْنَ خَبَرِ الْوَاحِدِ وَالِاثْنَيْنِ" şeklindedir; ibarede "لَا فَرْقَ" gibi bir ifade düşmüş görünmektedir. Köşeli parantez içindeki tamamlama bağlama göre yapılmıştır.
 
-[^okuma47]: Neşirde "اسْمَ الطَّائِفَةِ وَالْبَعْضِ وَالْخَبَرِ" şeklindedir; cümlenin devamındaki "أَوْ جُزْءٌ مِنْهَا" ifadesine göre "وَالْجُزْءِ" okumasıyla tercüme edildi.
+[^okuma47]: Neşirde "اسْمَ الطَّائِفَةِ وَالْبَعْضِ وَالْخَبَرِ" şeklindedir; cümlenin devamındaki "أَوْ جُزْءٌ مِنْهَا" ifadesine göre "وَالْجُزْءِ" okumasıyla tercüme edildi. Müellif tefsirinde de tâifeyi "الْبَعْضُ وَالْقِطْعَةُ مِنْ الشَّيْءِ" (bir kısım, bir şeyin parçası) sözüyle açıklar (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
 
-[^okuma67]: Neşirde "مِنْ أَدِلَّةٍ، وَلَا شَرْعٍ" şeklindedir; "مِنْ لُغَةٍ، وَلَا شَرْعٍ" okumasıyla tercüme edildi. Cessâs I. ciltte başka bir iddiayı aynı kalıpla reddeder: "لَا يَرْجِعُ قَائِلُهُ فِي إثْبَاتِهِ إلَى دَلَالَةٍ مِنْ لُغَةٍ وَلَا شَرْعٍ" (Cessâs, *el-Fusûl fi'l-usûl*, I, 291). Burada da hemen ardından dildeki kullanıma başvurur.
+[^okuma67]: Neşirde "مِنْ أَدِلَّةٍ، وَلَا شَرْعٍ" şeklindedir; "مِنْ لُغَةٍ، وَلَا شَرْعٍ" okumasıyla tercüme edildi. Cessâs I. ciltte başka bir iddiayı aynı kalıpla reddeder: "لَا يَرْجِعُ قَائِلُهُ فِي إثْبَاتِهِ إلَى دَلَالَةٍ مِنْ لُغَةٍ وَلَا شَرْعٍ" (Cessâs, *el-Fusûl fi'l-usûl*, I, 291). Burada da hemen ardından dildeki kullanıma başvurur; tefsirinde aynı konuda "الطَّائِفَةَ فِي اللُّغَةِ كَقَوْلِك الْبَعْضُ" der (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
 
 ::: paralel Edâ Emrine Dayanan İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 95–96 (Şâmile neşri, kitap nr. 676)
 وَقَالَ فِي أَمْرِ النَّبِيِّ - عَلَيْهِ السَّلَامُ - الْوَاحِدَ بِالْأَدَاءِ عَنْهُ: إنَّهُ لَا دَلَالَةَ فِيهِ عَلَى قَبُولِ خَبَرِهِ، لِأَنَّ الْأَمْرَ بِالْأَدَاءِ لَا يَخْتَصُّ بِالْعُدُولِ دُونَ الْفُسَّاقِ.
@@ -2928,7 +2996,7 @@ Cessâs'ın bu kısımda adını verdiği ve küçük yaşta işittiklerini riva
 ### Neden önemli?
 **Küçükken işitme sonraki usûlde ayrı bir bab olmuştur.** Hatîb el-Bağdâdî "Küçüğün işitmesinin sıhhati" diye bir bab açar. Tâbiûn döneminde ve ona yakın zamanda hadisi çoğunlukla buluğa ermiş ve âlimlerin meclisine oturabilecek hâle gelmiş kimselerin yazdığını, Kûfelilerin yirmi yaşını doldurmadan hadis dinlemediğinin söylendiğini, bazılarının sınırı on beş, bazılarının on üç saydığını aktarır; sonra şöyle der: "Âlimlerin cumhuru, yaşı bundan küçük olanın işitmesinin sahih olduğunu söyler; bize göre doğru olan budur" (Hatîb el-Bağdâdî, *el-Kifâye*, s. 54). Hatîb başka bir yerde, sahâbenin kadınların, kölelerin ve "küçükken hadis alıp büyüyünce rivayet eden" kimselerin haberiyle amel ettiğini kabul eder; ancak bunu, sahâbenin onların hâlini sınayıp doğruluklarını bildikten sonra yaptığı şartına bağlar (Hatîb el-Bağdâdî, *el-Kifâye*, s. 82–83). Cessâs ise burada yaş sınırı tartışmasına girmez; meseleyi sahâbe uygulaması üzerinden kapatır: Ümmet İbn Abbâs'ın ve diğerlerinin rivayetlerini yaşlarına bakmadan asıl kabul etmiştir.
 
-**Muhatap kimdir?** Cessâs muhatabının adını vermez; onu yalnız "iki kişinin haberini kabul eden kimse" diye niteler. Sonraki usûl eserleri bu görüşü Mu'tezile'den Ebû Ali el-Cübbâî'ye nispet eder. Zerkeşî, Cübbâî'den yapılan nakillerin en sağlamının Ebü'l-Hüseyin el-Basrî'nin *el-Mu'temed*'deki nakli olduğunu söyler. Bu nakle göre Cübbâî şöyle demiştir: "İki kişi bir haberi rivayet ederse onunla amel vâcib olur. Yalnız bir kişi rivayet ederse, onu bir zâhir, sahâbeden bazılarının onunla ameli ya da bir içtihad desteklemedikçe, yahut haber yaygın olmadıkça [onunla amel] câiz olmaz" (Zerkeşî, *el-Bahrü'l-muhît*, VI, 216). Zerkeşî, Kādî Ebü't-Tayyib'den de Cübbâî'nin bunu Ebû Bekir ile Ömer'in mezhebi saydığını, çünkü ikisinin râvilerde ziyade istediğini nakleder (Zerkeşî, *el-Bahrü'l-muhît*, VI, 215). Ebû Bekir'in ziyade istemesine örnek, Cessâs'ın da andığı nine meselesidir. Kabîsa b. Züeyb'in rivayetine göre Muğîre b. Şu'be ninenin altıda bir aldığını haber verince Ebû Bekir "Seninle başka biri var mı?" diye sormuş, Muhammed b. Mesleme de aynı şeyi söyleyince hükmü uygulamıştır (Hatîb el-Bağdâdî, *el-Kifâye*, s. 26). Cessâs'ın ikinci ilzâmı tam bu delile yöneliktir. *Bize göre* metinde Cessâs'ın muhatabını Cübbâî olarak belirleyen bir ifade yoktur; burada gösterilen yalnız, Cessâs'ın cevap verdiği görüşün sonraki literatürde kime nispet edildiğidir.
+**Muhatabın dayandığı örnek.** Cessâs'ın ikinci ilzâmında geçen nine meselesi, iki kişi şart koşanların dayandığı bir örnektir. Zerkeşî'nin Kādî Ebü't-Tayyib'den naklettiğine göre Ebû Ali el-Cübbâî (bk. tâife itirazının izahı) bu şartı Ebû Bekir ile Ömer'in mezhebi sayar, çünkü ikisi râvilerde ziyade istemiştir (Zerkeşî, *el-Bahrü'l-muhît*, VI, 215). Kabîsa b. Züeyb'in rivayetinde Muğîre b. Şu'be ninenin altıda bir aldığını haber verince Ebû Bekir "Seninle başka biri var mı?" diye sormuş, Muhammed b. Mesleme de aynısını söyleyince hükmü uygulamıştır (Hatîb el-Bağdâdî, *el-Kifâye*, s. 26). Cessâs burada olayın kendisini tartışmaz; muhatabın ölçüsünü ona uygular: Tek kişinin haberinde "başka yoldan da duymuşlardır" denebiliyorsa, iki kişininkinde de denebilir. Ebû Bekir'in neden ikinci bir kişi istediği, icmâ kısmının izahında anlatılmıştı. İbnü's-Sübkî'nin cevabı da aynı yöndedir: Sahâbe ikinci kişiyi ancak rivayetten kuşku duyduğunda istemiştir. Tek kişinin haberini bazen kabul edip bazen etmemeleri böyle açıklanır (İbnü's-Sübkî, *el-İbhâc*, II, 324).
 
 **Uhud ve Hendek ihtilafı.** İbn Ömer'in arz edilmesi hadisi Buhârî ve Müslim'de "Uhud günü on dört yaşında, Hendek günü on beş yaşında" şeklindedir (bk. tercümedeki atıf). Cessâs ise "Bedir günü on dört, Uhud günü on beş" der ve öbür rivayeti, Uhud ile Hendek arasında iki yıl bulunduğu gerekçesiyle galat sayar. *Bize göre* Cessâs'ın asıl cevabı bu ihtilafa bağlı değildir: Sahîhayn'daki rivayet esas alınsa bile İbn Ömer kıblenin çevrildiği sırada on iki ile on dört yaş arasındadır; bu da Cessâs'ın "böyle bir olayı zabtedemeyecek kadar küçük değildi" sözünü bozmaz. Aynı şekilde Cessâs'ın "Kubâ Mescidi haberini Enes de rivayet etmiştir" sözü, Müslim'deki Enes rivayetiyle tam örtüşmez: Orada Enes'in haberi Kubâ cemaati hakkında değil, Benû Seleme hakkındadır (bk. tercümedeki atıf). İki rivayet de bir cemaatin namaz içinde tek bir haber verenin sözüyle kıbleyi değiştirdiğini anlattığı için Cessâs'ın delili bakımından sonuç değişmez.
 
@@ -3005,7 +3073,7 @@ Cessâs, âhâd haberle amel konusunda sahâbeden getirilen örneklere aynı muh
 
 **Ömer'in Abdurrahman'ın haberiyle hükmetmesi.** Muhatabın "Ömer bunu valilerden de duymuştu" itirazına karşı Cessâs'ın "başka birinin haber verdiğini zikreden yok" cevabını destekleyen açık bir rivayet vardır. Hatîb'in Bücâle'den naklettiğine göre: "Ömer, Abdurrahman b. Avf Resûlullah'ın {sav} Hecer Mecûsîlerinden cizye aldığına şahitlik edinceye kadar Mecûsîlerden cizye almamıştı" (Hatîb el-Bağdâdî, *el-Kifâye*, s. 27). Rivayetin ifadesi, hükmün Abdurrahman'ın şahitliğine bağlandığını gösterir.
 
-**Muhatabın ölçüsü neden kendisine döner?** Muhatabın mezhebi, sonraki literatürde Ebû Ali el-Cübbâî'ye nispet edildiği şekliyle, iki kişinin haberiyle ameli vâcib görmek, tek kişinin haberini ise bir zâhir, sahâbenin ameli ya da yaygınlık gibi bir destek bulunca kabul etmektir (bk. önceki kısmın izahı; Zerkeşî, *el-Bahrü'l-muhît*, VI, 216). *Bize göre* Cessâs'ın bu kısımdaki son hamlesi, bu mezhebin sahâbe örneklerine dayanma imkânını ortadan kaldırmayı hedefler: Tek kişinin haberinde "başkasından da duymuş olabilir" denebiliyorsa, iki kişinin haberinde de "nazarlarında tevâtür oluşmuş olabilir" denebilir. Böylece muhatap, iki kişiyi yeterli saymak için getirdiği sahâbe örneklerini, tek kişiyi reddetmek için kullandığı ölçüyle kendisi düşürmüş olur.
+**Muhatabın ölçüsü neden kendisine döner?** Muhatabın mezhebi, sonraki literatürde Ebû Ali el-Cübbâî'ye nispet edildiği şekliyle, iki kişinin haberiyle ameli vâcip görmek, tek kişinin haberini ise bir zâhir, sahâbenin ameli ya da yaygınlık gibi bir destek bulunca kabul etmektir (Zerkeşî, *el-Bahrü'l-muhît*, VI, 216). *Bize göre* Cessâs'ın bu kısımdaki son hamlesi, bu mezhebin sahâbe örneklerine dayanma imkânını ortadan kaldırmayı hedefler: Tek kişinin haberinde "başkasından da duymuş olabilir" denebiliyorsa, iki kişinin haberinde de "nazarlarında tevâtür oluşmuş olabilir" denebilir. Böylece muhatap, iki kişiyi yeterli saymak için getirdiği sahâbe örneklerini, tek kişiyi reddetmek için kullandığı ölçüyle kendisi düşürmüş olur.
 
 ::: not Sıradaki kısım
 Cessâs, haber-i vâhidi kabul edenlerin getirdiği başka haberleri ve muhatabın bunlara itirazlarını ele alır; ardından "Bir fâsık size bir haber getirirse..." [Hucurât 49/6] âyetinden yapılan istidlâl gelir.
@@ -3024,7 +3092,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 
 - Cessâs, Ebû Bekir er-Râzî, *el-Fusûl fi'l-usûl* (676).
 
-## Usûl, kelâm, tefsir ve fıkıh eserleri {-}
+## Usûl, kelâm, tefsir, fıkıh ve dil eserleri {-}
 
 - Abdülazîz el-Buhârî, *Keşfü'l-esrâr an Usûli Fahri'l-İslâm el-Pezdevî* (9062).
 - Abdülkâhir el-Bağdâdî, *el-Fark beyne'l-firak* (6520).
@@ -3046,8 +3114,11 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Gazâlî, *el-Mustasfâ* (5459).
 - Hatîb el-Bağdâdî, *el-Fakîh ve'l-mütefakkıh* (13048).
 - Hatîb el-Bağdâdî, *el-Kifâye fî ilmi'r-rivâye* (13055).
+- İbn Fâris, *Mekâyîsü'l-luga* (21710).
+- İbn Fâris, *es-Sâhibî fî fıkhi'l-luga* (9977).
 - İbn Hazm, *el-İhkâm fî usûli'l-ahkâm* (10432).
 - İbn Kayyim el-Cevziyye, *İ'lâmü'l-muvakkı'în an Rabbi'l-âlemîn*, Atâ'âtü'l-ilm neşri (29911).
+- İbn Kuteybe, *Te'vîlü müşkili'l-Kur'ân* (23596).
 - İbnü'l-Arabî, Ebû Bekir, *el-Mahsûl* (6281).
 - İbnü'l-Kassâr, *el-Mukaddime fi'l-usûl*, Süleymânî neşri (715).
 - İbnü'l-Mevsılî, *Muhtasarü's-Savâ'iki'l-mürsele ale'l-Cehmiyye ve'l-Muattıla* (8363).
@@ -3059,16 +3130,20 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Kûrânî, *ed-Dürerü'l-levâmi' fî şerhi Cem'i'l-cevâmi'* (132415).
 - *Mecelle-i Ahkâm-ı Adliyye*, Arapça metin (8502).
 - Nesefî, Ebü'l-Berekât, *Medârikü't-tenzîl ve hakāiku't-te'vîl* (1394).
+- Râgıb el-İsfahânî, *el-Müfredât fî garîbi'l-Kur'ân* (23636).
 - Rehûnî, *Tuhfetü'l-mes'ûl fî şerhi Muhtasari Müntehe's-sûl* (32193).
 - Sem'ânî, *Kavâti'u'l-edille fi'l-usûl* (12049).
 - Semerkandî, *Mîzânü'l-usûl fî netâici'l-ukûl* (19237).
+- Serahsî, *el-Mebsût* (5423).
 - Serahsî, *Usûl* (*Temhîdü'l-fusûl fi'l-usûl*), Efgânî neşri (6301).
 - Şâfiî, *er-Risâle*, Ahmed Muhammed Şâkir neşri (8180).
 - Şâfiî, *el-Ümm*, Fikir neşri (1655).
 - Şehristânî, *el-Milel ve'n-nihal* (11812).
 - Şîrâzî, Ebû İshâk, *el-Lüma' fî usûli'l-fıkh* (8536).
 - Şîrâzî, Ebû İshâk, *et-Tebsıra fî usûli'l-fıkh* (25787).
+- Taberî, *Câmi'u'l-beyân*, Türkî neşri (7798).
 - Tûfî, *Şerhu Muhtasari'r-Ravza* (10781).
+- Zeccâc, *Me'âni'l-Kur'ân ve i'râbüh* (922).
 - Zencânî, *Tahrîcü'l-furû' ale'l-usûl* (6298).
 - Zerkeşî, *el-Bahrü'l-muhît fî usûli'l-fıkh*, Kütübî neşri (21593).
 - Zeylaî, Osman b. Ali, *Tebyînü'l-hakâik şerhu Kenzi'd-dekâik* (23023).
@@ -3083,6 +3158,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Ebû Ya'lâ el-Mevsılî, *el-Müsned* (181).
 - Hâkim en-Nîsâbûrî, *el-Müstedrek ale's-Sahîhayn*, İlmiyye neşri (2266).
 - İbn Adî, *el-Kâmil fî duafâi'r-ricâl* (12579).
+- İbn Hacer el-Askalânî, *Fethu'l-bârî bi-şerhi'l-Buhârî*, Selefiyye neşri (1673).
 - İbn Hibbân, *es-Sahîh*, *el-İhsân* tertibiyle (1729).
 - İbn Mâce, *es-Sünen*, Muhammed Fuâd Abdülbâkī neşri (1198).
 - Mâlik b. Enes, *el-Muvatta'*, Yahyâ rivayeti, A'zamî neşri (28107).

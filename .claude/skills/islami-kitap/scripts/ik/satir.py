@@ -30,6 +30,7 @@ _AR_ARA = rf"{AR}\s\u200c\u200f،؛؟.!:«»\-"
 AR_KOSU = re.compile(rf"[{AR}](?:[{_AR_ARA}]*[{AR}])?")
 AR_IBARE = re.compile(rf"(?:(?<![^\s\"“])…\s*)?[(\[]?[{AR}](?:[{_AR_ARA}()\[\]…]*[{AR}])?[)\]]?(?:\s*…(?=[\"”]))?")
 _ES = {")": "(", "]": "["}
+_TIRNAK_ONU = " \t\n\u00a0([{—–-\"'“‘"  # bunlardan sonra gelen tırnak açılıştır
 
 
 def _denk(k: str) -> bool:
@@ -77,10 +78,10 @@ def buyuk_harf(s: str) -> str:
 
 
 def _ar_bol(s, b, i, cikti, bitisik=False):
-    """bitisik: s, Arapça/âyet/saygı parçasının hemen ardından geliyor; baştaki tırnak kapanıştır."""
+    """bitisik: s, bir kelimenin ya da parçanın (Arapça, âyet, saygı, *italik*) hemen ardından geliyor; baştaki tırnak kapanıştır."""
     son = 0
-    if bitisik and s.startswith('"'):
-        s = "”" + s[1:]
+    if bitisik and s[:1] in ('"', "'"):
+        s = {'"': "”", "'": "’"}[s[0]] + s[1:]
     for bas, bit in ar_ibareleri(s):
         if bas > son:
             cikti.append({"t": "yazi", "s": tipografi(s[son:bas]), "b": b, "i": i})
@@ -99,11 +100,15 @@ def cozumle(metin: str, kitap=None) -> list:
     son = 0
     bicim = SAYGI_BICIM.get(str(kitap.meta.get("saygi_bicimi", "kisaltma")) if kitap else "kisaltma", 0)
     for m in DESEN.finditer(metin):
-        if m.start() > son:
+        g = m.lastgroup
+        yazi_var = m.start() > son
+        if yazi_var:
             _ar_bol(metin[son:m.start()], b, i, parcalar, bitisik)
         son = m.end()
-        g = m.lastgroup
-        bitisik = g in ("ayet", "ayetpar", "kuran", "ar", "saygi", "lugat", "lugatanlam", "dizin", "dizinkey")
+        if g not in ("kalin", "italik", "dn", "tereddut"):
+            bitisik = g != "kacis"
+        elif yazi_var:  # görünmeyen işaret: ardındaki tırnağın yönünü işaretten önceki harf belirler ("*haber*" kapanışı)
+            bitisik = metin[m.start() - 1] not in _TIRNAK_ONU
         # isteğe bağlı ikinci kısım (|…) eşleşince lastgroup onun adını verir: ana gruba çevir
         g = {"ayetpar": "ayet", "dizinkey": "dizin", "lugatanlam": "lugat"}.get(g, g)
         if g == "kacis":
