@@ -13,7 +13,7 @@ Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen bir
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
-- [x] Kitap taslağı (PDF, v3, 5 sayfa); yazmaya başlama onayı bekleniyor
+- [x] Kitap taslağı (PDF, v4, 6 sayfa); yazmaya başlama onayı bekleniyor
 - [ ] Mezhepler tarihi kısmı, akıl haritalarıyla
 - [ ] Numune konu
 - [ ] On dört konu, genel mukayese tablosu, imamlar ve eserleri, lügatçe, dizin
@@ -25,7 +25,10 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 |---|---|---|---|
 
 ## Bu işe özel kurallar
-- Her konunun sırası: Mesele nedir? → karşı görüşler → selef → Mâtürîdî → Eş'arî → mukayese → Claude'un yorumu. Selef ilk üç asırdır.
+- **Parça parça çalışılır:** her turda en çok bir sayfa (ağır metinde bir paragraf) yazılır, gösterilir, "devam" beklenir.
+- Her konunun sırası: Mesele nedir? → deliller (âyet ve hadis kutusu) → karşı görüşler → selef → Mâtürîdî → Eş'arî → mukayese → Claude'un yorumu → özet ve tekrar soruları. Selef ilk üç asırdır.
+- On dört konudan önce Ehl-i sünnet'in birleştiği esaslar gelir (2–3 sayfa; Bağdâdî, *el-Fark*, 309 ve devamı, 6520/307; fer'î ihtilaf sapıklık ve fâsıklık gerektirmez: 310, 6520/308).
+- Arapça metin harekeli basılır; kaynakta yoksa harekeyi Claude koyar ve bu kitabın başında yazılır.
 - Selef kısmı dört mezhep imamıyla başlar (Ebû Hanîfe, Mâlik, Şâfiî, Ahmed; vefat sırasıyla). Nakil bulunmayan konuda "nakil bulamadık" denir, sonraki mezhep görüşü imama mal edilmez. Naklin durumu ve imamlar arasındaki fark yazılır.
 - Arapça metin konur, tercümeyi Claude yapar (`klasik-tercume`, `islami-kitap`). Yayımlanmış Türkçe tercümelerden ve muhakkik notlarından metin alınmaz.
 - "Claude'un yorumu" ayrı kutuda ve imzalıdır; nakiller kaynaklı, fetva ve tekfir yok. Kitabın başında Claude'un yapay zekâ olduğu yazılır. Mukayese tarafsızdır, tercih yalnız yorumda bulunur.
@@ -79,6 +82,8 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Mezhepler tarihi kitabın başında ayrı kısım | Kullanıcının verdiği iki seçenekten Claude seçti; itiraz gelmedi |
 | 2026-12-25 | Dört mezhep imamının görüşleri eklenir; yeri her konunun selef kısmının başı, sonda toplu tablo | Eklenmesi kullanıcının isteği; yeri Claude'un önerisi, kullanıcı "olur" dedi |
 | 2026-12-25 | On dört konuluk fihrist; talebe için | Taslakta varsayılan olarak yazıldı, kullanıcı "olur" dedi |
+| 2026-12-25 | Deliller kutusu, birleşilen esaslar, konu sonu özeti, harekeli metin, önce küçük numune, uzman okuması | Claude önerdi, kullanıcı "evet" dedi |
+| 2026-12-25 | Bu iş ve sonraki işler parça parça, gerekirse sayfa ya da paragraf paragraf yapılır | Kullanıcının isteği; `CLAUDE.md`'ye de yazıldı |
 | 2026-12-25 | Önce taslak, yazım onaydan sonra | Kullanıcının isteği |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -89,16 +94,35 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Mezhepler tarihi kaynakları toplandı, dört sayfalık taslak hazırlanıp gönderildi | ana oturum |
 | 2026-12-25 | Dört mezhep imamı taslağa eklendi, hangi konuda sözleri olduğu tarandı (v2) | ana oturum |
 | 2026-12-25 | Dört imam tablosu tamamlandı, konu 12'nin karşı görüşleri ve Sıffîn tarihi bulundu, taslak v3 gönderildi | ana oturum |
+| 2026-12-25 | Altı öneri taslağa işlendi (v4), parça listesi çıkarıldı | ana oturum |
 
 ## Sıradaki adımlar
-1. Kullanıcıdan yazmaya başlama onayını al. Onaysız metin ve harita üretilmez.
-2. Onay gelince mezhepler tarihi kısmını yaz (Görsel Stüdyo haritalarıyla), gönder.
-3. Numune konu: İman. Üslup bunun üzerinde kararlaştırılır, sonra kalan on üç konu.
-4. Hanefî–Mâtürîdî kaynaklarının ihtilaf sayımına da bak (Sübkî Eş'arî'dir).
+Yazmaya başlama onayı beklenir. Sonra her turda bir parça:
+
+Numune konu, iman:
+- [ ] 1 Mesele nedir?
+- [ ] 2 Deliller
+- [ ] 3 Karşı görüşler
+- [ ] 4 Ebû Hanîfe
+- [ ] 5 Mâlik
+- [ ] 6 Şâfiî
+- [ ] 7 Ahmed
+- [ ] 8 Selefin öbür âlimleri
+- [ ] 9 Mâtürîdî
+- [ ] 10 Eş'arî
+- [ ] 11 Mukayese (Hanefî–Mâtürîdî kaynaklarının ihtilaf sayımına da bak; Sübkî Eş'arî'dir)
+- [ ] 12 Claude'un yorumu
+- [ ] 13 Özet ve sorular
+
+Ardından:
+- [ ] 14 Mu'tezile akıl haritası (tek harita)
+- [ ] Hoca okuması
+- [ ] Mezhepler tarihi ve kalan on üç konu, aynı usulle
 
 ## Açık sorular
 - Satılacak mı, iç baskı renkli mi? (varsayılan: siyah-beyaz)
 - "Claude'un yorumu" bir görüşü tercih etsin mi? (varsayılan: gerekçesiyle eder)
-- Kitabın adı, hazırlayan adı, uzman okuması
+- Numuneyi hangi hoca okuyacak?
+- Kitabın adı, hazırlayan adı
 
 ## Elle kontroller
