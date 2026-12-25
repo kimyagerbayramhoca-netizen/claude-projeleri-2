@@ -15,7 +15,7 @@ Cessâs bu kısımda iki şey yapar. Önce istidlâlle bilinen tevâtüre bir ö
 ### Kilit kavramlar
 - **{lugat:Kendisi hakkında haber|haber verenin kendi inancı ya da hâli hakkında verdiği haber}:** Bir belde halkının her birinin "Ben Müslümanım" demesi, her birinin ayrı bir şey (kendi inancını) haber verdiği bir durumdur. Cessâs'a göre burada tek tek haberlerden hiçbiri kesin değildir; ama hepsinin birden yalan olmadığı istidlâlle bilinir (metin). *Bize göre* bu, sonraki literatürde lafızları farklı haberlerin ortak bir anlamda buluşması diye açıklanan tevâtür türüne yakındır.
 - **{lugat:Toplu hâlde şahitlik|şahitlerin aynı mecliste birlikte şahitlikte bulunması}:** Cessâs'ın cevabının dayanağıdır. Hanefîlere göre zina şahitleri ayrı ayrı gelirse kâzif olur. Bu şart, şahitlerin birbirinden haberdar olmasını gerektirir; bu da önceden anlaşma imkânını açık bırakır (metin).
-- **{lugat:Hâkimin ilmi|hâkimin, şahitlik olmadan, bir davanın konusunu kendi bilgisiyle bilmesi}:** Cessâs, bilginin hâsıl olması ile hükmün buna dayanabilmesinin ayrı şeyler olduğunu bu örnekle gösterir. Bilgi hâsıl olsa bile hüküm, şerîatın koyduğu şartlara (adalet, sayı) bağlıdır (metin).
+- **{lugat:Hâkimin ilmi|hâkimin, şahitlik olmadan, bir davanın konusunu kendi bilgisiyle bilmesi}:** Cessâs, bilginin hâsıl olması ile hükmün buna dayanabilmesinin ayrı şeyler olduğunu bu örnekle gösterir. Bilgi hâsıl olsa bile hüküm, şeriatın koyduğu şartlara (adalet, sayı) bağlıdır (metin).
 
 ### Dört kişi meselesi
 | | Dört kişi görüşü | Cessâs |

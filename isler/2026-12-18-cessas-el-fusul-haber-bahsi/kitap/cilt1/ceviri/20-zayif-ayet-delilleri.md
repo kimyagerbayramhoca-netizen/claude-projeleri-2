@@ -41,6 +41,6 @@ Ebû Bekir dedi ki: Onlardan naklettiklerimiz arasında bundan daha zayıf bir �
 
 Kastedilenin hakların ispatında şahitliklerin kabulü olması da câiz değildir. Çünkü şahitlikler bilinen sayılara bağlıdır; nass ile belirlenmiş sayılardan daha azıyla yetinmek câiz değildir.
 
-Kaldı ki bizimle onlar arasındaki ihtilaf şahitliklerde değildir; burada onları anmanın bir anlamı yoktur. Böylece kastedilenin muâmelât haberleri ve benzerleri olduğu sabit oldu. Bizimle onlar arasındaki tartışma ise şerîatın hükümlerini ispatta âhâd haberlerin kabulü hakkındadır.
+Kaldı ki bizimle onlar arasındaki ihtilaf şahitliklerde değildir; burada onları anmanın bir anlamı yoktur. Böylece kastedilenin muâmelât haberleri ve benzerleri olduğu sabit oldu. Bizimle onlar arasındaki tartışma ise şeriatın hükümlerini ispatta âhâd haberlerin kabulü hakkındadır.
 
-Muâmelât haberlerinin kabulüne gelince, bunda ihtilaf yoktur. Öyleyse bu âyette, şerîatın hükümlerini ispatta haber-i vâhidin kabulünün gerekliliğine delâlet yoktur.
+Muâmelât haberlerinin kabulüne gelince, bunda ihtilaf yoktur. Öyleyse bu âyette, şeriatın hükümlerini ispatta haber-i vâhidin kabulünün gerekliliğine delâlet yoktur.

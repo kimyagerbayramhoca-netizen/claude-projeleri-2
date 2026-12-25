@@ -25,4 +25,4 @@ Biri şöyle derse: Risâleti tasdik ve tevhid, hükmü haberle ilgili olan şey
 
 [Elçileri,] tevhide ve risâleti tasdike daveti önceden yaptıktan sonra [göndermişti].
 
-Görmez misin ki onlara, icabet ederlerse lehlerine şu olacağını, icabet etmezlerse aleyhlerine şu olacağını açıklamıştır. Bu, onlara şerîatleri yüklenmelerine dair bir emri de içermiştir.
+Görmez misin ki onlara, icabet ederlerse lehlerine şu olacağını, icabet etmezlerse aleyhlerine şu olacağını açıklamıştır. Bu, onlara şeriatları yüklenmelerine dair bir emri de içermiştir.
