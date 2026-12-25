@@ -22,6 +22,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `baslik`, `alt_baslik` | Kitap adı ve alt başlık (iç kapak, üst başlık, dış kapak) |
 | `yazar`, `hazirlayan`, `cevirmen`, `editor`, `tashih`, `kapak_tasarim`, `sayfa_duzeni` | Künye sayfası katkı satırları |
 | `yayinevi`, `dizi`, `yayin_no`, `sertifika`, `matbaa`, `matbaa_sertifika`, `isbn`, `baski`, `sehir`, `yil`, `adres`, `iletisim` | Künye sayfası; `isbn` geçerliyse dış kapağa barkod çizilir |
+| `barkod_yeri` | ISBN boşken arka kapağa barkod için kesikli yer kutusu konsun mu (evet). Satılmayacak kitapta `hayır`: kutu hiç basılmaz |
 | `telif` | Telif metni; boşsa yayınevi/yazar adıyla standart metin yazılır |
 | `kunye_ek` | Künyeye eklenecek satır(lar): `- "Bandrol uygulamasına …"` |
 | `ithaf` | İthaf sayfası (sağ sayfa, italik, sağa yaslı) |

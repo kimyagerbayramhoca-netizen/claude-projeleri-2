@@ -7,6 +7,7 @@ hazirlayan: ""
 cevirmen: ""
 yayinevi: ""
 isbn: ""
+barkod_yeri: hayır
 baski: "Deneme Baskısı"
 yil: 2026
 telif: "Arapça metin kamu malıdır. Türkçe tercüme ve izahlar deneme amaçlıdır."
@@ -1607,6 +1608,53 @@ Ayrıca eğer murat, tâifelerin dinde derin bilgi edinmek için bir araya gelme
 Ayrıca eğer bu âyette şart koşulmuş olsaydı, Peygamber'in {sav} devrinde onunla amel edildiği ortaya çıkardı. Çünkü Peygamber {sav}, hüccet onlar sayesinde halka karşı kâim olsun diye bunu onlara mutlaka emrederdi. Oysa Peygamber {sav} onlara dinde derin bilgi edinmek için bir araya gelmelerini, sonra kendi adına uyarmak ve tebliğ etmek için kabileleri dolaşmalarını emretmedi. Aksine her kavim için, içlerinden [yanına] çıkan tâifenin ve onlar tarafından gelen elçinin onlara naklettiği şeyle yetindi. Bu durum, şerîatın hükümlerini onlara tebliğ etme hususunda hüccetin, o tâifenin onlara naklettiği şeyle onlara karşı kâim olduğuna delâlet etmiştir.
 :::
 
+::: izah Âyetlerden Deliller: Açıklama Emri ve Tâife Âyeti
+### Ne yapıyor?
+Dördüncü bab başlar. Cessâs önce babın planını verir: Bilgi gerektirmeyen haberle husûsî işlerde amel etmenin vâcip olduğunu ispat edecek, sonra yalnız iki kişinin haberini kabul edenlere cevap verecek, en sonda da âhâd haberlerin fer'î meselelerine ve şartlarına geçecektir. İspata, Îsâ b. Ebân'ın delillerini özetleyerek ve âyetlerden başlayarak girer. Bu kısımda iki delil vardır: bilgiyi açıklamayı emreden ve gizlemeyi yasaklayan iki âyet; her topluluktan bir tâifenin dinde derin bilgi edinip kavmini uyarmasını isteyen âyet. İkisinde de aynı itirazı karşılar: Bu emirler, haber tevâtür derecesine ulaşsın diye verilmiş olamaz mı?
+
+### Akış
+1. **Babın planı:** Önce amelin vâcip oluşu, sonra iki kişi şartını koyanlara cevap, sonra fer'î meseleler ve şartlar.
+2. **Açıklama emri:** Allah, Kitap verilenlerden onu açıklayacaklarına ve gizlemeyeceklerine dair söz almış [Âl-i İmrân 3/187], indirdiğini gizleyenleri kınamıştır [Bakara 2/159]. Hükümlerinin açıklanması onların haberiyle gerçekleştiğine göre, o haberle amel etmek vâciptir.
+3. **İtiraz: Açıklama, haber tevâtüre ulaşsın diye emredilmiş olabilir.** Cevap: Kınama, gizlemesi mümkün olan kimselere yöneliktir. Gizleyebilenlerin önceden anlaşması da mümkündür; demek ki emir, haberi bilgi gerektirmeyenleri de kapsar.
+4. **İtiraz: Âyette emredilen haber vermektir, amel değil.** Cevap: Allah, onlar haber verince hükmünün açıklanmış olacağını bildirmiştir. Bir sözün açıklama sayılmasının en az sonucu, bilgi gerektirmiyorsa onunla amel edilmesidir.
+5. **Tâife âyeti:** Fırka en az üç kişidir, tâife ise fırkanın bir parçasıdır [Tevbe 9/122]. Demek ki üçten az kişinin haberiyle de amel etmek gerekir.
+6. **Tâife tek kişi de olabilir:** Çarpışan iki tâifeden söz eden âyetin devamında "iki kardeşiniz" denmiştir [Hucurât 49/9–10]. Cezaya şahit olacak tâifenin [Nûr 24/2] en azının bir kişi olduğu da söylenmiştir.
+7. **İtiraz: Uyarma emri bütün tâifelere birden verilmiştir.** Üç cevap: "Kavimlerine döndüklerinde" sözü, her tâifenin yalnız kendi kavmine gittiğini gösterir. Hepsi birlikte dolaşsaydı bile önceden anlaşmaları mümkün olurdu. Böyle bir şart bulunsaydı Peygamber {sav} onu emrederdi; hâlbuki o, her kavim için kendi tâifesinin ve elçisinin naklettiğiyle yetinmiştir.
+
+### Kilit kavramlar
+- **{lugat:Husûsî işler|herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işler}:** Metindeki الأمور الخاصة ifadesinin karşılığıdır. Tanım Cessâs'ın tefsirinden alınmıştır (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+- **{lugat:Açıklama (beyân)|bir hükmün muhatabına, onu yerine getirebileceği biçimde bildirilmesi}:** Birinci delil bu kelimeye dayanır: Dinleyene hiçbir şey gerektirmeyen söze açıklama denmez (metin).
+- **{lugat:Fırka ve tâife|en az üç kişilik topluluk ve onun bir parçası}:** Tâife dilde "bir kısım, parça" gibidir; bu da tek kişide bulunur (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+- **{lugat:Uyarı (inzâr)|korkulacak bir şeyi haber verme}:** Âyette uyarının amacı dinleyenlerin sakınmasıdır; Allah'ın bunu istemesi emirdir, emir de sakınmayı vâcip kılar (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 372).
+
+### "Tâife" kaç kişidir?
+| Görüşün sahibi | Tâife |
+|---|---|
+| Muhammed b. Kâ'b | Bir kişi |
+| Atâ | İki kişi |
+| Zührî | Üç kişi |
+| Hasan | On kişi |
+
+### Neden önemli?
+**Aynı delil tefsirinde.** Cessâs bu istidlâli tefsirinde de aynı itiraz ve cevapla kurar; orada okuyucunun aklına gelecek bir soruyu da cevaplar: Bu âyetler Ehl-i kitap hakkında inmemiş midir? İbn Abbâs'tan, gizleme âyetinin, kitaplarındaki Resûlullah'ın {sav} vasfını gizleyen Yahudiler hakkında indiği rivayet edilir. Cessâs'a göre bu, aksine bir delil bulunmadıkça, âyetin kapsadığı öteki şeylerde genel hükmüyle alınmasına engel değildir; çünkü hüküm sebebe değil lafza göredir. Ebû Hüreyre'nin, "Allah'ın Kitabı'nda bir âyet olmasaydı size hadis nakletmezdim" deyip bu âyeti okuduğunu da hatırlatır ve bundan, Resûlullah'ın {sav} hadisinin de Allah'ın indirdiği apaçık delillere ve hidayete dâhil olduğunu çıkarır (Cessâs, *Ahkâmü'l-Kur'ân*, I, 124).
+
+**Topluluğa emir, tek tek kişilere emirdir.** Cessâs, emrin tevâtüre ulaşmayanları da kapsadığını, gizleyenlerin kınanmasından çıkarır. Sonraki Hanefîler aynı sonuca bir dil kuralıyla varır. Serahsî'ye göre topluluğa yöneltilen gizleme yasağı ve açıklama emri, onların her birine yöneliktir. Her birine açıklama emredilince dinleyene de kabul ve amel emredilmiş olur; yoksa bu emrin bir faydası kalmaz (Serahsî, *Usûl*, I, 322). Debûsî kurala örnek verir: "Kavim elbiselerini giydi" denince her biri kendi elbisesini giymiştir (Debûsî, *Takvîmü'l-edille*, s. 171). Pezdevî de her kişinin ancak gücünün yettiğiyle muhatap olduğunu söyler: Tek kişinin haberi hüccet olmasaydı ona ilmi açıklaması emredilmezdi (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 371). *Bize göre* iki yol birbirini tamamlar: Cessâs, muhatabın "hepsi birden haber versin" yorumunu kendi içinde çürütür; ötekiler o yoruma baştan yer bırakmaz.
+
+**Tâife âyetinin iki tefsiri.** Tevbe 9/122 iki türlü anlaşılmıştır. İbn Abbâs'tan rivayet edildiğine göre bir kısım seriyyelere çıkar, geride kalanlar Peygamber'in {sav} yanında dini öğrenir ve dönenleri uyarır. Hasan'a göre ise öğrenen, çıkan tâifedir; dönünce geride kalan kavmini uyarır. Cessâs ikincisini âyetin zâhirine daha yakın bulur (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 372); bu kitaptaki tercüme de onun anlayışına göre yapılmıştır. İbn Kayyim el-Cevziyye ise cihada çıkma mânâsını çoğunluğun görüşü diye verir ve doğru bulur; ona göre "nefîr", cihad için çıkmaktır (İbn Kayyim el-Cevziyye, *İ'lâmü'l-muvakkı'în*, III, 128). Cessâs'a göre hangi tefsir alınırsa alınsın delil yerinde durur: Öteki mânâda da seriyyeden dönenler, geride kalanların haberini kabul etmekle yükümlüdür. Üstelik bu mânâ, Peygamber {sav} Medine'de bulunurken de tek kişinin haberini kabul etmek gerektiğini gösterir (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373).
+
+**Sayı tartışması delili bozmaz.** Cessâs tâifenin tek kişiyi de kapsadığını söyler, ama delilini buna bağlamaz: Durum hangi şekilde olursa olsun tâife, tevâtür derecesine ulaşmayanları da kapsar. Serahsî bunu ilk dönem âlimlerinin sözleriyle gösterir. Tabloda görüldüğü gibi Muhammed b. Kâ'b bir, Atâ iki, Zührî üç, Hasan on kişi demiştir; ondan fazlasını söyleyen olmamıştır. On kişinin haberi de yalan ihtimalini gidermez (Serahsî, *Usûl*, I, 323). Dilciler de bu konuda ayrılır: Ferrâ, tâifenin tek kişi olduğunun Araplardan işitildiğini söyler; Zemahşerî ise en azının üç ya da dört kişi olduğu görüşündedir (Zerkeşî, *el-Bahrü'l-muhît*, IV, 130–131).
+
+**Gazâlî'nin itirazı.** Gazâlî, tâife âyetini haber-i vâhidin delilleri arasında sayar ama yeterli bulmaz. Ona göre âyet kesin bir delilse, uyarmanın vâcip oluşunda kesindir; uyaran tek kişi olunca dinleyenin onunla amel etmesinin vâcip oluşunda değil. Tek şahidin de şahitlik etmesi vâciptir, ama yalnız onun sözüyle hüküm verilsin diye değil, yanına başkası katılsın diye. Aynı itiraz, gizleme âyetine tutunmayı da zayıflatır (Gazâlî, *el-Mustasfâ*, s. 121). Cessâs bu itirazı, aynı şahit örneğiyle, sonraki kısımda ele alacaktır.
+
+**Uygulamanın tanıklığı.** Üçüncü cevap, âyetin dilinden tarihe geçer: Tâifelerin toplanıp kabileleri dolaşması şart olsaydı Peygamber {sav} bunu emrederdi. Serahsî sözü tamamlar: Böyle yapsalardı bu meşhur olurdu; hâlbuki rivayetlerde bununla ilgili hiçbir şey nakledilmemiştir (Serahsî, *Usûl*, I, 324). Debûsî'ye göre de hak buna bağlı olsaydı, taharet ve öteki farzlar gibi bunun da nakledilmesi gerekirdi (Debûsî, *Takvîmü'l-edille*, s. 171). *Bize göre* burada Cessâs'ın önceki babda imamet iddiasına karşı kullandığı ilke iş görür: Herkesi ilgilendiren bir iş gizli kalmaz; nakledilmemişse olmamıştır.
+
+**Delilin sınırı.** Cessâs ispat edeceği şeyi baştan "husûsî işler" ile sınırlar. Tefsirinde de tâife âyetinden çıkardığı hükmü, herkesi bağlamayan ve ihtiyacın genel olmadığı dinî işler için söyler (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 373). *Bize göre* bu kayıt bilerek konmuştur: Önceki babda, insanların genel ihtiyaç duyduğu bir konuda âhâd haberin kabul edilmeyeceğini Hanefîlerin şartı olarak anmıştı. Buradaki deliller o şartı kaldırmaz.
+
+::: not Sıradaki kısım
+Muhatap itirazını sürdürür: Tek şahide de şahitlik emredilir, ama onun sözüyle hüküm verilmez. Cessâs uyarı ile şahitliğin farkını anlatır.
+:::
+:::
+
 ::: paralel Uyarı ile Şahitlik Arasındaki Fark | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 77–79 (Şâmile neşri, kitap nr. 676)
 فَإِنْ قِيلَ: مَا أَنْكَرْت أَنْ تَكُونَ كُلُّ وَاحِدَةٍ مِنْ الطَّوَائِفِ إنَّمَا أُمِرَتْ بِإِنْذَارِ قَوْمِهَا وَإِبْلَاغِهَا مَا سَمِعَتْهُ مِنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، لِيَنْتَشِرَ الْخَبَرُ عَنْهَا، وَيَسْتَفِيضَ، فَلَا يَكُونُ فِي أَمْرِ كُلِّ طَائِفَةٍ بِالْإِنْذَارِ دَلَالَةٌ عَلَى لُزُومِ قَبُولِ خَبَرِهَا، كَمَا أَمَرَ كُلَّ وَاحِدٍ مِنْ الشَّاهِدَيْنِ بِإِقَامَةِ الشَّهَادَةِ عَلَى حِيَالِهِ، وَلَا دَلَالَةَ فِيهِ عَلَى جَوَازِ شَهَادَةِ كُلِّ وَاحِدٍ مِنْهُمْ وَحْدَهُ.
 
@@ -1638,15 +1686,62 @@ Görmez misin ki Allah Teâlâ "Erkeklerinizden iki şahit tutun" [Bakara 2/282]
 
 Ayrıca Peygamber'den {sav} bir hüküm işiten herkes, onu işitmekte tek başına olsun ya da başkasıyla ortak olsun, âyetin zâhiriyle onu tebliğ etmekle emrolunmuştur. Bu da hükmün gerekliliğinin onun haberine bağlandığına delâlet etmiştir. Şahide gelince, orada kendisinden başka bir şahit yoksa şahitliği edâ etmek ona düşmez. Bu da haberin hükmünden birinin, onun kabulünün yalnızca haber verenin haberine bağlanması; şahitliğin hükmünden birinin ise onun sıhhatinin hem ona hem başkasına bağlanması olduğuna delâlet etmiştir.[^okuma57]
 
-Ayrıca Allah Teâlâ "Kavimlerine döndüklerinde onları uyarmaları için; umulur ki sakınırlar" [Tevbe 9/122] buyurunca —mânâsı "sakınsınlar diye"dir— onlara işittikleri şeye muhalefet etmekten sakınmayı vâcip kılmıştır. Nitekim "Onun emrine aykırı davrananlar sakınsınlar" [Nûr 24/63] buyurmuştur. Bu da onunla amel etmenin gerekliliğine delâlet etmiştir.
+Ayrıca Allah Teâlâ "Kavimlerine döndüklerinde onları uyarmaları için; umulur ki sakınırlar" [Tevbe 9/122] buyurunca —mânâsı "sakınsınlar diye"dir— onlara işittikleri şeye muhalefet etmekten sakınmayı vâcip kılmıştır. Nitekim "O'nun emrine aykırı davrananlar sakınsınlar" [Nûr 24/63][^okuma71] buyurmuştur. Bu da onunla amel etmenin gerekliliğine delâlet etmiştir.
 
 Denilirse ki: [Allah'ın] bir tâifenin uyarısıyla sakınmayı vâcip kılmasında, onun haberini kabul etmenin gerekliliğine bir delâlet yoktur. Çünkü sakınmak, tâifenin haberinin içerdiği hükümden hiçbir şey değildir. İnsanın, bütün hâllerinde Allah Teâlâ'nın haklarında kendisinden bir kusur sâdır olmasından sakınması vâcip olabilir.
 
-Ona denir ki: Bundaki mânâ —Allah daha iyi bilir— ancak, tâifenin kendisiyle uyardığı şeye muhalefet etmekten sakınmalarıdır. Tıpkı Allah Teâlâ'nın "Onun emrine aykırı davrananlar, başlarına bir belâ gelmesinden ya da kendilerine elem verici bir azap dokunmasından sakınsınlar" [Nûr 24/63] sözü gibi. [Allah] onlara ancak, tâifenin haber verdiği şeye muhalefet etmelerinde cezadan sakınmalarını emretmiştir. Eğer murat soru sahibinin zikrettiği şey olsaydı, uyarı [uyarılan kimseye] hiçbir şeyi gerekli kılmamış olurdu; çünkü onun zikrettiği yönden sakınmak tâifenin uyarısından önce de sonra da vâcipti. Denilirse ki: Mânâ "sakınsınlar diye"dir; yani uyarının sahih olabileceği ihtimalini göz ardı etmesinler diye. Böylece [Allah] bununla [uyarılan kimseye], sahihse onu tevâtür yoluyla bilinceye kadar araştırmayı gerekli kılmıştır; o zaman da onun hükmünün gerektirdiği şeye gider.
+Ona denir ki: Bundaki mânâ —Allah daha iyi bilir— ancak, tâifenin kendisiyle uyardığı şeye muhalefet etmekten sakınmalarıdır. Tıpkı Allah Teâlâ'nın "O'nun emrine aykırı davrananlar, başlarına bir belâ gelmesinden ya da kendilerine elem verici bir azap dokunmasından sakınsınlar" [Nûr 24/63] sözü gibi. [Allah] onlara ancak, tâifenin haber verdiği şeye muhalefet etmelerinde cezadan sakınmalarını emretmiştir. Eğer murat soru sahibinin zikrettiği şey olsaydı, uyarı [uyarılan kimseye] hiçbir şeyi gerekli kılmamış olurdu; çünkü onun zikrettiği yönden sakınmak tâifenin uyarısından önce de sonra da vâcipti. Denilirse ki: Mânâ "sakınsınlar diye"dir; yani uyarının sahih olabileceği ihtimalini göz ardı etmesinler diye. Böylece [Allah] bununla [uyarılan kimseye], sahihse onu tevâtür yoluyla bilinceye kadar araştırmayı gerekli kılmıştır; o zaman da onun hükmünün gerektirdiği şeye gider.
 
 Ona denir ki: Eğer tâifenin uyarısı ona bir hüküm gerekli kılmamışsa, onun varlığı ile yokluğu birdir; çünkü onun uyarısından önceki ile sonraki durum arasında fark yoktur. Bu durumda [uyarı], kendisine Peygamber'den {sav} hiçbir şey rivayet edilmemiş birine "Tedbirli ol, haberleri ve sünnetleri araştır ki içlerinden mütevâtiri diğerinden ayırt edesin" denmesi yerine geçer.
 
 Bu ise uyarının ve onunla sakınmayı vâcip kılmanın faydasını düşürmeyi gerektirir. Uyarının faydasını düşürmeye götüren şey ise düşmüştür [geçersizdir]; âyetin faydası ise sabittir.
+:::
+
+::: izah Uyarı ile Şahitlik: Tek Kişiye Verilen Emir Neyi Gerektirir?
+### Ne yapıyor?
+Önceki kısımdaki istidlâl burada bir örnekle sınanır. Muhatap şahitliği öne sürer: Allah iki şahidin her birine şahitliği ayrı ayrı emretmiştir, ama birinin sözüyle hüküm verilmez; tâifelere uyarmanın emredilmesi de böyle olamaz mı? Cessâs üç cevap verir. Sonra âyetin sonundaki "umulur ki sakınırlar" [Tevbe 9/122] sözüne yöneltilen iki itirazı karşılar. Muhatap bu sakınmayı uyarının bildirdiği hükümden ayırmak ister; Cessâs, o zaman uyarının hiçbir işe yaramayacağını gösterir.
+
+### Akış
+1. **İtiraz: Uyarma emri, haber yayılsın diye verilmiş olabilir.** İki şahidin her birine de şahitlik emredilmiştir; fakat bu, birinin tek başına şahitliğinin geçerli olduğunu göstermez.
+2. **Birinci cevap: Emrin zâhiri yeterlidir.** Uyarma emri, hükmün yalnız uyarıya bağlanmasını gerektirir; hükmü ondan başka bir şeye daha bağlayan, delil getirmelidir. Peygamber'e {sav} uyarmanın emredilmesi, haberinin kabulünü gerektirmiştir. Şahitlik âyetlerinde de [Bakara 2/282–283; Talâk 65/2] yalnız şahit tutmak ve şahitliği edâ etmek emredilmiş, onunla hüküm verileceği bu emirden anlaşılmıştır.
+3. **İkinci cevap: Haber verenin görevi şahidinkiyle bir değildir.** Peygamber'den {sav} bir hüküm işiten, tek başına da olsa onu tebliğ etmekle emrolunmuştur. Şahide ise, yanında başka şahit yoksa edâ düşmez. Demek ki haberin kabulü yalnız haber verene, şahitliğin sıhhati hem şahide hem başkasına bağlıdır.
+4. **Üçüncü cevap: Sakınmak vâcip kılınmıştır.** "Umulur ki sakınırlar", "sakınsınlar diye" demektir. İşittiklerine muhalefet etmekten sakınmaları vâcip olunca onunla amel etmeleri de gerekir. Nûr 24/63 buna benzer.
+5. **İtiraz: Sakınmak, haberin bildirdiği hükümden değildir.** İnsan her hâlinde Allah'ın haklarında kusur etmekten sakınmalıdır. Cevap: O sakınma uyarıdan önce de vâcipti. Murat bu olsaydı uyarı hiçbir şey gerektirmemiş olurdu.
+6. **İtiraz: Sakınmak, haberi tevâtürle bilinceye kadar araştırmaktır.** Cevap: O zaman uyarının varlığı ile yokluğu bir olur; kendisine hiçbir şey rivayet edilmemiş birine "haberleri araştır" demekten farkı kalmaz. Uyarıyı faydasız bırakan açıklama geçersizdir.
+
+### Kilit kavramlar
+- **{lugat:Şahitliğin edâsı|şahidin bildiğini hâkim huzurunda söylemesi}:** Cessâs şahidin iki kez çağrıldığını söyler: önce belgeye şahit yazılmak, sonra hâkimin huzurunda şahitlik etmek için (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
+- **{lugat:Farz-ı kifâye|bir kısım insanın yerine getirmesiyle ötekilerden düşen farz}:** Cessâs şahitliği üstlenmeyi de edâ etmeyi de cihad ve cenaze namazı gibi farz-ı kifâye sayar (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255).
+- **{lugat:Sakınma (hazer)|zarar verecek bir şeyden korunma}:** Tanım Râzî'nindir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 360).
+
+### Haber ile şahitlik
+| | Dinî haber | Şahitlik |
+|---|---|---|
+| Tek başına olanın görevi | Tebliğ etmesi vâciptir | Edâ ona düşmez |
+| Neye bağlıdır? | Kabulü yalnız haber verene | Sıhhati hem şahide hem başkasına |
+| Konusu | Bütün ümmeti ilgilendiren hüküm | Belirli bir kişiyle ilgili olay |
+| Dayanağı | İşitme | Görme ya da bilgi |
+
+İlk iki satır Cessâs'ın bu kısımdaki sözlerinden, son iki satır aşağıda gelecek Karâfî ayrımından alınmıştır.
+
+### Neden önemli?
+**Gazâlî'nin itirazına önceden verilmiş cevap.** Önceki izahta Gazâlî'nin itirazı görülmüştü: Tek şahidin de şahitlik etmesi vâciptir, ama yalnız onun sözüyle hüküm verilmez. Cessâs'ın ikinci cevabı bu örneğin dayanağını kabul etmez: Yanında başkası yoksa şahide şahitlik etmek düşmez. Sonraki Hanefîler de aynı cevabı verir ve sebebini açıklar. Serahsî'ye göre tek kişinin şahitliği davacıya fayda vermez, şahidin kendisine zarar verebilir (Serahsî, *Usûl*, I, 324). Abdülazîz el-Buhârî örneğini söyler: Konu zina ise ve şahit sayısı tamamlanmazsa şahide kazf haddi uygulanır (Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, II, 372). Cessâs'ın tefsirinde de zina hakkında tek başına şahitlik eden kimse, onunla birlikte başkası şahitlik etmezse, iftira etmiş sayılır ve had cezası görür (Cessâs, *Ahkâmü'l-Kur'ân*, V, 129).
+
+**Şahitlik emri kime yöneliktir?** Cessâs'ın iki sözü ilk bakışta çelişir gibi durur. Önce şahitlik emrinin, şahitliği kabul etmeyi gerektirdiğini söyler; sonra tek şahide edânın düşmediğini. Tefsiri bu düğümü çözer: Şahitlik farz-ı kifâyedir; fakat belgede yalnız iki şahit varsa farz, o ikisinin üzerinde belirli hâle gelir. Burada sıralanan âyetleri orada bu iki şahit için delil getirir (Cessâs, *Ahkâmü'l-Kur'ân*, II, 255). *Bize göre* iki söz şöyle birleşir: Emir, sayı tamam olduğunda yönelir; yönelince de kabulü gerektirir. Haberde ise emir baştan tek kişiye yönelmiştir.
+
+**Sayı şartını âyete kim ekleyebilir?** Birinci cevabın ölçüsü şudur: Emrin zâhiri tek başına yeterlidir, fazlasını arayan delil getirir. Debûsî bunu daha sert söyler: Allah şahitliği, onunla amel edilmesi için, ancak sayıyla birlikte anmıştır; din işinde ise hiçbir sayı anmamıştır. Uyarıyla ameli sayıya bağlamak âyeti yorumlamak değil, neshetmek olur (Debûsî, *Takvîmü'l-edille*, s. 172).
+
+**Peygamber'in uyarısına benzetme.** Cessâs, Peygamber'e {sav} verilen uyarma emrini örnek getirir. Serahsî de uyaran kişinin bu konuda Resûlullah {sav} yerinde olduğunu söyler: O da uyarmakla emrolunmuştu ve sözü dinleyenleri bağlıyordu (Serahsî, *Usûl*, I, 324). *Bize göre* benzetme yalnız emrin neye delâlet ettiği hakkındadır; iki haberin gücünü eşitlemez. Cessâs bu farkı ileride, Peygamber'in {sav} haberi ile âhâd haberleri karşılaştırdığı kısımda kendisi açıklar: Peygamber'in {sav} haberi doğruluğu hakkında bilgi gerektirir, âhâd haber ise yalnız amel gerektirir.
+
+**Rivayet ile şahitlik arasındaki fark.** Cessâs iki haberi, görevin ve kabulün kime bağlandığına bakarak ayırır. Sonraki usûlcüler farkı haberin konusunda arar. Zerkeşî'nin aktardığına göre Karâfî bu farkın aslını uzun zaman aramış, sonunda Mâzerî'nin *el-Burhân* şerhinde bulmuştur: Haber, belirli bir kişiyle değil bütün ümmetle ilgili genel bir hükümden veriliyor ve işitmeye dayanıyorsa rivayettir; belirli bir kişiyle ilgili tek bir olaydan veriliyor ve görmeye ya da bilgiye dayanıyorsa şahitliktir. Rivayet genel bir hüküm getirdiği için onda töhmet uzak bir ihtimaldir; sayı, erkeklik ve hürlük bu yüzden aranmaz (Zerkeşî, *el-Bahrü'l-muhît*, VI, 370). İzzeddin b. Abdüsselâm şunları ekler: Müslümanların çoğu Resûlullah {sav} adına yalan söylemekten korkar, yalancı şahitlikte ise durum böyle değildir. Ayrıca bir hadisi bazen tek kişi bilir; sözü kabul edilmezse o fayda bütün Müslümanlar için kaybolur. Mahkemede ise yalnız bir kişinin bir hakkı kaybolur (Zerkeşî, *el-Bahrü'l-muhît*, VI, 371).
+
+**Neden sakınılacak?** Cessâs'a göre dinleyenler, tâifenin bildirdiğine muhalefet edince gelecek cezadan sakınır. Râzî aynı yere kelimenin tanımından varır: Sakınmak zarardan korunmaktır. Haber-i vâhidin yasakladığı fiil dünyada zararlı olmayabilir; öyleyse zarar âhirettedir, âhiretteki zarar da cezadan başka bir şey değildir (Fahreddin er-Râzî, *el-Mahsûl*, IV, 360). Cessâs, burada örnek verdiği Nûr 24/63'ü tefsirinde de böyle anlar: Allah'ın emirleri vücûb bildirir, çünkü âyet emre aykırı davrananı kınamış ve ona ceza gerektirmiştir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 201).
+
+**"Araştırsınlar diye" itirazı.** Son itirazın bir benzeri Râzî'nin kitabında da sorulur: Dinleyenin o fiili bırakması belki yalnız ihtiyat içindir; sonra halktan biriyse müftüye sorar, müctehidse öteki delillere bakar (Fahreddin er-Râzî, *el-Mahsûl*, IV, 359–360). Cessâs'ın cevabı bir ölçüye bağlanır: Uyarının faydasını düşürmeye götüren şey düşer, âyetin faydası ise sabittir. *Bize göre* bu ölçü, fıkıhta sonradan şu kaideyle söylenen anlayışın aynısıdır: "Kelâmın i'mâli ihmâlinden evlâdır." Yani bir söze anlam vermek mümkün oldukça o söz boşa çıkarılmaz (*Mecelle*, md. 60).
+
+::: not Sıradaki kısım
+Cessâs, başkalarının haber-i vâhid için delil getirdiği başka âyetleri inceler ve bunları yeterli bulmaz.
+:::
 :::
 
 [^okuma31]: Neşirde "فِي تَثْبِيتِ وُجُوبِ الْعِلْمِ بِالْأَخْبَارِ الَّتِي لَا تُوجِبُ الْعِلْمَ" ve "فَدَلَّ وُجُوبُ الْعِلْمِ بِهِ" şeklindedir; bağlam gereği "الْعَمَلِ" (amel) okumasıyla tercüme edildi. Bab başlığındaki "قَوْلِ أَخْبَارِ الْآحَادِ" ibaresi de "قَبُولِ" (kabul) olmalıdır.
@@ -1658,6 +1753,8 @@ Bu ise uyarının ve onunla sakınmayı vâcip kılmanın faydasını düşürme
 [^okuma33]: Neşirde parantez içinde "(أَمْرَنَا بِإِقَامَتِهَا)" ibaresi vardır; muhakkik eklemesidir. "[Şahitliği] edâ etmemizin emredilmesi" anlamında tercüme edildi.
 
 [^okuma57]: Neşirde "تَعَلُّقَ قَوْلِهِ" şeklindedir; şahitlik tarafındaki "صِحَّتِهَا" ile karşılıklılık ve bağlam gereği "تَعَلُّقَ قَبُولِهِ" okumasıyla tercüme edilmiştir.
+
+[^okuma71]: Âyetteki "emrine" kelimesinin zamiri Allah'a da Peygamber'e {sav} de dönebilir. Cessâs tefsirinde Allah'a dönmesini daha açık bulur (Cessâs, *Ahkâmü'l-Kur'ân*, V, 201); tercüme buna göre yapıldı.
 
 ::: paralel Âhâd Haberle Amel: Zayıf Bulunan Âyet Delilleri | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 79–81 (Şâmile neşri, kitap nr. 676)
 وَمِنْ النَّاسِ مَنْ يَحْتَجُّ لِقَبُولِ خَبَرِ الْوَاحِدِ بِقَوْلِهِ تَعَالَى: {ayet:45:21@1-17} .
@@ -1702,7 +1799,7 @@ Ve Allah Teâlâ'nın şu sözleriyle: "Mü'min olan kimse fâsık olan gibi mid
 
 Bunlardan kimi, yalnız bu âyetlerle âdilin haberinin bağlayıcı olduğuna ihticac eder: Allah bize ikisi arasında ayrım yapmamızı emretmiştir; fâsığın haberinin kabul edilmediği de sabit olmuştur. Öyleyse ayrım hâsıl olsun diye âdilin haberini kabul etmek vâcip olur.
 
-Kimi de bunlara Allah Teâlâ'nın "Ey iman edenler! Bir fâsık size bir haber getirirse onu iyice araştırın" [Hucurât 49/6] sözünü ekler: [Ona göre] iki âyetin toplamıyla âdilin haberinin kabulü pekişmiştir; [Allah] diğer âyette fâsığın haberinde araştırmayı vâcip kılınca, bununla âdilin haberini kabul etmenin ve onda araştırmayı terk etmenin gerekliliğine delâlet etmiştir. Bu tür delil getirme bize göre itimat edilen bir delil değildir. Çünkü âdil ile fâsık arasında ayrımı vâcip kılan âyetlerle bu hususta ihticac sahih olmaz; [zira ikisi arasındaki ayrım] bu âyetlerin gelişinden sonra da önce de birçok yönden mevcuttur.[^okuma34] Bu âyetlerin anlamından akla gelen, ayrımın her yönden değil bir yönden vâcip olmasıdır. Sonra, [Allah'ın] ayrımı vâcip kıldığı yönler ya muhataplarca bilinir; bu durumda hüküm o yönlerle sınırlı kalır, başkasına geçmez. Ya da [bilinmez ve âyet] mücmel anlamında olur; sanki "İkisi arasında bazı yönlerden ayrım yapmayı vâcip kıldım" demiş gibidir.[^okuma35] Bu durumda, beyân gelmeden önce işaret ettiğimiz her bir yönün, ikisi arasında ayrım yapılmayan yönlerden olması mümkündür. O hâlde vasfettiğimiz hususta böyle bir şeyle ihticac düşer; bir anlamı yoktur.
+Kimi de bunlara Allah Teâlâ'nın "Ey iman edenler! Bir fâsık size bir haber getirirse onu iyice araştırın" [Hucurât 49/6] sözünü ekler: [Ona göre] iki âyetin toplamıyla âdilin haberinin kabulü pekişmiştir; [Allah] diğer âyette fâsığın haberinde araştırmayı vâcip kılınca, bununla âdilin haberini kabul etmenin ve onda araştırmayı terk etmenin gerekliliğine delâlet etmiştir. Bu tür delil getirme bize göre itimat edilen bir delil değildir. Çünkü âdil ile fâsık arasında ayrımı vâcip kılan âyetlerle bu hususta ihticac sahih olmaz; [zira ikisi arasındaki eşitlik] bu âyetlerin gelişinden sonra da önce de birçok yönden mevcuttur.[^okuma34] Bu âyetlerin anlamından akla gelen, ayrımın her yönden değil bir yönden vâcip olmasıdır. Sonra, [Allah'ın] ayrımı vâcip kıldığı yönler ya muhataplarca bilinir; bu durumda hüküm o yönlerle sınırlı kalır, başkasına geçmez. Ya da [bilinmez ve âyet] mücmel anlamında olur; sanki "İkisi arasında bazı yönlerden ayrım yapmayı vâcip kıldım" demiş gibidir.[^okuma35] Bu durumda, beyân gelmeden önce işaret ettiğimiz her bir yönün, ikisi arasında ayrım yapılmayan yönlerden olması mümkündür. O hâlde vasfettiğimiz hususta böyle bir şeyle ihticac düşer; bir anlamı yoktur.
 
 Kimileri de Allah Teâlâ'nın "Bir fâsık size bir haber getirirse onu iyice araştırın" [Hucurât 49/6] sözüyle ihticac eder: [Allah] fâsığın haberinde araştırmayı emredince, âdilin haberinde araştırmanın vâcip olmadığına delâlet etmiş olur; öyleyse onu kabul etmek vâcip olur. Çünkü onlara göre bir şeyin özellikle anılması, onun dışında kalanın hükmünün bunun aksine olduğuna delâlet eder. Bu tür delil getirmeyle uğraşmak câiz değildir; onun fâsid olduğunu açıklamıştık.
 
@@ -1720,11 +1817,11 @@ Birincisi: Mecaz ancak delilin ona delâlet ettiği yerde kullanılır.
 
 İkincisi: Lafız hakikat anlamıyla hâsıl olunca ona mecazın girmesi ortadan kalkar.
 
-Ayrıca hasmı şöyle diyebilir: Tek kişi gelip Resûlullah tarafından çağrıldığını söylediğinde, orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat et; çünkü bilgi gerektiren birinin haberi onu nakletmedikçe bunun Resûl'den bir çağrı olduğu bana göre sabit olmaz.[^okuma36] Böylece onunla ihticac düşer; zira orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat edecek bir delile ihtiyaç vardır. Bazıları da [birinin] haber-i vâhide Allah Teâlâ'nın şu sözüyle ihticac ettiğini zikretmiştir: "'O, [her söyleneni dinleyen] bir kulaktır' diyorlar. De ki: O sizin için bir hayır kulağıdır; Allah'a inanır, mü'minlere inanır." [Tevbe 9/61] [Bu kişi] dedi ki: Kulak [diye nitelenen], kendisine söyleneni kabul eden kimsedir. Allah onu bundan dolayı övmüştür; bu da din işinde haber-i vâhidin kabulüne delâlet eder.
+Ayrıca hasmı şöyle diyebilir: Tek kişi gelip Resûlullah tarafından çağrıldığını söylediğinde, orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat et; çünkü bilgi gerektiren birinin haberi onu nakletmedikçe bunun Resûl'den bir çağrı olduğu bana göre sabit olmaz.[^okuma36] Böylece onunla ihticac düşer; zira orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat edecek bir delile ihtiyaç vardır. Bazıları da [birinin] haber-i vâhide Allah Teâlâ'nın şu sözüyle ihticac ettiğini zikretmiştir: "'O, [her söyleneni dinleyen] bir kulaktır' diyorlar. De ki: O sizin için bir hayır kulağıdır; Allah'a inanır, mü'minlere inanır." [Tevbe 9/61] [Bu kişi] dedi ki: Kulak [diye nitelenen], kendisine söyleneni kabul eden kimsedir.[^okuma72] Allah onu bundan dolayı övmüştür; bu da din işinde haber-i vâhidin kabulüne delâlet eder.
 
 [Yine] dedi ki: Bununla din işindeki ve onunla ilgili şeylerdeki sözü kastettiğinin delili, "Allah'a inanır, mü'minlere inanır" [Tevbe 9/61] demesidir.
 
-Ebû Bekir dedi ki: Onlardan naklettiklerimiz arasında bundan daha zayıf bir şey yoktur. Çünkü bununla kastedilen şu üçünden biri olmaktan hâlî değildir: [Peygamber'in] başkasından gelen dinî haberleri [kabul etmesi], muâmelât haberleri ya da hakların ispatında şahitlikler. Bilinmektedir ki Peygamber {sav} dinin hükümlerinden hiçbir şeyi insanlardan hiç kimseden almazdı; aksine bütün insanlara ona uymak ve [dini] ondan almak düşerdi. Böylece bu kısım bâtıl oldu.
+Ebû Bekir dedi ki: Onlardan naklettiklerimiz arasında bundan daha zayıf bir şey yoktur. Çünkü bununla kastedilen ancak şu üçünden biri olabilir: [Peygamber'in] başkasından dinî haberleri, muâmelât haberlerini ya da hakların ispatında şahitlikleri kabul etmesi.[^okuma73] Bilinmektedir ki Peygamber {sav} dinin hükümlerinden hiçbir şeyi insanlardan hiç kimseden almazdı; aksine bütün insanlara ona uymak ve [dini] ondan almak düşerdi. Böylece bu kısım bâtıl oldu.
 
 Kastedilenin hakların ispatında şahitliklerin kabulü olması da câiz değildir. Çünkü şahitlikler bilinen sayılara bağlıdır; nass ile belirlenmiş sayılardan daha azıyla yetinmek câiz değildir.
 
@@ -1733,13 +1830,17 @@ Kaldı ki bizimle onlar arasındaki ihtilaf şahitliklerde değildir; burada onl
 Muâmelât haberlerinin kabulüne gelince, bunda ihtilaf yoktur. Öyleyse bu âyette, şerîatın hükümlerini ispatta haber-i vâhidin kabulünün gerekliliğine delâlet yoktur.
 :::
 
-[^okuma34]: Neşirde "لَا يَصِحُّ الِاحْتِجَاجُ خَاصَّةً مَوْجُودَةً بَعْدَ وُرُودِ هَذِهِ الْآيَاتِ وَقَبْلَهَا" şeklindedir; ibare bozuk görünmektedir. Bağlama göre "lâ yasıhhu'l-ihticâcu [bihâ]; li-enne't-tefrikate mevcûdetün…" (onlarla ihticac sahih olmaz; çünkü ayrım … mevcuttur) anlamında tercüme edildi.
+[^okuma34]: Neşirde "لَا يَصِحُّ الِاحْتِجَاجُ خَاصَّةً مَوْجُودَةً بَعْدَ وُرُودِ هَذِهِ الْآيَاتِ وَقَبْلَهَا فِي وُجُوهٍ كَثِيرَةٍ" şeklindedir; ibareden birkaç kelime düşmüş görünmektedir. Cessâs I. ciltte aynı delili "Cehennemliklerle cennetlikler bir olmaz" [Haşr 59/20] âyeti için kurar: Âyet ikisi arasında her şeyde eşitsizlik bildirmez, çünkü "eşitlik bundan önce ikisi arasında birçok hususta bulunuyordu" (Cessâs, *el-Fusûl fi'l-usûl*, I, 72). Eksik yer buna göre tamamlandı.
 
-[^okuma35]: Neşirde "فَيَكُونُ الْحُكْمُ مَقْصُورًا عَلَيْهِمَا … كَأَنَّهُ قَالَ: أَوْ خَبَرُ التَّفْرِقَةِ" şeklindedir. Taksimin ikinci şıkkı (yönlerin bilinmemesi) ibarede düşmüş görünmektedir; "أَوْ خَبَرُ التَّفْرِقَةِ" de "أَوْجَبْتُ التَّفْرِقَةَ" okumasıyla tercüme edildi.
+[^okuma35]: Neşirde "فَيَكُونُ الْحُكْمُ مَقْصُورًا عَلَيْهِمَا دُونَ غَيْرِهَا، وَيَكُونُ فِي مَعْنَى الْمُجْمَلِ. كَأَنَّهُ قَالَ: أَوْ خَبَرُ التَّفْرِقَةِ" şeklindedir. Taksimin ikinci şıkkı (yönlerin bilinmemesi) ibareden düşmüş görünmektedir; Cessâs aynı taksimi Haşr 59/20 için de yapar: Kastedilen yön ya muhataplarca bilinir ya da hükmü beyâna bağlıdır (Cessâs, *el-Fusûl fi'l-usûl*, I, 72). "أَوْ خَبَرُ التَّفْرِقَةِ" de "أَوْجَبْتُ التَّفْرِقَةَ" okumasıyla tercüme edildi.
 
 [^okuma59]: Neşirde "أَنَّ الَّذِي يَقْتَضِيهِ ظَاهِرُ مُشَافَهَةِ النَّبِيِّ … إيَّاهُ لَيْسَ هُوَ دُعَاءَ النَّبِيِّ" şeklindedir; ibarede düşme var gibidir. "ظَاهِرُ [الْآيَةِ] مُشَافَهَةُ النَّبِيِّ إيَّاهُ، وَ[دُعَاءُ غَيْرِهِ] لَيْسَ دُعَاءَ النَّبِيِّ" anlamında tercüme edilmiştir.
 
 [^okuma36]: Neşirde "ثَبَتَ أَنَّ" diye harekelenmiştir; bağlama göre "ثَبِّتْ" (ispat et) okumasıyla tercüme edildi. Aynı cümledeki "(مَدْعُوٌّ مِنْ)" ibaresi neşirde parantez içindedir; muhakkik eklemesidir.
+
+[^okuma72]: Neşirde "وَالْآذِنُ" şeklindedir; açıklanan kelime âyetteki "أُذُن" (kulak) olduğundan "وَالْأُذُنُ" okumasıyla tercüme edildi.
+
+[^okuma73]: Neşirde "كَانَ مِنْ قِبَلِ أَخْبَارِ الدِّيَانَاتِ مِنْ غَيْرِهِ" şeklindedir; "كَانَ يَقْبَلُ أَخْبَارَ الدِّيَانَاتِ مِنْ غَيْرِهِ" (dinî haberleri başkasından kabul ederdi) okumasıyla tercüme edildi.
 
 ::: paralel Âhâd Haberle Amel: Sünnetten Deliller | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 81–83 (Şâmile neşri, kitap nr. 676)
 قَالَ أَبُو بَكْرٍ: وَأَمَّا مَا يَدُلُّ عَلَى لُزُومِ خَبَرِ الْوَاحِدِ مِنْ جِهَةِ السُّنَّةِ، فَمَا رُوِيَ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - مِنْ الْأَخْبَارِ الْمُوجِبَةِ لِقَبُولِ خَبَرِ الْوَاحِدِ فِي الْأَحْكَامِ مِنْ وُجُوهٍ مُخْتَلِفَةٍ.
@@ -2096,14 +2197,14 @@ Allah Teâlâ'nın "Her fırkadan bir tâife [Peygamber'in yanına] çıkmalı d
 
 Tâife bir topluluğun adıdır; bir kişiye tâife denmez. Tâifenin içinden yola çıkmakla emrolunduğu fırkanın da üçten fazla olması gerekir. Nitekim "Her fırkadan bir topluluk yola çıksaydı" deseydi, bu sözle kastedilen fırkanın üçten fazla olduğu anlaşılırdı.
 
-Ebû Bekir {rh} dedi ki: Onun "Tâife topluluğun adıdır" sözüne gelince, bunu ne delillerle ne de şerîatle ispat etmenin yolu yoktur.[^okuma67] Aksine Kur'ân'dan ve seleften gelen deliller, tâife isminin bazen bir kişiyi de kapsadığını açıkça gösterir. Allah Teâlâ "Onlara uygulanan cezaya mü'minlerden bir tâife şahit olsun" [Nûr 24/2] buyurmuştur. Tefsirde bunun en azının bir kişi olduğu rivayet edilmiştir. Demek ki selef bu yerdeki tâife ismini bir kişi olarak tevil etmiştir; eğer bu isim bir kişiye de verilen bir ad olmasaydı onu bu şekilde tevil etmezlerdi. Allah Teâlâ "Eğer mü'minlerden iki tâife birbiriyle çarpışırsa aralarını düzeltin" [Hucurât 49/9] buyurmuş, sonra hitabın akışı içinde "İki kardeşinizin arasını düzeltin" [Hucurât 49/10] demiştir. Bu da tâife ile bir kişiyi kastettiğini gösterir. Örf ve âdette de tâife, ba'z (bir kısım) ve cüz' (parça)[^okuma47] isimlerinin aynı şekilde kullanıldığı görülür. Görmez misin ki biri "Bu dirhemlerden bir tâife filan kimsenindir" dese, ona bunlardan az ya da çok, dilediği kadarını verir; tıpkı "Bunların bir kısmı" ya da "bir parçası onundur" dediğinde olduğu gibi. Durum böyle olunca tâife ba'z (bir kısım) anlamında olur ve onlardan bir tekini de kapsar.
+Ebû Bekir {rh} dedi ki: Onun "Tâife topluluğun adıdır" sözüne gelince, bunu ne dil ne de şerîat yönünden ispat etmenin yolu yoktur.[^okuma67] Aksine Kur'ân'dan ve seleften gelen deliller, tâife isminin bazen bir kişiyi de kapsadığını açıkça gösterir. Allah Teâlâ "Onlara uygulanan cezaya mü'minlerden bir tâife şahit olsun" [Nûr 24/2] buyurmuştur. Tefsirde bunun en azının bir kişi olduğu rivayet edilmiştir. Demek ki selef bu yerdeki tâife ismini bir kişi olarak tevil etmiştir; eğer bu isim bir kişiye de verilen bir ad olmasaydı onu bu şekilde tevil etmezlerdi. Allah Teâlâ "Eğer mü'minlerden iki tâife birbiriyle çarpışırsa aralarını düzeltin" [Hucurât 49/9] buyurmuş, sonra hitabın akışı içinde "İki kardeşinizin arasını düzeltin" [Hucurât 49/10] demiştir. Bu da tâife ile bir kişiyi kastettiğini gösterir. Örf ve âdette de tâife, ba'z (bir kısım) ve cüz' (parça)[^okuma47] isimlerinin aynı şekilde kullanıldığı görülür. Görmez misin ki biri "Bu dirhemlerden bir tâife filan kimsenindir" dese, ona bunlardan az ya da çok, dilediği kadarını verir; tıpkı "Bunların bir kısmı" ya da "bir parçası onundur" dediğinde olduğu gibi. Durum böyle olunca tâife ba'z (bir kısım) anlamında olur ve onlardan bir tekini de kapsar.
 :::
 
 [^okuma46]: Neşirde "فَهُوَ دَالٌّ: عَلَى أَنَّهُ بَيْنَ خَبَرِ الْوَاحِدِ وَالِاثْنَيْنِ" şeklindedir; ibarede "لَا فَرْقَ" gibi bir ifade düşmüş görünmektedir. Köşeli parantez içindeki tamamlama bağlama göre yapılmıştır.
 
 [^okuma47]: Neşirde "اسْمَ الطَّائِفَةِ وَالْبَعْضِ وَالْخَبَرِ" şeklindedir; cümlenin devamındaki "أَوْ جُزْءٌ مِنْهَا" ifadesine göre "وَالْجُزْءِ" okumasıyla tercüme edildi.
 
-[^okuma67]: Neşirde "مِنْ أَدِلَّةٍ، وَلَا شَرْعٍ" şeklindedir ve öyle tercüme edildi. Yerleşik "مِنْ لُغَةٍ وَلَا شَرْعٍ" kalıbı ve Cessâs'ın hemen ardından dil kullanımına başvurması "ne dil ne de şerîat yönünden" okumasını da muhtemel kılar.
+[^okuma67]: Neşirde "مِنْ أَدِلَّةٍ، وَلَا شَرْعٍ" şeklindedir; "مِنْ لُغَةٍ، وَلَا شَرْعٍ" okumasıyla tercüme edildi. Cessâs I. ciltte başka bir iddiayı aynı kalıpla reddeder: "لَا يَرْجِعُ قَائِلُهُ فِي إثْبَاتِهِ إلَى دَلَالَةٍ مِنْ لُغَةٍ وَلَا شَرْعٍ" (Cessâs, *el-Fusûl fi'l-usûl*, I, 291). Burada da hemen ardından dildeki kullanıma başvurur.
 
 ::: paralel Edâ Emrine Dayanan İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 95–96 (Şâmile neşri, kitap nr. 676)
 وَقَالَ فِي أَمْرِ النَّبِيِّ - عَلَيْهِ السَّلَامُ - الْوَاحِدَ بِالْأَدَاءِ عَنْهُ: إنَّهُ لَا دَلَالَةَ فِيهِ عَلَى قَبُولِ خَبَرِهِ، لِأَنَّ الْأَمْرَ بِالْأَدَاءِ لَا يَخْتَصُّ بِالْعُدُولِ دُونَ الْفُسَّاقِ.
@@ -2343,6 +2444,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Gazâlî, *el-Mustasfâ* (5459).
 - Hatîb el-Bağdâdî, *el-Fakîh ve'l-mütefakkıh* (13048).
 - Hatîb el-Bağdâdî, *el-Kifâye fî ilmi'r-rivâye* (13055).
+- İbn Kayyim el-Cevziyye, *İ'lâmü'l-muvakkı'în an Rabbi'l-âlemîn*, Atâ'âtü'l-ilm neşri (29911).
 - İbnü'l-Arabî, Ebû Bekir, *el-Mahsûl* (6281).
 - İbnü'l-Kassâr, *el-Mukaddime fi'l-usûl*, Süleymânî neşri (715).
 - İbnü'l-Mevsılî, *Muhtasarü's-Savâ'iki'l-mürsele ale'l-Cehmiyye ve'l-Muattıla* (8363).
@@ -2350,6 +2452,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - İsnevî, *Nihâyetü's-sûl şerhu Minhâci'l-vüsûl* (7332).
 - Kudûrî, *Şerhu Muhtasari'l-Kerhî* (30052).
 - Kûrânî, *ed-Dürerü'l-levâmi' fî şerhi Cem'i'l-cevâmi'* (132415).
+- *Mecelle-i Ahkâm-ı Adliyye*, Arapça metin (8502).
 - Rehûnî, *Tuhfetü'l-mes'ûl fî şerhi Muhtasari Müntehe's-sûl* (32193).
 - Sem'ânî, *Kavâti'u'l-edille fi'l-usûl* (12049).
 - Semerkandî, *Mîzânü'l-usûl fî netâici'l-ukûl* (19237).

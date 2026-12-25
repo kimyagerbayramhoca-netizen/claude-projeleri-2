@@ -21,7 +21,7 @@ VARSAYILAN = {
     "tasma": 3, "kesim_isareti": True, "bolum_sag_sayfa": True,
     "dipnot_numara": "bolum", "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet", "okunus": False, "ayet_karekod": False,
     "saygi_bicimi": "kisaltma", "forma": 0, "dizin": None, "ust_baslik": True,
-    "arka_kapak": "", "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
+    "arka_kapak": "", "barkod_yeri": True, "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
     "kapak_desen": "yok", "kapak_desen_boyu": 16, "kapak_desen_koyuluk": 0.16, "kapak_desen_alani": "kenar",
     "acilis_sayfasi": True, "acilis_yeri": "ilk", "acilis_dosyasi": "",
     "lugatce": True, "lugatce_baslik": "Lügatçe", "paralel_sira": "tr-ar", "muellif_kisa": "", "uzman_onayi": "", "sozluk": "", "kitapcik_kagit": "a4", "kitapcik_deste": 0,
