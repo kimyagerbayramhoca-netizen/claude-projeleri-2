@@ -9,7 +9,7 @@ etiketler: kitap,akaid,tercume,belge
 # Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 
 ## Amaç
-Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen bir kitap. **Taslak bitti (v5). Numune konu (iman) baştan sona yazıldı; kullanıcının değerlendirmesi bekleniyor. Değerlendirmeden sonra kitap yine parça parça yürür.**
+Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen bir kitap. **Taslak bitti (v5). Numune konu (iman) baştan sona yazıldı. Kullanıcı kitabın profesyonel olmasını istedi; numune önce yayınevi ölçüsüne getiriliyor, sonra kitap parça parça yürür.**
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
@@ -44,6 +44,13 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Her konu bitince metni yazmamış bir denetçi kaynaklarla karşılaştırır; bulgular kaynak sayfasından doğrulanıp işlenir, konu ondan sonra gönderilir.
 - Bir müellifin görüşü yazılmadan önce Şâmile'de olmayan ana kitabı da aranır (örnek: *el-Lüma'*).
 
+**Yayın standardı** (kullanıcı: "Bu profesyonel bir kitap olacak"):
+- Dil ilmî, cümle sade. Terim ilk geçtiği yerde açıklanır, lügatçeye girer.
+- Her söz müellifin kendi kitabından ve basılı nüshanın sayfasıyla verilir. Şâmile'de yoksa archive.org'daki tarama gözle okunur; OCR metni kaynak sayılmaz.
+- Eser adları transkripsiyonla yazılır (*el-Îmân*, *Kitâbü't-Tevhîd*), metindeki yaygın kelimeler Türkçe yazımıyla (iman, tevhid, akaid).
+- "Claude'un yorumu" kalır, gerekçesiyle tercih eder, nakilden ayrı durur.
+- Uzman onayı olmadan TASLAK işareti kaldırılmaz, kitap basılmaz.
+
 ## Bağlam ve kaynaklar
 Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 
@@ -77,9 +84,10 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
   - Selef: Ebû Ubeyd 11316/36 → 38 (Evzâî, istisnâ), /43 → 45; Tahâvî 574/139–140 → 153–154
   - Mâtürîdî, *Kitâbü't-Tevhîd* 6365: 371–373 → 373–375 (kalp), 378 → 380 (tasdik, marifet değil), 383 (imanın yaratılması), 386–388 → 388–390 (istisnâyı terk), 391 → 393 (İslâm ve iman). Gaznevî 6371/172–178 → 250–258
   - Eş'arî: *el-İbâne* 8178/21 → 27; *Risâle* 11214/148 → 155; Bâkıllânî, *Temhîd* 6389/367 → 389; Şehristânî'nin nakli *el-Milel* I, 101 (11812/115)
-  - **Çatışma 1:** Sübkî (III, 384, 6739/1058) Mâtürîdî'yi istisnâda Eş'arîlerle sayar; Mâtürîdî kendi metninde istisnâyı terk etmeyi asıl sayar (388). **Çatışma 2:** Eş'arî *el-İbâne* ve *Risâle*'de "söz ve amel" der, *el-Lüma'*da (s. 122, Şâmile'de yok: https://books.rafed.net/view/3452/page/122) "Allah'ı tasdik" der; Şehristânî'nin nakli ikincisine uyar. Hangisinin sonra geldiği bilinmiyor
-  - İstisnâ: Cüveynî, *el-İrşâd*, 336 (kitap görülmedi; Arapçası Merdâvî II, 528, 6336/527); Teftâzânî, Remlî'nin naklinden (IV, 245, 21623/1186); Kefevî'nin itirazı, *el-Külliyyât*, 216 (7037/202)
+  - **Çatışma 1:** Sübkî (III, 384, 6739/1058) Mâtürîdî'yi istisnâda Eş'arîlerle sayar; Mâtürîdî kendi metninde istisnâyı terk etmeyi asıl sayar (388). **Çatışma 2:** Eş'arî *el-İbâne* ve *Risâle*'de "söz ve amel" der, *el-Lüma'*da (s. 123) "Allah'ı tasdik" der; Şehristânî'nin nakli ikincisine uyar. Hangisinin sonra geldiği bilinmiyor
+  - İstisnâ: Cüveynî, *el-İrşâd*, 400; Teftâzânî, *Şerhu'l-Akāid*, 102–103 ve *Şerhu'l-Makāsıd*, V, 214–216 (Şâfiî ve İbn Mes'ûd nakli 215); Kefevî'nin itirazı, *el-Külliyyât*, 216 (7037/202)
   - Deliller: Hucurât 49/14, Nahl 16/106 (Mâtürîdî 373, 375), Tevbe 9/124 (B 393), Bakara 2/143 (T 43); Cibrîl hadisi (*Risâle* 154–155), "yetmiş küsur şube" hadisi (A 301). Hadislerin kaynağı 2. parçada yazılacak
+- **Şâmile'de olmayan dört eser, archive.org taraması** (`https://archive.org/details/…`): Eş'arî, *el-Lüma'* `ar116relig07` (1955 neşri; PDF sayfası = basılı + 1) · Cüveynî, *el-İrşâd* `al-irshad_ila_qawati_al-adilla` (Hâncî 1950, `AIIQAFUI_01.pdf`; PDF = basılı) · Teftâzânî, *Şerhu'l-Akāid* `sharh_nassafia` (PDF = basılı + 1) · Teftâzânî, *Şerhu'l-Makāsıd* `24092023190512` (beş cilt, "Taftazani (5)": PDF = basılı − 2). Öbür konularda da kullanılır.
 - **Konu 12'nin karşı görüşleri:** Berâhime peygamberliği inkâr eder (*el-Milel*, III, 95–96, 11812/590–591; *el-Fasl*, I, 63, 6521/55; *Temhîd*, 126, 6389/104). Mu'tezile velînin kerâmetini inkâr eder (*el-Fark*, 334–335, 6520/332–333). Nazzâm, Kur'ân'ın nazmındaki i'câzı inkâr eder (*el-Fark*, 114, 6520/113).
 - **Mâtürîdî:** *Kitâbü't-Tevhîd* 6365, *Te'vîlât* 95590, Gaznevî 6371, Ömer en-Nesefî *et-Teysîr* 2063
 - **Eş'arî:** *el-İbâne* 8178, *Risâle ilâ ehli's-sagr* 11214, Bâkıllânî 6389, Cüveynî 6398, Gazzâlî 9217 ve 6397, Râzî 6372, Halîmî 18567
@@ -102,6 +110,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Deliller kutusu, birleşilen esaslar, konu sonu özeti, harekeli metin, önce küçük numune, uzman okuması | Claude önerdi, kullanıcı "evet" dedi |
 | 2026-12-25 | Bu iş ve sonraki işler parça parça, gerekirse sayfa ya da paragraf paragraf yapılır | Kullanıcının isteği; `CLAUDE.md`'ye de yazıldı |
 | 2026-12-25 | Önce taslak, yazım onaydan sonra | Kullanıcının isteği |
+| 2026-12-26 | Kitap yayınevi ölçüsünde hazırlanır; dil, uzunluk ve yorum kararları buna göre verilir | Kullanıcı: "Bu profesyonel bir kitap olacak ona göre haraket et" |
 | 2026-12-26 | Bu işin PR'ları sorulmadan birleştirilir | Kullanıcı: "Birleştir ve daha sorma sen yap" |
 | 2026-12-26 | İman konusu durmadan tamamlanıp topluca gösterilir | Kullanıcı: "Herşeyi görmek istiyorum ona göre değerlendirelim" |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
@@ -120,6 +129,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-26 | İmanın 2–13. parçaları ve Mu'tezile haritası yazılıp dizildi; Arapça parçalar kaynaklarla harf harf karşılaştırıldı | ana oturum |
 | 2026-12-26 | Bağımsız denetim: 23 bulgu; doğrulanıp metne işlendi (en önemlisi Eş'arî'nin *el-Lüma'*daki tarifi) | Opus denetimi, düzeltme ana oturum |
 | 2026-12-26 | İman konusunun tamamı (32 sayfa, kaynakça ve lügatçe) kullanıcıya gönderildi | ana oturum |
+| 2026-12-26 | Aslı görülmeyen kitaplar basılı nüshaların taramasından okundu; *el-Lüma'* sayfası düzeltildi, Cüveynî'nin "tasdik artmaz" görüşü ve Teftâzânî'nin mezhep kaydı eklendi; tereddüt dörtten üçe indi | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -139,16 +149,21 @@ Numune konu, iman:
 - [x] 12 Claude'un yorumu
 - [x] 13 Özet ve sorular
 
-Ardından:
-- [ ] Kullanıcının iman konusunu değerlendirmesi (üslup, uzunluk, düzen); düzeltmeler
 - [x] 14 Mu'tezile akıl haritası (tek harita)
-- [ ] Hoca okuması
+
+Numuneyi yayınevi ölçüsüne getirme:
+- [x] 1 Kaynaklar basılı nüshadan doğrulanır
+- [ ] 2 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar, tek satırlık son sayfa)
+- [ ] 3 Dil ve üslup okuması
+- [ ] 4 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
+- [ ] 5 Hoca okuması
+
+Ardından:
 - [ ] Mezhepler tarihi ve kalan on üç konu, aynı usulle
 
 ## Açık sorular
 - Satılacak mı, iç baskı renkli mi? (varsayılan: siyah-beyaz)
-- "Claude'un yorumu" bir görüşü tercih etsin mi? (varsayılan: gerekçesiyle eder)
-- Numuneyi hangi hoca okuyacak? Ona sorulacak dört tereddüt ve aslı görülmeyen üç kitap `tercume-notlari.md`'de (Drive'daki iş klasörü)
+- Numuneyi hangi hoca okuyacak? Ona sorulacak üç tereddüt `tercume-notlari.md`'de (Drive'daki iş klasörü)
 - Kitabın adı, hazırlayan adı
 
 ## Elle kontroller
