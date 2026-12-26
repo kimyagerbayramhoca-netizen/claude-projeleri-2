@@ -34,6 +34,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - "Claude'un yorumu" ayrı kutuda ve imzalıdır; nakiller kaynaklı, fetva ve tekfir yok. Kitabın başında Claude'un yapay zekâ olduğu yazılır. Mukayese tarafsızdır, tercih yalnız yorumda bulunur.
 - Akıl haritaları Görsel Stüdyo ile, siyah-beyaz baskıya göre çizilir.
 - Kitap dosyaları depoya konmaz, kullanıcıya doğrudan gönderilir.
+- Bu işin kendi PR'ları (yalnız iş dosyası güncellemesi) çakışma ve hata yoksa sorulmadan birleştirilir.
 - **Bir imamın kitabı elimizdeyse görüşü oradan alınır;** başkasının nakli ikinci sırada kalır. İkisi çatışırsa ikisi de yazılır (örnek: istisnâda Sübkî ile Mâtürîdî).
 - Tabloda Arapça satırlar üst üste biniyor; Arapça ibare tabloya değil, listeye satır içi konur.
 - Kısa söz kutuları sayfa sonunda bölünebilir (`ek.css`, `dizgi.py`; Drive'daki iş klasöründe). Üretim: `python3 dizgi.py <islami-kitap>/scripts/kitap.py yap kitap.md --bicim pdf`.
@@ -101,6 +102,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Deliller kutusu, birleşilen esaslar, konu sonu özeti, harekeli metin, önce küçük numune, uzman okuması | Claude önerdi, kullanıcı "evet" dedi |
 | 2026-12-25 | Bu iş ve sonraki işler parça parça, gerekirse sayfa ya da paragraf paragraf yapılır | Kullanıcının isteği; `CLAUDE.md`'ye de yazıldı |
 | 2026-12-25 | Önce taslak, yazım onaydan sonra | Kullanıcının isteği |
+| 2026-12-26 | Bu işin PR'ları sorulmadan birleştirilir | Kullanıcı: "Birleştir ve daha sorma sen yap" |
 | 2026-12-26 | İman konusu durmadan tamamlanıp topluca gösterilir | Kullanıcı: "Herşeyi görmek istiyorum ona göre değerlendirelim" |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
