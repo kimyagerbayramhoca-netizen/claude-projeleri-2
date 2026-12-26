@@ -119,7 +119,8 @@ class HtmlYazar:
         if t == "tablo":
             bas = "".join(f"<th>{self.ic(c)}</th>" for c in b["baslik"])
             sat = "".join("<tr>" + "".join(f"<td>{self.ic(c)}</td>" for c in r) + "</tr>" for r in b["satirlar"])
-            return f'<table class="tablo"><thead><tr>{bas}</tr></thead><tbody>{sat}</tbody></table>'
+            kucuk = " kucuk" if len(b["satirlar"]) <= 5 else ""  # küçük tablo sayfa sonunda bölünmez
+            return f'<table class="tablo{kucuk}"><thead><tr>{bas}</tr></thead><tbody>{sat}</tbody></table>'
         if t == "sayfa":
             return '<div class="sayfa-sonu"></div>'
         if t == "bos":

@@ -241,6 +241,11 @@ def _lugat_topla(k: Kitap):
         if not anlam:
             k.hatalar.append(f"{{lugat:{kelime}}}: anlamı hiçbir yerde yazılmamış ({{lugat:{kelime}|anlamı}} biçiminde en az bir kez yazın)")
             del k.lugat[kelime]
+    gorulen = {}  # yalnız büyük/küçük harfle ayrılan maddeler Lügatçe'de iki kez çıkar
+    for kelime in k.lugat:
+        ilk = gorulen.setdefault(kelime.replace("İ", "i").replace("I", "ı").lower(), kelime)
+        if ilk != kelime:
+            k.uyarilar.append(f"Lügatçe: '{ilk}' ile '{kelime}' yalnız büyük/küçük harfle ayrılıyor; aynı kavramsa tek yazımda birleştirin")
     if k.meta.get("lugatce") is False:
         k.lugat = {}
 
