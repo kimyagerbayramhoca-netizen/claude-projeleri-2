@@ -2,7 +2,7 @@
 baslik: Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 durum: aktif
 baslangic: 2026-12-25
-guncelleme: 2026-12-25
+guncelleme: 2026-12-26
 etiketler: kitap,akaid,tercume,belge
 ---
 
@@ -13,7 +13,7 @@ Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen bir
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
-- [x] Kitap taslağı (PDF, v4, 6 sayfa); yazmaya başlama onayı bekleniyor
+- [x] Kitap taslağı (PDF, v5, 6 sayfa; sonunda iman konusunun iskeleti); yazmaya başlama onayı bekleniyor
 - [ ] Mezhepler tarihi kısmı, akıl haritalarıyla
 - [ ] Numune konu
 - [ ] On dört konu, genel mukayese tablosu, imamlar ve eserleri, lügatçe, dizin
@@ -34,6 +34,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - "Claude'un yorumu" ayrı kutuda ve imzalıdır; nakiller kaynaklı, fetva ve tekfir yok. Kitabın başında Claude'un yapay zekâ olduğu yazılır. Mukayese tarafsızdır, tercih yalnız yorumda bulunur.
 - Akıl haritaları Görsel Stüdyo ile, siyah-beyaz baskıya göre çizilir.
 - Kitap dosyaları depoya konmaz, kullanıcıya doğrudan gönderilir.
+- **Bir imamın kitabı elimizdeyse görüşü oradan alınır;** başkasının nakli ikinci sırada kalır. İkisi çatışırsa ikisi de yazılır (örnek: istisnâda Sübkî ile Mâtürîdî).
 - Olmayan ihtilaf varmış gibi gösterilmez (bkz. Sübkî satırı).
 
 ## Bağlam ve kaynaklar
@@ -63,6 +64,14 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 - Boş kutular (–) yazarken bir kez daha aranır, çıkmazsa "nakil bulamadık" denir.
 - **Konu 2, Ebû Hanîfe'nin sözü** Hâkim eş-Şehîd'in *el-Müntekā*'sından, Ebû Yûsuf rivayetidir. Buhâra âlimleri "peygamber gönderildikten sonra" diye anlar (*Teysîrü't-Tahrîr*, II, 152, 6327/537). Ayrıca Zerkeşî, *el-Bahr*, I, 186 (21593/184).
 - **İmanda imamlar arası fark:** F 55 (6388/27): ikrar ve tasdik; inanılacak şeyler bakımından artmaz ve eksilmez, yakîn ve tasdik bakımından artar ve eksilir (cümle eksiltilmeden aktarılır). Öbür üçü: söz ve amel, artar ve eksilir. Mâlik'ten iki rivayet daha: eksilmesinde durur (İ 33, T 43); "Biz müminiz deyip susun" (T 42). Beyhakī, Şâfiî'nin sözünü imanın kemâline hamleder (B 394).
+- **Numune konu, iman (kitap/sayfa kimliği → basılı):**
+  - Karşı görüşler: Eş'arî, *Makâlât* 37614: Hâricîler 86, Cehm 132 ve 279, Kerrâmiyye 141, Mu'tezile 266
+  - Şâfiî: B 388 (22797/430), 393 (/435), Beyhakī'nin "kemâl" açıklaması 394 (/436)
+  - Selef: Ebû Ubeyd 11316/36 → 38 (Evzâî, istisnâ), /43 → 45; Tahâvî 574/139–140 → 153–154
+  - Mâtürîdî, *Kitâbü't-Tevhîd* 6365: 371–373 → 373–375 (kalp), 378 → 380 (tasdik, marifet değil), 383 (imanın yaratılması), 386–388 → 388–390 (istisnâyı terk), 391 → 393 (İslâm ve iman). Gaznevî 6371/172–178 → 250–258
+  - Eş'arî: *el-İbâne* 8178/21 → 27; *Risâle* 11214/148 → 155; Bâkıllânî, *Temhîd* 6389/367 → 389; Şehristânî'nin nakli *el-Milel* I, 101 (11812/115)
+  - **Çatışma 1:** Sübkî (III, 384, 6739/1058) Mâtürîdî'yi istisnâda Eş'arîlerle sayar; Mâtürîdî kendi metninde istisnâyı terk etmeyi asıl sayar (388). **Çatışma 2:** Eş'arî kendi iki kitabında artar ve eksilir der, Şehristânî ondan "kalple tasdik" nakleder
+  - Deliller: Hucurât 49/14, Nahl 16/106 (Mâtürîdî 373, 375), Tevbe 9/124 (B 393), Bakara 2/143 (T 43); Cibrîl hadisi (*Risâle* 154–155), "yetmiş küsur şube" hadisi (A 301). Hadislerin kaynağı 2. parçada yazılacak
 - **Konu 12'nin karşı görüşleri:** Berâhime peygamberliği inkâr eder (*el-Milel*, III, 95–96, 11812/590–591; *el-Fasl*, I, 63, 6521/55; *Temhîd*, 126, 6389/104). Mu'tezile velînin kerâmetini inkâr eder (*el-Fark*, 334–335, 6520/332–333). Nazzâm, Kur'ân'ın nazmındaki i'câzı inkâr eder (*el-Fark*, 114, 6520/113).
 - **Mâtürîdî:** *Kitâbü't-Tevhîd* 6365, *Te'vîlât* 95590, Gaznevî 6371, Ömer en-Nesefî *et-Teysîr* 2063
 - **Eş'arî:** *el-İbâne* 8178, *Risâle ilâ ehli's-sagr* 11214, Bâkıllânî 6389, Cüveynî 6398, Gazzâlî 9217 ve 6397, Râzî 6372, Halîmî 18567
@@ -95,6 +104,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Dört mezhep imamı taslağa eklendi, hangi konuda sözleri olduğu tarandı (v2) | ana oturum |
 | 2026-12-25 | Dört imam tablosu tamamlandı, konu 12'nin karşı görüşleri ve Sıffîn tarihi bulundu, taslak v3 gönderildi | ana oturum |
 | 2026-12-25 | Altı öneri taslağa işlendi (v4), parça listesi çıkarıldı | ana oturum |
+| 2026-12-26 | İman konusunun iskeleti hazırlandı, istisnâ satırı düzeltildi (v5) | ana oturum |
 
 ## Sıradaki adımlar
 Yazmaya başlama onayı beklenir. Sonra her turda bir parça:
