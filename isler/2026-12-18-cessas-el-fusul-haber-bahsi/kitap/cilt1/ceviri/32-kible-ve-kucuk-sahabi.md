@@ -1,9 +1,9 @@
 وَذُكِرَ فِي شَأْنِ مَسْجِدِ الْقِبْلَتَيْنِ وَتَحْرِيمِ الْخَمْرِ
 بِالسِّنِّ فِي وَقْتِ الْقِصَّةِ الَّتِي يَحْكِيهَا
 
-Mescid-i Kıbleteyn ve şarabın haram kılınması meselesi hakkında da şu zikredilmiştir: Onlara bunun haberi, hikâye edilen haberi veren kimsenin haberinden başka yönlerden daha önce ulaşmış olabilir; dolayısıyla bunda onların haber-i vâhid sebebiyle amel ettiklerine delâlet yoktur.
+Mescid-i Kıbleteyn ve şarabın haram kılınması meselesi hakkında da şu zikredilmiştir: Bunun haberi onlara, haber verdiği anlatılan kimsenin haberinden başka yollardan daha önce ulaşmış olabilir; dolayısıyla bunda onların haber-i vâhid sebebiyle amel ettiklerine delâlet yoktur.
 
-Bu, bize göre sahih değildir ve bu hususta rivayet edilen şey de bunu ihtimal dâhilinde bırakmaz. Çünkü orada onlara bunu haber veren başka biri olsaydı nakledilirdi. Tek bir haber verenin haberinden başkası nakledilmeyip sahâbe de onun haberinin hükmüne uyunca, onlara bunun başkası yönünden ulaşmadığını bildik.
+Bu, bize göre sahih değildir ve bu hususta rivayet edilen şey de bunu ihtimal dâhilinde bırakmaz. Çünkü orada onlara bunu haber veren başka biri olsaydı nakledilirdi. Tek bir haber verenin haberinden başkası nakledilmeyip sahâbe de onun haberinin hükmüne uyunca, bunun onlara başka birinden ulaşmadığını bildik.
 
 Bu tevil câiz olsaydı şöyle denebilirdi: Peygamber {sav} Mâiz'i [Buhârî, no. 6824; Müslim, no. 1692] ikrarıyla recmetmedi; onu, aleyhine zina ile şahitlik eden dört şahidin şahitliğiyle recmetti, bu bize nakledilmemiş olsa da. Şu da denebilirdi: Onu yalnız zina sebebiyle recmetmedi; daha önce [adam] öldürmüş olduğu için recmi hak etti. Şu da denebilirdi: Berîre'yi [Müslim, no. 1504] yalnız azat sebebiyle muhayyer bırakmadı; kocası onu azattan sonra muhayyer bıraktığı için [öyle yaptı], bu bize nakledilmemiş olsa da.[^okuma50] Bu itibarın gerekli görülmesi bütün sünnetleri iptal etmeye götürür; çünkü bir hâdise meydana gelmesi üzerine Peygamber'in {sav} onunla hükmettiği rivayet edilen her hükümde, onun vücûbunun bize nakledilmeyen başka sebeplere bağlı olmuş olması mümkündür.
 

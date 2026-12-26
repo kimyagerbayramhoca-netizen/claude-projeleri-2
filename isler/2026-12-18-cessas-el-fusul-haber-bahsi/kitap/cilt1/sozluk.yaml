@@ -72,7 +72,7 @@ karsilastirma_tamam:
   - olumsuzluk: "çokluğu herkesçe bilinen benzeri şeyler"          # مما لا يخفى كثرة
   - niceleme: "temyiz gücü olanla olmayan bu konuda ayrılmaz"       # سائر الناس: "insanlardan"
   - hasr: "Bu hususta en fazla söylenebilecek şey şudur"            # وإنما أكثر ما فيه
-  - hasr: "bilgisi ancak selefin icmâının ona destek olması"        # iki إنما, biri "yoluyla değil, … sebebiyle"
+  - hasr: "bilgisi, ancak selefin icmâı ona destek olduğu için"      # iki إنما, biri "yoluyla değil, … sebebiyle"
   - olumsuzluk: "hâlbuki onlar bilgi ve kesinlik üzere değil"       # iki olumsuz tek "değil" ile
   - hasr: "topluluğun tamamının değil sonuncu tek kişinin sözü"     # إنما … دون
   - niceleme: "sayının da adaletin de dikkate alınmadığı"           # جميعا: "da … da"
@@ -83,7 +83,6 @@ karsilastirma_tamam:
   - hasr: "ya Peygamber'den s a v başkası aracılığıyla ya da"       # إنما: "ya … ya da"
   - zamir: "Bu hususta yardımı Allah'tan dileriz"
   - uzun cümle: "Dünyada Mekke'nin, Medine'nin ve Horasan'ın bulunduğunu"
-  - isim-fiil: "İnkâr ettiği şeyin öyle bir şey olduğu ortaya konur"
   - uzun cümle: "Bu sebeple zikrettiğimiz vasıfta gelen ve"
   - zamir: "Bozuk mezheplerden birine inanmaya gelince"
   - zamir: "orada bulunan bir adama bunu yaptığını görünce"
