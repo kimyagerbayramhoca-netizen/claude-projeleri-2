@@ -84,9 +84,26 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-26 | Blok 31–32'nin izahları baştan yazıldı. Beşinci bağımsız denetim izah 1–16, 31 ve 32'yi okudu: 151 bulgu, 289 düzeltme; ayrıca kendi okumamızdan 72 ve son bakıştan 10 düzeltme. III, 37'deki eksik ibare III, 63'e göre tamamlandı; okuma dipnotları 88–97. Kaynak defterindeki 381 kaydın alıntıları açılan kaynak sayfalarıyla karşılaştırıldı; bütün hadis numaraları metinleriyle doğrulandı. Kaynakça 85 eser. Sözlük ve dizin sırası (İ/I) düzeltildi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla aynı (15.243 kelime, 63 âyet). PDF 398 sayfa + kapak (sırt 18 mm). Ayrıntı: `kitap/cilt1/tercume-notlari.md` son bölüm | dört opus-danisman (denetim) + Opus (doğrulama, uygulama, araç) |
 
 ## Sıradaki adımlar
-Her yeni blokta sıra: Arapça metin → tercüme → `tahlil` → bağımsız denetim (opus-danisman) → geniş izah → dizgi ve sayfa görüntüsü.
+İş parça parça yürür: Her turda bir parça yapılır, gösterilir ve durulur; kullanıcı "devam" deyince sıradakine geçilir. Bir bloğun tercümesi bir parça, izahı ayrı bir parçadır.
 
-1. **Tercümeye III, 100'den devam** (1. ciltte kalan: III, 100–109). Başlangıç: `arapca-metin.md` ~825. satır, "وَذَكَرَ أَخْبَارًا أُخَرَ اسْتَدَلَّ بِهَا مُثْبِتُو خَبَرِ الْوَاحِدِ"; dosya `ceviri/34-…`, dipnot okuma98. Konular: Hucurât 49/6 ve Velîd b. Ukbe; haberi şahitliğe kıyas ve cevabı (III, 100–101); muhatabın delil getirdiği haberler, ilki Zülyedeyn kıssası (III, 102).
+- Tercüme parçası: tercüme → `tahlil` → bağımsız denetim (opus-danisman) → düzeltme → kitaba ekleme.
+- İzah parçası: kaynakları açıp okuma → izah → defter kayıtları → `denetle` → dizgi ve sayfa görüntüsü.
+
+1. **1. ciltte kalan metin: III, 100–109.** Arapçası `kitap/cilt1/arapca-metin.md` 823. satırdan sona kadar (2.435 kelime). Dosya adı `ceviri/34-…` ile, okuma dipnotları `okuma98` ile başlar. Hazır kaynak listesi `tercume-notlari.md` son bölümde. Bir blok aslın aşağı yukarı bir sayfasıdır; 38 ve 40 uzun gelirse ikiye bölünür.
+
+| Blok | Yer | Konu | Kelime | İlk bakışta şüpheli okuma (→ düşünülen) |
+|---|---|---|---|---|
+| **33** | III, 100–101 | Hucurât 49/6 ve Velîd b. Ukbe ile delil; cevap; "belki şimdi fâsık olmuştur" itirazı | 248 | "بِتَنَاوُلِهَا" (→ يَتَأَوَّلُهَا); "أَنَّهُمَا أَرَادُوا" (→ أَنَّهُمْ); "فَإِنْ لَمْ نَعْلَمْ فِسْقَهُ" cümlesinin cevabı; "عَدْلًا مِنْهُ الظَّاهِرُ" |
+| 34 | III, 101 | Haberi şahitliğe kıyas; cevap: Şahitlik haberin aslı değildir | 228 | "أَنَّ الشَّهَادَاتِ كَذَلِكَ حُكْمُهَا" (→ لِأَنَّ) |
+| 35 | III, 101–102 | Zülyedeyn kıssası; âhâd haberin kabul şartları; cuma ve hilâl örnekleri | 242 | "لَا يُمْكِنُهُ حَتَّى إثْبَاتُ" (fazla "حَتَّى") |
+| 36 | III, 102–103 | Ahidnâme ve iktâlarda iki şahit; Peygamber'in hüküm mektupları | 189 | "مِنْ اثْنَيْنِ" önünde "أَكْثَرَ" düşmüş olabilir |
+| 37 | III, 103–105 | Halifelerin uygulamalarıyla delil: nine, izin isteme, cenin, Fâtıma bt. Kays, Hakem, Berva', kunut sureleri, Hişâm b. Hakîm | 272 | "فِي الْحَبْسِ" (→ الْجَنِينِ); "الْعِلَّةُ مُوجِبَةٌ" (→ مَوْجُودَةٌ) |
+| 38 | III, 105–106 | Toplu cevap: Bu haberleri âhâd olduğu için değil, illetleri sebebiyle reddettiler | 346 | "كَأَنْ يَكُونَ" (→ كَانَ يَكُونُ); III, 106 başında yinelenen cümle |
+| 39 | III, 106–107 | Ebû Bekir ve Muğîre'nin nine haberi (Îsâ b. Ebân'ın açıklaması); Bilâl'in haberiyle hükmün bozulması | 216 | "وَإِلَّا قَدْ ضَعُفَ"; "إنْ تَأْتِنِي" (→ ائْتِنِي) |
+| 40 | III, 107 | Ömer'in izin isteme haberini reddi (umûm-ı belvâ); cenin haberi ve Hamel b. Mâlik | 294 | "رِوَايَةِ الْهِلَالِ" (→ رُؤْيَةِ); "فِي الْجَدِّ" ve "فِي الْخَبَرِ" (→ الْجَنِينِ) |
+| 41 | III, 108 | Fâtıma bt. Kays haberi ve Kitap'a aykırılık [Talâk 65/6] | 209 | "بَعَثَ النَّبِيُّ … يَقُولُ" (→ سَمِعْتُ); "مَنْصُوصٌ عَلَيْنَا" |
+| 42 | III, 108–109 | Hakem b. Ebi'l-Âs, Berva' bt. Vâşık, kıraatler; 1. cildin sonu | 191 | "الْحَكَمِ بْنِ الْعَاصِ" / "أَبِي الْعَاصِ" |
+
 2. **Yöntem (her izah):** `izah/NN-ad.md` (Ne yapıyor? / Akış / Kilit kavramlar / gerekirse tablo / Neden önemli? / "Sıradaki kısım" notu) → kitap.md'de bloğun hemen ardına → her atıf `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla → yeni eser aynı gün `# Kaynakça`'ya → `denetle` + `tahlil` → `yap --bicim pdf`; "N. sayfası boş kaldı" notu çıkarsa izah kaynaklı içerikle uzatılır ya da kısaltılır (izah çift sayfa tutmalı).
 3. 1. cilt bitince: PDF ve kapak yeniden, sayfa sayısı ve sırt kesinleşir; `klasik-tercume` § 7 kontrol listesi.
 4. Sonra 2. cilt (`kitap.py yeni kitap/cilt2`, III, 113–211), aynı yöntemle.

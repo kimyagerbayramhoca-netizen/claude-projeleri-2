@@ -315,3 +315,21 @@ III, 149'daki "إلَّا بِضْعَةَ عَشَرَ حَدِيثًا، وَ�
 
 ### Araçta düzeltilenler
 Ayraçlı ya da üç noktalı Arapça ibarenin Türkçe satırda ters dizilmesi; italikten ve Arapçadan sonra gelen kapanış tırnağının yönü; dipnotun yazı yönü; kısa tablonun sayfa sonunda bölünmesi; sözlük madde başlarının küçük harfle basılması; sözlük ve dizinde "İ" ile "I" harflerinin yanlış sıralanması. Araç artık tanımı ilk cümlede verilmeyen kavramı ve yalnız harf büyüklüğüyle ayrılan iki maddeyi bildirir.
+
+## Sıradaki bloklar için hazır kaynaklar (III, 100–109)
+
+Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
+
+| Blok | Kaynak | Ne için |
+|---|---|---|
+| 33 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 116–117 [6319/535–536] | Hucurât 49/6 ile istidlâlin tenkidi, Velîd b. Ukbe |
+| 33 | Cessâs, *Ahkâmü'l-Kur'ân*, V, 279 [23579/1825] | Aynı âyet ve muâmelât haberi (izah 16'da kullanıldı) |
+| 35 | Cessâs, *el-Fusûl*, III, 286–288 | Zülyedeyn kıssasında Îsâ b. Ebân'ın görüşü (izah 22'de kullanıldı) |
+| 37–40 | Şâfiî, *er-Risâle*, s. 432–435 ve 444 [8180/518–520, 530]; Gazâlî, *el-Mustasfâ*, s. 122, 124 [5459/120, 122] | Halifelerin ikinci râvi istemesinin sebepleri |
+| 40 | Gazâlî, *el-Mustasfâ*, s. 135–136 [5459/133–134]; Cessâs, *el-Fusûl*, III, 114–118 [676/737–741] | Umûm-ı belvâ |
+| 40 | Ebû Dâvûd 3044 [117359/2539] | İbn Abbâs: İnsanlar Abdurrahman'ın sözünü aldı |
+| 38–42 | Cessâs, *el-Fusûl*, III, 204–207 [676/806–809] | Îsâ b. Ebân: rivayete aykırı davranma (2. ciltte gelecek) |
+| 40 | Tûfî, *Şerhu Muhtasari'r-Ravza*, II, 234–235 [10781/759–760] | Hanefîlere vitir ve kahkaha itirazı |
+| 37 | İbn Hacer, *Fethu'l-bârî*, XIII, 237–238 [1673/7668–7669] | Ömer'in ikinci râvi istemesi |
+
+**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe izah 19 ve 21'de kısaca; umûm-ı belvâ izah 14'te.
