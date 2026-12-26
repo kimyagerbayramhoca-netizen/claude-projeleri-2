@@ -43,9 +43,9 @@ Bir diğeri, haber veren, haberinde şahitliğin iki vasfından birini taşımad
 
 Birincisi, vekilin haberi ve zikrettiğimiz diğer şeyler, yani hediye hususunda elçinin haberi ve izin haberi[^izin-okuma] ile benzerleri gibidir.
 
-İkincisi, haber veren elçi olmadığında vekâletten azil haberi gibidir. Ona göre haber verenler, âdil olmasalar da iki erkek ya da bir erkek ve iki kadın olmadıkça ya da haber veren âdil bir erkek olmadıkça bu söz sabit olmaz. Böylece bunda şahitliğin iki vasfından biri, yani sayı ya da adalet şart koşulmuştur.
+İkincisi, haber veren elçi olmadığında vekâletten azil haberi gibidir. Ona göre bu söz ancak, âdil olmasalar da iki erkeğin ya da bir erkek ve iki kadının, yahut âdil bir erkeğin haber vermesiyle sabit olur. Böylece bunda şahitliğin iki vasfından biri, yani sayı ya da adalet şart koşulmuştur.
 
-Kölesinin işlediği bir cinayet kendisine haber verildikten sonra köleyi azat eden efendi hakkında da [Ebû Hanîfe] aynı şeyi söylemiştir: Haber verenler, âdil olmasalar da iki erkek ya da bir erkek ve iki kadın olmadıkça ya da haber veren âdil bir erkek olmadıkça, [efendi diyeti] seçmiş sayılmaz ve diyet ona lâzım gelmez.
+Kölesinin işlediği bir cinayet kendisine haber verildikten sonra köleyi azat eden efendi hakkında da [Ebû Hanîfe] aynı şeyi söylemiştir: Âdil olmasalar da iki erkek ya da bir erkek ve iki kadın, yahut âdil bir erkek haber vermedikçe [efendi diyeti] seçmiş sayılmaz ve diyet ona lâzım gelmez.
 
 Şahitliklerde asıl, içlerindeki sayıların zikredilen sıralaması üzere Kitab'ın nassının getirdiği şeydir. Zikrettiğimiz vasıflarının bir kısmı sünnetten alınmıştır, bir kısmı icmâdır, bir kısmı da [şer'î] asılların delilleri yönündendir. Bunlar hakkında konuşmamıza gerek yoktur; çünkü bunların usûl-i fıkıhla bir ilgisi yoktur.
 

@@ -1,6 +1,6 @@
 ::: izah İhtilaf Haberin Sıhhatine Zarar Vermez; Ölçü Delildir
 ### Ne yapıyor?
-Cessâs bu kısa fasılda, haberlerden yalnız üzerinde ittifak edilenleri kabul edip ihtilaf edilenleri reddeden görüşü ele alır. Bu görüşe göre bir haberin doğruluğu konusunda biri muhalefet ettiyse, o haber artık bilgi vermez. Cessâs babın başında bu görüşü Yahudilere nispet etmişti. Burada bu ölçünün bozukluğunu üç yoldan gösterir: Muhatabın kendisinin de kabul ettiği beldeler haberi, aklî konulardaki genel kaide ve görüşün sahibi Yahudilere kendi kabulleri üzerinden yöneltilen bir ilzâm. Üçünde de vardığı yer aynıdır: Bir haberin sıhhatinde bakılacak şey, ona muhalefet edilip edilmediği değil, sıhhatine delil kâim olup olmadığıdır.
+Cessâs bu kısa fasılda, haberlerden yalnız üzerinde ittifak edilenleri kabul edip ihtilaf edilenleri reddeden görüşü ele alır. Bu görüşe göre bir haberin doğruluğu konusunda biri muhalefet ettiyse, o haber artık bilgi vermez. Cessâs birinci babda bu görüşü Yahudilere nispet etmişti. Burada bu ölçünün bozukluğunu üç yoldan gösterir: Muhatabın kendisinin de kabul ettiği beldeler haberi, aklî konulardaki genel kaide ve görüşün sahibi Yahudilere kendi kabulleri üzerinden yöneltilen bir ilzâm. Üçünde de vardığı yer aynıdır: Bir haberin sıhhatinde bakılacak şey, ona muhalefet edilip edilmediği değil, sıhhatine delil kâim olup olmadığıdır.
 
 ### Akış
 1. **Görüşün özü:** İhtilaflı haberler reddedilir, üzerinde ittifak edilenler kabul edilir. Cessâs bu görüşün bozukluğunun açık olduğunu söyler.
@@ -32,7 +32,7 @@ Cessâs bu kısa fasılda, haberlerden yalnız üzerinde ittifak edilenleri kabu
 
 **Cessâs'ın aynı ölçüyü kullandığı başka bir yer.** Cessâs, Kur'ân'ın zâhirini tahsis eden haberlerden söz ederken de bu ilkeye dayanır. İnsanların bir haberi kabulle karşılaması, ona muhalefet eden kimsenin bulunmaması demek değildir. Ölçü, selefin çoğunun onu bilip onunla amel etmesi, geri kalanların da buna itiraz etmemesidir. Sonra biri muhalefet ederse şâz olur, ona bakılmaz (Cessâs, *el-Fusûl fi'l-usûl*, I, 184).
 
-**Neden kısa bir fasıl?** Cessâs bu görüşe ayrı bir fasıl ayırır ama onu uzun uzun tartışmaz; "bozukluğu açıktır" diyerek üç kısa cevapla geçer. *Bize göre* bunun sebebi, cevabın asıl dayanağının önceki fasıllarda kurulmuş olmasıdır: Haberin bilgi vermesi yalanda birleşmenin imkânsızlığına bağlanmıştı; ittifak ya da ihtilaf bu imkânsızlığı değiştirmez. Bu fasıl, o ilkenin babın başında anılan bir muhataba uygulanmasıdır.
+**Neden kısa bir fasıl?** Cessâs bu görüşe ayrı bir fasıl ayırır ama onu uzun uzun tartışmaz; "bozukluğu açıktır" diyerek üç kısa cevapla geçer. *Bize göre* bunun sebebi, cevabın asıl dayanağının önceki fasıllarda kurulmuş olmasıdır: Haberin bilgi vermesi yalanda birleşmenin imkânsızlığına bağlanmıştı; ittifak ya da ihtilaf bu imkânsızlığı değiştirmez. Bu fasıl, o ilkenin birinci babda anılan bir muhataba uygulanmasıdır.
 
 ::: not Sıradaki kısım
 Cessâs, haberin doğruluğunun ancak masumun sözüyle bilinebileceğini söyleyenlere cevap verir.
