@@ -16,7 +16,7 @@ Cessâs, reddedenlerin delillerine cevap vermeye başlar. İki cevabı vardır. 
 - **{lugat:Hakikat bilgisi|bir şeyi, aksine ihtimal kalmadan, gerçekte olduğu gibi bilme}:** Bir şeyi, aksine ihtimal kalmadan, gerçekte olduğu gibi bilmektir. Haber-i vâhid bunu vermez; muâmelât haberleri de vermez (metin).
 - **{lugat:Zâhirî bilgi|görünen duruma dayanan, işin iç yüzünü kuşatmayan bilgi}:** Görünen duruma dayanan, işin iç yüzünü kuşatmayan bilgidir. Cessâs tefsirinde de bilgiyi ikiye ayırır ve "Bu konuda yükümlü tutulduğumuz, zâhirî bilgidir" der (Cessâs, *Ahkâmü'l-Kur'ân*, V, 29).
 - **{lugat:Galip zan|iki ihtimalden birinin, öteki bütünüyle yok olmadan ağır basması}:** İki ihtimalden birinin, öteki bütünüyle yok olmadan ağır basmasıdır. Hâkimin, şahitlerin doğru söylediğine dair kanaati böyledir (metin).
-- **{lugat:Delili çevirmek (kalb)|karşı tarafın delilini onun aleyhine kullanmak}:** Karşı tarafın delilini onun aleyhine kullanmaktır. Cessâs, kıyası reddedenlere cevap verirken bunu açıkça söyler: "Bu, onlara çevrilir" (Cessâs, *el-Fusûl fi'l-usûl*, IV, 81). *Bize göre* bu kısmın son paragrafı da aynı yoldan gider.
+- **{lugat:Delili çevirmek (kalb)|karşı tarafın delilini onun aleyhine kullanma}:** Karşı tarafın delilini onun aleyhine kullanmaktır. Cessâs, kıyası reddedenlere cevap verirken bunu açıkça söyler: "Bu, onlara çevrilir" (Cessâs, *el-Fusûl fi'l-usûl*, IV, 81). *Bize göre* bu kısmın son paragrafı da aynı yoldan gider.
 
 ### Beş örnek: Ne biliniyor, ne bilinmiyor?
 | Örnek | "Bilgi" denen şey | Bilinmeyen |

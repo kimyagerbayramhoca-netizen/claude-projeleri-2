@@ -17,7 +17,7 @@ Muhatap geri çekilmez, yeni bir ayrım getirir: Şahitlik ve muâmelât haberle
 - **{lugat:İkrar|kişinin, üzerinde başkasına ait bir hak bulunduğunu haber vermesi}:** Kişinin, üzerinde başkasına ait bir hak bulunduğunu haber vermesidir. Muhatap onu şahitlikle birlikte anar: Hüküm vermek için ikrarın yapıldığını bilmek yeter (metin).
 - **{lugat:Din işi (diyânet)|helal, haram ve ibadet gibi, kul ile Allah arasındaki iş}:** Helal, haram ve ibadet gibi, kul ile Allah arasındaki iştir. Cessâs, hediye ve vekâlet gibi günlük işlerin de bir yanıyla buna bağlandığını gösterir (metin).
 - **{lugat:Re'yin ağır basan tarafı (ekserü'r-re'y)|bir meselede kanaatin en çok yattığı taraf}:** Bir meselede kanaatin en çok yattığı taraftır. Cessâs onu galip zanla yan yana kullanır; şer'î kıyasın verdiği de budur (metin).
-- **{lugat:Muaraza|bir delilin karşısına, onun sonucuna aykırı başka bir delil çıkarmak}:** Bir delilin karşısına, onun sonucuna aykırı başka bir delil çıkarmaktır. Muhatap bunu okuduğu âyetle yapar; ikinci cevap, âyetin haber-i vâhide dokunmadığını söyler (metin).
+- **{lugat:Muaraza|bir delilin karşısına, onun sonucuna aykırı başka bir delil çıkarma}:** Bir delilin karşısına, onun sonucuna aykırı başka bir delil çıkarmaktır. Muhatap bunu okuduğu âyetle yapar; ikinci cevap, âyetin haber-i vâhide dokunmadığını söyler (metin).
 
 ### Altı haber: Kesin olmayan nedir, hangi din işine varır?
 | Haber | Kesin bilinmeyen | Ona bağlanan din işi |

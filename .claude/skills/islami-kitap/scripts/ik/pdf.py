@@ -11,7 +11,7 @@ from pathlib import Path
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
 from .duzen import Duzen
-from .satir import cozumle, tipografi
+from .satir import buyuk_harf, cozumle, tipografi, tr_sira
 from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri, hecelemeyi_kaydet
 
@@ -339,12 +339,9 @@ class HtmlYazar:
 
     def dizin_listesi(self):
         """[(harf, [(anahtar, "3, 7"), …]), …] Türkçe alfabe sırasıyla."""
-        def anahtar(s):
-            return s.lower().translate(str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
-                                                      "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""}))
         out = []
-        for key in sorted(self.dizin, key=anahtar):
-            ilk = key[:1].upper().replace("Â", "A").replace("Î", "İ").replace("Û", "U")
+        for key in sorted(self.dizin, key=tr_sira):
+            ilk = buyuk_harf(key[:1]).replace("Â", "A").replace("Î", "İ").replace("Û", "U")
             if not out or out[-1][0] != ilk:
                 out.append((ilk, []))
             if self.dizin_sayfalari:

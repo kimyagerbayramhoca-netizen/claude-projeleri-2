@@ -20,10 +20,14 @@ DESEN = re.compile(
 LUGAT_RE = re.compile(r"\{lugat:([^}|]+)(?:\|([^}]*))?\}")
 
 
+_TR_SIRA = str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
+                          "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""})
+
+
 def tr_sira(s: str) -> str:
-    """Türkçe alfabe sırası için anahtar (ç ğ ı ö ş ü yerinde; â î û düz harf gibi)."""
-    return s.lower().translate(str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
-                                              "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""}))
+    """Türkçe alfabe sırası için anahtar (ç ğ ı ö ş ü yerinde; â î û düz harf gibi; büyük/küçük harf fark etmez)."""
+    # lower() "İ"yi iki karaktere, "I"yı "i"ye çevirir; ikisi önceden elle küçültülür.
+    return s.replace("İ", "i").replace("I", "ı").lower().translate(_TR_SIRA)
 
 AR = "\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF"
 _AR_ARA = rf"{AR}\s\u200c\u200f،؛؟.!:«»\-"

@@ -14,7 +14,7 @@ Cessâs bir önceki kısımda saydığı, delille bilgi veren âhâd haber türl
 - **{lugat:Tasdik}:** Bir haberin doğru olduğunu onaylamaktır; burada üç kaynağı vardır: Peygamber {sav}, Kur'ân ve ümmet. Her biri, kendisi kesin olduğu için onayladığı habere de kesinlik kazandırır (metin).
 - **{lugat:Mahrec (çıkış yeri)|bir hadisin geldiği kaynak ve yol}:** Bir hadisin geldiği kaynak ve yoldur; tercümede "çıkış yeri" denmiştir. Cessâs'a göre fakihlerin bir hadisle amelde ittifak etmesi, onun çıkış yerinin sıhhatine delâlet eder (metin).
 - **{lugat:Şâz|icmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimse}:** İcmâya aykırı düşen ve icmâda hesaba katılmayan görüş ya da kimsedir. Cessâs bu haberlere muhalefet eden topluluğu böyle niteler; icmâda onlara itibar edilmez (metin).
-- **{lugat:Asıllara arz|bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmak}:** Bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmaktır. Selefin âhâd haberler karşısındaki bilinen tutumu budur. Cessâs'ın delili, bu tutumun bazı haberlerde bırakılmasına dayanır (metin).
+- **{lugat:Asıllara arz|bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırma}:** Bir haberi Kur'ân'ın, sünnetin ve yerleşik kaidelerin ölçüsüyle karşılaştırmaktır. Selefin âhâd haberler karşısındaki bilinen tutumu budur. Cessâs'ın delili, bu tutumun bazı haberlerde bırakılmasına dayanır (metin).
 
 ### Örnekler ve dayandıkları delil
 | Haber | Kaynağı | Kesinliği sağlayan |

@@ -226,6 +226,10 @@ Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik 
 
 SON KISIM'daki madde işaretsiz liste kaynakça biçiminde (asılı girinti) dizilir.
 
+**Tablo sayfa sonuna gelirse.** Beş satıra kadar olan tablo bölünmez, bütünüyle sonraki sayfaya geçer. Daha uzun tablo bölünebilir: Başlık satırı yeni sayfada yinelenir, hiçbir sayfada tek satır kalmaz. Kısa tutulabilen tabloyu beş satırda tutmak en temiz sonucu verir.
+
+**İç içe liste yazma.** Numaralı maddenin altında ikinci bir sıralama gerekiyorsa cümle içinde (a), (b), (c) diye ver; alt satıra girintili liste açma.
+
 **Kare kod** (tek başına satır): `[karekod https://quran.com/36 | Yâsîn sûresini dinleyin]` → ortalı kare kod ve altında açıklama. Ses kaydı, web sayfası, video için. EPUB'da tıklanabilir bağlantı, TXT'de adres olarak çıkar.
 
 ## 8. Sık yapılan hatalar

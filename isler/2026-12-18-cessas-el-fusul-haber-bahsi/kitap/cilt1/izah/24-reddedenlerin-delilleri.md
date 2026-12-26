@@ -11,9 +11,9 @@ Cessâs kendi delillerini tamamladı. Şimdi sözü, haber-i vâhidi kabul etmey
 6. **Kıyasın ikinci biçimi:** Haber-i vâhid delilsiz kabul edilirse, Peygamber'den {sav} haber veren kişi ondan yüksek bir mertebeye çıkarılmış olur. Çünkü Peygamber'den {sav} delil istenmiş, ondan haber verenden istenmemiştir.
 
 ### Kilit kavramlar
-- **Ardına düşmek ({lugat:kafv|bir izin ardına, nereye varacağını bilmeden düşmek}):** Cessâs'a göre bir izi basiretsizce, nereye varacağını bilmeden sürmektir. Araplar bu kelimeyi, insanın gerçeğini bilmeden verdiği haber için de kullanırdı (Cessâs, *Ahkâmü'l-Kur'ân*, V, 28).
+- **Ardına düşmek ({lugat:kafv|bir izin ardına, nereye varacağını bilmeden düşme}):** Cessâs'a göre bir izi basiretsizce, nereye varacağını bilmeden sürmektir. Araplar bu kelimeyi, insanın gerçeğini bilmeden verdiği haber için de kullanırdı (Cessâs, *Ahkâmü'l-Kur'ân*, V, 28).
 - **{lugat:Zâhir|sözün ilk bakışta anlaşılan anlamı}:** Sözün ilk bakışta anlaşılan anlamıdır. Reddedenler ilk sonuca "bu âyetlerin zâhiriyle" varır (metin). *Bize göre* "bilgi" kelimesini de kesin bilgi diye almaları gerekir; yoksa delil yürümez.
-- **{lugat:Hüsn-i zan|bir kimse hakkında iyi kanaat beslemek}:** Bir kimse hakkında iyi kanaat beslemektir. Cessâs'a göre Müslüman kardeş hakkında menduptur: Sevabı vardır, ama vâcip değildir; kişi hiçbir zanda bulunmayabilir de (Cessâs, *Ahkâmü'l-Kur'ân*, V, 289). Buradaki hüsn-i zan râvi hakkındadır (metin).
+- **{lugat:Hüsn-i zan|bir kimse hakkında iyi kanaat besleme}:** Bir kimse hakkında iyi kanaat beslemektir. Cessâs'a göre Müslüman kardeş hakkında menduptur: Sevabı vardır, ama vâcip değildir; kişi hiçbir zanda bulunmayabilir de (Cessâs, *Ahkâmü'l-Kur'ân*, V, 289). Buradaki hüsn-i zan râvi hakkındadır (metin).
 
 ### Üç delilin iskeleti
 | Delil | Birinci öncül | İkinci öncül | Cessâs ikinci öncüle ne diyecek? |
