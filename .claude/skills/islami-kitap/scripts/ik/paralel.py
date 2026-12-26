@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""İki dilli karşılıklı sayfa düzeni (PDF): sol sayfada Türkçe, sağ sayfada Arapça asıl metin.
+"""İki dilli karşılıklı sayfa düzeni (PDF): sol sayfada Türkçe, sağ sayfada Arapça asıl metin
+(künyede `paralel_sira: ar-tr` ise tersi: sol sayfa Arapça, sağ sayfa Türkçe).
 
 `::: paralel` kutuları art arda geldiğinde bir "koşu" oluşur. Her çiftin iki yüzünün yüksekliği önce ayrı bir
 ölçüm belgesinde ölçülür (dipnotlar dahil); çiftler, iki yüz de sayfaya sığacak şekilde açılımlara (sol+sağ sayfa)
@@ -65,7 +66,7 @@ def bol(k, d, olcum):
 
 
 def yuz_tr(y, b):
-    """Sol sayfa (Türkçe) yüzü."""
+    """Türkçe yüz (varsayılan sol sayfa)."""
     p = []
     if b.get("tr_baslik"):
         p.append(f'<p class="p-baslik">{y.ic(b["tr_baslik"])}</p>')
@@ -77,7 +78,7 @@ def yuz_tr(y, b):
 
 
 def yuz_ar(y, b):
-    """Sağ sayfa (Arapça) yüzü."""
+    """Arapça yüz (varsayılan sağ sayfa)."""
     p = []
     if b.get("ar_baslik"):
         p.append(f'<p class="p-baslik">{y.ic(b["ar_baslik"])}</p>')
@@ -86,13 +87,24 @@ def yuz_ar(y, b):
     return f'<div class="{_sinif(b, "ar")}" lang="ar" dir="rtl">{"".join(p)}</div>'
 
 
+def arapca_once(k):
+    """Künyede `paralel_sira: ar-tr` ise sol sayfa Arapça, sağ sayfa Türkçe olur (varsayılan tr-ar)."""
+    s = str((k.meta or {}).get("paralel_sira") or "tr-ar").strip().lower().replace(" ", "")
+    return s.startswith(("ar", "arapça", "arapca"))
+
+
+def sira_metni(k):
+    return "sol sayfa Arapça, sağ sayfa Türkçe" if arapca_once(k) else "sol sayfa Türkçe, sağ sayfa Arapça"
+
+
 def kosu_html(y, kosu, plan):
     acilimlar = plan.get(anahtar(kosu[0])) or [[i] for i in range(len(kosu))]
+    sol_f, sag_f = (yuz_ar, yuz_tr) if arapca_once(y.k) else (yuz_tr, yuz_ar)
     out = []
     for j, ac in enumerate(acilimlar):
         sid = f"pk{anahtar(kosu[0])}x{j}"
-        sol = "".join(yuz_tr(y, kosu[i]) for i in ac)
-        sag = "".join(yuz_ar(y, kosu[i]) for i in ac)
+        sol = "".join(sol_f(y, kosu[i]) for i in ac)
+        sag = "".join(sag_f(y, kosu[i]) for i in ac)
         out.append(f'<div class="p-sol" id="{sid}l">{sol}<div class="p-son" id="{sid}le"></div></div>'
                    f'<div class="p-sag" id="{sid}r">{sag}<div class="p-son" id="{sid}re"></div></div>')
     return f'<div class="paralel-kos">{"".join(out)}</div>'

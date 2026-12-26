@@ -14,6 +14,7 @@ Kaynak: Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, editör Mur
 | İş | Oku |
 |---|---|
 | Her tercüme işi | Bu dosya, sonra `references/kalip-ve-terim-tablosu.md` |
+| Tercüme bitince, Türkçesini sınarken | `references/turkce-sinamasi.md` (küçük kelimeler, zamirler, cümle) |
 | Tefsir, i'rab, kıraat, şahit şiir içeren metin | Ayrıca `references/kessaf-incelemesi.md` § Örnek karşılaştırmalar |
 | Kitap olarak basılacak tercüme | `islami-kitap` SKILL.md § Klasik eser tercümesi |
 | Akaid, kelâm, fıkıh, usûl, mantık, belâgat metni | Ayrıca `islami-kitap/references/agir-metin.md` |
@@ -26,6 +27,7 @@ Kaynak: Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, editör Mur
 3. **Müellifin sesi korunur, mütercimin sesi ayrılır.** Metne giren her ekleme işaretlenir (§ 2). Mütercimin ve editörün bilgisi dipnota gider: `/ çev.` mütercimin, `/ ed.` editörün notudur.
 4. **Mezhebî görüş yumuşatılmaz.** Mu'tezilî te'vil (Bakara 7'de hatmın mecaz olduğu), sert nitelemeler (Mücbire, Haşviyye, "semer vurulmuş eşekler" beyti, A'râf 143) aynen çevrilir. Kime işaret ettiği köşeli parantezle ya da dipnotla açılır. Karşı görüş gerekiyorsa **dipnotta, kaynağıyla** verilir (İbnü'l-Münîr, *el-İntisâf*; Tîbî, *Fütûhu'l-gayb*). Mütercim taraf tutmaz. Hüküm cümlesi yazmaz ("bu görüş bâtıldır" denmez), bağlamı anlatır ("Müfessir burada … Mu'tezile'yi kastetmektedir").
 5. **Hâşiyeyle tercüme edilir.** Keşşâf tercümesinde metin kurulurken de çevrilirken de Tîbî'nin *Fütûhu'l-gayb* hâşiyesi kullanılmıştır. Köşeli açıklamaların çoğu ona dayanır. Ama adı cilt başına ancak 5-15 notta anılır ("(Tıybî'den) / ed."); eklemelerin çoğu atıfsızdır. Bunu taklit etme: dayandığın şerhi `tercume-notlari.md`'ye Şâmile linkiyle yaz (agir-metin.md § 5).
+6. **Küçük kelime ve zamir anlam taşır.** `إنما` ve `لا … إلا` "ancak / yalnız"sız kalmaz ve "ancak" sınırladığı öğenin önünde durur. `كل / بعض / أكثر`, `يجب / ينبغي / يجوز`, `قد` + muzâri ve her olumsuzluk Türkçede görünür. Kime döndüğü belli olmayan zamirin mercii köşeli ayraçla yazılır; dipnot zamirle başlamaz. Örnekler ve sınama sırası: `references/turkce-sinamasi.md`.
 
 ## 2. İşaret sistemi (tek sistem seç, künyede beyan et)
 
@@ -108,6 +110,7 @@ Keşşâf tercümesinde görülen hata türlerinden çıkarılmıştır (ayrınt
 11. **Şiir:** istişhâd noktası Türkçe yüzde görülebiliyor mu?
 12. **Meal:** tefsirin te'viline göre kurulmuş meal (Kıyâme 75/23) ilk geçişte notla işaretli mi? Sûre sonu fazilet hadislerinin hükmü notta mı?
 13. **Dizgi artığı:** parantezler eşleşiyor mu ("(Sād 38/7]", 5. cilt [1390]); dipnotlarda redaksiyon kalıntısı kalmış mı ("(savunan Mutezile mi? …)", 6. cilt S.1466)? Notlar ayrıca, son okumada tek tek okunur.
-14. **Bağımsız denetim:** tercümeyi yapmamış tek bir ajan (agir-metin.md § Denetim ajanı istemi). İstemde bu listeyi de ver.
+14. **Küçük kelimeler ve zamirler:** `kitap.py tahlil` → "Mekanik karşılaştırma" bölümünde ✗ kalmadı mı, her ? Arapçasıyla okundu mu? Salât, sayı, âyet yeri, hasr, olumsuzluk, belirsiz zamir (`references/turkce-sinamasi.md`).
+15. **Bağımsız denetim:** tercümeyi yapmamış tek bir ajan (agir-metin.md § Denetim ajanı istemi). İstemde bu listeyi de ver.
 
 Tercüme kullanıcıya teslim edilecek, satılacak ya da yayımlanacaksa `teslim-kontrolu` kapısından geçer. Uzman onayı kuralları `islami-kitap`'taki gibidir: Claude onay yazmaz.

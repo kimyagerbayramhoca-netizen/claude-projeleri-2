@@ -20,13 +20,48 @@ DESEN = re.compile(
 LUGAT_RE = re.compile(r"\{lugat:([^}|]+)(?:\|([^}]*))?\}")
 
 
+_TR_SIRA = str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
+                          "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""})
+
+
 def tr_sira(s: str) -> str:
-    """Türkçe alfabe sırası için anahtar (ç ğ ı ö ş ü yerinde; â î û düz harf gibi)."""
-    return s.lower().translate(str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
-                                              "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""}))
+    """Türkçe alfabe sırası için anahtar (ç ğ ı ö ş ü yerinde; â î û düz harf gibi; büyük/küçük harf fark etmez)."""
+    # lower() "İ"yi iki karaktere, "I"yı "i"ye çevirir; ikisi önceden elle küçültülür.
+    return s.replace("İ", "i").replace("I", "ı").lower().translate(_TR_SIRA)
 
 AR = "\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF"
-AR_KOSU = re.compile(rf"[{AR}](?:[{AR}\s\u200c\u200f،؛؟.!:«»\-]*[{AR}])?")
+_AR_ARA = rf"{AR}\s\u200c\u200f،؛؟.!:«»\-"
+AR_KOSU = re.compile(rf"[{AR}](?:[{_AR_ARA}]*[{AR}])?")
+AR_IBARE = re.compile(rf"(?:(?<![^\s\"“])…\s*)?[(\[]?[{AR}](?:[{_AR_ARA}()\[\]…]*[{AR}])?[)\]]?(?:\s*…(?=[\"”]))?")
+_ES = {")": "(", "]": "["}
+_TIRNAK_ONU = " \t\n\u00a0([{—–-\"'“‘"  # bunlardan sonra gelen tırnak açılıştır
+
+
+def _denk(k: str) -> bool:
+    """Ayraçların hepsi eşli mi?"""
+    yigin = []
+    for h in k:
+        if h in "([":
+            yigin.append(h)
+        elif h in _ES and (not yigin or yigin.pop() != _ES[h]):
+            return False
+    return not yigin
+
+
+def ar_ibareleri(s: str):
+    """Satırdaki Arapça ibarelerin (baş, son) yerleri. İbare, içindeki parantez, köşeli ayraç ve üç noktayla bir bütündür:
+    parçalara bölünürse Türkçe satırda parçalar soldan sağa sıralanır ve ibare ters okunur. Bütünü saran ayraç dışarıda
+    kalır; eşi olmayan ayraç varsa ibare ayraçlardan bölünür."""
+    for m in AR_IBARE.finditer(s):
+        bas, son = m.span()
+        if s[bas] in "([" and (s[son - 1] in _ES and _denk(s[bas + 1:son - 1]) or not _denk(s[bas:son]) and _denk(s[bas + 1:son])):
+            bas += 1
+        if s[son - 1] in _ES and not _denk(s[bas:son]):
+            son -= 1
+        if _denk(s[bas:son]):
+            yield bas, son
+        else:
+            yield from (k.span() for k in AR_KOSU.finditer(s, bas, son))
 
 
 def tipografi(s: str) -> str:
@@ -46,13 +81,18 @@ def buyuk_harf(s: str) -> str:
     return s.replace("i", "İ").replace("ı", "I").upper()
 
 
-def _ar_bol(s, b, i, cikti):
+def _ar_bol(s, b, i, cikti, bitisik=False):
+    """bitisik: s, bir kelimenin ya da parçanın (Arapça, âyet, saygı, *italik*) hemen ardından geliyor; baştaki tırnak kapanıştır."""
     son = 0
-    for m in AR_KOSU.finditer(s):
-        if m.start() > son:
-            cikti.append({"t": "yazi", "s": tipografi(s[son:m.start()]), "b": b, "i": i})
-        cikti.append({"t": "ar", "s": m.group(0), "b": b, "i": False})
-        son = m.end()
+    if bitisik and s[:1] in ('"', "'"):
+        s = {'"': "”", "'": "’"}[s[0]] + s[1:]
+    for bas, bit in ar_ibareleri(s):
+        if bas > son:
+            cikti.append({"t": "yazi", "s": tipografi(s[son:bas]), "b": b, "i": i})
+        cikti.append({"t": "ar", "s": s[bas:bit], "b": b, "i": False})
+        son = bit
+        if s[son:son + 1] == '"':  # Arapça kelimeye bitişik tırnak kapanıştır
+            s = s[:son] + "”" + s[son + 1:]
     if son < len(s):
         cikti.append({"t": "yazi", "s": tipografi(s[son:]), "b": b, "i": i})
 
@@ -60,14 +100,19 @@ def _ar_bol(s, b, i, cikti):
 def cozumle(metin: str, kitap=None) -> list:
     """Parçalar: yazi / ar / kuran / dn / dizin / saygi."""
     parcalar = []
-    b = i = False
+    b = i = bitisik = False
     son = 0
     bicim = SAYGI_BICIM.get(str(kitap.meta.get("saygi_bicimi", "kisaltma")) if kitap else "kisaltma", 0)
     for m in DESEN.finditer(metin):
-        if m.start() > son:
-            _ar_bol(metin[son:m.start()], b, i, parcalar)
-        son = m.end()
         g = m.lastgroup
+        yazi_var = m.start() > son
+        if yazi_var:
+            _ar_bol(metin[son:m.start()], b, i, parcalar, bitisik)
+        son = m.end()
+        if g not in ("kalin", "italik", "dn", "tereddut"):
+            bitisik = g != "kacis"
+        elif yazi_var:  # görünmeyen işaret: ardındaki tırnağın yönünü işaretten önceki harf belirler ("*haber*" kapanışı)
+            bitisik = metin[m.start() - 1] not in _TIRNAK_ONU
         # isteğe bağlı ikinci kısım (|…) eşleşince lastgroup onun adını verir: ana gruba çevir
         g = {"ayetpar": "ayet", "dizinkey": "dizin", "lugatanlam": "lugat"}.get(g, g)
         if g == "kacis":
@@ -100,7 +145,7 @@ def cozumle(metin: str, kitap=None) -> list:
             s = SAYGI[m.group("saygi")][bicim]
             parcalar.append({"t": "saygi", "s": s, "ar": bicim == 2})
     if son < len(metin):
-        _ar_bol(metin[son:], b, i, parcalar)
+        _ar_bol(metin[son:], b, i, parcalar, bitisik)
     return parcalar
 
 

@@ -1,0 +1,24 @@
+وَذُكِرَ فِي شَأْنِ مَسْجِدِ الْقِبْلَتَيْنِ وَتَحْرِيمِ الْخَمْرِ
+بِالسِّنِّ فِي وَقْتِ الْقِصَّةِ الَّتِي يَحْكِيهَا
+
+Mescid-i Kıbleteyn ve şarabın haram kılınması meselesi hakkında da şu zikredilmiştir: Bunun haberi onlara, haber verdiği anlatılan kimsenin haberinden başka yollardan daha önce ulaşmış olabilir; dolayısıyla bunda onların haber-i vâhid sebebiyle amel ettiklerine delâlet yoktur.
+
+Bu, bize göre sahih değildir ve bu hususta rivayet edilen şey de bunu ihtimal dâhilinde bırakmaz. Çünkü orada onlara bunu haber veren başka biri olsaydı nakledilirdi. Tek bir haber verenin haberinden başkası nakledilmeyip sahâbe de onun haberinin hükmüne uyunca, bunun onlara başka birinden ulaşmadığını bildik.
+
+Bu tevil câiz olsaydı şöyle denebilirdi: Peygamber {sav} Mâiz'i [Buhârî, no. 6824; Müslim, no. 1692] ikrarıyla recmetmedi; onu, aleyhine zina ile şahitlik eden dört şahidin şahitliğiyle recmetti, bu bize nakledilmemiş olsa da. Şu da denebilirdi: Onu yalnız zina sebebiyle recmetmedi; daha önce [adam] öldürmüş olduğu için recmi hak etti. Şu da denebilirdi: Berîre'yi [Müslim, no. 1504] yalnız azat sebebiyle muhayyer bırakmadı; kocası onu azattan sonra muhayyer bıraktığı için [öyle yaptı], bu bize nakledilmemiş olsa da.[^okuma50] Bu itibarın gerekli görülmesi bütün sünnetleri iptal etmeye götürür; çünkü bir hâdise meydana gelmesi üzerine Peygamber'in {sav} onunla hükmettiği rivayet edilen her hükümde, onun vücûbunun bize nakledilmeyen başka sebeplere bağlı olmuş olması mümkündür.
+
+Ayrıca iki kişinin haberini kabul eden kimsenin Ebû Bekir'in, Ömer'in ve başkalarının fiilini delil getirmesi sahih olmaz. Çünkü [onların], haber kendi nazarlarında tevâtür derecesine ulaştığı için aslında bir topluluğun haberini kabul etmiş olmaları mümkündür; ninenin altıda bire mirasçı kılınması gibi meselelerde bize yalnız iki kişinin haberi nakledilmiş olsa bile.
+
+Şu da zikredilmiştir: Kıblenin çevrilmesi haberinin râvisi Abdullah b. Ömer'dir; o, o gün küçüktü, zira Hendek yılında buluğa ermişti. Dolayısıyla bunu zabtedebilecek kimselerden değildi.
+
+Ebû Bekir {rh} dedi ki: Bunda onun için tutunacak bir şey yoktur; çünkü Kubâ Mescidi haberini Enes b. Mâlik (ö. 92/711 ya da 93/712) de rivayet etmiştir ve bu, ondan meşhurdur [Müslim, no. 527; Ahmed b. Hanbel, *el-Müsned*, no. 14034; bu rivayetlerde haberi getiren, Benû Selime'den bir adamdır; namaz kılanların Kubâ halkı olduğu söylenmez].
+
+Ayrıca bu kıssa, ümmet arasında isnada ihtiyaç duyulmayacak kadar meşhurdur; öyle ki [o mescide] bugüne kadar Mescid-i Kıbleteyn (İki Kıbleli Mescid) denir. Çünkü orada [cemaat] tek bir namazda namazlarının bir kısmını Beytülmakdis'e, bir kısmını Kâbe'ye doğru kılmıştır.
+
+Bir de İbn Ömer o gün küçük idiyse de, onun yaşındaki birinin böyle bir şeyi zabtedemeyeceği kadar küçük değildi. Çünkü kıblenin çevrildiği vakitte yaşı on dört civarındaydı; zira kıble Bedir vakasından iki ay önce çevrilmişti ve İbn Ömer'in o günkü yaşı on dörttü. Nitekim o şöyle demiştir: "Bedir günü on dört yaşımdayken Peygamber'e {sav} arz edildim, bana izin vermedi; on beş yaşımdayken Uhud günü bana izin verdi." [Buhârî, no. 2664; Müslim, no. 1868; bu kaynaklarda "Uhud günü on dört, Hendek günü on beş" şeklinde]
+
+Onun yaşının Uhud günü on dört, Hendek günü on beş olduğunu rivayet eden kimse yanılmıştır; çünkü Uhud ile Hendek arasında iki yıl vardır. Ayrıca İbn Ömer kıblenin çevrilmesi kıssasını Peygamber'in {sav} vefatından sonra rivayet etmiştir; eğer onun nazarında bu kıssa zabtedilmiş olmasaydı onu rivayet etmez ve ona kesin olarak hükmetmezdi. Sahâbeden birçoğu, rivayet ettiği şeyleri ya Peygamber'den {sav} başkası aracılığıyla ya da küçüklüğünde bizzat ondan işitmiştir. İşte İbn Abbâs, ilim ve rivayetin en yüksek zirvesindedir. Onun Peygamber'den {sav} bizzat işiterek rivayet ettiği şeyin on küsur hadis olduğu, geri kalanının ise başkasından işittiği şeyler olduğu söylenir. Küçüklüğünde Peygamber'den {sav} işitip rivayet ettiği şeyler hakkında rivayetine tenkit yöneltilmemiştir; aksine insanlar onu kabul etmiş ve [hükümlerde] asıl kılmışlardır.
+
+O, Peygamber'den {sav} gece namazının kılınışı ve hükümleri hakkında rivayette bulunmuştur. Bu rivayet, [Peygamber'in {sav}] gece namazını öğrenmek için, Peygamber'in {sav} hanımı olan teyzesi Meymûne'nin (ö. 51/671) yanında geçirdiği geceye dairdir [Müslim, no. 763]. Bu, gece namazının ve başka şeylerin hükümlerinde üzerine amel edilen bir asıl olmuştur; hiç kimse, onun küçüklüğü sebebiyle bunu kabul etmekten ve onunla amel etmekten kaçınmamıştır.
+
+Peygamber'in {sav} hayatında küçük olup ondan çok rivayette bulunan ve hiç kimsenin onların rivayetleriyle başkalarının rivayetleri arasında fark gözetmediği kimselerden bazıları şunlardır: Zeyd b. Erkam, Râfi' b. Hadîc, Nu'mân b. Beşîr (ö. 65/684) ve İbn Zübeyr (ö. 73/692); onlardan başka kimseler de vardır. O hâlde sahâbînin rivayet ettiği şeyde, anlattığı kıssa vaktindeki yaşına itibar yoktur.

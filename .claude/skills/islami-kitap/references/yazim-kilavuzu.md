@@ -53,6 +53,8 @@ Hadisin Arapçasını Şâmile (`shamela_find`) gibi kaynaktan al; numara verdi�
 
 SON KISIM'da `# Kaynakça` başlığı altında, soyadı/şöhret adına göre alfabetik, madde işaretli liste: `- İbn Receb el-Hanbelî, *Câmiu'l-ulûm ve'l-hikem*, thk. Şuayb el-Arnaût (Beyrut: Müessesetü'r-risâle, 2001).` Asılı girintili dizilir.
 
+Cilt, sayfa ya da hadis numarasıyla atıf yapılan her eser burada da bulunur; yeni bir eser anıldığı gün eklenir. `denetle` eksik kalanları sayar. Uzun listeler `## Hadis kaynakları {-}` gibi alt başlıklarla bölünür (`{-}` alt başlığı içindekilerden çıkarır). Yalnız başka bir eserden naklen anılan kitap kaynakçaya girmez.
+
 ## Noktalama ve tipografi
 
 - Düz tırnak yaz; betik “ ” ’ işaretlerine çevirir. Alıntı içinde alıntı: ‘…’.

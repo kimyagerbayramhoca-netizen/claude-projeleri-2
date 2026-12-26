@@ -67,6 +67,7 @@ h1 .dn, h2 .dn, h3 .dn { font-size: 1rem; font-weight: normal; font-style: norma
 .dnp.dn-ar:first-child { display: block; }
 .dn-ar { font-family: "Amiri"; font-size: 10.5pt; line-height: 1.7; text-align: right; direction: rtl; }
 .dn .kuran-i { font-size: 11pt; }
+.dn .ar-i { font-size: 1.14em; line-height: 1.62; } /* harekeli Arapça üst satıra değmesin */
 
 /* Arapça */
 .ar-i { font-family: "Amiri"; font-size: 1.2em; line-height: 1; hyphens: none; font-style: normal; }
@@ -128,6 +129,10 @@ li { text-align: justify; hyphens: auto; margin-bottom: 0.15em; }
 table.tablo { width: 100%; border-collapse: collapse; margin: 0.9em 0; font-size: 0.9em; line-height: 1.3; break-inside: auto; }
 table.tablo th { border-bottom: 0.8pt solid #000; border-top: 0.8pt solid #000; padding: 1.2mm 1.5mm; text-align: left; font-weight: bold; }
 table.tablo td { border-bottom: 0.3pt solid #999; padding: 1.1mm 1.5mm; vertical-align: top; }
+table.tablo.kucuk { break-inside: avoid; }
+table.tablo tbody tr:first-child { break-after: avoid; }  /* uzun tablo bölünürse sayfada tek satır kalmaz */
+table.tablo tbody tr:last-child { break-before: avoid; }
+table.tablo tr { break-inside: avoid; }
 figure.resim { margin: 1em 0; text-align: center; break-inside: avoid; }
 figure.resim img { max-height: 70vh; }
 figcaption { font-size: 0.85em; font-style: italic; margin-top: 0.4em; }
@@ -199,7 +204,7 @@ section.acilis .kaynak { font-size: 0.82em; }
 .karekod.orta { text-align: center; margin: 0.8em 0; }
 .karekod.orta img { width: 18mm; height: 18mm; }
 .karekod.orta .kk-yazi { font-size: 7.5pt; }
-/* İki dilli karşılıklı sayfa: sol sayfa Türkçe, sağ sayfa Arapça (paralel.py yerleştirir) */
+/* İki dilli karşılıklı sayfa: varsayılan sol sayfa Türkçe, sağ sayfa Arapça; paralel_sira: ar-tr ise tersi (paralel.py yerleştirir) */
 .paralel-kos { break-after: page; }
 .p-sol { break-before: left; }
 .p-sag { break-before: right; }

@@ -1,0 +1,112 @@
+alan: kitap
+ad: Cessâs, el-Fusûl — haber bahsi sözlüğü
+terimler:
+  - ar: [تواتر, التواتر]
+    tr: [tevâtür, mütevâtir]
+    tanim: Yalan üzerinde birleşmeleri imkânsız sayıda kişinin aynı şeyi haber vermesi.
+    tur: terim
+  - ar: [تواطؤ, التواطؤ]
+    tr: [tevâtu', anlaşma, anlaşmanın, anlaşması, anlaşmalarının]
+    tanim: Birden çok kişinin önceden, özellikle yalan üzerinde anlaşması.
+    tur: terim
+  - ar: [متشاعرين]
+    tr: [müteşâir, birbirinden haberdar]
+    tur: terim
+  - ar: [اصحابنا]
+    tr: [ashâbımız]
+    tanim: Cessâs'ın dilinde Hanefî imamlar.
+    tur: kisi
+  - ar: [علم ضروري, العلم الضروري, ضرورة, اضطرار, اضطرارا]
+    tr: [zarûrî, zorunlu]
+    tur: terim
+  - ar: [خبر الواحد, خبر واحد]
+    tr: [haber-i vâhid, âhâd, tek kişinin haberi, tek kişinin, tek bir haber, bir ve iki kişinin, bir kişinin haberi]
+    tanim: Mütevâtir derecesine ulaşmayan haber. Nazzâm bağlamında sözlük anlamıyla "tek kişinin haberi" diye de çevrilir.
+    tur: terim
+  - ar: [قديم, قديما]
+    tr: [öteden beri, kadîm]
+    tanim: Zarf olarak "öteden beri, eskiden beri". Bu kitapta akaid terimi olan "kadîm" anlamında geçmez.
+    tur: terim
+  - ar: [لا خلاف]
+    tr: [ihtilaf bulunmayan, ihtilaf yok]
+    tanim: Haber bahsinde "ما لا خلاف فيه" (ihtilaf bulunmayan haber) kalıbıyla geçer; tercih ifadesi değildir.
+    tur: tercih
+  - ar: [ثم]
+    tr: [sonra, üstelik, ayrıca, kaldı ki, bununla birlikte]
+    tanim: 'Bu kitapta çoğu kez söz sırası bildirir; üstelik diye de çevrilir.'
+    tur: kalip
+  - ar: [صفه, صفة]
+    tr: [sıfat, vasıf, vasfı, vasıfta, vasıfları, vasfettiğimiz, nitelik]
+    tanim: 'Haber bahsinde çoğunlukla râvilerin ve topluluğun nitelikleri (vasıf); kelâmdaki ilâhî sıfat anlamında değil.'
+    tur: terim
+  - ar: [قلنا]
+    tr: [deriz, cevap, söyledik, dedik, söylememize, demiştik, diyoruz, deseydik]
+    tanim: 'Cevap kalıbı; anlatım içinde "dedik, söyledik" anlamında da geçer.'
+    tur: kalip
+  - ar: [اتي, أتى]
+    tr: [getirmesinin, getirmesi, getirdi, geldi]
+    tanim: 'Fiil (getirmek/gelmek); "intehâ" kısaltması olan اهـ ile karışmasın.'
+    tur: kalip
+  - ar: [حادث, حدوث]
+    tr: [hâdis, hâdise, hudûs, meydana gel, sonradan olan]
+    tanim: 'Bu bahiste çoğunlukla bilginin "meydana gelmesi" anlamında; kelâmdaki hudûs delili kastedilmez.'
+    tur: terim
+  - ar: [لانا نقول]
+    tr: [çünkü deriz, söylüyoruz]
+    tanim: 'Cevap kalıbı: "çünkü biz ... söylüyoruz".'
+    tur: kalip
+  - ar: [علة, عله, العلة]
+    tr: [illet, gerekçe, sebep, sebebi, gerekçeleri]
+    tanim: 'Bir şeyi doğuran ya da engelleyen sebep; "illet" diye çevrilir. "بالسماء علة" (gökte bulut gibi bir engel) geçişinde "sebep" denir.'
+    tur: terim
+  - ar: [رؤيه, رؤية]
+    tr: [görme, görülme, görülmesi]
+    tanim: 'Görme; Ramazan hilâlinin görülmesi bağlamında da geçer.'
+    tur: terim
+  - ar: [عام, العامي]
+    tr: [âm, genel, âmmî]
+    tanim: 'Usûlde "âm" (umûmî lafız); "el-âmmî" ise âlim olmayan kişi (âmmî).'
+    tur: terim
+# Mekanik karşılaştırmanın (tahlil) bakılıp doğru bulunan ipuçları (2026-12-24). Kelimeler metinde durdukça yeniden sorulmaz.
+karsilastirma_tamam:
+  - olumsuzluk: "çokluğu herkesçe bilinen benzeri şeyler"          # مما لا يخفى كثرة
+  - niceleme: "temyiz gücü olanla olmayan bu konuda ayrılmaz"       # سائر الناس: "insanlardan"
+  - hasr: "Bu hususta en fazla söylenebilecek şey şudur"            # وإنما أكثر ما فيه
+  - hasr: "bilgisi, ancak selefin icmâı ona destek olduğu için"      # iki إنما, biri "yoluyla değil, … sebebiyle"
+  - olumsuzluk: "hâlbuki onlar bilgi ve kesinlik üzere değil"       # iki olumsuz tek "değil" ile
+  - hasr: "topluluğun tamamının değil sonuncu tek kişinin sözü"     # إنما … دون
+  - niceleme: "sayının da adaletin de dikkate alınmadığı"           # جميعا: "da … da"
+  - olumsuzluk: "nazar ve istidlâl etmeyen kimse"                   # iki لم tek "etmeyen" ile
+  - istisna: "Hangisi olduğunu belli olarak bilmesek de"            # okuma61
+  - saygı: "mertebesi Peygamber'in"                                 # aynı cümlede ikinci anış, bilerek
+  - istisna: "bize yalnız iki kişinin haberi nakledilmiş olsa bile" # إنما: "aslında"
+  - hasr: "ya Peygamber'den s a v başkası aracılığıyla ya da"       # إنما: "ya … ya da"
+  - zamir: "Bu hususta yardımı Allah'tan dileriz"
+  - uzun cümle: "Dünyada Mekke'nin, Medine'nin ve Horasan'ın bulunduğunu"
+  - uzun cümle: "Bu sebeple zikrettiğimiz vasıfta gelen ve"
+  - zamir: "Bozuk mezheplerden birine inanmaya gelince"
+  - zamir: "orada bulunan bir adama bunu yaptığını görünce"
+  - zamir: "âyetini indirinceye kadar böyle sürdü"
+  - zamir: "Eğer bunu ilk nakledenler, Mesîh'in öldürülüp asıldığı zannında"
+  - uzun cümle: "Eğer bunu ilk nakledenler, Mesîh'in öldürülüp asıldığı zannında"
+  - zamir: "Allah katından olduğu doğru delillerle sabit olan"
+  - uzun cümle: "mestler üzerine meshin benzerleri şunlardır"
+  - uzun cümle: "Haber-i vâhidin zarûrî bilgi gerektirdiğini söyleyen kimse ise"
+  - isim-fiil: "Haber-i vâhidin zarûrî bilgi gerektirdiğini söyleyen kimse ise"
+  - uzun cümle: "kendiliğinden bilgi gerektiriyorsa şöyle olması gerekirdi"
+  - isim-fiil: "kendiliğinden bilgi gerektiriyorsa şöyle olması gerekirdi"
+  - uzun cümle: "aleyhine bir hakka şahitlik ettiklerinde adaletleri dikkate alınmamalı"
+  - uzun cümle: "evden çıkan yaşlı kadına soru soran bu kimseye"
+  - isim-fiil: "topluluğun tamamının değil sonuncu tek kişinin sözü"
+  - zamir: "Eğer bunu ayrı ayrı haber vermişlerse"
+  - zamir: "böyle şeyleri gizlemenin ağır gelmesini"
+  - zamir: "Bunun benzerini gizlemek mümkün olsaydı"
+  - uzun cümle: "Kur'ân'ın bir haber vereni haberinde tasdik ederek inmesine gelince"
+  - uzun cümle: "Kölesinin işlediği bir cinayet kendisine haber verildikten sonra"
+  - zamir: "Âişe, Berîre hakkında"
+  - zamir: "O'nun hükmünün açıklanmış olacağını haber vermektedir"
+  - zamir: "haber onlarla tevâtür derecesine ulaşsın ve onların haberiyle"
+  - uzun cümle: "Tek tek kişilerin pek çok hükümdeki rivayetlerinin"
+  - zamir: "Mescid-i Kıbleteyn ve şarabın haram kılınması meselesi hakkında"
+  - zamir: "Çünkü o içki, haberi işitmeden önce onların malı idi"
+  - zamir: "Dahhâk Ömer'e bunun meşhur bir kıssada"

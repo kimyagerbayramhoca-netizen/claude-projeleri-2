@@ -11,7 +11,7 @@ from pathlib import Path
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
 from .duzen import Duzen
-from .satir import cozumle, tipografi
+from .satir import buyuk_harf, cozumle, tipografi, tr_sira
 from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri, hecelemeyi_kaydet
 
@@ -119,7 +119,8 @@ class HtmlYazar:
         if t == "tablo":
             bas = "".join(f"<th>{self.ic(c)}</th>" for c in b["baslik"])
             sat = "".join("<tr>" + "".join(f"<td>{self.ic(c)}</td>" for c in r) + "</tr>" for r in b["satirlar"])
-            return f'<table class="tablo"><thead><tr>{bas}</tr></thead><tbody>{sat}</tbody></table>'
+            kucuk = " kucuk" if len(b["satirlar"]) <= 5 else ""  # küçük tablo sayfa sonunda bölünmez
+            return f'<table class="tablo{kucuk}"><thead><tr>{bas}</tr></thead><tbody>{sat}</tbody></table>'
         if t == "sayfa":
             return '<div class="sayfa-sonu"></div>'
         if t == "bos":
@@ -338,12 +339,9 @@ class HtmlYazar:
 
     def dizin_listesi(self):
         """[(harf, [(anahtar, "3, 7"), …]), …] Türkçe alfabe sırasıyla."""
-        def anahtar(s):
-            return s.lower().translate(str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
-                                                      "â": "a", "î": "i", "û": "u", "ā": "a", "ī": "i", "ū": "u", "’": "", "'": ""}))
         out = []
-        for key in sorted(self.dizin, key=anahtar):
-            ilk = key[:1].upper().replace("Â", "A").replace("Î", "İ").replace("Û", "U")
+        for key in sorted(self.dizin, key=tr_sira):
+            ilk = buyuk_harf(key[:1]).replace("Â", "A").replace("Î", "İ").replace("Û", "U")
             if not out or out[-1][0] != ilk:
                 out.append((ilk, []))
             if self.dizin_sayfalari:
@@ -516,7 +514,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
         notlar.extend(pnot)
         acilim = sum(len(v) for v in k.paralel_plan.values())
         notlar.append(f"iki dilli düzen: {sum(1 for b in k.bloklar if b['tur'] == 'paralel' and b.get('parca', 1) == 1)} çift, {acilim} karşılıklı açılım "
-                      "(sol sayfa Türkçe, sağ sayfa Arapça)")
+                      f"({paralelmod.sira_metni(k)})")
         notlar.extend(izah_bosluklari(k, belge))
     gerek_ikinci = bool(y1.dizin)
     forma = d.forma
