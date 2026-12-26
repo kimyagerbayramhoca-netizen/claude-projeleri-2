@@ -13,7 +13,7 @@ Cessâs âyetlerden sonra sünnete geçer. Delilleri iki türdür: Peygamber'in 
 8. **İtiraz: Tevhid ve risâlet haberle bilinmez.** Cevap: Tevhide inanmak, davetten önce, delilleriyle gerekir. Peygamber'in {sav} daveti ve mûcizeleri ise krallara tevâtürle ulaşmıştı. Elçiler bundan sonra, mektuplardaki hükümler için gönderilmiştir.
 
 ### Kilit kavramlar
-- **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Hz. Peygamber'den aktardığı haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Hz. Peygamber'den {sav} aktardığı haberdir. Cessâs, mezhebinin sahâbe ve tâbiîn mürsellerini kabul ettiğini söyler. Îsâ b. Ebân'ın "Mürsel bence müsnedden daha kuvvetlidir" sözünü de nakleder (Cessâs, *el-Fusûl fi'l-usûl*, III, 145–146).
+- **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den aktardığı haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Cessâs, mezhebinin sahâbe ve tâbiîn mürsellerini kabul ettiğini söyler. Îsâ b. Ebân'ın "Mürsel bence müsnedden daha kuvvetlidir" sözünü de nakleder (Cessâs, *el-Fusûl fi'l-usûl*, III, 145–146).
 - **{lugat:Kabulle karşılama|bir haberin ümmetçe benimsenip onunla amel edilmesi}:** Ümmetin bir haberi benimseyip onunla amel etmesidir. Cessâs'a göre insanlar haber-i vâhidi kabulle karşılayınca o, tevâtür gibi olur; Kur'ân'ın zâhiri onunla tahsis edilebilir (Cessâs, *el-Fusûl fi'l-usûl*, I, 183).
 - **{lugat:Nidâ|bir hükmün münâdî eliyle halka yüksek sesle duyurulması}:** Bir hükmün münâdî eliyle halka yüksek sesle duyurulmasıdır. Onu delil yapan, münâdînin tek kişi olmasıdır.
 

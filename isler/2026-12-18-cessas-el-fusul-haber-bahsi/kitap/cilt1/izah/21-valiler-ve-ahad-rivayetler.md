@@ -13,7 +13,7 @@ Cessâs sünnetten iki delil daha getirir. Birincisi, Peygamber'in {sav} uzak b�
 8. **Sonuç:** Demek ki Peygamber {sav} bazı hükümleri yalnız o olayla karşılaşan kimseye bildirmiş, herkese yaymamıştır. O kimsenin haberiyle amel gerekmeseydi hükmü yayardı. Nass bulunan yerde insanları kendi içtihadlarına da bırakmazdı.
 
 ### Kilit kavramlar
-- **{lugat:Âmil|Hz. Peygamber'in bir bölgeye vali ya da zekât memuru olarak gönderdiği kişi}:** Hz. Peygamber'in {sav} bir bölgeye vali ya da zekât memuru olarak gönderdiği kişidir. Cessâs aynı kişiler için "vali" kelimesini de kullanır.
+- **{lugat:Âmil|Peygamber'in bir bölgeye vali ya da zekât memuru olarak gönderdiği kişi}:** Peygamber'in {sav} bir bölgeye vali ya da zekât memuru olarak gönderdiği kişidir. Cessâs aynı kişiler için "vali" kelimesini de kullanır.
 - **{lugat:Nass|bir hükmü açıkça bildiren âyet ya da hadis}:** Bir hükmü açıkça bildiren âyet ya da hadistir. Cessâs'ın tarifi şudur: Belirli bir şeyi, mânâsı açık ve maksadı belli bir hükümle kapsayan her söz nasstır; umûmun kapsadığı da nasstır (Cessâs, *el-Fusûl fi'l-usûl*, I, 59).
 - **{lugat:İçtihad|kesin bir delili bulunmayan bir meselede hükmü bulmak için bütün gücünü harcama}:** Kesin delili bulunmayan bir meselede hükmü bulmak için bütün gücünü harcamaktır. Cessâs'a göre bu kelime örfte, arananın bilgisine ulaştıran bir delilin bulunmadığı olayların hükümlerine mahsustur (Cessâs, *el-Fusûl fi'l-usûl*, IV, 11).
 

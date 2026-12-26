@@ -57,7 +57,7 @@ Cessâs Kur'ân, sünnet ve icmâdan sonra dördüncü delile geçer: nazar, yan
 
 **Her haber kıyastan önce mi gelir?** Burada söz geneldir. Cessâs haberin kıyastan önce geldiğini tahsis bahsinde de söyler (Cessâs, *el-Fusûl fi'l-usûl*, I, 211). Ama ileride bir sınır çizer. Öncelik, selefin rivayetlerine karşı çıkmadığı âdil ve güvenilir râvinin haberi içindir. Selefin, rivayetini ihtiyatla karşılayıp kıyasla karşılaştırdığı ya da zabtıyla tanınmayan bir râvi ise böyle değildir; onun haberinde kıyası öne almak içtihada açıktır. İbn Abbâs, Ebû Hüreyre'nin ateşte pişen şeyden abdest gerektiğini bildiren haberine böyle itiraz etmiştir: "Biz sıcak suyla abdest alıyoruz, o da ateşte kaynatılmıştır" (Cessâs, *el-Fusûl fi'l-usûl*, III, 140–141). *Bize göre* bu kayıt buradaki delili bozmaz; çünkü Cessâs baştan "kabulünün vâcip olduğu şartlar dâhilinde" demiştir. O şartların ayrıntısı ikinci ciltte gelecektir.
 
-**Örnekler bir daha kullanılacak.** Cessâs biraz sonra, din haberlerini alışveriş haberlerinden ayıranlara cevap verirken bu iki örneğe döner ve yanlarına bir örnek daha koyar: "Hayızdan temizlendim" diyen kadının sözü (Cessâs, *el-Fusûl fi'l-usûl*, III, 92). Üçünün de gerçeği kesin olarak bilinmez, ama üçü de kabul edilir.
+**Örnekler bir daha kullanılacak.** Cessâs biraz sonra, din haberlerini muâmelât haberlerinden ayıranlara cevap verirken bu iki örneğe döner ve yanlarına bir örnek daha koyar: "Hayızdan temizlendim" diyen kadının sözü (Cessâs, *el-Fusûl fi'l-usûl*, III, 92). Üçünün de gerçeği kesin olarak bilinmez, ama üçü de kabul edilir.
 
 ::: not Sıradaki kısım
 Haber-i vâhidi reddedenler ne diyor? "Hakkında bilgin olmayan şeyin ardına düşme" [İsrâ 17/36] buyrulmuşken, bilgi vermeyen bir habere nasıl uyulur?

@@ -8,13 +8,13 @@ Cessâs, sayı meselesinde kendi görüşünü ortaya koyar ve onu, karşı uçt
 3. **Tek kişinin haberinin zarûrî bilgi verdiğini söyleyen** iki şeyden birini söyler: Ya haber veren, haber verdiği şeyi zarûrî olarak bildiği takdirde haberi kendiliğinden bilgi verir; ya da ancak doğruluğunu gerektiren sebepler ona eşlik ettiğinde.
 4. **Birinci ihtimale cevap:** Öyle olsaydı her dinleyen, gördüğünü haber veren herkesin doğrusunu yalancısından ayırırdı ve kendisinde zarûrî bilgi hâsıl olmayınca haber vereni yalancı sayardı. Davacının ve davalının doğrusu bilinir, davacı beyyineye, davalı yemine muhtaç olmazdı. Karısına zina isnad eden kocanın doğru mu yalancı mı olduğu bilinir, liâna gerek kalmazdı. Oysa Allah liânı meşru kılmış ve yalan olduğu bilinen bir şeye yemin ettirmemiştir. Şahitlerin adaleti de dikkate alınmaz, hüküm hâkimde zarûrî bilgi hâsıl olup olmamasına bağlanırdı.
 5. **İtiraz:** Bilgiyi haber sırasında dinleyende yaratan Allah olduğuna göre, bunu bazı insanların haberinde yapıp bazılarınınkinde yapmaması imkânsız değildir.
-6. **Cevap:** Bu, meselenin ta kendisidir; biz Allah'ın tek kişinin haberinde bilgi yaratmadığını söylüyoruz. Üstelik ilzâm yerinde durur: Bu görüşe göre herkes yalnız kendisinde yaratılan bilgiyle bağlanır, nazar ve tartışmanın bir anlamı kalmaz, haber verenin haber verdiği şeyi zarûrî olarak bilip bilmemesinin de bir farkı olmaz. Allah ise bütün şahitliklerde teenniyi ve doğruluklarına kesin hüküm vermemeyi emretmiştir; şahitlik zarûrî bilgi verseydi, zarûrî olarak bildiğimiz bir şeyde kesin hüküm vermemekle emrolunmamız mümkün olmazdı.
+6. **Cevap:** Bu, meselenin ta kendisidir; biz Allah'ın tek kişinin haberinde bilgi yaratmadığını söylüyoruz. Üstelik ilzâm yerinde durur: Bu görüşe göre herkes yalnız kendisinde yaratılan bilgiyle bağlanır, nazar ve tartışmanın bir anlamı kalmaz, haber verenin haber verdiği şeyi zarûrî olarak bilip bilmemesinin de bir farkı olmaz. Allah ise bütün şahitliklerde araştırmayı ve doğruluklarına kesin hüküm vermemeyi emretmiştir; şahitlik zarûrî bilgi verseydi, zarûrî olarak bildiğimiz bir şeyde kesin hüküm vermemekle emrolunmamız mümkün olmazdı.
 7. **İkinci ihtimale cevap:** Habere eşlik eden sebeplerin en kuvvetlisi Peygamber'in {sav} haberlerine eşlik edenlerdir. Buna rağmen o, Cebrâil'i gördüğünü, onun kendisine hitap ettiğini, Beytülmakdis'e ve göğe yürütüldüğünü haber verdiğinde, bunun doğruluğunu ancak istidlâlle bildik. Zarûrî bilgi veren tek kişinin haberi olsaydı, buna en lâyık olan Peygamber'in haberi olurdu.
 
 ### Kilit kavramlar
 - **{lugat:Âdete bağlı iş|tecrübeyle bilinen ve kesin bir sınırla belirlenemeyen düzen}:** Tecrübeyle bilinen ve kesin bir sınırla belirlenemeyen düzendir. Cessâs'ın sayı meselesindeki tavrı buna dayanır: Âdet "çok" ile "az"ın uçlarını kesin olarak ayırır, ama aradaki sınırı tek bir sayıyla belirlemeye imkân vermez (metin).
 - **{lugat:Liân|kocanın karısına zina isnadında, şahidi yokken, karşılıklı yeminlerle yapılan lânetleşme}:** Karısına zina isnad eden, ama şahidi olmayan kocanın karısıyla karşılıklı yeminle lânetleşmesidir. Cessâs'ın, tek kişinin haberi zarûrî bilgi verir diyenlere karşı en güçlü delillerinden biridir. Şeriat ikisinden birinin yalan söylediğini bildiği hâlde ikisine de yemin ettirir; demek ki hiçbirinin sözünden zarûrî bilgi hâsıl olmaz (metin).
-- **{lugat:Teenni|bir haberi kabulde acele etmeme, onu araştırma}:** Bir haberi kabulde acele etmemek, onu araştırmaktır. Cessâs'a göre Allah'ın şahitliklerde teenniyi emretmesi, şahitliğin zarûrî bilgi vermediğinin delilidir (metin).
+- **{lugat:Tesebbüt|bir haberi kabulde acele etmeyip doğruluğunu araştırma}:** Bir haberi kabulde acele etmeyip doğruluğunu araştırmaktır. Cessâs'a göre Allah'ın bunu şahitliklerde emretmesi, şahitliğin zarûrî bilgi vermediğinin delilidir (metin).
 - **{lugat:Musâdere ale'l-matlûb|ispatlanacak iddiayı delil yerine koyma}:** İspatlanacak iddiayı delil yerine koymaktır. Cessâs, itirazcının "Bilgiyi yaratan Allah'tır, dilerse bir kişinin haberinde yaratır" sözünü "meselenin ta kendisi" diye niteler. *Bize göre* bu, sonraki cedel kitaplarında bu adla anılan hatanın açık bir tespitidir.
 
 ### Cessâs'ın ilzâmları
@@ -22,7 +22,7 @@ Cessâs'ın birinci ihtimale verdiği cevap, bir dizi ilzâmdan oluşur. Her bir
 
 | Tek kişinin haberi zarûrî bilgi verseydi… | Oysa şeriatta… |
 |---|---|
-| Dinleyen, gördüğünü haber veren herkesin doğrusunu yalancısından ayırırdı. | Bütün şahitliklerde teenni ve kesin hüküm vermemek emredilmiştir. |
+| Dinleyen, gördüğünü haber veren herkesin doğrusunu yalancısından ayırırdı. | Bütün şahitliklerde araştırmak ve kesin hüküm vermemek emredilmiştir. |
 | Davacının sözünün doğru olup olmadığı bilinirdi. | Davacıdan beyyine istenir. |
 | Davalının sözünün doğru olup olmadığı bilinirdi. | Davalıya yemin verilir. |
 | Karısına zina isnad eden kocanın doğru mu yalancı mı olduğu bilinirdi. | Karı kocaya liân meşru kılınmıştır; ikisine de yemin ettirilir. |

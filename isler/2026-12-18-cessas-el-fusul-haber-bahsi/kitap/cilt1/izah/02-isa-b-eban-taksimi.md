@@ -20,7 +20,7 @@ Cessâs haberin türlerini anlatmaya kendi cümleleriyle değil, Îsâ b. Ebân'
 ### Kur'ân'ın üç haberi
 | Âyet | Haber verdiği şey | Cessâs'ın tefsirindeki açıklaması |
 |---|---|---|
-| [Rûm 30/1–4] | Yenilen Rumların birkaç yıl içinde galip geleceği | Âyetler inince Hz. Ebû Bekir müşriklerle bahse girdi. Peygamber {sav} ona bahsi büyütmesini ve süreyi uzatmasını söyledi. Bahis sonra kumarın haram kılınmasıyla kaldırıldı (Cessâs, *Ahkâmü'l-Kur'ân*, II, 11). |
+| [Rûm 30/1–4] | Yenilen Rumların birkaç yıl içinde galip geleceği | Âyetler inince Ebû Bekir müşriklerle bahse girdi. Peygamber {sav} ona bahsi büyütmesini ve süreyi uzatmasını söyledi. Bahis sonra kumarın haram kılınmasıyla kaldırıldı (Cessâs, *Ahkâmü'l-Kur'ân*, II, 11). |
 | [Fetih 48/27] | Mescid-i Harâm'a güven içinde girileceği | Maksat, oraya ihramla ve güven içinde gireceklerini bildirmektir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 276). |
 | [Nûr 24/55] | İman edenlerin yeryüzünde halife kılınacağı | Haber verildiği gibi gerçekleşti. Bu hem nübüvvetin hem de dört halifenin imametinin sahih olduğuna delildir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 190–191). |
 
