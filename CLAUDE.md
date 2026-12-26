@@ -13,6 +13,15 @@ Kullanıcının her işi `isler/<YYYY-AA-GG>-<kisa-ad>/` klasöründe, kendi `IS
 - Müşteriye satılan işte işe başlamadan **teklif**, teslimde **teslim tutanağı** `teklif-ve-teslim` skill'iyle hazırlanır. Satılan işin teslim dosyaları, kaynakları, teklif ve tutanağı depoya girmez (depo herkese açık); kullanıcıya dosya olarak gönderilir ve Drive'a yüklenir.
 - Bir işte çalıştığın her oturumun sonunda `IS.md`'yi güncelle (ilerleme günlüğü, kararlar, sıradaki adımlar) ve dizini yenile. Bütün işlerin listesi: `isler/README.md`.
 
+## Parça parça çalışma (her işte geçerli)
+
+Kullanıcı işlerin tek seferde yapılmasını istemiyor; işler parça parça, gerekirse sayfa sayfa ya da paragraf paragraf yürür.
+
+- İşe başlarken işi küçük parçalara böl ve listeyi `IS.md`'nin "Sıradaki adımlar" kısmına yaz. Yazı ve tercüme işinde parça en çok bir sayfadır, ağır metinde bir paragraftır. Öbür işlerde tek başına görülüp denenebilen en küçük adımdır.
+- Her turda bir parça yap, sonucu göster ve dur. Sıradaki parçanın ne olduğunu tek cümleyle söyle; kullanıcı "devam" deyince ona geç.
+- Kullanıcının düzeltmesini önce o parçaya, sonra kalan parçalara uygula. Kural hâline gelen düzeltmeyi `IS.md`'nin "Bu işe özel kurallar" kısmına yaz.
+- Kullanıcı bir iş için açıkça "hepsini yap" ya da "durmadan devam et" derse o işte durmadan ilerle. Tek adımlık küçük işler bölünmez.
+
 ## Çok modelli çalışma: Haiku + Sonnet + Opus
 
 Kullanıcı işlerin zorluğa göre modellere dağıtılmasını istiyor: basit işler ucuz ve hızlı modellere, karmaşık işler Opus'a. Bu talimat kullanıcının açık isteğidir: aşağıdaki ajanları uygun görevlerde başlatmak için ayrıca izin sormaya gerek yok.
