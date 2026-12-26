@@ -26,7 +26,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 
 ## Bu işe özel kurallar
 - **Parça parça çalışılır:** her turda en çok bir sayfa (ağır metinde bir paragraf) yazılır, gösterilir, "devam" beklenir.
-- Her konunun sırası: Mesele nedir? → deliller (âyet ve hadis kutusu) → karşı görüşler → selef → Mâtürîdî → Eş'arî → mukayese → Claude'un yorumu → özet ve tekrar soruları. Selef ilk üç asırdır.
+- Her konunun sırası: Mesele nedir? → deliller (âyet ve hadis kutusu) → karşı görüşler → selef → Mâtürîdî → Eş'arî → mukayese → Claude'un yorumu → özet. Tekrar soruları konmaz. Selef ilk üç asırdır.
 - On dört konudan önce Ehl-i sünnet'in birleştiği esaslar gelir (2–3 sayfa; Bağdâdî, *el-Fark*, 309 ve devamı, 6520/307; fer'î ihtilaf sapıklık ve fâsıklık gerektirmez: 310, 6520/308).
 - Arapça metin harekeli basılır; kaynakta yoksa harekeyi Claude koyar ve bu kitabın başında yazılır.
 - Selef kısmı dört mezhep imamıyla başlar (Ebû Hanîfe, Mâlik, Şâfiî, Ahmed; vefat sırasıyla). Nakil bulunmayan konuda "nakil bulamadık" denir, sonraki mezhep görüşü imama mal edilmez. Naklin durumu ve imamlar arasındaki fark yazılır.
@@ -110,6 +110,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Deliller kutusu, birleşilen esaslar, konu sonu özeti, harekeli metin, önce küçük numune, uzman okuması | Claude önerdi, kullanıcı "evet" dedi |
 | 2026-12-25 | Bu iş ve sonraki işler parça parça, gerekirse sayfa ya da paragraf paragraf yapılır | Kullanıcının isteği; `CLAUDE.md`'ye de yazıldı |
 | 2026-12-25 | Önce taslak, yazım onaydan sonra | Kullanıcının isteği |
+| 2026-12-26 | Konu sonundaki tekrar soruları kaldırıldı, öbür konulara da konmaz | Kullanıcı: "soruları kaldır" |
 | 2026-12-26 | Kitap yayınevi ölçüsünde hazırlanır; dil, uzunluk ve yorum kararları buna göre verilir | Kullanıcı: "Bu profesyonel bir kitap olacak ona göre haraket et" |
 | 2026-12-26 | Bu işin PR'ları sorulmadan birleştirilir | Kullanıcı: "Birleştir ve daha sorma sen yap" |
 | 2026-12-26 | İman konusu durmadan tamamlanıp topluca gösterilir | Kullanıcı: "Herşeyi görmek istiyorum ona göre değerlendirelim" |
@@ -147,13 +148,13 @@ Numune konu, iman:
 - [x] 10 Eş'arî
 - [x] 11 Mukayese (Hanefî–Mâtürîdî kaynaklarının ihtilaf sayımına da bak; Sübkî Eş'arî'dir)
 - [x] 12 Claude'un yorumu
-- [x] 13 Özet ve sorular
+- [x] 13 Özet
 
 - [x] 14 Mu'tezile akıl haritası (tek harita)
 
 Numuneyi yayınevi ölçüsüne getirme:
 - [x] 1 Kaynaklar basılı nüshadan doğrulanır
-- [ ] 2 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar, tek satırlık son sayfa)
+- [ ] 2 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar)
 - [ ] 3 Dil ve üslup okuması
 - [ ] 4 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
 - [ ] 5 Hoca okuması
