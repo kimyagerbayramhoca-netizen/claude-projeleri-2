@@ -2,7 +2,7 @@
 baslik: Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 durum: aktif
 baslangic: 2026-12-18
-guncelleme: 2026-12-25
+guncelleme: 2026-12-26
 etiketler: kitap,tercume,usul,kisisel
 ---
 
@@ -22,7 +22,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - **Kapsam yalnız haber bahsi:** 3. cilt s. 31 "Bâbü'l-kelâm fi'l-ahbâr" ile başlar, s. 214'te biter (s. 215 "Ef'âlü'n-Nebî" babı kapsam dışı). Öncesi ve sonrası (nesih, şerâi', ef'âl, icmâ…) çevrilmez.
 - `islami-kitap` skill'i, **Klasik eser tercümesi (Şâmile hattı)** + **ağır metin** yöntemi (`references/agir-metin.md`; usûl). Künyede `sozluk: [usul, kelam]` (skill'de hadis sözlüğü yok) + kitaba özel `kitap/cilt1/sozluk.yaml`.
 - Arapça metin tek neşirden, harfi harfine; düzeltme/tamamlama yok. Neşrin sayfası her birimin kaynağında.
-- **İki cilt:** 1. cilt 3/31–3/112 (haberin kısımları, mütevâtir, haber-i vâhidin mûcebi); 2. cilt 3/113–3/214 (haber-i vâhidin kabul şartları, mürsel, ziyadeler, rivayet yolları, râvinin muhalefeti). Bölme yeri ilk dizgiden sonra sayfa dengesine göre kesinleşir.
+- **İki cilt:** 1. cilt III, 31–109 (haberin kısımları, mütevâtir, haber-i vâhidin mûcebi ve kabulü); 2. cilt III, 113–211 (haber-i vâhidin kabul şartları, mürsel, ziyadeler, rivayet yolları, râvinin muhalefeti). Şâmile'de III, 110–112 ve 212–214 numaralı sayfa yok; metin kesintisiz.
 - **İzah katmanı var:** her iki dilli bölümün ardına `::: izah` (Ne yapıyor? / Akış / Kilit kavramlar / Neden önemli?); görüşler sahibine nispet, kaynaksız okuma "bize göre".
 - **İzahlar geniş ve her konu başlığının sonunda** (kullanıcı, 2026-12-24: "İzah kısmını geniş tut ve konu başlığının sonuna koy devam et"). Her `::: paralel` bloğunun hemen ardına kendi izahı gelir; ölçü `ornek-cikti/mustasfa/` izahları (kaynaklı "Neden önemli?", gerekirse tablo). Atıflar `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla girer. Yazılmış bloklara da sonradan eklenir.
 - Boy: **orta**, cilt: **amerikan**. Biçim: yalnız baskıya hazır PDF + dış kapak (Word/EPUB/sesli/web istenmedi).
@@ -54,11 +54,16 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-24 | Sayfa düzeni: sol sayfa Arapça, sağ sayfa Türkçe (künyede `paralel_sira: ar-tr`; `islami-kitap` aracına bu seçenek eklendi, varsayılan değişmedi) | Kullanıcı: "Önce Arapça metin sonra ön çeviri gelsin" (sayfa düzeni olarak teyit etti) |
 | 2026-12-24 | Âyet delilin konusuysa meal müellifin okuyuşuna göre kurulur (ör. Tevbe 9/122: "[Peygamber'in yanına] çıkmalı değil miydi?") | Hazır meal, müellifin istidlâlini anlaşılmaz kılıyordu |
 | 2026-12-24 | Her okuma düzeltmesi ve muhakkik parantezi dipnotla gösterilir; belirsiz okumada metin korunur | Bağımsız denetim dipnotsuz onarımlar buldu |
-| 2026-12-24 | Tercümede النبي → "Peygamber {sav}"; "Hz." yalnız izahlarda | Metne sadakat ve birlik |
+| 2026-12-24 | Tercümede النبي → "Peygamber {sav}" (2026-12-26'dan beri izahlarda da "Hz." yok; yalnız "Hz. Muhammed") | Metne sadakat ve birlik |
 | 2026-12-24 | Bundan sonra her yeni blok, tercümeden hemen sonra (izahından önce) bağımsız denetime verilir | Hatalar sona birikmesin; kullanıcının "devamlı böyle hatalar mı oluşacak" kaygısı |
 | 2026-12-25 | GitHub'daki üçüncü taraf skill'ler kurulmaz; işe yarayan yöntemler kendi cümlelerimizle, kaynağı ve lisansı yazılarak skill'lerimize eklenir | Depo herkese açık (lisans) ve indirilen betikler güvenilmez (güvenlik). 17 depo okundu; tablo: `klasik-tercume/references/turkce-sinamasi.md` |
 | 2026-12-25 | Belirsiz zamirin mercii seçilmeden önce müellifin öteki eserlerindeki aynı delile bakılır; öteki ihtimal dipnotta söylenir | Berîre hadisinde zamir önce yanlış açılmıştı (III, 71) |
 | 2026-12-25 | Atıf yapılan her eser aynı gün kaynakçaya eklenir; `denetle` eksikleri sayar | Kaynakçada 6 eser vardı, kitapta 48 esere atıf yapılıyordu |
+| 2026-12-25 | Kapakta ISBN kutusu yok (`barkod_yeri: hayır`) | Kitap satılmayacak |
+| 2026-12-25 | Kavramın kısa tanımı izah maddesinin ilk cümlesinde de yazılır; bir kavram sözlükte tek maddede toplanır | `{lugat:…}` işareti sayfada yalnız kelimeyi gösteriyordu, okuyucu tanımı göremiyordu |
+| 2026-12-26 | Şüpheli yerde önce müellifin aynı sözü başka yerde nasıl kurduğuna bakılır; sonraki müelliflerin paraleli yalnız dipnotta ihtimal olarak yazılır | III, 37'deki bozuk taksim cümlesi III, 63 ile çözüldü |
+| 2026-12-26 | Az örnekten ya da tek müelliften genelleme yapılmaz; müellifin adı yazılır, kendi yorumumuz "bize göre" ile işaretlenir | Beşinci denetimin en sık bulgusu buydu |
+| 2026-12-26 | Beş satıra kadar olan tablo sayfa sonunda bölünmez; sözlük tanımları "-ma/-me" ya da isimle biter | Okunurluk ve biçim birliği; kural `islami-kitap` belgelerinde |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -75,21 +80,27 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-24 | Blok 15 izahı. Sayfa düzeni çevrildi (sol Arapça, sağ Türkçe; `islami-kitap`'a `paralel_sira` seçeneği). Taslak iyileştirme 1–2: terim birliği (خبر الواحد → haber-i vâhid, علة → illet; ayrıntı `tercume-notlari.md`) ve yazım birliği (bâtıl, aklî, ilzâm…). Örnek bağımsız denetim (bloklar 3, 10, 16, 21, 27) opus-danisman'a verildi | Opus (ana oturum) + opus-danisman |
 | 2026-12-24 | Taslak iyileştirme 3–4 bitti: birinci ciltte yazılmış 32 bloğun tamamı bağımsız denetimden geçti. Kalan 27 bloğun raporlarından 127 değişiklik ve 17 yeni okuma dipnotu (52–68) işlendi; uzun cümleler bölündü (ayrıntı `kitap/cilt1/tercume-notlari.md`). Arka kapak ve ön yazıdaki sayfa düzeni cümlesi düzeltildi. Araçta kapanış tırnağı ve dipnot satır aralığı hataları giderildi. `denetle` 0 uyarı; PDF 292 sayfa + kapak | dört opus-danisman (denetim) + Opus (doğrulama, uygulama) |
 | 2026-12-25 | GitHub taraması (17 depo okundu, hiçbiri kurulmadı); `klasik-tercume` ve `islami-kitap`'a Türkçe sınaması, dört geçişli denetim ve kaynak doğrulama kuralları eklendi. Arapça ile Türkçeyi sayarak karşılaştıran denetim yazıldı ve ölçüldü. İki tur bağımsız denetimle birlikte 130 kadar düzeltme; hadis numaraları doğrulandı (dördü bu geçişte yeniden açılmadı), eksik iki numara bulundu. Blok 16'nın izahı yazıldı (23 yeni defter kaydı, toplam 81). Kaynakça 6 eserden 52'ye çıktı; araca kaynakça kontrolü eklendi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla aynı (15.243 kelime, 63 âyet). PDF 300 sayfa + kapak. Ayrıntı: `kitap/cilt1/tercume-notlari.md` son bölüm | opus-danisman (denetim) + Opus (doğrulama, uygulama, izah, araç) |
+| 2026-12-25 | Blok 17–30'un geniş izahları yazıldı (`kitap/cilt1/izah/17…30-*.md`), blok 1 ve 2'nin izahları genişletildi; okuma dipnotları 71–87. Kilit kavramların tanımları sayfaya alındı (82 madde). Dördüncü bağımsız denetim izah 17–32'yi okudu: 95 bulgu, 199 düzeltme. Araçta Arapça ibarenin ve tırnakların yönü, dipnotun yazı yönü, tablo bölünmesi düzeltildi; kapakta ISBN kutusu isteğe bağlı oldu | üç opus-danisman (denetim) + Opus (izah, doğrulama, uygulama, araç) |
+| 2026-12-26 | Blok 31–32'nin izahları baştan yazıldı. Beşinci bağımsız denetim izah 1–16, 31 ve 32'yi okudu: 151 bulgu, 289 düzeltme; ayrıca kendi okumamızdan 72 ve son bakıştan 10 düzeltme. III, 37'deki eksik ibare III, 63'e göre tamamlandı; okuma dipnotları 88–97. Kaynak defterindeki 381 kaydın alıntıları açılan kaynak sayfalarıyla karşılaştırıldı; bütün hadis numaraları metinleriyle doğrulandı. Kaynakça 85 eser. Sözlük ve dizin sırası (İ/I) düzeltildi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla aynı (15.243 kelime, 63 âyet). PDF 398 sayfa + kapak (sırt 18 mm). Ayrıntı: `kitap/cilt1/tercume-notlari.md` son bölüm | dört opus-danisman (denetim) + Opus (doğrulama, uygulama, araç) |
 
 ## Sıradaki adımlar
-Sıra (kullanıcı kararları): Arapça metin (tamam) → tercüme (sürüyor); **izahlar her konu başlığının (paralel bloğun) hemen ardına, geniş olarak** (2026-12-24).
-1. **İzahı olmayan bloklar:** 17–30 (4. bab: âyet, sünnet, âmiller, icmâ ve nazar delilleri; reddedenlerin delilleri ve cevaplar; tâife, edâ emri ve âmiller itirazları). Bloklar 1 ve 2'nin izahı kısa ya da yok: genişlet. İzahlı bloklar: 3–16, 31, 32. Sıradaki: blok 17 (âyet delilleri, III, 75–77), sonra 18 (uyarı ile şahitlik, III, 77–79). Blok 18 için hazır kaynaklar: Zerkeşî, *Bahr* VI, 370–371 [21593/2437–2438]; Sem'ânî I, 339 [12049/351]; Cessâs, *Şerhu Muhtasari't-Tahâvî* VIII, 56 [16546/3423].
-2. **Yöntem (her blok):** `python3 tr.py N` benzeri bir betikle bloğun Türkçesini oku → 1–2 Şâmile araması (`shamela_find`, kategori 11; "busy" dönerse 5 sn bekle) → `izah/NN-ad.md` yaz (Ne yapıyor? / Akış / Kilit kavramlar / tablo / Neden önemli? / not) → kitap.md'de bloğun kapanış `:::` satırının ardına ekle → `kaynak-defteri.yaml`'a her atıf (aynı eser+yer'in ilk kaydı geçerli; gerekirse alıntıyı genişlet) → yeni eser varsa `# Kaynakça`'ya ekle → `denetle` + `tahlil` (izahta müellife nispet: Ne yapıyor?/Akış'ta Arapçada karşılığı olmayan terim kullanma) → `yap --bicim pdf`; "N. sayfası boş kaldı" notu çıkarsa izahı uzat ya da kısalt (izah çift sayfa olmalı).
-3. **Tercümeye III, 100'den devam:** "قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَذَكَرَ أَخْبَارًا أُخَرَ اسْتَدَلَّ بِهَا مُثْبِتُو خَبَرِ الْوَاحِدِ" (arapca-metin.md ~817. satır); sıradaki dosya `ceviri/34-…`, dipnot okuma71. Her yeni blok **tercüme → bağımsız denetim (opus-danisman) → izah** sırasıyla eklenir; 2. ciltte de böyle. 1. cilt III, 109'da biter.
-4. Her 3–4 izahta: commit/push; oturum sonunda IS.md, dizin, Drive, PDF (`--kapak`).
-5. Sonra 2. cilt (`kitap.py yeni kitap/cilt2`, III, 113–211), aynı yöntemle; bitişte `klasik-tercume` § 7 kontrol listesi, baskı PDF'leri; belirsiz okumalar için basılı Kuveyt neşriyle karşılaştırma ve uzman kontrolü önerilir.
+Her yeni blokta sıra: Arapça metin → tercüme → `tahlil` → bağımsız denetim (opus-danisman) → geniş izah → dizgi ve sayfa görüntüsü.
 
-**Gelinen yer:** Tercüme III, 100 (4. bab). İzahlar blok 16'ya kadar (ayrıca 31, 32). PDF 300 sayfa (2026-12-25). Bilinen yanlış alarmlar: tahlil'de izah 06 "mûcize"; izah 16'da "sûresinden", "görmeye engel", "mubah".
+1. **Tercümeye III, 100'den devam** (1. ciltte kalan: III, 100–109). Başlangıç: `arapca-metin.md` ~825. satır, "وَذَكَرَ أَخْبَارًا أُخَرَ اسْتَدَلَّ بِهَا مُثْبِتُو خَبَرِ الْوَاحِدِ"; dosya `ceviri/34-…`, dipnot okuma98. Konular: Hucurât 49/6 ve Velîd b. Ukbe; haberi şahitliğe kıyas ve cevabı (III, 100–101); muhatabın delil getirdiği haberler, ilki Zülyedeyn kıssası (III, 102).
+2. **Yöntem (her izah):** `izah/NN-ad.md` (Ne yapıyor? / Akış / Kilit kavramlar / gerekirse tablo / Neden önemli? / "Sıradaki kısım" notu) → kitap.md'de bloğun hemen ardına → her atıf `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla → yeni eser aynı gün `# Kaynakça`'ya → `denetle` + `tahlil` → `yap --bicim pdf`; "N. sayfası boş kaldı" notu çıkarsa izah kaynaklı içerikle uzatılır ya da kısaltılır (izah çift sayfa tutmalı).
+3. 1. cilt bitince: PDF ve kapak yeniden, sayfa sayısı ve sırt kesinleşir; `klasik-tercume` § 7 kontrol listesi.
+4. Sonra 2. cilt (`kitap.py yeni kitap/cilt2`, III, 113–211), aynı yöntemle.
+5. Bitişte: belirsiz okumalar için basılı Kuveyt neşriyle karşılaştırma ve uzman kontrolü önerilir.
+6. İsteğe bağlı: az dolu izah sonlarını (5, 6, 29) kaynaklı içerikle doldurmak.
+
+**Gelinen yer:** Tercüme III, 100 (4. bab); 32 bloğun hepsinin geniş izahı var ve hepsi bağımsız denetimden geçti. PDF 398 sayfa (2026-12-26). Bilinen yanlış alarmlar: tahlil'de izah 06 "mûcize"; izah 16'da "sûresinden", "görmeye engel", "mubah".
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?
 - Kullanıcının bilgisayarındaki `yetenekler` klasörü taranacaktı; bu oturumdan o klasöre erişilemiyor. Klasörün zip'i gelirse ya da bağlantı açılırsa taranacak.
-- Belirsiz okumalar (blok 4, 5, 7, 11, 21 ve okuma67) ancak basılı Kuveyt neşriyle kesinleşir.
+- Belirsiz okumalar (liste `kitap/cilt1/tercume-notlari.md` son bölümde) ancak basılı Kuveyt neşriyle kesinleşir.
+- Bişr el-Merîsî'nin vefat yılı kaynaklarda farklı (218, 219, 228); metinde 218/833 yazılı. Dahhâk b. Süfyân ile Hamel b. Mâlik'in vefat yılı bulunamadı.
+- Matbaa 16'lık forma isterse künyeye `forma: 16` yazılır (sona boş sayfa eklenir).
 
 ## Elle kontroller
 <!-- teslim-kontrolu raporundaki ELLE satırları buraya eklenir; yalnız gerçekten yapılan kontrol [x] olur. -->

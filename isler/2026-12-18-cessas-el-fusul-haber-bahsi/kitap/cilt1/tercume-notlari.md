@@ -70,7 +70,7 @@ Tercümeyi yapmamış bir denetçi ajan `kitap.md`, tahlil raporu ve kaynak deft
 |---|---|---|
 | 1 | İzah: "topluluğun haberi bütünüyle doğruyu ihtiva eder" (metin: اشتمل على صدق, nekre) | Kabul: "bir doğruluk ihtiva eder, yani hepsi birden yalan söylemez" |
 | 2 | التواطؤ والاتفاق farkı kayboluyor | Kabul: "önceden anlaşmalarının da tesadüfen birleşmelerinin de" |
-| 3 | "(haberi) değiştirmenin" daraltıcı | Kabul: "değişme ve başkalaşmanın kendileri için mümkün olmaması" |
+| 3 | "(haberi) değiştirmenin" daraltıcı | Kabul: "değişme ve başkalaşmanın kendileri için mümkün olmaması" (beşinci denetimde yeniden değişti: "değiştirme ve başkalaştırma"; Arapçası "التَّغْيِيرُ وَالتَّبْدِيلُ" geçişlidir) |
 | 4 | "bizce sahih olan ashâbımızın görüşleri" | Kabul: "görüşlerinden bizce (onlara ait olduğu) sabit olanı" |
 | 5 | يجوز için "câiz"/"mümkün" karışık | Kabul: tercümede hepsi "mümkün" |
 | 6 | el-Udde'de "dört tür" alıntıda yok | Red: Şâmile 22793/1098–1099'da dört tür sayılıyor; defter alıntısı genişletildi |
@@ -150,7 +150,7 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - Okuma dipnotları 34–36: bozuk "لَا يَصِحُّ الِاحْتِجَاجُ خَاصَّةً مَوْجُودَةً"; taksimin düşen ikinci şıkkı ve "أَوْ خَبَرُ التَّفْرِقَةِ" (→ أَوْجَبْتُ التَّفْرِقَةَ); "ثَبَتَ أَنَّ" (→ ثَبِّتْ) ve muhakkik eklemesi "(مَدْعُوٌّ مِنْ)".
 - "Birincisi" paragrafında (Enfâl 8/24 cevabı) özne düşük; köşeli eklemelerle "haber verenin çağrısı" diye tamamlandı.
 - Sayfa sonunda birleşen paragraf (III, 80/81: "وَأَيْضًا … وَذَكَرَ بَعْضُهُمْ") Türkçede de tek paragraf.
-- Yazım birliği: "şeriat" → "şerîat" (bütün bloklar).
+- Yazım birliği: "şeriat" → "şerîat" (bütün bloklar). *2026-12-25'te geri alındı: "şeriat".*
 
 ## III, 81–92 (4. bab: sünnet, icmâ ve nazar delilleri; reddedenlerin delilleri ve cevaplar)
 - Bloklar: `ceviri/21…27`. Okuma dipnotları 37–44 (بالغداء → بالنداء; لم يرفعها → لم يدفعها; فقيها → فقها; أخبر → أخلى; المستفتي/المفتي yer değişmesi; بثبوته → بنبوته; لم يتعدد → لم يبعد; أن نقبل → أن لا نقبل; يفضي → لا يفضي).
@@ -166,7 +166,7 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - Bloklar: `ceviri/28…33`. Okuma dipnotları 45–51: düşen "لا فرق" (okuma46); الخبر → الجزء (okuma47); muhakkik parantezi "(وأنه واجب)" ve للشاهدين (okuma48); يوجب العلم → العمل (okuma49); قبل عن ذلك → قتل قبل ذلك ve لم يخبر → لم يخيّر (okuma50); "أن عمر أخبره عن عبد الرحمن" ibaresindeki eksiklik, bağlama göre "Abdurrahman'dan başka biri" (okuma51).
 - Âyetler: Tevbe 9/122 (6–12), Nûr 24/2 (22–26), Hucurât 49/9 (1–7) ve 49/10 (4–6), Bakara 2/282 (52–55), Talâk 65/2 (9–12).
 - Tahrîc (Şâmile'de görülerek): Mâiz Buhârî 6824, Müslim 1692 (adı bu rivayetlerde geçiyor; 6815 ve 1691'de geçmiyor); Berîre Müslim 1504; İbn Ömer'in arz edilmesi Buhârî 2664, Müslim 1868 (Sahîhayn'da "Uhud on dört, Hendek on beş"; Cessâs "Bedir on dört, Uhud on beş" der ve öbürünü galat sayar; atıfta ve izahta belirtildi); Enes'in kıble haberi Müslim 527, Ahmed 14034 (Benû Seleme hakkında); Meymûne gecesi Müslim 763; tulumların yarılması Ahmed 5390; Hecer Mecûsîleri Buhârî 3156–3157, Ebû Dâvûd 3043; Zeyd b. Sâbit Müslim 1328, Nesâî Kübrâ 4187 (bu kaynaklarda Ümmü Seleme değil "ensârî bir kadın"/Ümmü Süleym).
-- Vefat tarihleri Takrîb'den: Enes 92/93, Meymûne 51, Nu'mân b. Beşîr 65, İbn Zübeyr 73, Zeyd b. Sâbit 45/48, Ümmü Seleme 62/61. Saîd b. el-Müseyyeb için Takrîb maddesi görülemedi; tarih konmadı.
+- Vefat tarihleri Takrîb'den: Enes 92/93, Meymûne 51, Nu'mân b. Beşîr 65, İbn Zübeyr 73, Zeyd b. Sâbit 45/48, Ümmü Seleme 62/61. Saîd b. el-Müseyyeb için Takrîb maddesi görülemedi; tarih sonradan Mizzî'den alındı (son bölüme bk.).
 - Sözlük: قلنا → "diyoruz, deseydik"; خبر الواحد → "bir kişinin haberi" eklendi. تثبت maddesi eş yazım çakışması yüzünden geri alındı; التثبت "araştırmak".
 - Yazım birliği: câiz, zina, azat, veda, buluğa.
 - İzahlar (yeni yöntem): `izah/32…`, `izah/33…`. Cessâs'ın muhatabı metinde adsızdır; izahta yalnız bu görüşün sonraki literatürde Cübbâî'ye nispet edildiği (Zerkeşî) söylendi, muhatap Cübbâî diye belirlenmedi.
@@ -183,7 +183,7 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 - Türkçe netlik: "Zâhiren âdil olan ve töhmet altında bulunmayan", "Zâhiren fâsık olan ve yalanla itham edilen"; "ya tek bir kişinin ya da…"; غيره → "başkasının"; "zorunlu kılındığı" → "zarûrî olarak bildiği"; âmilin idaresindekiler; özne düzeltmesi (blok 27, معنى); "onun eliyle ortaya koyduğu mûcizeler"; liân → "lânetleşme (liân)"; كثير → "birçoğunda".
 - Neşir düzeltmesi dipnotsuzdu: الأذان → الإذن (`[^izin-okuma]`).
 - Tarziye: blok 3'te (III, 34 civarı; Arapça yalnız "قال عيسى") fazla olan "Îsâ {rh}" kaldırıldı. İlk uygulamada yanlışlıkla blok 2'deki (Arapçası "قال عيسى - رحمه الله -") değiştirilmişti; tam denetim geçişinde ikisi de düzeltildi (taramada başka fazlalık yok; köşeli ek içindeki "[Peygamber {sav}]" bırakıldı).
-- **Peygamber:** tercümede النبي → "Peygamber" (bloklar 27–32'deki 31 "Hz. Peygamber" birleştirildi); izahlarda "Hz." serbest.
+- **Peygamber:** tercümede النبي → "Peygamber" (bloklar 27–32'deki 31 "Hz. Peygamber" birleştirildi); izahlarda "Hz." serbest. *2026-12-26'da izahlardan da kaldırıldı.*
 - Âişe: ilk geçişte (ö. 58/678); ikinci geçişteki tarih kaldırıldı.
 
 ## Tam bağımsız denetim ve okunurluk geçişi (2026-12-24, dört opus-danisman ajanı; öteki 27 blok)
@@ -233,3 +233,85 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 **İzah 16.** Şahitlik ve muâmelât izahı yazıldı; `kaynak-defteri.yaml`'a 23 kayıt eklendi (toplam 81), hepsi Şâmile'de açılıp okundu. Rivayet ile şahitliğin farkı (Karâfî, Mâzerî) blok 18'in izahına bırakıldı. `tahlil`deki "izahta müellife nispet" ipuçlarının dördü de yanlış alarm (izah 06 "mûcize"; izah 16 "sûresinden", "görmeye engel", "mubah").
 
 **Yazım.** Yaygın yazım hataları kitap içi tarama ile arandı; TDK'nın yazım dizini kullanılmadı.
+
+## İzahların tamamlanması, dördüncü ve beşinci bağımsız denetim (2026-12-25/26)
+
+**Durum.** III, 31–100 arasındaki 32 bloğun hepsinin geniş izahı yazıldı. Blok 1 ve 2'nin izahları genişletildi, 17–30 ilk kez yazıldı, 31 ve 32 baştan yazıldı. `kaynak-defteri.yaml` 381 kayda, kaynakça 85 esere çıktı. Dizgi 398 sayfa. Arapça metin hiç değişmedi (15.243 kelime, 63 âyet; `arapca-metin.md` ile aynı).
+
+**Denetim ve düzeltme sayıları.** Denetimi opus-danisman ajanları yaptı. Her bulgu ana oturumda metinde ve açılan kaynak sayfasında doğrulandıktan sonra işlendi.
+
+| Tur | Kapsam | Bulgu | İşlenen düzeltme |
+|---|---|---|---|
+| Dördüncü | izah 17–32 | 26 + 29 + 40 | 199 |
+| Kendi okumamız | izah 3–15, 30–32 | – | 72 |
+| Beşinci | izah 1–16, 31–32 | 31 + 46 + 37 + 37 | 289 |
+| Son bakış | sözlük tanımları, yazım | – | 10 |
+
+**Alıntı sınaması.** Defterdeki 381 kaydın Arapça alıntıları, açılan kaynak sayfalarının metniyle harf harf karşılaştırıldı. Tutmayan 24 parça tek tek incelendi: Hepsi neşirdeki dizgi hatası, köşeli ayraçla bölünmüş kelime ya da sayfa geçişidir.
+
+### Okuma kararları
+Neşir hiçbir yerde düzeltilmedi. Tercümede esas alınan okuma dipnottadır. Bu dilimde eklenen ya da değişenler:
+
+| Dipnot | Yer | Neşirdeki → esas alınan okuma |
+|---|---|---|
+| zaruri-takdir | III, 37 | "وَلَا اسْتِدْلَالٍ"den sonra bir ibare düşmüş kabul edildi; III, 63'teki neredeyse aynı taksime göre tamamlandı. Müstensihin gözü "اسْتِدْلَالٍ"den "بِالِاسْتِدْلَالِ"e kaymış olabilir |
+| okuma5 | III, 38 | "وَدَفْعُ مَا لَا يَعْلَمُهُ" → "وَدَفْعِ مَا يَعْلَمُهُ"; dayanak Serahsî, *Usûl*, I, 283. Aynı yerdeki "مِنْ حَيْثُ التَّقْرِيرُ", Cessâs'taki "تَقْدِيرِ" için "تَقْرِيرِ" okumasını da düşündürür |
+| okuma20 | III, 50 | "وَهُدَانَا" → "وَهَذَا عِنْدَنَا" |
+| okuma51 | III, 99 | "عُمَرَ أَخْبَرَهُ عَنْ عَبْدِ الرَّحْمَنِ": eksik ibare, bağlama göre |
+| okuma71 | III, 78 | "emrine" zamiri: Cessâs'ın tefsirine göre Allah'a (V, 201) |
+| okuma72–74, 83 | III, 81 | "وَالْآذِنُ" → "وَالْأُذُنُ"; "مِنْ قِبَلِ" → "يَقْبَلُ"; "يَسْمَعُهَا" / "لَمْ يَسْمَعْهَا"; tırnağın yeri |
+| okuma84 | III, 83 | "تَوَاتَرَ عَنْهُمْ" → "عِنْدَهُمْ" |
+| okuma75–77 | III, 83–84 | "فَمَا كَانَ" → "فَلَمَّا كَانَ"; "الْمَوْلَى" → "الْمُوَلَّى"; cevabın başladığı yer |
+| okuma78–79 | III, 85 ve 88 | "نُبَيِّنُهُ" / "يُبَيِّنُهُ"; "مِنْ خَبَرِهِنَّ" → "مَنْ خَبَّرَهُنَّ" |
+| okuma80 | III, 89 | "أَيْضًا" tercümeye alınmadı; "نَصًّا" olabilir (krş. III, 141) |
+| okuma85–86 | III, 91 | "إذَا" → "إذْ"; "فَإِنَّهُ" → "أَنَّهُ" |
+| okuma81 | III, 93 | "مُعْتَقِدٌ" → "مُغْفِلٌ"; dayanak *Ahkâmü'l-Kur'ân*, V, 228 |
+| okuma82 | III, 96 | "يَقُولُ" / "نَقُولُ" |
+| okuma87 | III, 96 | "مِنْ غَيْرِهِ" zamiri valiye yoruldu |
+| okuma88–92 | III, 37–40 | önceki "bekleyen küçük okumalar" listesinden: "دَلَالَةٌ", karşılaştırmanın düşen tarafı, "فِي وُقُوعِ", "عَمَّا", "دَاعِيًا يَجْمَعُ" |
+| okuma93–94 | III, 43 ve 47 | "حَتَّى طَلَبُوا" → "حِينَ طَلَبُوا"; "يَذْكُرُهُ" → "يُدْرِكُهُ" |
+| okuma95 | III, 49 | "بِوُجُوبِ" → "بِمُوجَبِ"; dayanak paragrafın başındaki "مُوجِبِ الْأَخْبَارِ" |
+| okuma96 | III, 56 | taksimin zarûrî kolu: "وَإِنْ كَانَ خَبَرُهُمْ أَوْجَبَ …" muhtemel |
+| okuma97 | III, 66 | "تَوَقُّفٌ" → "تَوْقِيفٌ"; dayanak III, 114 ve 117 |
+
+**Kural.** Şüpheli yerde ilk bakılacak şey müellifin aynı sözü başka yerde nasıl kurduğudur (III, 37 ile III, 63; okuma95; okuma97). Sonraki müelliflerin paraleli yalnız ihtimal ya da destek olarak dipnota yazılır.
+
+**Dipnota alınmayan küçük notlar.** "مخبره / مخبرها" bağlama göre "haber verilen şey" (مُخْبَر) diye çevrildi; bu kelime kitapta otuza yakın yerde geçer, neşrin harekesi yalnız ilk yerde (`[^muhber]`) dipnotla gösterildi. III, 83'teki "بِحَمْلِ الشَّرَائِعِ" aynı sayfadaki "بِجُمَلِ الْفُرُوضِ"a bakılırsa "بِجُمَلِ" olabilir. Blok 4'teki "بَيْنَ", blok 11'deki iki temkinli öneri ve blok 27'deki "وَكُلُّ مَنْ دَعَا" cümlesinin yüklemi basılı neşirle karşılaştırılınca karara bağlanır.
+
+### Görüşlerin sahibine nispeti
+- Haberi kökten reddedenlerin adını Cessâs vermez. İzahta adlar kaynağına bağlanır: Şîrâzî Berâhime'yi, Râzî Sümeniyye'yi, Serahsî risaleti inkâr edenlerden bir grubu anar.
+- Nazzâm'ın görüşü Semerkandî s. 423 ve Bağdâdî s. 128'e göre yazıldı; önceki dilimde komşu sayfa açılmadığı için yanlış nakledilmişti.
+- Fakihlerin bir haberle amelde ittifakı Cessâs'a göre doğruluk delilidir, Gazâlî ve Bâkıllânî'ye göre değildir. Cessâs'ın delili yalnız ittifak değil, araştırmaya alışkın bir neslin araştırmadan ittifak etmesidir. İzah 10, 11, 14 ve 15 buna göre birbiriyle uyumlu hâle getirildi.
+- Gazâlî'nin Mâiz örneğine asıl cevabı *el-Mustasfâ* s. 309'un devamındadır: Zinanın hükümde hesaba katıldığı kesindir; kesin olmayan, recmin zinanın kendisine mi, içerdiği bir mânâya mı bağlandığıdır.
+- Muhatabın kim olduğu söylenmez. Cübbâî yalnız ona nispet edilen görüşle birlikte anılır.
+- Kendi yorumumuz her yerde "bize göre" ile işaretlidir. "İlzâm" gibi müellifin o yerde kullanmadığı adlar ona yüklenmez.
+
+**Ders:** Alıntı bir görüşün delilleriyle başlıyor ya da cümle ortasında bitiyorsa komşu sayfa da açılır.
+
+### Terim ve yazım
+- تثبّت → "araştırma (tesebbüt)"; مخرج → "çıkış yeri (mahrec)"; معاملات haberi → "muâmelât haberi"; جمل الفروض → "farzların toplu esasları"; أسلاف → "geçmişler" ("öncül" yalnız mantık terimidir); الشواهد الصادقة → "güvenilir deliller".
+- "şeriat" kalın ekle yazılır (2026-12-19'daki "şerîat" kararı geri alındı). "Hristiyan", "Berâhime", "Ebû Ali", "emîr" (vali) / "emir" (buyruk).
+- "Hz." kitapta kullanılmaz; yalnız "Hz. Muhammed" kalır.
+- Sözlük: Bir kavram tek maddede toplanır ("Kesbî bilgi", "Tesebbüt", "Mahrec (çıkış yeri)", "İlzâm (cedelde)", "Zâhirî adalet", "Tevâtu' ve ittifak"). Tanımlar "-ma/-me" ya da isimle biter. Kısa tanım maddenin ilk cümlesinde de yazılır (82 madde).
+
+### Hadisler
+- Buhârî, Müslim, Sünen ve Müsned numaralarının hepsi Şâmile'deki metinleriyle karşılaştırıldı; önceki geçişte "yeniden açılmadı" denen dördü de (Ahmed 14034 ve 5390, Ebû Dâvûd 3043, Nesâî *Kübrâ* 4187) bunların içindedir.
+- Müslim 527 notu düzeltildi: Rivayette Benû Selime'den bir adam uğrayıp namaz kılanlara seslenir.
+- Saîd b. el-Müseyyeb'in vefatı (ö. 94/713 ya da 93/712) Mizzî, *Tehzîbü'l-Kemâl*, XI, 75'ten alındı.
+- Hendek'in yılı: Buhârî dördüncü yıla meyleder; İbn Hacer beşinciyi doğru bulur ve Beyhakî'nin açıklamasını benimser (*Fethu'l-bârî*, V, 278).
+
+### Atıf yapılan eserlerin neşirlerinde görülen kusurlar
+| Eser, yer | Neşirde | Bizim okuyuşumuz |
+|---|---|---|
+| *Ahkâmü'l-Kur'ân*, I, 107 | Kamhâvî neşrinde bir cümle eksik | İlmiyye neşriyle karşılaştırıldı |
+| *Ahkâmü'l-Kur'ân*, V, 191 | "مُخْبِرَهُ" | "مُخْبَرَهُ" |
+| *el-Fusûl*, I, 103 | "وَالشَّافِعِيُّ" | "وَالشَّافِعِيِّ" |
+| *el-Fark*, s. 129 | "وَاقعا لحجة", "لم يُوجد" | muhtemelen "دافعا", "لم يوجب" |
+| Semerkandî, *Mîzân*, s. 430 | "الحصر الثاني" | "العصر الثاني" |
+| İsnevî, s. 261 | "شرطا خاصا" | "شرعا خاصا" olabilir |
+
+### II. cilt için not
+III, 149'daki "إلَّا بِضْعَةَ عَشَرَ حَدِيثًا، وَالْبَاقِي سَمَاعٌ مِنْ غَيْرِهِ" cümlesinde İbn Abbâs'ın adı düşmüş görünüyor; aynı bilgi III, 98'de onun hakkında verilir.
+
+### Araçta düzeltilenler
+Ayraçlı ya da üç noktalı Arapça ibarenin Türkçe satırda ters dizilmesi; italikten ve Arapçadan sonra gelen kapanış tırnağının yönü; dipnotun yazı yönü; kısa tablonun sayfa sonunda bölünmesi; sözlük madde başlarının küçük harfle basılması; sözlük ve dizinde "İ" ile "I" harflerinin yanlış sıralanması. Araç artık tanımı ilk cümlede verilmeyen kavramı ve yalnız harf büyüklüğüyle ayrılan iki maddeyi bildirir.
