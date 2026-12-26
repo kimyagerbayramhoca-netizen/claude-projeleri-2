@@ -4,9 +4,7 @@ Cessâs bir önceki kısımda, kalabalık bir topluluğun önceden anlaşmadan a
 
 ### Akış
 1. **Yalanda ortak sebep yoktur:** Toplulukları aynı yalanı uydurmaya çağıran ya da bir araya getiren bir sebep yoktur; sebepler aksine onları yalandan alıkoymada birleşir. Önceden anlaşma tesadüfen olsa bile gizli kalmaz; ortaya çıkar, yayılır ve sonunda söner.
-2. **Haber ile inanç farklıdır:** Bu topluluklar bozuk bir mezhepte birleşebilir, ama aslı olmayan bir haberi uydurmakta birleşemez. Cessâs bunu iki yönden açıklar:
-   - *Tecrübe:* İnsanların hâlleri sınandığında, yalanda tesadüfî birleşmenin görülmediği, bozuk mezhepte birleşmenin ise görüldüğü anlaşılır.
-   - *Sebep:* Yalan uydurmak, herkesin aklına aynı anda aynı şeyin gelmesini gerektirir; bu muhaldir. Bozuk mezhebe ise insanlar ya bir davetçinin çağrısıyla ya da kendilerine ârız olan bir şüpheyle yönelir.
+2. **Haber ile inanç farklıdır:** Bu topluluklar bozuk bir mezhepte birleşebilir, ama aslı olmayan bir haberi uydurmakta birleşemez. Cessâs bunu iki yönden açıklar: (a) Tecrübe: İnsanların hâlleri sınandığında, yalanda tesadüfî birleşmenin görülmediği, bozuk mezhepte birleşmenin ise görüldüğü anlaşılır. (b) Sebep: Yalan uydurmak, herkesin aklına aynı anda aynı şeyin gelmesini gerektirir; bu muhaldir. Bozuk mezhebe ise insanlar ya bir davetçinin çağrısıyla ya da kendilerine ârız olan bir şüpheyle yönelir.
 3. **Haberdeki karşılığı:** Bozuk mezhepteki davetçinin haberdeki karşılığı, insanları aynı yalanı uydurmak üzere anlaşmaya çağıran biridir. Bu olabilir; ama vasfedilen kalabalıkta olmaz ve olsa bile ortaya çıkar ve söner.
 4. **İtiraz:** Yahudiler ve Hıristiyanlar Mesîh'in {as} öldürülüp asıldığını naklettiler ve yalan söylediler; Mecûsîler Zerdüşt'ün alâmetlerini naklettiler, hâlbuki o yalancıdır.
 5. **Cevap (şart):** Haberin bilgi vermesinin şartı, vasfedilen topluluğun, gözle gördüğü ve zarûrî olarak bildiği bir şeyi haber vermesidir. Sonraki nesiller öncüllerinden doğru naklettiler; ama haberin ilk halkası son halkası gibi değildi.

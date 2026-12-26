@@ -258,7 +258,10 @@ def lugat_listesi(k: Kitap):
         ilk = buyuk_harf(kelime[:1]).replace("Â", "A").replace("Î", "İ").replace("Û", "U")
         if not out or out[-1][0] != ilk:
             out.append((ilk, []))
-        out[-1][1].append((kelime, k.lugat[kelime]))
+        # Madde başları tek biçimde: metinde cümle ortasında geçtiği için küçük yazılan kelime de sözlükte
+        # büyük harfle başlar ("kesbî" → "Kesbî"); "el-Fusûl" gibi harf-i tarifli adlar olduğu gibi kalır.
+        bas = kelime if re.match(r"\w{1,3}[-'’]\w", kelime) else buyuk_harf(kelime[:1]) + kelime[1:]
+        out[-1][1].append((bas, k.lugat[kelime]))
     return out
 
 

@@ -8,17 +8,14 @@ Cessâs, tevâtür bahsinin ilk bölümünü iki meseleyle kapatır. Birincisi h
 3. **İkinci itiraz:** Yalan uydurmak her biri için mümkünse, hepsinin aynı haberi vermesi onların yalan söylemediğinden bizi emin kılmaz.
 4. **Cevap (tecrübe):** Bu hüküm görünen âlemden ve insanların hâllerinin sınanmasından alınır. Âdetler cârî iken, vasfedilen toplulukların gördükleri belirli bir şeyde yalan uydurmasının imkânsız olduğu görülmüştür; aynı âdete göre tek kişinin yalanı mümkündür. Her iki hükümde de âdet esas alınmıştır.
 5. **Cevap (çokluk ile azlığın farkı):** Çokluğun hükmü azlığınki gibi olsaydı, alfabenin her harfini söyleyebilen kimsenin Kur'ân'ın nazmında ve tertibinde bir benzerini getirebilmesi; İmruülkays'ın şiirindeki her kelimeyi söyleyebilenin onun kasidelerinin benzerini söyleyebilmesi; bir tahmininde isabet edenin bütün tahminlerinde isabet edebilmesi gerekirdi. Bunların olamayacağı zarûrî olarak bilinir.
-6. **Kesbî diyenler:** Bazıları, mütevâtir haberlerin doğruluğunun bilgisinin zarûrî değil {lugat:kesbî} olduğunu söyler.
-7. **Zarûrî olduğunun delilleri:**
-   - Ayırt etme gücü olan yetişkinle çocuklar bu bilgide eşittir; çocukken dedelerimizin ve atalarımızın varlığını şimdi bildiğimiz gibi biliyorduk.
-   - Bu bilgi kesbî olsaydı, ona istidlâl etmeyen bazı kimselerin onu bilmemesi mümkün olurdu; çünkü bilinme yolu istidlâl olan şeyi istidlâl etmeyen bilmez.
-   - Kesbî olsaydı, diğer kesbî bilgilerde olduğu gibi bu haberler işitildikten sonra da onda ihtilaf ve şüphe mümkün olurdu. Böyle bir şey görülmez; bunları inkâr eden, duyusuyla algıladığı şeyi inkâr eden gibidir.
+6. **Kesbî diyenler:** Bazıları, mütevâtir haberlerin doğruluğunun bilgisinin zarûrî değil kesbî olduğunu söyler.
+7. **Zarûrî olduğunun delilleri:** (a) Ayırt etme gücü olan yetişkinle çocuklar bu bilgide eşittir; çocukken dedelerimizin ve atalarımızın varlığını şimdi bildiğimiz gibi biliyorduk. (b) Bu bilgi kesbî olsaydı, ona istidlâl etmeyen bazı kimselerin onu bilmemesi mümkün olurdu; çünkü bilinme yolu istidlâl olan şeyi istidlâl etmeyen bilmez. (c) Kesbî olsaydı, diğer kesbî bilgilerde olduğu gibi bu haberler işitildikten sonra da onda ihtilaf ve şüphe mümkün olurdu. Böyle bir şey görülmez; bunları inkâr eden, duyusuyla algıladığı şeyi inkâr eden gibidir.
 8. **Sonuç:** Cessâs bunların, doğruluğu zarûrî olarak bilinen tevâtürü ispat için yeterli bir özet olduğunu söyler.
 
 ### Kilit kavramlar
 - **{lugat:Hüccet|kulların aleyhine ya da lehine bağlayıcı delil}:** Kulların lehine ya da aleyhine bağlayıcı delildir. İtirazcı onu, mûcize gibi, yalnız insanların âciz kaldığı şeylerde arar. Cessâs ise haberdeki hücceti Allah'ın fiili olan bir âdete bağlar: Haber verenlerin sebepleri farklı kılınmıştır. Böylece haberin hücceti de sonunda kulların gücü dışındaki bir şeye dayanır (metin).
 - **{lugat:Görünen âlem (şâhid)|duyularla ve tecrübeyle bilinen dünya}:** Duyularla ve tecrübeyle bilinen dünyadır. Cessâs, kalabalığın yalan söyleyemeyeceği hükmünü aklî bir zorunluluktan değil, insanların görünen âlemdeki hâllerinin sınanmasından çıkarır. Aynı ölçü tek kişinin yalan söyleyebileceğini de gösterir (metin).
-- **{lugat:kesbî}:** Nazar ve istidlâlle kazanılan bilgidir. Cessâs'ın delillerinin ortak noktası şudur: Kesbî bilgi, istidlâl gücüne ve istidlâl edip etmemeye bağlıdır; tevâtür bilgisi ise çocukta da istidlâl etmeyende de bulunur (metin).
+- **{lugat:Kesbî bilgi|nazar ve istidlâlle kazanılan bilgi}:** Nazar ve istidlâlle kazanılan bilgidir. Cessâs'ın delillerinin ortak noktası şudur: Kesbî bilgi, istidlâl gücüne ve istidlâl edip etmemeye bağlıdır; tevâtür bilgisi ise çocukta da istidlâl etmeyende de bulunur (metin).
 
 ### Bütün ve parçaları
 *Bize göre* Cessâs'ın ikinci itiraza verdiği cevabın özü, bir bütünün hükmünün parçalarının hükmünden farklı olabileceğidir. Tablo bunu Cessâs'ın kendi örnekleriyle gösterir:
