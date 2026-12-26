@@ -9,13 +9,13 @@ etiketler: kitap,akaid,tercume,belge
 # Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 
 ## Amaç
-Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen bir kitap. **Şu an taslak aşamasında: kullanıcı "daha yazmaya başlamadık, sadece taslağı oluşturuyoruz" dedi. Onay gelmeden bölüm metni yazılmaz, harita çizilmez.**
+Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen bir kitap. **Taslak bitti (v5). Kullanıcı 2026-12-26'da "evet ilk sayfayı yaz" dedi; numune konu (iman) parça parça yazılıyor. Her parçadan sonra "devam" beklenir.**
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
-- [x] Kitap taslağı (PDF, v5, 6 sayfa; sonunda iman konusunun iskeleti); yazmaya başlama onayı bekleniyor
+- [x] Kitap taslağı (PDF, v5, 6 sayfa; sonunda iman konusunun iskeleti)
 - [ ] Mezhepler tarihi kısmı, akıl haritalarıyla
-- [ ] Numune konu
+- [ ] Numune konu: iman (13 parçadan 1'i yazıldı)
 - [ ] On dört konu, genel mukayese tablosu, imamlar ve eserleri, lügatçe, dizin
 
 ## Ticari bilgiler
@@ -105,12 +105,13 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-25 | Dört imam tablosu tamamlandı, konu 12'nin karşı görüşleri ve Sıffîn tarihi bulundu, taslak v3 gönderildi | ana oturum |
 | 2026-12-25 | Altı öneri taslağa işlendi (v4), parça listesi çıkarıldı | ana oturum |
 | 2026-12-26 | İman konusunun iskeleti hazırlandı, istisnâ satırı düzeltildi (v5) | ana oturum |
+| 2026-12-26 | İmanın ilk parçası "Mesele nedir?" yazıldı ve dizildi (roman boy bir buçuk sayfa, üç dipnot); kitabın kaynak dosyası `kitap.md` Drive'daki iş klasöründe | ana oturum |
 
 ## Sıradaki adımlar
-Yazmaya başlama onayı beklenir. Sonra her turda bir parça:
+Her turda bir parça; kullanıcı "devam" deyince sıradaki:
 
 Numune konu, iman:
-- [ ] 1 Mesele nedir?
+- [x] 1 Mesele nedir? (gönderildi, kullanıcının düzeltmesi bekleniyor)
 - [ ] 2 Deliller
 - [ ] 3 Karşı görüşler
 - [ ] 4 Ebû Hanîfe
