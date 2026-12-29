@@ -12,7 +12,7 @@ baski: "Deneme Baskısı"
 yil: 2026
 telif: "Arapça metin kamu malıdır. Türkçe tercüme ve izahlar deneme amaçlıdır."
 kunye_ek:
-  - "Arapça metin: Ebû Bekir er-Râzî el-Cessâs, el-Fusûl fi'l-usûl (el-Mektebetü'ş-Şâmile, kitap nr. 676), III, 31 vd.; harfi harfine aktarılmıştır. Bab başlıkları neşrin köşeli başlıklarından alınmıştır."
+  - "Arapça metin: Ebû Bekir er-Râzî el-Cessâs, el-Fusûl fi'l-usûl (el-Mektebetü'ş-Şâmile, kitap nr. 676), III, 31 vd.; basılı neşre göre yapılan düzeltmeler dışında harfi harfine aktarılmıştır. Bab başlıkları neşrin köşeli başlıklarından alınmıştır."
   - "Türkçe tercüme ve izahlar yapay zekâ yardımıyla hazırlanmıştır. Bu kitap bir uzman tarafından gözden geçirilmemiştir; hata görenlerin bildirmesi rica olunur."
 acilis_sayfasi: evet
 acilis_yeri: ilk
@@ -56,7 +56,7 @@ kagit_hacim: 1.25
 
 Elinizdeki kitap, Ebû Bekir er-Râzî el-Cessâs'ın *el-Fusûl fi'l-usûl* adlı eserinin haberler ve rivayet konusunu işleyen kısmını Arapça asıl metniyle, Türkçe tercümesiyle ve izahlarla birlikte sunar. Sol sayfada Arapça metin, sağ sayfada tercüme yer alır; okuyucu iki metni paragraf paragraf karşılaştırabilir.
 
-Arapça metin, el-Mektebetü'ş-Şâmile'deki *el-Fusûl fi'l-usûl* neşrinden (kitap nr. 676) harfi harfine alınmıştır. Neşirdeki dizgi hataları ve şüpheli okumalar düzeltilmemiş, tercümeyi etkileyen yerler dipnotta gösterilmiştir. Her bölümün kaynak dipnotu, metnin bu neşirdeki cilt ve sayfasını verir. Bab başlıkları neşrin köşeli başlıklarından alınmıştır. Neşirde Peygamber için geçen "aleyhi's-selâm" kalıbı tercümede {sav} kısaltmasıyla gösterilmiştir.
+Arapça metin, el-Mektebetü'ş-Şâmile'deki *el-Fusûl fi'l-usûl* neşrinden (kitap nr. 676) harfi harfine alınmıştır. Bu metin Kuveyt'te basılan neşre dayanır (thk. Uceyl Câsim en-Neşemî, 2. baskı, 1414/1994). Neşirdeki dizgi hataları ve şüpheli okumalar düzeltilmemiş, tercümeyi etkileyen yerler dipnotta gösterilmiştir. Yalnız Şâmile nüshasının basılı neşirden ayrıldığı bazı yerlerde basılı neşir esas alınmış, anlamı etkileyen düzeltmeler dipnotta belirtilmiştir. Harekeler Şâmile nüshasına aittir; basılı neşir, tek tük kelimeler dışında harekesizdir. Her bölümün kaynak dipnotu, metnin bu neşirdeki cilt ve sayfasını verir. Bab başlıkları neşrin köşeli başlıklarından alınmıştır. Neşirde Peygamber için geçen "aleyhi's-selâm" kalıbı tercümede {sav} kısaltmasıyla gösterilmiştir.
 
 Tercümede metne bağlı kalınmış, anlamı açmak için eklenen kelimeler köşeli parantez içinde verilmiştir. Müellifin andığı görüşler, mümkün olan yerlerde başka usûl ve makâlât eserleriyle karşılaştırılmış ve bu eserler dipnotlarda sahiplerine nispet edilerek gösterilmiştir.
 
@@ -200,7 +200,7 @@ Cessâs haberlerin türlerini, Îsâ b. Ebân'ın Bişr el-Merîsî'ye reddiyesi
 
 وَنَحْوُهُ: مَا أَخْبَرَ بِهِ النَّبِيُّ - عَلَيْهِ السَّلَامُ - وَنَحْوُ ذَلِكَ، مِمَّا لَا يَخْفَى كَثْرَةً، فَوُجِدَ عَلَى مَا قَالَ وَوَصَفَ. فَمِنْهُ مَا وُجِدَ فِي أَيَّامِهِ، وَمِنْهُ مَا أَخْبَرَ بِهِ عَمَّا يَكُونُ بَعْدَهُ، فَوُجِدَ عَلَى مَا أَخْبَرَ بِهِ.
 
-وَمَا ذَكَرَ مِنْ نَحْوِ ذَلِكَ أَيْضًا: إنَّا إذَا رَأَيْنَا النَّاسَ مُنْصَرِفِينَ يَوْمَ الْجُمُعَةِ مِنْ طَرِيقِ الْجَمْعِ، فَاعْتَرَضْنَاهُمْ سَائِلِينَ لَهُمْ عَنْ مَجِيئِهِمْ فَقَالُوا: جِئْنَا مِنْ الْجَامِعِ، وَقَدْ صَلَّيْنَا عَلِمْنَا ضَرُورَةً: أَنَّ خَبَرَهُمْ قَدْ اشْتَمَلَ عَلَى صِدْقٍ، مَعَ جَوَازِ الْكَذِبِ عَلَى بَعْضِهِمْ فِيمَا أَخْبَرَ بِهِ عَلَى نَفْسِهِ، وَكَذَلِكَ لَوْ اعْتَرَضْنَا قَافِلَةَ الْحَاجِّ وَهُمْ رَاجِعُونَ مِنْ طَرِيقِ مَكَّةَ وَسَأَلْنَاهُمْ، فَقَالُوا: حَجَجْنَا، وَوَقَفْنَا بِعَرَفَاتٍ، عَلِمْنَا ضَرُورَةً بِأَنَّ خَبَرَهُمْ قَدْ اشْتَمَلَ عَلَى صِدْقٍ، مَعَ جَوَازِ كَوْنِ بَعْضِهِمْ كَاذِبًا فِيمَا أَخْبَرَ بِهِ عَنْ نَفْسِهِ.
+وَمَا ذَكَرَ مِنْ نَحْوِ ذَلِكَ أَيْضًا: أَنَّا إذَا رَأَيْنَا النَّاسَ مُنْصَرِفِينَ يَوْمَ الْجُمُعَةِ مِنْ طَرِيقِ الْجَمْعِ، فَاعْتَرَضْنَاهُمْ سَائِلِينَ لَهُمْ عَنْ مَجِيئِهِمْ فَقَالُوا: جِئْنَا مِنْ الْجَامِعِ، وَقَدْ صَلَّيْنَا عَلِمْنَا ضَرُورَةً: أَنَّ خَبَرَهُمْ قَدْ اشْتَمَلَ عَلَى صِدْقٍ، مَعَ جَوَازِ الْكَذِبِ عَلَى بَعْضِهِمْ فِيمَا أَخْبَرَ بِهِ عَلَى نَفْسِهِ، وَكَذَلِكَ لَوْ اعْتَرَضْنَا قَافِلَةَ الْحَاجِّ وَهُمْ رَاجِعُونَ مِنْ طَرِيقِ مَكَّةَ وَسَأَلْنَاهُمْ، فَقَالُوا: حَجَجْنَا، وَوَقَفْنَا بِعَرَفَاتٍ، عَلِمْنَا ضَرُورَةً بِأَنَّ خَبَرَهُمْ قَدْ اشْتَمَلَ عَلَى صِدْقٍ، مَعَ جَوَازِ كَوْنِ بَعْضِهِمْ كَاذِبًا فِيمَا أَخْبَرَ بِهِ عَنْ نَفْسِهِ.
 ---
 Ebû Bekir {rh} dedi ki: Ebû Mûsâ Îsâ b. Ebân {rh} (ö. 221/836), Bişr el-Merîsî'ye (ö. 218/833) haberler konusunda reddiye olarak yazdığı kitabında, haberlerin sıralanışı ve hükümleri hakkında toplu bir açıklama zikretmiştir. Ben bu açıklamanın anlamlarını, lafızlarını aynen sıralamadan özetle zikredeceğim. Zira [Îsâ] bunu kitabının bir yerinde zikretmiştir;[^okuma3] ben de onu kendi düzeni içinde aktararak sözü uzatmayı hoş görmedim ve ondan, [Îsâ'nın] bu konudaki mezhebini bilmek için ihtiyaç duyulan kısımla yetindim.
 
@@ -279,14 +279,14 @@ Cessâs haberin türlerini anlatmaya kendi taksimiyle değil, Îsâ b. Ebân'ın
 
 [^okuma4]: Cümlenin ikinci yarısı neşirde eksik görünüyor ("لما ذكرنا من جملة هذه الشرائع، ردا على النبي"); parantezdeki "birini reddetmek" ve "O kimse" ifadeleri takdirdir.
 
-[^muhber]: Neşirde "مُخْبِرِه" (haber veren) diye harekelenmiştir; bağlam ve usûl eserlerindeki kullanım "مُخْبَرِه" (haber verilen şey) okumasını gerektirir. Tercüme buna göre yapılmış, Arapça metin değiştirilmemiştir. Aynı kelime bu kısımda birkaç kez daha geçer.
+[^muhber]: Şâmile nüshasında "مُخْبِرِه" (haber veren) diye harekelenmiştir; bağlam ve usûl eserlerindeki kullanım "مُخْبَرِه" (haber verilen şey) okumasını gerektirir. Tercüme buna göre yapılmış, Arapça metin değiştirilmemiştir. Aynı kelime bu kısımda birkaç kez daha geçer.
 
 [^cami]: Neşirde "مِنْ طَرِيقِ الْجَمْعِ" diye geçer. Hemen sonraki "جِئْنَا مِنْ الْجَامِعِ" (câmiden geldik) sözü, kelimenin aslının "الْجَامِع" (câmi) olabileceğini düşündürür. Anlam değişmez.
 
 [^eksik]: Neşirde "لِأَنَّ الْعِلْمَ كَانَ عِلْمٌ ضَرُورِيٌّ" şeklindedir; "kâne"nin haberi olarak "عِلْمًا" olması beklenir. Metin değiştirilmemiştir.
 
 ::: paralel Taksimin Diğer İki Kısmı ve Cessâs'ın Taksimi | الأخبار على ضربين متواتر وغير متواتر | Cessâs, *el-Fusûl fi'l-usûl*, III, 36–37 (Şâmile neşri, kitap nr. 676)
-قَالَ عِيسَى: وَأَمَّا الْخَبَرُ الَّذِي يُعْلَمُ كَذِبُهُ حَقِيقَةً، فَكَنَحْوِ أَخْبَارِ مُسَيْلِمَةَ وَإِضْرَابِهِ مِنْ الْمُتَنَبِّئِينَ الْكَذَّابِينَ، أَخْبَرُوا بِأَشْيَاءَ مِنْ الْأُمُورِ الْمُسْتَقْبَلَةِ فَكَانَتْ كَذِبًا وَزُورًا، وَادَّعَوْا أَنَّ لَهُمْ دَلَائِلَ عَلَى مَا انْتَحَلُوهُ مِنْ النُّبُوَّةِ، فَلَمْ يَأْتُوا بِشَيْءٍ مِنْهَا، فَبَانَ كَذِبُهُمْ، وَانْكَشَفَ بُطْلَانُ دَعْوَاهُمْ.
+قَالَ عِيسَى: وَأَمَّا الْخَبَرُ الَّذِي يُعْلَمُ كَذِبُهُ حَقِيقَةً، فَكَنَحْوِ أَخْبَارِ مُسَيْلِمَةَ وَأَضْرَابِهِ مِنْ الْمُتَنَبِّئِينَ الْكَذَّابِينَ، أَخْبَرُوا بِأَشْيَاءَ مِنْ الْأُمُورِ الْمُسْتَقْبَلَةِ فَكَانَتْ كَذِبًا وَزُورًا، وَادَّعَوْا أَنَّ لَهُمْ دَلَائِلَ عَلَى مَا انْتَحَلُوهُ مِنْ النُّبُوَّةِ، فَلَمْ يَأْتُوا بِشَيْءٍ مِنْهَا، فَبَانَ كَذِبُهُمْ، وَانْكَشَفَ بُطْلَانُ دَعْوَاهُمْ.
 
 قَالَ: وَمِنْ هَذَا الْقَبِيلِ قَوْلُ قَائِلٍ: رَأَيْت رِجَالًا خُلِقُوا مِنْ غَيْرِ نَسْلٍ، وَرَأَيْت دَارًا وُجِدَتْ مِنْ غَيْرِ بَانٍ بَنَاهَا، وَرَأَيْت النَّاسَ تَفَانَوْا بِالْقَتْلِ يَوْمَ عَرَفَةَ بِعَرَفَاتٍ، فَلَمْ يَبْقَ مِنْهُمْ مُخْبِرٌ، ثُمَّ لَا يُخْبِرُ أَحَدٌ مِمَّنْ جَاءَ مِنْ مَكَّةَ بِمِثْلِ خَبَرِهِ، فَهَذَا أَيْضًا مِنْ الْكَذِبِ الَّذِي لَا رَيْبَ فِيهِ.
 
@@ -359,9 +359,9 @@ Cessâs, ilk babda görüşlerini aktardığı ve haberlerden hiçbir bilgi hâs
 :::
 
 ::: paralel Haberden Bilgi Çıkmayacağını Söyleyenlere Cevap | الكلام على من حكينا أقاويلهم في الباب الأول | Cessâs, *el-Fusûl fi'l-usûl*, III, 37–40 (Şâmile neşri, kitap nr. 676)
-قَالَ: الَّذِينَ دَفَعُوا وُقُوعَ الْعِلْمِ بِصِحَّةِ شَيْءٍ مِنْ الْأَخْبَارِ فَلَيْسَ طَرِيقُ الْحِجَاجِ عَلَيْهِمْ بِالِاسْتِدْلَالِ مَبْنِيًّا عَلَى عُلُومِ الِاضْطِرَارِ، فَمَنْ جَحَدَ عِلْمَ الِاضْطِرَارِ فَإِنَّمَا يَحْتَاجُ إلَى تَقْدِيرِ مَا جَحَدَهُ، مِمَّا لَا يَشُكُّ هُوَ وَلَا وَاحِدٌ مِنْ النَّاسِ فِي مُكَابَرَتِهِ، وَدَفْعُ مَا لَا يَعْلَمُهُ ضَرُورَةً، كَمَا نَتَكَلَّمُ فِي دَفْعِ عُلُومِ الْخَبَرِ فِي الْمُشَاهَدَاتِ، إذْ لَا فَرْقَ فِي عُقُولِ النَّاسِ جَمِيعًا كَامِلِهِمْ وَنَاقِصِهِمْ وَذَكِيِّهِمْ وَغَبِيِّهِمْ، بَيْنَ مَا عَلِمُوهُ وَتَقَرَّرَ فِي عُقُولِهِمْ: أَنَّهُ قَدْ كَانَ فِي الدُّنْيَا نَاسٌ قَبْلَنَا، وَأَنَّ السَّمَاءَ قَدْ كَانَتْ مَوْجُودَةً قَبْلَ وِلَادَتِنَا، وَأَنَّهُ قَدْ كَانَ لَنَا أَجْدَادٌ وَمُلُوكٌ (قَبْلَ) وُجُودِنَا، وَلَا سَبِيلَ إلَى الْعِلْمِ بِذَلِكَ إلَّا مِنْ طَرِيقِ الْخَبَرِ، وَمَنْ أَرَادَ أَنْ يُشَكِّكَ نَفْسَهُ فِي ذَلِكَ، كَانَ كَمَنْ رَامَ تَشْكِيكَهَا فِي وُجُودِ نَفْسِهِ، وَوُجُودِ مَا نُشَاهِدُهُ وَنُحِسُّهُ، أَلَا تَرَى أَنَّ الْمُمَيِّزَ وَغَيْرَ الْمُمَيِّزِ يَسْتَوِي فِي الْعِلْمِ بِذَلِكَ.
+قَالَ: الَّذِينَ دَفَعُوا وُقُوعَ الْعِلْمِ بِصِحَّةِ شَيْءٍ مِنْ الْأَخْبَارِ فَلَيْسَ طَرِيقُ الْحِجَاجِ عَلَيْهِمْ الِاسْتِدْلَالَ مَبْنِيًّا عَلَى عُلُومِ الِاضْطِرَارِ، فَمَنْ جَحَدَ عِلْمَ الِاضْطِرَارِ فَإِنَّمَا يَحْتَاجُ إلَى تَقْدِيرِ مَا جَحَدَهُ، مِمَّا لَا يَشُكُّ هُوَ وَلَا وَاحِدٌ مِنْ النَّاسِ فِي مُكَابَرَتِهِ، وَدَفْعُ مَا لَا يَعْلَمُهُ ضَرُورَةً، كَمَا نَتَكَلَّمُ فِي دَفْعِ عُلُومِ الْخَبَرِ فِي الْمُشَاهَدَاتِ، إذْ لَا فَرْقَ فِي عُقُولِ النَّاسِ جَمِيعًا كَامِلِهِمْ وَنَاقِصِهِمْ وَذَكِيِّهِمْ وَغَبِيِّهِمْ، بَيْنَ مَا عَلِمُوهُ وَتَقَرَّرَ فِي عُقُولِهِمْ: أَنَّهُ قَدْ كَانَ فِي الدُّنْيَا نَاسٌ قَبْلَنَا، وَأَنَّ السَّمَاءَ قَدْ كَانَتْ مَوْجُودَةً قَبْلَ وِلَادَتِنَا، وَأَنَّهُ قَدْ كَانَ لَنَا أَجْدَادٌ وَمُلُوكٌ (قَبْلَ) وُجُودِنَا، وَلَا سَبِيلَ إلَى الْعِلْمِ بِذَلِكَ إلَّا مِنْ طَرِيقِ الْخَبَرِ، وَمَنْ أَرَادَ أَنْ يُشَكِّكَ نَفْسَهُ فِي ذَلِكَ، كَانَ كَمَنْ رَامَ تَشْكِيكَهَا فِي وُجُودِ نَفْسِهِ، وَوُجُودِ مَا نُشَاهِدُهُ وَنُحِسُّهُ، أَلَا تَرَى أَنَّ الْمُمَيِّزَ وَغَيْرَ الْمُمَيِّزِ يَسْتَوِي فِي الْعِلْمِ بِذَلِكَ.
 
-وَأَنَا ذَاكِرٌ: إنْ عَلِمْنَا ذَلِكَ فِي حَالِ صِبَانَا بِكَوْنِ السَّمَاءِ مَوْجُودَةً قَبْلَ وُجُودِنَا، وَأَنَّهُ قَدْ كَانَ قَبْلَنَا فِي هَذِهِ الدُّنْيَا نَاسٌ مِثْلُنَا، وَتَكُونُ الْبُلْدَانُ الْفَانِيَةُ وَالْأُمَمُ السَّالِفَةُ كَعِلْمِنَا الْآنَ بِهَا، وَكَعِلْمِنَا بِالْأُمُورِ الْمُشَاهَدَةِ، وَالْأَشْيَاءِ الْمَحْسُوسَةِ.
+وَأَنَا ذَاكِرٌ: أَنَّ عِلْمَنَا ذَلِكَ فِي حَالِ صِبَانَا بِكَوْنِ السَّمَاءِ مَوْجُودَةً قَبْلَ وُجُودِنَا، وَأَنَّهُ قَدْ كَانَ قَبْلَنَا فِي هَذِهِ الدُّنْيَا نَاسٌ مِثْلُنَا، وَتَكُونُ الْبُلْدَانُ الْفَانِيَةُ وَالْأُمَمُ السَّالِفَةُ كَعِلْمِنَا الْآنَ بِهَا، وَكَعِلْمِنَا بِالْأُمُورِ الْمُشَاهَدَةِ، وَالْأَشْيَاءِ الْمَحْسُوسَةِ.
 
 وَقَدْ ذَكَرَ أَهْلُ الْعِلْمِ فِيمَا أَفْسَدُوا بِهِ قَوْلَ هَذِهِ الطَّائِفَةِ: أَنَّهُمْ وَسَائِرُ الْعُقَلَاءِ مَتَى أَرَادُوا الْخُرُوجَ إلَى خُرَاسَانَ، قَصَدُوا إلَى نَاحِيَةِ الْمَشْرِقِ، وَإِذَا أَرَادُوا مِصْرَ خَرَجُوا إلَى نَاحِيَةِ الْمَغْرِبِ، فَلَوْ لَمْ يَكُنْ الْعِلْمُ بِكَوْنِ خُرَاسَانَ نَاحِيَةَ الْمَشْرِقِ، وَكَوْنِ مِصْرَ نَاحِيَةَ الْمَغْرِبِ قَدْ تَقَرَّرَ فِي نُفُوسِهِمْ، وَتَوَاتَرَتْ الْأَخْبَارُ عَلَيْهِمْ تَقْرِيرًا لَا يَسْتَطِيعُونَ دَفْعَهُ، وَلَا تَشْكِيكَ أَنْفُسِهِمْ فِيهِ، كَيْفَ كَانَ يَجُوزُ لَهُمْ التَّغْرِيرُ بِأَنْفُسِهِمْ وَأَمْوَالِهِمْ لِشَيْءٍ لَا يَعْلَمُونَ حَقِيقَتَهُ، ثُمَّ لَا يَخْتَلِفُ فِي ذَلِكَ الْمُمَيِّزِ وَغَيْرِهِ مِنْ سَائِرِ النَّاسِ وَلَا يَخْطِرُ لَهُمْ فِيهِ خَوَاطِرُ، وَلَا تَعْتَرِيهِمْ الشُّكُوكُ، وَلَا يَقَعُ بَيْنَهُمْ فِيهِ خِلَافٌ، فَعَلِمْنَا بِذَلِكَ: أَنَّ الْجَمِيعَ قَدْ عَلِمُوا صِحَّةَ ذَلِكَ مِنْ جِهَةِ الْأَخْبَارِ الَّتِي ثَارَتْ إلَيْهِمْ، مِنْ جِهَةِ مَنْ لَا يَجُوزُ عَلَيْهِمْ الْغَلَطُ وَالشُّهُودُ، وَلَا الِاتِّفَاقُ وَالتَّوَاطُؤُ.
 
@@ -391,7 +391,7 @@ Cessâs, ilk babda görüşlerini aktardığı ve haberlerden hiçbir bilgi hâs
 ---
 [Ebû Bekir] dedi ki: Haberlerden hiçbirinin doğruluğuna dair bilgi hâsıl olmasını reddedenlere karşı delil getirme yolu, zarûrî bilgilere dayanan istidlâl değildir. Zarûrî bilgiyi inkâr eden kimseye karşı yapılması gereken ancak şudur: İnkâr ettiği şeyin öyle bir şey olduğu ortaya konur ki, onu inkâr etmenin bir {lugat:mükâbere|bilinen bir gerçeği inatla inkâr etme} ve zarûrî olarak bildiği bir şeyi reddetme olduğundan ne kendisi ne de insanlardan herhangi biri şüphe eder. Bu, gözle görülen şeylerdeki haber bilgilerini reddetme hakkında konuştuğumuz gibidir.[^okuma5] Çünkü aklı kâmil olsun eksik olsun, zeki olsun ahmak olsun, bütün insanların akıllarında, bildikleri ve akıllarına yerleşmiş olan şu şeyler ile [gözle gördükleri şeyler] arasında bir fark yoktur:[^okuma89] Dünyada bizden önce insanlar vardı; gök biz doğmadan önce de mevcuttu; varlığımızdan önce dedelerimiz ve hükümdarlarımız vardı. Bunu bilmenin haber yolundan başka bir yolu yoktur. Kendini bu konuda şüpheye düşürmek isteyen kimse, kendini kendi varlığı hakkında ve gördüğümüz, duyularımızla algıladığımız şeylerin varlığı hakkında şüpheye düşürmeye kalkışan kimse gibidir. Görmez misin ki temyiz gücü olan da olmayan da bunu bilmekte eşittir.
 
-Ben şunu hatırlıyorum: Bunu, yani göğün biz var olmadan önce mevcut olduğunu ve bu dünyada bizden önce bizim gibi insanların bulunduğunu, çocukluk hâlimizde biliyorduk. Yok olmuş beldelerin ve geçmiş ümmetlerin varlığını da şimdi bildiğimiz gibi, gözle görülen işleri ve duyularla algılanan şeyleri bildiğimiz gibi biliyorduk.[^okuma6]
+Ben şunu hatırlıyorum: Göğün biz var olmadan önce mevcut olduğuna, bu dünyada bizden önce bizim gibi insanların bulunduğuna, yok olmuş beldelerin ve geçmiş ümmetlerin varlığına dair çocukluk hâlimizdeki bilgimiz, bunları şimdi bilmemiz gibiydi; gözle görülen işleri ve duyularla algılanan şeyleri bilmemiz gibiydi.[^okuma6]
 
 İlim ehli bu grubun görüşünü çürütmek için şunu zikretmiştir: Onlar da bütün akıl sahipleri de Horasan'a gitmek istediklerinde doğu yönüne, Mısır'a gitmek istediklerinde batı yönüne yönelirler. Eğer Horasan'ın doğu yönünde, Mısır'ın batı yönünde olduğu bilgisi onların içinde yerleşmemiş olsaydı ve haberler onlara, reddedemeyecekleri ve kendilerini bu hususta şüpheye düşüremeyecekleri bir şekilde tevâtürle gelmemiş olsaydı, hakikatini bilmedikleri bir şey için canlarını ve mallarını nasıl tehlikeye atabilirlerdi? Üstelik insanlardan temyiz gücü olanla olmayan bu konuda ayrılmaz, akıllarına bu konuda [farklı] düşünceler gelmez, onlara şüpheler ârız olmaz, aralarında bu konuda ihtilaf çıkmaz. Bundan anladık ki hepsi, bunun doğruluğunu, hata ve gaflet de tesadüfen birleşme ve önceden anlaşma da mümkün olmayan kimselerden kendilerine ulaşan haberler yoluyla bilmiştir.[^okuma7]
 
@@ -464,15 +464,15 @@ Cessâs, kalabalık bir topluluğun aynı yalanda birleşemeyişini, aynı bozuk
 
 [^okuma5]: Neşirde "وَدَفْعُ مَا لَا يَعْلَمُهُ ضَرُورَةً" (zarûrî olarak bilmediği şeyi reddetme) şeklindedir. Delilin mantığı "لَا" olmadan okumayı gerektirir: "وَدَفْعِ مَا يَعْلَمُهُ ضَرُورَةً" (zarûrî olarak bildiği şeyi reddetme). Serahsî aynı cevabı "فِي أَنَّهُ مُكَابَرَةٌ وَجَحْدٌ لِمَا يُعْلَمُ اضْطِرَارًا" (bunun bir mükâbere ve zarûrî olarak bilinen şeyi inkâr olduğunda) sözüyle verir (Serahsî, *Usûl*, I, 283); tercüme buna göre yapıldı. "عُلُومِ الْخَبَرِ فِي الْمُشَاهَدَاتِ" ibaresi de açık değildir: "الْخَبَرِ" (haber) kelimesi "الْحِسِّ" (duyu) kelimesinden bozulmuş olabilir. O takdirde anlam, paragrafın sonundaki duyu benzetmesine de uygun olarak "gözle görülen şeylerdeki duyu bilgilerini reddetme" olur.
 
-[^okuma88]: Neşirde "يُقَارِنُهُ، دَلَالَةً تَدُلُّ عَلَى صِدْقِهِ" şeklindedir; "دَلَالَةٌ" (fiilin öznesi) okundu: "doğruluğunu gösteren bir delilin eşlik ettiği haber".
+[^okuma88]: Şâmile nüshasında "يُقَارِنُهُ، دَلَالَةً تَدُلُّ عَلَى صِدْقِهِ" diye harekelenmiştir; "دَلَالَةٌ" (fiilin öznesi) okundu: "doğruluğunu gösteren bir delilin eşlik ettiği haber".
 
 [^okuma89]: Neşirde "بَيْنَ مَا عَلِمُوهُ وَتَقَرَّرَ فِي عُقُولِهِمْ" diye başlayan karşılaştırmanın ikinci tarafı yoktur; bir ibare düşmüş görünüyor. "[Gözle gördükleri şeyler]" tamamlaması, hemen önceki "الْمُشَاهَدَاتِ" (gözle görülen şeyler) sözüne ve sonraki paragraftaki "وَكَعِلْمِنَا بِالْأُمُورِ الْمُشَاهَدَةِ" (gözle görülen işleri bildiğimiz gibi) benzetmesine dayanır.
 
-[^okuma6]: Neşirde "وأنا ذاكرٌ: إنْ علمنا ذلك" ve "وتكونُ البلدانُ الفانية" şeklindedir. "أنّا علمنا" ve "وبكونِ البلدان" okumasıyla tercüme edildi; "الفانية" yerine "النائية" (uzak) da olabilir: Şîrâzî aynı örnekte "البلاد النائية" der.
+[^okuma6]: Şâmile nüshasındaki "إنْ عَلِمْنَا" basılı neşirde "أن علمنا" diye yazılıdır (III, 38); "أَنَّ عِلْمَنَا" (bilgimizin) okundu ve Arapça metin buna göre düzeltildi. Neşirdeki "وَتَكُونُ الْبُلْدَانُ الْفَانِيَةُ" da "وَبِكَوْنِ الْبُلْدَانِ" okumasıyla tercüme edildi; "الفانية" yerine "النائية" (uzak) da olabilir: Şîrâzî aynı örnekte "البلاد النائية" der.
 
 [^okuma7]: Neşirde "الغلط والشهود" ve "التي ثارت إليهم" şeklindedir; "الغلط والسهو" ve "تواترت/صارت إليهم" okumasıyla tercüme edildi.
 
-[^okuma68]: Neşirde "عُلِمَ بِصِحَّةِ" şeklindedir; "عِلْمٌ بِصِحَّةِ" (doğruluğunun bilgisidir) okundu. Ayrıca cümle "وَإِنَّمَا تَوَهَّمْتُمْ أَنَّ عِلْمَكُمْ هَذَا" sözüyle bitip eksik kalır; "[zan olduğunu]" ifadesi, aynı cevabın devamındaki "تَوَهَّمْتُمْ أَنَّ عِلْمَكُمْ هَذَا ظَنٌّ وَحُسْبَانٌ" cümlesinden alınarak takdir edildi.
+[^okuma68]: Şâmile nüshasında "عُلِمَ بِصِحَّةِ" diye harekelenmiştir; "عِلْمٌ بِصِحَّةِ" (doğruluğunun bilgisidir) okundu. Ayrıca cümle "وَإِنَّمَا تَوَهَّمْتُمْ أَنَّ عِلْمَكُمْ هَذَا" sözüyle bitip eksik kalır; "[zan olduğunu]" ifadesi, aynı cevabın devamındaki "تَوَهَّمْتُمْ أَنَّ عِلْمَكُمْ هَذَا ظَنٌّ وَحُسْبَانٌ" cümlesinden alınarak takdir edildi.
 
 [^okuma90]: Neşirde "وَالْأَصْلُ وُقُوعُ الْعِلْمِ" (asıl olan, bilginin hâsıl olmasıdır) şeklindedir. Ardından bilginin nasıl hâsıl olduğu açıklandığı için "وَالْأَصْلُ فِي وُقُوعِ الْعِلْمِ" okumasıyla tercüme edildi.
 
@@ -503,7 +503,7 @@ Cessâs, kalabalık bir topluluğun aynı yalanda birleşemeyişini, aynı bozuk
 
 وَنَظِيرُ ذَلِكَ مِنْ الْأَخْبَارِ: أَنْ يَدْعُوَهُمْ وَيَجْمَعَهُمْ جَامِعٌ عَلَى التَّوَاطُؤِ عَلَى اخْتِرَاعِ خَبَرٍ لَا أَصْلَ لَهُ، وَقَدْ يَتَّفِقُ مِثْلُ هَذَا، إلَّا أَنَّهُ لَا يَتَّفِقُ فِيمَنْ وَصَفْنَا حَالَهُمْ، وَإِنْ اتَّفَقَ التَّوَاطُؤُ مِنْ جَمَاعَةٍ فَلَا بُدَّ مِنْ ظُهُورِ أَمْرِهِ وَانْتِشَارِهِ، وَلَا بُدَّ مِنْ أَنْ يَضْمَحِلَّ وَيَبْطُلَ، فَلِذَلِكَ اخْتَلَفَ حُكْمُ الْأَخْبَارِ وَالِاعْتِقَادَاتِ.
 
-فَإِنْ قَالَ قَائِلٌ: قَدْ نَقَلَتْ الْيَهُودُ وَالنَّصَارَى قَتْلَ الْمَسِيحِ - عَلَيْهِ السَّلَامُ - وَصَلْبَهُ، وَقَدْ كَذَبُوا فِي ذَلِكَ، وَنَقَلَتْ الْمَجُوسُ أَعْلَامَ زَرَادُشْتَ وَمُعْجِزَاتِهِ، وَهُوَ كَذَّابٌ، مَعَ اخْتِلَافِ أَسْبَابِهِمْ وَدَوَاعِيهِمْ. وَكَيْفَ نَحْكُمُ بِصِحَّةِ الْأَخْبَارِ مَعَ وُجُودِ مَنْ وَصَفْنَا بِخَبَرٍ لَا أَصْلَ لَهُ، وَلَا شَكَّ فِي كَذِبِهِ، وَهُمْ بِالصِّفَةِ الَّتِي ذَكَرْتُمُوهَا مِنْ اخْتِلَافِ الْهِمَمِ وَالْأَسْبَابِ وَامْتِنَاعِ التَّوَاطُؤِ عَلَيْهِ.
+فَإِنْ قَالَ قَائِلٌ: قَدْ نَقَلَتْ الْيَهُودُ وَالنَّصَارَى قَتْلَ الْمَسِيحِ - عَلَيْهِ السَّلَامُ - وَصَلْبَهُ، وَقَدْ كَذَبُوا فِي ذَلِكَ، وَنَقَلَتْ الْمَجُوسُ أَعْلَامَ زَرَادُشْتَ وَمُعْجِزَاتِهِ، وَهُوَ كَذَّابٌ، مَعَ اخْتِلَافِ أَسْبَابِهِمْ وَدَوَاعِيهِمْ. وَكَيْفَ نَحْكُمُ بِصِحَّةِ الْأَخْبَارِ مَعَ وُجُودِ مَنْ وَصَفْنَا حَالَهُ بِخَبَرٍ لَا أَصْلَ لَهُ، وَلَا شَكَّ فِي كَذِبِهِ، وَهُمْ بِالصِّفَةِ الَّتِي ذَكَرْتُمُوهَا مِنْ اخْتِلَافِ الْهِمَمِ وَالْأَسْبَابِ وَامْتِنَاعِ التَّوَاطُؤِ عَلَيْهِ.
 
 قِيلَ لَهُ: شَرْطُ مَا ذَكَرْنَا مِنْ الْأَخْبَارِ: أَنْ يَنْقُلَهُ قَوْمٌ وَصْفُهُمْ مَا ذَكَرْنَا، وَيُخْبِرُوا عَنْ مُشَاهَدَةِ مَنْ عَرَفُوهُ اضْطِرَارًا.
 
@@ -535,7 +535,7 @@ Bozuk mezheplerden birine inanmaya gelince, onlar böyle bir mezhebe ancak bir d
 
 Haberlerde bunun benzeri şudur: Biri onları aslı olmayan bir haberi uydurmak üzere önceden anlaşmaya çağırır ve bir araya getirir. Böyle bir şey olabilir; ancak durumlarını vasfettiğimiz kimselerde olmaz. Bir topluluktan önceden anlaşma meydana gelse de bunun işinin ortaya çıkması ve yayılması kaçınılmazdır, sönüp gitmesi ve bâtıl olması da kaçınılmazdır. İşte bu yüzden haberlerin hükmü ile inançların hükmü farklı olmuştur.
 
-Biri şöyle derse: Yahudiler ve Hristiyanlar Mesîh'in {as} öldürülmesini ve asılmasını naklettiler; bu hususta yalan söylediler. Mecûsîler de Zerdüşt'ün alâmetlerini ve mûcizelerini naklettiler; hâlbuki o yalancıdır. [Bunlar] sebepleri ve onları harekete geçiren şeyler farklı olduğu hâlde [böyledir]. Vasfettiğimiz kimseler aslı olmayan ve yalan olduğunda şüphe bulunmayan bir haberi [nakletmektedir]. Üstelik onlar sizin zikrettiğiniz vasıftadır: Himmetleri ve sebepleri farklıdır, onun üzerinde önceden anlaşmaları imkânsızdır. Bu durumda haberlerin doğruluğuna nasıl hükmederiz?
+Biri şöyle derse: Yahudiler ve Hristiyanlar Mesîh'in {as} öldürülmesini ve asılmasını naklettiler; bu hususta yalan söylediler. Mecûsîler de Zerdüşt'ün alâmetlerini ve mûcizelerini naklettiler; hâlbuki o yalancıdır. [Bunlar] sebepleri ve onları harekete geçiren şeyler farklı olduğu hâlde [böyledir]. Hâlini vasfettiğimiz kimseler aslı olmayan ve yalan olduğunda şüphe bulunmayan bir haberi [nakletmektedir].[^okuma100] Üstelik onlar sizin zikrettiğiniz vasıftadır: Himmetleri ve sebepleri farklıdır, onun üzerinde önceden anlaşmaları imkânsızdır. Bu durumda haberlerin doğruluğuna nasıl hükmederiz?
 
 Ona denir ki: Zikrettiğimiz haberlerin şartı, onu vasıfları zikrettiğimiz gibi olan bir topluluğun nakletmesi ve zarûrî olarak tanıdıkları kimseyi gözle görmelerinden haber vermeleridir.
 
@@ -602,6 +602,8 @@ Cessâs, Mesîh haberine cevabını tamamlar: Nakledenler kalabalık olsa bile g
 
 [^okuma13]: Neşirde "فَإِنَّ أَوَّلَ النَّاقِلِينَ لِذَلِكَ لَمْ يَكُونُوا مُخْطِئِينَ … لَمَّا جَازَ" şeklindedir. Cümlenin cevabındaki "لَمَّا" (= لَمَا) şart edatını gerektirdiği için "لَوْ" (eğer) düşmüş kabul edilerek tercüme edilmiştir.
 
+[^okuma100]: "حَالَهُ" (hâlini) kelimesi Şâmile nüshasında yoktur; basılı neşre göre eklendi (III, 42).
+
 ::: paralel Mesîh ve Zerdüşt Haberlerine Cevabın Devamı | الإخبار بالكذب عن شيء واحد | Cessâs, *el-Fusûl fi'l-usûl*, III, 44–46 (Şâmile neşri, kitap nr. 676)
 وَأَيْضًا: فَلَوْ ثَبَتَ أَنَّ النَّاقِلِينَ لِقَتْلِهِ وَصَلْبِهِ قَوْمٌ لَا يَجُوزُ عَلَى مِثْلِهِمْ التَّوَاطُؤُ وَلَا اخْتِرَاعُ الْكَذِبِ فِي خَبَرٍ عَنْ شَيْءٍ بِعَيْنِهِ، لَمَا أَوْجَبَ خَبَرُهُمْ الْعِلْمَ بِأَنَّهُ هُوَ الْمَسِيحُ، لِأَنَّ أَكْثَرَ أَحْوَالِهِمْ فِي ذَلِكَ أَنْ يَكُونُوا نَقَلُوا أَنَّهُمْ رَأَوْا شَخْصًا مَقْتُولًا مَصْلُوبًا، فَهُمْ صَادِقُونَ فِي رُؤْيَتِهِمْ لِشَخْصٍ هَذِهِ صِفَتُهُ، وَلَوَقَعَ لَنَا الْعِلْمُ بِأَنَّهُمْ قَدْ رَأَوْا شَخْصًا قَدْ قُتِلَ وَصُلِبَ، فَأَمَّا أَنَّهُ الْمَسِيحُ أَوْ غَيْرُ الْمَسِيحِ فَلَمْ يَكُنْ يَقِينًا، لِأَنَّ اللَّهَ تَعَالَى قَادِرٌ عَلَى إحْدَاثِ شَخْصٍ مِثْلِ الْمَسِيحِ، فِي صُورَتِهِ وَهَيْئَتِهِ، فِي أَسْرَعَ مِنْ لَمْحِ الْبَصَرِ، وَظَنَّهُ الْقَاتِلُونَ وَاَلَّذِينَ رَأَوْهُ مَصْلُوبًا، بِأَنَّهُ الْمَسِيحُ، وَتَسْكُنُ نُفُوسُهُمْ إلَيْهِ، لِوُجُودِ الشَّبَهِ.
 
@@ -611,7 +613,7 @@ Cessâs, Mesîh haberine cevabını tamamlar: Nakledenler kalabalık olsa bile g
 
 وَأَمَّا الْمَجُوسُ: فَإِنَّ الَّذِي تَدَّعِيهِ فِي أَعْلَامِ زَرَادُشْتَ يَجْرِي مَجْرَى الْخُرَافَاتِ، الَّتِي تَتَحَدَّثُ بِهَا النِّسَاءُ وَالصِّبْيَانُ، وَإِنَّمَا أَكْثَرُ مَا يَعُدُّونَهُ لَهُ أَنَّهُ أَدْخَلَ قَوَائِمَ فَرَسٍ لِلْمَلِكِ فِي جَوْفِهِ، ثُمَّ أَخْرَجَهَا، وَعَادَ الْفَرَسُ صَحِيحًا كَمَا كَانَ، وَمَرْجِعُ هَذَا الْخَبَرِ عِنْدَهُمْ إلَى الْمَلِكِ وَقَوْمٍ مِنْ خَاصَّتِهِ، وَهَؤُلَاءِ يَجُوزُ عَلَيْهِمْ التَّوَاطُؤُ عَلَى الْكَذِبِ، وَأَنَّ مِنْ سِيَاسَةِ الْمَلِكِ لَمَّا اخْتَبَرَهُ فَرَأَى حِيلَتَهُ وَدَهَاءَهُ وَاطَأَهُ عَلَى الِاسْتِجَابَةِ لَهُ، عَلَى أَنْ يَكُونَ أَحَدَ أَرْكَانِ شَرَائِعِهِ الَّتِي يَدْعُو النَّاسَ إلَيْهَا لِلتَّدَيُّنِ بِطَاعَةِ الْمُلُوكِ، وَتَعْظِيمِ شَأْنِهِمْ، ثُمَّ أَخْبَرَ الْمَلِكُ قَوْمًا مِنْ خَاصَّتِهِ بِمَا ذُكِرَ مِنْ أَمْرِ الْفَرَسِ، فَتَلَقَّوْهُ وَانْتَشَرَ الْخَبَرُ بِهِ، ثُمَّ حَمَلَ النَّاسَ بِالسَّيْفِ عَلَى الدُّخُولِ فِي دِينِهِ، ثُمَّ طَالَتْ مُدَّتُهُ، وَنَشَأَ عَلَيْهِ الصَّغِيرُ، وَهَرِمَ عَلَيْهِ الْكَبِيرُ، وَأَلِفُوهُ وَاعْتَادُوهُ، ثُمَّ مَا زَالَ مَنْ يَنْتَحِلُ مِنْهُمْ الدِّينَ وَيَتَخَصَّصُ بِنَقْلِ الْأَخْبَارِ، وَيَزِيدُ فِيهِ، وَيُشِيعُهُ فِي الدَّهْمَاءِ، فَيَنْقُلُوهُ إرَادَةً مِنْهُمْ لِتَأْيِيدِ الدِّينِ، وَبِتَأْكِيدِ أَمْرِهِ، وَكَانَتْ الْعُلُومُ فِي زَمَنِ مُلُوكِ الْفَرَسِ مَقْصُورَةً عَلَى قَوْمٍ بِأَعْيَانِهِمْ، لَا يَدْخُلُ فِيهِ غَيْرُهُمْ، وَيَمْنَعُونَ مَنْ لَمْ يَكُنْ مِنْ أَهْلِهِ انْتِحَالُهُ، وَالنَّظَرُ فِيهِ، وَكَذَلِكَ الصِّنَاعَاتُ. وَكَانَتْ سَائِرُ النَّاسِ إنَّمَا يَأْخُذُونَ أَخْبَارَ زَرَادُشْتَ وَأَمْرَ الدِّينِ عَنْ قَوْمٍ بِأَعْيَانِهِمْ، يَجُوزُ عَلَيْهِمْ التَّوَاطُؤُ عَلَى الْكَذِبِ، فَلَمْ يَثْبُتْ بِأَخْبَارِهِمْ صِحَّةُ مَا أَخْبَرُوا عَنْهُ مِمَّا ادَّعَوْهُ.
 
-وَلَمَّا كَانَ قَوْلُ زَرَادُشْتَ: إنَّ لِلَّهِ ضِدًّا مُغَالِبًا فِي مُلْكِهِ، مَعَ مَا يُضِيفُونَ إلَيْهِ مِنْ الْأُمُورِ الْقَبِيحَةِ الْفَاحِشَةِ الَّتِي قَامَتْ أَدِلَّةُ الْعُقُولِ: إنَّ أَنْبِيَاءَ اللَّهِ تَعَالَى لَا يَعْتَقِدُونَهَا. عَلِمْنَا أَنَّهُ كَانَ كَذَّابًا مُخَرِّفًا، وَلَمْ يَكُنْ اللَّهُ تَعَالَى لِيُظْهِرَ الْمُعْجِزَاتِ عَلَى يَدَيْهِ.
+وَلَمَّا كَانَ قَوْلُ زَرَادُشْتَ: إنَّ لِلَّهِ ضِدًّا مُغَالِبًا فِي مُلْكِهِ، مَعَ مَا يُضِيفُونَ إلَيْهِ مِنْ الْأُمُورِ الْقَبِيحَةِ الْفَاحِشَةِ الَّتِي قَامَتْ أَدِلَّةُ الْعُقُولِ: أَنَّ أَنْبِيَاءَ اللَّهِ تَعَالَى لَا يَعْتَقِدُونَهَا. عَلِمْنَا أَنَّهُ كَانَ كَذَّابًا مُخَرِّفًا، وَلَمْ يَكُنْ اللَّهُ تَعَالَى لِيُظْهِرَ الْمُعْجِزَاتِ عَلَى يَدَيْهِ.
 ---
 Ayrıca, onun öldürülüp asılmasını nakledenlerin, benzerlerinin önceden anlaşması ve belirli bir şey hakkındaki haberde yalan uydurması mümkün olmayan bir topluluk olduğu sabit olsaydı bile, onların haberi [asılanın] Mesîh olduğunun bilgisini gerektirmezdi. Çünkü bu hususta durumlarının en ileri derecesi, öldürülmüş ve asılmış bir şahıs gördüklerini nakletmiş olmalarıdır. Onlar bu vasıfta bir şahsı görmelerinde doğru söylemektedirler; onların öldürülüp asılmış bir şahıs gördüklerine dair bize de bilgi hâsıl olurdu. Ama onun Mesîh mi yoksa Mesîh'ten başkası mı olduğu kesin değildi. Çünkü Allah Teâlâ, göz açıp kapayıncaya kadar kısa bir sürede, sûreti ve şekli Mesîh'e benzeyen bir şahıs yaratmaya kadirdir; onu öldürenler ve asılmış olarak görenler de benzerlik bulunduğu için onun Mesîh olduğunu zannederler ve gönülleri buna yatışır.
 
@@ -689,7 +691,7 @@ Denilirse ki: Yalan uydurmak bu haber verenlerin her biri için mümkün olduğu
 
 Ona denir ki: Bu iki yönden gerekmez:
 
-Birincisi: Bunun hükmü görünen âlemden (şâhid) alınır; yani insanların hâllerini sınamamıza göre âdette neyin mümkün, neyin mümkün olmadığından alınır. [Bu yolla] vasfettiğimiz toplulukların, âdetler olduğu gibi devam ederken, gördükleri belirli bir şey hakkında haber verdiklerinde yalan uydurmalarının imkânsız olduğunu gördük. [Bundan] bunun benzerinin ancak doğru olabileceğini ve haber verdikleri şeyin haber verdikleri gibi gerçekleştiğini anladık. Aynı illetten dolayı, onlardan her biri bir haberi tek başına verdiğinde ve ondan yalan meydana gelmesinin imkânsızlığına dair bir delil bulunmadığında, onun yalan söylemesini mümkün gördük. Böylece her iki hususta da görünen âlemin hâllerinin gerektirdiğine ve âdetin cereyan ettiği şeye başvurduk; ondan [âdetin] mümkün gördüğünü mümkün gördük, imkânsız kıldığını imkânsız saydık.[^okuma14]
+Birincisi: Bunun hükmü görünen âlemden (şâhid) alınır; yani insanların hâllerini sınamamıza göre âdette neyin mümkün, neyin mümkün olmadığından alınır. [Bu yolla] vasfettiğimiz toplulukların, âdetler olduğu gibi devam ederken, gördükleri belirli bir şey hakkında haber verdiklerinde yalan uydurmalarının imkânsız olduğunu gördük. [Bundan] bunun benzerinin ancak doğru olabileceğini ve haber verdikleri şeyin haber verdikleri gibi gerçekleştiğini anladık. Aynı illetten dolayı, onlardan her biri bir haberi tek başına verdiğinde ve ondan yalan meydana gelmesinin imkânsızlığına dair bir delil bulunmadığında, onun yalan söylemesini mümkün gördük. Böylece her iki hususta da görünen âlemin hâllerinin ve âdetin cereyanının gerektirdiğine başvurduk; ondan [âdetin] mümkün gördüğünü mümkün gördük, imkânsız kıldığını imkânsız saydık.[^okuma14]
 
 Diğer yön: Eğer bu hususta çokluğun hükmü azlığın hükmü gibi olsaydı, şu lâzım gelirdi: Bizden her birinin alfabenin harflerinden bir harfi söylemesi mümkündür ve bu [harfi] söylemesi kelâmın bir parçasıdır. [O hâlde] Kur'ân'ın her harfini tek tek söyleyebildiğine göre, ondan Kur'ân'ın nazmında ve tertibinde bir benzerini getirmesinin de mümkün olması gerekirdi. Yine İmruülkays'ın şiirindeki her kelimeyi söyleyebilen ve onu ilk defa kendiliğinden uydurabilen kimsenin, vezinleri, lafızları ve nazımlarıyla İmruülkays'ın kasidelerinin benzeri kasideler inşa etmesini de mümkün görmemiz gerekirdi.[^okuma15] Yine tek bir şey hakkında tahmin ve zan yoluyla haber veren kimsenin haber verdiği şey, haber verdiği gibi çıkabilir. [O hâlde] onun aklına gelen ve vehmettiği her şeyi zannedip haber vermesinin, sonra bunların hepsinde haber verdiği şeyin tesadüfen gerçekleşmesinin de mümkün görülmesi gerekirdi. Hâlbuki bunun bâtıl olduğu zarûrî olarak bilinmiştir. İşte bunun gibi, bizden her biri bir haberi tek başına verdiğinde onun yalan söylemesi mümkün olsa da, haberlerinde önceden anlaşmaları mümkün olmayan büyük topluluklardan bunun meydana gelmesi mümkün değildir.
 
@@ -743,7 +745,7 @@ Cessâs, tevâtürün ikinci kısmına geçer: doğruluğu zarûrî olarak deği
 :::
 :::
 
-[^okuma14]: Neşirde "وَخَبَرُ إنَّ الْعَادَةُ" şeklindedir; ibare bozuk görünüyor. "وَجَرَتْ بِهِ الْعَادَةُ" (âdetin cereyan ettiği şey) okumasıyla tercüme edilmiştir.
+[^okuma14]: Neşirde "وَخَبَرُ إنَّ الْعَادَةُ" şeklindedir; muhakkik, asıl nüshadaki kelimenin "خبربان" diye de okunabildiğini belirtir (III, 46, dn. 3). Noktalar değişince bu kelime "وَجَرَيَانُ الْعَادَةِ" (âdetin cereyanı) olur; Cessâs aynı sözü III, 57'de iki kez kullanır. Tercümede bu okuma esas alındı.
 
 [^okuma15]: Bu paragrafın neşirdeki metni yer yer bozuktur ("وَتَكَلُّمُهُ مِنْ عَرَضِ الْكَلَامِ", "لَوَجَبَ أَنْ يَكُونَ الْمُعْجَمُ الَّذِي يُمْكِنُهُ …", "وَيَنْتَبِهَ مُبْتَدِئًا بِهِ"). Tercüme, delilin açık olan genel akışına göre yapılmıştır: Tek tek mümkün olan şeyin toplu hâlde de mümkün olacağı varsayılırsa, harfleri söyleyebilen herkesin Kur'ân'ın, kelimeleri söyleyebilen herkesin İmruülkays'ın şiirinin benzerini getirebilmesi gerekirdi.
 
@@ -756,7 +758,7 @@ Cessâs, tevâtürün ikinci kısmına geçer: doğruluğu zarûrî olarak deği
 
 قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَمِنْ نَظَائِرِ الْمَسْحِ عَلَى الْخُفَّيْنِ مِنْ الْأَخْبَارِ: مَا رُوِيَ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -: فِي تَحْرِيمِ التَّفَاضُلِ فِي الْأَصْنَافِ السِّتَّةِ، وَمَا رُوِيَ عَنْهُ - عَلَيْهِ السَّلَامُ -: مِنْ «إبَاحَتِهِ مُتْعَةَ النِّسَاءِ، ثُمَّ حَظْرِهَا بَعْدَ الْإِبَاحَةِ» ، وَمِثْلُهُ أَخْبَارِ الرَّجْمِ، وَأَشْبَاهِ ذَلِكَ مِنْ الْأَخْبَارِ الَّتِي نَقَلَهَا عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - جَمَاعَةٌ يَمْتَنِعُ فِي مِثْلِهِمْ وُقُوعُ التَّوَاطُؤِ عَلَيْهِ، أَوْ وُقُوعُ السَّهْوِ وَالْغَلَطِ فِيهِ، فَنَعْلَمُ بِتَأَمُّلِنَا حَالَهَا أَنَّهَا صَحِيحَةٌ، وَلَا تُوجِبُ الْعِلْمَ الضَّرُورِيَّ؛ لِأَنَّا لَمْ نَتَأَمَّلْ حَالَ هَذِهِ الْأَخْبَارِ، وَلَمْ نَسْتَدِلَّ عَلَى صِحَّتِهَا، لِمَا وَقَعَ لَنَا الْعِلْمُ بِخَبَرِهَا.
 
-وَقَدْ كَانَ ابْنُ عَبَّاسٍ يُجِيزُ التَّفَاضُلَ فِي الْأَصْنَافِ السِّتَّةِ، وَيُعَارِضُ هَذَا الْخَبَرَ بِخَبَرِ أُسَامَةَ بْنِ زَيْدٍ: عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - أَنَّهُ قَالَ: «لَا رِبَا إلَّا فِي النَّسِيئَةِ» ثُمَّ لَمَّا تَأَمَّلَ وَتَوَاتَرَ عِنْدَهُ الْخَبَرُ بِهِ نَزَلَ عَنْ قَوْلِهِ، وَرَجَعَ إلَى تَحْرِيمِ التَّفَاضُلِ فِيهَا. وَقَدْ قَالَ عِيسَى فِي كِتَابِهِ (فِي الرَّدِّ) عَلَى الْمَرِيسِيِّ لَا يَخْلُو الْحَدِيثُ مِنْ ثَلَاثَةِ أَوْجُهٍ: يَضِلُّ تَارِكُهُ، وَيَأْثَمُ، وَيُشْهَدُ عَلَيْهِ بِالْبِدْعَةِ وَالْخَطَأِ.
+وَقَدْ كَانَ ابْنُ عَبَّاسٍ يُجِيزُ التَّفَاضُلَ فِي الْأَصْنَافِ السِّتَّةِ، وَيُعَارِضُ هَذَا الْخَبَرَ بِخَبَرِ أُسَامَةَ بْنِ زَيْدٍ: عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ - أَنَّهُ قَالَ: «لَا رِبَا إلَّا فِي النَّسِيئَةِ» ثُمَّ لَمَّا تَأَمَّلَ حَالَهُ وَتَوَاتَرَ عِنْدَهُ الْخَبَرُ بِهِ نَزَلَ عَنْ قَوْلِهِ، وَرَجَعَ إلَى تَحْرِيمِ التَّفَاضُلِ فِيهَا. وَقَدْ قَالَ عِيسَى فِي كِتَابِهِ (فِي الرَّدِّ) عَلَى الْمَرِيسِيِّ لَا يَخْلُو الْحَدِيثُ مِنْ ثَلَاثَةِ أَوْجُهٍ: يَضِلُّ تَارِكُهُ، وَيَأْثَمُ، وَيُشْهَدُ عَلَيْهِ بِالْبِدْعَةِ وَالْخَطَأِ.
 
 وَذَلِكَ مِثْلُ الرَّجْمِ يَرُدُّهُ قَوْمٌ بِقَوْلِهِ تَعَالَى: {ayet:24:2@1-8} قَالُوا: لِأَنَّهُ لَمْ يَتَوَاتَرْ بِهِ الْخَبَرُ كَمَا تَوَاتَرَ بِالصَّلَاةِ وَالصِّيَامِ، وَلَا يَكْفُرُونَ لِأَنَّهُمْ لَمْ يَرُدُّوا عَلَى اللَّهِ وَلَا عَلَى رَسُولِهِ، وَإِنَّمَا خَالَفُوا النَّاقِلِينَ، فَأَخْطَئُوا فِي التَّأْوِيلِ، وَعَارَضُوا بِظَاهِرِ الْكِتَابِ.
 
@@ -774,7 +776,7 @@ Bu babın başında Îsâ b. Ebân'dan {rh} şunu nakletmiştik: Ona göre müte
 
 Ebû Bekir {rh} dedi ki: Haberlerden mestler üzerine meshin benzerleri şunlardır: Peygamber'den {sav} altı sınıf [malda] fazlalığın [yani ribânın] haram kılınması hakkında rivayet edilen; yine ondan {sav} "kadınlarla mut'ayı mubah kılması, mubah kıldıktan sonra da yasaklaması" hakkında rivayet edilen; recm haberleri ve bunlara benzeyen başka haberler. Bu haberleri Peygamber'den {sav}, benzerlerinin önceden anlaşması ya da yanılıp hata etmesi imkânsız olan bir topluluk nakletmiştir. Bunların durumunu düşünmemizle sahih olduklarını biliriz; ama zarûrî bilgi gerektirmezler. Çünkü bu haberlerin durumunu düşünmeseydik ve doğruluklarına istidlâl etmeseydik, haberleriyle bize bilgi hâsıl olmazdı.[^okuma16]
 
-İbn Abbâs (ö. 68/687) altı sınıfta fazlalığı câiz görür ve bu habere Üsâme b. Zeyd'in (ö. 54/674) Peygamber'den {sav} rivayet ettiği "Ribâ ancak veresiyededir" [Buhârî, no. 2179; Müslim, no. 1596] haberiyle karşı çıkardı. Sonra düşünüp haber onun nezdinde tevâtür derecesine ulaşınca görüşünden vazgeçti ve bunlarda fazlalığın haram olduğu görüşüne döndü. Îsâ, el-Merîsî'ye reddiyesinde şöyle demiştir: Hadis üç vecihten hâlî değildir: [Birincisi:] Onu terk eden sapıklığa düşer, günahkâr olur ve aleyhine bid'at ve hata ile hükmedilir.
+İbn Abbâs (ö. 68/687) altı sınıfta fazlalığı câiz görür ve bu habere Üsâme b. Zeyd'in (ö. 54/674) Peygamber'den {sav} rivayet ettiği "Ribâ ancak veresiyededir" [Buhârî, no. 2179; Müslim, no. 1596] haberiyle karşı çıkardı. Sonra [bu haberin] durumunu düşününce[^okuma101] ve haber onun nezdinde tevâtür derecesine ulaşınca görüşünden vazgeçti ve bunlarda fazlalığın haram olduğu görüşüne döndü. Îsâ, el-Merîsî'ye reddiyesinde şöyle demiştir: Hadis üç vecihten hâlî değildir: [Birincisi:] Onu terk eden sapıklığa düşer, günahkâr olur ve aleyhine bid'at ve hata ile hükmedilir.
 
 Bu, recm gibidir. Bir topluluk onu Allah Teâlâ'nın "Zina eden kadın ve zina eden erkekten her birine yüz değnek vurun" [Nûr 24/2] sözüyle reddeder. Derler ki: Çünkü onun hakkında haber, namaz ve oruç hakkında tevâtür derecesine ulaştığı gibi tevâtür derecesine ulaşmamıştır. [Bunlar] tekfir edilmezler; çünkü Allah'ı da Resûlü'nü de reddetmiş değillerdir; yalnızca nakledenlere muhalefet etmiş, tevilde hata etmiş ve Kitab'ın zâhiriyle karşı çıkmışlardır.
 
@@ -795,7 +797,7 @@ Cessâs, taksiminde mütevâtirin ikinci kısmı olarak andığı "doğruluğu i
 1. **Ebû Yûsuf'un sözü:** Kerhî, Ebû Yûsuf'tan şunu naklederdi: Kur'ân'ın sünnetle neshi ancak, mestler üzerine mesh haberi gibi bilgi gerektiren mütevâtir haberle câizdir. Cessâs'a göre bu söz, istidlâlle bilinen bir mütevâtirin varlığını gösterir; çünkü meshin sübûtu hakkında kimse zarûrî bilgi iddia edemez.
 2. **Îsâ'nın görüşü hatırlatılır:** Ona göre mütevâtir yalnız zarûrî bilgi gerektirendir.
 3. **Örnekler:** Altı sınıfta fazlalığın haramlığı, mut'aya izin verilip sonra yasaklanması, recm haberleri ve benzerleri. Bunları önceden anlaşması, yanılması ya da hata etmesi imkânsız bir topluluk nakletmiştir. Durumlarını düşünerek sahih olduklarını biliriz; düşünmeseydik ve istidlâl etmeseydik bize bilgi hâsıl olmazdı.
-4. **İbn Abbâs örneği:** İbn Abbâs altı sınıfta fazlalığı câiz görür, onu haram kılan habere de Üsâme'nin "Ribâ ancak veresiyededir" haberiyle karşı çıkardı. Düşünüp haber onun nezdinde tevâtür derecesine ulaşınca görüşünden döndü.
+4. **İbn Abbâs örneği:** İbn Abbâs altı sınıfta fazlalığı câiz görür, onu haram kılan habere de Üsâme'nin "Ribâ ancak veresiyededir" haberiyle karşı çıkardı. Haberin durumunu düşününce ve haber onun nezdinde tevâtür derecesine ulaşınca görüşünden döndü.
 5. **Îsâ'nın birinci mertebesi:** Terk eden sapıklığa düşer, günahkâr olur, aleyhine bid'at ve hata ile hükmedilir; örneği recm haberidir. Onu Nûr 24/2 âyetiyle reddedenler tekfir edilmez; çünkü Allah'ı ve Resûlü'nü reddetmemiş, nakledenlere muhalefet etmiş ve tevilde hata etmişlerdir.
 6. **İkinci mertebe:** Muhalefet edenin hata ettiğine hükmedilir ve onun için günahtan korkulur, ama sapıklığına hükmedilmez. Örnekleri sarf ve mesh haberleridir; İbn Abbâs sarfa, İbn Abbâs, Âişe ve Ebû Hüreyre de meshe muhalefet etmiştir. Şahit ve yemin haberi ile kasâme de bu mertebede anılır; ama burada günahından korkulan, habere muhalefet eden değil onu esas alandır, çünkü ikisi de Kitab'a aykırı bulunur.
 7. **Üçüncü mertebe:** Nâsihi bilinmeyen, ümmetin onunla amelde ihtilaf ettiği ve tevile ihtimali olan muhtelif haberler. Örnekler: hayzın en azı ve en çoğu, "Eğer onun kardeşleri varsa" [Nisâ 4/11] âyetindeki kardeşlerin sayısı, namazın kısaltıldığı yolculuğun miktarı. Bunların yolu içtihaddır; hata eden günahkâr olmaz.
@@ -831,6 +833,8 @@ Cessâs, tevâtürün gerçekleşmesi için belirli bir sayının şart olup olm
 
 [^okuma95]: Neşirde "الْعِلْمُ بِوُجُوبِ هَذِهِ الْأَخْبَارِ" (bu haberlerin vücûbunun bilgisi) şeklindedir. Paragrafın başındaki "مَنَازِلِ مُوجِبِ الْأَخْبَارِ" (haberlerin gerektirdiği hükmün mertebeleri) sözüne göre "بِمُوجَبِ هَذِهِ الْأَخْبَارِ" okumasıyla tercüme edilmiştir.
 
+[^okuma101]: "حَالَهُ" (durumunu) kelimesi Şâmile nüshasında yoktur; basılı neşre göre eklendi (III, 48).
+
 ::: paralel Tevâtürde Sayı Meselesi | القسم الثاني من قسمي التواتر وهو ما يعلم صحته بالاستدلال | Cessâs, *el-Fusûl fi'l-usûl*, III, 50–52 (Şâmile neşri, kitap nr. 676)
 وَقَدْ قَالَ بَعْضُ أَهْلِ الْعِلْمِ: إنَّ مِمَّا يُعْلَمُ صِحَّتُهُ مِنْ الْأَخْبَارِ مِنْ جِهَةِ مَا لَا يَجُوزُ فِيهِ اتِّفَاقُ الْجَمَاعَةِ الْكَثِيرَةِ عَلَى اخْتِرَاعِ الْكَذِبِ فِيهِ، كَإِخْبَارِ أَهْلِ بَلَدٍ بِخَبَرِ كُلِّ وَاحِدٍ عَنْ نَفْسِهِ: أَنَّهُ يَعْتَقِدُ الْإِسْلَامَ، وَكَإِخْبَارِ جَمَاعَةٍ كَثِيرَةٍ بِخَبَرِ كُلٍّ عَنْ نَفْسِهِ: أَنَّهُ يَعْتَقِدُ النَّصْرَانِيَّةَ، فَإِنَّ هَذَا وَنَحْوَهُ (إذَا أَدْلَى) الْمُخْبِرُونَ بِهِ فَصَارُوا بِحَيْثُ لَا يَتَّفِقُ مِنْهُمْ كِتْمَانُ خِلَافِ مَا أَظْهَرُوهُ، دَلَّ ذَلِكَ عَلَى اشْتِمَالِ خَبَرِهِمْ عَلَى جَمَاعَةٍ قَدْ صَدَقُوا فِيمَا أَخْبَرُوا بِهِ عَنْ أَنْفُسِهِمْ. وَمِنْ نَحْوِ ذَلِكَ مَا رَوَتْهُ الرُّوَاةُ مِنْ أَخْبَارِ الْآحَادِ، كُلٌّ يُخْبِرُ بِخَبَرٍ غَيْرِ مَا يُخْبِرُ بِهِ الْآخَرُ، فَعُلِمَ أَنَّ جَمَاعَتَهُمْ غَيْرُ كَاذِبَةٍ، وَكُلُّ شَيْءٍ أَخْبَرَ بِهِ كُلُّ وَاحِدٍ مِنْهُمْ، وَنَعْلَمُ أَنَّ هَذِهِ الْجَمَاعَةَ قَدْ اشْتَمَلَتْ فِيمَا أَخْبَرَتْ بِهِ عَلَى صِدْقٍ، وَإِنْ لَمْ يَتَمَيَّزْ لَنَا صِدْقُ الصَّادِقِ مِنْهُمْ مِنْ غَيْرِهِ، فَهَذَا ضَرْبٌ مِنْ التَّوَاتُرِ الَّذِي يُعْلَمُ مُخْبَرُهُ بِالِاسْتِدْلَالِ، وَلَمْ يَجِدْ أَصْحَابُنَا فِيمَنْ يَتَوَاتَرُ بِهِمْ الْخَبَرُ عَدَدًا.
 
@@ -858,7 +862,7 @@ Cessâs, tevâtürün gerçekleşmesi için belirli bir sayının şart olup olm
 
 وَقَالَ آخَرُونَ مِنْهُمْ: لَيْسَ يَمْتَنِعُ أَنْ يَكُونَ الْعِلْمُ وَاقِعًا عِنْدَ خَبَرِ الْخَمْسَةِ وَمَنْ فَوْقَهُمْ، بِخَبَرِ أَرْبَعَةٍ مِنْهُمْ فَمَنْ دُونَهُمْ، وَأَنْ يَكُونَ الصَّادِقُ فِي خَبَرِهِ وَاحِدًا مِنْهُمْ، وَالْبَاقُونَ أَخْبَرُوا عَنْ غَيْرِ يَقِينٍ، وَلَا مُشَاهَدَةٍ، وَمَعَ ذَلِكَ فَغَيْرُ جَائِزٍ وُقُوعُ الْعِلْمِ بِقَوْلِ ذَلِكَ الْوَاحِدِ لَوْ انْفَرَدَ، لِأَنَّ اللَّهَ تَعَالَى إنَّمَا أَجْرَى الْعَادَةَ بِأَنْ يُجْعَلَ الْعِلْمُ فِي قُلُوبِنَا عِنْدَ إخْبَارِ الْجَمَاعَةِ الَّتِي وَصَفْنَا أَمْرَهَا، وَلَيْسَ الْمُخْبِرُ هُوَ الْمُوجِبُ لِلْعِلْمِ بِخَبَرِهِ، فَيُعْتَبَرُ كَوْنُ الْجَمَاعَةِ صَادِقِينَ فِي خَبَرِهِمْ.
 
-قَالُوا: وَإِذَا كَانَ كَذَلِكَ لَمْ يَمْتَنِعْ وُقُوعُ الْعِلْمِ بِمُخْبِرِ بَعْضِ الْجَمَاعَةِ الْمُخْبِرِينَ، وَإِنْ كَانُوا أَرْبَعَةً وَأَقَلَّ مِنْهُمْ، بَعْدَ أَنْ يَكُونَ الْمُخْبِرُونَ أَكْثَرَ مِنْ أَرْبَعَةٍ.
+قَالُوا: وَإِذَا كَانَ كَذَلِكَ لَمْ يَمْتَنِعْ وُقُوعُ الْعِلْمِ بِخَبَرِ بَعْضِ الْجَمَاعَةِ الْمُخْبِرِينَ، وَإِنْ كَانُوا أَرْبَعَةً وَأَقَلَّ مِنْهُمْ، بَعْدَ أَنْ يَكُونَ الْمُخْبِرُونَ أَكْثَرَ مِنْ أَرْبَعَةٍ.
 ---
 İlim ehlinden bazıları şöyle demiştir: Doğruluğu, büyük bir topluluğun onda yalan uydurma üzerinde tesadüfen birleşmesi mümkün olmadığı için bilinen haberler de vardır. Bir belde halkından her birinin kendisi hakkında İslâm'a inandığını ya da büyük bir topluluktan her birinin kendisi hakkında Hristiyanlığa inandığını haber vermesi böyledir. Bu ve benzerlerini haber verenler, açığa vurdukları şeyin aksini gizlemekte birleşemeyecekleri [bir sayıya] ulaşırlarsa, bu durum şunu gösterir: Onların haberi, kendileri hakkında doğru söylemiş bir topluluğu kapsamaktadır. Râvilerin rivayet ettiği âhâd haberler de bunun gibidir: Her biri diğerinin haber verdiğinden başka bir haber verir; ama topluluğun, her birinin haber verdiği şeylerin hepsinde birden yalancı olmadığı bilinir.[^okuma55] Bu topluluğun haber verdiği şeyde bir doğruluğun bulunduğunu biliriz; onlardan doğru söyleyenin doğruluğu bize diğerlerinden ayırt edilmese de. İşte bu, haber verilen şeyi istidlâlle bilinen tevâtürün bir çeşididir. Ashâbımız, haberin kendileriyle tevâtür derecesine ulaştığı kimseler için bir sayı sınırı koymamışlardır.[^okuma18]
 
@@ -886,7 +890,7 @@ Onlardan bazıları şöyle demiştir: Sayıları dörtten fazla olan bir toplul
 
 Onlardan diğerleri ise şöyle demiştir: Beş ve daha fazla kişinin haberi sırasında bilginin, onlardan dört ya da daha az kişinin haberiyle hâsıl olması imkânsız değildir; onlardan doğru söyleyenin bir kişi olması, geri kalanların ise kesinlik ve görme olmaksızın haber vermiş olmaları da [imkânsız değildir]. Bununla birlikte o bir kişi tek başına kalsaydı, onun sözüyle bilginin hâsıl olması mümkün olmazdı. Çünkü Allah Teâlâ âdeti, ancak durumunu vasfettiğimiz topluluğun haber vermesi sırasında kalplerimizde bilgiyi yaratması üzerine cârî kılmıştır. Haber veren, haberiyle bilgiyi gerektiren değildir ki topluluğun haberlerinde doğru söylemesi şart koşulsun.
 
-Dediler ki: Durum böyle olunca, haber verenler dörtten fazla olduktan sonra, haber veren topluluğun bir kısmının, dört ya da daha az olsalar bile, haber verdiği şeyin bilgisinin hâsıl olması imkânsız değildir.
+Dediler ki: Durum böyle olunca, haber verenler dörtten fazla olduktan sonra, haber veren topluluğun bir kısmının haberiyle, bunlar dört ya da daha az olsalar bile, bilginin hâsıl olması imkânsız değildir.[^okuma102]
 :::
 
 ::: izah Tevâtürde Sayı Meselesi ve Zina Şahitleri Delili
@@ -936,6 +940,8 @@ Cessâs, haberde bilgi gerektiren belirli bir sayının bulunmadığını kendi 
 [^okuma52]: Neşirde "فَغَيْرُ جَائِزٍ أَنْ يَكُونَ الْعِلْمُ وَاقِعًا بِخَبَرِ أَكْثَرَ مِنْ أَرْبَعَةٍ" şeklindedir; harfiyen görüşün tersini söyler. Bir sonraki paragrafta karşı görüştekiler "dört ya da daha az" dediği için "[إلَّا] بِخَبَرِ" okumasıyla tercüme edilmiştir.
 
 [^okuma55]: Neşirde "وَكُلُّ شَيْءٍ أَخْبَرَ بِهِ" şeklindedir; "[فِي] كُلِّ شَيْءٍ" okumasıyla tercüme edilmiştir.
+
+[^okuma102]: Şâmile nüshasındaki "بِمُخْبِرِ" basılı neşre göre "بِخَبَرِ" (haberiyle) diye düzeltildi (III, 52).
 
 ::: paralel Haberde Sayı Sınırı Yoktur; Tek Kişinin Haberi Zarûrî Bilgi Vermez | القسم الثاني من قسمي التواتر وهو ما يعلم صحته بالاستدلال | Cessâs, *el-Fusûl fi'l-usûl*, III, 53–55 (Şâmile neşri, kitap nr. 676)
 قَالَ أَبُو بَكْرٍ: وَلَيْسَ لِمَا يَقَعُ الْعِلْمُ بِهِ مِنْ الْأَخْبَارِ عَدَدٌ مَعْلُومٌ مِنْ الْمُخْبِرِينَ عِنْدَنَا، إلَّا أَنَّا قَدْ تَيَقَّنَّا: أَنَّ الْقَلِيلَ لَا يَقَعُ الْعِلْمُ بِخَبَرِهِمْ، وَيَقَعُ بِخَبَرِ الْكَثِيرِ، إذَا جَاءُوا مُتَفَرِّقِينَ، لَا يَجُوزُ عَلَيْهِمْ التَّوَاطُؤُ فِي مَجْرَى الْعَادَةِ، وَلَيْسَ يَمْتَنِعُ أَنْ يَقَعَ الْعِلْمُ فِي بَعْضِ الْأَحْوَالِ بِخَبَرِ جَمَاعَةٍ، وَلَا يَقَعُ بِخَبَرِ مِثْلِهِمْ فِي حَالٍ أُخْرَى، حَتَّى يَكُونُوا أَكْثَرَ، عَلَى حَسَبِ مَا يُصَادِفُ خَبَرَهُمْ مِنْ الْأَحْوَالِ، وَقَدْ عَلِمْنَا يَقِينًا: أَنَّهُ لَا يَقَعُ الْعِلْمُ بِخَبَرِ الْوَاحِدِ وَالِاثْنَيْنِ وَنَحْوِهِمَا، إذَا لَمْ تَقُمْ الدَّلَالَةُ عَلَى صِدْقِهِمْ مِنْ غَيْرِ جِهَةِ خَبَرِهِمْ، لِأَنَّا لَمَّا امْتَحَنَّا أَحْوَالَ النَّاسِ لَمْ نَرَ الْعَدَدَ الْقَلِيلَ يُوجِبُ خَبَرُهُمْ الْعِلْمَ، وَالْكَثِيرُ يُوجِبُهُ، إذَا كَانُوا بِالْوَصْفِ الَّذِي ذَكَرْنَا، وَمَا كَانَ مِنْ الْأُمُورِ مَحْمُولًا عَلَى الْعَادَةِ، فَلَا سَبِيلَ إلَى تَحْدِيدِهِ، وَإِيجَابُ الْفَصْلِ بَيْنَهُ وَبَيْنَ مَا عَدَاهُ بِأَقَلِّ الْقَلِيلِ.
@@ -1206,11 +1212,11 @@ Cessâs, haberin doğruluğunun ancak masumun sözüyle bilinebileceğini söyle
 
 [^okuma23]: Neşirde "أَبَا الْعِيرِ" şeklindedir. Mütevekkil devrinde şaklabanlığıyla tanınan Ebü'l-Iber (ö. 250/864; أبو العبر) kastediliyor olabilir; tercümede neşirdeki yazım korunmuştur.
 
-[^okuma70]: Neşirde "جَوَّزُوا" (mümkün gördüler) diye harekelenmiştir; bağlama göre "جَوِّزُوا" (mümkün görün) okumasıyla tercüme edildi.
+[^okuma70]: Şâmile nüshasında "جَوَّزُوا" (mümkün gördüler) diye harekelenmiştir; bağlama göre "جَوِّزُوا" (mümkün görün) okumasıyla tercüme edildi.
 
 [^okuma24]: Neşirde "إذْ لَيْسَ فِي اقْتِصَارِهِ بِالْبَقَاءِ بِهِ عَلَى الِاثْنَيْ عَشْرَ" şeklindedir; ibare bozuk görünmektedir. On iki nakîbe işaret ettiği için "النُّقَبَاءِ" okumasıyla tercüme edildi (bk. Mâide 5/12). Yirmi kişi Enfâl 8/65'e, yetmiş kişi A'râf 7/155'e telmihtir.
 
-[^okuma26]: Neşirde "عِلْمًا لِلْيَقِينِ" şeklindedir; bağlama uygun olarak "عَلَمًا" (alâmet) okumasıyla tercüme edildi.
+[^okuma26]: Şâmile nüshasında "عِلْمًا لِلْيَقِينِ" diye harekelenmiştir; bağlama uygun olarak "عَلَمًا" (alâmet) okumasıyla tercüme edildi.
 
 [^okuma25]: Neşirde "تَكُونُ أَقَاوِيلُهُمْ" şeklindedir; ibare bozuk görünmektedir. "بِكَوْنِ أَوَائِلِهِمْ" okumasıyla tercüme edildi; "مُلْكِ الْكَفَرَةِ" de "مِلَلِ الْكَفَرَةِ" (kâfir milletler) olarak anlaşıldı. Parantez içindeki "لَا" ve "مِنْ أَخْبَارِهِمْ" neşirde muhakkikin eklemesidir.
 
@@ -1348,7 +1354,7 @@ Cessâs, saydığı türlere örnekler verir: Peygamber'in {sav} ve Kur'ân'ın 
 
 وَأَمَّا نُزُولُ الْقُرْآنِ بِتَصْدِيقِ مُخْبِرٍ فِي خَبَرِهِ، نَحْوُ مَا رُوِيَ: أَنَّ «زَيْدَ بْنَ أَرْقَمَ ذَكَرَ لِلنَّبِيِّ - عَلَيْهِ السَّلَامُ - فِي غَزَاةِ بَنِي الْمُصْطَلِقِ أَنَّ عَبْدَ اللَّهِ بْنَ أُبَيِّ ابْنَ سَلُولَ قَدْ دَفَعَ بَيْنَ قَوْمٍ مِنْ الْأَنْصَارِ وَبَعْضِ الْمُهَاجِرِينَ كَلَامًا، قَالَ: لَئِنْ رَجَعْنَا إلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ، فَجَاءَ عَبْدُ اللَّهِ بْنُ أُبَيِّ وَحَلَفَ لِلنَّبِيِّ - عَلَيْهِ السَّلَامُ -: أَنَّهُ مَا قَالَهُ، فَأَنْزَلَ اللَّهُ تَعَالَى: {ayet:63:8@1-9} فَقَالَ النَّبِيُّ - عَلَيْهِ السَّلَامُ - لِزَيْدِ بْنِ أَرْقَمَ بَعْدَ نُزُولِ هَذِهِ الْآيَةِ: إنَّ اللَّهَ صَدَّقَك» أَوْ نَحْوَ هَذَا مِنْ الْقَوْلِ.
 
-وَأَمَّا: إخْبَارُ مَنْ أَخْبَرَ بِخَبَرٍ يُحِيلُهُ عَلَى قِصَّةٍ مَشْهُورَةٍ بِحَضْرَةِ جَمَاعَاتٍ كَثِيرَةٍ فَيَبْلُغُ ذَلِكَ الْجَمَاعَةَ فَلَا تُنْكِرُهُ، أَوْ يَذْكُرُهُ لِحَضْرَتِهَا فَلَا تَكْرَهُ، فَيُوجِبُ ذَلِكَ الْعِلْمَ بِصِدْقِ الْمُخْبِرِ: فَنَحْوُ مَا رُوِيَ عَنْ الصَّحَابَةِ فِي كَثِيرٍ مِنْ مُعْجِزَاتِ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَسِيَرِهِ، وَسُنَنِهِ وَأَحْكَامِهِ، مِمَّا لَا يُشَكُّ فِي أَنَّ الرِّوَايَةَ بِهِ كَانَتْ شَائِعَةً مُسْتَفِيضَةً، يُحِيلُونَهَا عَلَى مَغَازِي رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِحَضْرَةِ الْجَمَاعَاتِ الْعَظِيمَةِ، فَلَمْ يُنْكِرْهُ وَلَمْ يَرُدَّهُ، فَيَكُونُ ذَلِكَ بِمَنْزِلَةِ رِوَايَةِ الْجَمَاعَةِ لِذَلِكَ الْإِخْبَارِ بِهِ، إذْ غَيْرُ جَائِزٍ فِي الْعَادَةِ عَلَى الْجَمَاعَةِ تَسْلِيمُ مِثْلِهِ، وَتَرْكُ النَّكِيرِ عَلَى قَائِلِهِ، إذَا لَمْ يَكُونُوا عَالِمِينَ بِحَقِيقَتِهِ، عَلَى نَحْوِ مَا بَيَّنَّا فِيمَا تَقَدَّمَ.
+وَأَمَّا: إخْبَارُ مَنْ أَخْبَرَ بِخَبَرٍ يُحِيلُهُ عَلَى قِصَّةٍ مَشْهُورَةٍ بِحَضْرَةِ جَمَاعَاتٍ كَثِيرَةٍ فَيَبْلُغُ ذَلِكَ الْجَمَاعَةَ فَلَا تُنْكِرُهُ، أَوْ يَذْكُرُهُ لِحَضْرَتِهَا فَلَا تُنْكِرُهُ، فَيُوجِبُ ذَلِكَ الْعِلْمَ بِصِدْقِ الْمُخْبِرِ: فَنَحْوُ مَا رُوِيَ عَنْ الصَّحَابَةِ فِي كَثِيرٍ مِنْ مُعْجِزَاتِ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَسِيَرِهِ، وَسُنَنِهِ وَأَحْكَامِهِ، مِمَّا لَا يُشَكُّ فِي أَنَّ الرِّوَايَةَ بِهِ كَانَتْ شَائِعَةً مُسْتَفِيضَةً، يُحِيلُونَهَا عَلَى مَغَازِي رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِحَضْرَةِ الْجَمَاعَاتِ الْعَظِيمَةِ، فَلَمْ يُنْكِرْهُ وَلَمْ يَرُدَّهُ، فَيَكُونُ ذَلِكَ بِمَنْزِلَةِ رِوَايَةِ الْجَمَاعَةِ لِذَلِكَ الْإِخْبَارِ بِهِ، إذْ غَيْرُ جَائِزٍ فِي الْعَادَةِ عَلَى الْجَمَاعَةِ تَسْلِيمُ مِثْلِهِ، وَتَرْكُ النَّكِيرِ عَلَى قَائِلِهِ، إذَا لَمْ يَكُونُوا عَالِمِينَ بِحَقِيقَتِهِ، عَلَى نَحْوِ مَا بَيَّنَّا فِيمَا تَقَدَّمَ.
 
 وَكَمَا لَا يَجُوزُ مِنْهَا: الْإِخْبَارُ بِالْكَذِبِ، كَذَلِكَ لَا يَجُوزُ مِنْهَا: الْإِقْرَارُ عَلَيْهِ، مَعَ الْعِلْمِ بِأَنَّهُ كَذِبٌ، لِأَنَّ الْعَادَةَ الَّتِي مَنَعَتْ وُقُوعَ الْإِخْبَارِ مِنْهَا بِشَيْءٍ لَا أَصْلَ لَهُ - هِيَ الْمَانِعَةُ مِنْ إقْرَارِهَا مَنْ يَدَّعِي مُشَاهَدَةَ أَمْرٍ لَا يَفْقَهُونَهُ عَلَى دَعْوَاهُ وَخَبَرِهِ، وَالْعِلْمُ الْوَاقِعُ فِي هَذَا الْوَجْهِ اكْتِسَابٌ لَيْسَ بِضَرُورَةٍ، لِأَنَّهُ مَبْنِيٌّ عَلَى مَا ذَكَرْنَا مِنْ الِاسْتِدْلَالِ بِمَا وَصَفْنَا.
 
@@ -1360,7 +1366,7 @@ Cessâs, saydığı türlere örnekler verir: Peygamber'in {sav} ve Kur'ân'ın 
 
 فَإِنْ قَالَ قَائِلٌ: مَا أَنْكَرْت أَنْ يَكُونَ مُسَاعَدَةُ الِاتِّفَاقِ لِحُكْمِ الْخَبَرِ الَّذِي وَصَفْتُمْ دَلِيلًا عَلَى صِحَّتِهِ، وَأَنَّهُ مَعَ ذَلِكَ جَائِزٌ أَنْ يَكُونَ الرَّاوِي لَهُ غَالِطًا، وَيَكُونَ حُكْمُهُ مَعَ ذَلِكَ ثَابِتًا مِنْ طَرِيقِ الْإِجْمَاعِ لَا مِنْ طَرِيقِ الْخَبَرِ.
 
-قِيلَ لَهُ: لَا يَجِبُ ذَلِكَ، مِنْ قِبَلِ أَنَّهُ مَعْلُومٌ فِي عَامَّةِ الْأَخْبَارِ الَّتِي وَصْفُهَا مَا ذَكَرْنَا، أَنَّ فُقَهَاءَ السَّلَفِ وَمَنْ بَعْدَهُمْ: إنَّمَا صَارُوا إلَى حُكْمِهَا حِينَ سَمِعُوا وَبَلَغَهُمْ أَمْرُهَا، وَأَنَّهُمْ كَانُوا يَحْتَجُّونَ بِهَا، وَيُجِيزُونَ عَنْ أَنْفُسِهِمْ أَنَّهُمْ سَلَّمُوا لَهَا وَاتَّبَعُوهَا، فَقَوْلُ الْقَائِلِ: إنَّهُمْ أَجْمَعُوا مِنْ غَيْرِ جِهَةِ الْخَبَرِ الَّذِي وَصَفْنَا أَمْرَهُ، مَعَ مَا اتَّصَلَ بِنَا مِنْ تَسْلِيمِهِمْ، فَحُكْمُهُ خَطَأٌ، خَطَأٌ لَا مَعْنَى لَهُ.
+قِيلَ لَهُ: لَا يَجِبُ ذَلِكَ، مِنْ قِبَلِ أَنَّهُ مَعْلُومٌ فِي عَامَّةِ الْأَخْبَارِ الَّتِي وَصْفُهَا مَا ذَكَرْنَا، أَنَّ فُقَهَاءَ السَّلَفِ وَمَنْ بَعْدَهُمْ: إنَّمَا صَارُوا إلَى حُكْمِهَا حِينَ سَمِعُوا وَبَلَغَهُمْ أَمْرُهَا، وَأَنَّهُمْ كَانُوا يَحْتَجُّونَ بِهَا، وَيُجِيزُونَ عَنْ أَنْفُسِهِمْ إنَّهُمْ سَلَّمُوا لَهَا وَاتَّبَعُوهَا، فَقَوْلُ الْقَائِلِ: إنَّهُمْ أَجْمَعُوا مِنْ غَيْرِ جِهَةِ الْخَبَرِ الَّذِي وَصَفْنَا أَمْرَهُ، مَعَ مَا اتَّصَلَ بِنَا مِنْ تَسْلِيمِهِمْ، فَحُكْمُهُ خَطَأٌ، خَطَأٌ لَا مَعْنَى لَهُ.
 
 قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: فَهَذِهِ جُمْلَةٌ كَافِيَةٌ إنْ شَاءَ اللَّهُ فِي بَيَانِ أَخْبَارِ الْآحَادِ الْمُوجِبَةِ لِلْعِلْمِ بِمَا يَصْحَبُهَا مِنْ الدَّلَائِلِ.
 ---
@@ -1370,7 +1376,7 @@ Bu olaydan başka olarak da şöyle rivayet edilmiştir: "Peygamber {sav} hutbe 
 
 Kur'ân'ın bir haber vereni haberinde tasdik ederek inmesine gelince, bu şu rivayet gibidir: "Zeyd b. Erkam (ö. 66/685 ya da 68/687), Benî Mustalik gazvesinde Peygamber'e {sav}, Abdullah b. Übey b. Selûl'ün (ö. 9/631) Ensâr'dan bir toplulukla bazı muhacirler arasında bir söz ortaya attığını ve 'Andolsun, Medine'ye dönersek, en güçlü olan en zayıf olanı oradan çıkaracaktır' dediğini anlattı. Abdullah b. Übey gelip Peygamber'e {sav} bunu söylemediğine yemin etti. Bunun üzerine Allah Teâlâ şu âyeti indirdi: 'Diyorlar ki: Andolsun, Medine'ye dönersek, en güçlü olan en zayıf olanı oradan çıkaracaktır.' [Münâfikûn 63/8] Bu âyet indikten sonra Peygamber {sav} Zeyd b. Erkam'a 'Allah seni tasdik etti' buyurdu"; ya da buna benzer bir söz [Buhârî, no. 4902; Tirmizî, no. 3314].
 
-Bir kimsenin, pek çok topluluğun huzurunda [geçen] meşhur bir olaya dayandırarak verdiği habere gelince: Bu haber topluluğa ulaşır, topluluk da onu inkâr etmez; ya da [haber veren] onu topluluğun huzurunda anar, topluluk da hoşnutsuzluk göstermez. Bu da haber verenin doğruluğuna dair bilgi gerektirir. Bu, sahâbeden Peygamber'in {sav} mûcizelerinin, siyerinin, sünnetlerinin ve hükümlerinin birçoğu hakkında rivayet edilenler gibidir. Bunların rivayetinin yaygın ve müstefîz olduğunda şüphe yoktur; [sahâbe] bunları büyük toplulukların huzurunda Resûlullah'ın {sav} gazvelerine dayandırırlardı, [kimse de] bunları inkâr etmez ve reddetmezdi. Bu, topluluğun o haberi rivayet etmesi yerine geçer. Çünkü daha önce açıkladığımız üzere, topluluğun, hakikatini bilmedikleri takdirde böyle bir şeyi kabullenmesi ve söyleyene itirazı terk etmesi âdeten mümkün değildir.
+Bir kimsenin, pek çok topluluğun huzurunda [geçen] meşhur bir olaya dayandırarak verdiği habere gelince: Bu haber topluluğa ulaşır, topluluk da onu inkâr etmez; ya da [haber veren] onu topluluğun huzurunda anar, topluluk da inkâr etmez.[^okuma103] Bu da haber verenin doğruluğuna dair bilgi gerektirir. Bu, sahâbeden Peygamber'in {sav} mûcizelerinin, siyerinin, sünnetlerinin ve hükümlerinin birçoğu hakkında rivayet edilenler gibidir. Bunların rivayetinin yaygın ve müstefîz olduğunda şüphe yoktur; [sahâbe] bunları büyük toplulukların huzurunda Resûlullah'ın {sav} gazvelerine dayandırırlardı, [kimse de] bunları inkâr etmez ve reddetmezdi. Bu, topluluğun o haberi rivayet etmesi yerine geçer. Çünkü daha önce açıkladığımız üzere, topluluğun, hakikatini bilmedikleri takdirde böyle bir şeyi kabullenmesi ve söyleyene itirazı terk etmesi âdeten mümkün değildir.
 
 Topluluğun yalan haber vermesi mümkün olmadığı gibi, yalan olduğunu bilerek onu onaylaması da mümkün değildir. Çünkü topluluğun aslı olmayan bir şeyi haber vermesine engel olan âdet, bilmedikleri bir şeyi gördüğünü iddia eden kimseyi bu iddiası ve haberi üzerinde onaylamalarına da engel olan âdetin ta kendisidir. Bu yolla hâsıl olan bilgi kesbîdir, zarûrî değildir; çünkü zikrettiğimiz istidlâle, yani vasfettiğimiz şeyin delil getirilmesine dayanır.
 
@@ -1594,6 +1600,8 @@ Dördüncü bab başlar: Cessâs, dinî konularda âhâd haberle amel etmenin ge
 
 
 [^okuma27]: Neşirde "أَحَدُهُمَا: يُوجِبُ الْعِلْمَ" ve "ثُمَّ مَا يُوجِبُ الْعِلْمَ بِهِ" şeklindedir. Cessâs aynı taksimi III, 69'da "وَالْآخَرُ: يُوجِبُ الْعَمَلَ دُونَ الْعِلْمِ" diye tekrarladığı için her iki yerde "الْعَمَلَ" (amel) okumasıyla tercüme edildi.
+
+[^okuma103]: Şâmile nüshasındaki "فَلَا تَكْرَهُ" (hoşnutsuzluk göstermez) basılı neşre göre "فَلَا تُنْكِرُهُ" (inkâr etmez) diye düzeltildi (III, 67).
 
 [^okuma54]: Neşirde "وَخُلْفَهُمْ" şeklindedir; aynı bloktaki "خَلْعِ خَلِيفَةٍ" ifadesi gereği "وَخَلْعَهُمْ" (hal'edilmeleri) okundu.
 
@@ -1945,7 +1953,7 @@ Cessâs âyetlerden sünnete geçer: Peygamber'in {sav} sözünü başkasına ul
 
 [^okuma59]: Neşirde "أَنَّ الَّذِي يَقْتَضِيهِ ظَاهِرُ مُشَافَهَةِ النَّبِيِّ … إيَّاهُ لَيْسَ هُوَ دُعَاءَ النَّبِيِّ" şeklindedir; ibarede düşme var gibidir. "ظَاهِرُ [الْآيَةِ] مُشَافَهَةُ النَّبِيِّ إيَّاهُ، وَ[دُعَاءُ غَيْرِهِ] لَيْسَ دُعَاءَ النَّبِيِّ" anlamında tercüme edilmiştir.
 
-[^okuma36]: Neşirde "ثَبَتَ أَنَّ" diye harekelenmiştir; bağlama göre "ثَبِّتْ" (ispat et) okumasıyla tercüme edildi. Aynı cümledeki "(مَدْعُوٌّ مِنْ)" ibaresi neşirde parantez içindedir; muhakkik eklemesidir.
+[^okuma36]: Şâmile nüshasında "ثَبَتَ أَنَّ" diye harekelenmiştir; bağlama göre "ثَبِّتْ" (ispat et) okumasıyla tercüme edildi. Aynı cümledeki "(مَدْعُوٌّ مِنْ)" ibaresi neşirde parantez içindedir; muhakkik eklemesidir.
 
 [^okuma72]: Neşirde "وَالْآذِنُ" şeklindedir; açıklanan kelime âyetteki "أُذُن" (kulak) olduğundan "وَالْأُذُنُ" okumasıyla tercüme edildi.
 
@@ -1980,7 +1988,7 @@ Cessâs âyetlerden sünnete geçer: Peygamber'in {sav} sözünü başkasına ul
 
 وَبَعْدَ تَقَدُّمِهِ الدُّعَاءَ إلَى التَّوْحِيدِ وَالتَّصْدِيقِ بِالرِّسَالَةِ.
 
-أَلَا تَرَى أَنَّهُ قَدْ بَيَّنَ لَهُمْ: أَنَّهُمْ إنْ أَجَابُو فَلَهُمْ كَذَا، وَإِنْ لَمْ يُجِيبُوا فَعَلَيْهِمْ كَذَا، فَقَدْ تَضَمَّنَ ذَلِكَ أَمْرًا لَهُمْ بِحَمْلِ الشَّرَائِعِ.
+أَلَا تَرَى أَنَّهُ قَدْ بَيَّنَ لَهُمْ: أَنَّهُمْ إنْ أَجَابُوا فَلَهُمْ كَذَا، وَإِنْ لَمْ يُجِيبُوا فَعَلَيْهِمْ كَذَا، فَقَدْ تَضَمَّنَ ذَلِكَ أَمْرًا لَهُمْ بِحَمْلِ الشَّرَائِعِ.
 ---
 Ebû Bekir dedi ki: Sünnet yönünden haber-i vâhidin bağlayıcı olduğuna delâlet eden şeye gelince, bu, Peygamber'den {sav} rivayet edilen ve hükümlerde haber-i vâhidin kabulünü çeşitli yönlerden gerektiren haberlerdir.
 
@@ -1990,7 +1998,7 @@ Ve onun {sav} Veda Haccında söylediği şu sözü: "Burada bulunan, bulunmayan
 
 Ve ondan {sav} rivayet edildiğine göre teşrîk günlerinde "Bu günler yeme, içme ve eşlerle birlikte olma günleridir" [Müslim, no. 1141, 1142; "eşlerle birlikte olma" ifadesi olmaksızın] diye nidâ edilmesini emretmiştir. Hayber günü ehlî [eşeklerin] etlerini yasakladığının nidâ edilmesini emretmiş [Müslim, no. 1940],[^okuma37] bazı yolculuklarında da "Konakladığınız yerlerde namaz kılın" [Müslim, no. 697] diye nidâ edilmesini emretmiştir.
 
-Ve Ramazan ayında hilâlin görülmesi hususunda bir bedevînin şahitliğini kabul etmiştir [Ebû Dâvûd, no. 2340; İbn Mâce, no. 1652]. Bunların benzeri olup din işinde haber-i vâhidin kabulünü gerektiren pek çok haber vardır. Bu haberlerin gelişi âhâd yoluyla olsa da bunlar ümmet içinde yaygın ve müstefîz haberlerdendir. Ümmet bunları kabulle karşılamış; ilmi nakletmede ve onu işitmemiş olana ulaştırmada, münâdînin nidâsını kabul etmede ve bu yolda cereyan eden şeylerde kullanmıştır.
+Ve Ramazan ayında hilâlin görülmesi hususunda bir bedevînin şahitliğini kabul etmiştir [Ebû Dâvûd, no. 2340; İbn Mâce, no. 1652]. Bunların benzeri olup din işinde haber-i vâhidin kabulünü gerektiren pek çok haber vardır. Bu haberlerin gelişi âhâd yoluyla olsa da bunlar ümmet içinde yaygın ve müstefîz haberlerdendir. Ümmet bunları kabulle karşılamış; ilmi nakletmede ve onu işitmemiş olana ulaştırmada, münâdînin nidâsını kabul etmede ve buna benzer şeylerde kullanmıştır.
 
 Îsâ b. Ebân {rh} bununla ihticac etmiş ve bunların bazısını mürsel olarak rivayet etmiştir. Cahillerden bazıları onun bununla ihticac etmesine şaşar ve şöyle der: Haber-i vâhidi iptal edenlere karşı mürsel bir haberle nasıl ihticac edilir?
 
@@ -2327,7 +2335,7 @@ Cessâs nazara, yani akıl yürütmeye geçer: Halk müftînin sözüne, aleyhin
 
 [^okuma75]: Neşirde "فَمَا كَانَ الْمَنْقُولُ إلَيْنَا" şeklindedir; cümlenin devamındaki "ثَبَتَ" (sabit oldu) cevabına göre "فَلَمَّا كَانَ" okumasıyla tercüme edildi.
 
-[^okuma76]: Neşirde "خَبَرِ الْمَوْلَى" harekelidir; bağlama göre "الْمُوَلَّى" (tayin edilen) okumasıyla tercüme edildi.
+[^okuma76]: Şâmile nüshasında "خَبَرِ الْمَوْلَى" diye harekelenmiştir; bağlama göre "الْمُوَلَّى" (tayin edilen) okumasıyla tercüme edildi.
 
 [^okuma77]: Neşirde cevabın başladığı yer gösterilmemiştir; aşağıdaki "Ona denir ki" sözü tercümede eklenmiştir. Serahsî'deki benzer metinde Hanzala ve Ca'fer örnekleri cevabın içindedir: Valilerin böyle bir özelliği olsaydı bu, onlar ve soyları için bir şeref olarak nakledilirdi (Serahsî, *Usûl*, I, 325). Burada da cevap bu cümleyle başlıyor olabilir.
 
@@ -2337,9 +2345,9 @@ Cessâs nazara, yani akıl yürütmeye geçer: Halk müftînin sözüne, aleyhin
 
 [^okuma62]: Neşirde "وَلَعَلِمْنَا" şeklindedir; bağlama göre "وَكَعِلْمِنَا" okumasıyla tercüme edilmiştir.
 
-[^okuma78]: Neşirde "وَاَلَّذِي نُبَيِّنُهُ" (açıklayacağımız) harekelidir; cümlenin akışına göre "يُبَيِّنُهُ" (bunu ortaya koyan) okuması da mümkündür.
+[^okuma78]: Neşirde "وَاَلَّذِي نُبَيِّنُهُ" (açıklayacağımız) şeklindedir; cümlenin akışına göre "يُبَيِّنُهُ" (bunu ortaya koyan) okuması da mümkündür.
 
-[^okuma79]: Neşirde "عَلَى أَخْبَارٍ مِنْ خَبَرِهِنَّ" harekelidir; bağlama göre "عَلَى أَخْبَارِ مَنْ خَبَّرَهُنَّ" (kendilerine haber verenin haberleri) okumasıyla tercüme edildi.
+[^okuma79]: Şâmile nüshasında "عَلَى أَخْبَارٍ مِنْ خَبَرِهِنَّ" diye harekelenmiştir; bağlama göre "عَلَى أَخْبَارِ مَنْ خَبَّرَهُنَّ" (kendilerine haber verenin haberleri) okumasıyla tercüme edildi.
 
 ::: paralel Âhâd Haberle Amel: Nazar Yönünden Delil | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 88–89 (Şâmile neşri, kitap nr. 676)
 وَيَدُلُّ عَلَى مَا ذَكَرْنَاهُ مِنْ جِهَةِ النَّظَرِ: اتِّفَاقُ أَهْلِ الْعِلْمِ عَلَى لُزُومِ الْعَمَلِ لِلْمُسْتَفْتِي بِمَا يُخْبِرُ بِهِ الْمُفْتِي، مِنْ حُكْمِ الْحَادِثَةِ، وَعَلَى أَنَّ عَلَى الْمَحْكُومِ عَلَيْهِ الْتِزَامَ حُكْمِ الْحَاكِمِ إذَا حَكَمَ عَلَيْهِ بِحُكْمٍ، وَذَكَرَ أَنَّهُ مَذْهَبُهُ، وَقَدْ ضَمِنَ ذَلِكَ مِنْ الْأَخْبَارِ عَنْ اعْتِقَادِهِ، وَمَذْهَبُهُ الْحُكْمُ الَّذِي أَمْضَاهُ عَلَيْهِ، وَمَعْلُومٌ أَنَّهُ لَوْ كَانَ اعْتِقَادُهُ بِخِلَافِ مَا أَظْهَرَ لَمَا جَازَ حُكْمُهُ، وَقَدْ قَبِلَ الْجَمِيعُ خَبَرَهُ عَنْ اعْتِقَادِهِ، وَذَلِكَ شَيْءٌ مِنْ أُمُورِ الدِّينِ، فَصَارَ أَصْلًا فِي قَبُولِ خَبَرِ الْوَاحِدِ فِيمَا كَانَ مِنْ أَمْرِ الدِّينِ، عَلَى الشَّرَائِطِ الَّتِي يَجِبُ قَبُولُهُ عَلَيْهَا.
@@ -2945,7 +2953,7 @@ Muhatap bu defa Peygamber'in {sav} tek bir kişiye verdiği "İşittiğini ulaş
 ::: paralel Edâ Emrine Dayanan İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 95–96 (Şâmile neşri, kitap nr. 676)
 وَقَالَ فِي أَمْرِ النَّبِيِّ - عَلَيْهِ السَّلَامُ - الْوَاحِدَ بِالْأَدَاءِ عَنْهُ: إنَّهُ لَا دَلَالَةَ فِيهِ عَلَى قَبُولِ خَبَرِهِ، لِأَنَّ الْأَمْرَ بِالْأَدَاءِ لَا يَخْتَصُّ بِالْعُدُولِ دُونَ الْفُسَّاقِ.
 
-وَإِذَا كَانَ الْفَاسِقُ مَأْمُورًا بِالْأَدَاءِ وَلَمْ يَدُلَّ ذَلِكَ عَلَى قَبُولِ خَبَرِهِ، وَالشَّاهِدُ الْوَاحِدُ مَأْمُورٌ بِإِقَامَةِ شَهَادَتِهِ، وَلَمْ يَدُلَّ ذَلِكَ عَلَى قَبُولِ شَهَادَتِهِ وَحْدَهُ، كَذَلِكَ لَيْسَ فِي أَمْرِ الْوَاحِدِ وَالْعَدْلِ بِأَدَاءِ مَا سَمِعَ مِنْ الْحُكْمِ - دَلَالَةٌ عَلَى قَبُولِ خَبَرِهِ وَحْدَهُ، وَإِنْ أُمِرَ بِالْأَدَاءِ لِيَنْتَشِرَ وَلِيَسْتَفِيضَ.
+وَإِذَا كَانَ الْفَاسِقُ مَأْمُورًا بِالْأَدَاءِ وَلَمْ يَدُلَّ ذَلِكَ عَلَى قَبُولِ خَبَرِهِ، وَالشَّاهِدُ الْوَاحِدُ مَأْمُورٌ بِإِقَامَةِ شَهَادَتِهِ، وَلَمْ يَدُلَّ ذَلِكَ عَلَى قَبُولِ شَهَادَتِهِ وَحْدَهُ، كَذَلِكَ لَيْسَ فِي أَمْرِ الْوَاحِدِ وَالْعَدْلِ بِأَدَاءِ مَا سَمِعَ مِنْ الْحُكْمِ - دَلَالَةٌ عَلَى قَبُولِ خَبَرِهِ وَحْدَهُ، وَإِنَّمَا أُمِرَ بِالْأَدَاءِ لِيَنْتَشِرَ وَلِيَسْتَفِيضَ.
 
 قَالَ أَبُو بَكْرٍ: وَقَدْ تَكَلَّمْنَا فِي هَذَا الْمَعْنَى فِيمَا سَلَفَ.
 
@@ -2953,7 +2961,7 @@ Muhatap bu defa Peygamber'in {sav} tek bir kişiye verdiği "İşittiğini ulaş
 ---
 [Bu kimse], Peygamber'in {sav} tek bir kişiye kendisinden [işittiğini] edâ etmesini emretmesi hakkında şöyle demiştir: Bunda onun haberinin kabul edileceğine delâlet yoktur; çünkü edâ emri fâsıkları bırakıp yalnız âdil kimselere mahsus değildir.
 
-Fâsık edâ ile emrolunmuştur, fakat bu onun haberinin kabul edileceğine delâlet etmez. Tek şahit de şahitliğini edâ etmekle emrolunmuştur, fakat bu onun tek başına şahitliğinin kabul edileceğine delâlet etmez. Öyleyse tek ve âdil bir kimsenin işittiği hükmü edâ etmekle emrolunmasında da onun tek başına haberinin kabul edileceğine delâlet yoktur. O, edâ ile emrolunmuş olsa da bu, [haberin] yayılması ve yaygınlaşması içindir.
+Fâsık edâ ile emrolunmuştur, fakat bu onun haberinin kabul edileceğine delâlet etmez. Tek şahit de şahitliğini edâ etmekle emrolunmuştur, fakat bu onun tek başına şahitliğinin kabul edileceğine delâlet etmez. Öyleyse tek ve âdil bir kimsenin işittiği hükmü edâ etmekle emrolunmasında da onun tek başına haberinin kabul edileceğine delâlet yoktur. O, ancak [haber] yayılsın ve yaygınlaşsın diye edâ ile emrolunmuştur.[^okuma104]
 
 Ebû Bekir dedi ki: Bu mânâ hakkında daha önce söz etmiştik.
 
@@ -3028,6 +3036,8 @@ Muhatap valilere ve zekât memurlarına geçer: Halk onların görevlendirildiğ
 [^okuma48]: Neşirde "(وَأَنَّهُ وَاجِبُ) التَّثَبُّتِ فِي شَهَادَتِهِمَا" şeklindedir; parantez içi muhakkik eklemesidir. Aynı cümlenin başındaki "كَمَا أَنَّ لِلشَّاهِدَيْنِ عَلَيْهِمَا" ibaresi "كَمَا أَنَّ الشَّاهِدَيْنِ عَلَيْهِمَا" anlamında tercüme edildi.
 
 [^okuma82]: Neşirde "كَمَا يَقُولُ" şeklindedir ve kimin söylediği belirtilmemiştir; muhataba yorularak tercüme edildi. "كَمَا نَقُولُ" (bizim söylediğimiz gibi) okuması da mümkündür; çünkü bu, müellifin kendi görüşüdür (Cessâs, *el-Fusûl fi'l-usûl*, I, 246–248).
+
+[^okuma104]: Şâmile nüshasındaki "وَإِنْ أُمِرَ" (emrolunmuş olsa da) basılı neşre göre "وَإِنَّمَا أُمِرَ" (ancak … emrolunmuştur) diye düzeltildi (III, 95).
 
 ::: paralel Âmillerin Gönderilmesine Yöneltilen İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 96 (Şâmile neşri, kitap nr. 676)
 وَذَكَرَ: أَنَّهُ لَيْسَ تَوْجِيهُ النَّبِيِّ - عَلَيْهِ السَّلَامُ - الْعُمَّالَ عَلَى الْبُلْدَانِ وَاسْتِعْمَالُ السُّعَاةِ عَلَى الصَّدَقَاتِ - دَلِيلًا عَلَى لُزُومِ الْعَمَلِ بِخَبَرِ الْوَاحِدِ، لِأَنَّ الْوِلَايَةَ كَانَتْ تَثْبُتُ عِنْدَهُمْ بِالتَّوَاتُرِ.
@@ -3149,7 +3159,7 @@ Mescid-i Kıbleteyn ve şarabın haram kılınması meselesi hakkında da şu zi
 
 Bu, bize göre sahih değildir ve bu hususta rivayet edilen şey de bunu ihtimal dâhilinde bırakmaz. Çünkü orada onlara bunu haber veren başka biri olsaydı nakledilirdi. Tek bir haber verenin haberinden başkası nakledilmeyip sahâbe de onun haberinin hükmüne uyunca, bunun onlara başka birinden ulaşmadığını bildik.
 
-Bu tevil câiz olsaydı şöyle denebilirdi: Peygamber {sav} Mâiz'i [Buhârî, no. 6824; Müslim, no. 1692] ikrarıyla recmetmedi; onu, aleyhine zina ile şahitlik eden dört şahidin şahitliğiyle recmetti, bu bize nakledilmemiş olsa da. Şu da denebilirdi: Onu yalnız zina sebebiyle recmetmedi; daha önce [adam] öldürmüş olduğu için recmi hak etti. Şu da denebilirdi: Berîre'yi [Müslim, no. 1504] yalnız azat sebebiyle muhayyer bırakmadı; kocası onu azattan sonra muhayyer bıraktığı için [öyle yaptı], bu bize nakledilmemiş olsa da.[^okuma50] Bu itibarın gerekli görülmesi bütün sünnetleri iptal etmeye götürür; çünkü bir hâdise meydana gelmesi üzerine Peygamber'in {sav} onunla hükmettiği rivayet edilen her hükümde, onun vücûbunun bize nakledilmeyen başka sebeplere bağlı olmuş olması mümkündür.
+Bu tevil câiz olsaydı şöyle denebilirdi: Peygamber {sav} Mâiz'i [Buhârî, no. 6824; Müslim, no. 1692] ikrarıyla recmetmedi; onu, aleyhine zina ile şahitlik eden dört şahidin şahitliğiyle recmetti, bu bize nakledilmemiş olsa da. Şu da denebilirdi: Onu yalnız zina sebebiyle recmetmedi; daha önce [adam] öldürmüş olduğu için recmi hak etti. Şu da denebilirdi: Berîre'yi [Müslim, no. 1504] yalnız azat sebebiyle muhayyer bırakmadı; kocası onu azattan sonra muhayyer bıraktığı için [öyle yaptı], bu bize nakledilmemiş olsa da.[^okuma50] Bu ölçünün (itibar) gerekli görülmesi bütün sünnetleri iptal etmeye götürür; çünkü bir hâdise meydana gelmesi üzerine Peygamber'in {sav} onunla hükmettiği rivayet edilen her hükümde, onun vücûbunun bize nakledilmeyen başka sebeplere bağlı olmuş olması mümkündür.
 
 Ayrıca iki kişinin haberini kabul eden kimsenin Ebû Bekir'in, Ömer'in ve başkalarının fiilini delil getirmesi sahih olmaz. Çünkü [onların], haber kendi nazarlarında tevâtür derecesine ulaştığı için aslında bir topluluğun haberini kabul etmiş olmaları mümkündür; ninenin altıda bire mirasçı kılınması gibi meselelerde bize yalnız iki kişinin haberi nakledilmiş olsa bile.
 
@@ -3237,7 +3247,7 @@ Muhatap içki örneğine döner, sonra öteki örneklere geçer. Ensâr içkisin
 
 وَذُكِرَ فِي خَبَرِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ - رَحِمَهُ اللَّهُ - فِي أَخْذِ الْجِزْيَةِ مِنْ مَجُوسِ هَجَرَ: أَنَّ عُمَرَ لَمْ يَقْضِ بِخَبَرِ عَبْدِ الرَّحْمَنِ، لِأَنَّهُ قَدْ كَانَ سَمِعَ ذَلِكَ مِنْ وُلَاةِ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِالْبَحْرَيْنِ.
 
-قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَهَذَا تَظَنِّي وَحُسْبَانٌ، وَلَا يَجُوزُ الْقَوْلُ بِهِ، وَلَا بِرِوَايَتِهِ، وَلَا نَعْلَمُ أَنَّ أَحَدًا ذَكَرَ: أَنَّ عُمَرَ أَخْبَرَهُ عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ بِذَلِكَ، وَلَا يَجُوزُ إثْبَاتُ الْأَخْبَارِ إلَّا بِرِوَايَةٍ، وَذَكَرَ: أَنَّ رُجُوعَ زَيْدِ بْنِ ثَابِتٍ إلَى قَوْلِ ابْنِ عَبَّاسٍ: إنَّ الْحَائِضَ تَنْفِرُ قَبْلَ طَوَافِ الصَّدْرِ، حِينَ سَأَلَ أُمَّ سَلَمَةَ فَأَخْبَرَتْهُ عَنْ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِذَلِكَ: أَنَّهُ جَائِزٌ أَنْ يَكُونَ سَمِعَ مِنْ غَيْرِهَا أَيْضًا، وَلِأَنَّ ابْنَ عَبَّاسٍ وَأُمَّ سَلَمَةَ قَدْ أَخْبَرَاهُ جَمِيعًا.
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَهَذَا تَظَنِّي وَحُسْبَانٌ، وَلَا يَجُوزُ الْقَوْلُ بِهِ، وَلَا بِرِوَايَتِهِ، وَلَا نَعْلَمُ أَنَّ أَحَدًا ذَكَرَ: أَنَّ عُمَرَ أَخْبَرَهُ عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ بِذَلِكَ، وَلَا يَجُوزُ إثْبَاتُ الْأَخْبَارِ إلَّا بِرِوَايَةٍ، وَذَكَرَ: أَنَّ رُجُوعَ زَيْدِ بْنِ ثَابِتٍ إلَى قَوْلِ ابْنِ عَبَّاسٍ: أَنَّ الْحَائِضَ تَنْفِرُ قَبْلَ طَوَافِ الصَّدْرِ، حِينَ سَأَلَ أُمَّ سَلَمَةَ فَأَخْبَرَتْهُ عَنْ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِذَلِكَ: أَنَّهُ جَائِزٌ أَنْ يَكُونَ سَمِعَ مِنْ غَيْرِهَا أَيْضًا، وَلِأَنَّ ابْنَ عَبَّاسٍ وَأُمَّ سَلَمَةَ قَدْ أَخْبَرَاهُ جَمِيعًا.
 
 قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَقَدْ أَفْسَدْنَا عَلَيْهِ هَذَا الِاعْتِبَارَ. وَهُوَ يَرْجِعُ عَلَيْهِ أَيْضًا فِي جَمِيعِ مَا يَسْتَدِلُّ بِهِ عَلَى قَبُولِ خَبَرِ الِاثْنَيْنِ مِمَّا يَرْوِيهِ عَنْ الصَّحَابَةِ، لِأَنَّهُ يُقَالُ لَهُ: جَائِزٌ أَنْ يَكُونُوا جَمَاعَةً تَوَاتَرَ الْخَبَرُ عِنْدَهُمْ بِهَا، فَلِذَلِكَ حَكَمُوا بِهِ، فَأَمَّا قَوْلُهُ: إنَّ ابْنَ عَبَّاسٍ قَدْ أَخْبَرَهُ مَعَ أُمِّ سَلَمَةَ، فَإِنَّ ابْنَ عَبَّاسٍ لَمْ يَرْوِهِ لَهُ عَنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَإِنَّمَا أَفْتَى بِهِ.
 ---
@@ -3255,7 +3265,7 @@ Abdurrahman b. Avf'ın {rh}, Hecer Mecûsîlerinden cizye alınması hakkındaki
 
 Ebû Bekir {rh} dedi ki: Bu, bir zan ve tahmindir; bunu söylemek de rivayet etmek de câiz değildir. Ömer'e bunu Abdurrahman b. Avf'tan başka birinin haber verdiğini zikreden birini de bilmiyoruz.[^okuma51] Haberleri ise ancak rivayetle ispat etmek câizdir. [Bu kimse] şunu da zikretmiştir: Zeyd b. Sâbit (ö. 45/665 ya da 48/668), Ümmü Seleme'ye (ö. 62/681 ya da 61/680) sormuş, o da kendisine bunu Resûlullah'tan {sav} haber verince, İbn Abbâs'ın "Hayızlı kadın veda tavafından (tavâfü's-sadr) önce [Mekke'den] ayrılabilir" sözüne dönmüştür [Müslim, no. 1328; Nesâî, *es-Sünenü'l-kübrâ*, no. 4187; bu kaynaklarda soru ensârî bir kadına (başka rivayetlerde Ümmü Süleym'e) sorulur, Ümmü Seleme adı geçmez]. [Bu kimseye göre Zeyd'in] bunu [Ümmü Seleme'den] başkasından da işitmiş olması mümkündür; ayrıca İbn Abbâs ile Ümmü Seleme ona bunu birlikte haber vermişlerdi.
 
-Ebû Bekir {rh} dedi ki: Bu itibarın bozukluğunu ona karşı ortaya koymuştuk. Bu, sahâbeden rivayet ettiği ve iki kişinin haberinin kabul edileceğine delil getirdiği her şeyde de aleyhine döner. Çünkü ona denir ki: [Haber verenlerin], [sahâbenin] nazarında haberi tevâtür derecesine ulaştıran bir topluluk olmaları ve [sahâbenin] bu sebeple onunla hükmetmiş olması mümkündür. Onun "İbn Abbâs ona Ümmü Seleme ile birlikte haber vermişti" sözüne gelince, İbn Abbâs bunu [Zeyd'e] Peygamber'den {sav} rivayet etmemiş, bununla yalnızca fetvâ vermiştir.
+Ebû Bekir {rh} dedi ki: Bu ölçünün (itibar) bozukluğunu ona karşı ortaya koymuştuk. Bu, sahâbeden rivayet ettiği ve iki kişinin haberinin kabul edileceğine delil getirdiği her şeyde de aleyhine döner. Çünkü ona denir ki: [Haber verenlerin], [sahâbenin] nazarında haberi tevâtür derecesine ulaştıran bir topluluk olmaları ve [sahâbenin] bu sebeple onunla hükmetmiş olması mümkündür. Onun "İbn Abbâs ona Ümmü Seleme ile birlikte haber vermişti" sözüne gelince, İbn Abbâs bunu [Zeyd'e] Peygamber'den {sav} rivayet etmemiş, bununla yalnızca fetvâ vermiştir.
 :::
 
 ::: izah Sahâbe Haberlerine Yöneltilen Diğer İtirazlar
@@ -3318,6 +3328,40 @@ Tek kişinin haberini yeterli saymamak için Kur'ân'dan delil getirilebilir mi?
 
 [^okuma51]: Neşirde "وَلَا نَعْلَمُ أَنَّ أَحَدًا ذَكَرَ: أَنَّ عُمَرَ أَخْبَرَهُ عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ بِذَلِكَ" şeklindedir; ibarede bir eksiklik bulunduğu anlaşılmaktadır. Cessâs itiraz sahibinin "Ömer bunu Bahreyn valilerinden işitmişti" sözüne cevap verdiği için, bağlama göre "Ömer'e bunu Abdurrahman b. Avf'tan başka birinin haber verdiğini" anlamında tercüme edildi.
 
+::: paralel Fâsığın Haberi Âyeti ve Velîd b. Ukbe Olayı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 100–101 (Şâmile neşri, kitap nr. 676)
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَذَكَرَ أَخْبَارًا أُخَرَ اسْتَدَلَّ بِهَا مُثْبِتُو خَبَرِ الْوَاحِدِ بِتَنَاوُلِهَا عَلَى نَحْوٍ مِنْ هَذَا التَّأْوِيلِ، وَقَدْ تَقَدَّمَ مِنَّا الْقَوْلُ فِي إفْسَادِهِ بِمَا فِيهِ كِفَايَةٌ، فَأَغْنَى عَنْ إعَادَتِهِ وَتَكْرَارِهِ.
+
+ثُمَّ اسْتَدَلَّ عَلَى قَبُولِ خَبَرِ الِاثْنَيْنِ، وَنَفْيِ خَبَرِ الْوَاحِدِ بِقَوْلِهِ تَعَالَى: {ayet:49:6@4-8} قَالَ: وَنَزَلَ ذَلِكَ فِي شَأْنِ الْوَلِيدِ بْنِ عُقْبَةَ، حِينَ بَعَثَهُ النَّبِيُّ - عَلَيْهِ السَّلَامُ - مُصَدِّقًا. عَلَى أَنَّهُ عِنْدَهُ ثِقَةٌ عَدْلٌ، فَجَاءَ وَادَّعَى: أَنَّهُمْ أَرَادُوا قَتْلَهُ، فَنَهَى اللَّهُ تَعَالَى عَنْ قَبُولِ قَوْلِ الْوَلِيدِ.
+
+فَإِنْ لَمْ نَعْلَمْ فِسْقَهُ وَجَعْلَهُ فَاسِقًا بِإِخْبَارِهِ بِالْكَذِبِ - فَوَجَبَ أَنْ لَا يُقْبَلَ قَوْلُ الْوَاحِدِ، وَإِنْ كَانَ عَدْلًا مِنْهُ الظَّاهِرُ، لِأَنَّا لَا نَدْرِي لَعَلَّهُ فَسَقَ فِي إخْبَارِهِ، كَمَا فَسَقَ الْوَلِيدُ.
+
+قَالَ أَبُو بَكْرٍ: وَهَذَا لَا دَلَالَةَ فِيهِ عَلَى مَا ذُكِرَ، بَلْ فِيهِ الدَّلَالَةُ عَلَى قَبُولِ خَبَرِ الْوَاحِدِ، لِأَنَّ النَّبِيَّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - حِينَ اسْتَعْمَلَهُ عَلَى أَنَّهُ ثِقَةٌ عِنْدَهُ، فَقَدْ جَعَلَهُ بِمَحَلِّ مَنْ يُقْبَلُ خَبَرُهُ وَحْدَهُ.
+
+فَالنَّبِيُّ - عَلَيْهِ السَّلَامُ - قَدْ اسْتَعْمَلَهُ فِي بَيَانِ مَا يَجِبُ عَلَيْهِمْ مِنْ الصَّدَقَاتِ، وَمَقَادِيرِهَا، وَمَا يَجْرِي مَجْرَى ذَلِكَ. وَلَوْلَا أَنَّهُ قَدْ كَانَ مَقْبُولَ الْقَوْلِ لَمَا اسْتَعْمَلَهُ. ثُمَّ لَمَّا حَكَمَ اللَّهُ تَعَالَى بِفِسْقِهِ حِينَ أَخْبَرَ بِخَبَرٍ كَذِبٍ، أُمِرَ بِالتَّثَبُّتِ فِي قَبُولِ خَبَرِهِ. فَكَيْفَ يَجُوزُ الِاسْتِدْلَال بِهِ عَلَى نَفْيِ قَبُولِ خَبَرِ الْعَدْلِ؟
+
+فَإِنْ قَالَ قَائِلٌ: فَإِنَّا لَا نَعْلَمُ لَعَلَّهُ قَدْ فَسَقَ فِي قَوْلِهِ.
+
+قِيلَ لَهُ: فَهَذِهِ الْعِلَّةُ تَمْنَعُ قَبُولَ خَبَرِ الِاثْنَيْنِ، لِأَنَّا لَا نَدْرِي لَعَلَّهُمَا قَدْ فَسَقَا، وَتَمْنَعُ فِي قَبُولِ الشَّهَادَاتِ كُلِّهَا، وَإِنْ كَانَ الشُّهُودُ عُدُولًا عِنْدَنَا، يَجُوزُ أَنْ يَكُونُوا قَدْ فَسَقُوا، فَهَذَا اعْتِبَارٌ ظَاهِرُ الْبُطْلَانِ.
+---
+Ebû Bekir {rh} dedi ki: [Bu kimse], haber-i vâhidi kabul edenlerin delil getirdiği başka haberler de zikretmiş, onları da bu tevile benzer bir yolla ele almıştır. Bunun bozukluğunu daha önce yeterince açıklamıştık; yeniden söyleyip tekrarlamaya gerek yoktur.
+
+Sonra [bu kimse], iki kişinin haberinin kabul edileceğine, tek kişinin haberinin ise reddedileceğine Allah Teâlâ'nın "Bir fâsık size bir haber getirirse onu iyice araştırın" [Hucurât 49/6] sözüyle istidlâl etmiş ve şöyle demiştir: Bu [âyet], Velîd b. Ukbe (ö. 61/680) hakkında inmiştir. Peygamber {sav} onu güvenilir ve âdil bildiği için zekât memuru (musaddık) olarak göndermişti. O ise gelip [gönderildiği Benî Mustalik kabilesinin][^okuma98] kendisini öldürmek istediğini iddia etti [Vâhidî, *Esbâbü'n-nüzûl*, s. 390; Ahmed b. Hanbel, *el-Müsned*, no. 18459 (burada Velîd kabileyi değil, kavminin zekâtını toplayan Hâris b. Ebû Dırâr'ı suçlar)]. Bunun üzerine Allah Teâlâ, Velîd'in sözünü kabul etmeyi yasakladı.
+
+Biz onun fâsık olduğunu bilmediğimiz hâlde [Allah] onu yalan haber vermesi sebebiyle fâsık saydığına göre,[^okuma99] zâhiren âdil olsa bile tek kişinin sözünün kabul edilmemesi gerekir. Çünkü bilemeyiz; belki o da, Velîd gibi, verdiği haberle fâsık olmuştur.
+
+Ebû Bekir dedi ki: Bunda zikredilen şeye delâlet yoktur; aksine haber-i vâhidin kabulüne delâlet vardır. Çünkü Peygamber {sav} [Velîd'i] güvenilir bildiği için görevlendirdiğinde, onu tek başına haberi kabul edilen kimse yerine koymuş oldu.
+
+Peygamber {sav} onu, [o kabileye] vâcip olan sadakaları (zekâtları), bunların miktarlarını ve buna benzer şeyleri açıklamakla görevlendirmişti. Sözü kabul edilen biri olmasaydı onu görevlendirmezdi. Sonra, yalan bir haber vermesi üzerine Allah Teâlâ onun fâsıklığına hükmedince, haberinin kabulünde araştırma (tesebbüt) emredildi. O hâlde âdil kimsenin haberinin kabul edilmeyeceğine bununla istidlâl etmek nasıl câiz olur?
+
+Biri şöyle derse: Bilemeyiz; belki de [haber veren âdil kimse] bu sözüyle fâsık olmuştur.
+
+Ona denir ki: Bu illet, iki kişinin haberinin kabulüne de engel olur; çünkü bilemeyiz, belki ikisi de fâsık olmuştur. Bütün şahitliklerin kabulüne de engel olur; [zira] şahitler bizim nazarımızda âdil olsalar bile fâsık olmuş olmaları mümkündür. O hâlde bu, bâtıllığı açık bir ölçüdür (itibar).
+:::
+
+[^okuma98]: Şâmile nüshasındaki "أَنَّهُمَا" (o ikisi) basılı neşre göre "أَنَّهُمْ" (onlar) diye düzeltildi (III, 100). Kastedilenler, Velîd'in gönderildiği Benî Mustalik kabilesidir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 278).
+
+[^okuma99]: Şâmile nüshasında "وَجَعْلَهُ فَاسِقًا" diye harekelenmiştir; bu hâliyle söz "onun fâsıklığını ve fâsık sayılmasını bilmiyorsak" anlamına gelir. Basılı neşirde hareke yoktur (III, 100). Tercümede "وَجَعَلَهُ" okundu: Onu fâsık sayan Allah'tır. Cessâs aşağıda da "Allah Teâlâ onun fâsıklığına hükmedince" der.
+
 == SON KISIM ==
 
 # Kaynakça
@@ -3326,7 +3370,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 
 ## Tercüme edilen eser {-}
 
-- Cessâs, Ebû Bekir er-Râzî, *el-Fusûl fi'l-usûl* (676).
+- Cessâs, Ebû Bekir er-Râzî, *el-Fusûl fi'l-usûl* (676). Basılı neşri: thk. Uceyl Câsim en-Neşemî, 2. baskı, Kuveyt: Evkaf ve İslâm İşleri Bakanlığı, 1414/1994.
 
 ## Usûl, kelâm, tefsir, fıkıh ve dil eserleri {-}
 
@@ -3384,6 +3428,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Şîrâzî, Ebû İshâk, *et-Tebsıra fî usûli'l-fıkh* (25787).
 - Taberî, *Câmi'u'l-beyân*, Türkî neşri (7798).
 - Tûfî, *Şerhu Muhtasari'r-Ravza* (10781).
+- Vâhidî, *Esbâbü'n-nüzûl*, Humeydân neşri (11314).
 - Zeccâc, *Me'âni'l-Kur'ân ve i'râbüh* (922).
 - Zencânî, *Tahrîcü'l-furû' ale'l-usûl* (6298).
 - Zerkeşî, *el-Bahrü'l-muhît fî usûli'l-fıkh*, Kütübî neşri (21593).
@@ -3420,3 +3465,4 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Safedî, *el-Vâfî bi'l-vefeyât* (6677).
 - Şîrâzî, Ebû İshâk, *Tabakātü'l-fukahâ* (1031).
 - Zehebî, *Siyeru a'lâmi'n-nübelâ*, Risâle neşri (10906).
+- Ziriklî, *el-A'lâm* (12286).

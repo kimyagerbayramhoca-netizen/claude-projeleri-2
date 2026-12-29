@@ -316,6 +316,64 @@ III, 149'daki "إلَّا بِضْعَةَ عَشَرَ حَدِيثًا، وَ�
 ### Araçta düzeltilenler
 Ayraçlı ya da üç noktalı Arapça ibarenin Türkçe satırda ters dizilmesi; italikten ve Arapçadan sonra gelen kapanış tırnağının yönü; dipnotun yazı yönü; kısa tablonun sayfa sonunda bölünmesi; sözlük madde başlarının küçük harfle basılması; sözlük ve dizinde "İ" ile "I" harflerinin yanlış sıralanması. Araç artık tanımı ilk cümlede verilmeyen kavramı ve yalnız harf büyüklüğüyle ayrılan iki maddeyi bildirir.
 
+## Basılı neşirle karşılaştırma ve III, 100–101 (2026-12-29)
+
+**Basılı neşrin taraması bulundu.** Kuveyt Evkaf Bakanlığı neşri, thk. Uceyl Câsim en-Neşemî, 2. baskı, 1414/1994. Tarama İnternet Arşivi'nde: <https://archive.org/details/hanafi_01_20150718_1543>. 3. cilt `03.pdf` (416 sayfa, md5 `ee8510d09291f8b5981f4531a038c812`); PDF sayfası basılı sayfayla aynıdır. Şâmile'deki metin bu neşirden girilmiştir, sayfa numaraları tutar.
+
+- Baskı, tek tük kelimeler dışında (ör. III, 50 "وهُدَانا") **harekesizdir**. Şâmile'deki harekeler sonradan konmuştur; yanlış hareke müellife ya da muhakkike mal edilmez. Dipnotlarda "neşirde" sözü yalnız harfler için, hareke için "Şâmile nüshasında" denir.
+- Baskının altında nüsha farkları ve muhakkik notları vardır; Şâmile'de bunlar yoktur.
+- Şâmile metni baskıya büyük ölçüde sadıktır, fakat yer yer dizgi hatası ve düşmüş kelime vardır.
+
+**Nasıl karşılaştırıldı?** III, 31–109 taramanın makine okumasıyla kelime kelime karşılaştırıldı (31–100: 15.906 kelime, 1.063 fark; 101–109: 2.111 kelime, 164 fark). Farkların büyük çoğunluğu makine okumasının hatasıdır; gerçek görünenlere sayfa görüntüsünde bakıldı. Hemzenin yeri (أ / إ) ayrıca tarandı. **Sınır:** Makine okuması bir harfi Şâmile'nin yanlışıyla aynı biçimde okuduysa fark görünmez; bu yüzden karşılaştırma eksiksiz sayılmaz.
+
+### Basılı neşre göre düzeltilen yerler
+
+Kural: Şâmile basılı neşirden ayrılıyorsa Arapça baskıya göre düzeltilir. Baskıda da şüpheli olan okuma metinde aynen kalır, dipnotla gösterilir.
+
+| Yer | Şâmile | Baskı | Tercümeye etkisi |
+|---|---|---|---|
+| III, 36 | "إنَّا إذَا رَأَيْنَا" | "أنا إذا رأينا" | Yok |
+| III, 36 | "وَإِضْرَابِهِ" | "وأضرابه" | Yok ("ve benzerleri" zaten doğruydu) |
+| III, 38 | "بِالِاسْتِدْلَالِ مَبْنِيًّا" | "الاستدلال مبنيا" | Yok |
+| III, 38 | "إنْ عَلِمْنَا ذَلِكَ" | "أن علمنا ذلك" | "أَنَّ عِلْمَنَا … كَعِلْمِنَا" okundu; cümle tamamlandı (okuma6) |
+| III, 42 | "مَنْ وَصَفْنَا بِخَبَرٍ" | "من وصفنا **حاله** بخبر" | "hâlini vasfettiğimiz" (okuma100) |
+| III, 46 | "الْعُقُولِ: إنَّ أَنْبِيَاءَ" | "أن أنبياء" | Yok |
+| III, 48 | "لَمَّا تَأَمَّلَ وَتَوَاتَرَ" | "لما تأمل **حاله** وتواتر" | "[bu haberin] durumunu düşününce" (okuma101) |
+| III, 52 | "بِمُخْبِرِ بَعْضِ الْجَمَاعَةِ" | "**بخبر** بعض الجماعة" | "bir kısmının haberiyle" (okuma102) |
+| III, 67 | "فَلَا تَكْرَهُ" | "فلا **تنكره**" | "hoşnutsuzluk göstermez" değil "inkâr etmez" (okuma103) |
+| III, 69 | "عَنْ أَنْفُسِهِمْ أَنَّهُمْ" | "إنهم" | Yok |
+| III, 83 | "إنْ أَجَابُو" | "إن أجابوا" | Yok |
+| III, 95 | "وَإِنْ أُمِرَ بِالْأَدَاءِ" | "**وإنما** أمر بالأداء" | "emrolunmuş olsa da" değil "ancak … diye emrolunmuştur" (okuma104) |
+| III, 99 | "ابْنِ عَبَّاسٍ: إنَّ الْحَائِضَ" | "أن الحائض" | Yok |
+| III, 100 | "أَنَّهُمَا أَرَادُوا قَتْلَهُ" | "أنهم أرادوا قتله" | "onlar" (okuma98) |
+| III, 105 | "وَإِنَّمَا كَأَنْ يَكُونَ" | "وإنما كان يكون" | Blok 38'de işlenecek |
+| III, 106 | "إنْ تَأْتِنِي بِمَنْ يَشْهَدُ" | "أن تأتني بمن يشهد" | Blok 39'da işlenecek |
+
+III, 96'da baskı "دليل على لزوم", Şâmile "دَلِيلًا عَلَى لُزُومِ" yazar; dil kuralına uygun olduğu için Şâmile'deki bırakıldı.
+
+**Okuma dipnotları.** "Neşirde …" diye alıntı yapan dipnotların alıntıları baskıda arandı: okuma98 ile okuma6'daki bir hemze dışında hepsi baskıda da var, yani bozuk okumalar Şâmile'nin değil neşrin. Yalnız harekeye dayanan on dipnotta (muhber, okuma26, 36, 68, 70, 76, 78, 79, 88, 99) ifade düzeltildi.
+
+**Muhakkik notu bir okumayı çözdü (okuma14, III, 46).** Neşirde "وخبر ان العادة" yazılıdır. Muhakkik asıl nüshadaki kelimenin "خبربان" diye de okunabildiğini söyler (dn. 3). Noktalar değişince kelime "وَجَرَيَانُ" olur; Cessâs "جَرَيَان الْعَادَةِ" sözünü III, 57'de iki kez, *Ahkâmü'l-Kur'ân*'da (III, 130; V, 197) ve *Şerhu Muhtasari't-Tahâvî*'de (III, 371; IV, 433) de kullanır. Eski okuyuş ("وَجَرَتْ بِهِ الْعَادَةُ") bırakıldı.
+
+**Yapılacak:** III, 31–100'ün altındaki öteki muhakkik notları henüz okuma dipnotlarıyla karşılaştırılmadı. Yukarıdaki örnek bunun işe yaradığını gösterir.
+
+### III, 100–101 (blok 33)
+
+İki sayfa baskının görüntüsünden okundu.
+
+| Yer | Neşir | Karar |
+|---|---|---|
+| III, 100 | "وجعله فاسقا" (harekesiz; Şâmile "وَجَعْلَهُ") | "وَجَعَلَهُ" okundu (okuma99). Şart gerçekleşmiş bir hâldir, cevap "فَوَجَبَ" ile gelir; aynı kalıp III, 53'te vardır ("فَإِنْ كَانَ خَبَرُ الْوَاحِدِ يُوجِبُ الْعِلْمَ … فَوَجَبَ أَنْ يَعْلَمَ"). "فَإِنَّا لَمْ نَعْلَمْ" okuması harf eklediği için bırakıldı. |
+| III, 100 | "بِتَنَاوُلِهَا" | "ذكر"ye bağlandı; "يَتَأَوَّلُهَا" da olabilir, anlam değişmez |
+| III, 100 | "عَدْلًا مِنْهُ الظَّاهِرُ" | "zâhiren âdil" |
+| III, 101 | "فَالنَّبِيُّ" | Asıl nüshada "في النبي"; "فالنبي" muhakkikin düzeltmesidir (III, 100, dn. 4). Tercümeyi etkilemez |
+
+**Olayın rivayeti.** Metindeki çoğula ("öldürmek istediler") uyan rivayet Vâhidî'dedir: "إِنَّ بَنِي الْمُصْطَلِقِ قَدْ مَنَعُوا صَدَقَاتِهِمْ وَأَرَادُوا قَتْلِي" (*Esbâbü'n-nüzûl*, s. 390). Ahmed b. Hanbel'in rivayetinde (no. 18459) Velîd yalnız Hâris b. Ebû Dırâr'ı suçlar. Cessâs'ın tefsirindeki rivayette ise (V, 278) Velîd "ارتدوا" (dinden döndüler) der; oradan yalnız kabilenin adı alındı.
+
+**Velîd b. Ukbe'nin vefatı.** 61/680 yılı Ziriklî'den alındı (*el-A'lâm*, VIII, 122). Muhakkik de 61 yılını verir (III, 100, dn. 2). İbn Hacer yıl vermez, "Muâviye'nin hilâfetine kadar yaşadı" der (*Takrîb*, no. 7442).
+
+**Bağımsız denetim (2026-12-29, `opus-danisman`).** Anlamı bozan hata yok; 11 öneri. Metinde doğrulanıp işlenenler: ¶2 "[bu kimse]" (söz Cessâs'a mal olmasın diye), ¶2 ve ¶4 "güvenilir bildiği için", ¶3 cümle yapısı, ¶4 "bunda … delâlet yoktur", ¶6 "[haber veren âdil kimse]", ¶7 fazla ayraç, hadis ayracı ve iki dipnot. "فَهَذَا اعْتِبَارٌ" için "ölçü (itibar)" denildi ve III, 97 ile 99'daki iki yer de aynı biçime getirildi: Tek başına "itibar" günümüz okuruna "saygınlık" der.
+
 ## Sıradaki bloklar için hazır kaynaklar (III, 100–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
@@ -323,7 +381,11 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 | Blok | Kaynak | Ne için |
 |---|---|---|
 | 33 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 116–117 [6319/535–536] | Hucurât 49/6 ile istidlâlin tenkidi, Velîd b. Ukbe |
-| 33 | Cessâs, *Ahkâmü'l-Kur'ân*, V, 279 [23579/1825] | Aynı âyet ve muâmelât haberi (izah 16'da kullanıldı) |
+| 33 | Cessâs, *Ahkâmü'l-Kur'ân*, V, 278–279 [23579/1824–1825] | Âyetin iniş sebebi, iki okuyuş; muâmelât haberi (izah 16'da kullanıldı) |
+| 33 | Vâhidî, *Esbâbü'n-nüzûl*, s. 390 [11314/387] (Zağlûl neşri s. 407 [11456/406]) | Velîd'in sözü: "Benî Mustalik zekâtlarını vermedi ve beni öldürmek istedi" |
+| 33 | Ahmed b. Hanbel, *el-Müsned*, no. 18459 [25794/14978–14979] | Hâris b. Ebû Dırâr rivayeti |
+| 35 | Basılı neşir, III, 102, dipnot 1 | "حتى" yerine asıl nüshada "عيسى" yazılı |
+| 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci; Hakem b. Ebi'l-Âs |
 | 35 | Cessâs, *el-Fusûl*, III, 286–288 | Zülyedeyn kıssasında Îsâ b. Ebân'ın görüşü (izah 22'de kullanıldı) |
 | 37–40 | Şâfiî, *er-Risâle*, s. 432–435 ve 444 [8180/518–520, 530]; Gazâlî, *el-Mustasfâ*, s. 122, 124 [5459/120, 122] | Halifelerin ikinci râvi istemesinin sebepleri |
 | 40 | Gazâlî, *el-Mustasfâ*, s. 135–136 [5459/133–134]; Cessâs, *el-Fusûl*, III, 114–118 [676/737–741] | Umûm-ı belvâ |

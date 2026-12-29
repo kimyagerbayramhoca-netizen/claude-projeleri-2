@@ -27,4 +27,4 @@ Onlardan bazıları şöyle demiştir: Sayıları dörtten fazla olan bir toplul
 
 Onlardan diğerleri ise şöyle demiştir: Beş ve daha fazla kişinin haberi sırasında bilginin, onlardan dört ya da daha az kişinin haberiyle hâsıl olması imkânsız değildir; onlardan doğru söyleyenin bir kişi olması, geri kalanların ise kesinlik ve görme olmaksızın haber vermiş olmaları da [imkânsız değildir]. Bununla birlikte o bir kişi tek başına kalsaydı, onun sözüyle bilginin hâsıl olması mümkün olmazdı. Çünkü Allah Teâlâ âdeti, ancak durumunu vasfettiğimiz topluluğun haber vermesi sırasında kalplerimizde bilgiyi yaratması üzerine cârî kılmıştır. Haber veren, haberiyle bilgiyi gerektiren değildir ki topluluğun haberlerinde doğru söylemesi şart koşulsun.
 
-Dediler ki: Durum böyle olunca, haber verenler dörtten fazla olduktan sonra, haber veren topluluğun bir kısmının, dört ya da daha az olsalar bile, haber verdiği şeyin bilgisinin hâsıl olması imkânsız değildir.
+Dediler ki: Durum böyle olunca, haber verenler dörtten fazla olduktan sonra, haber veren topluluğun bir kısmının haberiyle, bunlar dört ya da daha az olsalar bile, bilginin hâsıl olması imkânsız değildir.

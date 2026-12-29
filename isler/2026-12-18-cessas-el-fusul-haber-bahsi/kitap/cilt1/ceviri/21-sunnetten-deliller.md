@@ -9,7 +9,7 @@ Ve onun {sav} Veda Haccında söylediği şu sözü: "Burada bulunan, bulunmayan
 
 Ve ondan {sav} rivayet edildiğine göre teşrîk günlerinde "Bu günler yeme, içme ve eşlerle birlikte olma günleridir" [Müslim, no. 1141, 1142; "eşlerle birlikte olma" ifadesi olmaksızın] diye nidâ edilmesini emretmiştir. Hayber günü ehlî [eşeklerin] etlerini yasakladığının nidâ edilmesini emretmiş [Müslim, no. 1940],[^okuma37] bazı yolculuklarında da "Konakladığınız yerlerde namaz kılın" [Müslim, no. 697] diye nidâ edilmesini emretmiştir.
 
-Ve Ramazan ayında hilâlin görülmesi hususunda bir bedevînin şahitliğini kabul etmiştir [Ebû Dâvûd, no. 2340; İbn Mâce, no. 1652]. Bunların benzeri olup din işinde haber-i vâhidin kabulünü gerektiren pek çok haber vardır. Bu haberlerin gelişi âhâd yoluyla olsa da bunlar ümmet içinde yaygın ve müstefîz haberlerdendir. Ümmet bunları kabulle karşılamış; ilmi nakletmede ve onu işitmemiş olana ulaştırmada, münâdînin nidâsını kabul etmede ve bu yolda cereyan eden şeylerde kullanmıştır.
+Ve Ramazan ayında hilâlin görülmesi hususunda bir bedevînin şahitliğini kabul etmiştir [Ebû Dâvûd, no. 2340; İbn Mâce, no. 1652]. Bunların benzeri olup din işinde haber-i vâhidin kabulünü gerektiren pek çok haber vardır. Bu haberlerin gelişi âhâd yoluyla olsa da bunlar ümmet içinde yaygın ve müstefîz haberlerdendir. Ümmet bunları kabulle karşılamış; ilmi nakletmede ve onu işitmemiş olana ulaştırmada, münâdînin nidâsını kabul etmede ve buna benzer şeylerde kullanmıştır.
 
 Îsâ b. Ebân {rh} bununla ihticac etmiş ve bunların bazısını mürsel olarak rivayet etmiştir. Cahillerden bazıları onun bununla ihticac etmesine şaşar ve şöyle der: Haber-i vâhidi iptal edenlere karşı mürsel bir haberle nasıl ihticac edilir?
 

@@ -6,7 +6,7 @@ ayet: 2:282@52-55
 
 [Bu kimse], Peygamber'in {sav} tek bir kişiye kendisinden [işittiğini] edâ etmesini emretmesi hakkında şöyle demiştir: Bunda onun haberinin kabul edileceğine delâlet yoktur; çünkü edâ emri fâsıkları bırakıp yalnız âdil kimselere mahsus değildir.
 
-Fâsık edâ ile emrolunmuştur, fakat bu onun haberinin kabul edileceğine delâlet etmez. Tek şahit de şahitliğini edâ etmekle emrolunmuştur, fakat bu onun tek başına şahitliğinin kabul edileceğine delâlet etmez. Öyleyse tek ve âdil bir kimsenin işittiği hükmü edâ etmekle emrolunmasında da onun tek başına haberinin kabul edileceğine delâlet yoktur. O, edâ ile emrolunmuş olsa da bu, [haberin] yayılması ve yaygınlaşması içindir.
+Fâsık edâ ile emrolunmuştur, fakat bu onun haberinin kabul edileceğine delâlet etmez. Tek şahit de şahitliğini edâ etmekle emrolunmuştur, fakat bu onun tek başına şahitliğinin kabul edileceğine delâlet etmez. Öyleyse tek ve âdil bir kimsenin işittiği hükmü edâ etmekle emrolunmasında da onun tek başına haberinin kabul edileceğine delâlet yoktur. O, ancak [haber] yayılsın ve yaygınlaşsın diye edâ ile emrolunmuştur.
 
 Ebû Bekir dedi ki: Bu mânâ hakkında daha önce söz etmiştik.
 

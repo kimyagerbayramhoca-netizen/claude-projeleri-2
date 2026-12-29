@@ -2,7 +2,7 @@
 baslik: Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 durum: aktif
 baslangic: 2026-12-18
-guncelleme: 2026-12-26
+guncelleme: 2026-12-29
 etiketler: kitap,tercume,usul,kisisel
 ---
 
@@ -21,7 +21,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 ## Bu işe özel kurallar
 - **Kapsam yalnız haber bahsi:** 3. cilt s. 31 "Bâbü'l-kelâm fi'l-ahbâr" ile başlar, s. 214'te biter (s. 215 "Ef'âlü'n-Nebî" babı kapsam dışı). Öncesi ve sonrası (nesih, şerâi', ef'âl, icmâ…) çevrilmez.
 - `islami-kitap` skill'i, **Klasik eser tercümesi (Şâmile hattı)** + **ağır metin** yöntemi (`references/agir-metin.md`; usûl). Künyede `sozluk: [usul, kelam]` (skill'de hadis sözlüğü yok) + kitaba özel `kitap/cilt1/sozluk.yaml`.
-- Arapça metin tek neşirden, harfi harfine; düzeltme/tamamlama yok. Neşrin sayfası her birimin kaynağında.
+- Arapça metin tek neşirden, harfi harfine; tamamlama yok. **Tek istisna:** Şâmile nüshası basılı neşirden ayrılıyorsa basılı neşre göre düzeltilir (`kitap.md` ve `arapca-metin.md` birlikte; anlamı etkileyen düzeltme dipnotta). Baskıda da şüpheli olan okuma metinde aynen kalır, dipnotla gösterilir. Neşrin sayfası her birimin kaynağında.
 - **İki cilt:** 1. cilt III, 31–109 (haberin kısımları, mütevâtir, haber-i vâhidin mûcebi ve kabulü); 2. cilt III, 113–211 (haber-i vâhidin kabul şartları, mürsel, ziyadeler, rivayet yolları, râvinin muhalefeti). Şâmile'de III, 110–112 ve 212–214 numaralı sayfa yok; metin kesintisiz.
 - **İzah katmanı var:** her iki dilli bölümün ardına `::: izah` (Ne yapıyor? / Akış / Kilit kavramlar / Neden önemli?); görüşler sahibine nispet, kaynaksız okuma "bize göre".
 - **İzahlar geniş ve her konu başlığının sonunda** (kullanıcı, 2026-12-24: "İzah kısmını geniş tut ve konu başlığının sonuna koy devam et"). Her `::: paralel` bloğunun hemen ardına kendi izahı gelir; ölçü `ornek-cikti/mustasfa/` izahları (kaynaklı "Neden önemli?", gerekirse tablo). Atıflar `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla girer. Yazılmış bloklara da sonradan eklenir.
@@ -31,6 +31,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 
 ## Bağlam ve kaynaklar
 - Şâmile: *el-Fusûl fi'l-usûl*, kitap no 676 (4 cilt; Kuveyt Evkaf neşri sayfalamasıyla). Haber bahsi: [3/31, sayfa 665](https://shamela.ws/book/676/665) → [3/214, sayfa 811](https://shamela.ws/book/676/811). Sonraki bab: [3/215 Ef'âlü'n-Nebî](https://shamela.ws/book/676/812).
+- **Basılı neşrin taraması (2026-12-29'da bulundu):** [İnternet Arşivi, `hanafi_01_20150718_1543`](https://archive.org/details/hanafi_01_20150718_1543), 3. cilt `03.pdf` (thk. Uceyl Câsim en-Neşemî, 2. baskı, 1414/1994; PDF sayfası = basılı sayfa). Şâmile aynı baskıyı kopyalar; baskı harekesizdir, harekeler Şâmile'nindir. Baskının altındaki nüsha farkları ve muhakkik notları Şâmile'de yoktur. Tarama depoya konmaz ve dağıtılmaz, yalnız bağlantısı yazılır.
 - Tespit edilen bablardan bazıları: Bâbü'l-kelâm fi'l-ahbâr ve ihtilâfi'n-nâs fî usûli'l-ahbâr (3/31) · Zikru vücûhi'l-ahbâr ve merâtibihâ (İsâ b. Ebân'dan, 3/35) · Mûcebü ahbâri'l-âhâd (3/63) · Kabûlü şerâiti ahbâri'l-âhâd (3/113) · el-Haberü'l-mürsel (3/145) · Ziyâdâtü elfâzi'l-hadîs (3/177) · (rivayet yolları/icâze-kitâbet, 3/193 civarı) · Râvinin/selefin hadise muhalefeti (3/208 civarı). Tam bab listesi metin alınırken çıkarılacak.
 - Hacim tahmini: ~184 Arapça sayfa (Şâmile'de 147 sayfa kaydı); yaklaşık 50-55 bin Arapça kelime. İki dilli orta boyda kabaca 550-650 sayfa (tahmin; ilk babın dizgisinden sonra kesinleşir).
 
@@ -64,6 +65,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-26 | Şüpheli yerde önce müellifin aynı sözü başka yerde nasıl kurduğuna bakılır; sonraki müelliflerin paraleli yalnız dipnotta ihtimal olarak yazılır | III, 37'deki bozuk taksim cümlesi III, 63 ile çözüldü |
 | 2026-12-26 | Az örnekten ya da tek müelliften genelleme yapılmaz; müellifin adı yazılır, kendi yorumumuz "bize göre" ile işaretlenir | Beşinci denetimin en sık bulgusu buydu |
 | 2026-12-26 | Beş satıra kadar olan tablo sayfa sonunda bölünmez; sözlük tanımları "-ma/-me" ya da isimle biter | Okunurluk ve biçim birliği; kural `islami-kitap` belgelerinde |
+| 2026-12-29 | Şâmile nüshası basılı neşirden ayrılıyorsa basılı neşir esas alınır; hareke için "Neşirde" değil "Şâmile nüshasında" denir | Basılı neşrin taraması bulundu; baskı harekesiz, Şâmile'de birkaç yazım hatası var |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -82,6 +84,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-25 | GitHub taraması (17 depo okundu, hiçbiri kurulmadı); `klasik-tercume` ve `islami-kitap`'a Türkçe sınaması, dört geçişli denetim ve kaynak doğrulama kuralları eklendi. Arapça ile Türkçeyi sayarak karşılaştıran denetim yazıldı ve ölçüldü. İki tur bağımsız denetimle birlikte 130 kadar düzeltme; hadis numaraları doğrulandı (dördü bu geçişte yeniden açılmadı), eksik iki numara bulundu. Blok 16'nın izahı yazıldı (23 yeni defter kaydı, toplam 81). Kaynakça 6 eserden 52'ye çıktı; araca kaynakça kontrolü eklendi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla aynı (15.243 kelime, 63 âyet). PDF 300 sayfa + kapak. Ayrıntı: `kitap/cilt1/tercume-notlari.md` son bölüm | opus-danisman (denetim) + Opus (doğrulama, uygulama, izah, araç) |
 | 2026-12-25 | Blok 17–30'un geniş izahları yazıldı (`kitap/cilt1/izah/17…30-*.md`), blok 1 ve 2'nin izahları genişletildi; okuma dipnotları 71–87. Kilit kavramların tanımları sayfaya alındı (82 madde). Dördüncü bağımsız denetim izah 17–32'yi okudu: 95 bulgu, 199 düzeltme. Araçta Arapça ibarenin ve tırnakların yönü, dipnotun yazı yönü, tablo bölünmesi düzeltildi; kapakta ISBN kutusu isteğe bağlı oldu | üç opus-danisman (denetim) + Opus (izah, doğrulama, uygulama, araç) |
 | 2026-12-26 | Blok 31–32'nin izahları baştan yazıldı. Beşinci bağımsız denetim izah 1–16, 31 ve 32'yi okudu: 151 bulgu, 289 düzeltme; ayrıca kendi okumamızdan 72 ve son bakıştan 10 düzeltme. III, 37'deki eksik ibare III, 63'e göre tamamlandı; okuma dipnotları 88–97. Kaynak defterindeki 381 kaydın alıntıları açılan kaynak sayfalarıyla karşılaştırıldı; bütün hadis numaraları metinleriyle doğrulandı. Kaynakça 85 eser. Sözlük ve dizin sırası (İ/I) düzeltildi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla aynı (15.243 kelime, 63 âyet). PDF 398 sayfa + kapak (sırt 18 mm). Ayrıntı: `kitap/cilt1/tercume-notlari.md` son bölüm | dört opus-danisman (denetim) + Opus (doğrulama, uygulama, araç) |
+| 2026-12-29 | Basılı neşrin taraması bulundu. III, 31–100'ün Şâmile metni baskının makine okumasıyla karşılaştırıldı, ayrılan yerlere sayfa görüntüsünden bakıldı; 101–109'da yalnız şüpheli okumalara ve hemzelere bakıldı. 16 yer baskıya göre düzeltildi; anlamı değiştirenler III, 38, 42, 48, 52, 67, 95 ve 100. "Neşirde…" diyen dipnotların alıntıları baskıda arandı; on dipnotta hareke ifadesi düzeltildi. III, 46'daki şüpheli kelime muhakkik notuyla çözüldü ("وَجَرَيَانُ الْعَادَةِ"). Blok 33'ün tercümesi yazıldı (III, 100–101, `ceviri/34-…`, okuma dipnotları 98–99); okuma 100–104 eski bloklara eklendi. Bağımsız denetim: anlamı bozan hata yok, 11 öneri işlendi. Dizgide yan yana iki dipnot işareti artık "5,6" diye ayrılıyor (`islami-kitap`). `denetle` 0 uyarı; Arapça kaynakla fark yok; PDF 402 sayfa. Ayrıntı `kitap/cilt1/tercume-notlari.md` son bölümde | opus-danisman (denetim) + Opus (karşılaştırma, tercüme, doğrulama) |
 
 ## Sıradaki adımlar
 İş parça parça yürür: Her turda bir parça yapılır, gösterilir ve durulur; kullanıcı "devam" deyince sıradakine geçilir. Bir bloğun tercümesi bir parça, izahı ayrı bir parçadır.
@@ -89,33 +92,37 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Tercüme parçası: tercüme → `tahlil` → bağımsız denetim (opus-danisman) → düzeltme → kitaba ekleme.
 - İzah parçası: kaynakları açıp okuma → izah → defter kayıtları → `denetle` → dizgi ve sayfa görüntüsü.
 
-1. **1. ciltte kalan metin: III, 100–109.** Arapçası `kitap/cilt1/arapca-metin.md` 823. satırdan sona kadar (2.435 kelime). Dosya adı `ceviri/34-…` ile, okuma dipnotları `okuma98` ile başlar. Hazır kaynak listesi `tercume-notlari.md` son bölümde. Bir blok aslın aşağı yukarı bir sayfasıdır; 38 ve 40 uzun gelirse ikiye bölünür.
+- **Her yeni blokta önce basılı neşrin sayfası ve altındaki muhakkik notları görüntüden okunur** (tarama bağlantısı "Bağlam ve kaynaklar"da).
 
-| Blok | Yer | Konu | Kelime | İlk bakışta şüpheli okuma (→ düşünülen) |
+1. **Sıradaki parça: blok 33'ün izahı** (III, 100–101; dosya `izah/34-…`). Hazır malzeme `tercume-notlari.md` son bölümde.
+2. **1. ciltte kalan metin: III, 101–109.** Tercüme dosyası `ceviri/35-…` ile, okuma dipnotları `okuma105` ile başlar. Bir blok aslın aşağı yukarı bir sayfasıdır; 38 ve 40 uzun gelirse ikiye bölünür.
+
+| Blok | Yer | Konu | Kelime | Şüpheli okuma (→ düşünülen); **B:** basılı neşirde |
 |---|---|---|---|---|
-| **33** | III, 100–101 | Hucurât 49/6 ve Velîd b. Ukbe ile delil; cevap; "belki şimdi fâsık olmuştur" itirazı | 248 | "بِتَنَاوُلِهَا" (→ يَتَأَوَّلُهَا); "أَنَّهُمَا أَرَادُوا" (→ أَنَّهُمْ); "فَإِنْ لَمْ نَعْلَمْ فِسْقَهُ" cümlesinin cevabı; "عَدْلًا مِنْهُ الظَّاهِرُ" |
-| 34 | III, 101 | Haberi şahitliğe kıyas; cevap: Şahitlik haberin aslı değildir | 228 | "أَنَّ الشَّهَادَاتِ كَذَلِكَ حُكْمُهَا" (→ لِأَنَّ) |
-| 35 | III, 101–102 | Zülyedeyn kıssası; âhâd haberin kabul şartları; cuma ve hilâl örnekleri | 242 | "لَا يُمْكِنُهُ حَتَّى إثْبَاتُ" (fazla "حَتَّى") |
-| 36 | III, 102–103 | Ahidnâme ve iktâlarda iki şahit; Peygamber'in hüküm mektupları | 189 | "مِنْ اثْنَيْنِ" önünde "أَكْثَرَ" düşmüş olabilir |
-| 37 | III, 103–105 | Halifelerin uygulamalarıyla delil: nine, izin isteme, cenin, Fâtıma bt. Kays, Hakem, Berva', kunut sureleri, Hişâm b. Hakîm | 272 | "فِي الْحَبْسِ" (→ الْجَنِينِ); "الْعِلَّةُ مُوجِبَةٌ" (→ مَوْجُودَةٌ) |
-| 38 | III, 105–106 | Toplu cevap: Bu haberleri âhâd olduğu için değil, illetleri sebebiyle reddettiler | 346 | "كَأَنْ يَكُونَ" (→ كَانَ يَكُونُ); III, 106 başında yinelenen cümle |
-| 39 | III, 106–107 | Ebû Bekir ve Muğîre'nin nine haberi (Îsâ b. Ebân'ın açıklaması); Bilâl'in haberiyle hükmün bozulması | 216 | "وَإِلَّا قَدْ ضَعُفَ"; "إنْ تَأْتِنِي" (→ ائْتِنِي) |
-| 40 | III, 107 | Ömer'in izin isteme haberini reddi (umûm-ı belvâ); cenin haberi ve Hamel b. Mâlik | 294 | "رِوَايَةِ الْهِلَالِ" (→ رُؤْيَةِ); "فِي الْجَدِّ" ve "فِي الْخَبَرِ" (→ الْجَنِينِ) |
-| 41 | III, 108 | Fâtıma bt. Kays haberi ve Kitap'a aykırılık [Talâk 65/6] | 209 | "بَعَثَ النَّبِيُّ … يَقُولُ" (→ سَمِعْتُ); "مَنْصُوصٌ عَلَيْنَا" |
-| 42 | III, 108–109 | Hakem b. Ebi'l-Âs, Berva' bt. Vâşık, kıraatler; 1. cildin sonu | 191 | "الْحَكَمِ بْنِ الْعَاصِ" / "أَبِي الْعَاصِ" |
+| **33** | III, 100–101 | Hucurât 49/6 ve Velîd b. Ukbe ile delil; cevap; "belki şimdi fâsık olmuştur" itirazı | 248 | **Tercümesi bitti, izahı sırada.** "أَنَّهُمَا" baskıya göre "أَنَّهُمْ" yapıldı; öteki okumalar okuma 98–99'da ve notlarda |
+| 34 | III, 101 | Haberi şahitliğe kıyas; cevap: Şahitlik haberin aslı değildir | 228 | "أَنَّ الشَّهَادَاتِ كَذَلِكَ حُكْمُهَا" (→ لِأَنَّ). **B:** aynı |
+| 35 | III, 101–102 | Zülyedeyn kıssası; âhâd haberin kabul şartları; cuma ve hilâl örnekleri | 242 | "لَا يُمْكِنُهُ حَتَّى إثْبَاتُ" (fazla "حَتَّى"). **B:** aynı; muhakkik notu: asıl nüshada "عيسى" yazılı (→ "عَسَى", belki) |
+| 36 | III, 102–103 | Ahidnâme ve iktâlarda iki şahit; Peygamber'in hüküm mektupları | 189 | "مِنْ اثْنَيْنِ" önünde "أَكْثَرَ" düşmüş olabilir. **B:** aynı |
+| 37 | III, 103–105 | Halifelerin uygulamalarıyla delil: nine, izin isteme, cenin, Fâtıma bt. Kays, Hakem, Berva', kunut sureleri, Hişâm b. Hakîm | 272 | "فِي الْحَبْسِ" (→ الْجَنِينِ); "الْعِلَّةُ مُوجِبَةٌ" (→ مَوْجُودَةٌ). **B:** ikisi de aynı |
+| 38 | III, 105–106 | Toplu cevap: Bu haberleri âhâd olduğu için değil, illetleri sebebiyle reddettiler | 346 | "كَأَنْ يَكُونَ" Şâmile'nin hatasıydı, metinde baskıya göre "كَانَ يَكُونُ" yapıldı; III, 106 başında yinelenen cümle |
+| 39 | III, 106–107 | Ebû Bekir ve Muğîre'nin nine haberi (Îsâ b. Ebân'ın açıklaması); Bilâl'in haberiyle hükmün bozulması | 216 | "وَإِلَّا قَدْ ضَعُفَ" (**B:** aynı); "إنْ تَأْتِنِي" metinde baskıya göre "أَنْ تَأْتِنِي" yapıldı (→ ائْتِنِي de okunabilir) |
+| 40 | III, 107 | Ömer'in izin isteme haberini reddi (umûm-ı belvâ); cenin haberi ve Hamel b. Mâlik | 294 | "رِوَايَةِ الْهِلَالِ" (→ رُؤْيَةِ); "فِي الْجَدِّ" ve "فِي الْخَبَرِ" (→ الْجَنِينِ). **B:** ilk ikisi aynı, üçüncüye bakılacak |
+| 41 | III, 108 | Fâtıma bt. Kays haberi ve Kitap'a aykırılık [Talâk 65/6] | 209 | "بَعَثَ النَّبِيُّ … يَقُولُ" (→ سَمِعْتُ); "مَنْصُوصٌ عَلَيْنَا". **B:** ikisi de aynı |
+| 42 | III, 108–109 | Hakem b. Ebi'l-Âs, Berva' bt. Vâşık, kıraatler; 1. cildin sonu | 191 | "الْحَكَمِ بْنِ الْعَاصِ" (III, 108) / "أَبِي الْعَاصِ" (III, 103). **B:** aynı |
 
-2. **Yöntem (her izah):** `izah/NN-ad.md` (Ne yapıyor? / Akış / Kilit kavramlar / gerekirse tablo / Neden önemli? / "Sıradaki kısım" notu) → kitap.md'de bloğun hemen ardına → her atıf `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla → yeni eser aynı gün `# Kaynakça`'ya → `denetle` + `tahlil` → `yap --bicim pdf`; "N. sayfası boş kaldı" notu çıkarsa izah kaynaklı içerikle uzatılır ya da kısaltılır (izah çift sayfa tutmalı).
-3. 1. cilt bitince: PDF ve kapak yeniden, sayfa sayısı ve sırt kesinleşir; `klasik-tercume` § 7 kontrol listesi.
-4. Sonra 2. cilt (`kitap.py yeni kitap/cilt2`, III, 113–211), aynı yöntemle.
-5. Bitişte: belirsiz okumalar için basılı Kuveyt neşriyle karşılaştırma ve uzman kontrolü önerilir.
-6. İsteğe bağlı: az dolu izah sonlarını (5, 6, 29) kaynaklı içerikle doldurmak.
+3. **Yöntem (her izah):** `izah/NN-ad.md` (Ne yapıyor? / Akış / Kilit kavramlar / gerekirse tablo / Neden önemli? / "Sıradaki kısım" notu) → kitap.md'de bloğun hemen ardına → her atıf `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla → yeni eser aynı gün `# Kaynakça`'ya → `denetle` + `tahlil` → `yap --bicim pdf`; "N. sayfası boş kaldı" notu çıkarsa izah kaynaklı içerikle uzatılır ya da kısaltılır (izah çift sayfa tutmalı).
+4. **Muhakkik notları (ayrı parça):** III, 31–100'ün sayfa altındaki nüsha notlarını okuyup okuma dipnotlarıyla karşılaştırmak. İlk örnek III, 46'daki şüpheli kelimeyi çözdü. Şimdi ya da cilt sonunda yapılabilir.
+5. 1. cilt bitince: PDF ve kapak yeniden, sayfa sayısı ve sırt kesinleşir; `klasik-tercume` § 7 kontrol listesi.
+6. Sonra 2. cilt (`kitap.py yeni kitap/cilt2`, III, 113–211), aynı yöntemle.
+7. Bitişte uzman kontrolü önerilir. Baskıyla karşılaştırma makine okumasına dayanır; makinenin Şâmile ile aynı yanlışı okuduğu bir harf gözden kaçmış olabilir.
+8. İsteğe bağlı: az dolu izah sonlarını (5, 6, 29) kaynaklı içerikle doldurmak.
 
-**Gelinen yer:** Tercüme III, 100 (4. bab); 32 bloğun hepsinin geniş izahı var ve hepsi bağımsız denetimden geçti. PDF 398 sayfa (2026-12-26). Bilinen yanlış alarmlar: tahlil'de izah 06 "mûcize"; izah 16'da "sûresinden", "görmeye engel", "mubah".
+**Gelinen yer:** Tercüme III, 101 (4. bab, blok 33). 33 bloğun hepsi bağımsız denetimden geçti; ilk 32'sinin geniş izahı var. PDF 402 sayfa (2026-12-29). Bilinen yanlış alarmlar: tahlil'de izah 06 "mûcize"; izah 16'da "sûresinden", "görmeye engel", "mubah".
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?
 - Kullanıcının bilgisayarındaki `yetenekler` klasörü taranacaktı; bu oturumdan o klasöre erişilemiyor. Klasörün zip'i gelirse ya da bağlantı açılırsa taranacak.
-- Belirsiz okumalar (liste `kitap/cilt1/tercume-notlari.md` son bölümde) ancak basılı Kuveyt neşriyle kesinleşir.
+- Baskıda da şüpheli olan okumalar (dipnotlarda gösterildi) ancak yazma nüshaya bakılarak kesinleşir.
 - Bişr el-Merîsî'nin vefat yılı kaynaklarda farklı (218, 219, 228); metinde 218/833 yazılı. Dahhâk b. Süfyân ile Hamel b. Mâlik'in vefat yılı bulunamadı.
 - Matbaa 16'lık forma isterse künyeye `forma: 16` yazılır (sona boş sayfa eklenir).
 
