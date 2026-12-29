@@ -21,6 +21,7 @@ from .satir import duz
 COZ = 40          # sayfa yoklaması (nokta/inç); yer ölçmeye yeter, 400 sayfa birkaç saniye sürer
 KOYU = 190        # bundan açık griler (kutu zemini, filigran) yazı sayılmaz
 PAY_MM = 2.0      # yazı kenar boşluğuna bundan fazla girerse taşmıştır
+AZ_SATIR = 5      # önceki sayfadan taşıp bu kadar ya da daha az satırda kalan sayfa toplanmalıdır
 _H = "A-Za-zçğıöşüÇĞİÖŞÜâîûÂÎÛ"
 # Tanınmayan ya da yanlış yazılmış işaret okuyucuya olduğu gibi gider: {sav }, {lügat:…}, ##Başlık, *yarım italik
 ISARET = re.compile(rf"\{{[^{{}}]{{0,80}}[{_H}][^{{}}]{{0,80}}\}}|:::|\*\*|\*(?=[{_H}])|(?<=[{_H}])\*|\[\^[^\]\s]+\]|\ufffd"
@@ -306,17 +307,9 @@ def pdf_sina(yol, k, r, klasor, bakilan, secili=None, hepsi=False):
         r.bak(f"sağ sayfa boş kalmış: PDF s. {araliklar(sagbos)}")
     if [i for i in bos if not i % 2]:
         r.satirlar.append(f"    boş sol sayfalar (sonraki bölüm sağ sayfadan başlasın diye): {araliklar(i for i in bos if not i % 2)}")
-    kisa = []
-    for i in range(2, son + 1):
-        o, onceki = olculer[i - 1][0], olculer[i - 2][0]
-        satir = _satir_say(sayfalar[i - 1]) if i <= len(sayfalar) else 9
-        # üst başlık ve sayfa numarası da satır sayılır; önceki sayfa doluysa burada bir iki satır taşmış demektir.
-        # İki dilli açılımda bir yüzün kısa kalması olağandır: sayfanın kendisi ya da karşısı Arapçaysa sayılmaz.
-        if (o and onceki and 0 < satir - 2 <= 2 and o[1] < d.ust and _satir_say(sayfalar[i - 2]) >= 20
-                and not any(_arapca_mi(sayfalar[j - 1]) for j in (i, i ^ 1) if j <= len(sayfalar))):
-            kisa.append(i)
+    kisa = az_satirli([o for o, _ in olculer[:son]], sayfalar, d.ust)
     if kisa:
-        r.bak(f"bir iki satırda kalan sayfa: PDF s. {araliklar(kisa)} (önceki sayfadan taşmış)")
+        r.bak(f"birkaç satırda kalan sayfa: PDF s. {araliklar(kisa)} (önceki sayfadan taşmış; kısaltın ya da doldurun)")
     bolunen = _tablo_bolunen(k, sayfalar)
     for p, satir, yer in bolunen:
         r.bak(f"tablo bölünmüş: PDF s. {p}–{p + 1} ({satir} satırlık, kitap.md satır {yer})")
@@ -347,6 +340,20 @@ def pdf_sina(yol, k, r, klasor, bakilan, secili=None, hepsi=False):
     if not secili:
         bakilan[yol.name] = izler
     return n
+
+
+def az_satirli(olculer, sayfalar, ust):
+    """Önceki dolu sayfadan taşıp birkaç satırda kalan sayfalar. Üst başlık ve sayfa numarası da satır sayılır; üst başlığı
+    olmayan sayfa (bölüm başı) taşma değildir. İki dilli açılımda bir yüzün kısa kalması olağandır: sayfanın kendisi ya da
+    karşısı Arapçaysa sayılmaz."""
+    out, n = [], min(len(olculer), len(sayfalar))
+    for i in range(2, n + 1):
+        o, onceki = olculer[i - 1], olculer[i - 2]
+        if (o and onceki and 0 < _satir_say(sayfalar[i - 1]) - 2 <= AZ_SATIR and o[1] < ust
+                and _satir_say(sayfalar[i - 2]) >= 20
+                and not any(_arapca_mi(sayfalar[j - 1]) for j in (i, i ^ 1) if j <= len(sayfalar))):
+            out.append(i)
+    return out
 
 
 def _satir_say(metin):

@@ -154,6 +154,21 @@ def test_yetim_noktalama_kurali():
         assert not YETIM.search(temiz), temiz
 
 
+def test_birkac_satirda_kalan_sayfa():
+    sys.path.insert(0, str(KITAP.parent))
+    from ik.dene import az_satirli
+
+    def sayfa(satir, yazi="metin satırı"):
+        return "\n".join(["Üst Başlık", *[yazi] * satir, "7"])
+    dolu, ustte, asagida = sayfa(34), (18, 12, 15, 15), (18, 40, 15, 15)  # sol, üst, sağ, alt boşluk (mm)
+    assert az_satirli([ustte] * 2, [dolu, sayfa(3)], 20) == [2]
+    assert az_satirli([ustte] * 2, [dolu, sayfa(5)], 20) == [2]
+    assert az_satirli([ustte] * 2, [dolu, sayfa(6)], 20) == []               # altı satır yeter
+    assert az_satirli([ustte, asagida], [dolu, sayfa(3)], 20) == []          # üst başlık yok: bölüm başı
+    assert az_satirli([ustte] * 2, [sayfa(9), sayfa(3)], 20) == []           # önceki sayfa dolu değil: taşma yok
+    assert az_satirli([ustte] * 3, [dolu, sayfa(34, "نص عربي"), sayfa(3)], 20) == []  # iki dilli açılımın kısa yüzü
+
+
 def test_yarim_kalmis_pdf(kitap):
     f = kitap / "cikti" / "Deneme_Kitabi.pdf"
     f.write_bytes(f.read_bytes()[:3000])
