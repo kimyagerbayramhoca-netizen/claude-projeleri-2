@@ -29,6 +29,7 @@ kesim_isareti: evet
 forma: 0                # 0 = cilt türüne göre (tel 4, iplik/sert 16); matbaa isterse 16 ya da 32
 renk: siyah             # siyah (tek renk iç baskı) | renkli
 dipnot_numara: bolum    # bolum | surekli | sayfa
+dipnot_ayni_sayfada: hayır  # evet → not, işaretiyle aynı sayfada kalır (sayfa altı boşluğu biraz artabilir)
 kaynak_yeri: dipnot     # âyet/hadis/söz kaynakları: dipnot | kutu
 meal: diyanet           # meali yazılmayan âyete otomatik meal: diyanet | elmalili | vakfi | ates | yildirim
                         # golpinarli | bulac | ozturk | yuksel | yok  (kutuya "| elmalili" yazılırsa o kutuya)

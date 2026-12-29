@@ -45,6 +45,10 @@ section.bolum.ilk { page: ilk; }
 section.bolum.basliksiz { break-before: auto; }
 section.bolum.on.basliksiz, section.bolum.ilk.basliksiz { break-before: {{SAG}}; }
 {{DN_RESET}}
+.dn { footnote-policy: {{DN_YER}}; } /* line: not sığmazsa satır da notla birlikte sonraki sayfaya iner */
+/* Notun içi her bölümde aynı sayfa adını taşır. Yoksa önceki bölümden kayan notla yeni bölümün notu aynı sayfada buluşunca
+   sayfa adları tutmaz (ilk, bolum), WeasyPrint sayfa altı alanını orada böler ve yeni bölümün notlarını basmaz. */
+.dnp, .dn::footnote-marker { page: dipnot; }
 
 header.bolum-bas { margin-top: {{BOLUM_UST}}; margin-bottom: 2.2em; text-align: center; }
 .b-etiket { text-align: center; text-indent: 0; font-size: 0.82em; letter-spacing: 0.25em; text-transform: uppercase; color: {{VURGU}}; margin-bottom: 0.6em; hyphens: none; }

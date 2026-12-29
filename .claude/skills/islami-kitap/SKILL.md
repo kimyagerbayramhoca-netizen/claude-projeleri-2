@@ -137,6 +137,8 @@ Cilt türü iç kenar boşluğunu (cilt payı) kendiliğinden ayarlar; `kenar:` 
 
 - `✗ … Mushaf metniyle uyuşmuyor`: kutudaki Arapçayı sil, atıf yeterli; ya da doğru âyet numarasını yaz.
 - `yedek yazı tipine düşen karakterler`: metin yazı tipinde olmayan bir işaret (ör. ❖, ✦) kullanılmış; çıkar ya da `* * *` ayracını kullan.
+- `✗ kayıp dipnot` ya da `✗ dipnot sırası bozuk`: metindeki işaretin notu sayfa altında yok ya da yeri karışık. Yazımdan değil, PDF'i dizen WeasyPrint'in hatasındandır; bilinen hatalarını `scripts/ik/dipnot.py` giderir, yalnız 70 sürümünde. Özette `dipnot düzeltmesi uygulanmadı` notu varsa `pip install weasyprint==70.0` ile o sürümü kur. Yoksa künyeye `dipnot_ayni_sayfada: evet` yazıp yeniden derle.
+- `✗ taşan dipnot`: not tek başına sayfa altına (sayfanın %60'ı) sığmıyor. WeasyPrint notu sayfalara bölmez: notu kısalt ya da bir kısmını metne al.
 - Âyet indirilemiyorsa (ağ yok): `.onbellek/ayetler.json` başka bir kitaptan kopyalanabilir; yoksa kullanıcıya bildir, Arapçayı elle yazma.
 - Word'de içindekiler/dizin boş görünürse: Word'de Ctrl+A, F9 (LibreOffice: Araçlar › Güncelle › Tümünü Güncelle).
 - Görünüşe bakmak için kesin hatalara rağmen derlemek: `yap … --zorla` (bu çıktı teslim edilmez).
