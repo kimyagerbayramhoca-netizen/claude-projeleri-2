@@ -75,6 +75,14 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 5. Künye kurallarını, yanlış cevabın etkisini ve 2027-YKS kılavuzunu (çıkınca) resmî kaynaktan doğrula.
 6. Açılış sayfası yapılırken: `meta.json`'da `"sinif": "TYT"` iken `{{rota-haritasi}}` ortak kodda hata verir; panorama kullan ya da `kur.py` içinde çöz.
 
+## Öneriler (29 Aralık 2026'da soruldu, seçim bekliyor)
+1. Her durağa karşı sayfa: solda anlatım, sağda 6–8 alıştırma (kolaydan TYT düzeyine). Köşeyi katla ile cevap, Çeldirici Röntgeni ile yanlış şıkların nedeni. İlk önerim bu; kat kuralına da uyar (köşesi katlanan sayfa sağda olur).
+2. "1 mol ne kadar yer tutar?" 3B sayfası: su 18 mL, demir 7 mL, gaz 22,4 L. Eksik olan gaz hacmi konusunu da karşılar; 22,4 L küpü `kitap/gelistirme/uc-boyut` içinde hazır.
+3. Mol çarkı ("Mol ile kütle" durağına): örneği `kitap/gelistirme/yeni-fikirler` içinde hazır.
+4. Çıkmış soru tablosu: ÖSYM kitapçıklarından yıla ve konuya göre sayım; Sınav Radarı'na gerçek sıklık yazılır.
+5. Ünite sonunda 7 soruluk, süreli mini TYT (sınavdaki kimya sorusu sayısı kadar).
+6. Karekodlu video çözüm (çekimi kullanıcı yapar).
+
 ## Açık sorular
 - Hedef sınav yılı (2027 varsayıldı); kitap boyu, kâğıt, cilt; matbaanın istediği dosya.
 - Akçe puanları TYT/AYT kitabında da kalacak mı? Üst şeritteki "Kimya Rotası TYT" adı uygun mu?
