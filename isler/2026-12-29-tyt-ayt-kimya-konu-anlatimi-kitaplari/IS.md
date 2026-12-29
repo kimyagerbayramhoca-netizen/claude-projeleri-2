@@ -14,7 +14,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 ## Teslim edilecekler
 - [x] Skill: iş akışı, akıl haritası, CMYK baskı zinciri, ön kontrol, sırt ve kapak betikleri
 - [x] İlk göz kontrolünde çıkan kusurların düzeltilmesi
-- [ ] Skill'in 4 sayfalık küçük bir konuyla baştan sona denenmesi (Mol Kavramı): 1. anlatım sayfası yapıldı; 2. anlatım, akıl haritası ve soru sayfası kaldı
+- [ ] Skill'in 4 sayfalık küçük bir konuyla baştan sona denenmesi (Mol Kavramı): ilk yapılan sade sayfayı kullanıcı geri çevirdi; sayfalar Kimya Rotası tasarımıyla yapılacak
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
 - [ ] TYT ve AYT kitapları (ayrı onay ister)
 
@@ -23,6 +23,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 |---|---|---|---|
 
 ## Bu işe özel kurallar
+- **Temel, daha önce çalışılan Kimya Rotası kitabıdır.** Sayfalar onun tasarımıyla (yöresel sahne, tur haritası, karakterler) ve depoda işlenmiş üniteden başlanarak yapılır; sıfırdan sade sayfa yapılmaz. Kullanıcı 29 Aralık 2026'da sade Mol Kavramı sayfasını "daha önce çalıştığımız bu değil" diyerek geri çevirdi. İlk isteği de "bunu daha da geliştirelim" idi.
 - Kitabı yazmak, ünite dalgası, birleşik kitap ve ünite sayfalarının ortak kodunu (`kitap/yerel-ortak`) değiştirmek ayrı ayrı kullanıcı onayı ister.
 - Yayınevi ve ÖSYM metninden cümle, soru ya da sayı seti alınmaz. Her sayı ve cevap kodla yeniden hesaplanır; her soruda tek doğru şık olur.
 - Yer, tarih ve sınav bilgisi doğrulanmadan yazılmaz. Cami, kilise ve manastır oyun sahnesi yapılmaz, logo kullanılmaz.
@@ -45,9 +46,9 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Konu özetleri akıl haritası olur | Kullanıcı isteği |
 | 2026-12-29 | Skill ana hatta alındı, kitap kendi dalında kaldı | Skill her oturumda yüklensin; kitap dalı çok büyük ve geçmişi ayrı |
 | 2026-12-29 | Dolu haritada cevap kutunun ortasında, ince çerçeveli | Sağa yaslı cevap eğreti duruyordu |
-| 2026-12-29 | Deneme sayfalarında oyun ögesi (akçe, rota) yok; tasarım akıl haritası ve kapakla aynı dilde | Kullanıcı karar vermedi, skill'in varsayılanı uygulandı |
+| 2026-12-29 | GEÇERSİZ: deneme sayfalarında oyun ögesi yok, sade tasarım | Benim varsayımımdı, kullanıcı geri çevirdi |
 | 2026-12-29 | Atom renkleri 9 ve 10. sınıf kitabının tablosundan alınır (helyum açık turkuaz, mavi yalnız azot) | Dizide aynı atom hep aynı renkte görünsün |
-| 2026-12-29 | Yeni sayfaları kitap dalının ortak kodu değil, skill'deki `sayfa_yap.py` dizer | Ortak kod yöresel tasarıma bağlı ve değiştirilmesi ayrı onay ister |
+| 2026-12-29 | GEÇERSİZ: yeni sayfaları skill'deki `sayfa_yap.py` dizer | Sayfalar kitap dalındaki ortak kodla (`kitap/yerel-ortak`) kurulur; o kodu değiştirmek ayrı onay ister |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -55,18 +56,19 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Skill yazıldı ve ilk kez denendi (kitap dalı, af8b81d) | önceki oturum |
 | 2026-12-29 | Göz kontrolünde çıkan kusurlar düzeltildi: 3B ve açık mavi baskı rengi, harita dizgisi, boşluk kutuları, örnek harita, kapak. Skill ana hatta alındı | ana oturum; renk ve dizgi yamalarının ilk hâli önceki oturumdan |
 | 2026-12-29 | Uçtan uca denemenin 1. sayfası: "Göremediğin tanecikleri nasıl sayarsın?" (tanecik sayısı ve mol). Skill'de eksik olan sayfa dizgi aracı yazıldı, açık kart zeminlerinin baskıda griye kaçması düzeltildi. Bağımsız okumadan sonra mezür çizimi, helyum rengi, örneğin sağlaması ve alıştırmanın sayısı düzeltildi | ana oturum; bağımsız okuma danışman ajandan |
+| 2026-12-29 | Kullanıcı sade sayfayı geri çevirdi. Depodaki 10. sınıf Mol Kavramı ünitesi (Van Gölü Turu, 15 sayfa) aynı konuyu zaten işliyor; ona bakılmadan sıfırdan yazılması hataydı | ana oturum |
 
 ## Sıradaki adımlar
-1. 1. sayfa için kullanıcının görüşünü al; düzeltmeyi kalan sayfalara da uygula.
-2. 2. anlatım sayfası: mol kütlesi, kütle ile mol arasında geçiş (gaz hacmi TYT kapsamındaysa, 22,4 L'nin koşulu doğrulanarak).
-3. Mol Kavramı akıl haritası (dolu ve boşluklu), ardından soru sayfası ve cevap anahtarı.
+1. Yönü kullanıcı seçecek: Mol Kavramı'nı Van Gölü Turu tasarımıyla TYT anlatımına çevirmek mi, 9. sınıfın kalan ünitelerini (9/06–9/10) tamamlamak mı.
+2. TYT seçilirse: kaynak `kitap/10-sinif-yerel/02-mol-kavrami` (kitap dalı). Önce tek sayfa ("Neden mol?" durağı), sonra göster ve dur. Özet sayfası akıl haritası olur.
+3. Skill'in sayfa bölümünü düzelt: `SKILL.md`, `references/sayfa-tarifleri.md`. Sade kalıp (`sayfa_yap.py`, `sayfa.css`) varsayılan olmaktan çıkar, tasarım Kimya Rotası olur.
 4. Denemede çıkan kusurları skill'de düzelt, toplu sonucu göster.
 5. Sınav yapısı, konu listesi ve künye kurallarını resmî kaynaktan doğrula (`references/kapsam.md`, `kapak-ve-kunye.md`). 2027 YKS kılavuzu 29 Aralık 2026'da bulunamadı.
 6. Kullanıcı onaylarsa tek konuluk gerçek örnek (öneri: Atom ve Yapısı).
 
 ## Açık sorular
 - Hedef sınav yılı ve program; kitap boyu, kâğıt, cilt; matbaanın istediği dosya.
-- Rota ve akçe oyun düzeni TYT/AYT kitabında kalacak mı?
+- Tasarım Kimya Rotası; akçe puanları TYT/AYT kitabında da kalacak mı?
 - Akıl haritası konu başına mı, ünite başına mı?
 - Kitap adı ve yazar.
 - 9/03 deneme baskısının kâğıt sonucu (3B gözlük, katlama).
