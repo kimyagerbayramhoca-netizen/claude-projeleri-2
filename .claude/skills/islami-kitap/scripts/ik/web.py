@@ -118,7 +118,7 @@ def _font_uri(yol: Path, metin: str, td: Path):
 
 
 def uret(k, klasor: Path, tilavet=True, kari="alafasy", sesli_dosya: Path = None):
-    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"))
+    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"), k.meta.get("arapca_yazi_tipi"))
     d = Duzen(k.meta)
     m = k.meta
     notlar = []
@@ -212,8 +212,9 @@ def uret(k, klasor: Path, tilavet=True, kari="alafasy", sesli_dosya: Path = None
                 uri, tur = _font_uri(Path(kay), duz_metin, td)
                 yuzler.append(f'@font-face{{font-family:"Metin";font-weight:{700 if kalin else 400};'
                               f'font-style:{"italic" if italik else "normal"};src:url({uri}) format("{"opentype" if tur == "otf" else "truetype"}")}}')
-        for yol, aile, kalin in ((FONTS / "Amiri-Regular.ttf", "Amiri", 0), (FONTS / "Amiri-Bold.ttf", "Amiri", 1),
-                                 (FONTS / "AmiriQuran.ttf", "Amiri Quran", 0)):
+        secilen = [(Path(yt.arapca_dosyalari[s]), yt.arapca, i) for i, s in enumerate(("Regular", "Bold"))] if yt.arapca != "Amiri" else []
+        for yol, aile, kalin in [(FONTS / "Amiri-Regular.ttf", "Amiri", 0), (FONTS / "Amiri-Bold.ttf", "Amiri", 1),
+                                 (FONTS / "AmiriQuran.ttf", "Amiri Quran", 0)] + secilen:
             if yol.exists():
                 uri, _ = _font_uri(yol, duz_metin, td)
                 yuzler.append(f'@font-face{{font-family:"{aile}";font-weight:{700 if kalin else 400};src:url({uri}) format("truetype")}}')
@@ -239,7 +240,7 @@ def uret(k, klasor: Path, tilavet=True, kari="alafasy", sesli_dosya: Path = None
         css = css.replace("{{" + a + "}}", v)
     web_css = (SKILL / "assets" / "web.css").read_text(encoding="utf-8")
     web_css = (web_css.replace("{{VURGU}}", vurgu if renkli else kapak_rengi).replace("{{KAPAK}}", kapak_rengi)
-               .replace("{{KAPAK_YAZI}}", kapak_yazi))
+               .replace("{{KAPAK_YAZI}}", kapak_yazi)) + yt.arapca_css()
     js = (SKILL / "assets" / "web.js").read_text(encoding="utf-8")
 
     def toc_html():

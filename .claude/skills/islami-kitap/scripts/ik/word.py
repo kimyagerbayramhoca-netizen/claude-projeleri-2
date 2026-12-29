@@ -82,7 +82,8 @@ class WordYazar:
         self.doc = Document()
         m = k.meta
         self.govde_font = m.get("word_yazi_tipi") or yt.metin
-        self.ar_font = "Amiri"
+        self.ar_font = yt.arapca
+        self.sus_font = "Amiri"    # âyet ayraçları ve süs: PDF'teki gibi her zaman Amiri
         self.kuran_font = "KFGQPC HAFS Uthmanic Script" if yt.qpc else "Amiri Quran"
         renkli = str(m.get("renk", "siyah")).lower() == "renkli"
         self.vurgu = _hex(m.get("vurgu_rengi") or "#1F4E5F") if renkli else "000000"
@@ -176,9 +177,9 @@ class WordYazar:
                 out.append(self.run(p["s"], b=b or p["b"], font=self.ar_font, boyut=ar_boyut, rtl=True))
             elif t == "kuran":
                 f = self.kuran_font if p["yazi"] == "qpc" else "Amiri Quran"
-                out.append(self.run("﴿", font=self.ar_font, boyut=ar_boyut, rtl=True))
+                out.append(self.run("﴿", font=self.sus_font, boyut=ar_boyut, rtl=True))
                 out.append(self.run(p["s"], font=f, boyut=ar_boyut, rtl=True))
-                out.append(self.run("﴾", font=self.ar_font, boyut=ar_boyut, rtl=True))
+                out.append(self.run("﴾", font=self.sus_font, boyut=ar_boyut, rtl=True))
             elif t == "saygi":
                 if p["ar"]:
                     out.append(self.run(p["s"], font=self.ar_font, boyut=ar_boyut, rtl=True))
@@ -347,7 +348,8 @@ class WordYazar:
         f.keep_with_next = True
 
         s = yeni("Süsleme", kimlik="Susleme")
-        s.font.name = self.ar_font
+        s.font.name = self.sus_font
+        s.element.rPr.rFonts.set(qn("w:cs"), self.sus_font)
         s.font.size = Pt(d.punto * 1.3)
         s.font.color.rgb = RGBColor.from_string(self.cizgi)
         f = s.paragraph_format
@@ -577,9 +579,9 @@ class WordYazar:
             ar, yazi = b.get("arapca") or ("", "qpc")
             f = self.kuran_font if yazi == "qpc" else "Amiri Quran"
             boy = round(self.d.punto * (1.4 if self.sikisik else 1.62), 1)
-            self.p("Âyet Arapça", rtl=True, kosular=[self.run("﴿", font=self.ar_font, boyut=boy, rtl=True),
+            self.p("Âyet Arapça", rtl=True, kosular=[self.run("﴿", font=self.sus_font, boyut=boy, rtl=True),
                                                      self.run(ar, font=f, boyut=boy, rtl=True),
-                                                     self.run("﴾", font=self.ar_font, boyut=boy, rtl=True)])
+                                                     self.run("﴾", font=self.sus_font, boyut=boy, rtl=True)])
             for i, o in enumerate(og):
                 if o[0] == "okunus":
                     self.p("Meal", kosular=[self.run("Okunuşu: ", b=True, boyut=self.d.punto * 0.9)] + self.ic(o[1], i=True))
@@ -807,7 +809,7 @@ class WordYazar:
         kos = [self.run(tipografi(m["baslik"]), boyut=d.punto * 2.15, renk=self.vurgu)]
         if m["alt_baslik"]:
             kos += [self.run("\n"), self.run(tipografi(m["alt_baslik"]), i=True, boyut=d.punto * 1.08)]
-        kos += [self.run("\n\n"), self.run("۞", font=self.ar_font, boyut=d.punto * 1.3, renk=self.cizgi), self.run("\n\n")]
+        kos += [self.run("\n\n"), self.run("۞", font=self.sus_font, boyut=d.punto * 1.3, renk=self.cizgi), self.run("\n\n")]
         if m["yazar"]:
             kos += [self.run(tipografi(m["yazar"]), boyut=d.punto * 1.1, buyuk=True, harf_araligi=16)]
         for et, an in (("Hazırlayan", "hazirlayan"), ("Çeviren", "cevirmen")):
@@ -1103,6 +1105,8 @@ class WordYazar:
                      ("Amiri Quran", "Regular", self.yt.amiri_quran)]
         if self.yt.qpc:
             gomulecek.append((self.kuran_font, "Regular", self.yt.qpc))
+        if self.ar_font != "Amiri":
+            gomulecek += [(self.ar_font, s, self.yt.arapca_dosyalari[s]) for s in ("Regular", "Bold")]
         if self.govde_font != self.yt.metin:
             gomulecek = gomulecek[4:]
         sayac = 0
@@ -1149,7 +1153,7 @@ class WordYazar:
 
 
 def uret(k, cikti: Path, pdf_bilgi=None):
-    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"))
+    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"), k.meta.get("arapca_yazi_tipi"))
     d = Duzen(k.meta)
     w = WordYazar(k, yt, d)
     if pdf_bilgi and pdf_bilgi.get("bolum_sayfalari"):

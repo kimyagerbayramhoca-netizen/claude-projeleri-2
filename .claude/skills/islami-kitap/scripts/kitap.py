@@ -266,7 +266,7 @@ def komut_kontrol(a):
     yt = YaziTipleri("Gentium Book Plus")
     print(f"Metin yazı tipi : {yt.metin}")
     print(f"Kur'ân hattı    : {'KFGQPC Hafs (Medine Mushafı)' if yt.qpc else 'Amiri Quran (Hafs indirilemedi)'}")
-    print(f"Arapça          : Amiri (skill içinde)")
+    print("Arapça          : Amiri (künyede arapca_yazi_tipi ile Scheherazade New; ikisi de skill içinde)")
     for arac, ne, pk in (("pdftoppm", "önizleme", "poppler-utils"), ("pdffonts", "yazı tipi denetimi", "poppler-utils"),
                          ("soffice", "Word dosyasını gözle kontrol", "libreoffice-writer")):
         durum = "var" if shutil.which(arac) else f"yok → apt-get install {pk}"
@@ -340,6 +340,13 @@ def komut_tahlil(a):
     if say["nispet"]:
         print(f"  • izahta müellife nispet: {say['nispet']} terimin Arapçası açıklanan metinde yok; raporun "
               "'İzahta müellife nispet' bölümüne bakın")
+    if say["kesin"] or say["ipucu"]:
+        print(f"  • mekanik karşılaştırma: {say['kesin']} sayılabilen fark (✗), {say['ipucu']} ipucu (?); raporun "
+              "'Mekanik karşılaştırma' bölümüne bakın, bakılıp doğru bulunanı sozluk.yaml'a yazın")
+    if say["kaynak"]:
+        ky = say["kaynak"]
+        print(f"  {'✗' if ky['fark'] else '✓'} kitaptaki Arapça ile arapca-metin.md: {ky['kelime']} kelime, {ky['ayet']} âyet, "
+              + (f"{len(ky['fark'])} fark (raporda)" if ky["fark"] else "fark yok"))
     if say["eksik"] or say["tutarsiz"] or say["tereddut"]:
         print("  • Raporu okuyun: ✗ satırları ya düzeltin ya bilinçli tercihse kitap klasöründeki sozluk.yaml'a işleyin.")
     return 0

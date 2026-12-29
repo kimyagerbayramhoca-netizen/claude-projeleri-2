@@ -5,7 +5,8 @@
   skill içinde gelir: assets/fonts, ilk kullanımda ~/.local/share/fonts altına tanıtılır).
   Kurulu değilse bir kez `apt-get install fonts-sil-gentiumplus` denenir; olmazsa Linux Libertine O,
   Noto Serif, DejaVu Serif sırasıyla kullanılır.
-- Arapça: Amiri (skill'le birlikte gelir: assets/fonts).
+- Arapça: Amiri; künyede arapca_yazi_tipi ile Scheherazade New (ikisi de skill'le gelir: assets/fonts) ya da
+  bilgisayarda kurulu başka bir yazı tipi. Âyetler, süs ve âyet ayraçları bundan etkilenmez.
 - Kur'an: KFGQPC HAFS Uthmanic Script (quran.com'un Mushaf metniyle birebir uyumlu). İlk kullanımda indirilir,
   ~/.cache/islami-kitap içinde saklanır; indirilemezse Amiri Quran (assets/fonts) kullanılır.
 """
@@ -19,6 +20,7 @@ FONTS = SKILL / "assets" / "fonts"
 CACHE = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "islami-kitap"
 QPC_URL = "https://quranhub.b-cdn.net/quran/fonts/qpc-hafs/regular/qpc-hafs.ttf"
 QPC_AILE = "KFGQPC HAFS Uthmanic Script"
+ARAPCA = {"amiri": "Amiri", "scheherazade": "Scheherazade New", "scheherazadenew": "Scheherazade New"}  # skill'le gelenler
 YEDEK_METIN = ["Gentium Book Plus", "Gentium Plus", "Linux Libertine O", "Noto Serif", "DejaVu Serif"]
 
 TR_SESLI = "aeıioöuüâîûāīū"
@@ -62,7 +64,7 @@ def _apt(paket: str):
 
 
 class YaziTipleri:
-    def __init__(self, istenen: str):
+    def __init__(self, istenen: str, arapca: str = None):
         self.notlar = []
         self.metin = None
         adaylar = [istenen] + [a for a in YEDEK_METIN if a != istenen]
@@ -81,9 +83,33 @@ class YaziTipleri:
         self.metin_dosyalari = {s: _fc_dosya(self.metin, s) for s in ("Regular", "Italic", "Bold", "Bold Italic")}
         self.amiri = {"Regular": str(FONTS / "Amiri-Regular.ttf"), "Bold": str(FONTS / "Amiri-Bold.ttf")}
         self.amiri_quran = str(FONTS / "AmiriQuran.ttf")
+        self.arapca, self.arapca_dosyalari = self._arapca(str(arapca or "Amiri").strip())
         self.qpc = self._qpc()
         if not self.qpc:
             self.notlar.append("KFGQPC Hafs yazı tipi indirilemedi: âyetler Amiri Quran ile dizildi (âyet numaraları halkasız).")
+
+    def _arapca(self, istenen):
+        """Arapça metnin yazı tipi → (aile, {"Regular": yol, "Bold": yol}): önce skill'le gelenler, sonra kurulu olanlar."""
+        aile = ARAPCA.get(istenen.replace(" ", "").lower(), istenen)
+        if aile == "Amiri":
+            return aile, self.amiri
+        skillden = {s: FONTS / f"{aile.replace(' ', '')}-{s}.ttf" for s in ("Regular", "Bold")}
+        dosya = {s: str(y) if y.exists() else _fc_dosya(aile, s) for s, y in skillden.items()}
+        if dosya["Regular"]:
+            return aile, {"Regular": dosya["Regular"], "Bold": dosya["Bold"] or dosya["Regular"]}
+        self.notlar.append(f"'{istenen}' bulunamadı; Arapça metin Amiri ile dizildi.")
+        return "Amiri", self.amiri
+
+    def arapca_css(self, url=None):
+        """Amiri dışında bir Arapça yazı tipi seçildiyse şablonun sonuna eklenen kurallar: aile ve varsa o aileye özel
+        ölçüler (assets/arapca/<Aile>.css). url verilirse yazı tipi dosyaları da tanıtılır (PDF)."""
+        if self.arapca == "Amiri":
+            return ""
+        yuz = "".join(f'@font-face {{ font-family: "{self.arapca}"; font-weight: {k}; src: url("{url(self.arapca_dosyalari[s])}"); }}\n'
+                      for s, k in (("Regular", "normal"), ("Bold", "bold"))) if url else ""
+        olcu = SKILL / "assets" / "arapca" / f"{self.arapca.replace(' ', '')}.css"
+        return ("\n" + yuz + f'.ar-i, .ar-p, .dn-ar, aside.dipnot .dn-ar, table.ar-beyit td, .pseg.ar p {{ font-family: "{self.arapca}", "Amiri", serif; }}\n'
+                + (olcu.read_text(encoding="utf-8") if olcu.exists() else ""))
 
     def _qpc(self):
         CACHE.mkdir(parents=True, exist_ok=True)

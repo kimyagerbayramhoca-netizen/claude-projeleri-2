@@ -207,7 +207,7 @@ class KapakYazar:
             nt = f"ISBN '{m['isbn']}' geçersiz (kontrol hanesi tutmuyor); barkod çizilmedi"
             if nt not in self.o["notlar"]:
                 self.o["notlar"].append(nt)
-        else:
+        elif m.get("barkod_yeri", True):
             bar = '<div class="barkod-yer">ISBN barkodu</div>'
             if "ISBN yok: arka kapakta barkod yeri boş bırakıldı" not in self.o["notlar"]:
                 self.o["notlar"].append("ISBN yok: arka kapakta barkod yeri boş bırakıldı")

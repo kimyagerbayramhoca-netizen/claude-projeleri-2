@@ -1,0 +1,11 @@
+/* Scheherazade New ile dizilen Arapça. Aynı puntoda Amiri'den küçük göründüğü için biraz büyütülür; alt alta satırların
+   harekeleri birbirine değmesin diye satır aralığı açılır. PDF, EPUB ve web şablonunun sonuna eklenir (yazitipi.py). */
+.ar-i { font-size: 1.26em; line-height: 0; } /* satır aralığını açmasın */
+.dn .ar-i, aside.dipnot .ar-i { font-size: 1.22em; line-height: 1.6; }
+.ar-i.saygi, .dn .ar-i.saygi { font-size: 1.05em; }
+.dn-ar { font-size: 11pt; line-height: 1.85; }
+aside.dipnot .dn-ar { font-size: 1.2em; }
+.ar-p { font-size: 1.38em; line-height: 2.04; }
+.kutu.arapca .ar-p { font-size: 1.46em; }
+table.ar-beyit td { font-size: 1.34em; }
+.pseg.ar p, .paralel-tek .pseg.ar p { font-size: 1.42em; line-height: 2; }
