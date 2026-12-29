@@ -1,6 +1,6 @@
 ---
 name: klasik-tercume
-description: "Klasik Arapça eserlerin (tefsir, hadis şerhi, fıkıh, usûl, kelâm, nahiv, belâgat; matn, şerh, hâşiye) Türkçeye tercüme usulü. Kaynağı Türkiye Yazma Eserler Kurumu'nun Keşşâf Tefsiri tercümesinin (6 cilt, 2016-2020) incelemesidir. Bu incelemeden sınanmış kurallar çıkarıldı: sabit kalıpların Türkçe karşılıkları, köşeli/yuvarlak parantez düzeni, terimlerin korunması, şahit şiir, kıraat ve i'rab örneklerinin gösterimi, âyet meali, kişi ve hadis gösterimi, '/ ed.' ve '/ çev.' dipnotları, mezhebî ve polemik ifadelerin yumuşatılmadan aktarılması. Ayrıca bu tercümede görülen hatalardan çıkarılmış bir kontrol listesi vardır. Kullanıcı Arapça bir metni 'çevir', 'tercüme et', 'Türkçeye aktar', 'mealini çıkar' dediğinde kullan; bir tercümeyi kontrol etmek, düzeltmek, redakte etmek ya da tercüme notu yazmak istediğinde de kullan. islami-kitap skill'inin iki dilli ve ağır metin hattında tercümenin kendisini bu skill yönetir."
+description: "Klasik Arapça eserlerin (tefsir, hadis şerhi, fıkıh, usûl, kelâm, nahiv, belâgat; matn, şerh, hâşiye) Türkçeye tercüme usulü. Kaynağı Türkiye Yazma Eserler Kurumu'nun Keşşâf Tefsiri tercümesinin (6 cilt, 2016-2020) incelemesidir. Bu incelemeden sınanmış kurallar çıkarıldı: sabit kalıpların Türkçe karşılıkları, köşeli/yuvarlak parantez düzeni, terimlerin korunması ve klasik sözlüklerle sınanması, şahit şiir, kıraat ve i'rab örneklerinin gösterimi, âyet meali, kişi ve hadis gösterimi, '/ ed.' ve '/ çev.' dipnotları, mezhebî ve polemik ifadelerin yumuşatılmadan aktarılması. Ayrıca bu tercümede görülen hatalardan çıkarılmış bir kontrol listesi vardır. Kullanıcı Arapça bir metni (Şâmile'den yapıştırılan ham metin dahil) 'çevir', 'tercüme et', 'Türkçeye aktar', 'mealini çıkar' dediğinde kullan; bir tercümeyi kontrol etmek, düzeltmek, redakte etmek ya da tercüme notu yazmak istediğinde de kullan. islami-kitap skill'inin iki dilli ve ağır metin hattında tercümenin kendisini bu skill yönetir."
 ---
 
 # Klasik Arapça → Türkçe tercüme usulü (Keşşâf modeli)
@@ -19,6 +19,8 @@ Kaynak: Zemahşerî, *el-Keşşâf* tercümesi (TYEK, Metin-Çeviri, editör Mur
 | Kitap olarak basılacak tercüme | `islami-kitap` SKILL.md § Klasik eser tercümesi |
 | Akaid, kelâm, fıkıh, usûl, mantık, belâgat metni | Ayrıca `islami-kitap/references/agir-metin.md` |
 | Başkasının tercümesini kontrol | Bu dosya § Kontrol listesi, `kessaf-incelemesi.md` § Görülen hatalar |
+| Kelimenin ya da terimin karşılığına karar vermek, Lügatçe tanımı yazmak | `references/sozluk-kaynaklari.md` |
+| Şâmile'den yapıştırılmış ham metin; kitap değil, tek bir metnin tercümesi | Bu dosya § 8 |
 
 ## 1. Temel ilkeler
 
@@ -62,6 +64,7 @@ Keşşâf mütercimleri aşağıdaki kalıpları 18 mütercim ve 6 cilt boyunca 
 
 ## 4. Terimler
 
+- **Anlam sözlükten alınır, hafızadan değil.** Kök ve klasik anlam için *Lisânü'l-Arab* ile Râgıb'ın *el-Müfredât*'ı, terim için Cürcânî'nin *et-Ta'rîfât*'ı ile Tehânevî'nin *Keşşâf*'ı, Türkçesi için Mütercim Âsım'ın *Kâmûs Tercümesi* ile DİA esas alınır. Kelimeye bugünkü günlük Arapçadaki anlamı verilmez. Kitapların Şâmile kimlikleri, *Kâmûs Tercümesi*'nde arama aracı ve kaynaklar ayrılınca ne yapılacağı `references/sozluk-kaynaklari.md`'dedir.
 - **Nahiv, sarf, belâgat, kıraat terimleri Türkçeleştirilmez.** Keşşâf'ta "özne" ya da "yüklem" hiç geçmez. Şu terimler aynen kalır: hazf, takdir, taalluk, mübtedâ, haber, hâl, temyiz, bedel, sıfat, mef'ûlün bih / leh / fîh, ism-i fâil, izafet, nekre, ma'rife, merfû', mansûb, mecrûr, isti'âre, temsîl, tahyîl, kinâye, iltifat, müşâkele, tağlîb. Okuyucunun bilmeyebileceği terimin ilk geçişinde kısa açıklama yuvarlak paranteze girer: "müşâkele (lafız benzerliği)". Sonra yalnız terim kullanılır. Türkçe fiil kullanılabilir: "öne alınmıştır", "hazfedilmiştir", "atfedilmiştir".
 - **Bir terim kitap boyunca tek karşılıkla verilir.** Keşşâf'ta `ضمير الشأن` 2-4. ciltlerde "durum zamiri", 2., 3. ve 5. ciltlerde "şan zamiri", 6. ciltte "durum (şan) zamiri" ve "zamir-i şe'n" olarak geçer: aynı terim için dört karşılık. `kitap.py tahlil` bu tutarsızlığı yakalar. Kitabın kendi tercihleri `sozluk.yaml`'a yazılır.
 - **Harf adları büyük harfle yazılır:** Bâ, Lâm, Elif, Hemze, Kâf, Vav, Fâ, Nûn ("izafet Lâm'ı", "atıf Vav'ı").
@@ -103,7 +106,7 @@ Keşşâf tercümesinde görülen hata türlerinden çıkarılmıştır (ayrınt
 4. **İşaret birliği:** köşeli ve yuvarlak parantez § 2'deki işe mi yarıyor? Ekleme yuvarlak paranteze kaçmış mı?
 5. **Atlanmış cümle yok:** her `[n]` paragrafındaki cümle sayısı Arapçayla kabaca karşılaştırılır. Dua ve tekrarlar da sayılır.
 6. **Kalıp birliği:** § 3'teki kalıplar her yerde aynı karşılıkla mı verilmiş?
-7. **Terim birliği:** `kitap.py tahlil` → ✗ ve "Terim tutarlılığı" satırları.
+7. **Terim birliği ve dayanağı:** `kitap.py tahlil` → ✗ ve "Terim tutarlılığı" satırları. Karşılıklar ve Lügatçe tanımları § 4'teki sözlüklerden birine ya da metnin kendi tanımına dayanıyor mu, dayanağı yazılı mı?
 8. **Müellife yükleme:** köşeli eklemeler müellifin söylemediği bir görüşü ona söyletiyor mu? Her ekleme şerhte karşılığını bulmalı.
 9. **Mezhebî ifade:** yumuşatılmış ya da sertleştirilmiş yer var mı? Kime işaret ettiği açık mı?
 10. **Hadis ve kişi:** her hadisin kaynağı ya da "tespit edilemedi" notu, her kişinin ilk anışında vefat tarihi var mı?
@@ -114,3 +117,23 @@ Keşşâf tercümesinde görülen hata türlerinden çıkarılmıştır (ayrınt
 15. **Bağımsız denetim:** tercümeyi yapmamış tek bir ajan (agir-metin.md § Denetim ajanı istemi). İstemde bu listeyi de ver.
 
 Tercüme kullanıcıya teslim edilecek, satılacak ya da yayımlanacaksa `teslim-kontrolu` kapısından geçer. Uzman onayı kuralları `islami-kitap`'taki gibidir: Claude onay yazmaz.
+
+## 8. Yapıştırılmış ham metin ve tek metin tercümesi
+
+Şâmile'den ya da başka yerden yapıştırılan metin önce ayıklanır, sonra çevrilir:
+
+1. **Sayfa işaretleri** (`[1/245]`, `(ج 2 / ص 14)`) atılmaz, tercümede aynı yere `[c. 1, s. 245]` biçiminde konur. Basılacak kitapta metnin içinde durmaz; kutunun kaynağına ve `tercume-notlari.md`'ye yazılır.
+2. **Muhakkikin sözü müellifin sözünden ayrılır:** dipnot rakamları, nüsha farkları ("في (ب): …"), tahrîc cümleleri, köşeli başlıklar. Sınır belli değilse sayfayı Şâmile'de aç; dipnot çizgisinin altı muhakkikindir. Anlamı değiştiren nüsha farkı nota, sahibi söylenerek alınır. Satılacak ya da yayımlanacak kitapta muhakkik notu aynen çevrilmez (telif); tahrîc asıl kaynaktan yeniden yapılır.
+3. **Âyet ve hadis bulunur.** Âyetin yeri Kur'ân araçlarından, hadisin yeri Şâmile'den alınır, § 5'teki biçimde yazılır. Bulunamayan yer tahmin edilmez, "tespit edilemedi" denir.
+4. **Harekesiz yerler karara bağlanır.** Fiil ma'lûm mu, meçhul mü; şeddeli mi; zamir kime dönüyor? Anlamı değiştiren karar gerekçesiyle nota yazılır.
+
+**Çıktı.** Kitap değil de tek bir metnin tercümesi isteniyorsa ve kullanıcı başka bir biçim söylemediyse cevap dört bölümdür:
+
+| Bölüm | İçinde ne var |
+|---|---|
+| Künye ve bağlam | Eser, müellif ve vefat tarihi, metnin konusu; tek cümle. Metinden anlaşılmıyorsa Şâmile'de aranır, bulunamazsa böyle söylenir |
+| Istılah sözlüğü | Terim (okunuşuyla), seçilen karşılık, kısa açıklama; dayandığı sözlük |
+| Tercüme | Atlamadan ve özetlemeden. Önemli terimin ilk geçişinde aslı parantezde: "açık kıyas (el-kıyâsü'l-celî)" |
+| Notlar | Anlamı değiştiren i'rab ve okuyuş kararları, nüsha farkları, sözü geçen kişiler ve fırkalar |
+
+Yazılacak şeyi olmayan bölüm konmaz. Basılacak kitapta düzeni `islami-kitap` belirler: sözlük Lügatçeye, notlar dipnota gider.
