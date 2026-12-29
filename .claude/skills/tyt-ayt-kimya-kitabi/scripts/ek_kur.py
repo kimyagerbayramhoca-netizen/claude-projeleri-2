@@ -74,6 +74,8 @@ class Ekle:
             self.not_.append("sağ sayfalarda katlanan köşe ve 3B zaten var: Talim araya sayfa olarak girmez, yarım sayfa düzeniyle konur (bes-yenilik.md)")
         self.istek, self.kod = istek, kod or next((v for a, v in KOD.items() if f"/{a}-" in self.k.replace(os.sep, "/")), "")
         self.sinif = str(self.meta["sinif"])
+        if "{{muhur|" in self.sab and "U.muhur(" not in self.kur and "van gölü" not in str(self.meta.get("rota", "")).lower():   # 9/05 ve 10/05'te unutulmuştu
+            self.not_.append("mühürlerin altında “VAN GÖLÜ TURU” yazacak: bu yolun adını kur.py'ye yaz (uniteye-ekleme.md, Yeni 9 ya da 10. sınıf ünitesi)")
         if self.kod:                                                             # yanlış kod dosyalar yazılmadan söylenir
             try:
                 soran = radar.sinav(radar.kodlar(self.kod)[0])

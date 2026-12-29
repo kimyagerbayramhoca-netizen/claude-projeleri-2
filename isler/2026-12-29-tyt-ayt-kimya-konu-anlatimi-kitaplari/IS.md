@@ -17,6 +17,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 - [ ] TYT Mol Kavramı, Kimya Rotası tasarımıyla (Van Gölü Turu): 1. durak bitti (solda "Neden mol?", sağda Talim); kalan duraklar ve akıl haritası özeti sırada
 - [x] Beş yeniliğin bütün kitaplara uyan ortak düzeni (Talim, 3B sayfası, çark, Sınav Radarı, mini sınav): skill'e eklendi ve denendi; üniteye tek komutla konuyor (`scripts/ek_kur.py`, `references/uniteye-ekleme.md`)
 - [x] Hazır 11 ünitedeki üç eski kusurun düzeltilmesi (üst şerit; 9/03; 10/05 s. 2), kitap dalına kaydedildi (e700844)
+- [x] Sonradan bulunan iki küçük kusur (9/05 ve 10/05 mühür adı; 9/03'te harf kapatan balon uçları), kitap dalına kaydedildi (86fdf98)
 - [ ] Aynı beş yeniliğin hazır 11 üniteye uygulanması (ayrı onay ister)
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
 - [ ] TYT ve AYT kitapları (ayrı onay ister)
@@ -76,6 +77,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Araya sayfa girerken sayfa numarası kimlik sayılır, basılan numara sıradan hesaplanır | Göndermeler, harita ve katlanan köşe bozulmasın |
 | 2026-12-29 | 9 ve 10. sınıfta Talim bonustur (akçe vermez); TYT ve AYT'de 50 akçe durağın payından gelir | Ünitelerin akçe toplamı ve unvan eşikleri değişmesin |
 | 2026-12-29 | Hazır 11 ünitedeki üç eski kusur düzeltilip kitap dalına kaydedildi | Kullanıcı onayladı ("Tamam"); onay yalnız bu üçünü kapsar |
+| 2026-12-29 | Mühür adı ve balon ucu kusurları da düzeltilip kitap dalına kaydedildi; 9/03 s. 4'teki aynı kusur (bir harfin noktası) aynı satırla giderildi | Kullanıcı seçti: "İki kusuru da düzelt" |
 | 2026-12-29 | Kitap dalında `onizleme/` görüntüleri yenilenmedi, güncel olan PDF'lerdir | 170 dosya, 181 MB; her oturum depoyu bütünüyle indiriyor |
 | 2026-12-29 | Ek sayfaları tek komut koyar (`ek_kur.py`), sorular "taslak" işaretli örnek olarak açılır | Elle altı adım hataya açıktı; örnek soru yanlışlıkla basılmasın |
 
@@ -93,6 +95,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Ekler 9/04 ve 10/05'te gerçek sorularla denendi (geçici kopyada; kitap dalı değişmedi). Çıkan kusurlardan sonra tek komutluk kurulum yazıldı (`ek_kur.py`); 11 hazır ünite, üç boş ünite ve AYT düzeninde denendi. Danışman 15 soruyu anahtarsız çözdü, hepsi aynı; altı ifade düzeltildi | ana oturum; iki deneme yardımcı ajandan, soru denetimi danışman ajandan |
 | 2026-12-29 | Skill baştan denendi: onu ilk kez gören bir yardımcı ajan yalnız belgeyi izleyerek 10/06'ya ekleri koydu, dokuz yerde takıldı; dokuzu da giderildi (kısa denetim komutu, ileti tablosu, yarım kalan ÖRNEK uyarısı). 14 sayfalık göz kontrolünde 9. sınıf çarkının arka yüzündeki iki kusur düzeltildi. Son kodla bütün denemeler yinelendi: 11 hazır ünite, üç boş ünite, 86 bilerek bozma (hepsi yakalandı), TYT, 9/04 ve 10/05'in dört nüshası temiz | ana oturum; üçüncü deneme ve göz kontrolü yardımcı ajandan |
 | 2026-12-29 | Hazır 11 ünitedeki üç eski kusur giderildi ve kitap dalına kaydedildi. Üst şerit: 99 sayfada rota adı düştü, yer adı kaldı. 9/03: s. 12'deki kartlar ayrıldı, dört radar kutusu gerçek sayıma bağlandı (331 denetim). 10/05 s. 2: kristalde 4 + 4 iyon, ayrılınca aynı sekiz iyon (173 denetim). 11 ünitenin ve 9/03 deneme baskısının PDF'leri yenilendi. `ek_kur.py` düzeltilmiş ünitelere uyarlandı ve 11'inde yeniden denendi, hepsi temiz | ana oturum; 99 şerit ve altı sayfanın göz kontrolü yardımcı ajandan |
+| 2026-12-29 | 9/05 ve 10/05'te 16 mührün altına doğru yol adı yazıldı ("MADEN YOLU II", "PAMUKKALE–AFYON"); 9/03 s. 2 ve s. 4'te üç balonun ok ucu harf kapatmıyor. Fark yalnız bu yerlerde, denetimler doğru (254, 174, 331). Üç ünitenin ve 9/03 deneme baskısının PDF'leri yenilendi. `ek_kur.py` mühür adı yazılmamış üniteyi uyarıyor | ana oturum |
 
 ## Sıradaki adımlar
 Beş yenilik bitti ve skill'de. TYT Mol Kavramı ünitesinin kalanı, her turda bir sayfa:
@@ -102,9 +105,8 @@ Beş yenilik bitti ve skill'de. TYT Mol Kavramı ünitesinin kalanı, her turda 
 4. Açılış sayfası: `meta.json`'da `"sinif": "TYT"` iken `{{rota-haritasi}}` ortak kodda hata verir; panorama kullan ya da `kur.py` içinde çöz.
 
 Ayrı onay ister:
-5. Göz kontrolünde bulunan iki küçük kusur (aşağıda: mühür yazısı, 9/03 s. 2) ve kitap dalına kaydı.
-6. Hazır 11 üniteye uygulama (tablo: `references/bes-yenilik.md`; her ünite `ek_kur.py` ile başlar, 468 yeni soru yazılır). Önce 9/03 deneme baskısının kâğıt sonucu.
-7. `kitap-eki/` dosyalarının kitap dalına da kaydedilmesi (dokuzdan üçü orada: `sayfa_duzeni.py`, `radar.py`, `cikmis_sorular.json`).
+5. Hazır 11 üniteye uygulama (tablo: `references/bes-yenilik.md`; her ünite `ek_kur.py` ile başlar, 468 yeni soru yazılır). Önce 9/03 deneme baskısının kâğıt sonucu.
+6. `kitap-eki/` dosyalarının kitap dalına da kaydedilmesi (dokuzdan üçü orada: `sayfa_duzeni.py`, `radar.py`, `cikmis_sorular.json`).
 
 ## Açık sorular
 - Hedef sınav yılı (2027 varsayıldı); kitap boyu, kâğıt, cilt; matbaanın istediği dosya.
@@ -113,10 +115,9 @@ Ayrı onay ister:
 - Akıl haritası konu başına mı, ünite başına mı?
 - Kitap adı ve yazar.
 - 9/03 deneme baskısının kâğıt sonucu (3B gözlük, katlama).
-- **Mühür yazısı (9/05 ve 10/05, ünite değiştirilmedi):** "YANLIŞ" ve "DOĞRU" mühürlerinin altında "VAN GÖLÜ TURU" yazıyor (ünite başına 8); 9/05 Maden Yolu II, 10/05 Pamukkale–Afyon Yolu'dur. Düzeltmesi ünite başına tek satır (10/06'daki gibi).
-- **9/03 s. 2 (ünite değiştirilmedi):** model zincirinde iki balonun ok ucu başlıktaki bir harfi kapatıyor ("KORUNUMU", "LEVHA").
 - **10/05'te iki söz birbirine ters düşüyor (danışman notu):** "sulu çözeltide çözücü sudur" ile "çok olan çözücüdür" 80 derece kolonyada çatışır, hangisinin önce geldiği yazılmalı. Hidratasyonun dar anlamı (yalnız 3. adım) bir kez belirtilmeli.
 - Mini sınavın, 3B sayfasının ve çark yaprağının ünitedeki kesin sayfa numaraları (şimdilik 14–15, 12, 17–18).
+- **Mühürde uzun ad (9/01, 9/03, 10/01; dokunulmadı):** alttaki yol adının uçları ortadaki "YANLIŞ" ya da "DOĞRU" yazısına hafifçe değiyor, büyütünce belli oluyor. 10/05'teki gibi dar harf aralığıyla düzelir; o üniteler ekler için yeniden kurulurken yapılabilir.
 - Ünite sayfalarında bilinen kusurlar (ortak kod, onay ister): 9/03 s. 17'de üst bant deseni sağda taşma payına uzanmıyor ve "HÜLASA · KATLA" yazısı yukarıda; s. 8'de "HAP BİLGİ" kapsülünün ilk satırı üst kenara yapışık; s. 3'te 1,5 puntoluk yazı var. Katlanan köşelerin rengi kesim payına uzanmıyor (Talim sayfalarında düzeltildi). "Tuzak!" şeridindeki üçgenin ünlemi beyaz üstüne beyaz, görünmüyor (`stil.css` içinde `.tuzak-ust b svg`; TYT sayfasında düzeltildi, öteki ünitelerde duruyor). Sayfa numarası sol sayfalarda da sağda, yani sırta yakın kalıyor; dış kenara alınması sorulacak.
 
 ## Elle kontroller

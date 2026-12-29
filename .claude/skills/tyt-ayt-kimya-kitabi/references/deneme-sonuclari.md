@@ -166,15 +166,17 @@ Denemede çıkan ve düzeltilen eksikler:
 | Neden cümlelerinin ne kadar uzun olabileceği yazmıyordu | Ölçü belgede ve iletide: iki sütunda yedişer satır, satır yaklaşık 45 karakter |
 | "Erimek" sözlükte suda çözünmeyi de karşılıyor; "K tuzu" potasyum sanılıyor; bir soru ötekinin cevabını şıkkında veriyor | Sorular düzeltildi, kural yazıldı |
 
-## Hazır ünitelerdeki üç kusurun düzeltilmesi (29 Aralık 2026)
+## Hazır ünitelerdeki eski kusurların düzeltilmesi (29 Aralık 2026)
 
-Üst şerit (11 ünite), 9/03 s. 12 ve radar kutuları, 10/05 s. 2 çizimi; kitap dalına kaydedildi.
+Üst şerit (11 ünite), 9/03 s. 12 ve radar kutuları, 10/05 s. 2 çizimi; sonra 9/05 ve 10/05 mühürlerindeki yol adı ile 9/03'teki balon uçları. Hepsi kitap dalına kaydedildi.
 
 | Deneme | Sonuç |
 |---|---|
 | 11 ünite yeniden kuruldu, çizildi, ölçüldü (öğrenci ve öğretmen) | 0 hata, taşma yok, yerleşim temiz, Type 3 yok |
 | 180 sayfa eski hâliyle karşılaştırıldı | Fark yalnız beklenen yerlerde: 99 sayfada üst şerit, 9/03'te beş sayfa, 10/05'te bir çizim; ayrıca ortak rozet yazıları (Kasım'daki yazı tipi düzeltmesi üniteler yeniden kurulunca geçti) |
 | Yalnız kaydedilen dosyalarla temiz kopya | 11 `unite.html` bayt bayt, 11 PDF piksel piksel aynı çıktı |
-| Göz kontrolü (iki yardımcı ajan): 99 şerit, altı sayfa | Yeni kusur yok; daha önce görülmemiş iki eski kusur bulundu (`uniteye-ekleme.md` sonunda) |
+| Göz kontrolü (iki yardımcı ajan): 99 şerit, altı sayfa | Yeni kusur yok; daha önce görülmemiş iki eski kusur bulundu (mühür adı, balon ucu) |
+| Bu ikisi düzeltildi; 9/03, 9/05 ve 10/05 yeniden kuruldu | 331, 254 ve 174 denetim doğru. Fark yalnız 16 mühürde ve 9/03'te üç harfte; temiz kopyada aynı çıktı. Beş ek bu üç üniteye yeniden kuruldu, temiz |
+| 11 ünitenin bütün balonlarında ok ucu uçlu ve uçsuz görüntüyle karşılaştırıldı | Harfe değen balon kalmadı |
 
 **Denenmedi:** kâğıtta gözlük, kesme ve katlama; çarkın çatal çiviyle birleşmesi; AYT'de gerçek içerik.

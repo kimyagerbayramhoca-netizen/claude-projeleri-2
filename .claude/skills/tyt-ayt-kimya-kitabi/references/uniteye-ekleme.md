@@ -104,6 +104,15 @@ python3 $K/kitap/yerel-ortak/yeni_unite.py 9-sinif-yerel 06-<kisa-ad> --yol 6 --
 
 4, 5 ya da 6 durakla kurulur, 1600 akçelik düzen hazır gelir; bütün sayfa türleri örnek içerikle doludur. Sonra `ek_kur.py`. Durak sayısı tekse iskeletin "Bir bakışta" bonus sayfasını betik ünitenin sonuna alır, böylece Katla sağ sayfada kalır.
 
+**Mühürlerin altına yolun adını yaz.** Yazılmazsa "YANLIŞ" ve "DOĞRU" mühürlerinin altında "VAN GÖLÜ TURU" basılır; betik de uyarır. `uretec/kur.py` dosyasında `u = KO.Unite(…)` satırından sonra:
+
+```python
+from cizim import sus as U  # noqa: E402        (dosyada yoksa)
+u.yer_tutucu("muhur", lambda tur, boy="": U.muhur(u.yeni("mh"), tur, alt="MADEN YOLU I"))
+```
+
+Ad en çok 14 harf olsun. Daha uzunsa uçları ortadaki yazıya değer; 10/05'in `kur.py` dosyasındaki `muhur` işlevi gibi harf aralığını daralt.
+
 Talim'in cevapları betikle gelen düzende aynı sayfada ters yazılıdır (`"cevap": "ters"`). Kullanıcının sevdiği **katlanan köşe** için arkadaki durak sayfasının sol alt 64 × 64 mm'sini boş bırak, `"cevap"` satırını sil, sayfaları şöyle yaz: `{{talim|17}}{{alt|17|kose-on}}` ve arkasında `{{talim-kose|17}}{{alt|3|kose-arka}}`.
 
 ## TYT ve AYT ünitesi
@@ -154,9 +163,9 @@ Bilinen iki ayrıklık: 10/02 `unite.html`'i `open(HTML)` ile kendisi açar; 9/0
 
 ## Hazır ünitelerde bilinen kusurlar
 
-29 Aralık 2026'da kitap dalında düzeltilenler: sayfadan taşan üst şerit (11 ünite), 9/03'te üst üste binen iki kart ve elle yazılmış "sık sorulur" kutuları, 10/05 s. 2'deki iyon sayısı. Bu yüzden hazır ünitelerin `kur.py` dosyasında `sayfa_duzeni.serit(u)`, 9/03'te ayrıca `radar.bagla(u)` satırı var. `ek_kur.py` bunları kendi satırlarıyla değiştirir; ekleri elle koyuyorsan sen de sil, `sayfa_duzeni.bagla(u)` şeridi zaten sığdırır.
+29 Aralık 2026'da kitap dalında düzeltilenler: sayfadan taşan üst şerit (11 ünite), 9/03'te üst üste binen iki kart ve elle yazılmış "sık sorulur" kutuları, 10/05 s. 2'deki iyon sayısı, 9/05 ve 10/05'te mühürlerin altındaki yanlış yol adı, 9/03 s. 2 ve s. 4'te harf kapatan balon uçları. Bu yüzden hazır ünitelerin `kur.py` dosyasında `sayfa_duzeni.serit(u)`, 9/03'te ayrıca `radar.bagla(u)` satırı var. `ek_kur.py` bunları kendi satırlarıyla değiştirir; ekleri elle koyuyorsan sen de sil, `sayfa_duzeni.bagla(u)` şeridi zaten sığdırır.
 
 Duranlar (düzeltmek kullanıcının iznine bağlı):
 
-- **9/05 ve 10/05:** mühürlerin altında "VAN GÖLÜ TURU" yazıyor, ünitenin yol adı olmalı. Örnek: 10/06'nın `kur.py` dosyasındaki `muhur` satırı.
-- **9/03 s. 2:** model zincirinde iki balonun ok ucu başlıktaki bir harfi kapatıyor ("KORUNUMU", "LEVHA").
+- **9/01, 9/03 ve 10/01:** mührün altındaki uzun yol adının uçları ortadaki "YANLIŞ" ya da "DOĞRU" yazısına hafifçe değiyor. Çözümü 10/05'teki gibi dar harf aralığı.
+- **Ortak `stil.css`:** resimli romandaki balonun ok ucu yazıya yakınsa harfi kapatır; 9/03'te ünitenin kendi stilinde giderildi (`.pano .konus::after { z-index: -1; }`). Resimli roman konan yeni ünitede aynı satır gerekir.
