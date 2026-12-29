@@ -8,6 +8,7 @@ gömülü yazı tipleri, Türkçe heceleme.
 import html
 from pathlib import Path
 
+from . import dipnot as dipnotmod
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
 from .duzen import Duzen
@@ -446,8 +447,8 @@ class HtmlYazar:
             g.append(self.lugatce_html())
         if self.dizin_var():
             g.append(self.dizin_html())
-        for _ in range(self.bos_sayfa):
-            g.append('<section class="ozel bos-ek">&#8203;</section>')
+        for i in range(self.bos_sayfa):
+            g.append(f'<section class="ozel bos-ek" id="__bos{i}">&#8203;</section>')
         return g
 
     def css(self):
@@ -474,6 +475,7 @@ class HtmlYazar:
             "DIS": f"{d.dis}mm", "TASMA": tasma, "ISARET": isaret, "PUNTO": f"{d.punto}pt", "SATIR": str(d.satir),
             "METIN_AILE": f'"{self.yt.metin}"', "KURAN_AILE": kuran_aile, "VURGU": vurgu, "ZEMIN": zemin, "CIZGI": cizgi,
             "UST_SOL": ust_sol, "UST_SAG": ust_sag, "SAG": sag, "DN_RESET": dn_reset, "DN_SAYFA": dn_sayfa,
+            "DN_YER": "line" if m.get("dipnot_ayni_sayfada") else "auto",
             "ICERIK_YUK": f"{d.icerik_yuk - 2:.1f}mm", "BOLUM_UST": f"{d.icerik_yuk * 0.16:.1f}mm",
             "AMIRI": _url(self.yt.amiri["Regular"]), "AMIRI_B": _url(self.yt.amiri["Bold"]), "AMIRI_Q": _url(self.yt.amiri_quran),
             "QPC": qpc,
@@ -503,11 +505,15 @@ def _sayfa_etiketleri(belge):
 
 
 def uret(k, cikti: Path, html_kaydet=True):
+    uyari = dipnotmod.duzelt()
     asil = k.bloklar  # iki dilli düzen uzun çiftleri yalnız PDF için parçalara böler; öteki biçimler asıl blokları görür
     try:
-        return _uret(k, cikti, html_kaydet)
+        bilgi = _uret(k, cikti, html_kaydet)
     finally:
         k.bloklar = asil
+    if uyari:
+        bilgi["notlar"].insert(0, uyari)
+    return bilgi
 
 
 def _uret(k, cikti: Path, html_kaydet=True):
@@ -565,14 +571,15 @@ def _uret(k, cikti: Path, html_kaydet=True):
         y2 = HtmlYazar(k, yt, d, dizin_sayfalari=etiket)
         h, belge = render(y2)
         y1 = y2
-    toplam = len(belge.pages)
-    if forma > 1 and toplam % forma:
-        ek = forma - toplam % forma
-        y3 = HtmlYazar(k, yt, d, dizin_sayfalari=y1.dizin_sayfalari, bos_sayfa=ek)
+    toplam = onceki = len(belge.pages)
+    while forma > 1 and toplam % forma:
+        # Kitabın sonundan kayan dipnotlar boş sayfaların başına yerleşir; sayı bu yüzden ilk eklemede tutmazsa ikincide tutar.
+        metin_sonu = next((i for i, s in enumerate(belge.pages) if "__bos0" in s.anchors), toplam)
+        y3 = HtmlYazar(k, yt, d, dizin_sayfalari=y1.dizin_sayfalari, bos_sayfa=toplam + forma - toplam % forma - metin_sonu)
         h, belge = render(y3)
-        if forma > 2:
-            notlar.append(f"{d.cilt['ad']}: sayfa sayısı {forma} ile tam bölünecek şekilde sona {ek} boş sayfa eklendi.")
         toplam = len(belge.pages)
+    if toplam > onceki and forma > 2:
+        notlar.append(f"{d.cilt['ad']}: sayfa sayısı {forma} ile tam bölünecek şekilde sona {toplam - onceki} boş sayfa eklendi.")
     cikti.parent.mkdir(parents=True, exist_ok=True)
     belge.write_pdf(str(cikti))
     if html_kaydet:
@@ -591,7 +598,8 @@ def _uret(k, cikti: Path, html_kaydet=True):
             "yazi_tipi": yt.metin, "arapca_yazi_tipi": yt.arapca, "duzen": d, "bolum_sayfalari": bolum_sayfalari,
             "dizin": y1.dizin_listesi() if y1.dizin_sayfalari else [],
             "dizin_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "dizin" in s.anchors), None),
-            "lugat_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "lugatce" in s.anchors), None)}
+            "lugat_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "lugatce" in s.anchors), None),
+            "dipnotlar": dipnotmod.dokum(belge)}
 
 
 def _roma(n):

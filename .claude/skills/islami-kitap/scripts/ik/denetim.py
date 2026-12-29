@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Denetimler: yazım birliği, metin içi âyet atıfları, başlık sırası, saygı ifadeleri; PDF yazı tipi ve sayfa denetimi."""
+"""Denetimler: yazım birliği, metin içi âyet atıfları, başlık sırası, saygı ifadeleri; PDF yazı tipi, dipnot ve sayfa denetimi."""
 import re
 import shutil
 import subprocess
 from collections import Counter, defaultdict
+from itertools import count
 
 from .satir import LUGAT_RE, duz
 from .veri import AYET_SAYILARI, SURELER
@@ -181,8 +182,35 @@ def denetle(k):
     return bulgular
 
 
+def dipnot_denetle(k, bilgi, neyin="PDF'in"):
+    """Sayfa altı dipnotların kesin hataları: metinde işareti olup kendisi basılmayan not; her bölümde 1'den başlayıp
+    atlamadan gitmeyen numara. Numarası atlamayan kayıp da (bölümün son notu) işaretinden yakalanır."""
+    bolumler = bilgi["dipnotlar"] or []
+    if k.meta.get("dipnot_numara") != "bolum":  # numara yalnız bu ayarda bölüm başında 1'e döner
+        bolumler = [{a: [x for b in bolumler for x in b[a]] for a in ("isaretler", "notlar")}]
+    out = []
+    for b in bolumler:
+        basilan = {no for no, _ in b["notlar"]}
+        kayip = {no for no, _, _ in b["isaretler"]} - basilan
+        out += [f"kayıp dipnot: {neyin} {s}. sayfasında {no} numaralı işaret var, notun kendisi hiçbir sayfanın altında yok: {bas}"
+                for no, s, bas in b["isaretler"] if no in kayip]
+        for (no, s), sira in zip(b["notlar"], (x for x in count(1) if x not in kayip)):
+            if no != sira:
+                out.append(f"dipnot sırası bozuk: {neyin} {s}. sayfasının altında {sira} numaralı not beklenirken {no} numaralı not var")
+                break
+    return out
+
+
 def pdf_denetle(yol, k, bilgi):
     out = []
+    k.hatalar.extend(dipnot_denetle(k, bilgi))
+    if bilgi["dipnotlar"] is None:
+        out.append("dipnotlar denetlenemedi (WeasyPrint'in iç yapısı değişmiş): her işaretin notu sayfa altında mı, gözle bakın")
+    kayan = [s for b in bilgi["dipnotlar"] or [] for no, s, _ in b["isaretler"] if dict(b["notlar"]).get(no, s) > s]
+    if kayan:
+        yerler = ", ".join(str(s) for s in sorted(set(kayan))[:12]) + ("…" if len(set(kayan)) > 12 else "")
+        out.append(f"{len(kayan)} dipnot sayfasına sığmayıp sonraki sayfanın altına kaydı (işaretlerin PDF sayfası: {yerler})"
+                   + ("" if k.meta.get("dipnot_ayni_sayfada") else "; istenmiyorsa künyeye 'dipnot_ayni_sayfada: evet'"))
     if shutil.which("pdffonts"):
         p = subprocess.run(["pdffonts", str(yol)], capture_output=True, text=True)
         satirlar = p.stdout.splitlines()[2:]
