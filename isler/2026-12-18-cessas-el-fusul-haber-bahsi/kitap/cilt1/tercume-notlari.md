@@ -309,6 +309,14 @@ Neşir hiçbir yerde düzeltilmedi. Tercümede esas alınan okuma dipnottadır. 
 | *el-Fark*, s. 129 | "وَاقعا لحجة", "لم يُوجد" | muhtemelen "دافعا", "لم يوجب" |
 | Semerkandî, *Mîzân*, s. 430 | "الحصر الثاني" | "العصر الثاني" |
 | İsnevî, s. 261 | "شرطا خاصا" | "شرعا خاصا" olabilir |
+| *Ahkâmü'l-Kur'ân*, II, 235 | "أثبتوا له صلاحا وعدالة" | bağlama göre "لم يثبتوا"; bu yüzden "onu itham ediyoruz" örneği izaha alınmadı |
+| *Ahkâmü'l-Kur'ân*, V, 116 | "بخبر يخبر" | "يخبر بخبر" |
+| *Ahkâmü'l-Kur'ân*, V, 127 | "سائر الفاسق" | "سائر الفساق" |
+| *Şerhu Muhtasari't-Tahâvî*, VIII, 32 ve 161 | "تزيته"; "ثم رجع عن شهادتهما" | "تزكيته"; "رجعا" |
+| Basrî, *el-Mu'temed*, II, 117 | "ولهذه الْآيَة ولاه الصَّدَقَة" | muhtemelen "ولهذه العلة" |
+| İbn Sa'd, *et-Tabakātü'l-kübrâ*, II, 161 | "الركب الذيم" | "الذين" |
+| Fahreddin er-Râzî, *Mefâtîhu'l-gayb*, XXVIII, 98–99 | "سيء بعيد"; "أضيف" | "شيء بعيد"; "أضيق" |
+| Serahsî, *el-Mebsût*, IX, 169 | "شهد هذين" | "شهد هذان" |
 
 ### II. cilt için not
 III, 149'daki "إلَّا بِضْعَةَ عَشَرَ حَدِيثًا، وَالْبَاقِي سَمَاعٌ مِنْ غَيْرِهِ" cümlesinde İbn Abbâs'ın adı düşmüş görünüyor; aynı bilgi III, 98'de onun hakkında verilir.
@@ -374,16 +382,27 @@ III, 96'da baskı "دليل على لزوم", Şâmile "دَلِيلًا عَل�
 
 **Bağımsız denetim (2026-12-29, `opus-danisman`).** Anlamı bozan hata yok; 11 öneri. Metinde doğrulanıp işlenenler: ¶2 "[bu kimse]" (söz Cessâs'a mal olmasın diye), ¶2 ve ¶4 "güvenilir bildiği için", ¶3 cümle yapısı, ¶4 "bunda … delâlet yoktur", ¶6 "[haber veren âdil kimse]", ¶7 fazla ayraç, hadis ayracı ve iki dipnot. "فَهَذَا اعْتِبَارٌ" için "ölçü (itibar)" denildi ve III, 97 ile 99'daki iki yer de aynı biçime getirildi: Tek başına "itibar" günümüz okuruna "saygınlık" der.
 
+**İzah ve bağımsız denetimi (2026-12-29, `opus-danisman`).** İzah 23 yeni kaynak kaydıyla yazıldı. Denetim 19 bulgu verdi: 1 ciddi, 12 orta, 6 küçük. Hepsi asıl sayfada doğrulandı ve işlendi. Atıfların cilt ve sayfa numaralarında yanlış çıkmadı. Düzeltmelerle 7. sayfaya beş satır taşınca üç yer kısaltıldı: Abbâd'ın hayatına gönderme (İbn Sa'd, III, 440–441), İfk benzetmesi (*Ahkâm*, V, 117) ve İbn Hacer'in notu (*Fethu'l-bârî*, XII, 227).
+
+| Konu | Karar |
+|---|---|
+| Şahitlerin dönmesi | İlk yazımda "iki durumda da hâkimi ilgilendiren şahitlerin kendi sözüdür" denmişti; talâk örneğiyle çelişiyordu. Talâkta hüküm bozulmaz (*Şerh*, VIII, 161). Hırsızlıkta **hükümden sonra, kesmeden önce** dönüş cezayı düşürür, mal sahibine verilir; dönüşe başkasının şahitliğine bakılmaz (*Mebsût*, IX, 169). |
+| Âhâd itirazı (Basrî, Âmidî) | Yalnız bu tartışmada düşer: Olayı delil diye anlatan muhatabın kendisidir. Hâlid itirazı ise Cessâs'ın deliline değmez. |
+| Abbâd b. Bişr'in gönderilmesi | İbn Sa'd iki yerde de olaya ayrı isnad yazmaz. "Seriyyeler" bölümü cildin başındaki toplu isnada dönüyor olabilir (II, 5: "دخل حديث بعضهم في حديث بعض قالوا"); kaynak bunu açıkça söylemediği için metne yazılmadı. "En açık cevap" yerine "şu da söylenebilir" denildi; muhatap zekât memurlarıyla kurulan delili III, 96'da zaten reddetmişti. |
+| İfk olayındaki ölçü (V, 117) | "Zannını haber diye vereni yalanlarız" sözünü Cessâs Velîd için söylemez; benzetme metinden çıkarıldı. Râzî ile Cessâs'ın bakışı yalnız "sandığını olmuş gibi haber vermek" noktasında yaklaşır, bu da "Bize göre" kaydıyla yazıldı. |
+| Velîd'in güvenilir bilinmesi | Açılan rivayetlerde (İbn Abdülber, Vâhidî, Ahmed, Katâde, İbn Sa'd) geçmez; iki tarafın kabulüdür. Basrî de Peygamber'in onu âdil sandığını, zekâta bu yüzden memur ettiğini söyler (II, 117). |
+| Katâde rivayeti | Cessâs'ın tefsirindeki yolda (V, 278) zekât görevi anılmaz, Basrî'nin naklettiğinde (II, 117) anılır. Ortak nokta "bu kabileye gönderilmiş" diye yazıldı. |
+| Ebû Hanîfe'nin istisnası | Cessâs yalnız hadleri anar (*Şerh*, VIII, 32); Mergînânî kısası da ekler (*el-Hidâye*, III, 118). Metinde "hadler dışında" kaldı, çünkü söz Cessâs'tan aktarılıyor. |
+| Ali'nin sözü (Buhârî, Diyât, 21) | Buhârî'de muallaktır. Geçersiz sayılan, ikinci adam hakkındaki şahitliktir (*Mebsût*: "لَا أُصَدِّقُكُمَا عَلَى الثَّانِي"; İbn Hacer de böyle der, *Fethu'l-bârî*, XII, 227). "Diyet" kesilen elin diyetidir (*Mebsût*, IX, 169). Serahsî "ellerinizi keserdim" sözünü tehdit sayar; aynı sayfada Şâfiî'nin bununla şahitlere kısası gerekli gördüğünü de aktarır. |
+
 ## Sıradaki bloklar için hazır kaynaklar (III, 100–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
 
 | Blok | Kaynak | Ne için |
 |---|---|---|
-| 33 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 116–117 [6319/535–536] | Hucurât 49/6 ile istidlâlin tenkidi, Velîd b. Ukbe |
-| 33 | Cessâs, *Ahkâmü'l-Kur'ân*, V, 278–279 [23579/1824–1825] | Âyetin iniş sebebi, iki okuyuş; muâmelât haberi (izah 16'da kullanıldı) |
-| 33 | Vâhidî, *Esbâbü'n-nüzûl*, s. 390 [11314/387] (Zağlûl neşri s. 407 [11456/406]) | Velîd'in sözü: "Benî Mustalik zekâtlarını vermedi ve beni öldürmek istedi" |
-| 33 | Ahmed b. Hanbel, *el-Müsned*, no. 18459 [25794/14978–14979] | Hâris b. Ebû Dırâr rivayeti |
+| 34 | Müslim, *el-Câmiu's-sahîh*, Mukaddime, 1 [1727/9–10]; Nevevî, *Şerhu Sahîhi Müslim*, I, 61–62 [1711/61–62] | Haber ile şahitliğin birleştiği ve ayrıldığı yönler (Mukaddime izah 33'te kullanıldı) |
+| 34 | Cessâs, *Ahkâmü'l-Kur'ân*, II, 233 [23579/631]; II, 238 [23579/636]; II, 240 [23579/638] | Şahitliğin üç esası; "bilgi gerektirmeyen haberleri kabulün câiz olduğuna delâlet" |
 | 35 | Basılı neşir, III, 102, dipnot 1 | "حتى" yerine asıl nüshada "عيسى" yazılı |
 | 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci; Hakem b. Ebi'l-Âs |
 | 35 | Cessâs, *el-Fusûl*, III, 286–288 | Zülyedeyn kıssasında Îsâ b. Ebân'ın görüşü (izah 22'de kullanıldı) |
@@ -394,4 +413,4 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 | 40 | Tûfî, *Şerhu Muhtasari'r-Ravza*, II, 234–235 [10781/759–760] | Hanefîlere vitir ve kahkaha itirazı |
 | 37 | İbn Hacer, *Fethu'l-bârî*, XIII, 237–238 [1673/7668–7669] | Ömer'in ikinci râvi istemesi |
 
-**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe izah 19 ve 21'de kısaca; umûm-ı belvâ izah 14'te.
+**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe ve Hucurât 49/6 izah 33'te genişçe, izah 19 ve 21'de kısaca; haberin fâsık kılıp kılmayacağı, liân, şahitlerin dönmesi, âdil tarifi izah 33'te; umûm-ı belvâ izah 14'te.
