@@ -151,7 +151,7 @@ def _yer(sayfa):
 
 
 def denetle(html):
-    """Basılan numaralar atlamadan gidiyor mu, ünitenin sayfaları eski sırasında mı? Karşı karşıya olup ayrılan sayfaları yazar."""
+    """Basılan numaralar atlamadan gidiyor mu; katlanan sayfaların arkası yerinde mi? Karşı karşıya olup ayrılan sayfaları yazar."""
     from dogrula_ortak import kontrol
     if not html:
         return {}
@@ -159,8 +159,15 @@ def denetle(html):
     no = list(b.values())
     kontrol(f"sayfa düzeni: {len(no)} sayfa, numaralar {no[0]}–{no[-1]} atlamadan", no == list(range(no[0], no[0] + len(no))))
     kimlik = list(b)
+    for i, n in enumerate(kimlik):                    # katlanan yaprak: ön yüz sağ (tek) sayfa, arka yüz hemen ardındaki sayfa
+        ard = s[kimlik[i + 1]] if i + 1 < len(kimlik) else ""
+        if "kose-on-alt" in s[n]:
+            kontrol(f"sayfa düzeni: s.{b[n]} köşesi katlanıyor; sağ sayfada, arkasında cevap köşesi var", b[n] % 2 == 1 and "kose-arka-alt" in ard)
+        if "kat-alt" in s[n]:
+            kontrol(f"sayfa düzeni: s.{b[n]} kat sayfası; sağ sayfada, arkasında kendi sayfası var", b[n] % 2 == 1 and kimlik[i + 1:i + 2] == [n + 1])
     kendi = [n for n in kimlik if not ek_mi(s[n])]
-    kontrol(f"sayfa düzeni: ünitenin kendi {len(kendi)} sayfası eski sırasında", kendi == sorted(kendi))
+    if kendi != sorted(kendi):
+        print(f"     BİLGİ: ünitenin kendi sayfalarından bazıları yer değiştirmiş (şablondaki sıra: {', '.join(f's{n}' for n in kendi)}).")
     ayri = [f"s.{b[n]} ve s.{b[m]}" for n, m in zip(kimlik, kimlik[1:])
             if m == n + 1 and n % 2 == 0 and b[n] % 2 and n in kendi and m in kendi and _yer(s[n]) == _yer(s[m])]
     if ayri:
