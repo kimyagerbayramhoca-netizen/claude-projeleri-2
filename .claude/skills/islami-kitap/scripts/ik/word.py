@@ -583,11 +583,11 @@ class WordYazar:
                                                      self.run(ar, font=f, boyut=boy, rtl=True),
                                                      self.run("﴾", font=self.sus_font, boyut=boy, rtl=True)])
             for i, o in enumerate(og):
+                ek = dn if (i == son_tr and not kaynak_kutuda) else []
                 if o[0] == "okunus":
-                    self.p("Meal", kosular=[self.run("Okunuşu: ", b=True, boyut=self.d.punto * 0.9)] + self.ic(o[1], i=True))
+                    self.p("Meal", kosular=[self.run("Okunuşu: ", b=True, boyut=self.d.punto * 0.9)] + self.ic(o[1], i=True) + ek)
                 elif o[0] == "tr":
                     metin = o[1] if o[1].lstrip().startswith(('"', "“")) else f"“{o[1]}”"
-                    ek = dn if (i == son_tr and not kaynak_kutuda) else []
                     self.p("Meal", kosular=self.ic(metin) + ek)
             if kaynak_kutuda and b.get("atif"):
                 ek = f', {b["meal_kaynak"]}' if b.get("meal_kaynak") else ""
