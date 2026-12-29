@@ -204,7 +204,7 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 | `{kuran:…}` | Atıfsız Kur'ân ibaresi (denetlenmez; mümkünse `{ayet:…}` kullan) |
 | `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
 | `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rama}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (r.anhümâ) (rh.a.) (c.c.) — biçimi künyeden |
-| `{lugat:ubûdiyet\|kulluk, Allah'a kul olma}` | Metinde yalnız "ubûdiyet" görünür; kelime ve anlamı kitap sonundaki **Lügatçe**'ye alfabetik girer. Aynı kelime sonra `{lugat:ubûdiyet}` diye anlamsız da işaretlenebilir |
+| `{lugat:ubûdiyet\|kulluk, Allah'a kul olma}` | Metinde yalnız "ubûdiyet" görünür; kelime ve anlamı kitap sonundaki **Lügatçe**'ye alfabetik girer. Aynı kelime sonra `{lugat:ubûdiyet}` diye anlamsız da işaretlenebilir. Madde başı büyük harfle basılır; "el-Fusûl" gibi harf-i tarifli ad olduğu gibi kalır |
 | `{tereddut:not}` | Tercümanın şüphe notu: baskıda, e-kitapta ve seste **görünmez**; `tahlil` raporunda satır numarasıyla listelenir ve `denetle` sayısını söyler. Emin olunmayan her okumaya konur; uzman bakmadan kitap yayımlanmaz |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 
@@ -219,6 +219,7 @@ Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik 
 | İş | Niyetsiz | Niyetle |      ilk satır başlık; ikinci satır --- ayırıcı
 |---|---|---|
 | Yemek | Âdet | İbâdete güç |
+| Uyku | Dinlenme | {lugat:ubûdiyet\|kulluk, Allah'a kul olma} |      hücrenin içindeki | işareti \| yazılır
 
 ![Süleymaniye Camii, avlu](resim/avlu.jpg){70%}      genişlik sayfa eninin yüzdesi
 

@@ -251,7 +251,16 @@ def _lugat_topla(k: Kitap):
 
 
 def lugat_listesi(k: Kitap):
-    """[(harf, [(kelime, anlam), …]), …] Türkçe alfabe sırasıyla."""
+    """Lügatçe: [(harf, [(madde başı, anlam), …]), …]. Metinde küçük yazılan kelime de madde başında büyük harfle başlar
+    ("va'd" → "Va'd", "ehl-i sünnet" → "Ehl-i sünnet"); yalnız harf-i tarifli ad ("el-Fusûl", "er-Risâle") olduğu gibi kalır."""
+    from .satir import buyuk_harf
+    return [(harf, [(x if re.match(r"[ea]\w-", x) else buyuk_harf(x[:1]) + x[1:], anlam) for x, anlam in ogeler])
+            for harf, ogeler in _lugat_sirali(k)]
+
+
+def _lugat_sirali(k: Kitap):
+    """[(harf, [(kelime, anlam), …]), …] Türkçe alfabe sırasıyla. Aşağıdaki baş harf kuralı "va'd"i ve "ehl-i sünnet"i de harf-i tarif
+    sanır; doğrusunu lugat_listesi uygular. Kural, aynı satırı taşıyan PR #6 ile çakışmasın diye burada bırakıldı."""
     from .satir import buyuk_harf, tr_sira
     out = []
     for kelime in sorted(k.lugat, key=tr_sira):
@@ -482,7 +491,8 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
             for t in satirlar_t:
                 if re.fullmatch(r"\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?", t):
                     continue
-                hucreler.append([c.strip() for c in re.split(r"(?<!\\)\|", t.strip().strip("|"))])
+                # Hücrenin içindeki \| ayırıcı değildir; burada | olur ki {lugat:terim\|tanım} gibi işaretler de okunsun.
+                hucreler.append([c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", t.strip().strip("|"))])
             if hucreler:
                 genislik = len(hucreler[0])
                 for j, r in enumerate(hucreler[1:], 1):

@@ -691,12 +691,21 @@ class WordYazar:
             kenar.append(_el("w:bottom", **{"w:val": "single", "w:sz": 8, "w:color": "000000"}))
             kenar.append(_el("w:insideH", **{"w:val": "single", "w:sz": 2, "w:color": "999999"}))
             tblPr.append(kenar)
+            # Sayfa sonunda PDF'teki gibi (kitap.css, table.tablo): satır ortasından bölünmez, başlık her sayfada yinelenir;
+            # beş satıra kadar tablo hiç bölünmez, uzununda ilk iki ve son iki satır ayrılmaz ki sayfada tek satır kalmasın.
+            son = len(b["satirlar"])
             for j, r in enumerate([b["baslik"]] + b["satirlar"]):
+                trPr = tbl.rows[j]._tr.get_or_add_trPr()
+                trPr.append(_el("w:cantSplit"))
+                if j == 0:
+                    trPr.append(_el("w:tblHeader"))
                 for c, metin in enumerate(r[:sutun]):
                     h = tbl.cell(j, c)
                     pp = h.paragraphs[0]
                     pp.style = self.doc.styles["Gövde İlk"]
                     pp.alignment = WD_ALIGN_PARAGRAPH.LEFT
+                    if j < son and (son <= 5 or j in (0, 1, son - 1)):
+                        pp.paragraph_format.keep_with_next = True
                     for run in self.ic(metin, b=(j == 0), boyut=self.d.punto * 0.9):
                         pp._p.append(run)
             self.bosluk(4)
