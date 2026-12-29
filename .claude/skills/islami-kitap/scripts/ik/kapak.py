@@ -12,6 +12,7 @@ ISBN geçerliyse arka kapağa EAN-13 barkod çizilir.
 """
 import html
 import math
+import re
 from pathlib import Path
 
 from .duzen import Duzen
@@ -21,6 +22,16 @@ from .yazitipi import YaziTipleri
 
 def _e(s):
     return html.escape(str(s or ""), quote=True)
+
+
+def _yazi(metin):
+    """Arka kapak ve kulak yazısı: boş satırla ayrılan paragraflar; metindeki gibi **kalın** ve *italik*."""
+    out = []
+    for p in str(metin or "").split("\n\n"):
+        if p.strip():
+            s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", _e(tipografi(p.strip())), flags=re.S)
+            out.append(f'<p>{re.sub(r"[*](.+?)[*]", r"<i>\1</i>", s, flags=re.S)}</p>')
+    return "".join(out)
 
 
 def _url(p):
@@ -136,6 +147,12 @@ def olculer(k, sayfa):
                  sayfa_w=2 * pw + 2 * oluk + sirt, sayfa_h=ph)
         notlar.append(f"sert kapak: mukavva {pw:.0f}×{ph:.0f} mm, sırt mukavvası {sirt:.1f} mm, oluk {oluk:g} mm, "
                       f"katlama payı {kat:g} mm (yaygın formül; mücellidin ölçüsü farklıysa sirt_ek/oluk/katlama_payi ile eşitleyin)")
+        if m.get("somiz"):
+            # yüz: mukavva + oluğun kapalı kitapta görünen kısmı (oluk - mukavva kalınlığı) + ön kenarı saran 2 mm
+            kulak = float(m.get("somiz_kulak") or 80)
+            jp, js = pw + oluk - mk + 2.0, sirt + 2.0
+            o["somiz"] = dict(kulak=kulak, yuz=jp, sirt=js, w=2 * kulak + 2 * jp + js, h=ph)
+            notlar.append(f"şömiz 2. sayfada: {o['somiz']['w']:.1f}×{ph:.1f} mm (kulaklar {kulak:g}, yüzler {jp:.1f}, sırt {js:.1f} mm)")
     elif c == "tel":
         o.update(tur="sirtli", pay=t, panel_w=d.gen, panel_h=d.yuk, sirt=0.0, oluk=0, sayfa_w=2 * d.gen, sayfa_h=d.yuk)
     else:  # spiral
@@ -170,7 +187,10 @@ class KapakYazar:
         if not self.desen_css() or str(m.get("kapak_desen_alani") or "kenar").lower().startswith("tam"):
             return ""
         on = "" if m.get("kapak_resmi") else f".on .cerceve.ic {{ background: {self.zemin}; opacity: 1; }}"
-        return f"{on} .arka .cerceve {{ background: {self.zemin}; opacity: 1; }} .sirt {{ background: {self.zemin}; }}"
+        # kulakta yazının altı düz; desen kırımdan 5 mm içeri sürer ki katlama biraz kayarsa kenarda çizgi görünmesin
+        kulak = (f".kulak .duz {{ position: absolute; top: -3mm; bottom: -3mm; background: {self.zemin}; }} "
+                 ".kulak.arka-k .duz { left: -3mm; right: 5mm; } .kulak.on-k .duz { left: 5mm; right: -3mm; }")
+        return f"{on} .arka .cerceve {{ background: {self.zemin}; opacity: 1; }} .sirt {{ background: {self.zemin}; }} {kulak}"
 
     def on_yuz(self, w, h):
         m = self.k.meta
@@ -197,8 +217,7 @@ class KapakYazar:
 
     def arka_yuz(self, w, h):
         m = self.k.meta
-        metin = m.get("arka_kapak") or ""
-        paralar = "".join(f"<p>{_e(tipografi(p.strip()))}</p>" for p in str(metin).split("\n\n") if p.strip())
+        paralar = _yazi(m.get("arka_kapak"))
         kod = isbn13(m.get("isbn"))
         bar = ""
         if kod:
@@ -273,6 +292,7 @@ body {{ font-family: "{self.font}", serif; color: {self.yazi}; }}
 .dolgu-y {{ flex: 1; }}
 .kulak {{ font-size: 8.6pt; line-height: 1.45; }}
 .kulak .kulak-ic {{ position: absolute; inset: 22mm 9mm 20mm; text-align: justify; hyphens: auto; }}
+.kulak p {{ margin: 0 0 2.5mm; }}
 .cizgi {{ position: absolute; background: #fff; mix-blend-mode: difference; }}
 .taslak-serit {{ position: absolute; left: -20mm; right: -20mm; top: 42%; z-index: 5; transform: rotate(-24deg);
   background: rgba(255,255,255,.88); color: #000; text-align: center; font-size: 11pt; font-weight: bold;
@@ -309,7 +329,7 @@ body {{ font-family: "{self.font}", serif; color: {self.yazi}; }}
             yapraklar.append(f'<div class="yaprak"><div class="zemin"></div>{self.kirim(xler, sh, pay)}'
                              f'<div class="satir">{satir}</div></div>')
             isaret = "marks: crop;"
-            if self.k.meta.get("somiz"):
+            if o.get("somiz"):
                 self.somiz_ekle(yapraklar)
         else:  # spiral: ön ve arka ayrı
             sw, sh = pw, ph
@@ -318,9 +338,9 @@ body {{ font-family: "{self.font}", serif; color: {self.yazi}; }}
             isaret = "marks: crop;"
         if not self.k.meta.get("kesim_isareti", True):
             isaret = ""
-        if o.get("somiz_olcu"):
+        if o.get("somiz"):
             # şömiz sayfası farklı ölçüde: adlandırılmış sayfa
-            jw, jh = o["somiz_olcu"]
+            jw, jh = o["somiz"]["w"], o["somiz"]["h"]
             ek = f"@page somiz {{ size: {jw:.2f}mm {jh:.2f}mm; bleed: 3mm; {isaret} }} .yaprak.somiz {{ page: somiz; width:{jw:.2f}mm; height:{jh:.2f}mm }}"
         else:
             ek = ""
@@ -328,26 +348,19 @@ body {{ font-family: "{self.font}", serif; color: {self.yazi}; }}
                 f'<style>{self.css(sw, sh, css_pay, isaret)}{ek}</style></head><body>{"".join(yapraklar)}</body></html>')
 
     def somiz_ekle(self, yapraklar):
-        o = self.o
         m = self.k.meta
-        kulak = float(m.get("somiz_kulak") or 80)
-        pw = o["panel_w"] + 2.0       # mukavva kenarını saran pay
-        s = o["sirt"] + 2.0
-        ph = o["panel_h"]
-        jw = 2 * kulak + 2 * pw + s
-        o["somiz_olcu"] = (jw, ph)
+        kulak, pw, s, ph = (self.o["somiz"][a] for a in ("kulak", "yuz", "sirt", "h"))
         on_k = str(m.get("somiz_on_kulak") or m.get("arka_kapak") or "")
         arka_k = str(m.get("somiz_arka_kulak") or (f"{m.get('yazar')}" if m.get("yazar") else ""))
 
-        def kul(metin):
-            ic = "".join(f"<p style='margin:0 0 2.5mm'>{_e(tipografi(p))}</p>" for p in metin.split("\n\n") if p.strip())
-            return f'<div class="kulak" style="width:{kulak}mm;height:{ph}mm"><div class="kulak-ic">{ic}</div></div>'
+        def kul(metin, yon):
+            return (f'<div class="kulak {yon}" style="width:{kulak}mm;height:{ph}mm"><div class="duz"></div>'
+                    f'<div class="kulak-ic">{_yazi(metin)}</div></div>')
 
-        satir = kul(arka_k) + self.arka_yuz(pw, ph) + self.sirt(s, ph) + self.on_yuz(pw, ph) + kul(on_k)
+        satir = kul(arka_k, "arka-k") + self.arka_yuz(pw, ph) + self.sirt(s, ph) + self.on_yuz(pw, ph) + kul(on_k, "on-k")
         xler = [kulak, kulak + pw, kulak + pw + s, kulak + 2 * pw + s]
         yapraklar.append(f'<div class="yaprak somiz"><div class="zemin" style="left:-3mm;top:-3mm;right:-3mm;bottom:-3mm"></div>'
                          f'{self.kirim(xler, ph, 3)}<div class="satir">{satir}</div></div>')
-        o["notlar"].append(f"şömiz 2. sayfada: {jw:.1f}×{ph:.1f} mm (kulaklar {kulak:g} mm)")
 
 
 def uret(k, hedef: Path, sayfa=None):

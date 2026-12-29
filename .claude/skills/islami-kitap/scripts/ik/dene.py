@@ -7,6 +7,7 @@ kapağın sırtı kitabın sayfa sayısına uyuyor mu. Sonra son bakıştan beri
 Mekanik sınama gözün yerini tutmaz: resimler açılıp bakılmadan çıktı kullanıcıya götürülmez.
 """
 import hashlib
+import html
 import json
 import re
 import shutil
@@ -364,6 +365,18 @@ def _arapca_mi(metin):
     return len(re.findall(r"[\u0600-\u06ff\ufb50-\ufeff]", metin)) > len(re.findall(r"[a-zçğıöşü]", metin))
 
 
+def _kapakta_tasan(yol, sayfa, en, boy, pay, bosluk=4.0):
+    """Kapak sayfasında kesim kenarına `bosluk` mm'den yakın duran ya da dışarıda kalan kelimeler."""
+    p = subprocess.run(["pdftotext", "-bbox", "-f", str(sayfa), "-l", str(sayfa), str(yol), "-"], capture_output=True)
+    sinir = (pay + bosluk) * 72 / 25.4
+    out = []
+    for a, b, c, d, soz in re.findall(r'<word xMin="([-\d.]+)" yMin="([-\d.]+)" xMax="([-\d.]+)" yMax="([-\d.]+)">([^<]*)</word>',
+                                      p.stdout.decode("utf-8", "replace")):
+        if min(float(a), float(b)) < sinir or float(c) > en - sinir or float(d) > boy - sinir:
+            out.append(html.unescape(soz))
+    return out
+
+
 def kapak_sina(yol, k, r, n):
     from . import kapak
     okur, _ = pdf_ac(yol, r)
@@ -378,6 +391,20 @@ def kapak_sina(yol, k, r, n):
                f"(sırt {o['sirt']:.1f} mm); `kapak` komutuyla yenileyin")
     else:
         r.iyi(f"açıldı; ölçüsü {n} sayfalık kitaba uyuyor (sırt {o['sirt']:.1f} mm)")
+    j = o.get("somiz")
+    if j:
+        s2 = okur.pages[1].mediabox if len(okur.pages) > 1 else None
+        olcu = (float(s2.width) * 25.4 / 72, float(s2.height) * 25.4 / 72) if s2 else (0, 0)
+        if abs(olcu[0] - j["w"] - 6) > 0.3 or abs(olcu[1] - j["h"] - 6) > 0.3:  # 6: iki yanda 3 mm kesim payı
+            r.kotu("künyede şömiz var, kapak dosyasında yok ya da ölçüsü eski; `kapak` komutuyla yenileyin")
+        else:
+            r.iyi(f"şömiz 2. sayfada, ölçüsü kapağa uyuyor ({j['w']:.1f}×{j['h']:.1f} mm)")
+    for i, s in enumerate(okur.pages, 1):
+        pay = 3.0 if j and i == 2 else o["pay"]
+        tasan = _kapakta_tasan(yol, i, float(s.mediabox.width), float(s.mediabox.height), pay)
+        if tasan:
+            r.kotu(f"{'şömizde' if j and i == 2 else 'kapakta'} yazı kesim kenarına dayanıyor ya da dışarı taşıyor: "
+                   + " ".join(tasan[:8]) + "; yazıyı kısaltın")
     yazi_tipi_sina(yol, r)
     metin = "\n".join(pdf_metni(yol))
     metin_sina(metin, k, r, basliklar=False)

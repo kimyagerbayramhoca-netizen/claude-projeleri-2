@@ -27,6 +27,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `kunye_ek` | Künyeye eklenecek satır(lar): `- "Bandrol uygulamasına …"` |
 | `ithaf` | İthaf sayfası (sağ sayfa, italik, sağa yaslı) |
 | `besmele_sayfasi`, `icindekiler` | evet / hayır (açılış sayfası varken besmele sayfası basılmaz) |
+| `icindekiler_konular` | `evet` → iki dilli kutuların (`::: paralel`) Türkçe başlıkları da İçindekiler'e, bölümünün altına girer (hayır); PDF'in yer imlerine, EPUB ve Word içindekilerine de yansır. Bölümünün adını aynen tekrar eden başlık ikinci kez yazılmaz. Web kitapta konu başlıkları her zaman listelenir |
 | `acilis_sayfasi`, `acilis_yeri`, `acilis_dosyasi` | Açılış sayfası (besmele, niyet hadisi, dualar): evet/hayır; `ilk` (iç kapaktan önce) ya da `kunye_sonrasi`; kitaba özel dosya |
 | `boyut` | Kitap boyu: `cep`, `roman`, `a5`, `orta`, `buyuk` … ya da `14x20` (bkz. baski-rehberi.md) |
 | `cilt` | `amerikan`, `iplik`, `sert`, `tel`, `spiral` |

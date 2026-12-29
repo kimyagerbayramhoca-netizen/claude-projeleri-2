@@ -67,9 +67,12 @@ def bol(k, d, olcum):
 
 def yuz_tr(y, b):
     """Türkçe yüz (varsayılan sol sayfa)."""
+    from .kaynak import konu_basliklari
     p = []
     if b.get("tr_baslik"):
-        p.append(f'<p class="p-baslik">{y.ic(b["tr_baslik"])}</p>')
+        kid = konu_basliklari(y.k).get((b["kisim"], b["satir"]))  # İçindekiler'e giren konu başlığının kimliği
+        ek = f' konu" id="{kid}' if kid else ""
+        p.append(f'<p class="p-baslik{ek}">{y.ic(b["tr_baslik"])}</p>')
     son = len(b["tr"]) - 1
     for j, metin in enumerate(b["tr"]):
         dn = y.dipnot(b["dipnot"]) if (j == son and b.get("dipnot")) else ""

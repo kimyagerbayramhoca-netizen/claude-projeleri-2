@@ -762,7 +762,9 @@ class WordYazar:
         for h in (sol, sag):
             h.paragraphs[0]._p.getparent().remove(h.paragraphs[0]._p)
         if b.get("tr_baslik"):
-            self.p("Kutu Başlığı", hiza=WD_ALIGN_PARAGRAPH.CENTER, kosular=self.ic(b["tr_baslik"], b=True), hedef=sol)
+            bp = self.p("Kutu Başlığı", hiza=WD_ALIGN_PARAGRAPH.CENTER, kosular=self.ic(b["tr_baslik"], b=True), hedef=sol)
+            if (b["kisim"], b["satir"]) in kaynakmod.konu_basliklari(self.k):  # Word içindekiler'i güncelleyince konu kaybolmasın
+                _sirali_ekle(bp._p.get_or_add_pPr(), _el("w:outlineLvl", **{"w:val": 1}), PPR_SIRA)
         son = len(b["tr"]) - 1
         for j, metin in enumerate(b["tr"]):
             ek = self.dipnot(b["dipnot"]) if (j == son and b.get("dipnot")) else []
@@ -936,7 +938,11 @@ class WordYazar:
         # alanın sonucu olarak başlıkları önceden yaz (Word güncelleyince sayfa numaraları gelir)
         son = pp._p[-1]
         son.getparent().remove(son)
+        konular = kaynakmod.konu_basliklari(self.k)
         for b in self.k.bloklar:
+            kid = konular.get((b["kisim"], b["satir"])) if b["tur"] == "paralel" else None
+            if kid:
+                self.p("toc 2", kosular=self.ic(b["tr_baslik"], dipnotlu=False) + [self.run("\t" + self.sayfa_etiketi.get(kid, ""))])
             if b["tur"] == "baslik" and b["seviye"] <= 2 and b["toc"]:
                 metin = (b["etiket"] + ": " if b.get("etiket") else "") + re.sub(r"\[\^[^\]]+\]", "", b["metin"])
                 q = self.p(f"toc {b['seviye']}", kosular=self.ic(metin, dipnotlu=False) +

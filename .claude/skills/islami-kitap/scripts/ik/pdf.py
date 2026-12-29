@@ -6,6 +6,7 @@ Ayna kenar boşlukları, kesim payı (bleed) ve kesim işaretleri, sağ sayfadan
 gömülü yazı tipleri, Türkçe heceleme.
 """
 import html
+import re
 from pathlib import Path
 
 from . import kaynak as kaynakmod
@@ -318,7 +319,13 @@ class HtmlYazar:
 
     def icindekiler(self):
         sat = []
+        konular = kaynakmod.konu_basliklari(self.k)
         for b in self.k.bloklar:
+            kid = konular.get((b["kisim"], b["satir"])) if b["tur"] == "paralel" and b.get("tr_baslik") else None
+            if kid:  # künyede icindekiler_konular: evet
+                bas, son = re.fullmatch(r"(.*?)([^\s<>]*)", self.ic_duz(b["tr_baslik"]), re.S).groups()
+                sat.append(f'<li class="t2 konu{" roma" if b["kisim"] == "on" else ""}"><a href="#{kid}">{bas}'
+                           f'<span class="t-son" data-href="#{kid}">{son}</span></a></li>')
             if b["tur"] != "baslik" or b["seviye"] > 2 or not b["toc"]:
                 continue
             sinif = f"t{b['seviye']}" + (" roma" if b["kisim"] == "on" else "")
@@ -332,7 +339,6 @@ class HtmlYazar:
 
     def ic_duz(self, metin):
         # içindekilerde dipnot ve dizin işareti olmaz
-        import re
         return self.ic(re.sub(r"\[\^[^\]]+\]", "", metin).replace("{{", "").replace("}}", ""))
 
     def dizin_var(self):
@@ -558,7 +564,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
     bolum_sayfalari = {}
     for i, s in enumerate(belge.pages):
         for a in s.anchors:
-            if a.startswith("b") and a[1:].isdigit():
+            if (a.startswith("b") and a[1:].isdigit()) or a.startswith("konu-"):
                 bolum_sayfalari.setdefault(a, i + 1)
     return {"sayfa": toplam, "notlar": notlar, "ana_baslangic": (ana_i + 1) if ana_i is not None else None,
             "yazi_tipi": yt.metin, "duzen": d, "bolum_sayfalari": bolum_sayfalari,
