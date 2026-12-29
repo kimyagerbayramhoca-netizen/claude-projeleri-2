@@ -123,6 +123,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Türkçe yazı Source Serif 4, Arapça yazı Scheherazade New | Kullanıcı dört örnekten seçti: "Arapça için 2 Latince yazı olarak 4 kullan" |
 | 2026-12-29 | Kitap, `islami-kitap` skill'inin yeni sürümüyle yürür | Kullanıcı: "yeni kitap skill ile birleşebiliyormusun" |
 | 2026-12-29 | Skill'in yeni sürümü ve bu kitabın üç dizgi düzeltmesi ana dala alınır | Kullanıcı: "olur"; yeni oturumlar eski sürümü kullanıyordu |
+| 2026-12-29 | Dipnot sırası ve okunuş kutusu düzeltmesi ana dala alınır (PR #16) | Kullanıcı: "birleştir" |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -144,7 +145,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Seçilen yazı tipleri kitaba işlendi; birbirine değen hareke satırları, satır başına düşen dipnot numarası ve son satırda tek kalan Arapça kelime düzeltildi (iman 36, toplam 44 sayfa) | ana oturum |
 | 2026-12-29 | Kitap yeni skill sürümüne geçirildi. Sayfa düzeni aynı kaldı. Yeni karşılaştırma sayılabilen fark bulmadı; dört ipucuna bakılırken Türkçede düşmüş dört tazim sözü ve bir hasr düzeltildi, iki lügat tanımı açıldı (`Iman_Tam_5.pdf`) | ana oturum |
 | 2026-12-29 | Skill'in yeni sürümü üç dizgi düzeltmesiyle ana dala alındı. İman konusu bu sürümle birebir aynı çıkıyor (44 sayfa); altı başka kitapta 610 sayfanın yalnız üçü değişti, üçü de düzelen satır | ana oturum |
-| 2026-12-29 | Skill düzeltmesi: e-kitap, web ve TXT'de dipnot numaraları okuma sırasına göre verilir, yan yana iki dipnotun arasına virgül konur; yalnız okunuşu olan kutuda kaynağın kaybolması giderildi. Bu kitabın PDF'i aynı kaldı (44 sayfada fark yok). PR açıldı, birleştirme kullanıcıya soruldu | ana oturum |
+| 2026-12-29 | Skill düzeltmesi: e-kitap, web ve TXT'de dipnot numaraları okuma sırasına göre verilir, yan yana iki dipnotun arasına virgül konur; yalnız okunuşu olan kutuda kaynağın kaybolması giderildi. Bu kitabın PDF'i aynı kaldı (44 sayfada fark yok). Ana dala alındı (PR #16) | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
