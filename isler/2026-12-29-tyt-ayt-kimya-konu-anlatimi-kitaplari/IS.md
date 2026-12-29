@@ -14,7 +14,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 ## Teslim edilecekler
 - [x] Skill: iş akışı, akıl haritası, CMYK baskı zinciri, ön kontrol, sırt ve kapak betikleri
 - [x] İlk göz kontrolünde çıkan kusurların düzeltilmesi
-- [ ] Skill'in 4 sayfalık küçük bir konuyla baştan sona denenmesi (2 sayfa anlatım, 1 akıl haritası, 1 sayfa soru)
+- [ ] Skill'in 4 sayfalık küçük bir konuyla baştan sona denenmesi (Mol Kavramı): 1. anlatım sayfası yapıldı; 2. anlatım, akıl haritası ve soru sayfası kaldı
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
 - [ ] TYT ve AYT kitapları (ayrı onay ister)
 
@@ -37,6 +37,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 - Kitap dalını açmak için: ayrı klasöre `git worktree add --no-checkout`, seyrek çekim, yalnız gereken ünite. Baskı PDF'i: `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --baski`.
 - Ünite durumu (yeni tasarım): tamam 10/01–10/06, 9/03, 9/04, 9/05; göz kontrolü eksik 9/01, 9/02; başlanmadı 9/06–9/10. AYT (11 ve 12. sınıf) ünitesi yok.
 - Deneme sonuçları: skill içinde `references/deneme-sonuclari.md`.
+- Deneme sayfalarının PDF'i ve kaynağı (metin, çizim, doğrulama kodu) depoya konmaz; Drive'da "Claude İşler" altındaki iş klasöründe, `Mol Kavramı denemesi` içindedir.
 
 ## Kararlar
 | Tarih | Karar | Neden |
@@ -44,18 +45,24 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Konu özetleri akıl haritası olur | Kullanıcı isteği |
 | 2026-12-29 | Skill ana hatta alındı, kitap kendi dalında kaldı | Skill her oturumda yüklensin; kitap dalı çok büyük ve geçmişi ayrı |
 | 2026-12-29 | Dolu haritada cevap kutunun ortasında, ince çerçeveli | Sağa yaslı cevap eğreti duruyordu |
+| 2026-12-29 | Deneme sayfalarında oyun ögesi (akçe, rota) yok; tasarım akıl haritası ve kapakla aynı dilde | Kullanıcı karar vermedi, skill'in varsayılanı uygulandı |
+| 2026-12-29 | Atom renkleri 9 ve 10. sınıf kitabının tablosundan alınır (helyum açık turkuaz, mavi yalnız azot) | Dizide aynı atom hep aynı renkte görünsün |
+| 2026-12-29 | Yeni sayfaları kitap dalının ortak kodu değil, skill'deki `sayfa_yap.py` dizer | Ortak kod yöresel tasarıma bağlı ve değiştirilmesi ayrı onay ister |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
 |---|---|---|
 | 2026-12-29 | Skill yazıldı ve ilk kez denendi (kitap dalı, af8b81d) | önceki oturum |
 | 2026-12-29 | Göz kontrolünde çıkan kusurlar düzeltildi: 3B ve açık mavi baskı rengi, harita dizgisi, boşluk kutuları, örnek harita, kapak. Skill ana hatta alındı | ana oturum; renk ve dizgi yamalarının ilk hâli önceki oturumdan |
+| 2026-12-29 | Uçtan uca denemenin 1. sayfası: "Göremediğin tanecikleri nasıl sayarsın?" (tanecik sayısı ve mol). Skill'de eksik olan sayfa dizgi aracı yazıldı, açık kart zeminlerinin baskıda griye kaçması düzeltildi. Bağımsız okumadan sonra mezür çizimi, helyum rengi, örneğin sağlaması ve alıştırmanın sayısı düzeltildi | ana oturum; bağımsız okuma danışman ajandan |
 
 ## Sıradaki adımlar
-1. Skill'i baştan sona dene: Mol Kavramı'ndan 4 sayfa (2 anlatım, 1 akıl haritası, 1 soru). Parça parça: önce 1. anlatım sayfası.
-2. Denemede çıkan kusurları skill'de düzelt, sonucu göster.
-3. Sınav yapısı, konu listesi ve künye kurallarını resmî kaynaktan doğrula (`references/kapsam.md`, `kapak-ve-kunye.md`).
-4. Kullanıcı onaylarsa tek konuluk gerçek örnek (öneri: Atom ve Yapısı).
+1. 1. sayfa için kullanıcının görüşünü al; düzeltmeyi kalan sayfalara da uygula.
+2. 2. anlatım sayfası: mol kütlesi, kütle ile mol arasında geçiş (gaz hacmi TYT kapsamındaysa, 22,4 L'nin koşulu doğrulanarak).
+3. Mol Kavramı akıl haritası (dolu ve boşluklu), ardından soru sayfası ve cevap anahtarı.
+4. Denemede çıkan kusurları skill'de düzelt, toplu sonucu göster.
+5. Sınav yapısı, konu listesi ve künye kurallarını resmî kaynaktan doğrula (`references/kapsam.md`, `kapak-ve-kunye.md`). 2027 YKS kılavuzu 29 Aralık 2026'da bulunamadı.
+6. Kullanıcı onaylarsa tek konuluk gerçek örnek (öneri: Atom ve Yapısı).
 
 ## Açık sorular
 - Hedef sınav yılı ve program; kitap boyu, kâğıt, cilt; matbaanın istediği dosya.

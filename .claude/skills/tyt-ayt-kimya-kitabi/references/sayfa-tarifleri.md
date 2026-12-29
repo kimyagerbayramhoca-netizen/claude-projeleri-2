@@ -6,7 +6,7 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 |---|---|---|---|
 | 1 | Ünite açılışı | Konunun sorusu, gündelik bir olay, kazanımlar | 1 sayfa, en fazla 5 kazanım |
 | 2 | Konu anlatımı | Tek fikir, bir şekil, bir tablo ya da örnek | Sayfa başına tek ana fikir |
-| 3 | Çözümlü örnek | Soru, düşünme yolu, işlem, sonuç denetimi | Konu başına 2–4 |
+| 3 | Çözümlü örnek | Soru, düşünme yolu, işlem, sağlama | Konu başına 2–4 |
 | 4 | Sıra sende | Örneğin benzeri, boş çözüm alanı | Örneğin hemen altında |
 | 5 | Kutular | **Dikkat** (sık hata), **Tuzak** (sınavda şaşırtan), **Püf** (kısa yol) | Sayfada en fazla 2 kutu |
 | 6 | **Akıl haritası özeti** | Konunun tamamı tek sayfada | Her konunun sonunda, dolu nüsha |
@@ -21,6 +21,8 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 - Paragraf en fazla 4 satır. Bir terim ilk geçtiği yerde tanımlanır, sonra hep aynı sözcük kullanılır.
 - Formül kartında her harfin ne olduğu ve birimi yazılır.
 - Şekil metnin söylediğini gösterir; süs için şekil konmaz.
+- İki yönlü bağıntıda (böl, çarp) örnek iki yönü de gösterir: biri işlemde, öteki sağlamada.
+- "Sıra sende" örnekten en çok bir adım zordur. Sayılar elle kolay bölünür; miktar gerçekte de olabilir (10 mol su bir bardaktır) ve kodla denetlenir.
 - TYT anlatımında ileri konuya girme; "AYT'de ayrıntısı var" notu yeter.
 
 ## Sayfayı dizmek
@@ -33,7 +35,7 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 | `.giris` | Konuyu açan olay, iki kısa paragraf |
 | `.serit tam` | Kenardan kenara koyu bant; sayfanın akılda kalacak tek sayısı ya da bağıntısı |
 | `dfn` | İlk kez tanımlanan terim (siyah, altı çizili) |
-| `.formul`, `.yol` | Bağıntı, harflerin adı ve birimi, iki yönlü geçiş (böl, çarp) |
+| `.formul`, `.yol`, `.ok` | Bağıntı, harflerin adı ve birimi, iki yönlü geçiş; ok aralığı kendisi doldurur, sola dönen `.ok.geri` |
 | `.kutu` + `.dikkat`, `.tuzak`, `.puf` | Uyarı kutuları, sayfada en çok iki |
 | `.ornek`, `.sira`, `.alan` | Çözümlü örnek, öğrencinin sırası, elle yazılacak satırlar |
 | `.kesir`, `.n` | Kesir; satır sonunda bölünmeyecek sayı ve birim |

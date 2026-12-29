@@ -34,6 +34,8 @@ Renkler: cini, nar, gece, safran, mor, zeytin, gul, toprak.
 ## Öteki görseller
 
 - Şema, düzenek ve grafik: vektör çiz (SVG). Yazı içeren görseli resim olarak koyma.
+- Atom renkleri kitap dizisiyle aynıdır: H `#F3F5F8`, C `#3A3F4B`, N `#2B50B5`, O `#E2533D`, S `#F2C230`, Cl `#39A85A`, Na `#8E5BD0`, Mg `#5FC08A`, Ca `#9DB7C6`, He `#5ED3F3`, Fe `#D96B2B`, Cu `#C8743A`. Mavi atom azottur, başka atom mavi çizilmez.
+- Ölçü kabında hacim su yüzeyinin en alt noktasından okunur; çizimde o nokta çizgiye gelir.
 - Fotoğraf ya da resim: basılacağı boyda en az 300 ppi. Kaynağını ve kullanım iznini kaydet.
 - Skill listesinde `gorsel-studyo` varsa poster, infografik ve kapak çizimi için yükle; çıktısını yine `baskiya_hazirla.py` ve `on_kontrol.py`'den geçir. Bu depoda henüz birlikte denenmedi.
 - Gerçek kişi, cami, kilise ve manastır sahnesi oyun ögesi yapılmaz; logo kullanılmaz.

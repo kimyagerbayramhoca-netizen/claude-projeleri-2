@@ -60,7 +60,7 @@ Kullanıcı yalnız örnek istediyse yalnız örneği yap.
 6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Yeni sayfanın yanına küçük bir `dogrula.py` koy: sayfanın HTML'sini okusun, her sayıyı hesaplasın, çizimdeki adetleri saysın, denetlenmeyen sayı kalırsa hata versin. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
 7. **PDF.** Yeni sayfayı `sayfa_yap.py` dizer (aşağıda). 9 ve 10. sınıf ünitelerinde `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --baski` kullanılır. İkisi de taşmalı ve kesim izli PDF verir.
 8. **Baskıya hazırlama ve ön kontrol** (aşağıda).
-9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Büyük görseller bağlamı doldurur.
+9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Bilim, öğrencinin yanlış anlayacağı ifade, Türkçe ve çizim ayrı ayrı sorulur; betikler bunları göremez. Büyük görseller bağlamı doldurur.
 10. **Teslim.** Dosyaları gönder; ne denendiğini ve ne denenmediğini açıkça söyle.
 
 ## Konu anlatımı sayfası

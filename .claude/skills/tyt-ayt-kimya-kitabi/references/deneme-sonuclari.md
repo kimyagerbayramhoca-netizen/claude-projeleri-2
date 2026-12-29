@@ -91,5 +91,7 @@ Denemede çıkan ve düzeltilen eksikler:
 | Konu anlatımı sayfasını dizen araç yoktu; 7. adım yalnız kitap dalındaki `render.js`'i gösteriyordu | `sayfa_yap.py`, `assets/sayfa.css`, `assets/sayfa-iskelet.html` |
 | Ön kontrol küçük renkli yazıyı sayıyor ama hangisi olduğunu söylemiyordu | `sayfa_yap.py` yazıyı ve puntosunu söyler |
 | Açık pembe ve camgöbeği kart zeminleri baskıda griye kaçıyordu | En çok iki mürekkep, oranı profilden. Açık zeminlerin ortalama renk farkı (ΔE) Mol sayfasında 2,6'dan 0,9'a, haritada 2,8'den 1,2'ye, 26 sayfalık ünitede 2,4'ten 1,6'ya indi |
+| Betikler bilim ve anlatım kusurunu göremez. Bağımsız okuma buldu: mezürde okuma noktası, dizideki atom rengi, örnekte yalnız bölme yönü, alıştırmada zor sayı | Sayfa düzeltildi; kuralları `sayfa-tarifleri.md` ve `gorsel-ve-akil-haritasi.md` dosyalarına yazıldı |
+| İki yönlü okun boyu her sayfada elle veriliyordu | `.ok` ve `.ok.geri` aralığı kendisi doldurur |
 
 `sayfa_yap.py` ayrıca bilerek bozulan girdilerle sınandı: sığmayan içerik, kutusundan taşan, üst üste binen ve kesime yakın yazı, eksik resim, fontta olmayan işaret, emoji (hepsi kod 2); sağ ve sol sayfa birlikte, 165×235 mm boy ve 1. hamur kâğıt profili de denendi.
