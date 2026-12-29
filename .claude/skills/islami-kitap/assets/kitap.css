@@ -63,6 +63,9 @@ h1 .dn, h2 .dn, h3 .dn { font-size: 1rem; font-weight: normal; font-style: norma
 .dn::footnote-call { content: counter(footnote); font-size: 0.68em; vertical-align: super; line-height: 0; padding-left: 0.05em; font-weight: normal; font-style: normal; }
 .dn::footnote-marker { content: counter(footnote) ". "; }
 .dn-ara { font-size: 0.68em; vertical-align: super; line-height: 0; font-weight: normal; font-style: normal; } /* yan yana iki dipnot: 5,6 */
+/* paragrafın son iki kelimesi: son satırda tek hece kalmasın, ama önceki satır da seyrekleşmesin */
+.sk { hyphenate-limit-chars: 8 3 5; hyphenate-limit-zone: 2.5em; }
+.lg-satir .sk, .dz-satir .sk { hyphens: none; } /* sağı serbest satır: seyrekleşme olmaz */
 .dnp { display: block; }
 .dnp:first-child { display: inline; }
 .dnp.dn-ar:first-child { display: block; }

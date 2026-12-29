@@ -79,8 +79,11 @@ Kısım işareti yoksa her şey ana metindir.
 
 - Paragraflar boş satırla ayrılır; paragraf içindeki satır sonları birleştirilir.
 - Harflerinin çoğu Arapça olan satır kendiliğinden ortalı, sağdan sola Arapça paragraf olur.
+- Arapça metnin tırnağı `« »` işaretidir. Düz tırnak (`"`) Arapça satırda yanlış yana bakar; `denetle` satırını söyler.
 - `* * *` ayraç; `[sayfa]` sayfa sonu; `[bos-sayfa]` boş sayfa; `[besmele]` ortada besmele.
 - `<!-- … -->` açıklama: basılmaz.
+
+**Son satır (PDF).** Paragrafın, maddenin ve dipnotun son satırında beş harften kısa bir kelime parçası ("lir.") ya da tek başına bir sayı kalmaz. Son kelime ancak önceki satırda belirgin boşluk açılacaksa ve sona en az beş harf kalacaksa bölünür; sondaki sayı önündeki kısaltmadan ("s. 482") ayrılmaz. Bunun için elle bölünmez boşluk koymak gerekmez.
 
 ## 4. Kutular
 
@@ -149,7 +152,7 @@ Ebû Abdirrahmân Abdullah b. Ömer {rama} şöyle dedi: …
 Buhârî ve Müslim rivayet etmiştir.
 :::
 ```
-PDF'te Türkçe sol (çift) sayfaya, Arapça karşısındaki sağ (tek) sayfaya dizilir; art arda gelen kısa kutular aynı açılımı paylaşır. Bir yüz sayfaya sığmazsa ve iki dilde paragraf sayısı eşitse kutu paragraf çiftlerinden bölünür; eşit değilse `not:` satırı uyarır. `---` yoksa Arapça ve Türkçe paragraflar harflerine göre ayrılır. Eşanlamlar: `iki_dilli`, `tercume`, `metin_tercume`. Kaynak dipnota düşer ve `kaynaklar` raporuna girer. Word'de iki sütunlu tablo (Türkçe solda), EPUB ve TXT'de önce Arapça sonra Türkçe.
+PDF'te Türkçe sol (çift) sayfaya, Arapça karşısındaki sağ (tek) sayfaya dizilir; art arda gelen kısa kutular aynı açılımı paylaşır. Bir yüz sayfaya sığmazsa ve iki dilde paragraf sayısı eşitse kutu paragraf çiftlerinden bölünür; eşit değilse `not:` satırı uyarır. İki noktayla biten paragraf ("Buna cevap iki yöndendir:") açılımın sonunda tek kalmaz, ardından gelenle birlikte geçer. `---` yoksa Arapça ve Türkçe paragraflar harflerine göre ayrılır. Eşanlamlar: `iki_dilli`, `tercume`, `metin_tercume`. Kaynak dipnota düşer ve `kaynaklar` raporuna girer. Word'de iki sütunlu tablo (Türkçe solda), EPUB ve TXT'de önce Arapça sonra Türkçe.
 
 **İzah** (başlık). Bir kutu değil, **bölge** işaretidir. Açılış `::: izah Başlık`, kapanış tek başına `:::` satırıdır. Aradaki her şey olağan biçimde dizilir: `###` alt başlık, paragraf, liste, tablo, resim ve iç kutular (`::: not …` gibi):
 ```

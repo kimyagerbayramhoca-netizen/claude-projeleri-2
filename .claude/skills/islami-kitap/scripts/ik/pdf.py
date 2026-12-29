@@ -54,6 +54,49 @@ def dipnot_ayir(html):
     return html.replace(DN_SON + '<span class="dn">', '<span class="dn-ara">,</span><span class="dn">').replace(DN_SON, "")
 
 
+_PARAGRAF = re.compile(r"(<(p|li)(?: [^>]*)?>)([\s\S]*?)(</\2>)")
+_DN_KUYRUK = re.compile(r'(?:<span class="dn">(?:(?!' + DN_SON + r")[\s\S])*" + DN_SON + r")+$")
+_DN_METNI = re.compile(r'(<span class="dnp">)((?:(?!</span></span>' + DN_SON + r')[\s\S])*)(</span></span>' + DN_SON + ")")
+_SON_SOZ = re.compile(r"(?:^|(?<=\s))(?:(?P<once>[^\s<>]+)\s)?(?P<soz>(?:</?[ib]>|[^\s<>])+)$")
+_ETIKET = re.compile(r"<[^>]*>")
+_ARAPCA = re.compile(r"[\u0600-\u08FF\uFB50-\uFEFF]")
+
+
+def _soz_bagla(metin):
+    m = _SON_SOZ.search(metin)
+    if not m:
+        return metin
+    soz = m["soz"]
+    yalin = _ETIKET.sub("", soz)
+    if any(soz.count(f"<{e}>") != soz.count(f"</{e}>") for e in "ib") or _ARAPCA.search(yalin) or not re.search(r"\w", yalin):
+        return metin
+    bas = m.start("soz")
+    if m["once"]:  # önündeki kelime de alınır: hyphenate-limit-zone ancak satırda başlayan metinde çalışır
+        bas, ara = m.start("once"), metin[m.end("once"):bas]
+        if re.fullmatch(r"[\d/–]+[^\w\s]*", yalin):  # "s. 482)." ve "[Münâfikûn 63/8]." birlikte iner
+            ara = "&nbsp;"
+        soz = m["once"] + ara + soz
+    return f'{metin[:bas]}<span class="sk">{soz}</span>'
+
+
+def son_soz(html):
+    """Paragrafın, maddenin ve dipnotun son satırında tek hece ("edilebi-/lir.") ya da tek sayı ("s./482).") kalmasın:
+    son kelime `.sk` ile işaretlenir, sondaki sayı önündeki kelimeden ayrılmaz. Kural kitap.css'tedir: Son kelime ancak
+    satırda gözle görülür boşluk açılacaksa ve sona en az beş harf kalacaksa hecelenir. Hiç hecelenmezse uzun kelime
+    bütünüyle iner ve önceki satır fazla seyrekleşir. Satır sayısı değişmez, çünkü o son satır zaten vardır. Arapça
+    paragraflara dokunulmaz (hecelenmezler). dipnot_ayir'dan önce çağrılır."""
+    def paragraf(m):
+        ac, _, ic, kapa = m.groups()
+        dn = _DN_KUYRUK.search(ic)
+        govde, kuyruk = (ic[:dn.start()], ic[dn.start():]) if dn else (ic, "")
+        harf = _ETIKET.sub("", re.sub(r'<span class="dn">(?:(?!' + DN_SON + r")[\s\S])*" + DN_SON, "", govde))
+        if 2 * len(_ARAPCA.findall(harf)) > len(harf):
+            return m.group(0)
+        return ac + _soz_bagla(govde) + kuyruk + kapa
+    html = _PARAGRAF.sub(paragraf, html)
+    return _DN_METNI.sub(lambda m: m[1] + _soz_bagla(m[2]) + m[3], html)
+
+
 class HtmlYazar:
     def __init__(self, k, yt: YaziTipleri, duzen: Duzen, dizin_sayfalari=None, bos_sayfa=0):
         self.k = k
@@ -462,7 +505,7 @@ class HtmlYazar:
         return sablon
 
     def html(self):
-        govde = dipnot_ayir("\n".join(self.belge()))
+        govde = dipnot_ayir(son_soz("\n".join(self.belge())))
         m = self.k.meta
         filigran = '<div class="taslak-filigran">TASLAK</div>' if getattr(self.k, "taslak", False) else ""
         return (f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>{E(m["baslik"])}</title>'

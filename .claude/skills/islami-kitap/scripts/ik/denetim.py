@@ -27,6 +27,12 @@ AR_BOZUK = [(ad, re.compile(desen)) for ad, desen in (
     ("sunum biçimi harf (kopyalanan PDF'den)", "[\uFB50-\uFD3D\uFD50-\uFDCF\uFE70-\uFEFC]"))]
 
 
+def _duz_tirnak(s):
+    """Baştan sona Arapça satırdaki " ya da “ ”: dizgide yanlış yana bakar; Arapça metnin tırnağı « » işaretidir."""
+    s = re.sub(r"\{[^{}]*\}|\[\^[^\]]*\]", "", s)
+    return bool(re.search('["“”]', s) and re.search("[\u0621-\u064A]", s) and not re.search("[A-Za-zÇĞİÖŞÜçğıöşü]", s))
+
+
 def _kucuk(s):
     return s.translate(TR_BUYUK).lower()
 
@@ -128,6 +134,8 @@ def denetle(k):
     # Arapça karakter sağlığı: gözle görülmeyen, aramayı ve dizgiyi bozan harf ve işaretler
     for no, s in enumerate((k.kaynak_dosya.read_text(encoding="utf-8") if k.kaynak_dosya else "").splitlines(), 1):
         bozuk = [ad for ad, desen in AR_BOZUK if desen.search(s)]
+        if _duz_tirnak(s):
+            bozuk.append("düz tırnak (« » yazın)")
         if bozuk:
             bulgular.append(f"satır {no}: Arapça metinde {', '.join(bozuk)}")
     # Arapça ile Türkçe arasında sayılabilen farklar (ayrıntısı ve ipuçları: tahlil komutu)

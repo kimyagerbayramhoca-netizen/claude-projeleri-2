@@ -7,6 +7,7 @@
 yerleştirilir. Basılan PDF denetlenir: bir yüz taşıp eşleşme kaydıysa o koşu daha sıkı yerleştirilip yeniden dizilir.
 """
 import html
+import re
 
 E = html.escape
 PX_MM = 25.4 / 96
@@ -161,30 +162,40 @@ def olc(k, yt, d):
     return sonuc
 
 
+def _giris(b):
+    """Parça iki noktayla mı bitiyor ("Buna cevap iki yöndendir:")? Ardından gelecek şeyi haber verir, ondan ayrılmaz."""
+    return any(re.sub(r"\[\^[^\]]*\]", "", b[dil][-1]).rstrip().endswith(":") for dil in ("tr", "ar"))
+
+
 def planla(k, d, olcum, carpan):
     """Koşuları açılımlara böler. carpan: {koşu anahtarı: sayfa yüksekliğinin kullanılacak oranı}."""
     plan, notlar = {}, []
     for b0, kosu in _tum_kosular(k):
         key = anahtar(b0)
         cap = d.icerik_yuk * carpan.get(key, 0.97)
-        acilimlar, cur, t, a, dt, da = [], [], 0.0, 0.0, False, False
+
+        def yuk(parcalar):
+            """Aynı açılıma konan parçaların Türkçe ve Arapça yüksekliği (dipnot alanı bir kez sayılır)."""
+            olculer = [olcum.get(anahtar(kosu[i]), (cap, cap, False, False)) for i in parcalar]
+            return tuple(sum(o[n] for o in olculer) + (DN_PAYI if any(o[n + 2] for o in olculer) else 0) for n in (0, 1))
+
+        acilimlar, cur = [], []
         for i, b in enumerate(kosu):
-            ht, ha, nt, na = olcum.get(anahtar(b), (cap, cap, False, False))
-            yt_ = t + ht + (DN_PAYI if nt and not dt else 0)
-            ya_ = a + ha + (DN_PAYI if na and not da else 0)
-            if cur and (yt_ > cap or ya_ > cap):
-                acilimlar.append(cur)
-                cur, t, a, dt, da = [], 0.0, 0.0, False, False
-                yt_ = ht + (DN_PAYI if nt else 0)
-                ya_ = ha + (DN_PAYI if na else 0)
+            if cur and max(yuk(cur + [i])) > cap:
+                n = len(cur)
+                while n > 1 and _giris(kosu[cur[n - 1]]):  # giriş cümlesi açılımın sonunda tek kalmasın
+                    n -= 1
+                if max(yuk(cur[n:] + [i])) > cap:
+                    n = len(cur)
+                acilimlar.append(cur[:n])
+                cur = cur[n:]
+            yt_, ya_ = yuk(cur + [i])
             if not cur and (yt_ > d.icerik_yuk or ya_ > d.icerik_yuk):
                 taraf = "Türkçe" if yt_ > d.icerik_yuk else "Arapça"
                 notlar.append(f"satır {b['satir']}: paralel kutunun {taraf} yüzü bir sayfadan uzun "
                               f"({max(yt_, ya_):.0f} mm > {d.icerik_yuk:.0f} mm); bu açılımda karşılıklı hiza bozulur. "
                               "Uzun paragrafı bölün; iki dilde paragraf sayısı eşitse kutu paragraf paragraf otomatik bölünür.")
             cur.append(i)
-            t, a = yt_, ya_
-            dt, da = dt or nt, da or na
         if cur:
             acilimlar.append(cur)
         plan[key] = acilimlar
