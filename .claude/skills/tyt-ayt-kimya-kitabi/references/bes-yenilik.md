@@ -28,6 +28,7 @@ Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** 
 
 - Bütün sorular sol sayfada öğretilenle çözülür. Her sorunun sol sayfada bir dönüş adresi vardır; adres bulunamıyorsa soru o durağa ait değildir.
 - İlk soru sol sayfadaki örneğin aynısı olmaz. Bir çözüm hem ileri hem geri sorulur.
+- Soruların istediği sabit ya da atom kütleleri sayfanın başında yazar (`"sabit"`).
 - Her yanlış şık gerçek bir hatadan doğar: hesabı `"hesap"`, nedeni `"neden"` alanına yazılır, betik ikisini de denetler.
 - Köşedeki cevap kısa olur (sekizinci satırda yalnız bir harf sığar). Bu yüzden testler sona konur.
 

@@ -27,7 +27,8 @@ Denetim (uretec/dogrula.py):
 Yerleşim (üst üste binen kutular): node yerel-ortak/talim_olc.js unite.html
 
 talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamaklar": [{"ad": "cirak", "akce": 5, "sorular": […]}…],
-  "donus": [{"sorular": [1, 4], "baslik": "Köprü"}…]}}. Soru türleri ("tur"):
+  "donus": [{"sorular": [1, 4], "baslik": "Köprü"}…], "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
+  atom kütleleri; başlıkta yazar)}}. Soru türleri ("tur"):
     dy      ifadeler: [{"metin", "dogru": true, "hesap"}]                          doğru mu, yanlış mı
     tablo   sutunlar: […], satirlar: [["12,04·10^23", {"bos": "2", "hesap"}] …]     boş hücreleri doldur
     kisa    cevap, birim, hesap (isteğe bağlı: resim)                              kısa cevap, çözüm alanı
@@ -263,8 +264,9 @@ class _Yapi:
         return "".join(o)
 
     def bas(self, v):
+        sabit = f'<span class="cip"><span>{self.c(v["sabit"])}</span></span>' if v.get("sabit") else ""
         return (f'<div class="tl-bas">{self.u.yt["rozet"](v["rozet"], "-")}<div><span class="ust">{self.c(v["ust"])}</span><h2>{self.c(v["baslik"])}</h2></div>'
-                f'<span class="cip akce">+{v["akce"]} akçe</span>'
+                f'<div class="tl-cipler"><span class="cip akce">+{v["akce"]} akçe</span>{sabit}</div>'
                 f'<div class="balon tl-pamuk">{self.c(v.get("pamuk") or PAMUK[v.get("cevap", "kose")])}</div>{self.u.yt["av"]("pamuk")}</div>')
 
     def rontgen(self, v):
@@ -466,7 +468,7 @@ STIL = """
 .tl-bas .ust { display: block; font-size: 7.8pt; font-weight: 900; letter-spacing: .07em; text-transform: uppercase; color: var(--gol-k); }
 .tl-bas h2 { font-family: var(--baslik); font-weight: 800; font-size: 18pt; line-height: 1.02; margin-top: .3mm; white-space: nowrap; }
 .tl-bas h2 em { font-style: normal; color: var(--gol); }
-.tl-bas .cip { justify-self: start; }
+.tl-cipler { display: flex; flex-direction: column; align-items: flex-start; gap: .9mm; } .tl-cipler .cip { white-space: nowrap; margin: 0; }
 .tl-pamuk { background: var(--keh-a); border: var(--cz-i) dashed var(--keh-k); border-radius: 3mm; border-bottom-right-radius: .5mm; padding: 1mm 2.6mm; font-size: 9.8pt; line-height: 1.2; }
 .tl-bas > svg.av { width: 11mm; height: 11mm; }
 .tl-blok { display: flex; flex-direction: column; gap: 2.1mm; }

@@ -5,7 +5,7 @@
 - Beş şık (A–E), yalnız bir doğru. Sayısal şıklar küçükten büyüğe sıralanır.
 - Olumsuz kök ("yanlıştır", "söylenemez") altı çizili yazılır.
 - Öncüllü soruda (I, II, III) her öncül tek başına doğru ya da yanlış olmalı; şıklar bütün olasılıkları değil anlamlı olanları içerir.
-- Gerekli atom kütleleri ve sabitler soruda verilir.
+- Gerekli atom kütleleri ve sabitler soruda verilir; Talim sayfasında bir kez, sayfanın başında yazılır (`"sabit"` alanı).
 - Doğru cevap harfleri testte dengeli dağılır; aynı harf üst üste üçten fazla gelmez.
 
 ## Üç kademe
