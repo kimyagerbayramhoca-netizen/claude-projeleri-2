@@ -57,8 +57,11 @@ class Ekle:
         if not os.path.exists(f"{r}/sablon.html"):
             dur(f"{r}/sablon.html yok; ünite klasörünü ver")
         self.sab, self.kur, self.dog, self.meta = oku(f"{r}/sablon.html"), oku(f"{r}/kur.py"), oku(f"{r}/dogrula.py"), json.loads(oku(f"{r}/meta.json"))
-        if "sayfa_duzeni" in self.kur or "talim.bagla" in self.kur:
+        if "sayfa_duzeni.bagla" in self.kur or "talim.bagla" in self.kur:
             dur("bu ünitede ek sayfalar zaten kurulu (kur.py). Sayfa eklemek için: references/uniteye-ekleme.md, “Elle eklemek”")
+        # hazır ünitede üst şerit satırı, 9/03'te radar da var: bagla(u) satırları ikisini de kurar, eskileri çıkar (iki kez kurulmasın)
+        self.kur = re.sub(r"^(?:import (?:sayfa_duzeni|radar)|sayfa_duzeni\.serit\(u\)|radar\.bagla\(u\))(?: .*)?\n", "", self.kur, flags=re.M)
+        self.dog = re.sub(r'^(?:import radar(?: .*)?|print\("— Sınav Radarı"\)|radar\.denetle\(\w+\))\n', "", self.dog, flags=re.M)
         self.bolum = {int(m.group(1)): m.group(0) for m in BOLUM.finditer(self.sab)}
         self.sira, self.son = list(self.bolum), list(self.bolum)[-1]              # ünitenin kendi sayfaları, şablondaki sırayla
         self.cubuk, self.nokta = sozluk(self.kur, "SAYFA", r"^\s*(\d+): \(.*?, (\d+)\),?\s*$"), sozluk(self.kur, "SIMDI", r"(\d+): (-?\d+)")
@@ -161,6 +164,7 @@ class Ekle:
         i = self.istek
         stil = "".join(f"{{{{{x}-stil}}}}" for x, var in (("talim", "talim" in i), ("uc", "3b" in i), ("radar", True), ("mini", "mini" in i), ("cark", "cark" in i),
                                                           ("notlar", "notlar-sayfa" in s)) if var)
+        stil = "".join(x for x in re.findall(r"\{\{[^}]*\}\}", stil) if x not in s.split("</head>", 1)[0])       # 9/03'te radar stili zaten var
         return s.replace("</head>", stil + "\n</head>", 1)
 
     def kurucu(self):

@@ -10,7 +10,7 @@ Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kad
 
 `$S` bu skill'in klasörüdür. `S` tam yolla yazılır ve her yeni kabukta yeniden verilir; o zaman komutun çalıştırıldığı klasör önemli değildir. Sayfa, harita ve kapak yazı tipleri `$S/fontlar` içindedir.
 
-**Kitabın kendisi başka daldadır:** 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 540 MB, ana dalla ortak geçmişi yok, birleştirilmez). `kitap/` ile başlayan bir yol gerekiyorsa o dalı bu depoya çekme; betik yalnız gereken üniteyi ayrı bir klasöre birkaç saniyede açar:
+**Kitabın kendisi başka daldadır:** 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 630 MB, ana dalla ortak geçmişi yok, birleştirilmez). `kitap/` ile başlayan bir yol gerekiyorsa o dalı bu depoya çekme; betik yalnız gereken üniteyi ayrı bir klasöre birkaç saniyede açar:
 
 ```bash
 bash $S/scripts/kitap_dali.sh <klasör> 9-sinif-yerel/04-periyodik-tablo

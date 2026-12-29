@@ -154,8 +154,9 @@ Bilinen iki ayrıklık: 10/02 `unite.html`'i `open(HTML)` ile kendisi açar; 9/0
 
 ## Hazır ünitelerde bilinen kusurlar
 
-Kitap dalı değiştirilmedi; düzeltmek kullanıcının iznine bağlıdır.
+29 Aralık 2026'da kitap dalında düzeltilenler: sayfadan taşan üst şerit (11 ünite), 9/03'te üst üste binen iki kart ve elle yazılmış "sık sorulur" kutuları, 10/05 s. 2'deki iyon sayısı. Bu yüzden hazır ünitelerin `kur.py` dosyasında `sayfa_duzeni.serit(u)`, 9/03'te ayrıca `radar.bagla(u)` satırı var. `ek_kur.py` bunları kendi satırlarıyla değiştirir; ekleri elle koyuyorsan sen de sil, `sayfa_duzeni.bagla(u)` şeridi zaten sığdırır.
 
-- **Üst şerit:** uzun yer adlı 65 sayfada akçe kutusunun sağ ucu sayfadan taşıp kesiliyor (11 ünitenin hepsinde). `sayfa_duzeni.bagla` ya da tek başına `sayfa_duzeni.serit(u)` düzeltir: sığmayan sayfada rota adı yazılmaz, yer adı kalır.
-- **9/03 s. 12:** iki görev kartı 7,7 mm üst üste.
-- **9/03:** dört radar kutusunda elle yazılmış "sık sorulur ●●●" var; gerçek sayım öyle değil. `<span class="siklik">…</span>` yerine `{{radar-sayi|9.2.1}}` konur.
+Duranlar (düzeltmek kullanıcının iznine bağlı):
+
+- **9/05 ve 10/05:** mühürlerin altında "VAN GÖLÜ TURU" yazıyor, ünitenin yol adı olmalı. Örnek: 10/06'nın `kur.py` dosyasındaki `muhur` satırı.
+- **9/03 s. 2:** model zincirinde iki balonun ok ucu başlıktaki bir harfi kapatıyor ("KORUNUMU", "LEVHA").

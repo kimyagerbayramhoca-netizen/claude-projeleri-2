@@ -128,7 +128,7 @@ Dört ek, TYT Mol Kavramı ünitesinde gerçek sayfa olarak denendi (yedi sayfa:
 | Radar: sıfır soruluk konu, bir ünite, iki konu birlikte, AYT konusu, elle kurulmuş eski kutu | Sekiz kutunun sayısı ham veriden yeniden sayıldı, hepsi doğru |
 | Çıkmış soru verisi | 180 sorunun hepsi iki okuyucu tarafından okundu; belgedeki tablolar veriyle karşılaştırıldı, fark yok |
 | Bilerek bozma: 43 deneme (iki doğru şık, yanlış işlem, sığmayan yazı, eksik yıl, kayan ölçek, sızan ezber bilgisi …) | 43'ü de yakalandı |
-| Yerleşim betiği, 11 hazır ünite (öğrenci ve öğretmen) | Yanlış alarm yok. Bir gerçek kusur buldu: 9/03 s. 12'de iki kart üst üste (ünite değiştirilmedi) |
+| Yerleşim betiği, 11 hazır ünite (öğrenci ve öğretmen) | Yanlış alarm yok. Bir gerçek kusur buldu: 9/03 s. 12'de iki kart üst üste (sonra düzeltildi) |
 | `kitap_dali.sh` | Bir ünite 2 saniyede açıldı (36 MB). 11 ünitenin hepsi o kopyada kuruldu, kendi denetimleri doğru |
 | Danışman ajan yedi soruyu anahtarı görmeden çözdü | Yedi cevap da aynı. Sekiz öneri uygulandı; üçü (ideal gaz notu, açılmamış kısaltma, başka sorunun ele verdiği sayı) artık betikte |
 | Göz kontrolü (14 sayfa) | Öğretmen nüshasının kırmızı şeridi bir yazının üstüne biniyordu; düzeltildi, betiğe eklendi |
@@ -139,7 +139,7 @@ Ek sayfalar önce iki gerçek ünitede elle kondu (9/04 mini sınav ve çark, 10
 
 | Deneme | Sonuç |
 |---|---|
-| Tek komutla Talim + 3B + mini sınav + çark, 11 hazır ünite | 10'u temiz: taşma yok, yerleşim temiz, ünite başına 571–821 denetim doğru. 9/03'te yalnız kitabın bilinen eski kusurları (iki kart üst üste, dört elle yazılmış radar kutusu) |
+| Tek komutla Talim + 3B + mini sınav + çark, 11 hazır ünite (üç eski kusuru giderilmiş hâliyle) | 11'i de temiz: taşma yok, yerleşim temiz, ünite başına 471–821 denetim doğru |
 | Aynısı, `yeni_unite.py` ile açılan 4, 5 ve 6 duraklı boş üniteler | Temiz: 447, 502, 557 denetim |
 | Örnek sorular silinmeden; `"taslak"` satırı silinip tek bir ÖRNEK sözü unutulduğunda | Denetim hata veriyor; yanlışlıkla basılamaz |
 | Köşe durumları: ikinci kez çalıştırma, var olan soru dosyası, yanlış klasör, yanlış seçenek, yanlış konu kodu | Beşinde de hiçbir dosya değişmeden anlaşılır iletiyle durdu |
@@ -157,7 +157,7 @@ Denemede çıkan ve düzeltilen eksikler:
 |---|---|
 | Araya giren sayfa bütün numaraları kaydırıyor; göndermeler, harita ve katlanan köşe bozuluyordu | Numara kimliktir, basılan numara sıradan hesaplanır (`sayfa_duzeni.py`); sağda ve solda kalması gereken sayfalar denetlenir |
 | Hesaplanamayan söz için "1 == 1" yazılabiliyordu | Boş hesap hatadır; sözlü bilgi sayfadaki cümleye bağlanır (`"dayanak"`) |
-| Uzun yer adında üst şeridin sağ ucu kesiliyor (kitapta 65 sayfada var) | `sayfa_duzeni.serit`: sığmayan sayfada rota adı yazılmaz |
+| Uzun yer adında üst şeridin sağ ucu kesiliyor (kitapta 65 sayfada vardı, düzeltildi) | `sayfa_duzeni.serit`: sığmayan sayfada rota adı yazılmaz |
 | 3B sayfası yarı boş kalabiliyordu | `ek_olc.js` satır arası 8 mm'yi geçince yazar |
 | 9 ve 10. sınıfta gaz yasaları gibi AYT konusunun kodu geri çevriliyordu | İki sınavın kodu da kabul edilir; TYT ve AYT kitabında edilmez |
 | Yazarken denetim uzun bir komut zinciriydi | `nushalar.sh` hedef klasör verilmeden çalışınca yalnız öğrenci nüshasını birkaç saniyede kurar ve denetler |
@@ -165,5 +165,16 @@ Denemede çıkan ve düzeltilen eksikler:
 | Yarım kalan ÖRNEK metin gözden kaçabiliyordu | Tek bir ÖRNEK sözü kalsa da denetim hata verir |
 | Neden cümlelerinin ne kadar uzun olabileceği yazmıyordu | Ölçü belgede ve iletide: iki sütunda yedişer satır, satır yaklaşık 45 karakter |
 | "Erimek" sözlükte suda çözünmeyi de karşılıyor; "K tuzu" potasyum sanılıyor; bir soru ötekinin cevabını şıkkında veriyor | Sorular düzeltildi, kural yazıldı |
+
+## Hazır ünitelerdeki üç kusurun düzeltilmesi (29 Aralık 2026)
+
+Üst şerit (11 ünite), 9/03 s. 12 ve radar kutuları, 10/05 s. 2 çizimi; kitap dalına kaydedildi.
+
+| Deneme | Sonuç |
+|---|---|
+| 11 ünite yeniden kuruldu, çizildi, ölçüldü (öğrenci ve öğretmen) | 0 hata, taşma yok, yerleşim temiz, Type 3 yok |
+| 180 sayfa eski hâliyle karşılaştırıldı | Fark yalnız beklenen yerlerde: 99 sayfada üst şerit, 9/03'te beş sayfa, 10/05'te bir çizim; ayrıca ortak rozet yazıları (Kasım'daki yazı tipi düzeltmesi üniteler yeniden kurulunca geçti) |
+| Yalnız kaydedilen dosyalarla temiz kopya | 11 `unite.html` bayt bayt, 11 PDF piksel piksel aynı çıktı |
+| Göz kontrolü (iki yardımcı ajan): 99 şerit, altı sayfa | Yeni kusur yok; daha önce görülmemiş iki eski kusur bulundu (`uniteye-ekleme.md` sonunda) |
 
 **Denenmedi:** kâğıtta gözlük, kesme ve katlama; çarkın çatal çiviyle birleşmesi; AYT'de gerçek içerik.
