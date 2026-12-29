@@ -23,12 +23,15 @@ Yerleşim: node yerel-ortak/ek_olc.js unite.html
 uc_sayfa.json: {"12": {"baslik": "1 mol <em>ne kadar yer</em> tutar?", "giris", "not": "4. durağın 3B sayfası", "kose": null,
   "resimler": {"mol-uclu": {"yapi", "en", "yuk", "mm_birim", "duz": [46, 17], "donus", "gercek": true}},
   "satirlar": [[kart, …], …], "alt": [[kart, …], …]}}
-  "yapi": uc_cisim.py (mol_uclu, mol_gaz), motorun KATALOG'undaki kurucular (ch4, nacl, buz, gaz_kutusu …) ya da ünitenin modülü.
+  "resimler" anahtarı resmin adıdır. Ad KATALOG'daysa (ch4, nh3, h2o, co2, bf3, nacl, elmas, grafit, buz, gaz, kup, hid-na, hid-cl)
+  "yapi" yazılmaz, {} yeter. Değilse "yapi": uc_cisim.py'deki (mol_uclu, mol_gaz), motordaki (ch4, nacl, buz, gaz_kutusu, mol_kupu,
+  "hidrasyon:Na", "hidrasyon:Cl" …) ya da ünitenin sahneler_unite.py dosyasındaki kurucunun adı.
   "gercek": true → mm_birim 10, birim cm: küplerin ön yüzü basılan resimde ölçülür, kenarına eşit çıkmazsa hata.
   Aynı satırdaki kartlar yan yana durur; "pay": [1.2, 1] sütun oranıdır. Kart türleri ("tur"):
     uc       et, sekil, resim, metin; isteğe bağlı: tablo {"sutunlar", "satirlar"}. Tek başına satırda geniş karttır.
     kilit · dikkat · unutma     bas (yoksa kutunun adı), metin                 hap bilgi kutuları (sayfada 3–4 tane)
-    dene     sorular: [{"soru", "cevap", "birim", "hesap"}]                    kısa sorular, cevapları ters yazılı
+    dene     sorular: [{"soru", "cevap", "birim", "hesap"}]                    kısa sorular, cevapları ters yazılı; sözlü cevapta
+             hesap yerine "dayanak": [sayfa, "o sayfadaki söz"] (talim.py'de anlatılır)
   Tablo hücresi: "metin" · {"deger": "7,1 cm³", "hesap": "mol_hacmi('demir')"} · {"bos": "1,9", "birim": "cm", "hesap": …} (öğrenci
   ölçüp yazar). Metindeki sayılar "denetim": [["28 cm", "mol_kenari('gaz')"], …] ile hesaba bağlanır: sayı o kartta geçmeli
   ve ifadenin aynı basamağa yuvarlanmışı olmalı. İfadelerde NA, M, mk("CO2") ve uc_cisim'in adları (GAZ_L, TOP_CM …) geçer.
@@ -196,10 +199,11 @@ def on_yuz_olc(png, bilgi, x_cm):
 
 def denetle(dogrula_dosyasi, html=None):
     """Bütün 3B sayfalarını denetler; dogrula_ortak.kontrol satırları yazar."""
-    from dogrula_ortak import NA, M, mk, atom_sayisi, formul, kontrol
-    from talim import _esit_mi, _esitlikler
+    from dogrula_ortak import kontrol
+    from talim import _esit_mi, _esitlikler, bilgi_denetle, hesap_alani
+    from sayfa_duzeni import basili
     alan = {k: getattr(uc_cisim, k) for k in dir(uc_cisim) if k[0] != "_"}
-    alan.update(NA=NA, M=M, mk=mk, atom=atom_sayisi, formul=formul, pi=math.pi, __builtins__={"abs": abs, "sum": sum, "round": round})
+    alan.update(hesap_alani(), pi=math.pi)
     h = lambda ifade: eval(ifade, dict(alan))
     uretec = os.path.dirname(os.path.abspath(dogrula_dosyasi))
     gorsel = os.path.join(os.path.dirname(uretec), "gorsel")
@@ -207,7 +211,7 @@ def denetle(dogrula_dosyasi, html=None):
         bilgi = json.load(fp)
     uc_cisim.bagla()
     for no, v in oku(uretec).items():
-        t = f"3B s.{no}"
+        t = f"3B s.{basili(html).get(int(no), no)}"
         kullanilan = [k["resim"] for k in kartlar(v) if k["tur"] == "uc"]
         kontrol(f"{t}: her resim bir kartta {kullanilan}", sorted(kullanilan) == sorted(v["resimler"]))
         hap = sum(k["tur"] in HAP for k in kartlar(v))
@@ -231,9 +235,9 @@ def denetle(dogrula_dosyasi, html=None):
                 kontrol(f"{t}: işlem “{e}”", _esit_mi(e))
             for c in (c for r in k.get("tablo", {}).get("satirlar", []) for c in r if isinstance(c, dict)):
                 m = c.get("bos") or c["deger"]
-                kontrol(f"{t}: tablo “{m}” = {c['hesap']} ({h(c['hesap']):.6g})", ayni_sayi(m, h(c["hesap"])))
+                bilgi_denetle(f"{t}: tablo “{m}”", c, lambda d, m=m: ayni_sayi(m, d), h, kontrol, html)
             for i, q in enumerate(k.get("sorular", []), 1):
-                kontrol(f"{t}: {i}. soru {_cevap(q)} = {q['hesap']}", ayni_sayi(q["cevap"], h(q["hesap"])))
+                bilgi_denetle(f"{t}: {i}. soru {_cevap(q)}", q, lambda d, q=q: ayni_sayi(q["cevap"], d), h, kontrol, html)
         if html:
             s = re.search(rf'<section class="sayfa s{no}\b.*?</section>', html, re.S)
             kontrol(f"{t}: sayfada; gözlük notu ve her 3B resmin gözlüksüz eşi var", bool(s) and GOZLUK in s.group(0)

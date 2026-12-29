@@ -15,7 +15,8 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 - [x] Skill: iş akışı, akıl haritası, CMYK baskı zinciri, ön kontrol, sırt ve kapak betikleri
 - [x] İlk göz kontrolünde çıkan kusurların düzeltilmesi
 - [ ] TYT Mol Kavramı, Kimya Rotası tasarımıyla (Van Gölü Turu): 1. durak bitti (solda "Neden mol?", sağda Talim); kalan duraklar ve akıl haritası özeti sırada
-- [ ] Beş yeniliğin bütün kitaplara uyan ortak düzeni: Talim sayfası bitti; 3B sayfası, çark, çıkmış soru sayımı ve mini sınav sırada (`references/bes-yenilik.md`)
+- [x] Beş yeniliğin bütün kitaplara uyan ortak düzeni (Talim, 3B sayfası, çark, Sınav Radarı, mini sınav): skill'e eklendi ve denendi (`references/bes-yenilik.md`)
+- [ ] Aynı beş yeniliğin hazır 11 üniteye uygulanması (ayrı onay ister)
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
 - [ ] TYT ve AYT kitapları (ayrı onay ister)
 
@@ -39,7 +40,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 ## Bağlam ve kaynaklar
 - **Kitap ayrı daldadır:** `claude/max-file-upload-limit-62wc8f`. Yaklaşık 540 MB, ana dalla ortak geçmişi yok, birleştirilmez. Durum: o daldaki `kitap/PROJE-DURUMU.md`, ayrıntı: `kitap/PROJE-AYRINTI.md`.
 - **Skill'in güncel sürümü ana hattadır:** `.claude/skills/tyt-ayt-kimya-kitabi` (yazı tipleri `fontlar/` içinde, SIL OFL lisansı). Kitap dalındaki kopya geridedir (91f0a5f: yalnız harita dizgisi ve baskı rengi var; kutu, örnek harita, kapak ve yazı tipleri yok). O daldaki `kitap/SKILL-DEVIR.md` listesinden 6A, 6B, 7A ve 7B bitti; kalan 5, 8 ve 1.
-- Kitap dalını açmak için: ayrı klasöre `git worktree add --no-checkout`, seyrek çekim, yalnız gereken ünite. Baskı PDF'i: `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --baski`.
+- Kitap dalını açmak için skill'deki `scripts/kitap_dali.sh <klasör> <ünite>` (birkaç saniye, yalnız gereken dosyalar). Bütün nüshalar ve denetimler: `scripts/nushalar.sh <ünite klasörü> <hedef>`.
 - Ünite durumu (yeni tasarım): tamam 10/01–10/06, 9/03, 9/04, 9/05; göz kontrolü eksik 9/01, 9/02; başlanmadı 9/06–9/10. AYT (11 ve 12. sınıf) ünitesi yok.
 - Deneme sonuçları: skill içinde `references/deneme-sonuclari.md`.
 - Sınav kapsamı resmî belgeden doğrulandı (2027 kazanım belgesi, 2026 kılavuzu): adresler ve ünite karşılaştırması skill içinde `references/kapsam.md`.
@@ -65,6 +66,12 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Karşı sayfanın adı "Talim", basamakları Çırak, Kalfa, Usta; 8 soru, 50 akçe | Kitabın diline uyar; Üstad adı zor sorular sayfasında kalır |
 | 2026-12-29 | Cevap köşesi açılamayan sayfada cevaplar aynı sayfada ters yazılır | Hazır ünitelerin sol sayfaları dolu; her düzene uysun |
 | 2026-12-29 | TYT ünitesinin akçe toplamı 1600 (durak başına 100 + 50) | Onaylı yeni düzenin toplamı |
+| 2026-12-29 | Dört ek tek seferde yapıldı, arada durulmadı | Kullanıcı: "skille bunları ekle, kendin dene, hata varsa düzelt, sonra bana getir" |
+| 2026-12-29 | Sınav Radarı'nda "sık sorulur ●●●" yerine gerçek sayı ve dokuz yıl kutucuğu yazar; ipucuna sıklık sözü yazılmaz | Sayım yapıldı (2018–2026, 180 soru); hangi yıl çıktığını göstermek daha dürüst |
+| 2026-12-29 | Çıkmış soru verisinde yalnız yıl, numara, konu ve biçim durur; soru metni yok | Telif; depo herkese açık |
+| 2026-12-29 | Mini sınav gerçek sınavın ölçüsünde: TYT 7 soru 10 dakika, AYT 13 soru 30 dakika. Akçe vermez, ölçüsü nettir | 2026-YKS kılavuzu; ünite akçe toplamları değişmesin |
+| 2026-12-29 | Çark yaprağı kitabın sonuna konur, ön yüz sağ sayfada | Yaprak kesilir |
+| 2026-12-29 | 3B küpler gerçek boyda basılır, öğrenci cetvelle ölçer | Sayfanın bir işi olsun |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -78,20 +85,16 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Talim sayfası bitti: ortak kod (`kitap-eki/talim.py`, `ek_olc.js`) ve TYT 1. durağın karşı sayfası (8 soru). Bağımsız okuma sekiz cevabı da doğruladı; iki önemli, dokuz küçük kusur düzeltildi (sıralama sorusu molleri kullanmadan çözülüyordu, iki yanlış şıkkın nedeni eksikti). İkisi artık betikte denetleniyor. 96 denetim doğru, taşma yok, matbaa dosyasında 0 hata. Kâğıtta katlama denenmedi | ana oturum; bağımsız okuma danışman ajandan, son göz kontrolü yardımcı ajandan |
 
 ## Sıradaki adımlar
-Beş yenilik, her "devam"da bir parça:
-1. ~~Talim sayfası: ortak kod ve TYT 1. durak örneği~~ (bitti)
-2. "1 mol ne kadar yer tutar?" 3B sayfası: su 18 mL, demir 7 mL, gaz 22,4 L. TYT'de istenen, 10. sınıf ünitesinde olmayan gaz hacmi konusunu da anlatır.
-3. Çark: `yeni-fikirler` örneği `kitap-eki/` altına alınır; TYT için ön yüz element, arka yüz mol.
-4. Çıkmış soru sayımı: resmî kitapçıklar tek tek okunur, Sınav Radarı'na gerçek sıklık yazılır. 2026 TYT kitapçığının kimya soruları (Fen 8–14) bulundu, okunmadı.
-5. Mini sınav: 7 soru, 10 dakika; cevap anahtarı yanlışı durağa yollar.
-
-Sonra TYT Mol Kavramı ünitesinin kalanı, her turda bir sayfa:
-6. Atomun kütlesi (mol kavramının tarihi ve "bağıl atom kütlesi" terimi eklenir), Mol ile tanecik, Mol ile kütle, Karışımlar; her durağın karşısına Talim. Sonra akıl haritası özeti (dolu ve boşluklu).
-7. Açılış sayfası: `meta.json`'da `"sinif": "TYT"` iken `{{rota-haritasi}}` ortak kodda hata verir; panorama kullan ya da `kur.py` içinde çöz.
+Beş yenilik bitti ve skill'de. TYT Mol Kavramı ünitesinin kalanı, her turda bir sayfa:
+1. 2. durak "Atomun kütlesi" (mol kavramının tarihi ve "bağıl atom kütlesi" terimi eklenir) ve karşısına Talim.
+2. 3. durak "Mol ile tanecik", 4. durak "Mol ile kütle", 5. durak "Karışımlar"; her birinin Talim'i. 4. durağın Talim'inde **çarkı kullandıran bir soru** olur. 5. durağın Talim'i yazılınca (s. 11) 3B sayfası köşeli düzene geçer (`"kose": "arka"`).
+3. Akıl haritası özeti (dolu ve boşluklu).
+4. Açılış sayfası: `meta.json`'da `"sinif": "TYT"` iken `{{rota-haritasi}}` ortak kodda hata verir; panorama kullan ya da `kur.py` içinde çöz.
 
 Ayrı onay ister:
-8. Hazır 11 üniteye uygulama (tablo: `references/bes-yenilik.md`). Önce 9/03 deneme baskısının kâğıt sonucu.
-9. `kitap-eki/` dosyalarının kitap dalına da kaydedilmesi.
+5. 9/03'teki iki kusurun düzeltilmesi (aşağıda) ve kitap dalına kaydı.
+6. Hazır 11 üniteye uygulama (tablo: `references/bes-yenilik.md`). Önce 9/03 deneme baskısının kâğıt sonucu.
+7. `kitap-eki/` dosyalarının kitap dalına da kaydedilmesi.
 
 ## Açık sorular
 - Hedef sınav yılı (2027 varsayıldı); kitap boyu, kâğıt, cilt; matbaanın istediği dosya.
@@ -100,6 +103,8 @@ Ayrı onay ister:
 - Akıl haritası konu başına mı, ünite başına mı?
 - Kitap adı ve yazar.
 - 9/03 deneme baskısının kâğıt sonucu (3B gözlük, katlama).
+- **9/03'te bulunan iki kusur** (ünite değiştirilmedi, kullanıcıya sorulacak): s. 12'de "Görev 5" kartının SONUÇ şeridini alttaki "Soy gaz kısaltması" kartı kesiyor (7,7 mm üst üste). Dört radar kutusu "sık sorulur ●●●" diyor; sayım bunu doğrulamıyor (atom modelleri 9 yılda 1 soru, ışık yayma ve soğurma 0, izotop–izoton 3).
+- Mini sınavın, 3B sayfasının ve çark yaprağının ünitedeki kesin sayfa numaraları (şimdilik 14–15, 12, 17–18).
 - Ünite sayfalarında bilinen kusurlar (ortak kod, onay ister): 9/03 s. 17'de üst bant deseni sağda taşma payına uzanmıyor ve "HÜLASA · KATLA" yazısı yukarıda; s. 8'de "HAP BİLGİ" kapsülünün ilk satırı üst kenara yapışık; s. 3'te 1,5 puntoluk yazı var. Katlanan köşelerin rengi kesim payına uzanmıyor (Talim sayfalarında düzeltildi). "Tuzak!" şeridindeki üçgenin ünlemi beyaz üstüne beyaz, görünmüyor (`stil.css` içinde `.tuzak-ust b svg`; TYT sayfasında düzeltildi, öteki ünitelerde duruyor). Sayfa numarası sol sayfalarda da sağda, yani sırta yakın kalıyor; dış kenara alınması sorulacak.
 
 ## Elle kontroller

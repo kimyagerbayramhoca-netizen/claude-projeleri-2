@@ -114,3 +114,23 @@ Denemede çıkan ve düzeltilen eksikler:
 | Köşe katlaması | Ekranda benzetildi: liste düz okunuyor. **Kâğıtta denenmedi** |
 
 Ortak kodda görülen iki eksik, modülün içinde giderildi: `render.js` üst üste binen kutuları görmüyor (`ek_olc.js` görüyor); köşe rengi kesim payına uzanmıyordu.
+
+## 3B sayfası, çark, Sınav Radarı, mini sınav (29 Aralık 2026)
+
+Dört ek, TYT Mol Kavramı ünitesinde gerçek sayfa olarak denendi (yedi sayfa: 2, 3, 12, 14, 15, 17, 18). Sayfalar ve sorular depoda değil.
+
+| Deneme | Sonuç |
+|---|---|
+| TYT ünitesi, bütün nüshalar (`nushalar.sh`) | Taşma yok, yerleşim temiz, 250 denetim doğru, Type 3 yok; CMYK 0 hata, 4 uyarı |
+| Mini sınav 9 ve 10. sınıfta; AYT düzeninde (13 yer doldurma soru, 4 sayfa) | Temiz: 109, 109 ve 184 denetim |
+| Çark 9, 10, TYT, AYT | Temiz. Diskler PDF'ten kesilip ekranda döndürüldü: pencerelerdeki yazı ve okun gösterdiği sayı doğru |
+| 3B sayfası: köşesiz ve iki köşeli düzen | Temiz; küplerin boyu basılan resimden ölçüldü (fark en çok 0,3 mm) |
+| Radar: sıfır soruluk konu, bir ünite, iki konu birlikte, AYT konusu, elle kurulmuş eski kutu | Sekiz kutunun sayısı ham veriden yeniden sayıldı, hepsi doğru |
+| Çıkmış soru verisi | 180 sorunun hepsi iki okuyucu tarafından okundu; belgedeki tablolar veriyle karşılaştırıldı, fark yok |
+| Bilerek bozma: 43 deneme (iki doğru şık, yanlış işlem, sığmayan yazı, eksik yıl, kayan ölçek, sızan ezber bilgisi …) | 43'ü de yakalandı |
+| Yerleşim betiği, 11 hazır ünite (öğrenci ve öğretmen) | Yanlış alarm yok. Bir gerçek kusur buldu: 9/03 s. 12'de iki kart üst üste (ünite değiştirilmedi) |
+| `kitap_dali.sh` | Bir ünite 2 saniyede açıldı (36 MB). 11 ünitenin hepsi o kopyada kuruldu, kendi denetimleri doğru |
+| Danışman ajan yedi soruyu anahtarı görmeden çözdü | Yedi cevap da aynı. Sekiz öneri uygulandı; üçü (ideal gaz notu, açılmamış kısaltma, başka sorunun ele verdiği sayı) artık betikte |
+| Göz kontrolü (14 sayfa) | Öğretmen nüshasının kırmızı şeridi bir yazının üstüne biniyordu; düzeltildi, betiğe eklendi |
+
+**Denenmedi:** kâğıtta gözlük, kesme ve katlama; çarkın çatal çiviyle birleşmesi; AYT'de gerçek içerik.

@@ -693,8 +693,8 @@ def bagla(u, kitap=None):
         return sayfa_on(k)
 
     def arka():
-        if u.simdiki is not None and getattr(u, "cark_on", None) != u.simdiki - 1:
-            u._uyar(f"çarkın arka yüzü s.{u.simdiki}: ön yüzün hemen ardındaki sayfa olmalı")
+        if u.simdiki is not None and (getattr(u, "cark_on", None) is None or u.sayfa_no(u.cark_on) != u.sayfa_no(u.simdiki) - 1):
+            u._uyar(f"çarkın arka yüzü s.{u.sayfa_no(u.simdiki)}: ön yüzün hemen ardındaki sayfa olmalı")
         return sayfa_arka(k)
 
     def hud(no):

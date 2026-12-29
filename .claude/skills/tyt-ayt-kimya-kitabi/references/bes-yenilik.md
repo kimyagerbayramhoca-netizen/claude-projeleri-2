@@ -61,7 +61,7 @@ Yeni sayfaların numarasını aynı dosyadaki `SAYFA` (üst şeritteki yer, altb
 | Mini sınav | çift (sol) | İki sayfa karşı karşıya gelir; çevirmeden çözülür |
 | Çarkın ön yüzü | tek (sağ), kitabın sonunda | Yaprak kesilir; arka yüz hemen ardındaki sayfadır |
 
-Hazır üniteler 15 sayfadır (9/03: 26): mini sınav 16–17'ye oturur. Sayfa sayısı tutmuyorsa araya ünitenin başka bir sayfası ya da notlar sayfası girer; numara zorlanmaz.
+Hazır üniteler 15 ya da 16 sayfadır (9/03: 26). 15 sayfalık ünitede mini sınav 16–17'ye oturur. 16 sayfalıkta araya tek sayfalık bir ek girer: 17 3B sayfası, 18–19 mini sınav. Numara zorlanmaz.
 
 **4. `uretec/dogrula.py`**: en alttaki `D.sonuc()` satırından önce.
 
@@ -195,7 +195,7 @@ Yazarken (✓ = betik denetler):
 - ✓ Her duraktan en az bir soru; durakların sayfası sınavdan önce.
 - ✓ Beş şık, tek doğru. Her yanlış şıkkın hesabı ve nedeni var, sayılar küçükten büyüğe.
 - ✓ Cevap harfleri dengeli: bir harf TYT'de en çok 3, üst üste en çok 2 kez.
-- ✓ Yargılı soru sayısı gerçek orana yakın (TYT'de 7 soruda 2–3).
+- ✓ Yargılı soru sayısı gerçek orana yakın: TYT'de 7 soruda 2–3 (betik 1–4'e izin verir).
 - ✓ Normal şartlarda gaz hacmi soran soruda "gaz ideal kabul edilecektir" notu var; 22,4 L sorunun içinde verilmez ve başka bir soru onu ele vermez.
 - ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10^23".
 - Sabitler sınavdaki gibi sorunun içinde, ayraçta yazar. Konu etiketi yazılmaz: hangi durağın sorusu olduğunu öğrenci sınavdan sonra tablodan görür.

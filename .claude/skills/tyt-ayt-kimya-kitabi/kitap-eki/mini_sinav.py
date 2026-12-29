@@ -24,11 +24,12 @@ Yerleşim: node yerel-ortak/ek_olc.js unite.html
 
 mini_sinav.json: {
   "ust": "Van Gölü Turu · ünite sonu", "baslik": "Yedi soruda <em>Mol Kavramı</em>",
-  "kod": "10.1",                               sınavdaki ünite ya da konu kodu (radar.py); soru biçimi gerçek sayımla karşılaştırılır
+  "kod": "10.1",                               sınavdaki ünite ya da konu kodu (radar.py); hazır ünitelerin kodu bes-yenilik.md tablosunda
   "ipucu": "Önce <b>mole</b> git …",           radar kutusundaki cümle (sıklık sözü yazılmaz)
-  "sayfalar": {"14": [1, 2, 3, 4], "15": [5, 6, 7]},
+  "pamuk": "…",                                isteğe bağlı: ilk sayfadaki konuşma balonu
+  "sayfalar": {"14": [1, 2, 3, 4], "15": [5, 6, 7]},          sayfa kimlikleri, basıldıkları sırayla
   "sorular": [{"durak": 1, "soru", "siklar", "cozum": "0,1 · 6 = 0,6 mol O; 0,6 ÷ 2 = 0,3 mol", …} …]}
-  Soru alanları talim.py'deki "test" türüyle aynıdır (soru, resim, yargilar, siklar, neden, hesap, sanki, sec, dizilis).
+  Soru alanları talim.py'deki "test" türüyle aynıdır (soru, resim, yargilar, siklar, neden, hesap, dayanak, sanki, sec, dizilis).
   Fazladan: durak (yanlış yapan nereye dönecek; numara meta.json'daki durak), cozum (anahtarda yazan tek satırlık çözüm).
   Gereken sabitler sınavdaki gibi sorunun içinde, ayraçta yazar: (H = 1, C = 12, O = 16 g/mol).
 """
@@ -37,6 +38,7 @@ import math
 import os
 import re
 
+import sayfa_duzeni as SD
 import talim as TL
 
 KURAL = {"9": ("TYT", 7, 10), "10": ("TYT", 7, 10), "TYT": ("TYT", 7, 10), "AYT": ("AYT", 13, 30)}   # kitap: (sınav, soru, dakika)
@@ -137,7 +139,7 @@ class _Yapi(TL._Yapi):
 
     def sayfa(self, no):
         nolar = self.v["sayfalar"][no]
-        ilk, son = no == min(self.v["sayfalar"]), no == max(self.v["sayfalar"])
+        ilk, son = no == list(self.v["sayfalar"])[0], no == list(self.v["sayfalar"])[-1]
         kart = "".join(self.soru(s) for s in self.v["sorular"] if s["no"] in nolar)
         ust = self.bas() if ilk else (f'<div class="ms-devam"><b>Mini sınav</b><span>{f"{nolar[0]}–{nolar[-1]}. sorular" if len(nolar) > 1 else f"{nolar[0]}. soru"}</span>'
                                       f'<em>Süreye bak: {self.n} soru, {self.dk} dakika.</em></div>')
@@ -163,8 +165,8 @@ def bagla(u, zengin=None):
             raise KeyError(f"mini_sinav.json'da s.{no} yok (var olanlar: {', '.join(map(str, v['sayfalar']))})")
         if v.get("kod") and "radar" not in u.yt:
             raise RuntimeError("mini sınav: önce radar.bagla(u) çağrılmalı (ilk sayfadaki Sınav Radarı kutusu)")
-        if no == min(v["sayfalar"]) and u.sayfa_no(no) % 2:
-            u._uyar(f"mini sınav s.{no} (kitapta {u.sayfa_no(no)}) tek numaralı başlıyor: soru soru karşılıklı görünsün diye çift (sol) sayfada başlamalı")
+        if no == list(v["sayfalar"])[0] and u.sayfa_no(no) % 2:
+            u._uyar(f"mini sınav s.{u.sayfa_no(no)} tek numaralı başlıyor: iki sayfası karşı karşıya gelsin diye çift (sol) sayfada başlamalı; önüne 3B ya da Notlar sayfası ekle")
         return y.sayfa(no)
 
     u.yer_tutucu("mini-sinav", sayfa)
@@ -189,19 +191,19 @@ def denetle(dogrula_dosyasi, html=None):
     sinav, n, dk = kural(meta["sinif"])
     t, sor = "mini sınav", v["sorular"]
     kontrol(f"{t}: {len(sor)} soru, {dk} dakika ({sinav}: {n} soru)", len(sor) == n)
-    sayfalar = sorted(v["sayfalar"])
-    kontrol(f"{t}: sayfalar art arda, sorular sırayla {v['sayfalar']}", sayfalar == list(range(sayfalar[0], sayfalar[-1] + 1))
-            and [x for s in sayfalar for x in v["sayfalar"][s]] == list(range(1, len(sor) + 1)))
+    bas = SD.basili(html)
+    B = lambda n: bas.get(n, n)                                                       # basılan numara
+    sayfalar = [B(n) for n in v["sayfalar"]]
+    kontrol(f"{t}: sayfalar art arda {sayfalar}, sorular sırayla {list(v['sayfalar'].values())}", sayfalar == list(range(sayfalar[0], sayfalar[0] + len(sayfalar)))
+            and [x for n in v["sayfalar"].values() for x in n] == list(range(1, len(sor) + 1)))
     durak = {d["no"]: d for d in meta["duraklar"]}
     say = {d: sum(s["durak"] == d for s in sor) for d in durak}
     kontrol(f"{t}: her duraktan soru var {say}", all(s["durak"] in durak for s in sor) and min(say.values()) >= 1)
-    kontrol(f"{t}: durakların sayfası sınavdan önce", all(d.get("sayfa") and d["sayfa"] < sayfalar[0] for d in durak.values()))
+    kontrol(f"{t}: durakların sayfası sınavdan önce", all(d.get("sayfa") and B(d["sayfa"]) < sayfalar[0] for d in durak.values()))
     harf = {}
     for s in sor:
         k = f"MS-{s['no']}"
-        harf[k] = TL.test_denetle(k, s, h, kontrol, yakin)
-        if not s.get("yargilar") and not any(x.get("hesap") for x in s["siklar"].values()):
-            print(f"     {k}: hesapla denetlenemiyor, elle ve danışmanla kontrol et")
+        harf[k] = TL.test_denetle(k, s, h, kontrol, yakin, html)
         esit = TL._esitlikler(s["cozum"])
         for e in esit:
             kontrol(f"{k}: çözüm satırı “{e}”", TL._esit_mi(e))
@@ -239,10 +241,9 @@ def denetle(dogrula_dosyasi, html=None):
         kontrol(f"{t}: işaretleme kutusu cevaplarla aynı", optik == {s["no"]: [harf[f"MS-{s['no']}"]] for s in sor})
         anahtar = {int(a): b for a, b in re.findall(r'<p data-anahtar="(\d+)"><b>\d+ ([A-E])</b>', html)}
         kontrol(f"{t}: ters yazılı anahtar cevaplarla aynı", anahtar == {s["no"]: harf[f"MS-{s['no']}"] for s in sor})
-        kayma = int(meta.get("sayfa_baslangic", 1)) - 1 if str(meta.get("sayfa_baslangic", 1)).isdigit() else 0
         tablo = {int(d): (nolar, int(s)) for d, nolar, s in
                  re.findall(r'<div data-durak="(\d+)"><span class="soru-no">([\d, ]+)</span><span><b>\d+\. durak · s\. (\d+)</b>', html)}
-        kontrol(f"{t}: durak tablosu {tablo}", tablo == {a: (", ".join(str(s["no"]) for s in sor if s["durak"] == a), d["sayfa"] + kayma) for a, d in durak.items()})
+        kontrol(f"{t}: durak tablosu {tablo}", tablo == {a: (", ".join(str(s["no"]) for s in sor if s["durak"] == a), B(d["sayfa"])) for a, d in durak.items()})
         hazir, don = net_araligi(len(sor))
         kontrol(f"{t}: net aralıkları {don} · {hazir}, aralarında boşluk yok", 0 < don < hazir < len(sor) and f"{don} – {TL._yaz(hazir - .25)}" in html)
         kontrol(f"{t}: örnek {len(sor) - 2} − 2 ÷ 4 = {TL._yaz(len(sor) - 2.5)}", TL._esit_mi(f"{len(sor) - 2} − 2 ÷ 4 = {TL._yaz(len(sor) - 2.5)}"))

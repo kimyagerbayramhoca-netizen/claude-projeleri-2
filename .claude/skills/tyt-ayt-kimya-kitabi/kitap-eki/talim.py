@@ -18,17 +18,19 @@ Kurulum (ünitenin uretec/kur.py dosyası):
   Yarım sayfa düzeni (sayfada başka kartlar da varsa): {{talim-basamak|3|cirak|kalfa}} · {{talim-rontgen|3}} ·
   {{talim-kose-on|3}}. Sayfanın sağ alt 64 × 64 mm'si ve arka sayfanın sol alt 64 × 64 mm'si boş kalır.
   Arka sayfada köşe açılamıyorsa: talim.json'da "cevap": "ters" → cevaplar aynı sayfada ters yazılı kutuda ({{alt|3}}, köşe yok).
+  Hazır üniteye araya sayfa eklerken numaralar kimliktir ve kaymaz: önce sayfa_duzeni.py'yi oku.
 
 Katlama denemesi (tek yaprak, arkalı önlü): python3 yerel-ortak/talim.py <ünite klasörü> 3 → katlama-03.html; sonra render.js.
 
 Denetim (uretec/dogrula.py):
     import talim
-    talim.denetle(__file__, html)      # hesaplar, tek doğru şık, çeldirici nedenleri, şık sırası, köşeye sığma, akçe
+    talim.denetle(__file__, html)      # hesaplar, dayanaklar, tek doğru şık, çeldirici nedenleri, şık sırası, köşeye sığma, akçe
 Yerleşim (üst üste binen kutular): node yerel-ortak/ek_olc.js unite.html
 
 talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamaklar": [{"ad": "cirak", "akce": 5, "sorular": […]}…],
   "donus": [{"sorular": [1, 4], "baslik": "Köprü"}…], "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
-  atom kütleleri; başlıkta yazar)}}. Soru türleri ("tur"):
+  atom kütleleri; başlıkta yazar)}}. "akce": 0 → bonus sayfa: akçe yazılmaz, ünitenin toplamı değişmez (basamaklarda "akce" gerekmez).
+  Soru türleri ("tur"):
     dy      ifadeler: [{"metin", "dogru": true, "hesap"}]                          doğru mu, yanlış mı
     tablo   sutunlar: […], satirlar: [["12,04·10^23", {"bos": "2", "hesap"}] …]     boş hücreleri doldur
     kisa    cevap, birim, hesap (isteğe bağlı: resim)                              kısa cevap, çözüm alanı
@@ -42,13 +44,19 @@ talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamakl
             ifadenin doğru olup olmadığını verir. "dizilis": "tek" (şıklar alt alta) ya da "iki" (iki sütun)
   Ortak alanlar: et (başlık), soru, resim ({{yer-tutucu}} olabilir), kose (köşedeki kısa cevap; yoksa cevaptan yazılır),
   yanilgi: {"cevap", "neden"} (açık uçlu soruda sık yapılan yanlış). Metinlerde kur_ortak.zengin kısa yazımı geçer.
-  hesap: Python ifadesi; NA, M, mk("CO2"), atom("CO2"), formul("CO2"), yakin(a, b) kullanılabilir. Sonuç, sayfadaki
-  sayıyla karşılaştırılır; yanlış şıkların hesabı da yazılır, böylece her çeldiricinin gerçek bir hatadan doğduğu denetlenir.
+  hesap: Python ifadesi; NA, M, mk("CO2"), atom("CO2"), formul("CO2"), yakin(a, b), Z("Fe"), periyot("Fe"), grup("Fe") (1–18),
+  grupAB("Fe") ("8B"), sinif("Si") ("yarı metal") kullanılabilir. Sonuç, sayfadaki sayıyla karşılaştırılır; yanlış şıkların hesabı
+  da yazılır, böylece her çeldiricinin gerçek bir hatadan doğduğu denetlenir.
+  dayanak: hesaplanamayan (sözlü) bilgide hesap yerine yazılır: "dayanak": [2, "su moleküllerinin kutupları"] → bu söz kitabın o
+  sayfasında (kimliği 2) geçmelidir; söz, bilginin DOĞRUSUNU söyler. "1 == 1" gibi hiçbir şey hesaplamayan hesap hatadır.
+  Dayanakla bağlanan her madde denetimde ELLE satırıyla listelenir: betik sözün geçtiğini görür, sözün o bilgiyi kanıtladığını görmez.
 """
+import ast
 import json
 import os
 import re
 
+import sayfa_duzeni as SD
 from cizim import katla as KC
 from cizim.renkler import OBS, OBS2, KEH, KEH_A, KEH_K, GOL_K, KOB, MER
 from cizim.temel import f
@@ -276,15 +284,17 @@ class _Yapi:
                 continue
             ad, alt = BASAMAK[b["ad"]]
             alt = b.get("alt") or alt or "sınav düzeyi"
-            serit = (f'<div class="tl-serit"><span><b>{ad}</b>{self.c(alt)}<i>her soru +{b["akce"]} akçe</i></span></div>')
+            odul = f'<i>her soru +{b["akce"]} akçe</i>' if b.get("akce") else ""
+            serit = f'<div class="tl-serit"><span><b>{ad}</b>{self.c(alt)}{odul}</span></div>'
             kart = "".join(self.kart(s, no) for s in b["sorular"])
             o.append(f'<div class="tl-basamak {b["ad"]} k{len(b["sorular"])}">{serit}<div class="tl-kartlar">{kart}</div></div>')
         return "".join(o)
 
     def bas(self, v):
         sabit = f'<span class="cip"><span>{self.c(v["sabit"])}</span></span>' if v.get("sabit") else ""
+        odul = f'<span class="cip akce">+{v["akce"]} akçe</span>' if v.get("akce") else '<span class="cip">bonus</span>'
         return (f'<div class="tl-bas">{self.u.yt["rozet"](v["rozet"], "-")}<div><span class="ust">{self.c(v["ust"])}</span><h2>{self.c(v["baslik"])}</h2></div>'
-                f'<div class="tl-cipler"><span class="cip akce">+{v["akce"]} akçe</span>{sabit}</div>'
+                f'<div class="tl-cipler">{odul}{sabit}</div>'
                 f'<div class="balon tl-pamuk">{self.c(v.get("pamuk") or PAMUK[v.get("cevap", "kose")])}</div>{self.u.yt["av"]("pamuk")}</div>')
 
     def rontgen(self, v):
@@ -345,8 +355,8 @@ def bagla(u, zengin=None):
     def arka(no):
         if v(no).get("cevap") == "ters":
             u._uyar(f"talim s.{no} cevapları sayfada ters yazılı; s.{u.simdiki}'deki köşe gereksiz")
-        if u.simdiki is not None and int(u.simdiki) != int(no) + 1:
-            u._uyar(f"talim s.{no} cevapları s.{u.simdiki}'de: köşenin arkası hemen sonraki sayfa (s.{int(no) + 1}) olmalı")
+        if u.simdiki is not None and u.sayfa_no(u.simdiki) != u.sayfa_no(no) + 1:
+            u._uyar(f"talim s.{u.sayfa_no(no)} cevapları s.{u.sayfa_no(u.simdiki)}'de: köşenin arkası hemen sonraki sayfa (s.{u.sayfa_no(no) + 1}) olmalı")
         return kose_arka(v(no))
 
     u.yer_tutucu("talim", tam)
@@ -415,14 +425,77 @@ def _kestirmeler(hesaplar, h):
         yield f"{i // 2 + 1}. çarpana ({', '.join(p[i] for p in parca)})", [h(p[i]) if i == 0 or p[i - 1] == "*" else 1 / h(p[i]) for p in parca]
 
 
-def hesap_makinesi():
-    """"hesap" ifadelerini değerlendiren işlev: NA, M, mk("CO2"), atom("CO2"), formul("CO2"), yakin(a, b)."""
+SIMGE = ("H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag "
+         "Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U "
+         "Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og").split()
+SOY_Z = (0, 2, 10, 18, 36, 54, 86, 118)
+
+
+def Z(e):
+    """Atom numarası: Z("Fe") → 26 (sayı verilirse kendisi)."""
+    return e if isinstance(e, int) else SIMGE.index(e) + 1
+
+
+def periyot(e):
+    return next(p for p, son in enumerate(SOY_Z) if Z(e) <= son)
+
+
+def grup(e):
+    """1–18; kitaptaki tabloda olduğu gibi 57–71 ve 89–103 üçüncü gruptadır."""
+    z, p = Z(e), periyot(e)
+    bas, son = z - SOY_Z[p - 1], SOY_Z[p] - z                # soy gazdan uzaklığı (önceki, sonraki)
+    return 18 - son if z == 2 or p > 1 and bas > 2 and son < 6 else bas if bas <= 2 or p < 6 else max(3, bas - 14)
+
+
+def grupAB(e):
+    g = grup(e)
+    return f"{g}A" if g <= 2 else f"{g - 10}A" if g >= 13 else f"{8 if g in (9, 10) else g if g < 9 else g - 10}B"
+
+
+def sinif(e):
+    """metal · ametal · yarı metal · soy gaz · belirsiz (kitabın periyodik tablosundaki sınıflar, 9/04 tablo_veri.py)."""
+    s = SIMGE[Z(e) - 1]
+    for ad, kume in (("yarı metal", "B Si Ge As Sb Te"), ("ametal", "H C N O F P S Cl Se Br I"), ("soy gaz", "He Ne Ar Kr Xe Rn Og"), ("belirsiz", "Po At Nh Fl Mc Lv Ts")):
+        if s in kume.split():
+            return ad
+    return "metal"
+
+
+def hesap_alani():
+    """"hesap" ifadelerinde kullanılabilen adlar (talim, mini sınav, 3B sayfası)."""
     from dogrula_ortak import NA, M, mk, atom_sayisi, formul, yakin
-    alan = dict(NA=NA, M=M, mk=mk, atom=atom_sayisi, formul=formul, yakin=yakin, __builtins__={"abs": abs, "sum": sum, "round": round, "min": min, "max": max})
+    return dict(NA=NA, M=M, mk=mk, atom=atom_sayisi, formul=formul, yakin=yakin, Z=Z, periyot=periyot, grup=grup, grupAB=grupAB, sinif=sinif,
+                __builtins__={"abs": abs, "sum": sum, "round": round, "min": min, "max": max})
+
+
+def hesap_makinesi():
+    alan = hesap_alani()
     return lambda ifade: eval(ifade, dict(alan))
 
 
-def test_denetle(k, s, h, kontrol, yakin):
+def bos_hesap(ifade):
+    """Hiçbir işlem yapmayan ve hiçbir veriye bakmayan ifade: "1 == 1", "True", "6 not in (6,)", "18 < 19". Her zaman aynı sonucu
+    verir, yani yazdığı bilgiyi denetlemez."""
+    arac = {"yakin", "abs", "sum", "round", "min", "max", "True", "False"}
+    return not any(isinstance(x, ast.BinOp) or isinstance(x, ast.Name) and x.id not in arac for x in ast.walk(ast.parse(ifade.strip(), mode="eval")))
+
+
+def bilgi_denetle(ad, x, olur, h, kontrol, html=None):
+    """Tek bir bilginin denetimi (talim, mini sınav, 3B sayfası ortak). x["hesap"] gerçekten bir şey hesaplar ve sonucu `olur`
+    işlevinden geçer; sözlü bilgide x["dayanak"] = [sayfa kimliği, "söz"]: söz kitabın o sayfasında geçer, satır ELLE diye listelenir."""
+    if x.get("hesap"):
+        if bos_hesap(x["hesap"]):
+            return kontrol(f"{ad}: “{x['hesap']}” hiçbir şey hesaplamıyor; veriden hesapla ya da \"dayanak\": [sayfa, \"söz\"] yaz", False)
+        return kontrol(f"{ad} · {x['hesap']}", bool(olur(h(x["hesap"]))))
+    if x.get("dayanak"):
+        no, soz = x["dayanak"]
+        s = SD.basili(html).get(int(no), no)
+        print(f"ELLE  {ad} ← s.{s} “{soz}”")
+        return html is None or kontrol(f"{ad}: dayanağı s.{s} sayfasında yazıyor “{soz}”", len(soz) >= 8 and SD.geciyor(html, no, soz))
+    return kontrol(f"{ad}: ne hesabı var ne dayanağı", False)
+
+
+def test_denetle(k, s, h, kontrol, yakin, html=None):
     """Beş şıklı sorunun denetimi (talim ve mini sınav ortak): tek doğru şık, her çeldiricinin nedeni ve hesabı, şık sırası.
     h: hesap ifadesini değerlendiren işlev. Doğru şıkkın harfini döndürür."""
     dogru = dogru_harf(s)
@@ -432,7 +505,7 @@ def test_denetle(k, s, h, kontrol, yakin):
             and not any(s["siklar"][a].get("neden") for a in dogru))
     if s.get("yargilar"):
         for r, x in zip(ROMA, s["yargilar"]):
-            kontrol(f"{k}: {r}. yargı {'D' if x['dogru'] else 'Y'} · {x['hesap']}", bool(h(x["hesap"])) == x["dogru"])
+            bilgi_denetle(f"{k}: {r}. yargı {'D' if x['dogru'] else 'Y'}", x, lambda d, x=x: bool(d) == x["dogru"], h, kontrol, html)
         for a, x in s["siklar"].items():
             if a in dogru or not dogru:
                 continue
@@ -451,12 +524,14 @@ def test_denetle(k, s, h, kontrol, yakin):
         if all(d is not None for d in deger):
             kontrol(f"{k}: şıklar küçükten büyüğe", deger == sorted(deger))
             for a, x in s["siklar"].items():
-                if x.get("hesap"):
+                if a in dogru:
+                    bilgi_denetle(f"{k} {a}: {x['metin']}", x, lambda d, x=x: yakin(sayi(x["metin"]), d), h, kontrol, html)
+                elif x.get("hesap"):          # yanlış şıkta tek sayı da olur: öğrenci verilen sayıyı olduğu gibi yazar
                     kontrol(f"{k} {a}: {x['metin']} = {x['hesap']}", yakin(sayi(x["metin"]), h(x["hesap"])))
-        else:                                 # sözlü şıklar: hesap yazılmışsa ifadenin doğru olup olmadığını verir
+        else:                                 # sözlü şıklar: hesap, ifadenin doğru olup olmadığını verir; doğru şıkta hesap ya da dayanak şart
             for a, x in s["siklar"].items():
-                if x.get("hesap"):
-                    kontrol(f"{k} {a}: {'D' if a in dogru else 'Y'} · {x['hesap']}", bool(h(x["hesap"])) == (a in dogru))
+                if a in dogru or x.get("hesap") or x.get("dayanak"):
+                    bilgi_denetle(f"{k} {a}: {'D' if a in dogru else 'Y'}", x, lambda d, a=a: bool(d) == (a in dogru), h, kontrol, html)
     return dogru[0] if dogru else None
 
 
@@ -465,28 +540,30 @@ def denetle(dogrula_dosyasi, html=None):
     from dogrula_ortak import yakin, kontrol, isaretli_dogrular
     h = hesap_makinesi()
     veri = oku(os.path.dirname(os.path.abspath(dogrula_dosyasi)))
-    anahtar = {}
+    anahtar, bas = {}, SD.basili(html)
     for no, v in veri.items():
-        t = f"talim s.{no}"
-        kontrol(f"{t}: sağ (tek) sayfa, anlatımı s.{v['anlatim']}", int(no) % 2 == 1 and v["anlatim"] == int(no) - 1)
+        sag, sol = bas.get(int(no), int(no)), bas.get(int(v["anlatim"]), int(v["anlatim"]))          # basılan numaralar
+        t = f"talim s.{sag}"
+        yan = sag % 2 == 1 and sol == sag - 1
+        kontrol(f"{t}: anlatımının karşısında, sağ sayfada (anlatım s.{sol})" + ("" if yan else f"; talim, anlatımın HEMEN ardındaki tek numaralı sayfa "
+                f"olmalı: şablonda s{v['anlatim']}'nin arkasına yaz, araya sayfa ekleme sayfa_duzeni.py'de"), yan)
         kontrol(f"{t}: {v['sayi']} soru (6–8)", 6 <= v["sayi"] <= 8)
         adlar = [b["ad"] for b in v["basamaklar"]]
         kontrol(f"{t}: basamaklar sırayla {adlar}", adlar == [a for a in SIRA if a in adlar] and len(adlar) >= 2)
-        toplam = sum(b["akce"] * len(b["sorular"]) for b in v["basamaklar"])
-        kontrol(f"{t}: akçe {toplam} == {v['akce']}", toplam == v["akce"])
+        toplam = sum(b.get("akce", 0) * len(b["sorular"]) for b in v["basamaklar"])
+        kontrol(f"{t}: akçe {toplam} == {v['akce']}" + ("" if toplam else " (bonus)"), toplam == v["akce"])
         adres = sorted(n for d in v["donus"] for n in d["sorular"])
         kontrol(f"{t}: her sorunun dönüş adresi bir tane {adres}", adres == list(range(1, v["sayi"] + 1)))
         for s in sorular(v):
             k = f"S{no}-{s['no']}"
             if s["tur"] == "dy":
                 for i in s["ifadeler"]:
-                    kontrol(f"{k}: “{i['metin'][:48]}…” {'D' if i['dogru'] else 'Y'}", bool(h(i["hesap"])) == i["dogru"])
+                    bilgi_denetle(f"{k}: “{i['metin'][:48]}…” {'D' if i['dogru'] else 'Y'}", i, lambda d, i=i: bool(d) == i["dogru"], h, kontrol, html)
             elif s["tur"] == "tablo":
                 for x in (x for r in s["satirlar"] for x in r if isinstance(x, dict)):
-                    kontrol(f"{k}: {x['bos']} = {x['hesap']}", yakin(sayi(x["bos"]), h(x["hesap"])))
+                    bilgi_denetle(f"{k}: {x['bos']}", x, lambda d, x=x: sayi(x["bos"]) is not None and yakin(sayi(x["bos"]), d), h, kontrol, html)
             elif s["tur"] == "kisa":
-                if s.get("hesap"):
-                    kontrol(f"{k}: {s['cevap']} {s.get('birim', '')} = {s['hesap']}", yakin(sayi(s["cevap"]), h(s["hesap"])))
+                bilgi_denetle(f"{k}: {s['cevap']} {s.get('birim', '')}".rstrip(), s, lambda d, s=s: sayi(s["cevap"]) is not None and yakin(sayi(s["cevap"]), d), h, kontrol, html)
             elif s["tur"] == "sirala":
                 d = {x["ad"]: h(x["hesap"]) for x in s["ogeler"]}
                 for x in s["ogeler"]:
@@ -501,21 +578,19 @@ def denetle(dogrula_dosyasi, html=None):
                 m = sayi(re.sub(r"\s*(mol|g|L|mL|tane|atom)$", "", y["cevap"]))
                 kontrol(f"{k}: yanılgı {y['cevap']} = {y['hesap']}, doğru cevaptan farklı", yakin(m, h(y["hesap"])) and not (s.get("hesap") and yakin(m, h(s["hesap"]))))
             if s["tur"] == "test":
-                anahtar[k] = test_denetle(k, s, h, kontrol, yakin)
+                anahtar[k] = test_denetle(k, s, h, kontrol, yakin, html)
         for metin in _nedenler(v):
             for e in _esitlikler(metin):
                 kontrol(f"{t}: neden metnindeki işlem “{e}”", _esit_mi(e))
         for q, m, _, _, en, w in ([] if v.get("cevap") == "ters" else kose_yerlesim(v)):
             kontrol(f"{t}: {q['no']}. cevap köşeye sığıyor ({w:.1f} ≤ {en:.1f} mm)", w <= en)
         if html:
-            sayfa = re.search(rf'<section class="sayfa s{v["anlatim"]}\b.*?</section>', html, re.S)
-            metin = re.sub(r"<[^>]+>", "", sayfa.group(0)) if sayfa else ""
             for d in v["donus"]:
                 b = d.get("ara") or d["baslik"]
-                kontrol(f"{t}: dönüş adresi “{b}” s.{v['anlatim']}'de var", b in metin)
-            arka = re.search(rf'<section class="sayfa s{int(no) + 1}\b.*?</section>', html, re.S)
+                kontrol(f"{t}: dönüş adresi “{b}” s.{sol} sayfasında var", SD.geciyor(html, v["anlatim"], b))
+            arka = SD.komsu(html, no)
             if arka and v.get("cevap") != "ters":
-                kontrol(f"{t}: cevap köşesi hemen arkadaki sayfada", "data-talim-kose" in arka.group(0))
+                kontrol(f"{t}: cevap köşesi hemen arkadaki sayfada", "data-talim-kose" in arka)
     if html:
         isaret = isaretli_dogrular(html)
         for k, a in anahtar.items():
