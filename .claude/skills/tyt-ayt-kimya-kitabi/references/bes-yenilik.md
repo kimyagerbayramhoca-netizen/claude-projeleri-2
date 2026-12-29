@@ -4,7 +4,7 @@ Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** 
 
 | # | Özellik | Nerede | Kod | Durum |
 |---|---|---|---|---|
-| 1 | **Talim**: karşı sayfada alıştırma | her durağın sağ sayfası | `kitap-eki/talim.py`, `talim_olc.js` | Hazır. İlk örnek: TYT Mol Kavramı, 1. durak |
+| 1 | **Talim**: karşı sayfada alıştırma | her durağın sağ sayfası | `kitap-eki/talim.py`, `ek_olc.js` | Hazır. İlk örnek: TYT Mol Kavramı, 1. durak |
 | 2 | **3B sayfası** | ünite başına bir | kitap dalı: `cizim/uc_boyut.py` | Motor hazır; ilk sayfa "1 mol ne kadar yer tutar?" sırada |
 | 3 | **Çark** (kes, çevir) | kitap başına bir yaprak | kitap dalı: `kitap/gelistirme/yeni-fikirler/uretec/usturlap.py` | Çizimi hazır, `kitap-eki/` altına alınacak |
 | 4 | **Çıkmış soru sayımı** | Sınav Radarı kutuları | `kitap-eki/` altında tek veri dosyası | Başlanmadı |
@@ -45,11 +45,11 @@ Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** 
 
 **Yapılışı**
 
-1. `kitap-eki/talim.py` ve `talim_olc.js` dosyalarını kitap dalındaki `kitap/yerel-ortak/` içine kopyala.
+1. `kitap-eki/talim.py` ve `ek_olc.js` dosyalarını kitap dalındaki `kitap/yerel-ortak/` içine kopyala.
 2. Ünitenin `uretec/kur.py` dosyasına `import talim` ve `talim.bagla(u)`, şablonun `<head>` bölümüne `{{talim-stil}}` ekle.
 3. Soruları `uretec/talim.json` dosyasına yaz (alanlar `talim.py` başında). Sayfa, köşe, öğretmen nüshası ve denetim aynı dosyadan çıkar; cevap elle ikinci kez yazılmaz.
 4. `uretec/dogrula.py` içine `talim.denetle(__file__, html)` ekle.
-5. Kur, sonra dört denetim: `render.js` (taşma), `node talim_olc.js unite.html` (üst üste binen kutular; `render.js` bunu görmez), `dogrula.py`, gözle bakış. Sonra soruları cevap anahtarını görmeyen bir danışman ajana çözdür: betikler sorunun kolay yoldan çözüldüğünü, eksik nedeni ve belirsiz kökü göremez.
+5. Kur, sonra dört denetim: `render.js` (taşma), `node ek_olc.js unite.html` (üst üste binen kutular; `render.js` bunu görmez), `dogrula.py`, gözle bakış. Sonra soruları cevap anahtarını görmeyen bir danışman ajana çözdür: betikler sorunun kolay yoldan çözüldüğünü, eksik nedeni ve belirsiz kökü göremez.
 6. Katlamayı kâğıtta dene: `python3 yerel-ortak/talim.py <ünite> 3` tek yapraklık deneme dosyası yapar; arkalı önlü, uzun kenardan çevirerek basılır.
 
 `meta.json > akce_toplam` yeni toplama göre değişir; unvan eşikleri aynı oranda kaydırılır.

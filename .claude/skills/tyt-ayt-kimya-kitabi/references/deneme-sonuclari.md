@@ -113,4 +113,4 @@ Denemede çıkan ve düzeltilen eksikler:
 | Katlanan köşenin arka rengi | Kesim çizgisinin 2,8 mm dışında da var (baskı dosyasından ölçüldü) |
 | Köşe katlaması | Ekranda benzetildi: liste düz okunuyor. **Kâğıtta denenmedi** |
 
-Ortak kodda görülen iki eksik, modülün içinde giderildi: `render.js` üst üste binen kutuları görmüyor (`talim_olc.js` görüyor); köşe rengi kesim payına uzanmıyordu.
+Ortak kodda görülen iki eksik, modülün içinde giderildi: `render.js` üst üste binen kutuları görmüyor (`ek_olc.js` görüyor); köşe rengi kesim payına uzanmıyordu.
