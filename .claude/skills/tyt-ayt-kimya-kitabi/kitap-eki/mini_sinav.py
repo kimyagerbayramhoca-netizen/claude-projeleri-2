@@ -24,7 +24,7 @@ Yerleşim: node yerel-ortak/ek_olc.js unite.html
 
 mini_sinav.json: {
   "ust": "Van Gölü Turu · ünite sonu", "baslik": "Yedi soruda <em>Mol Kavramı</em>",
-  "kod": "10.1",                               sınavdaki ünite ya da konu kodu (radar.py); hazır ünitelerin kodu bes-yenilik.md tablosunda
+  "kod": "10.1",                               sınavdaki ünite ya da konu kodu (radar.py); hazır ünitelerinkini ek_kur.py yazar
   "ipucu": "Önce <b>mole</b> git …",           radar kutusundaki cümle (sıklık sözü yazılmaz)
   "pamuk": "…",                                isteğe bağlı: ilk sayfadaki konuşma balonu
   "sayfalar": {"14": [1, 2, 3, 4], "15": [5, 6, 7]},          sayfa kimlikleri, basıldıkları sırayla

@@ -4,9 +4,12 @@
 
 - Beş şık (A–E), yalnız bir doğru. Sayısal şıklar küçükten büyüğe sıralanır.
 - Olumsuz kök ("yanlıştır", "söylenemez") altı çizili yazılır.
-- Öncüllü soruda (I, II, III) her öncül tek başına doğru ya da yanlış olmalı; şıklar bütün olasılıkları değil anlamlı olanları içerir.
+- Öncüllü soruda (I, II, III) her öncül tek başına doğru ya da yanlış olmalı; şıklar bütün olasılıkları değil anlamlı olanları içerir. Şıklar hep aynı sırada: önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü.
 - Gerekli atom kütleleri ve sabitler soruda verilir; Talim sayfasında bir kez, sayfanın başında yazılır (`"sabit"` alanı).
 - Doğru cevap harfleri testte dengeli dağılır; aynı harf üst üste ikiden fazla gelmez.
+- Günlük dilde başka anlama da gelen sözcükte kök "kimya diliyle" der. TDK'de "erimek" suda çözünmeyi de karşılar: "Şeker çayda erir" ifadesi ancak "Kimya diliyle doğru mu?" diye sorulursa yanlıştır.
+- Bilinmeyen madde X, Y, Z ile adlandırılır; K potasyumla, C karbonla, L litreyle karışır.
+- Bir testte tek yazım kullanılır: grup adı ya hep 7A ya hep 17. grup.
 - Kısaltma açılır: "Avogadro sayısı = 6,02·10²³". Normal şartlarda gaz hacmi soruluyorsa "gaz ideal kabul edilecektir" notu konur.
 
 ## Sınava benzeyen test
@@ -17,7 +20,7 @@
 | AYT | 32/117 (son beş yıl 20/65) | 58/117 (son beş yıl 34/65) |
 
 - Ünite sonu denemesi bu orana yakın kurulur; hazır düzen `bes-yenilik.md` içindeki mini sınavdır (TYT 7 soru 10 dakika, AYT 13 soru 30 dakika).
-- Soruların biri ötekinin cevabını ele vermez: 22,4 L ezberden isteniyorsa başka bir sorunun metninde de geçmez.
+- Soruların biri ötekinin cevabını ele vermez: 22,4 L ezberden isteniyorsa başka bir sorunun metninde ya da şıkkında da geçmez.
 
 ## Üç kademe
 

@@ -20,8 +20,13 @@ import json
 import os
 import re
 import shutil
+import sys
 
 SKILL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.join(SKILL, "kitap-eki"))
+import radar  # noqa: E402
+
 # hazır ünitelerde mini sınavın radar kodu (gaz yasaları ve çözünürlük 11. sınıf konusudur: kutu AYT'yi sayar)
 KOD = {"9-sinif-yerel/01": "9.1", "9-sinif-yerel/02": "9.1.4", "9-sinif-yerel/03": "9.2.1+9.2.2", "9-sinif-yerel/04": "9.2.3", "9-sinif-yerel/05": "9.2.3",
        "10-sinif-yerel/01": "10.1.3+10.3.2", "10-sinif-yerel/02": "10.1.2", "10-sinif-yerel/03": "10.1.4", "10-sinif-yerel/04": "11.2",
@@ -65,6 +70,16 @@ class Ekle:
             istek -= {"talim", "3b"}
             self.not_.append("sağ sayfalarda katlanan köşe ve 3B zaten var: Talim araya sayfa olarak girmez, yarım sayfa düzeniyle konur (bes-yenilik.md)")
         self.istek, self.kod = istek, kod or next((v for a, v in KOD.items() if f"/{a}-" in self.k.replace(os.sep, "/")), "")
+        self.sinif = str(self.meta["sinif"])
+        if self.kod:                                                             # yanlış kod dosyalar yazılmadan söylenir
+            try:
+                soran = radar.sinav(radar.kodlar(self.kod)[0])
+            except (KeyError, ValueError) as e:
+                dur(str(e.args[0]))
+            if self.sinif in ("TYT", "AYT") and soran != self.sinif:
+                dur(f"--kod {self.kod} bir {soran} konusu; bu ünite {self.sinif}")
+        if self.sinif in ("TYT", "AYT") and "talim" in istek:
+            self.not_.append("Talim bonus kuruldu. 50 akçe verecekse talim.json'da \"akce\" alanlarını yaz ve durağın anlatım sayfasından 50 akçe düş (uniteye-ekleme.md, Akçe)")
         self.yeni, self.ek, self.kunye, self.json = max(self.bolum), {}, {}, {}     # ek: hangi sayfadan sonra → yeni kimlikler
         self.ornek = json.loads(oku(os.path.join(SKILL, "assets", "ek-ornek.json")))
 
@@ -118,7 +133,7 @@ class Ekle:
         if "mini" in self.istek:
             if len(self.dizi()) % 2 == 0:                                         # sol sayfada başlasın, karşılıklı iki sayfa olsun
                 self.notlar()
-            pay = [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13]] if str(self.meta["sinif"]) == "AYT" else [[1, 2, 3, 4], [5, 6, 7]]
+            pay = [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13]] if self.sinif == "AYT" else [[1, 2, 3, 4], [5, 6, 7]]
             no = [self.koy("{{mini-sinav|@}}", f"<b>Mini sınav</b> · {i}/{len(pay)}", f"Mini sınav · {p[0]}–{p[-1]}" if len(p) > 1 else f"Mini sınav · {p[0]}")
                   for i, p in enumerate(pay, 1)]
             v = copy.deepcopy(self.ornek["mini_sinav"])

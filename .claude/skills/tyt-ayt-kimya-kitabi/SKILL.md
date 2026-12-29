@@ -22,7 +22,8 @@ bash $S/scripts/kitap_dali.sh <klasör> 9-sinif-yerel/04-periyodik-tablo
 |---|---|
 | Konu seçimi, ünite planı, eksik konular | `references/kapsam.md` |
 | Sayfa düzeni, konu akışı | `references/sayfa-tarifleri.md` |
-| Talim (karşı sayfa alıştırması), 3B sayfası, çark, Sınav Radarı, mini sınav: ekleme, kurallar, denetim | `references/bes-yenilik.md` |
+| Ek sayfaları üniteye koyma (tek komut), sayfa sırası, akçe, yeni 9/10 ya da TYT/AYT ünitesi açma | `references/uniteye-ekleme.md` |
+| Talim (karşı sayfa alıştırması), 3B sayfası, çark, Sınav Radarı, mini sınav: soruların ve yazıların kuralları | `references/bes-yenilik.md` |
 | Hangi konudan kaç soru çıktı, yeni yılın kitapçığını sayıma ekleme | `references/cikmis-sorular.md` |
 | Akıl haritası, öteki görseller | `references/gorsel-ve-akil-haritasi.md` |
 | Soru ve çözüm yazımı | `references/soru-yazimi.md` |
@@ -71,9 +72,15 @@ Kullanıcı yalnız örnek istediyse yalnız örneği yap.
 
 ## Konu anlatımı sayfası
 
-**Varsayılan tasarım Kimya Rotası'dır** (yöresel tur, karakterler, akçe, köşeyi katla). Kullanıcı sade tasarımı geri çevirdi. Yeni TYT ya da AYT sayfası kitap dalının çalışma kopyasında, hazır üniteden başlayarak yapılır: `uretec/sablon.html` + `meta.json` + `kur.py`, ortak kod `kitap/yerel-ortak/`. Her durak iki sayfadır: solda anlatım, sağda Talim.
+**Varsayılan tasarım Kimya Rotası'dır** (yöresel tur, karakterler, akçe, köşeyi katla). Kullanıcı sade tasarımı geri çevirdi. Yeni TYT ya da AYT sayfası kitap dalının çalışma kopyasında, hazır üniteden başlayarak yapılır: `uretec/sablon.html` + `meta.json` + `kur.py`, ortak kod `kitap/yerel-ortak/`. Yeni yazılan her durak iki sayfadır: solda anlatım, sağda Talim.
 
-**Ek sayfalar** bütün kitaplarda ortaktır, kodu `$S/kitap-eki/` içindedir: Talim (her durak), 3B sayfası (ünitede bir), Sınav Radarı kutusu (gerçek sayım), mini sınav (ünite sonu), çark yaprağı (kitap sonu). Nasıl eklendiği ve soru kuralları `references/bes-yenilik.md` içinde. Hazır 11 üniteye eklemek ayrı onay ister.
+**Ek sayfalar** bütün kitaplarda ortaktır, kodu `$S/kitap-eki/` içindedir: Talim (her durak), 3B sayfası (ünitede bir), Sınav Radarı kutusu (gerçek sayım), mini sınav (ünite sonu), çark yaprağı (kitap sonu). Üniteye tek komut koyar, soruları örnek olarak açar; sen soruları yazarsın:
+
+```bash
+python3 $S/scripts/ek_kur.py <ünite klasörü>          # kitabın son ünitesinde --cark, istenmeyen ek için --yok 3b
+```
+
+Kurulum `references/uniteye-ekleme.md`, soru kuralları `references/bes-yenilik.md` içinde. Hazır 11 üniteye eklemek ayrı onay ister.
 
 **Sade sayfa** yalnız kullanıcı isterse (Kimya Rotası dışındaki fasikül, tek yapraklık ders notu):
 

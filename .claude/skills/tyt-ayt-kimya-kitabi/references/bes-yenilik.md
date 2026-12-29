@@ -39,6 +39,7 @@ Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavram�
 - **Sayı:** `"hesap"` alanına Python ifadesi yazılır: `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
 - **Söz:** hesaplanamayan bilgide `"dayanak": [2, "Çok olan çözücü"]` yazılır: bu söz, 2 kimlikli sayfada aynen geçmelidir ve bilginin **doğrusunu** söyler (yanlış ifadede doğrusunu gösteren cümle). Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
 - `"1 == 1"`, `"True"`, `"6"` gibi hiçbir şey hesaplamayan ifade hatadır.
+- `"taslak": true` duran dosya örnek sorudur; denetim hata verir. Soruların bitince bu satırı sil.
 
 ## 1. Talim
 
@@ -65,7 +66,7 @@ Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavram�
 |---|---|---|
 | Yeni yazılanlar (TYT, AYT, 9/06–9/10) | Sol anlatım, sağ tam sayfa (`talim`) | Köşe. Arkadaki sol sayfanın sol alt 64 × 64 mm'si boş bırakılır (`talim-kose`). `ek_kur.py` `"ters"` ile kurar; köşeye çevrilişi `uniteye-ekleme.md` içinde |
 | Tek sayfalık duraklar (9/03 dışındaki 10 hazır ünite) | Durak sol sayfaya geçer, talim karşısına girer; ünite durak sayısı kadar uzar | `"cevap": "ters"` (aynı sayfada ters yazılı kutu). Arkadaki sayfanın sol altındaki kart kaldırılabiliyorsa köşe |
-| 9/03 (sağ sayfaları dolu) | Yarım sayfa (`talim-basamak`): 6 soru, 30 akçe; "Kendini dene" ve "Hızlı görev" yerine | Köşe zaten var: tek cevap yerine liste (`talim-kose`) |
+| 9/03 (sağ sayfaları dolu) | Yarım sayfa (`talim-basamak`): 6 soru, 30 akçe; "Kendini dene" ve "Hızlı görev" yerine | Köşe zaten var: tek cevap yerine liste (`talim-kose`) | 9.2.1+9.2.2 |
 
 Şablonda: soru sayfası `{{talim|3}}` ve `{{alt|3|kose-on}}`; hemen arkasındaki sayfa `{{talim-kose|3}}` ve `{{alt|4|kose-arka}}`; yarım sayfa düzeni `{{talim-basamak|3|cirak|kalfa}}`. Katlamayı kâğıtta dene: `python3 yerel-ortak/talim.py <ünite> 3` tek yapraklık deneme dosyası yapar; arkalı önlü, uzun kenardan çevirerek, %100 ölçekte basılır.
 
@@ -137,6 +138,7 @@ Yazarken (✓ = betik denetler):
 - ✓ Yargılı soru sayısı gerçek orana yakın: TYT'de 7 soruda 2–3 (betik 1–4'e izin verir).
 - ✓ Normal şartlarda gaz hacmi soran soruda "gaz ideal kabul edilecektir" notu var; 22,4 L sorunun içinde verilmez ve başka bir soru onu ele vermez.
 - ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10^23".
+- ✓ `"kod"` kitabın sınavına uyar: TYT'de 9 ve 10, AYT'de 11 ve 12 ile başlar. 9 ve 10. sınıfta ikisi de olur (gaz yasaları 11.2'dir, kutu AYT'yi sayar).
 - ✓ Yargılı şıklar hep aynı sırada: önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü.
 - Sabitler sınavdaki gibi sorunun içinde, ayraçta yazar. Konu etiketi yazılmaz: hangi durağın sorusu olduğunu öğrenci sınavdan sonra tablodan görür.
 - Şık işlem yapmadan elenmesin. 22 g'lık karışımda "32 g" şıkkı boştur.
@@ -145,20 +147,20 @@ Yazarken (✓ = betik denetler):
 
 ## Hazır ünitelerde ne eklenir
 
-3B konuları kitap dalındaki `kitap/gelistirme/uc-boyut/README.md` 8. bölümden alındı.
+3B konuları kitap dalındaki `kitap/gelistirme/uc-boyut/README.md` 8. bölümden alındı. Radar kodu mini sınavın ilk sayfasındaki kutudadır; `ek_kur.py` kendisi yazar.
 
-| Ünite | Durak | Talim düzeni | 3B sayfasının konusu |
-|---|---|---|---|
-| 9/01 Günlük Hayatta Kimya | 5 | tam sayfa | seçilmedi |
-| 9/02 Kimyasal Güvenlik | 5 | tam sayfa | seçilmedi |
+| Ünite | Durak | Talim düzeni | 3B sayfasının konusu | Radar kodu |
+|---|---|---|---|---|
+| 9/01 Günlük Hayatta Kimya | 5 | tam sayfa | seçilmedi | 9.1 |
+| 9/02 Kimyasal Güvenlik | 5 | tam sayfa | seçilmedi | 9.1.4 |
 | 9/03 Atom ve Yapısı | 6 | yarım sayfa | var (s. 8–9: orbitaller, alfa tanecikleri) |
-| 9/04 Periyodik Tablo | 5 | tam sayfa | tablonun üstünde yükselen sütunlar: atom yarıçapı |
-| 9/05 Periyodik Özellikler | 6 | tam sayfa | aynı tabloda iyonlaşma enerjisi, elektronegatiflik |
-| 10/01 Kimyasal Değişimler | 6 | tam sayfa | tepkimeden önce ve sonra moleküller: CH₄ + 2O₂ |
-| 10/02 Mol Kavramı | 5 | tam sayfa | 1 mol ne kadar yer tutar: su, tuz, demir, gaz |
-| 10/03 Stokiyometri | 6 | tam sayfa | sınırlayıcı bileşen kutusu |
-| 10/04 Gazlar | 5 | tam sayfa | gaz kutusu, yarı hacim |
-| 10/05 Çözünme ve Çözünürlük | 6 | tam sayfa | tuzun köşesinden kopan iyon, su kabuğu |
-| 10/06 Derişim Birimleri | 5 | tam sayfa | derişik ve seyreltik kutular |
+| 9/04 Periyodik Tablo | 5 | tam sayfa | tablonun üstünde yükselen sütunlar: atom yarıçapı | 9.2.3 |
+| 9/05 Periyodik Özellikler | 6 | tam sayfa | aynı tabloda iyonlaşma enerjisi, elektronegatiflik | 9.2.3 |
+| 10/01 Kimyasal Değişimler | 6 | tam sayfa | tepkimeden önce ve sonra moleküller: CH₄ + 2O₂ | 10.1.3+10.3.2 |
+| 10/02 Mol Kavramı | 5 | tam sayfa | 1 mol ne kadar yer tutar: su, tuz, demir, gaz | 10.1.2 |
+| 10/03 Stokiyometri | 6 | tam sayfa | sınırlayıcı bileşen kutusu | 10.1.4 |
+| 10/04 Gazlar | 5 | tam sayfa | gaz kutusu, yarı hacim | 11.2 (AYT) |
+| 10/05 Çözünme ve Çözünürlük | 6 | tam sayfa | tuzun köşesinden kopan iyon, su kabuğu | 10.2.1 |
+| 10/06 Derişim Birimleri | 5 | tam sayfa | derişik ve seyreltik kutular | 10.2.1 |
 
 Toplam 60 durak. 9/03 için 6 × 6, ötekiler için 54 × 8 soru: 468 yeni soru. Bu yüzden ünite ünite ilerlenir.
