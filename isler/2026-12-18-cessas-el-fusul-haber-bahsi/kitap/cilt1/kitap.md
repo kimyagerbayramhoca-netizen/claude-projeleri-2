@@ -3534,6 +3534,32 @@ Muhatap sözü rivayetlere getirir: Peygamber {sav}, namazın eksik kılındığ
 
 [^okuma105]: Neşirde "وَأَنَّ (شَهَادَةَ) النِّسَاءِ وَحْدَهُنَّ مَقْبُولَةٌ فِي الْوِلَادَةِ، وَنَحْوِهَا" şeklindedir. Parantez içi muhakkik eklemesidir; asıl nüshada "وَحْدَهُنَّ"den sonra bir de "غَيْرُ" vardır, muhakkik onu çıkarmıştır (III, 101, dn. 1–2). Bu kelimeyle cümle "doğum ve benzeri konularda kabul edilmez" anlamına gelir. Cessâs'ın kastı bu olamaz: Doğumda tek bir kadının şahitliğinin kabul edildiğini söylemişti (III, 70). Kadınların tek başlarına doğuma şahitliğinin câiz olduğunda ilim ehli arasında ihtilaf bulunmadığını da belirtir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, IV, 69). Belki de "غَيْرُ" doğrudur, "مَقْبُولَةٍ"den sonraki bir "إلَّا" düşmüştür; önceki cümle de böyle kurulmuştur ("غَيْرُ مَقْبُولَةٍ، إلَّا مِنْ …"). O takdirde anlam "ancak doğum ve benzeri konularda kabul edilir" olur. "[Ancak]" eki buna ve delilin akışına göre konuldu: Önceki paragrafta haberi kabul edilen üç zümre (köleler, kazf haddi vurulmuş kimseler, tek başlarına kadınlar) burada aynı sırayla şahitlikte sınırlanır.
 
+::: paralel Zülyedeyn Kıssasına Dayanan İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 101–102 (Şâmile neşri, kitap nr. 676)
+وَاحْتَجَّ مَنْ رَدَّ خَبَرَ الْوَاحِدِ، وَقَبِلَ خَبَرَ الِاثْنَيْنِ، بِأَخْبَارٍ لَمْ يَثْبُتْ شَيْءٌ مِنْهَا مِنْ الطَّرِيقِ الَّتِي يَعْتَبِرُهَا قَائِلُ هَذِهِ الْمَقَالَةِ. بَلْ لَا يُمْكِنُهُ حَتَّى إثْبَاتُ خَبَرٍ يَرْوِيهِ اثْنَانِ، عَنْ اثْنَيْنِ، حَتَّى يُبْلِغُوهُ النَّبِيَّ - عَلَيْهِ السَّلَامُ -. فَكَيْفَ يَصِحُّ لَهُ الِاحْتِجَاجُ بِهَا فِي اعْتِبَارِ خَبَرِ الِاثْنَيْنِ؟
+
+مِنْهَا: أَنَّهُ ذَكَرَ قِصَّةَ «ذِي الْيَدَيْنِ حِينَ قَالَ لِلنَّبِيِّ - عَلَيْهِ السَّلَامُ -: أَقَصُرَتْ الصَّلَاةُ أَمْ نَسِيتَ؟ فَقَالَ: كُلُّ ذَلِكَ لَمْ يَكُنْ، ثُمَّ أَقْبَلَ عَلَى أَبِي بَكْرٍ وَعُمَرَ - رَضِيَ اللَّهُ عَنْهُمَا -. فَقَالَ: أَحَقٌّ مَا يَقُولُ ذُو الْيَدَيْنِ؟ فَقَالَا: نَعَمْ» قَالَ: فَلَمَّا لَمْ يَكْتَفِ النَّبِيُّ - عَلَيْهِ السَّلَامُ - بِقَوْلِ ذِي الْيَدَيْنِ وَحْدَهُ - دَلَّ عَلَى أَنَّ خَبَرَهُ لَمْ يُوجِبْ حُكْمًا، وَلَوْ كَانَ يُوجِبُ حُكْمًا لَمَا احْتَاجَ إلَى مَسْأَلَةِ غَيْرِهِ فِي إثْبَاتِ حُكْمِهِ.
+
+فَيُقَالُ لَهُ: إنَّ لِأَخْبَارِ الْآحَادِ عِنْدَنَا شَرَائِطَ فِي قَبُولِهِ.
+
+مِنْهَا: أَنَّ الْمُخْبِرَ إذَا حَكَى شَيْئًا ذَكَرَ أَنَّهُ كَانَ يَحْضُرُهُ جَمَاعَةٌ، ثُمَّ لَمْ تَعْرِفْهُ الْجَمَاعَةُ كَانَ ذَلِكَ عِنْدَنَا مُوجِبًا لِلتَّثَبُّتِ فِي خَبَرِهِ، وَقِصَّةُ ذِي الْيَدَيْنِ مِنْ هَذَا الْقَبِيلِ، فَامْتَنَعَ عِنْدَ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - أَنْ يَخْفَى مَا ذَكَرَهُ عَلَى جَمَاعَةِ الْحَاضِرِينَ، وَيَنْفَرِدَ هُوَ بِمَعْرِفَتِهِ دُونَهُمْ، فَلِذَلِكَ سَأَلَ غَيْرَهُ.
+
+أَلَا تَرَى: أَنَّ رَجُلًا لَوْ قَالَ لِلْإِمَامِ يَوْمَ الْجُمُعَةِ: إنَّك صَلَّيْت رَكْعَةً، لَمْ يَعْرِفْ ذَلِكَ مَنْ خَلْفَهُ مَعَ كَثْرَتِهِمْ، أَنَّهُ لَا يُلْتَفَتُ إلَى خَبَرِهِ، وَكَمَا نَقُولُ فِي رُؤْيَةِ الْهِلَالِ: إنَّهُ لَا يُقْبَلُ قَوْلُ الْوَاحِدِ فِيهِ إذَا لَمْ تَكُنْ بِالسَّمَاءِ عِلَّةٌ، لِأَنَّهُ يَمْتَنِعُ أَنْ لَا يَحْضُرَ جَمَاعَاتٌ كَثِيرَةٌ لِطَلَبِ الْهِلَالِ، فَيَنْفَرِدَ بِرُؤْيَتِهِ وَاحِدٌ دُونَهُمْ، مَعَ تَسَاوِيهِمْ فِي صِحَّةِ الْإِبْصَارِ، وَاتِّفَاقِ هِمَمِهِمْ فِي الطَّلَبِ.
+---
+Haber-i vâhidi reddedip iki kişinin haberini kabul eden kimse, birtakım haberleri delil getirmiştir. Bunların hiçbiri, bu görüşü savunanın şart koştuğu yoldan sabit olmamıştır. Hatta onun, iki kişinin iki kişiden rivayet edip [böylece] Peygamber'e {sav} kadar ulaştırdığı bir haberi bile ispat etmesi mümkün değildir.[^okuma106] O hâlde iki kişinin haberinin şart koşulacağına bunları delil getirmesi nasıl sahih olur?
+
+Bunlardan biri şudur: [Bu kimse] Zülyedeyn kıssasını zikretmiştir. [Zülyedeyn] Peygamber'e {sav} "Namaz mı kısaldı, yoksa unuttun mu?" deyince o "Bunların hiçbiri olmadı" buyurmuş, sonra Ebû Bekir ile Ömer'e {rama} dönüp "Zülyedeyn'in söylediği doğru mu?" diye sormuş, onlar da "Evet" demişlerdir [Buhârî, no. 1227; Müslim, no. 573; Ahmed b. Hanbel, *el-Müsned*, no. 16708; soru ilk ikisinde ashâba, üçüncüsünde Ebû Bekir ile Ömer'e sorulur]. [Bu kimse] dedi ki: Peygamber {sav} yalnız Zülyedeyn'in sözüyle yetinmeyince, bu, onun haberinin bir hüküm gerektirmediğine delâlet etmiştir. Hüküm gerektirseydi, [haberin] hükmünü ispat etmek için başkasına sormaya ihtiyaç duymazdı.
+
+Ona denir ki: Bize göre âhâd haberlerin kabulü için birtakım şartlar vardır.
+
+Bunlardan biri şudur: Haber veren kimse, bir topluluğun hazır bulunduğunu söylediği bir şeyi anlatır da o topluluk bunu bilmezse, bu durum bize göre haberini araştırmayı (tesebbüt) gerektirir. Zülyedeyn kıssası da bu türdendir. Peygamber'e {sav} göre, [Zülyedeyn'in] söylediği şeyin orada bulunan topluluğa gizli kalması ve bunu aralarından yalnız kendisinin bilmesi imkânsızdı; bu yüzden başkasına sordu.
+
+Görmez misin ki bir adam cuma günü imama "Sen [yalnız] bir rekât kıldın" dese, imamın arkasındakiler de kalabalık olmalarına rağmen bunu bilmese, adamın haberine bakılmaz. Hilâlin görülmesi hakkında da böyle deriz: Gökte [görmeye engel] bir sebep yoksa bu konuda tek kişinin sözü kabul edilmez. Çünkü kalabalık toplulukların hilâli aramak için hazır bulunmaması ve görme sağlığında eşit oldukları, arama hususunda himmetleri birleştiği hâlde onu aralarından yalnız bir kişinin görmesi imkânsızdır.[^okuma107]
+:::
+
+[^okuma106]: Neşirde "حَتَّى إثْبَاتُ خَبَرٍ" şeklindedir. Muhakkikin notuna göre asıl nüshada "حَتَّى" yerinde "عِيسَى" yazılıdır (III, 102, dn. 1). *Bize göre* müellifin kelimesi, yazılışı buna çok yakın olan "عَسَى" (belki) de olabilir; Cessâs onu cümle içinde bu anlamda kullanır (III, 9). O takdirde anlam "Hatta belki onun … bir haberi ispat etmesi mümkün değildir" olur; delil değişmez.
+
+[^okuma107]: Tercüme neşirdeki "أَنْ لَا يَحْضُرَ" okuyuşuna göredir (III, 102): Kalabalık toplulukların hilâli aramaya çıkmaması da, çıktıkları hâlde onu yalnız bir kişinin görmesi de imkânsız sayılmıştır. "لَا" fazladan yazılmış da olabilir. O takdirde imkânsız olduğu söylenen tek şey vardır: Topluluklar hazır bulunup hilâli aradığı hâlde onu yalnız bir kişinin görmesi. Cessâs başka bir eserinde aynı delili böyle kurar: Gökte bir sebep yokken kalabalık bir topluluğun hilâli araması, sonra onu içlerinden az sayıda kişinin görüp ötekilerin görmemesi mümkün değildir (Cessâs, *Ahkâmü'l-Kur'ân*, I, 251). Varılan sonuç iki okuyuşta da aynıdır.
+
 == SON KISIM ==
 
 # Kaynakça
