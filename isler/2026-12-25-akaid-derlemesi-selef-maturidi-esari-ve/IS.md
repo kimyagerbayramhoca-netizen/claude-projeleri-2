@@ -53,7 +53,8 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Eser adları transkripsiyonla yazılır (*el-Îmân*, *Kitâbü't-Tevhîd*), metindeki yaygın kelimeler Türkçe yazımıyla (iman, tevhid, akaid).
 - "Claude'un yorumu" kalır, gerekçesiyle tercih eder, nakilden ayrı durur.
 - Uzman onayı olmadan TASLAK işareti kaldırılmaz, kitap basılmaz.
-- Yazı tipi: Türkçe "Kitap Serif" (Source Serif 4'e ḳ harfi eklenmiş hâli), 10 punto, satır aralığı 1,5; Arapça "Scheherazade New"; âyetler KFGQPC Hafs. İkisi de açık lisanslı (OFL). Dosyalar Drive'daki iş klasöründe `yazitipi.zip`; yeni makinede önce `python3 kur.py` çalıştırılır.
+- Boy 16 × 24 cm (`boyut: orta`), kenarlar üst 20,5, alt 25, iç 22, dış 16 mm. Yazı alanı 122 × 194,5 mm: sayfada 35 satır, satırda yaklaşık 65 harf. Kitap 400 sayfayı geçerse iç kenar dıştan alınarak açılır; yazı alanının eni değişmez, satırlar kaymaz.
+- Yazı tipi: Türkçe "Kitap Serif" (Source Serif 4'e ḳ harfi eklenmiş hâli), 10,5 punto, satır aralığı 1,5; Arapça "Scheherazade New"; âyetler KFGQPC Hafs. İkisi de açık lisanslı (OFL). Dosyalar Drive'daki iş klasöründe `yazitipi.zip`; yeni makinede önce `python3 kur.py` çalıştırılır.
 - Skill sürümü: kitap, depodaki `islami-kitap` ve `klasik-tercume` skill'leriyle dizilir (29 Aralık 2026'dan beri ana dalda; dipnot işareti, Arapçanın son satırı ve Arapça yazı tipi seçimi artık skill'in içinde).
 - Yazı tipleri künyede seçilir: `yazi_tipi: "Kitap Serif"`, `arapca_yazi_tipi: "Scheherazade New"`. `ek.css` yalnız bu kitaba özel ayarları taşır: bölünebilen söz kutuları, Arapçanın tam satır genişliği, bölünmeyen tablolar, âyet boyu. `dizgi.py` bu dosyayı skill'e ekler; dizgi hep onunla yapılır.
 
@@ -124,6 +125,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Kitap, `islami-kitap` skill'inin yeni sürümüyle yürür | Kullanıcı: "yeni kitap skill ile birleşebiliyormusun" |
 | 2026-12-29 | Skill'in yeni sürümü ve bu kitabın üç dizgi düzeltmesi ana dala alınır | Kullanıcı: "olur"; yeni oturumlar eski sürümü kullanıyordu |
 | 2026-12-29 | Dipnot sırası ve okunuş kutusu düzeltmesi ana dala alınır (PR #16) | Kullanıcı: "birleştir" |
+| 2026-12-29 | Kitabın boyu 16 × 24 cm, yazı 10,5 punto | Claude ölçerek seçti, kullanıcıya eski boyla yan yana gösterildi: iman 36 yerine 30 sayfa, bölünen kutu 7 yerine 2, sonraki sayfaya kayan dipnot 9 yerine 2. Bedeli yaklaşık %13 daha çok kâğıt |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -146,6 +148,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Kitap yeni skill sürümüne geçirildi. Sayfa düzeni aynı kaldı. Yeni karşılaştırma sayılabilen fark bulmadı; dört ipucuna bakılırken Türkçede düşmüş dört tazim sözü ve bir hasr düzeltildi, iki lügat tanımı açıldı (`Iman_Tam_5.pdf`) | ana oturum |
 | 2026-12-29 | Skill'in yeni sürümü üç dizgi düzeltmesiyle ana dala alındı. İman konusu bu sürümle birebir aynı çıkıyor (44 sayfa); altı başka kitapta 610 sayfanın yalnız üçü değişti, üçü de düzelen satır | ana oturum |
 | 2026-12-29 | Skill düzeltmesi: e-kitap, web ve TXT'de dipnot numaraları okuma sırasına göre verilir, yan yana iki dipnotun arasına virgül konur; yalnız okunuşu olan kutuda kaynağın kaybolması giderildi. Bu kitabın PDF'i aynı kaldı (44 sayfada fark yok). Ana dala alındı (PR #16) | ana oturum |
+| 2026-12-29 | İman konusu 16 × 24 cm dizildi, yedi boy ve punto seçeneği ölçüldü. Basılan metnin eskisiyle harfi harfine aynı olduğu doğrulandı (38 sayfa, iman 30) | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -171,7 +174,9 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [x] 1 Kaynaklar basılı nüshadan doğrulanır
 - [x] 2 Yazı tipi seçimi
 - [x] Yeni skill sürümüne geçiş; sürümün ve üç dizgi düzeltmesinin ana dala alınması
-- [ ] 3 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar; numarasından sonraki sayfaya kayan dipnotlar; Arapçası bir sayfada, tercümesi öbür sayfada kalan kutular; paragrafın son satırında tek kalan kelime ya da hece; Arapça satırdan çağrılan Türkçe dipnotun ters dizilmesi; başlıktaki dipnot numarasının sayfa üstündeki başlığa geçmesi)
+- [x] 3a Boy: 16 × 24 cm seçildi, iman bu boyda dizildi (`Iman_Tam_6.pdf`)
+- [ ] 3b Sayfa sonları: altı boş kalan sayfalar (s. 1, 12, 13, 16, 18, 25), bölünen kutular (s. 17→18, 24→25), kutusundan ayrı kalan giriş cümleleri (s. 2, 8, 12, 13, 20), sonraki sayfaya kayan dipnotlar (s. 3 ve 9). Tek ayar yetmiyor, biri düzelince öbürü artıyor; boşluk kutu aralarına dağıtılarak sayfa altları hizalanacak. Ölçüm aracı: `olcu.py` (Drive'daki iş klasöründe)
+- [ ] 3c Satır sonları: paragrafın son satırında tek kalan kelime ya da hece (25 yer); Arapça satırdan çağrılan Türkçe dipnotun ters dizilmesi; başlıktaki dipnot numarasının sayfa üstündeki başlığa geçmesi; "Lügatçe" başlığının "Kaynakça"dan yukarıda durması
 - [ ] 4 Dil ve üslup okuması (`klasik-tercume/references/turkce-sinamasi.md`'ye göre)
 - [ ] 5 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
 - [ ] 6 Hoca okuması
