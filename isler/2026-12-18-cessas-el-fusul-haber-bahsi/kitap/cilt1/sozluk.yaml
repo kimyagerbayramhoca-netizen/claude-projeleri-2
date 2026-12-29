@@ -68,6 +68,15 @@ terimler:
     tanim: 'Usûlde "âm" (umûmî lafız); "el-âmmî" ise âlim olmayan kişi (âmmî).'
     tur: terim
 # Mekanik karşılaştırmanın (tahlil) bakılıp doğru bulunan ipuçları (2026-12-24). Kelimeler metinde durdukça yeniden sorulmaz.
+izah_bicimleri:   # aynı kelimenin metinde geçen öteki biçimleri; yalnız izah sınamasında sayılır
+  باطل: [بطلان]
+  شرط: [شرائط, شريطه]
+  فرض: [فروض, فرائض]
+  معجزه: [معجزات]
+  حرام: [تحريم]
+  مباح: [اباحه]
+  فاسد: [فساد]
+  تواتر: [متواتر, يتواتر, ليتواتر]
 karsilastirma_tamam:
   - olumsuzluk: "çokluğu herkesçe bilinen benzeri şeyler"          # مما لا يخفى كثرة
   - niceleme: "temyiz gücü olanla olmayan bu konuda ayrılmaz"       # سائر الناس: "insanlardan"
