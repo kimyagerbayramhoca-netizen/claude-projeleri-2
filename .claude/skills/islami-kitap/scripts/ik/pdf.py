@@ -198,13 +198,17 @@ class HtmlYazar:
             ek = dn if (i == son_tr and not kaynak_kutuda) else ""
             return f'<p class="{sinif}">{self.ic(metin)}{ek}</p>'
 
+        def okunus_p(i, metin, sinif="okunus"):
+            ek = dn if (i == son_tr and not kaynak_kutuda) else ""  # tercümesi yoksa kaynak okunuşa bağlanır
+            return f'<p class="{sinif}"><span class="etk">Okunuşu: </span>{self.ic(metin)}{ek}</p>'
+
         if tur == "ayet":
             ar, yazi = b.get("arapca") or ("", "qpc")
             sinif = "kuran" + ("" if yazi == "qpc" else " amq")
             parcalar.append(f'<p class="{sinif}" lang="ar" dir="rtl"><span class="ayr">﴿</span>{E(ar)}<span class="ayr">﴾</span></p>')
             for i, o in enumerate(og):
                 if o[0] == "okunus":
-                    parcalar.append(f'<p class="okunus ayet-okunus"><span class="etk">Okunuşu: </span>{self.ic(o[1])}</p>')
+                    parcalar.append(okunus_p(i, o[1], "okunus ayet-okunus"))
                 elif o[0] == "tr":
                     metin = o[1]
                     if not metin.lstrip().startswith(('"', "“")):
@@ -245,7 +249,7 @@ class HtmlYazar:
                 if o[0] == "ar":
                     parcalar.append(f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(o[1], self.SON_BAGLI)}</p>')
                 elif o[0] == "okunus":
-                    parcalar.append(f'<p class="okunus"><span class="etk">Okunuşu: </span>{self.ic(o[1])}</p>')
+                    parcalar.append(okunus_p(i, o[1]))
                 elif o[0] == "tr":
                     if tur == "dua" and any(x[0] == "okunus" for x in og):
                         metin = o[1]

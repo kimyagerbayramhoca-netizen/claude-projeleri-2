@@ -39,13 +39,18 @@ def _xhtml(s: str) -> str:
     return s.replace("&nbsp;", "&#160;")
 
 
+DN_YERI = re.compile(r"<!--dn(\d+)-->")  # dipnotun gövdedeki yeri; numarası dosya bitince okuma sırasına göre verilir
+DN_YAN_YANA = re.compile(r"(<!--dn\d+-->)(?=<!--dn\d+-->)")
+
+
 class EpubYazar(HtmlYazar):
     SON_BAGLI = False
+    EPUB_TURU = ' epub:type="{}"'  # web çıktısında boş
 
     def __init__(self, k, yt, d):
         super().__init__(k, yt, d)
         self.dn_no = 0
-        self.bekleyen = []        # dosya sonuna yazılacak dipnotlar
+        self.bekleyen = []        # dosyanın dipnotları: [(tür, HTML), …]
         self.resimler = {}        # kaynak yol → OEBPS içindeki ad
         self.dz_dosya = {}        # dizin işareti → dosya adı
 
@@ -54,17 +59,11 @@ class EpubYazar(HtmlYazar):
         if not paralar or fid in self.kullanilan_dn:
             return ""
         self.kullanilan_dn.add(fid)
-        self.dn_no += 1
-        n = self.dn_no
-        ic = []
-        for j, (tur, metin) in enumerate(paralar):
-            no = f'<a class="dn-geri" href="#dnr{n}">{n}.</a> ' if j == 0 else ""
-            if tur == "ar":
-                ic.append(f'<p class="dn-ar" lang="ar" dir="rtl">{no}{self.ic(metin)}</p>')
-            else:
-                ic.append(f"<p>{no}{self.ic(metin)}</p>")
-        self.bekleyen.append(f'<aside epub:type="footnote" id="dn{n}" class="dipnot">{"".join(ic)}</aside>')
-        return f'<a epub:type="noteref" href="#dn{n}" id="dnr{n}" class="dnref">{n}</a>'
+        self.bekleyen.append([(tur, self.ic(metin)) for tur, metin in paralar])
+        return f"<!--dn{len(self.bekleyen) - 1}-->"
+
+    def dn_kimlik(self, n):
+        return str(n)
 
     def blok(self, b):
         if b["tur"] == "resim":
@@ -82,18 +81,36 @@ class EpubYazar(HtmlYazar):
         yazi = self.ic(aciklama) if aciklama and aciklama != "Tilâvet" else "Tilâveti dinle"
         return f'<p class="baglanti"><a href="{E(adres)}">{yazi} ↗</a></p>'
 
-    def dosya_bitir(self, dosya):
-        """Dosyaya ait dipnotları döndürür; dizin işaretlerini bu dosyaya bağlar; dipnot sayacını yeniler."""
+    def dosya_bitir(self, dosya, govde):
+        """Dipnotlara gövdedeki sıraya göre numara verir, notları gövdenin sonuna ekler ve sonucu döndürür; dizin
+        işaretlerini bu dosyaya bağlar; dipnot sayacını yeniler."""
         for aidler in self.dizin.values():
             for aid in aidler:
                 self.dz_dosya.setdefault(aid, dosya)
-        notlar = ""
-        if self.bekleyen:
-            notlar = '<section class="notlar" epub:type="footnotes"><hr/>' + "".join(self.bekleyen) + "</section>"
+        sirali, epub_turu = [], self.EPUB_TURU.format
+
+        def isaret(m):
+            sirali.append(self.bekleyen[int(m[1])])
+            n = self.dn_no + len(sirali)
+            kid = self.dn_kimlik(n)
+            return f'<a{epub_turu("noteref")} href="#dn{kid}" id="dnr{kid}" class="dnref">{n}</a>'
+
+        # yan yana iki işaret "56" gibi tek sayı görünmesin: "5,6"
+        govde = DN_YERI.sub(isaret, DN_YAN_YANA.sub(r'\1<span class="dn-ara">,</span>', govde))
+        notlar = []
+        for n, paralar in enumerate(sirali, self.dn_no + 1):
+            kid = self.dn_kimlik(n)
+            ic = []
+            for j, (tur, metin) in enumerate(paralar):
+                no = f'<a class="dn-geri" href="#dnr{kid}">{n}.</a> ' if j == 0 else ""
+                sinif = ' class="dn-ar" lang="ar" dir="rtl"' if tur == "ar" else ""
+                ic.append(f"<p{sinif}>{no}{metin}</p>")
+            notlar.append(f'<aside{epub_turu("footnote")} id="dn{kid}" class="dipnot">{DN_YERI.sub(isaret, "".join(ic))}</aside>')
+        if notlar:
+            govde += f'<section class="notlar"{epub_turu("footnotes")}><hr/>{"".join(notlar)}</section>'
         self.bekleyen = []
-        if str(self.k.meta.get("dipnot_numara")) != "surekli":
-            self.dn_no = 0
-        return notlar
+        self.dn_no = self.dn_no + len(sirali) if str(self.k.meta.get("dipnot_numara")) == "surekli" else 0
+        return govde
 
 
 def _kapak_resmi(k, yt, hedef: Path):
@@ -153,8 +170,7 @@ def uret(k, hedef: Path):
     toc = []        # (seviye, başlık, href)
 
     def ekle(ad, baslik, govde, sinif=""):
-        notlar_html = y.dosya_bitir(ad)
-        dosyalar.append((ad, baslik, govde + notlar_html, sinif))
+        dosyalar.append((ad, baslik, y.dosya_bitir(ad, govde), sinif))
 
     baslik = tipografi(m["baslik"])
     if k.acilis and m["acilis_yeri"] == "ilk":

@@ -18,6 +18,7 @@ h3 { font-size: 1em; font-weight: bold; font-style: italic; margin: 1.2em 0 0.4e
 
 /* Dipnotlar */
 a.dnref { font-size: 0.7em; vertical-align: super; line-height: 0; padding-left: 0.05em; }
+.dn-ara { font-size: 0.7em; vertical-align: super; line-height: 0; } /* yan yana iki dipnot: 5,6 */
 section.notlar { margin-top: 2em; font-size: 0.85em; line-height: 1.4; }
 section.notlar hr { width: 30%; margin: 0 0 0.6em 0; border: 0; border-top: 1px solid #888; }
 aside.dipnot p { text-indent: 0; margin: 0 0 0.35em; }
