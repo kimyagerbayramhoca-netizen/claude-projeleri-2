@@ -920,9 +920,7 @@ class WordYazar:
         for an in ("adres", "iletisim"):
             if m[an]:
                 out.append((m[an], False, False))
-        telif = m["telif"] or (f"© {m['yayinevi'] or m['hazirlayan'] or m['cevirmen'] or m['yazar']}, {m['yil']}. Bu kitabın bütün yayın hakları saklıdır. "
-                               "Kaynak gösterilerek yapılacak kısa alıntılar dışında yayıncının izni olmaksızın "
-                               "hiçbir yolla çoğaltılamaz." if (m["yayinevi"] or m["yazar"]) else "")
+        telif = kaynakmod.telif_metni(m)
         if telif:
             out.append((tipografi(telif), False, True))
         return out

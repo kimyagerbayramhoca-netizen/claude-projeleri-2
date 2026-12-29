@@ -299,9 +299,7 @@ class HtmlYazar:
             ekle("", m["adres"])
         if m["iletisim"]:
             ekle("", m["iletisim"])
-        telif = m["telif"] or (f"© {m['yayinevi'] or m['hazirlayan'] or m['cevirmen'] or m['yazar']}, {m['yil']}. Bu kitabın bütün yayın hakları saklıdır. "
-                               "Kaynak gösterilerek yapılacak kısa alıntılar dışında yayıncının izni olmaksızın "
-                               "hiçbir yolla çoğaltılamaz." if (m["yayinevi"] or m["yazar"]) else "")
+        telif = kaynakmod.telif_metni(m)
         if telif:
             sat.append(f'<p class="telif">{E(tipografi(telif))}</p>')
         return f'<section class="ozel kunye"><div class="dikey alt-hiza">{"".join(sat)}</div></section>'

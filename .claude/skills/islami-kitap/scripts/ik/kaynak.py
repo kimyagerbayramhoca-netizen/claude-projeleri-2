@@ -48,6 +48,17 @@ DIPNOT_CAGRI = re.compile(r"\[\^([^\]\s]+)\]")
 INLINE_AYET = re.compile(r"\{ayet:([^}|]+)(?:\|([^}]*))?\}")
 
 
+def telif_metni(m):
+    """Künyenin telif satırı: yazılmışsa o, yoksa standart metin. Boş bırakılan yılın virgülü basılmaz."""
+    if m["telif"]:
+        return m["telif"]
+    if not (m["yayinevi"] or m["yazar"]):
+        return ""
+    kim = ", ".join(str(x) for x in (m["yayinevi"] or m["hazirlayan"] or m["cevirmen"] or m["yazar"], m["yil"]) if x)
+    return (f"© {kim}{'' if kim.endswith('.') else '.'} Bu kitabın bütün yayın hakları saklıdır. Kaynak gösterilerek "
+            "yapılacak kısa alıntılar dışında yayıncının izni olmaksızın hiçbir yolla çoğaltılamaz.")
+
+
 def arapca_mi(metin: str) -> bool:
     """Harflerinin %60'ından çoğu Arapça olan paragraf Arapçadır (sağdan sola dizilir). Uzun Arapça alıntı taşıyan ama
     Türkçe cümleyle başlayan paragraf (okuma dipnotu gibi) Arapça sayılmaz."""

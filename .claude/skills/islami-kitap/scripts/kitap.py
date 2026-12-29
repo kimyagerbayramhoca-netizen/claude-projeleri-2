@@ -6,6 +6,7 @@ Kullanım:
   python3 -I kitap.py yeni <klasör>                 # örnek kitap.md ile yeni çalışma klasörü
   python3 -I kitap.py denetle <kitap.md>            # yalnızca denetim (âyetleri de çözer)
   python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--kitapcik] [--onizleme] [--zorla]
+  python3 -I kitap.py dene <kitap.md> [--sayfa 392-397] [--hepsi]  # bitmiş çıktıları açıp dener, değişen sayfaları resme dizer
   python3 -I kitap.py kapak <kitap.md> [--sayfa N]  # dış kapak (ön + sırt + arka, kesim paylı)
   python3 -I kitap.py sesli <kitap.md> [--ses dfki] [--kari alafasy]  # sesli kitap (M4B + MP3)
   python3 -I kitap.py web <kitap.md>                # etkileşimli web kitap (cikti/web/index.html)
@@ -24,7 +25,7 @@ from pathlib import Path
 BURASI = Path(__file__).resolve().parent
 sys.path.insert(0, str(BURASI))
 
-from ik import denetim, kaynak  # noqa: E402
+from ik import dene, denetim, kaynak  # noqa: E402
 
 SKILL = BURASI.parent
 
@@ -46,6 +47,10 @@ def yaz_bulgular(k, ek=None):
     for u in k.uyarilar + bulgular:
         print(f"  • {u}")
     return len(k.hatalar)
+
+
+def hatirlat(yol):
+    print(f"\nGetirmeden önce: kitap.py dene {yol.name}  (aç, dene, hata varsa düzelt, sonra getir)")
 
 
 def komut_yeni(a):
@@ -102,6 +107,7 @@ def onizleme(pdf: Path, klasor: Path, sayfalar):
 def komut_yap(a):
     t0 = time.time()
     yol = Path(a.kitap).resolve()
+    iz = dene.kaynak_izi(yol)
     k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
     print(f"Denetim: {yol.name}")
     n = yaz_bulgular(k)
@@ -166,8 +172,10 @@ def komut_yap(a):
         ozet.append(f"Kapak: {hedef}  (sırt {bilgi['sirt']:.1f} mm, açık ölçü {bilgi['gen']:.1f}×{bilgi['yuk']:.1f} mm kesim payı dahil)")
         for nt in bilgi["notlar"]:
             ozet.append(f"       not: {nt}")
+    dene.kaydet(cikti, [f for f in cikti.glob(ad + "*") if f.is_file() and f.stat().st_mtime >= t0 - 1], iz)
     print("\n" + "\n".join(ozet))
     print(f"\nSüre: {time.time() - t0:.1f} sn")
+    hatirlat(yol)
     return 0
 
 
@@ -176,6 +184,7 @@ def komut_sesli(a):
     from ik import sesli
     t0 = time.time()
     yol = Path(a.kitap).resolve()
+    iz = dene.kaynak_izi(yol)
     k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
     n = yaz_bulgular(k)
     if n and not a.zorla:
@@ -194,6 +203,8 @@ def komut_sesli(a):
     for nt in b["notlar"]:
         print(f"       not: {nt}")
     print(f"\nSüre: {time.time() - t0:.1f} sn")
+    dene.kaydet(cikti, [hedef], iz)
+    hatirlat(yol)
     return 0
 
 
@@ -202,6 +213,7 @@ def komut_web(a):
     from ik import web
     t0 = time.time()
     yol = Path(a.kitap).resolve()
+    iz = dene.kaynak_izi(yol)
     k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
     n = yaz_bulgular(k)
     if n and not a.zorla:
@@ -217,12 +229,34 @@ def komut_web(a):
         print(f"       not: {nt}")
     print("       index.html tek başına açılır; ses için ses/ klasörüyle birlikte taşıyın ya da yayımlayın.")
     print(f"\nSüre: {time.time() - t0:.1f} sn")
+    dene.kaydet(cikti, [Path(b["dosya"])], iz)
+    hatirlat(yol)
     return 0
+
+
+def komut_dene(a):
+    """Önce aç, kendin dene, hata varsa düzelt, sonra getir: ilk iki adımın mekanik kısmı."""
+    t0 = time.time()
+    yol = Path(a.kitap).resolve()
+    secili = []
+    for p in (a.sayfa or "").replace("–", "-").split(","):
+        if p.strip():
+            bas, _, son = p.partition("-")
+            secili += range(int(bas), int(son or bas) + 1)
+    k = kaynak.oku(yol, cevrimdisi=True)
+    r = dene.dene(k, yol, dosya_adi(k), secili, a.hepsi)
+    print("\n".join(r.satirlar))
+    if r.resimler:
+        print("\nŞimdi aç ve bak:\n" + "\n".join(f"  {f}" for f in r.resimler))
+    print(f"\n{'✗ ' + str(r.hata) + ' hata: düzelt, yeniden üret, yeniden dene' if r.hata else '✓ mekanik hata yok; resimlere bakmadan getirme'}"
+          f"  ({time.time() - t0:.0f} sn)")
+    return 1 if r.hata else 0
 
 
 def komut_kapak(a):
     from ik import kapak
     yol = Path(a.kitap).resolve()
+    iz = dene.kaynak_izi(yol)
     k = kaynak.oku(yol, cevrimdisi=a.cevrimdisi)
     cikti = yol.parent / "cikti"
     cikti.mkdir(exist_ok=True)
@@ -241,6 +275,7 @@ def komut_kapak(a):
                 sayfa = int(m.group(1)) if m else None
     hedef = cikti / f"{dosya_adi(k)}_kapak.pdf"
     bilgi = kapak.uret(k, hedef, sayfa)
+    dene.kaydet(cikti, [hedef], iz)
     print(f"Kapak: {hedef}  (sırt {bilgi['sirt']:.1f} mm; açık ölçü {bilgi['gen']:.1f}×{bilgi['yuk']:.1f} mm)")
     for nt in bilgi["notlar"]:
         print(f"  not: {nt}")
@@ -254,7 +289,7 @@ def komut_kontrol(a):
     import subprocess
     eksik = []
     for modul, paket in (("weasyprint", "weasyprint"), ("docx", "python-docx"), ("pyphen", "pyphen"),
-                         ("yaml", "pyyaml"), ("PIL", "pillow"), ("fontTools", "fonttools"), ("segno", "segno")):
+                         ("yaml", "pyyaml"), ("PIL", "pillow"), ("pypdf", "pypdf"), ("fontTools", "fonttools"), ("segno", "segno")):
         try:
             importlib.import_module(modul)
         except ImportError:
@@ -414,6 +449,11 @@ def main():
     b.add_argument("--zorla", action="store_true")
     b.add_argument("--cevrimdisi", action="store_true")
     b.set_defaults(f=komut_yap)
+    dn = alt.add_parser("dene", help="bitmiş çıktıları okuyucu gibi açıp dener; değişen sayfaları resme dizer")
+    dn.add_argument("kitap")
+    dn.add_argument("--sayfa", help="yalnız bu PDF sayfalarına yakından bak: 392-397 ya da 12,40-43")
+    dn.add_argument("--hepsi", action="store_true", help="değişeni değil, bütün sayfaları resme diz")
+    dn.set_defaults(f=komut_dene)
     c = alt.add_parser("kapak")
     c.add_argument("kitap")
     c.add_argument("--sayfa", type=int)
