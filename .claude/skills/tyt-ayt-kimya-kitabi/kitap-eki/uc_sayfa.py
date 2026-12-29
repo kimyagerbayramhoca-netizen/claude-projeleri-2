@@ -34,7 +34,8 @@ uc_sayfa.json: {"12": {"baslik": "1 mol <em>ne kadar yer</em> tutar?", "giris", 
              hesap yerine "dayanak": [sayfa, "o sayfadaki söz"] (talim.py'de anlatılır)
   Tablo hücresi: "metin" · {"deger": "7,1 cm³", "hesap": "mol_hacmi('demir')"} · {"bos": "1,9", "birim": "cm", "hesap": …} (öğrenci
   ölçüp yazar). Metindeki sayılar "denetim": [["28 cm", "mol_kenari('gaz')"], …] ile hesaba bağlanır: sayı o kartta geçmeli
-  ve ifadenin aynı basamağa yuvarlanmışı olmalı. İfadelerde NA, M, mk("CO2") ve uc_cisim'in adları (GAZ_L, TOP_CM …) geçer.
+  ve ifadenin aynı basamağa yuvarlanmışı olmalı. İfadelerde NA, M, mk("CO2") ve uc_cisim'in adları (GAZ_L, TOP_CM …) geçer;
+  say("hid-na", "O") resimdeki O atomlarını sayar (6 su molekülü). Yalnız "6" yazmak hesap değildir, denetim kabul etmez.
 """
 import json
 import math
@@ -200,7 +201,7 @@ def on_yuz_olc(png, bilgi, x_cm):
 def denetle(dogrula_dosyasi, html=None):
     """Bütün 3B sayfalarını denetler; dogrula_ortak.kontrol satırları yazar."""
     from dogrula_ortak import kontrol
-    from talim import _esit_mi, _esitlikler, bilgi_denetle, hesap_alani
+    from talim import _esit_mi, _esitlikler, bilgi_denetle, bos_hesap, hesap_alani
     from sayfa_duzeni import basili
     alan = {k: getattr(uc_cisim, k) for k in dir(uc_cisim) if k[0] != "_"}
     alan.update(hesap_alani(), pi=math.pi)
@@ -210,8 +211,15 @@ def denetle(dogrula_dosyasi, html=None):
     with open(os.path.join(gorsel, "uc-boyut.json"), encoding="utf-8") as fp:
         bilgi = json.load(fp)
     uc_cisim.bagla()
+    try:
+        import sahneler_unite                 # ünitenin kendi 3B sahneleri
+        moduller = (sahneler_unite, uc_cisim)
+    except ImportError:
+        moduller = (uc_cisim,)
     for no, v in oku(uretec).items():
         t = f"3B s.{basili(html).get(int(no), no)}"
+        kur = lambda ad, v=v: UB.yapi_kur(UB.tanim({"ad": ad, **{k: x for k, x in v["resimler"][ad].items() if k != "gercek"}}), moduller)
+        alan["say"] = lambda ad, el, kur=kur: sum(k["el"] == el for k in kur(ad).kure)
         kullanilan = [k["resim"] for k in kartlar(v) if k["tur"] == "uc"]
         kontrol(f"{t}: her resim bir kartta {kullanilan}", sorted(kullanilan) == sorted(v["resimler"]))
         hap = sum(k["tur"] in HAP for k in kartlar(v))
@@ -222,7 +230,7 @@ def denetle(dogrula_dosyasi, html=None):
             kontrol(f"{t}: {ad} ayrıklığı {b['ayriklik_mm']:.2f} ≤ {AYRIKLIK_UST} mm", b["ayriklik_mm"] <= AYRIKLIK_UST + 1e-6)
             kontrol(f"{t}: {ad} çerçevesine sığıyor (taşma {b['tasma_mm']} mm)", b["tasma_mm"] == 0)
             if r.get("gercek"):
-                y = UB.yapi_kur(UB.tanim({"ad": ad, **{k: x for k, x in r.items() if k != "gercek"}}), (uc_cisim,))
+                y = kur(ad)
                 kontrol(f"{t}: {ad} gerçek boyda (1 cm = 10 mm)", y.birim == "cm" and b["mm_birim"] == 10)
                 for q in y.kutu:
                     x = q["p"][0] + q["w"][0] + q["u"][0] / 2
@@ -230,7 +238,7 @@ def denetle(dogrula_dosyasi, html=None):
                     kontrol(f"{t}: basılan küpün boyu {olcu:.1f} mm, olması gereken {kenar:.1f} mm", abs(olcu - kenar) <= GERCEK_PAY)
         for k in kartlar(v):
             for metin, ifade in k.get("denetim", []):
-                kontrol(f"{t}: “{metin}” = {ifade} ({h(ifade):.6g})", metin in _duz_metin(k) and ayni_sayi(metin, h(ifade)))
+                kontrol(f"{t}: “{metin}” = {ifade} ({h(ifade):.6g})", not bos_hesap(ifade) and metin in _duz_metin(k) and ayni_sayi(metin, h(ifade)))
             for e in _esitlikler(_duz_metin(k)):
                 kontrol(f"{t}: işlem “{e}”", _esit_mi(e))
             for c in (c for r in k.get("tablo", {}).get("satirlar", []) for c in r if isinstance(c, dict)):

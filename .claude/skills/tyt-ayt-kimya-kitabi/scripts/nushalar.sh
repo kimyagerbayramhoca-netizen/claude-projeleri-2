@@ -26,6 +26,8 @@ bak() { # ad, günlük, aranan satır: yoksa kusurdur
 bak "öğrenci: taşma" ogrenci "^Taşma yok"; bak "öğrenci: yerleşim" ogrenci "^yerleşim temiz"
 bak "öğretmen: taşma" ogretmen "taşma yok"; bak "öğretmen: yerleşim" ogretmen "^yerleşim temiz"
 bak "siyah beyaz: yerleşim" siyah-beyaz "^yerleşim temiz"; bak "hesaplar: $(grep -c '^OK' "$G/dogrula.log") denetim" dogrula "SONUÇ: hepsi doğru"
+ELLE=$(grep -c '^ELLE' "$G/dogrula.log"); [ "$ELLE" = 0 ] || echo "bak    $ELLE sözlü bilgi hesapla değil sayfadaki sözle bağlandı; doğruluğunu danışmana sor (gunluk/dogrula.log, ELLE satırları)"
+grep "BİLGİ:" "$G/dogrula.log" | cut -c1-300 | sed 's/^ *BİLGİ:/bak   /'
 cp "$KOK.pdf" "$C/$AD.pdf"; cp "$KOK-ogretmen.pdf" "$C/$AD-ogretmen.pdf"; cp "$KOK-fotokopi.pdf" "$C/$AD-siyah-beyaz.pdf"
 BASLIK=$(sed -n 's#.*<title>\(.*\)</title>.*#\1#p' unite.html | head -1)
 python3 "$S/baskiya_hazirla.py" "$KOK-baski.pdf" -o "$C/$AD-matbaa-cmyk.pdf" --baslik "${BASLIK:-$AD}" --kagit "$KAGIT" > "$G/cmyk.log" 2>&1 || { KUSUR=2; echo "KUSUR  CMYK → $G/cmyk.log"; tail -4 "$G/cmyk.log"; }

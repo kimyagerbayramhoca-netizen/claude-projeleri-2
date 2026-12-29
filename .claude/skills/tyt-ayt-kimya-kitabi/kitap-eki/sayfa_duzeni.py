@@ -86,8 +86,37 @@ def notlar(u):
             '<svg class="not-pamuk" viewBox="0 0 140 160"><use href="#pamuk-kitap"/></svg></div>')
 
 
+NOKTA = {"d": 2.6, "hul": 2.6, "yan": 2.2, "kale": 3.4}                       # üst şeritteki işaretlerin eni (mm); araları 1,25
+
+
+def serit(u):
+    """Üst şerit: uzun yer adında ("Pamukkale–Afyon yolu · 6. durak · Afyon çarşısı") akçe kutusu ve çubuğu sayfanın sağından taşıp
+    kesiliyordu. Sığmayan sayfada rota adı yazılmaz, yer adı kalır. bagla(u) çağırır; tek tek yazılan ünitede serit(u) yalnız çağrılır."""
+    from cizim.katla import genislik
+    from kur_ortak import tr_buyuk
+    with open(os.path.join(u.uretec, "sablon.html"), encoding="utf-8") as fp:
+        s = fp.read()
+    kural = lambda kalip, yoksa: float((re.search(kalip, s) or [0, yoksa])[1])                    # ünitenin stili çubuğu ya da araları daraltmış olabilir
+    cubuk, ara = kural(r"\.hud \.akce \.bar \{[^}]*?width: ([\d.]+)mm", 16), kural(r"\.hud \{[^}]*?gap: ([\d.]+)mm", 4)
+    en = lambda x, boy, font, aralik: genislik(tr_buyuk(x), boy, font) + len(x) * aralik * boy
+    pt = 25.4 / 72
+    logo, akce = 6.6 + en(u.sinif_adi, 9.6 * pt, "baloo", .02), 38.0 + cubuk
+    nokta = sum(NOKTA[t] for t in u.hud_noktalar) + 1.25 * (len(u.hud_noktalar) - 1)
+    bos = 188 - 3 * ara - logo - nokta - akce + 7                               # sağdaki 11 mm'lik payın 7'si kullanılabilir: kesime 4 mm kalır
+    asil, rota = u.hud, f"{u.hud_rota} · "
+
+    def hud(no, tur=""):
+        h = asil(no, tur)
+        m = re.search(r'<span class="yer">(.*?)</span><span class="noktalar">', h)
+        if tur or not m or en(_html.unescape(re.sub(r"<[^>]+>", "", m.group(1))), 7.6 * pt, "nunito9", .07) <= bos:
+            return h
+        return h.replace(f'<span class="yer">{rota}', '<span class="yer">', 1)
+
+    u.yer_tutucu("hud", hud)
+
+
 def bagla(u):
-    """Basılan numarayı şablondaki sıradan verir; {{notlar}} ve {{notlar-stil}} yer tutucularını ekler (u: kur_ortak.Unite)."""
+    """Basılan numarayı şablondaki sıradan verir, üst şeridi sığdırır; {{notlar}} ve {{notlar-stil}} yer tutucularını ekler (u: kur_ortak.Unite)."""
     with open(os.path.join(u.uretec, "sablon.html"), encoding="utf-8") as fp:
         kimlik = [int(n) for n in re.findall(r'<section class="sayfa s(\d+)\b', fp.read())]
     iki = sorted({n for n in kimlik if kimlik.count(n) > 1})
@@ -108,37 +137,35 @@ def bagla(u):
         for a, b in zip(kimlik, kimlik[1:]):
             if deger[b] < deger[a] and (ad[0] == "a" or deger[b] >= 0):
                 u._uyar(f"{ad} geri gidiyor: s{a} {deger[a]} → s{b} {deger[b]} (kur.py)")
+    serit(u)
     u.yer_tutucu("notlar", lambda: notlar(u))
     u.yer_tutucu("notlar-stil", lambda: f"<style>{STIL}</style>")
     return sira
 
 
 # ------------------------------------------------------------------ denetim
-def aralik(n):
-    """[7, 8, 9, 12] → "7–9, 12" """
-    o = []
-    for x in sorted(n):
-        if o and x == o[-1][1] + 1:
-            o[-1][1] = x
-        else:
-            o.append([x, x])
-    return ", ".join(str(a) if a == b else f"{a}–{b}" for a, b in o)
+def _yer(sayfa):
+    """Üst şeritteki yer adı, "1/2" gibi bölüm yazısı olmadan: aynı yerdeki iki sayfa birlikte okunur."""
+    m = re.search(r'<span class="yer">(.*?)</span>', sayfa, re.S)
+    return re.sub(r"[ ·]*\d/\d", "", sade(m.group(1))) if m else sayfa
 
 
 def denetle(html):
-    """Basılan numaralar 1'den başlayıp atlamadan gidiyor mu; sayfa göndermeleri doğru mu? Sağı solu değişen sayfaları yazar."""
+    """Basılan numaralar atlamadan gidiyor mu, ünitenin sayfaları eski sırasında mı? Karşı karşıya olup ayrılan sayfaları yazar."""
     from dogrula_ortak import kontrol
     if not html:
         return {}
     b, s = basili(html), sayfalar(html)
     no = list(b.values())
     kontrol(f"sayfa düzeni: {len(no)} sayfa, numaralar {no[0]}–{no[-1]} atlamadan", no == list(range(no[0], no[0] + len(no))))
-    kendi = [n for n in b if not ek_mi(s[n])]
+    kimlik = list(b)
+    kendi = [n for n in kimlik if not ek_mi(s[n])]
     kontrol(f"sayfa düzeni: ünitenin kendi {len(kendi)} sayfası eski sırasında", kendi == sorted(kendi))
-    donen = [b[n] for n in kendi if (b[n] - n) % 2]
-    if donen:
-        print(f"     BİLGİ: sağı solu değişen sayfalar (basılan numara) {aralik(donen)}. Karşılıklı durması gereken iki sayfa ayrıldıysa "
-              "önlerine bir 3B ya da Notlar sayfası daha ekle.")
+    ayri = [f"s.{b[n]} ve s.{b[m]}" for n, m in zip(kimlik, kimlik[1:])
+            if m == n + 1 and n % 2 == 0 and b[n] % 2 and n in kendi and m in kendi and _yer(s[n]) == _yer(s[m])]
+    if ayri:
+        print(f"     BİLGİ: birlikte okunan iki sayfa eskiden karşı karşıyaydı, şimdi sayfa çevirmek gerekiyor: {', '.join(ayri)}. "
+              "Önlerine tek bir sayfa ekle ya da araya giren tek sayfayı ünitenin sonuna al.")
     return b
 
 

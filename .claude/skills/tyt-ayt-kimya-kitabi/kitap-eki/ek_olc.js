@@ -4,6 +4,7 @@
 //             3) ters yazılı kutunun yazısı kutuya sığsın  4) resim, çözüm alanına ve şıklara değmesin; çözüm alanı en az 10 mm kalsın
 //             5) kart çarkın disklerine girmesin (makas payı)  6) radar satırı kutusundan taşmasın
 //             7) "ogretmen" kipinde sağ üstteki kırmızı nüsha şeridi hiçbir yazının üstüne binmesin
+//             8) uzun yer adı üst şeridi (akçe kutusu ve çubuğu) sayfanın sağından taşırmasın
 // Sorun yoksa "yerleşim temiz" yazar; varsa çıkış kodu 2.
 const { chromium } = require('playwright');
 const path = require('path');
@@ -28,6 +29,8 @@ const path = require('path');
         if (kart[a].contains(kart[b]) || kart[b].contains(kart[a])) continue;
         if (biner(kutu(kart[a], s), kutu(kart[b], s))) out.push(e + `üst üste: ${ad(kart[a])} ↔ ${ad(kart[b])}`);
       }
+      const hud = s.querySelector(':scope > header.hud'), sag = hud ? Math.max(...[...hud.querySelectorAll('*')].map(x => kutu(x, s).x1)) : 0;
+      if (sag > W - 3) out.push(e + `üst şerit ${sag > W ? `sayfadan ${(sag - W).toFixed(1)} mm taşıyor` : `kesime ${(W - sag).toFixed(1)} mm`}: "${(hud.querySelector('.yer') || hud).textContent.trim()}" (sayfa_duzeni.serit)`);
       kart.forEach(k => { const c = kutu(k, s); if (c.y1 > ALT) out.push(e + `altbilgiye biniyor: ${ad(k)} ${c.y1.toFixed(1)} > ${ALT} mm`); });
       s.querySelectorAll('.tl-soru').forEach(k => {
         const c = kutu(k, s), alan = k.querySelector('.tl-alan'), g = k.querySelector('.tl-resim.sag');
