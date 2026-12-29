@@ -560,6 +560,43 @@ Baskının 102. ve 103. sayfasının bu bloğa düşen kısmı görüntüden oku
 
 **İzah için kayıt.** Cessâs'ın hangi zekât mektubunu kastettiği kesin değildir: Peygamber'in {sav} kılıcına bağlanan mektup da olabilir (Ebû Dâvûd, no. 1568), Ebû Bekir'in Enes için yazdırdığı mühürlü mektup da (no. 1567; Buhârî, no. 1454). Cessâs fıkıh şerhinde ilkinin isnadına "فاسد السند" der (*Şerhu Muhtasari't-Tahâvî*, II, 235 [16546/775]); Nesâî, no. 7029'un da yolu olan Süleyman b. Dâvûd rivayetini çok zayıf bulur (II, 237 [16546/777]). Tefsirinde ise Amr b. Hazm mektubu için "أخبار متظاهرة" der (*Ahkâmü'l-Kur'ân*, V, 300 [23579/1846]). "فاحتاج"ın öznesi dilce Peygamber'dir; tercümedeki "ihtiyaç duyulmuştur" hem bunu hem "durum gerektirdi" anlamını karşılar.
 
+#### Geniş izah (blok 36, 2026-12-29)
+
+| Konu | Karar |
+|---|---|
+| Belgelerdeki şahitlerin sayımı | İbn Sa'd'ın mektuplar bölümü (I, 258–291 [9351/253–286]) baştan sona okundu; sayımımıza göre 111 kayıt vardır (40 mektup, 71 belge). Kâtipten başka şahidin adıyla anıldığı sekiz belge: Benî Cu'ayl 4 (I, 270–271), Benî Cenâb 3 (I, 285–286), Necran 7 (I, 287–288); ikişer kişi Sakîf (I, 284–285), Seleme b. Mâlik (I, 285), Sümâle ile Huddân (I, 286), Bârik (I, 286–287); Has'am'da bir ad ile "ومن حضر" (I, 286). Ükeydir'in belgesinde ad yoktur: "شهد الله ومن حضر من المسلمين" (I, 288–289). Yalnız kâtibin şahit olduğu beş belge: Benî Ma'n (I, 269), Eslem, Avsece ve Benî Şenh (I, 271), Abbâs b. Mirdâs (I, 273). Sayıma katılmayanlar: Abdülkays (I, 283; Allah ve Resûlü şahit gösterilir) ve Vâil b. Hucr (I, 287; şahitlik belgeye değil, araziyedir). Metni aynen verilen 29 belgenin 19'unda şahit hiç geçmez. |
+| Cessâs'ın "yaygın olarak nakledilen" sözü | Bu derlemeye kısmen uyar: Dokuz belgenin beşinde ikiden fazla kişi ya da topluluk, dördünde yalnız iki ad vardır. Hudeybiye (İbn Hişâm, II, 319 [23833/1056]) ile Necran onun dediği gibidir. Asıl cevabı sayıya dayanmaz. |
+| Karma belgeler | Benî Cenâb, Has'am ve Sümâle–Huddân belgeleri hem güvence hem zekât ya da öşür miktarı bildirir, üçünde de şahit vardır (I, 285–286 [9351/280–281]). Bu yüzden "hüküm bildiren hiçbir belgede şahit yok" denmez. |
+| Fiiller kaidesi | *el-Fusûl*, III, 215–216 [676/812–813]; hükmü bilinmeyen fiil içindir. Cessâs kaideyi bu cevapta anmaz; buraya uygulanması *Bize göre* diye verildi. |
+| Mektup ile senet | Hâkim mektubu *Şerhu Muhtasari't-Tahâvî*, VIII, 42–43'tendir [16546/3409–3410]. Ebû Hanîfe de Ebû Yûsuf da mektubun o hâkimin olduğuna şahit ister; ihtilaf, şahitlerin içindekini bilmesindedir. Ahidnâmenin senede, hüküm mektubunun söze benzetilmesi bizim yorumumuzdur. |
+| Suhayb ve Câbir olayları | Cessâs'ın ayrımını desteklemez, sınırını gösterir: İstenen, belirli kimselere verilecek maldır, ama ikinci bir kişi istenmemiştir (*Fethu'l-bârî*, V, 237–238 [1673/3019–3020]; IV, 475 [1673/2765]). |
+| Amr b. Hazm mektubu | *Ahkâmü'l-Kur'ân*, V, 300'deki "birbirini destekleyen haberler" sözü mektubun bir hükmü, *Şerhu Muhtasari't-Tahâvî*, II, 237'deki "çok zayıf" sözü tek bir rivayet yolu hakkındadır. Nesâî'nin 7029 numaralı rivayeti bu yolun ta kendisidir. Nesâî, Süleyman b. Erkam rivayetini (no. 7030 [8361/9759]) doğruya daha yakın bulur, bu râvinin metrûk olduğunu ve hadisin mürsel olarak da geldiğini söyler; izaha alınmadı. |
+| Zekât mektubu | Cessâs'ın hangisini kastettiği kesin değildir; izahta söylendi. *Şerhu Muhtasari't-Tahâvî*, II, 235–236'nın Şâmile metni yer yer bozuktur ("بسيفهن", "فعلم به أبو بكر", "كتاب أنس بن عمر"). |
+| Sakîf belgesi | İbn Sa'd iki şahit sayar (Hasan ile Hüseyin); *el-Emvâl*, s. 251'de [12999/469] Ali ile birlikte üçtür ve şahitlik belgenin nüshasınadır. İzahta anılmadı. |
+| Temîm ed-Dârî belgesi | Rivayetleri farklıdır: İbn Sa'd, I, 267'de yalnız kâtip Ali anılır, sonraki eserlerde dört beş şahit sayılır. Hangisinin sağlam olduğu araştırılmadı; izahta yalnız belgenin Ömer'e getirilmesi anlatılır (*el-Emvâl*, s. 349 [12999/644]). |
+| *el-Emvâl*, s. 246 | "مائتي حالة" Şâmile'nin yanlışıdır, "حلة" (elbise) olmalıdır. İzahta sayı verilmedi. |
+| Tekrarlanmayanlar | Elçiler, mühür ve hükümdarlara giden mektuplar izah 20'de, Dahhâk'a yazılan mektup izah 22 ve 30'da, haber ile şahitlik farkı izah 34'te, Zülyedeyn'de üç kişinin haber vermesi izah 35'te işlenmişti. |
+
+**Bağımsız denetim (2026-12-29, `opus-danisman`).** 23 bulgu: 3 hata, 14 düzeltme, 6 öneri. Cilt, sayfa ve hadis numaralarında yanlış yok. Bulguların dayanakları asıl sayfalarda açılıp doğrulandı; izah yeniden yazıldıktan sonra değişen cümleler kaynakla bir kez daha karşılaştırıldı.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| Mektup ile senet (hata) | Cümle, Ebû Yûsuf'un hâkim mektubunda şahit aramadığı izlenimini veriyordu. O da şahit ister, yalnız şahitlerin içindekini bilmesini şart koşmaz (VIII, 42 [16546/3409]). Paragraf buna göre kuruldu. |
+| Hüküm mektupları (hata) | "Gördüğümüz kayıtlar Cessâs'ın sözüne uyar" fazla iddialıydı. Söz, onun andığı mektuplarla sınırlandı; zekât ya da öşür bildiren üç şahitli kabile belgesi eklendi (İbn Sa'd, I, 285–286). |
+| Suhayb ve Câbir (hata) | "İbn Hacer'in açıklamaları metindeki ayrıma dayanır" yanlıştı: Konu belirli kişilere verilecek maldır, tek kişiyle yetinilmiştir. İki olay ayrımın sınırında gösterildi. Câbir'den şahit istenmediği İbn Hacer'in sözüyle verildi; Ebû Bekir'in "yalnız onun sözüne" dayandığı söylenmedi. |
+| Vefattan sonraki olaylar | Hiçbirinde iki erkeğin şahitliği anılmaz; başlık "nasıl istendi" oldu, sonuç cümlesi bunu söyler. Ömer'in Necranlıları yurtlarından çıkarması ve Osman'ın indiriminin gerekçesi eklendi. |
+| Sayım | "Seksenden fazla" yerine "yüz on kadar" (111); adsız Ükeydir belgesi eklendi; özetlenmeyen belgelerin çoğunda da şahit geçmediği yazıldı. |
+| Vasî benzetmesi | Vasî emindir, belge sahibi ise hakkını iki erkeğin şahitliğiyle ispat eder; fark açıkça yazıldı. Borçlanma emrinin mendup oluşunda ihtilaf bulunmadığı söylenenler "fakihler" değil, "şehirlerin fakihleri"dir (*Ahkâmü'l-Kur'ân*, II, 206 [23579/604]). |
+| Fiiller kaidesi | Kaidenin hükmü bilinmeyen fiil için olduğu ve Cessâs'ın da bir fiile dayandığı eklendi. |
+| Amr b. Hazm mektubu | Nesâî'nin ilk rivayeti, sonda "çok zayıf" denen isnadla gelir; bu söylendi. "Yanında okumuştur" "elindeki mektubu okuduğunu söyler" oldu; Şâfiî'nin sözündeki sıra düzeltildi. |
+| Akış ve kavramlar | Akış 5'e ilk adım (iki kişinin haberini de kabul etmemesi gerekir) kondu. Ahidnâme tanımına "ya da kişiye", Din işi maddesine hüküm mektupları eklendi. |
+| Dahhâk mektubu | "Belirli kimse adına hak yoktur" sözüne, mektubun bir kadının mirasıyla ilgili olduğu ama hak belgesi olmadığı eklendi (Ebû Dâvûd, no. 2927). |
+| Hudeybiye | Ali şahit listesinin içindedir; "Yedi kişi, ayrıca kâtip Ali" yerine "Kâtip Ali'yle birlikte sekiz kişi". |
+| Bedevî | O gün hadis anlatmayacağına yemin ettiği yazıldı. |
+| Dil ve tekrar | Belirsiz zamirler açıldı; mührün hikâyesi ve Zülyedeyn'deki üç kişi kısaltılıp önceki izahlara gönderildi. |
+| Yer darlığından çıkanlar | Kelvezânî'nin icmâ delili (*et-Temhîd*, III, 169 [14103/953]) ve Sakîf belgesinde çocukların şahitliği (*el-Emvâl*, s. 251 [12999/469]). |
+| Yer darlığından alınmayanlar | Cessâs'ın tek şahit ve yeminle hüküm vermeyi geçersiz sayması (30. izahta var) ve çocuğun şahitliği hatırlatması (16. izahta var). |
+
 ### Şömiz ve kulak yazıları (2026-12-29)
 
 Kapakta kaynak gösterilmediği için müellif tanıtımının dayanakları burada durur.
@@ -571,18 +608,12 @@ Kapakta kaynak gösterilmediği için müellif tanıtımının dayanakları bura
 | Bağdat'a 325'te girişi, 344'te Nîşâbûr'dan dönüşü, 65 yaşında vefatı | Kureşî, *el-Cevâhirü'l-mudıyye*, I, 84–85 [6725/83–84] |
 | Zühdü ve ilmî yeri | Zehebî, *Siyer*, XVI, 340–341 [10906/10189–10190] |
 
-## Sıradaki bloklar için hazır kaynaklar (III, 102–109)
+## Sıradaki bloklar için hazır kaynaklar (III, 103–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
 
 | Blok | Kaynak | Ne için |
 |---|---|---|
-| 36 | Nesâî, *es-Sünenü'l-kübrâ*, no. 7029–7031 [8361/9758–9760]; *es-Sünen*, no. 4853–4854 [829/7071–7072] | Amr b. Hazm mektubunun metni ve isnadı; Nesâî, Süleyman b. Erkam rivayetini doğruya daha yakın bulur, bu râvi metrûktür |
-| 36 | Ebû Dâvûd, no. 1567–1568 [1726/2095–2096]; Tirmizî, no. 621 [1435/1090]; Ahmed, no. 4632 [25794/3609]; Buhârî, no. 1454 ve 3106 [1681/2341, 4916] | Zekât mektubu: kılıca bağlanması, mühür, Enes'e yazılması |
-| 36 | Müslim, no. 1774 [1727/4550]; Tirmizî, no. 2716 [1435/4651] | Hükümdarlara yazılan mektuplar |
-| 36 | Cessâs, *el-Fusûl*, II, 33 [676/357], III, 192 [676/799]; *Şerhu Muhtasari't-Tahâvî*, VIII, 41–42 [16546/3408–3409], II, 235–237 [16546/775–777], II, 251 [16546/791]; *Ahkâmü'l-Kur'ân*, V, 300 [23579/1846] | Yazıyla beyan; mektup yazanın sözü yerine geçer; hâkim mektubu ancak şahitle sabit olur; zekât mektubunun rivayetlerini tenkidi; Amr mektubundan delil |
-| 36 | Şâfiî, *el-Ümm*, VI, 113 [1655/1595]; *er-Risâle*, s. 422 [8180/508]; Kelvezânî, *et-Temhîd*, III, 169 [14103/953] | Sahâbenin Peygamber'in mektuplarıyla ameli |
-| 36 | Açılmadı: İbn Sa'd'ın mektuplar bölümü [9351], Hudeybiye antlaşmasının ve Necran ahidnâmesinin şahitleri, Temîm ed-Dârî'ye iktâ; Cessâs'ın Bakara 2/282 tefsiri; *Şerhu Muhtasari't-Tahâvî*, II, 381 [16546/920] | Ahidnâme ve iktâlarda kaç şahit var? Cessâs'ın "ikiden fazla" sözünün örnekleri |
 | 40 | Basılı neşir, III, 107, dipnotlar (2026-12-29'da görüntüden okundu) | "(ابن)" ve "(أن)" asıl nüshada yoktur, muhakkik eklemiştir (dn. 1–2); muhakkike göre Cessâs cenin haberini daha önce muhatabın ağzından anmamıştır (dn. 2); asılda "سملة" (dn. 3); Hamel b. Mâlik rivayetlerinin karışıklığı için *Ahkâmü'l-Kur'ân*, II, 279 (dn. 4). Metinde baskı "ذكر الله أمرأ" yazar, Şâmile "أُذَكِّرْ اللَّهَ امْرَأً" yapmıştır; "في الخبر" baskıda da böyledir |
 | 41 | Basılı neşir, III, 108, dipnotlar (2026-12-29'da görüntüden okundu) | Hammâd b. Seleme (ö. 167); asılda "حماد بن سلمان" yazılıdır, "ابن أبي سليمان" muhakkikin düzeltmesidir (dn. 3); İbrâhîm en-Nehaî, Ömer'in vefatından iki yıl sonra doğmuştur, rivayeti mürseldir (dn. 4, *Tuhfetü'l-ahvezî*, IV, 353'ten) |
 | 37, 39, 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
@@ -597,4 +628,4 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 | 40 | Tûfî, *Şerhu Muhtasari'r-Ravza*, II, 234–235 [10781/759–760] | Hanefîlere vitir ve kahkaha itirazı |
 | 37 | İbn Hacer, *Fethu'l-bârî*, XIII, 237–238 [1673/7668–7669] | Ömer'in ikinci râvi istemesi |
 
-**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** Zülyedeyn kıssası, tek kişinin bilmesinin beklenmediği haber, Ammâr ile Ömer arasındaki teyemmüm olayı, hilâlde Tahâvî'nin görüşü ve elli kişi rivayeti izah 35'te; nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe ve Hucurât 49/6 izah 33'te genişçe, izah 19 ve 21'de kısaca; haberin fâsık kılıp kılmayacağı, liân, şahitlerin dönmesi, âdil tarifi izah 33'te; umûm-ı belvâ izah 14'te.
+**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** ahidnâme ve iktâ belgelerinin şahitleri, mektup ile senet farkı, hadis mektubu, Amr b. Hazm ve zekât mektupları izah 36'da; Zülyedeyn kıssası, tek kişinin bilmesinin beklenmediği haber, Ammâr ile Ömer arasındaki teyemmüm olayı, hilâlde Tahâvî'nin görüşü ve elli kişi rivayeti izah 35'te; nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe ve Hucurât 49/6 izah 33'te genişçe, izah 19 ve 21'de kısaca; haberin fâsık kılıp kılmayacağı, liân, şahitlerin dönmesi, âdil tarifi izah 33'te; umûm-ı belvâ izah 14'te.
