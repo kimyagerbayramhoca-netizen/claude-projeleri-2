@@ -18,6 +18,7 @@ Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kad
 |---|---|
 | Konu seçimi, ünite planı, eksik konular | `references/kapsam.md` |
 | Sayfa düzeni, konu akışı | `references/sayfa-tarifleri.md` |
+| Karşı sayfa alıştırması (Talim), 3B sayfası, çark, çıkmış soru sayımı, mini sınav | `references/bes-yenilik.md` |
 | Akıl haritası, öteki görseller | `references/gorsel-ve-akil-haritasi.md` |
 | Soru ve çözüm yazımı | `references/soru-yazimi.md` |
 | CMYK, taşma, matbaaya teslim | `references/baski.md` |
@@ -58,12 +59,16 @@ Kullanıcı yalnız örnek istediyse yalnız örneği yap.
 4. **Akıl haritası özeti.** Her konunun sonuna bir harita (aşağıda).
 5. **Sorular.** `soru-yazimi.md` kuralları. Her sorunun çözümünü ve çeldirici nedenini yaz.
 6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Yeni sayfanın yanına küçük bir `dogrula.py` koy: sayfanın HTML'sini okusun, her sayıyı hesaplasın, çizimdeki adetleri saysın, denetlenmeyen sayı kalırsa hata versin. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
-7. **PDF.** Yeni sayfayı `sayfa_yap.py` dizer (aşağıda). 9 ve 10. sınıf ünitelerinde `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --baski` kullanılır. İkisi de taşmalı ve kesim izli PDF verir.
+7. **PDF.** `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --ogretmen --fotokopi --baski` öğretmen, siyah beyaz ve taşmalı, kesim izli nüshaları verir.
 8. **Baskıya hazırlama ve ön kontrol** (aşağıda).
 9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Bilim, öğrencinin yanlış anlayacağı ifade, Türkçe ve çizim ayrı ayrı sorulur; betikler bunları göremez. Büyük görseller bağlamı doldurur.
 10. **Teslim.** Dosyaları gönder; ne denendiğini ve ne denenmediğini açıkça söyle.
 
 ## Konu anlatımı sayfası
+
+**Varsayılan tasarım Kimya Rotası'dır** (yöresel tur, karakterler, akçe, köşeyi katla). Kullanıcı sade tasarımı geri çevirdi. Yeni TYT ya da AYT sayfası kitap dalının çalışma kopyasında, hazır üniteden başlayarak yapılır: `uretec/sablon.html` + `meta.json` + `kur.py`, ortak kod `kitap/yerel-ortak/`. Her durak iki sayfadır: solda anlatım, sağda Talim (`references/bes-yenilik.md`, kod `$S/kitap-eki/`).
+
+**Sade sayfa** yalnız kullanıcı isterse (Kimya Rotası dışındaki fasikül, tek yapraklık ders notu):
 
 ```bash
 cp $S/assets/sayfa-iskelet.html sayfa-1.html      # köşeli ayraçları doldur, kullanmadığın bloğu sil

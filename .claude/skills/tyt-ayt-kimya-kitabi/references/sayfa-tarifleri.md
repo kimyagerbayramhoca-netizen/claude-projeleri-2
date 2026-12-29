@@ -25,7 +25,7 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 - "Sıra sende" örnekten en çok bir adım zordur. Sayılar elle kolay bölünür; miktar gerçekte de olabilir (10 mol su bir bardaktır) ve kodla denetlenir.
 - TYT anlatımında ileri konuya girme; "AYT'de ayrıntısı var" notu yeter.
 
-## Sayfayı dizmek
+## Sade sayfayı dizmek (yalnız istenirse)
 
 `assets/sayfa-iskelet.html` yukarıdaki sırayı hazır bloklarla verir, `scripts/sayfa_yap.py` dizer ve denetler.
 
@@ -52,5 +52,5 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 
 ## Tasarım dili
 
-Depodaki 9 ve 10. sınıf kitabında yöresel rota ve oyun düzeni (akçe, Kalfa, Usta, Üstad) var. TYT/AYT kitabında bunun kalıp kalmayacağına kullanıcı karar verir; ilk örnekten önce sor. Karar yoksa test adlarını koru, oyun ögelerini koyma.
+Bütün kitaplar Kimya Rotası tasarımıyla yapılır: yöresel tur, Elif, Yusuf, Pamuk ve Zeynep Hoca, akçe, nişan, Çırak, Kalfa, Usta ve Üstad basamakları, köşeyi katla, 3B gözlük. Kullanıcı 29 Aralık 2026'da sade tasarımı geri çevirdi.
 Ortak bileşenler `kitap/yerel-ortak/` klasöründe, kuralları `TASARIM-SISTEMI.md` dosyasındadır. Dosya uzundur; başlıklarını `grep -n '^## '` ile bul, yalnız gereken bölümü oku.

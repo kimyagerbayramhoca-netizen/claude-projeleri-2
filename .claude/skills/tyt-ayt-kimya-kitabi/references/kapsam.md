@@ -4,7 +4,8 @@
 
 - **Konular:** adaylar MEB'in sınava esas kazanım belgesinden sorumludur: [2027 belgesi](https://ttkb.meb.gov.tr/dosyalar/duyurular/ekler/tytaytveydtsinav.pdf) (17 Aralık 2026, 556 sayfa; kimya s. 177'den başlar) ve [2026 belgesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf). İkisinin kimya bölümü karşılaştırıldı, aynı: 2027 sınavı da eski programa (9.1–9.5, 10.1–10.4) göredir.
 - **Soru sayıları:** [2026-YKS Başvuru Kılavuzu](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/basvuru_kilavuz06022026.pdf), Tablo 1A ve 1B. 2027 kılavuzu henüz bulunamadı; çıkınca tabloyu karşılaştır.
-- **Doğrulanmadı:** yanlış cevabın etkisi ve TYT/AYT'nin sınıflara dağılımı (belge sınıf yazar, oturum yazmaz). Bunlar kitaba basılmadan önce doğrulanır.
+- **Süre ve puan:** aynı kılavuz. TYT 165 dakika, AYT 180 dakika. Ham puan, doğru sayısından yanlış sayısının dörtte biri çıkarılarak bulunur.
+- **Doğrulanmadı:** TYT/AYT'nin sınıflara dağılımı (belge sınıf yazar, oturum yazmaz). Kitaba basılmadan önce doğrulanır.
 
 Belge büyüktür (29 MB) ve yavaş iner; indirmeyi arka planda başlat, kesilirse `curl -C -` ile sürdür.
 
@@ -14,7 +15,8 @@ Belge büyüktür (29 MB) ve yavaş iner; indirmeyi arka planda başlat, kesilir
 |---|---|---|
 | Kimya sorusu | 7 (Fen 20 soru: Fizik 7, Kimya 7, Biyoloji 6) | 13 (Fen 40 soru: Fizik 14, Kimya 13, Biyoloji 13) |
 | Şık | 5 (A–E) | 5 (A–E) |
-| Yanlışın etkisi (doğrulanacak) | 4 yanlış 1 doğruyu götürür | aynı |
+| Süre | 165 dakika, 120 soru | 180 dakika; sayısal aday iki testten 80 soru çözer |
+| Yanlışın etkisi | 4 yanlış 1 doğruyu götürür | aynı |
 | Ağırlık (doğrulanacak) | 9 ve 10. sınıf | 11 ve 12. sınıf |
 
 Program geçişi: 2027 sınavı eski programa göredir (yukarıdaki belge). Türkiye Yüzyılı Maarif Modeli'nin sınava hangi yıl gireceği o yılın belgesinden öğrenilir; depodaki 9 ve 10. sınıf üniteleri belgeyle birebir örtüşmez (örnek: 9/03'teki orbital ve 10/04'teki gaz yasaları belgede 11. sınıf konusudur). TYT'ye çevirirken belgeyle karşılaştır, fazlasını çıkar, eksiğini ekle.

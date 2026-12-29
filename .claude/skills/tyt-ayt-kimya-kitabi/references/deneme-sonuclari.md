@@ -76,7 +76,9 @@ CMYK hazır: 26 sayfa · profil FOGRA39L_coated.icc · 15.3 MB · 8 sn
 Yeniden denenenler: harita dolu, boşluklu, `--basliksiz`, `--en 195 --boy 275`, 4 ve 7 dal (hepsi kod 0, Type 3 yok); kapak 210×297 ve 165×235, kısa, uzun ve sığmayan ad. Dolu ve boşluklu haritanın kutuları aynı yerde.
 Bilinen: 3B çizimlerdeki koyu gri, düzeltmeden sonra biraz daha açık basılır. Kâğıtta gözlükle denenmedi.
 
-## Uçtan uca deneme (29 Aralık 2026, sürüyor)
+## Uçtan uca deneme, sade sayfa (29 Aralık 2026, 1. sayfada durdu)
+
+Kullanıcı sade tasarımı geri çevirdi; aşağıdaki sayfa kitaba girmez, araçlar kullanılabilir durumda.
 
 Skill, ilk kez kullanan biri gibi izlenerek Mol Kavramı'ndan 4 sayfa yapılıyor: 2 anlatım, 1 akıl haritası, 1 soru. Sayfalar depoya konmaz.
 
@@ -95,3 +97,18 @@ Denemede çıkan ve düzeltilen eksikler:
 | İki yönlü okun boyu her sayfada elle veriliyordu | `.ok` ve `.ok.geri` aralığı kendisi doldurur |
 
 `sayfa_yap.py` ayrıca bilerek bozulan girdilerle sınandı: sığmayan içerik, kutusundan taşan, üst üste binen ve kesime yakın yazı, eksik resim, fontta olmayan işaret, emoji (hepsi kod 2); sağ ve sol sayfa birlikte, 165×235 mm boy ve 1. hamur kâğıt profili de denendi.
+
+## Talim sayfası (29 Aralık 2026)
+
+`kitap-eki/talim.py`, TYT Mol Kavramı 1. durakta gerçek sayfa olarak denendi. Sayfa ve sorular depoda değil.
+
+| Deneme | Sonuç |
+|---|---|
+| TYT 1. durak, sayfa 2–3 | Taşma yok, üst üste binme yok, 89 denetim doğru; öğretmen, siyah beyaz ve baskı nüshaları temiz; Type 3 yok; CMYK ön kontrol 0 hata, 4 uyarı, en çok mürekkep %294 |
+| 9. sınıf (`cini-toprak`) ve 10. sınıf (`gol-rasathane`) renkleri | Temiz |
+| Gerçek 9/03 ünitesinin içinde: tam sayfa, yarım sayfa, cevap köşesi s. 4'te | Temiz (yalnız teknik deneme, ünite değişmedi) |
+| `"cevap": "ters"` düzeni | Temiz |
+| Bilerek bozulan 10 soru dosyası (yanlış cevap, iki doğru şık, yanlış işlem, eksik neden, sığmayan cevap …) ve uzatılmış metin | Hepsi hata kodu verdi |
+| Köşe katlaması | Ekranda benzetildi: liste düz okunuyor. **Kâğıtta denenmedi** |
+
+Ortak kodda görülen iki eksik, modülün içinde giderildi: `render.js` üst üste binen kutuları görmüyor (`talim_olc.js` görüyor); köşe rengi kesim payına uzanmıyordu.
