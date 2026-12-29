@@ -14,8 +14,8 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 ## Teslim edilecekler
 - [ ] Arapça metin: Şâmile neşrinden harfi harfine, bab bab (`kitap/` içindeki kaynak dosyalarda)
 - [ ] Türkçe tercüme (ağır metin yöntemi) + `tercume-notlari.md` + tahlil raporu
-- [ ] Baskıya hazır PDF (orta boy, amerikan cilt, kesim paylı, gömülü yazı tipi)
-- [ ] Dış kapak PDF'i (sırt kalınlığı sayfa sayısından)
+- [ ] Baskıya hazır PDF (17 × 24 cm, sert kapaklı cilt; kesim paylı, gömülü yazı tipi)
+- [ ] Sert kapak PDF'i (mukavva, oluk ve katlama paylı; sırt kalınlığı sayfa sayısından)
 - [ ] Son kalite kontrolü (`kitap.py denetle` + `tahlil`; isteğe bağlı `teslim-kontrolu`)
 
 ## Bu işe özel kurallar
@@ -26,7 +26,8 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - **İzah katmanı var:** her iki dilli bölümün ardına `::: izah` (Ne yapıyor? / Akış / Kilit kavramlar / Neden önemli?); görüşler sahibine nispet, kaynaksız okuma "bize göre".
 - **İzahlar geniş ve her konu başlığının sonunda** (kullanıcı, 2026-12-24: "İzah kısmını geniş tut ve konu başlığının sonuna koy devam et"). Her `::: paralel` bloğunun hemen ardına kendi izahı gelir; ölçü `ornek-cikti/mustasfa/` izahları (kaynaklı "Neden önemli?", gerekirse tablo). Atıflar `kaynak-defteri.yaml`'a Şâmile linki ve Arapça alıntıyla girer. Yazılmış bloklara da sonradan eklenir.
 - **Önce aç, kendin dene, hata varsa düzelt, sonra getir** (kullanıcı, 2026-12-29). Her parçada `yap kitap.md --bicim pdf --kapak`, sonra `kitap.py dene kitap.md`; yazdığı resimler Read ile açılır, yeni sayfalar dizilmiş hâlinden baştan sona okunur. Hata düzeltilmeden ve yeniden bakılmadan sayfa gösterilmez. Kuralın tamamı: `is-yonetimi` § "Getirmeden önce".
-- Boy: **orta**, cilt: **amerikan**. Biçim: yalnız baskıya hazır PDF + dış kapak (Word/EPUB/sesli/web istenmedi).
+- Boy: **17 × 24 cm**, cilt: **sert kapaklı** (kullanıcı, 2026-12-29; önceki "orta boy, amerikan cilt" geçersiz). Künyede `boyut: ders`, `cilt: sert`, `kenar: "20.4 24 22 20"`; yazı alanı 128 mm. İki cilt de bu ayarla açılır. Sayfa sayısı kendiliğinden 16'nın katına tamamlanır, sona boş sayfa eklenir.
+- Biçim: yalnız baskıya hazır PDF + dış kapak (Word/EPUB/sesli/web istenmedi).
 - **Kişisel iş, satış yok:** teklif ve teslim tutanağı hazırlanmaz. Kaynak dosyalar (`kitap/*.md`, `tercume-notlari.md`, raporlar) depoda tutulur; derlenen PDF'ler (`kitap/*/cikti/`) ve `.onbellek/` büyük olduğu için depoya girmez, kullanıcıya dosya olarak gönderilir ve Drive'a yüklenir. Arapça metin klasik eser olduğundan kamu malıdır.
 - Künyede: "Türkçe tercüme yapay zekâ yardımıyla hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir." Bitişte uzman kontrolü gerektiği açıkça söylenir.
 
@@ -34,13 +35,13 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Şâmile: *el-Fusûl fi'l-usûl*, kitap no 676 (4 cilt; Kuveyt Evkaf neşri sayfalamasıyla). Haber bahsi: [3/31, sayfa 665](https://shamela.ws/book/676/665) → [3/214, sayfa 811](https://shamela.ws/book/676/811). Sonraki bab: [3/215 Ef'âlü'n-Nebî](https://shamela.ws/book/676/812).
 - **Basılı neşrin taraması (2026-12-29'da bulundu):** [İnternet Arşivi, `hanafi_01_20150718_1543`](https://archive.org/details/hanafi_01_20150718_1543), 3. cilt `03.pdf` (thk. Uceyl Câsim en-Neşemî, 2. baskı, 1414/1994; PDF sayfası = basılı sayfa). Şâmile aynı baskıyı kopyalar; baskı harekesizdir, harekeler Şâmile'nindir. Baskının altındaki nüsha farkları ve muhakkik notları Şâmile'de yoktur. Tarama depoya konmaz ve dağıtılmaz, yalnız bağlantısı yazılır.
 - Tespit edilen bablardan bazıları: Bâbü'l-kelâm fi'l-ahbâr ve ihtilâfi'n-nâs fî usûli'l-ahbâr (3/31) · Zikru vücûhi'l-ahbâr ve merâtibihâ (İsâ b. Ebân'dan, 3/35) · Mûcebü ahbâri'l-âhâd (3/63) · Kabûlü şerâiti ahbâri'l-âhâd (3/113) · el-Haberü'l-mürsel (3/145) · Ziyâdâtü elfâzi'l-hadîs (3/177) · (rivayet yolları/icâze-kitâbet, 3/193 civarı) · Râvinin/selefin hadise muhalefeti (3/208 civarı). Tam bab listesi metin alınırken çıkarılacak.
-- Hacim tahmini: ~184 Arapça sayfa (Şâmile'de 147 sayfa kaydı); yaklaşık 50-55 bin Arapça kelime. İki dilli orta boyda kabaca 550-650 sayfa (tahmin; ilk babın dizgisinden sonra kesinleşir).
+- Hacim (yalnız Arapça kelimeler): 1. cilt 18.093, 2. cilt 14.943 kelime. 17 × 24 boyda 1. cilt III, 101'e kadar 416 sayfa; kalan sekiz blokla 500 sayfa dolayında bitmesi beklenir. 2. ciltin sayfa sayısı blokların büyüklüğüne bağlıdır (tahmin 400–650).
 
 ## Kararlar
 | Tarih | Karar | Neden |
 |---|---|---|
 | 2026-12-18 | Kapsam: 3/31 "Bâbü'l-kelâm fi'l-ahbâr" – 3/214 (Ef'âl babından önce) | Kullanıcı yalnız haber/rivayet kısmını istedi; eserde bu bahis bu sayfalar arasında |
-| 2026-12-18 | Orta boy, amerikan cilt; yalnız PDF + kapak | Kullanıcının seçimi |
+| 2026-12-18 | Orta boy, amerikan cilt; yalnız PDF + kapak | Kullanıcının seçimi (boy ve cilt 2026-12-29'da değişti) |
 | 2026-12-18 | İş satış değil, kullanıcının kendisi için; teklif/tutanak yok, kaynaklar depoda | Kullanıcı açıkça belirtti (ilk cevaptaki "müşteriye teslim" ve "vakıf" seçimleri geçersiz) |
 | 2026-12-18 | İzah katmanı eklenecek; iki cilt | Kullanıcının seçimi |
 | 2026-12-18 | Künye boş: yalnız başlık, yazar, "Deneme Baskısı", yıl, telif ve yapay zekâ notu | Kullanıcının isteği |
@@ -67,6 +68,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-26 | Az örnekten ya da tek müelliften genelleme yapılmaz; müellifin adı yazılır, kendi yorumumuz "bize göre" ile işaretlenir | Beşinci denetimin en sık bulgusu buydu |
 | 2026-12-26 | Beş satıra kadar olan tablo sayfa sonunda bölünmez; sözlük tanımları "-ma/-me" ya da isimle biter | Okunurluk ve biçim birliği; kural `islami-kitap` belgelerinde |
 | 2026-12-29 | Şâmile nüshası basılı neşirden ayrılıyorsa basılı neşir esas alınır; hareke için "Neşirde" değil "Şâmile nüshasında" denir | Basılı neşrin taraması bulundu; baskı harekesiz, Şâmile'de birkaç yazım hatası var |
+| 2026-12-29 | Boy 17 × 24 cm, sert kapaklı cilt | Kullanıcının isteği ("cilt boy olsun"; sorulunca "Sert kapaklı cilt, 17 × 24"). Kenar ölçüsünü Opus seçti: aracın kendi kenarında satır 81 harfe çıkıyor ve altı izahın son sayfasında 6–8 satır kalıyordu; seçilen kenarda satır 78 harf, izahlar çift sayfada bitiyor |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -127,7 +129,8 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Kullanıcının bilgisayarındaki `yetenekler` klasörü taranacaktı; bu oturumdan o klasöre erişilemiyor. Klasörün zip'i gelirse ya da bağlantı açılırsa taranacak.
 - Baskıda da şüpheli olan okumalar (dipnotlarda gösterildi) ancak yazma nüshaya bakılarak kesinleşir.
 - Bişr el-Merîsî'nin vefat yılı kaynaklarda farklı (218, 219, 228); metinde 218/833 yazılı. Dahhâk b. Süfyân ile Hamel b. Mâlik'in vefat yılı bulunamadı.
-- Matbaa 16'lık forma isterse künyeye `forma: 16` yazılır (sona boş sayfa eklenir).
+- Matbaa 32'lik forma isterse künyeye `forma: 32` yazılır. Mücellit başka ölçü verirse sırt, oluk, katlama payı ve mukavva `sirt_ek`, `oluk`, `katlama_payi`, `mukavva` ile eşitlenir.
+- Şömiz (kâğıt ceket) istenirse künyeye `somiz: evet` yazılır; şimdilik yok.
 
 ## Elle kontroller
 <!-- teslim-kontrolu raporundaki ELLE satırları buraya eklenir; yalnız gerçekten yapılan kontrol [x] olur. -->

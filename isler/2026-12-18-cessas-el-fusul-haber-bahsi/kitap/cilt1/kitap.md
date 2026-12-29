@@ -28,8 +28,10 @@ lugatce: evet
 lugatce_baslik: "Terimler Sözlüğü"
 
 # ── Baskı ──
-boyut: orta
-cilt: amerikan
+# 17 × 24 cm, sert kapaklı cilt (kullanıcı isteği, 2026-12-29); yazı alanı 128 mm
+boyut: ders
+cilt: sert
+kenar: "20.4 24 22 20"
 tasma: 3
 kesim_isareti: evet
 forma: 0
