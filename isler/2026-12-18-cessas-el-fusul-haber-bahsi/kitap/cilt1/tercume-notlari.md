@@ -475,6 +475,37 @@ Baskının 101. ve 102. sayfası ile altlarındaki muhakkik notları görüntüd
 
 **İzah için kayıt.** III, 115'te "يمتنع في العادة" (âdette imkânsız) kaydı vardır, burada yoktur; kayıt metne değil izaha girer. "أحق ما يقول" sorusunun kime sorulduğu rivayetlerde değişir.
 
+#### Geniş izah (blok 35, 2026-12-29)
+
+| Konu | Karar |
+|---|---|
+| Kıssanın rivayetleri | Sorunun yalnız Ebû Bekir ile Ömer'e yöneltilmesi, baktığımız rivayetler içinde yalnız Zülyedeyn'in kendisinden gelende var (Ahmed, no. 16708 [25794/13203–13204]; Taberânî, no. 4224 [1733/5112] aynı yoldandır). Ötekilerde soru topluluğadır; Cessâs da *Ahkâmü'l-Kur'ân*, II, 158 ile *Şerhu Muhtasari't-Tahâvî*, II, 16'da öyle verir. |
+| "Bunların hiçbiri olmadı" | Yorum Cessâs'ın kendisinindir: *Ahkâmü'l-Kur'ân*, V, 40 [23579/1586] ve II, 172 [23579/570]. *el-Fusûl*, IV, 379–380'deki benzer söz itirazcınındır, kullanılmadı. |
+| Hatırlama ihtimali | *Şerhu Muhtasari't-Tahâvî*, VIII, 133'te [16546/3500] kıssa İmam Muhammed'in delili, "وليس يمتنع أن يكون حين أخبروه: ذكر" sözü ise Ebû Yûsuf adına cevaptır. *el-Fusûl*, III, 185'te [676/795] Cessâs aynı ihtimali kendi adına anar. |
+| Şehir dışından gelen hilâl haberi | *el-Fusûl*, III, 115 ile *Şerhu Muhtasari't-Tahâvî*, II, 454 [16546/993] çelişmez: İkisinde de haber ancak gökte engel varken alınır. Engelsiz hâlde dışarıdan gelen tek kişiyi kabul eden Tahâvî'dir (II, 453). |
+| İki *et-Temhîd* | İbn Abdülber'inki Kelvezânî'nin aynı adlı eseriyle karışmasın diye *et-Temhîd li-mâ fi'l-Muvatta'* diye anılır. |
+| Tekrarlanmayanlar | Bedevînin hilâl haberi 20. izahta, Îsâ b. Ebân'ın kıssaya dair görüşü 22. izahta anlatılmıştı; buraya alınmadı. İki kişilik namaz örneği (21. izah) yalnız bir cümleyle anılır: Ammâr olayından yanlış bir genelleme çıkarılmasını önler. |
+| İzaha girmeyen yerler | *Keşfü'l-esrâr*, III, 60 [9062/779]; Kudûrî, *et-Tecrîd*, II, 614 [17768/551]; *Fethu'l-bârî*, III, 97 ve 101–102 [1673/1764, 1768–1769]; Kelvezânî, *et-Temhîd*, III, 76 [14103/860]. Kıssa 2. ciltte (III, 184–185, râvinin rivayetini unutması) yeniden gelir. |
+
+**Bağımsız denetim (2026-12-29, `opus-danisman`).** 23 bulgu: 1 hata, 13 düzeltme, 9 öneri. Cilt, sayfa ve hadis numaralarında yanlış yok. Bulguların dayanakları asıl sayfalarda açılıp doğrulandı.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| Ömer ile Ammâr (hata) | Paragraf "bilmesi beklenen tek kişi de olsa, o bilmiyorsa haber yetmez" diye genel bir kural kuruyordu. Bu, Cessâs'ın III, 115'teki açık sözüne aykırıdır: Yalnız bir kişiye namaz kıldıran imam, namazı tamamladığından emin değilse onun sözünü kabul eder. Kural kaldırıldı, III, 115 örneği eklendi; Ammâr'ın Ömer'e göre güvenilir olduğu III, 184'ten [676/794] gösterildi. |
+| Habere mi uyuldu | "Kıssa sayı konusuna hiç dokunmaz" sözü fazla iddialıydı; "iki kişinin haberiyle amel edildiği çıkmaz" yapıldı. Şâfiî'nin yorumunun İbn Battâl'ın nakli olduğu ve İbn Hacer'in kime cevap verdiği açıkça yazıldı. |
+| İbn Hacer'in adsız cevabı | "Aynıdır" yerine "çok yakındır": Kaynakta "uzak görülmüştür" denir, imkânsız denmez. |
+| İmkânsızlık | Akış 5'e "Peygamber'e göre" kaydı, "Tek kalma" kavramına III, 115'teki "âdeten" kaydı kondu. |
+| Gazâlî | Üçüncü ihtimalin gerekçesi tamamlandı. "En güçlüsü" sözüyle ilk ihtimalin kastedildiği bizim yorumumuzdur, öyle işaretlendi. |
+| Kıssanın rivayeti | Cessâs'ın ileride (III, 185) yine Ebû Bekir ile Ömer'i andığı eklendi. Sorunun niçin haber sayıldığı, Müslim'in "قد كان بعض ذلك" rivayetiyle gösterildi. |
+| Araştırmadan ne çıkar | "Câiz" kelimesi dinî izin gibi okunuyordu; "mümkün" yapıldı. |
+| Bu ölçü neyi korur | "Aklın doğruluğunu gerektirdiği" iki türlü okunuyordu; "doğruluğunu aklın gerektirdiği" yapıldı. Gizleme ile yalanda birleşme bağı 14. izahta anlatıldığı için kısaltılıp III, 65'e [676/694] gönderildi. |
+| Tahâvî | Sözünün yalnız Ramazan hilâli hakkında olduğu yazıldı. |
+| Ölçü sayı değildir | "Yalnız" kaydı düşmüştü: "Bir şeyi yalnız bir kişinin bilmesi mümkünse…" |
+| Serahsî | I, 331'deki "هذه الآثار" Zülyedeyn'i değil, sahâbeden getirilen haberleri kapsar; cümle buna göre kuruldu. |
+| Öneriler | Kavram tanımları, tablodaki iki hücre, Basrî'nin doğrudan cevabı, İbn Hacer'in ölçüsü ve birkaç cümle iyileştirildi. Akış 7'deki hilâl cümlesi okuma107'de anılan ikinci okuyuşa yakındır; sonuç iki okuyuşta aynı olduğu için bırakıldı. |
+| Yer darlığından alınmayanlar | Buhârî'nin kendi görüşü (yanılan imam, haberi bilgi doğuran kimselerin sözüne döner; *Fethu'l-bârî*, XIII, 237) ve susmanın onay sayılmayacağı (22. izahta var). |
+| Blok 37–39 izahına bırakılanlar | Serahsî aynı şartı Muğîre olayına uygular (I, 332 [6301/324]); Cessâs, Îsâ b. Ebân'dan aynısını nakleder (III, 106). Bazı âlimler Zülyedeyn kıssasından böyle durumlarda sayı şartı çıkarmıştır (*Fethu'l-bârî*, III, 103 [1673/1770]). |
+
 ### Şömiz ve kulak yazıları (2026-12-29)
 
 Kapakta kaynak gösterilmediği için müellif tanıtımının dayanakları burada durur.
@@ -486,25 +517,17 @@ Kapakta kaynak gösterilmediği için müellif tanıtımının dayanakları bura
 | Bağdat'a 325'te girişi, 344'te Nîşâbûr'dan dönüşü, 65 yaşında vefatı | Kureşî, *el-Cevâhirü'l-mudıyye*, I, 84–85 [6725/83–84] |
 | Zühdü ve ilmî yeri | Zehebî, *Siyer*, XVI, 340–341 [10906/10189–10190] |
 
-## Sıradaki bloklar için hazır kaynaklar (III, 101–109)
+## Sıradaki bloklar için hazır kaynaklar (III, 102–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
 
 | Blok | Kaynak | Ne için |
 |---|---|---|
-| 35, 37, 39, 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
-| 35, 37, 40 | Kelvezânî, *et-Temhîd*, III, 76–77 [14103/860–861]; Şîrâzî, *et-Tebsıra*, s. 312–313 [25787/296–297] | Zülyedeyn, nine ve izin isteme delillerine cevap |
+| 37, 39, 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
+| 37, 40 | Kelvezânî, *et-Temhîd*, III, 76–77 [14103/860–861]; Şîrâzî, *et-Tebsıra*, s. 312–313 [25787/296–297] | Zülyedeyn, nine ve izin isteme delillerine cevap |
 | 37–42 | Serahsî, *Usûl*, I, 331–333 [6301/323–325] | Ebû Bekir ile Ömer'in ikinci şahit istemesinin sebebi; Ömer'in Dahhâk b. Süfyân ile Abdurrahman b. Avf'ın haberini şahitsiz kabulü; Fâtıma bt. Kays ile Ebû Sinân'ın haberlerinin alınmaması; Huzeyme'nin şahitliği; Ali'nin râviye yemin ettirmesi |
 | 41 | Buhârî, no. 5321–5322 [1681/7951] | Âişe ile Mervân arasında Fâtıma bt. Kays'ın haberi |
-| 35 | Basılı neşir, III, 102, dipnot 1 | "حتى" yerine asıl nüshada "عيسى" yazılı |
 | 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci; Hakem b. Ebi'l-Âs |
-| 35 | Cessâs, *el-Fusûl*, III, 115 [676/738] | Aynı üç örnek (hilâl, cuma, Zülyedeyn) ve ölçü: Çok sayıda insanın bilmesi gereken şeyi tek kişinin bilmesi âdette imkânsızdır; iki kişilik namazda ise ötekinin sözü alınır |
-| 35 | Cessâs, *el-Fusûl*, III, 185 [676/795], III, 9 [676/650], II, 289 [676/572] | Kıssa râvinin unutması bahsinde (2. cilt); namazda konuşmanın mubah olduğu dönem ve Zülyedeyn'in Bedir'de şehit düşmesi; Zührî: "farzlar sağlamlaşmadan önce" |
-| 35 | Cessâs, *Ahkâmü'l-Kur'ân*, II, 158–160 [23579/556–558], I, 251–254 [23579/249–252] | Zülyedeyn hadisinin uzun tahlili; açık havada hilâl için kalabalık şartı ve umûm-ı belvâ |
-| 35 | Cessâs, *Şerhu Muhtasari't-Tahâvî*, II, 16 [16546/557], II, 453–456 [16546/992–995] | Kıssa kendi isnadıyla; hilâl şahitliği ve bedevînin haberi |
-| 35 | Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, III, 60 [9062/779]; Kudûrî, *et-Tecrîd*, II, 614 [17768/551] | Zülyedeyn haberi (önizlemede görüldü, açılıp okunacak) |
-| 35 | Zülyedeyn hadisinin öteki rivayetleri: Buhârî, no. 482, 714, 1228, 6051, 7250 [1681/812, 1173, 1983, 9064, 10811]; Müslim, no. 573 [1727/1231, 1233]; Taberânî, no. 4224 [1733/5112] | Sorunun kime ve nasıl sorulduğu |
-| 35 | Cessâs, *el-Fusûl*, III, 286–288 | Zülyedeyn kıssasında Îsâ b. Ebân'ın görüşü (izah 22'de kullanıldı) |
 | 37–40 | Şâfiî, *er-Risâle*, s. 432–435 ve 444 [8180/518–520, 530]; Gazâlî, *el-Mustasfâ*, s. 122, 124 [5459/120, 122] | Halifelerin ikinci râvi istemesinin sebepleri |
 | 40 | Gazâlî, *el-Mustasfâ*, s. 135–136 [5459/133–134]; Cessâs, *el-Fusûl*, III, 114–118 [676/737–741] | Umûm-ı belvâ |
 | 40 | Ebû Dâvûd 3044 [117359/2539] | İbn Abbâs: İnsanlar Abdurrahman'ın sözünü aldı |
@@ -512,4 +535,4 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 | 40 | Tûfî, *Şerhu Muhtasari'r-Ravza*, II, 234–235 [10781/759–760] | Hanefîlere vitir ve kahkaha itirazı |
 | 37 | İbn Hacer, *Fethu'l-bârî*, XIII, 237–238 [1673/7668–7669] | Ömer'in ikinci râvi istemesi |
 
-**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe ve Hucurât 49/6 izah 33'te genişçe, izah 19 ve 21'de kısaca; haberin fâsık kılıp kılmayacağı, liân, şahitlerin dönmesi, âdil tarifi izah 33'te; umûm-ı belvâ izah 14'te.
+**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** Zülyedeyn kıssası, tek kişinin bilmesinin beklenmediği haber, Ammâr ile Ömer arasındaki teyemmüm olayı, hilâlde Tahâvî'nin görüşü ve elli kişi rivayeti izah 35'te; nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe ve Hucurât 49/6 izah 33'te genişçe, izah 19 ve 21'de kısaca; haberin fâsık kılıp kılmayacağı, liân, şahitlerin dönmesi, âdil tarifi izah 33'te; umûm-ı belvâ izah 14'te.

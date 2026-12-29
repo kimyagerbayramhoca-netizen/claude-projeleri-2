@@ -94,6 +94,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-29 | Blok 34'ün geniş izahı yazıldı (`izah/35-…`, PDF 398–403, 21 yeni kaynak kaydı, toplam 425). Bağımsız denetim ciddi hata bulmadı; 13 orta, 6 küçük bulgu verdi. Hepsi asıl sayfalarda doğrulandı, 16. izahta zaten duran bir kayıt dışında hepsi işlendi; mürsel paragrafı bir öncekiyle birleştirildi. Kitap kullanıcının isteğiyle 17 × 24 cm sert kapaklı cilde çevrildi (yazı alanı 122 → 128 mm); bütün izahların son sayfası yeni boyda yeniden sayıldı, kapak yeniden çizildi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (15.704 kelime, 64 âyet). PDF 416 sayfa + sert kapak (sırt 25,2 mm) | opus-danisman (denetim) + Opus (yazım, doğrulama, dizgi) |
 | 2026-12-29 | İçindekiler'e konu başlıkları eklendi (iki sayfaya çıktı; başlıkların sayfa numaraları betikle karşılaştırıldı). Şömiz hazırlandı (542 × 246 mm, kulaklar 80 mm); denerken araçta iki kusur bulunup düzeltildi: kulak yazıları ve sırt yönü künyeden okunmuyordu, yüz ölçüsü oluğu saymıyordu. `kitap.py dene` artık şömizin varlığını, ölçüsünü ve taşan yazıyı da denetliyor. Skill sınamaları 23/23 | Opus (ana oturum) |
 | 2026-12-29 | Blok 35'in tercümesi yazıldı (III, 101–102, `ceviri/36-…`, PDF 404–407, okuma dipnotları 106–107, bir kaynak kaydı, toplam 426). Baskının iki sayfası ve muhakkik notları görüntüden okundu. Bağımsız denetim anlamı bozan hata bulmadı; 2 orta, 4 küçük bulgu verdi, dayanakları asıl sayfalarda doğrulandı ve hepsi işlendi (hilâl cümlesi yeniden kuruldu, iki dipnot tamamlandı). `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (15.935 kelime, 64 âyet). PDF 432 sayfa + sert kapak ve şömiz (sırt 25,9 mm) | opus-danisman (denetim) + Opus (tercüme, doğrulama) |
+| 2026-12-29 | Blok 35'in geniş izahı yazıldı (`izah/36-…`, PDF 408–413, 26 yeni kaynak kaydı, toplam 452; kaynakçaya iki eser). Bağımsız denetim 23 bulgu verdi (1 hata, 13 düzeltme, 9 öneri); dayanakları asıl sayfalarda doğrulandı, ikisi yer darlığından alınmadı, biri blok 37–39 izahına bırakıldı, ötekiler işlendi. Hata, Ömer–Ammâr paragrafındaki genellemeydi: Cessâs'ın III, 115'teki açık sözüne aykırıydı, kaldırıldı. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (15.935 kelime, 64 âyet). PDF 432 sayfa + sert kapak ve şömiz (sırt 25,9 mm) | opus-danisman (denetim) + Opus (yazım, doğrulama, dizgi) |
 
 ## Sıradaki adımlar
 İş parça parça yürür: Her turda bir parça yapılır, gösterilir ve durulur; kullanıcı "devam" deyince sıradakine geçilir. Bir bloğun tercümesi bir parça, izahı ayrı bir parçadır.
@@ -103,15 +104,15 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 
 - **Her yeni blokta önce basılı neşrin sayfası ve altındaki muhakkik notları görüntüden okunur** (tarama bağlantısı "Bağlam ve kaynaklar"da).
 
-1. **Sıradaki parça: blok 35'in geniş izahı** (III, 101–102, `izah/36-…`): Peygamber {sav} Zülyedeyn'in sözüyle neden yetinmedi; topluluğun bilmesi gereken haberi tek kişinin vermesi; cuma ve hilâl örnekleri. Kaynakların yerleri `tercume-notlari.md` son tabloda; izah 21 ve 22'de işlenenler tekrarlanmaz.
+1. **Sıradaki parça: blok 36'nın tercümesi** (III, 102–103: ahidnâme ve arazi tahsislerinde iki şahit, Peygamber'in {sav} hüküm mektupları; dosya `ceviri/37-…`, okuma dipnotu `okuma108`). Önce baskının 102–103. sayfaları ve muhakkik notları görüntüden okunur; III, 103'teki "مِنْ اثْنَيْنِ" için "أَكْثَرَ" düşmüş olabilir.
 2. **1. ciltte kalan metin: III, 102–109.** Sıradaki tercüme dosyası `ceviri/37-…`, sıradaki okuma dipnotu `okuma108`. Bir blok aslın aşağı yukarı bir sayfasıdır; 38 ve 40 uzun gelirse ikiye bölünür.
 
 | Blok | Yer | Konu | Kelime | Şüpheli okuma (→ düşünülen); **B:** basılı neşirde |
 |---|---|---|---|---|
 | **33** | III, 100–101 | Hucurât 49/6 ve Velîd b. Ukbe ile delil; cevap; "belki şimdi fâsık olmuştur" itirazı | 248 | **Tercümesi ve izahı bitti.** "أَنَّهُمَا" baskıya göre "أَنَّهُمْ" yapıldı; öteki okumalar okuma 98–99'da ve notlarda |
 | **34** | III, 101 | Haberi şahitliğe kıyas; cevap: Şahitlik haberin aslı değildir | 228 | **Tercümesi ve izahı bitti.** "أَنَّ الشَّهَادَاتِ كَذَلِكَ حُكْمُهَا" "çünkü" diye okundu; asıl nüshadaki "غير" okuma 105'te |
-| **35** | III, 101–102 | Zülyedeyn kıssası; âhâd haberin kabul şartları; cuma ve hilâl örnekleri | 242 | **Tercümesi bitti, izahı sırada.** "حَتَّى" / "عَسَى" okuma 106'da, "أَنْ لَا يَحْضُرَ" okuma 107'de |
-| 36 | III, 102–103 | Ahidnâme ve iktâlarda iki şahit; Peygamber'in hüküm mektupları | 189 | "مِنْ اثْنَيْنِ" önünde "أَكْثَرَ" düşmüş olabilir. **B:** aynı |
+| **35** | III, 101–102 | Zülyedeyn kıssası; âhâd haberin kabul şartları; cuma ve hilâl örnekleri | 242 | **Tercümesi ve izahı bitti.** "حَتَّى" / "عَسَى" okuma 106'da, "أَنْ لَا يَحْضُرَ" okuma 107'de |
+| **36** | III, 102–103 | Ahidnâme ve iktâlarda iki şahit; Peygamber'in hüküm mektupları | 189 | **Sırada.** "مِنْ اثْنَيْنِ" önünde "أَكْثَرَ" düşmüş olabilir. **B:** aynı |
 | 37 | III, 103–105 | Halifelerin uygulamalarıyla delil: nine, izin isteme, cenin, Fâtıma bt. Kays, Hakem, Berva', kunut sureleri, Hişâm b. Hakîm | 272 | "فِي الْحَبْسِ" (→ الْجَنِينِ); "الْعِلَّةُ مُوجِبَةٌ" (→ مَوْجُودَةٌ). **B:** ikisi de aynı |
 | 38 | III, 105–106 | Toplu cevap: Bu haberleri âhâd olduğu için değil, illetleri sebebiyle reddettiler | 346 | "كَأَنْ يَكُونَ" Şâmile'nin hatasıydı, metinde baskıya göre "كَانَ يَكُونُ" yapıldı; III, 106 başında yinelenen cümle |
 | 39 | III, 106–107 | Ebû Bekir ve Muğîre'nin nine haberi (Îsâ b. Ebân'ın açıklaması); Bilâl'in haberiyle hükmün bozulması | 216 | "وَإِلَّا قَدْ ضَعُفَ" (**B:** aynı); "إنْ تَأْتِنِي" metinde baskıya göre "أَنْ تَأْتِنِي" yapıldı (→ ائْتِنِي de okunabilir) |
@@ -126,7 +127,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 7. Bitişte uzman kontrolü önerilir. Baskıyla karşılaştırma makine okumasına dayanır; makinenin Şâmile ile aynı yanlışı okuduğu bir harf gözden kaçmış olabilir.
 8. İsteğe bağlı: az dolu izah sonlarını (6 ve 29; yedişer satır) kaynaklı içerikle doldurmak.
 
-**Gelinen yer:** Tercüme III, 102'nin ortası (4. bab, blok 35). 35 bloğun hepsi bağımsız denetimden geçti; ilk 34'ünün geniş izahı var. PDF 432 sayfa (2026-12-29, 17 × 24 cm). `dene`nin bıraktığı uyarılar bilinçlidir: iki izahın son sayfası yedişer satır (PDF 81, 351); beş satırdan uzun dört tablo iki sayfaya bölünüyor (PDF 174–175, 187–188, 199–200, 275–276), başlık satırı ikinci sayfada tekrar ediyor.
+**Gelinen yer:** Tercüme III, 102'nin ortası (4. bab, blok 35). 35 bloğun hepsi bağımsız denetimden geçti, hepsinin geniş izahı var. PDF 432 sayfa (2026-12-29, 17 × 24 cm). `dene`nin bıraktığı uyarılar bilinçlidir: iki izahın son sayfası yedişer satır (PDF 81, 351); beş satırdan uzun dört tablo iki sayfaya bölünüyor (PDF 174–175, 187–188, 199–200, 275–276), başlık satırı ikinci sayfada tekrar ediyor.
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?
