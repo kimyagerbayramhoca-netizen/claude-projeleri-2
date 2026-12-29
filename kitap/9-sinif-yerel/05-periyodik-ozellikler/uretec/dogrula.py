@@ -466,6 +466,9 @@ if html:
         kontrol(f"sayfada '{metin}' var", metin in duz)
     kontrol("Medeniyetimizden: Divriği Darüşşifası hastane (şifahane) olarak anlatılır; caminin adı yalnız UNESCO bilgisinde",
             "Divriği Darüşşifası" in duz and "hastane" in duz and duz.count("Ulu Cami") == 1)
+    # mühürlerin altındaki yol adı bu üniteninki mi (yazılmazsa ortak çizim "VAN GÖLÜ TURU" basar)
+    muhurler = [re.findall(r"<textPath[^>]*>([^<]*)</textPath>", m)[-1] for m in re.findall(r'<svg[^>]*class="muhur [^>]*>.*?</svg>', html, re.S)]
+    kontrol(f"{len(muhurler)} mührün altında bu yolun adı yazıyor: {sorted(set(muhurler))}", len(muhurler) == 8 and set(muhurler) == {"MADEN YOLU II"})
 else:
     print("UYARI: unite.html yok; önce python3 uretec/kur.py çalıştır.")
 

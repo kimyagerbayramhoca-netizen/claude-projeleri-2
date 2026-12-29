@@ -310,7 +310,7 @@ u.calistir()
 | `{{sayfa|13}}` · `{{sayfa|13|de}}` · `{{ek|13|de}}` | sayfa göndermesi (kitap kaymalı): `13` · `13’te` · `te`. Ekler: `de` (bulunma), `den`, `e`, `i`; Türkçe ses uyumuna göre (`6’da`, `40’ta`, `3’ü`) |
 | `{{mol|AD|rx,ry,rz|genişlik|e|ion}}` | 3B molekül (`e` element harfleri, `ion` Na₂CO₃ iyon yükleri) |
 | `{{kristal|genişlik}}` | NaCl kristali |
-| `{{muhur|yanlis}}` `{{muhur|dogru}}` | yıldız mühür |
+| `{{muhur|yanlis}}` `{{muhur|dogru}}` | yıldız mühür. Alt yazı verilmezse "VAN GÖLÜ TURU" basılır: her ünitenin `kur.py`'sinde `muhur` yer tutucusu yolun adıyla yeniden tanımlanır (10/06). Ad 14 harften uzunsa harf aralığı daraltılır (10/05), yoksa uçları ortadaki yazıya değer |
 | `{{cay|seviye|b}}` | çay bardağı (`b` = boyanacak boş bardak) |
 | `{{kose}}` | dört tezhip köşebendi (`.medeniyet` içinde) |
 | `{{kilim}}` | kilim şeridi |

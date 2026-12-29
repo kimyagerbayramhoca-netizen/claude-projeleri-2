@@ -278,6 +278,10 @@ if html:
         iyon[ad] = (g.group(1).count(">+</text>"), g.group(1).count(">−</text>")) if g else (0, 0)
     kontrol(f"s.2 çözünme çizimi: kristalde (+, −) = {iyon['kristal']}, ayrılınca {iyon['ayrilan']}; kristal nötr ve sayılar aynı",
             iyon["kristal"][0] == iyon["kristal"][1] > 0 and iyon["kristal"] == iyon["ayrilan"])
+    # mühürlerin altındaki yol adı bu üniteninki mi (yazılmazsa ortak çizim "VAN GÖLÜ TURU" basar)
+    muhurler = [re.findall(r"<textPath[^>]*>([^<]*)</textPath>", m)[-1] for m in re.findall(r'<svg[^>]*class="muhur [^>]*>.*?</svg>', html, re.S)]
+    kontrol(f"{len(muhurler)} mührün altında bu yolun adı yazıyor: {sorted(set(muhurler))}", len(muhurler) == 8 and set(muhurler) == {"PAMUKKALE–AFYON"}
+            and html.count('font-size="5.6" letter-spacing=".4"') == 8)   # dar aralık: uçlar ortadaki yazıya değmesin
 else:
     print("UYARI: unite.html yok; önce python3 uretec/kur.py çalıştır.")
 

@@ -106,6 +106,7 @@ def hazine_yapragi_kisa():
 u.hazine_yapragi = hazine_yapragi_kisa
 u.yer_tutucu("nisan-sayim", nisan_sayim)
 u.yer_tutucu("harita-etiket", harita_etiket)
+u.yer_tutucu("muhur", lambda tur, boy="": U.muhur(u.yeni("mh"), tur, alt="MADEN YOLU II"))   # mühür alt yazısı bu yolun adı
 u.yer_tutucu("final", final)
 
 if __name__ == "__main__":

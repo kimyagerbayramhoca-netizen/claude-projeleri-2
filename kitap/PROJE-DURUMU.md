@@ -9,14 +9,16 @@ Yeni oturumda yalnızca bunu oku. Ayrıntı gerekirse `kitap/PROJE-AYRINTI.md` i
 - Otomatik sıfırlama sınırı 100 binde kalıyor (kullanıcı kararı), yeniden sorma.
 - Karar bekleyenler: hedef sınav yılı, kitap boyu ve kâğıt, haritanın konu başına mı ünite başına mı olacağı.
 
-## Hazır ünitelerde giderilen üç eski kusur (29 Aralık 2026, kullanıcı onayladı)
+## Hazır ünitelerde giderilen eski kusurlar (29 Aralık 2026, kullanıcı onayladı)
 
 - **Üst şerit, 11 ünite:** uzun yer adlarında akçe kutusu sayfanın sağından taşıyordu, 65 sayfada kesikti. Şimdi sığmayan 99 sayfada rota adı yazılmıyor, durak ve yer adı kalıyor. Ünitenin `uretec/kur.py` dosyasında tek satır: `sayfa_duzeni.serit(u)`. `yeni_unite.py` ile açılan üniteye de eklenir.
 - **9/03:** s.12'de üst üste binen kartlar ayrıldı. Dört Sınav Radarı kutusunda "sık sorulur" yerine gerçek soru sayısı ve yıllar var: `{{radar-sayi|kazanım}}`, `yerel-ortak/radar.py`, `cikmis_sorular.json`.
 - **10/05 s.2:** çözünme çiziminde kristalde 4 artı 4 eksi iyon var, ayrılınca aynı sekiz iyon kalıyor. `dogrula.py` bunu sayfadan sayar.
 - 9/03 dışındaki on ünite yeniden kurulunca Kasım'daki yazı tipi düzeltmesi de sayfalara geçti: ortak rozet yazıları Baloo oldu, taşan yok. Dokuz ünitenin kendi çizimlerinde (9/03 ve 10/02 dışında, `uretec/*.py`) ad hâlâ tırnaksız; o yazılar Nunito görünüyor.
 - `onizleme/` görüntüleri bilerek yenilenmedi (170 dosya, 181 MB; her oturum bütün depoyu indiriyor). Güncel olan PDF'lerdir. Önizleme gerekirse `render.js` üretir; toplu kayıtta dışarıda bırak.
-- Görüldü, dokunulmadı: 10/05 ve 9/05'te mühürlerin altında "VAN GÖLÜ TURU" yazıyor, yol adı olmalı (10/06'nın `kur.py` dosyasındaki `muhur` satırı gibi). 9/03 s.2'de iki balonun ok ucu başlıktaki bir harfi kapatıyor ("KORUNUMU", "LEVHA").
+- **9/05 ve 10/05:** mühürlerin altında "VAN GÖLÜ TURU" yazıyordu; şimdi "MADEN YOLU II" ve "PAMUKKALE–AFYON". Ortak çizimin varsayılanı Van Gölü'dür: `yeni_unite.py` ile açılan her ünitenin `kur.py` dosyasında `muhur` yer tutucusu yolun adıyla tanımlanır. `dogrula.py` adı sayfadan denetler.
+- **9/03 s.2 ve s.4:** üç balonun ok ucu bir harfi kapatıyordu; uç artık yazının altında (`::after { z-index: -1 }`, ünitenin `sablon.html` dosyasında). Resimli romanın balonu ortak `stil.css`'ten gelir (`.pano .konus::after`), ortak dosyaya dokunulmadı; o bölüm başka üniteye taşınırsa aynı satır gerekir.
+- Görüldü, dokunulmadı: 9/01, 9/03 ve 10/01'de mührün altındaki uzun ad ortadaki "YANLIŞ" ya da "DOĞRU" yazısına hafifçe değiyor (mühür 17 mm, büyütünce belli oluyor). Çözümü 10/05'in `kur.py` dosyasındaki `muhur` işlevi.
 
 ## Kurallar
 Depo kökündeki `CLAUDE.md` dosyasında; oturum başında kendiliğinden yüklenir.

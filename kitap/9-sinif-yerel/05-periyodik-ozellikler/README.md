@@ -14,7 +14,7 @@ node ../../yerel-ortak/render.js . --hepsi [--onizleme]                     # + 
 node ../../yerel-ortak/render.js . 3 4 --pdfsiz                             # yalnız 3. ve 4. sayfanın PNG'si
 ```
 
-`dogrula.py` 253 denetim yapar → `SONUÇ: hepsi doğru`:
+`dogrula.py` 254 denetim yapar → `SONUÇ: hepsi doğru`:
 - **Veri:** `infografik_unite.VERI` klasik ünitenin `svgler.py`/`sablon.html` değerleriyle aynı (yarıçap, iyon yarıçapı, İE₁,
   ardışık İE tabloları, EN); element adları, atom numaraları, periyot/grup ve sınıflar kitabın tablosuyla
   (`yerel-cerceve/uretec/elementler.py`) aynı; sayfada geçen her “Sembol sayı” (EN, İE₁, yarıçap) VERI ile aynı.
@@ -23,7 +23,7 @@ node ../../yerel-ortak/render.js . 3 4 --pdfsiz                             # ya
 - **Sorular:** bütün görev, tuzak, hızlı görev, kıssa, meclis, merdiven, imtihan ve Üstad soruları yeniden hesaplanır; tek doğru şık;
   İmtihan ve Üstad’da A–E her biri en az bir kez.
 - **Sayfa:** `data-dogru` işaretleri, Cevaplar ızgarası ve durak etiketleri, çözüm satırları, meclis hükümleri, NEDEN ≤ 14 /
-  DOĞRUSU ≤ 45 harf, merdiven ≤ 50 harf, 46 öğretmen metni, CEVABIN = ters cevap, hazine kartı kendi durak sayfasında.
+  DOĞRUSU ≤ 45 harf, merdiven ≤ 50 harf, 46 öğretmen metni, CEVABIN = ters cevap, hazine kartı kendi durak sayfasında, mühürlerin altında bu yolun adı.
 - **Akçe:** her durak sayfasındaki akçe çipleri + hazine kartları = levhadaki akçe = meta.json; toplam 1400; HUD çubuğu.
 
 ## Dosyalar
@@ -32,7 +32,7 @@ node ../../yerel-ortak/render.js . 3 4 --pdfsiz                             # ya
 |---|---|
 | `uretec/meta.json` | künye: 6 durak (yer, başlık, enlem–boylam, sayfa, akçe), Divriği Kalesi, 8 nişan (Üstad Mührü bonus), H1–H12, Divriği Darüşşifası, 12 kavram; `hud: "Maden Yolu II"` |
 | `uretec/sablon.html` | 16 sayfanın içeriği; başta üniteye özel küçük CSS |
-| `uretec/kur.py` | sayfa künyesi (HUD, altbilgi, akçe çubuğu), `{{harita-etiket}}`, `{{final}}` (Divriği Kalesi burcu), `{{nisan-sayim}}` (4 × 2), kesme yaprağında kısa rota adı |
+| `uretec/kur.py` | sayfa künyesi (HUD, altbilgi, akçe çubuğu), `{{harita-etiket}}`, `{{final}}` (Divriği Kalesi burcu), `{{nisan-sayim}}` (4 × 2), mühür alt yazısı “MADEN YOLU II”, kesme yaprağında kısa rota adı |
 | `uretec/sahneler_unite.py` | bölge sahneleri ve parçaları (basamaklı demir ocağı, galeri ağzı, vagonet, cevher treni, kale sırtı, baraj, enerji direği, Kemaliye evi) + 6 nişan ikonu + açılış haritası |
 | `uretec/infografik_unite.py` | `VERI` (dogrula.py da okur) + mini tabloda yarıçaplar, r = d/2, atomdan iyona, izoelektronik seri, kromit kristali, İE₁ grafiği, karbonun ardışık İE’leri (kırık eksen), EN ısı haritası, su molekülünde halat çekme, metalik/ametalik harita, soru grafikleri, darüşşifa (temsilî) |
 | `uretec/dogrula.py` | sayısal doğrulama ve cevap anahtarı denetimi |

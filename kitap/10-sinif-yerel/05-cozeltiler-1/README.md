@@ -13,7 +13,7 @@ node ../../yerel-ortak/render.js . --hepsi [--onizleme]                     # + 
 node ../../yerel-ortak/render.js . --pdfsiz 3 4                             # yalnız 3. ve 4. sayfanın PNG'si
 ```
 
-`dogrula.py` 173 denetim yapar (bütün sayılar, s.2 çözünme çizimindeki iyonlar, tek doğru şık, grafik verisi ↔ soru, sayfadaki `data-dogru` işaretleri,
+`dogrula.py` 174 denetim yapar (bütün sayılar, s.2 çözünme çizimindeki iyonlar, mühürlerdeki yol adı, tek doğru şık, grafik verisi ↔ soru, sayfadaki `data-dogru` işaretleri,
 Cevaplar ızgarası ve çözüm satırları, meclis hükümleri, öğretmen metinleri, akçe ve HUD çubuğu) → `SONUÇ: hepsi doğru`.
 
 ## Dosyalar
@@ -22,7 +22,7 @@ Cevaplar ızgarası ve çözüm satırları, meclis hükümleri, öğretmen meti
 |---|---|
 | `uretec/meta.json` | künye: 6 durak (yer, başlık, enlem–boylam, sayfa, akçe), kale, 8 nişan (Üstad Mührü bonus), H1–H12, 4 medeniyet, 11 kavram |
 | `uretec/sablon.html` | 16 sayfanın içeriği; başta küçük üniteye özel CSS (`.dar` sıkı durak sayfaları, grafik yükseklikleri) |
-| `uretec/kur.py` | sayfa künyesi (HUD, altbilgi, akçe çubuğu), `{{harita-etiket}}`, `{{final}}` (Afyon burcu), `{{nisan-sayim}}` (4 × 2) |
+| `uretec/kur.py` | sayfa künyesi (HUD, altbilgi, akçe çubuğu), `{{harita-etiket}}`, `{{final}}` (Afyon burcu), `{{nisan-sayim}}` (4 × 2), mühür alt yazısı “PAMUKKALE–AFYON” (dar harf aralığı) |
 | `uretec/sahneler_unite.py` | bölge sahneleri ve parçaları (traverten basamakları, buhar, Afyon kalesi kayası, Afyon evi) + 6 nişan ikonu |
 | `uretec/infografik_unite.py` | `VERI` (grafik verisi; dogrula.py da okur) + çözünme basamakları, sabun miseli, iletkenlik, çözünürlük/gaz/doygunluk/X/O₂/Na₂SO₄/A–B grafikleri, İbn Sînâ resmi |
 | `uretec/dogrula.py` | sayısal doğrulama ve cevap anahtarı denetimi |

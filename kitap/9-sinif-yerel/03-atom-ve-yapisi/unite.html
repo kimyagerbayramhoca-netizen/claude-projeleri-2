@@ -1357,7 +1357,8 @@ table.ustad-tablo th { background: var(--altin-a); }
   font-size: 9.4pt; line-height: 1.22; }
 .zincir .konusma.k-ust { grid-row: 1; align-self: end; } .zincir .konusma.k-alt { grid-row: 3; align-self: start; }
 .zincir .konusma::after { content: ""; position: absolute; left: var(--k, 50%); width: 3.4mm; height: 3.4mm; background: inherit;
-  border: var(--cz) solid var(--obs); transform: translateX(-50%) rotate(45deg); }
+  border: var(--cz) solid var(--obs); transform: translateX(-50%) rotate(45deg); z-index: -1; } /* -1: ok ucu yazının altında kalsın, harf kapatmasın */
+.pano .konus::after { z-index: -1; }   /* resimli romandaki balonlarda da */
 .zincir .konusma.k-ust::after { bottom: -2.05mm; border-top: 0; border-left: 0; }
 .zincir .konusma.k-alt::after { top: -2.05mm; border-bottom: 0; border-right: 0; }
 .zincir .konusma .olay { display: block; font-weight: 900; font-size: 7pt; letter-spacing: .07em; text-transform: uppercase; color: var(--gol-k); margin-bottom: .3mm; }

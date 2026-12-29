@@ -91,8 +91,14 @@ def nisan_sayim():
     return f'<div class="nisan-say" style="grid-template-columns:repeat(4,minmax(0,1fr));row-gap:1.2mm">{ic}</div>'
 
 
+def muhur(tur, boy=""):
+    """Mühür alt yazısı bu yolun adı. Ad uzun: harf aralığı dar tutulur ki uçları ortadaki yazıya ve çizgiye değmesin."""
+    return U.muhur(u.yeni("mh"), tur, alt="PAMUKKALE–AFYON").replace('font-size="5.6" letter-spacing="1"', 'font-size="5.6" letter-spacing=".4"')
+
+
 u.yer_tutucu("nisan-sayim", nisan_sayim)
 u.yer_tutucu("harita-etiket", harita_etiket)
+u.yer_tutucu("muhur", muhur)
 u.yer_tutucu("final", final)
 
 if __name__ == "__main__":
