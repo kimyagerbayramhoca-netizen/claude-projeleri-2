@@ -62,6 +62,7 @@ h1 .dn, h2 .dn, h3 .dn { font-size: 1rem; font-weight: normal; font-style: norma
   font-weight: normal; font-style: normal; color: #000; letter-spacing: 0; text-transform: none; }
 .dn::footnote-call { content: counter(footnote); font-size: 0.68em; vertical-align: super; line-height: 0; padding-left: 0.05em; font-weight: normal; font-style: normal; }
 .dn::footnote-marker { content: counter(footnote) ". "; }
+.dn-ara { font-size: 0.68em; vertical-align: super; line-height: 0; font-weight: normal; font-style: normal; } /* yan yana iki dipnot: 5,6 */
 .dnp { display: block; }
 .dnp:first-child { display: inline; }
 .dnp.dn-ar:first-child { display: block; }

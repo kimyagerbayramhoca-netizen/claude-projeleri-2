@@ -45,6 +45,14 @@ def _url(p):
     return Path(p).resolve().as_uri()
 
 
+DN_SON = "<!--dn-->"  # dipnotun bittiği yer; hemen ardından ikinci dipnot gelirse araya virgül konur
+
+
+def dipnot_ayir(html):
+    """Yan yana iki dipnot işareti "56" gibi tek sayı görünmesin: "5,6"."""
+    return html.replace(DN_SON + '<span class="dn">', '<span class="dn-ara">,</span><span class="dn">').replace(DN_SON, "")
+
+
 class HtmlYazar:
     def __init__(self, k, yt: YaziTipleri, duzen: Duzen, dizin_sayfalari=None, bos_sayfa=0):
         self.k = k
@@ -101,7 +109,7 @@ class HtmlYazar:
                 ic.append(f'<span class="dnp dn-ar" lang="ar" dir="rtl">{self.ic(metin)}</span>')
             else:
                 ic.append(f'<span class="dnp">{self.ic(metin)}</span>')
-        return f'<span class="dn">{"".join(ic)}</span>'
+        return f'<span class="dn">{"".join(ic)}</span>{DN_SON}'
 
     # ---------- bloklar ----------
     def blok(self, b):
@@ -450,7 +458,7 @@ class HtmlYazar:
         return sablon
 
     def html(self):
-        govde = "\n".join(self.belge())
+        govde = dipnot_ayir("\n".join(self.belge()))
         m = self.k.meta
         filigran = '<div class="taslak-filigran">TASLAK</div>' if getattr(self.k, "taslak", False) else ""
         return (f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>{E(m["baslik"])}</title>'
