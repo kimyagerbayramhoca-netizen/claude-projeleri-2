@@ -9,7 +9,7 @@ etiketler: kitap,akaid,tercume,belge
 # Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 
 ## Amaç
-Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, çok ciltli bir kitap. İlk cildi mezhepler tarihidir. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Sırada birinci cildin ilk bölümü var.**
+Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, çok ciltli bir kitap. İlk cildi mezhepler tarihidir. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk sayfası hazır.**
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
@@ -25,7 +25,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 |---|---|---|---|
 
 ## Bu işe özel kurallar
-- **Parça parça çalışılır:** her turda en çok bir sayfa (ağır metinde bir paragraf) yazılır, gösterilir, "devam" beklenir.
+- **Parça parça çalışılır:** her turda en çok bir sayfa (ağır metinde bir paragraf) yazılır, gösterilir, "devam" beklenir. Tasarım da sayfa sayfa yapılır: her parça yazısı, haritası ya da tablosu, dipnotu ve sayfa düzeni bitmiş hâliyle verilir, düzen toptan sona bırakılmaz. Süre kısıtı yok; acele edilmez, ayrıntı atlanmaz.
 - **Geniş izahat:** her başlığın sonuna bir `::: izah` konur (1.000–1.500 kelime, dört–altı sayfa). Sırası: Ne aranıyor? → delil delil ya da söz söz açıklama → bir bakışta (tablo) → Kilit kavramlar → Neden önemli? Her cümle kaynaklıdır, kişisel yorum girmez; yorum yalnız "Claude'un yorumu" bölümündedir. Tasnif ve tablo bizimse bu söylenir. Kendi bölümü olan âlimin vefat tarihi izahta yazılmaz, ötekilerin ilk anışta yazılır.
 - **İzah atıfları** `kitap.md`'de parantezle yazılır: `(Yazar, *Eser*, cilt, sayfa)`. Arapça cümlesi ve Şâmile linki kitap klasörünün kökündeki `kaynak-defteri.yaml`'a girer (Drive'daki adı `kaynak-defteri-izah.yaml`; ana metnin defteri `denetim/` altındadır). Hadis atfı köşeli yazılır ve `nr.` taşır. Basılırken `izahdn.py` bu atıfları dipnota çevirir; metin parantezle kesilmez.
 - Her konunun sırası: Mesele nedir? → deliller (âyet ve hadis kutusu) → karşı görüşler → selef → Mâtürîdî → Eş'arî → mukayese → Claude'un yorumu → özet. Tekrar soruları konmaz. Selef ilk üç asırdır.
@@ -35,11 +35,15 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Arapça metin konur, tercümeyi Claude yapar (`klasik-tercume`, `islami-kitap`). Âyet mealleri de bizimdir: künyede `meal: yok` ve `kunye_ek` durur, her `::: ayet` kutusuna meal elle yazılır. Yayımlanmış Türkçe tercümelerden ve muhakkik notlarından metin alınmaz.
 - "Claude'un yorumu" ayrı kutuda ve imzalıdır; nakiller kaynaklı, fetva ve tekfir yok. Kitabın başında Claude'un yapay zekâ olduğu yazılır. Mukayese tarafsızdır, tercih yalnız yorumda bulunur.
 - Akıl haritaları Görsel Stüdyo ile, siyah-beyaz baskıya göre çizilir.
+- **1. cildin bölümleri** kısa bir açılış sözüyle başlar (`::: soz`): Arapçası anlam satırlarına bölünür, her satırın tercümesi altta aynı sırada durur. Bölümün akıl haritası ikinci sayfadadır. Tablo ve harita sayfayı bölmez; bir sayfada en çok bir büyük öge bulunur. Karşılıklı sayfalar (2–3, 4–5 …) birlikte düşünülür.
+- **Fırka adını kimin koyduğu söylenir.** Muhalifin verdiği ad, o topluluğun kendi adıymış gibi yazılmaz. "Ehl-i sünnet" sözünün geniş, dar ya da hadisçilere mahsus anlamından hangisinin kastedildiği her yerde belli olur.
+- Yazım: ق ve غ harfinden sonraki uzun a `ā` ile yazılır (*Makālât*, *Tabakāt*, *el-İntikā*, Kādî); ك harfinden sonraki `â` kalır (zekât, inkâr, kâfir).
 - Kitap dosyaları depoya konmaz, kullanıcıya doğrudan gönderilir.
 - Bu işin kendi PR'ları (yalnız iş dosyası güncellemesi) çakışma ve hata yoksa sorulmadan birleştirilir.
 - **Bir imamın kitabı elimizdeyse görüşü oradan alınır;** başkasının nakli ikinci sırada kalır. İkisi çatışırsa ikisi de yazılır (örnek: istisnâda Sübkî ile Mâtürîdî).
 - Tabloda Arapça satırlar üst üste biniyor; Arapça ibare tabloya değil, listeye satır içi konur.
-- Üretim: `python3 dizgi.py <islami-kitap>/scripts/kitap.py yap kitap.md --bicim pdf`. Yanında `ek.css`, `izahdn.py` ve `dizgi_yama.py` bulunur (hepsi Drive'daki iş klasöründe).
+- Üretim: `python3 dizgi.py <islami-kitap>/scripts/kitap.py yap kitap.md --bicim pdf`. Yanında `ek.css`, `izahdn.py` ve `dizgi_yama.py` bulunur (hepsi Drive'daki iş klasöründe). 1. cildin kendi klasörü vardır (Drive'da `Cilt 1 - Mezhepler Tarihi`); orada `./yap.sh <ad>` dizer ve sayfaları resme çevirir.
+- Arapça, kaynağıyla `harfkars.py kitap.txt kaynak.txt` ile harf harf karşılaştırılır (hareke ve noktalama sayılmaz).
 - Kısa söz kutuları sayfa sonunda bölünebilir. "(ö. 37/657)", "s. 272", "Hz. Peygamber", "124. âyet" satır sonunda bölünmez.
 - Her dizgiden sonra `python3 -I kayipnot.py cikti.pdf` çalıştırılır. WeasyPrint 70 sayfa sonunda bir dipnotu hiç basmayabiliyor; `dizgi_yama.py` bunu giderir, `kayipnot.py` sınar.
 - Bir söz nakille geliyorsa nakleden metinde de söylenir (örnek: Teftâzânî'nin sözü, Remlî'nin naklinden).
@@ -73,9 +77,16 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
   - Kelâm fırkaları: 9 Kaderiyye, Cebriyye, Cehmiyye · 10 Mu'tezile (beş esas, kolları, Mihne) · 11 Müşebbihe ve Kerrâmiyye
   - Ehl-i sünnet: 12 selef, ehl-i hadis ve dört imam · 13 Mâtürîdîlik · 14 Eş'arîlik · 15 Ehl-i sünnet'in birleştiği esaslar · 16 Mâtürîdî–Eş'arî farkları (on üç mesele, hangi konuda ele alındığı)
   - Sonda "kim, hangi soruda, nerede durur" haritası
+- **1. cilt, 1. bölümün kaynakları** (Arapça metinler Drive'da `bolum1-kaynaklar.md`, sayfa planı `bolum1-plan.md`):
+  - Mezhep: Zebîdî, *Tâcü'l-arûs*, II, 450 (7030/969) · Feyyûmî, *el-Misbâh*, I, 210–211 (12145/1069) · Hattâb, *Mevâhibü'l-celîl*, I, 24 (569/23) · Heytemî, *Tuhfetü'l-muhtâc*, I, 38 (9059/39) · itikadda kullanımı: Lâlekâî, I, 197 (9200/349) · Sübkî, *Muîdü'n-niam*, 62 (16728/60)
+  - Fırka: İbn Fâris, *Mekāyîsü'l-luga*, IV, 493–494 (21710/2033–2034) · Zebîdî, XXVI, 290 (7030/13946) · sayım ölçüsü ve dört kaide: Şehristânî, I, 11–14 (11812/9–12) · İbn Hazm'ın beş fırkası ve umdeleri: *el-Fasl*, II, 88–90 (6521/245–247)
+  - Kim ümmetten sayılır: Bağdâdî, *el-Fark*, 8–11 (6520/7–10); Ehl-i sünnet'in sekiz sınıfı 302–303 (6520/300–301; ilk üçü bu neşirde düşmüş) · Eş'arî'nin son sözü, *Siyer*, XV, 88 (10906/9359)
+  - Bid'at, sünnet, cemâat: Şâtıbî, *el-İ'tisâm*, I, 47 (36558/155) ve III, 209–217 (36558/1173–1181) · İbn Receb, *Câmiu'l-ulûm*, II, 120 (4268/637)
+  - Adın ilk izleri: İbn Sîrîn, Müslim, Mukaddime, I, 11 (711/39) · Mâlik, İ 35 (6733/28; senedinde adı verilmeyen râvi var) · Şâfiî, *er-Risâle*, nr. 1316–1320 (8180/560–561; iki dizgi hatası, basılıdan doğrulanacak) · Ebû Hanîfe'nin Bettî'ye mektubu Şâmile'de yok, asıl neşir görülmeden kullanılmaz
+  - Adları kim koydu: Lâlekâî, III, 588 (9200/1029) · Şehristânî, I, 43 (11812/45) · geniş ve dar anlam: İbn Teymiyye, *Minhâc*, II, 221 (927/778) · kolları: Seffârînî, I, 73 (8353/73)
 - **On dört konu:** 1 akıl ve nakil · 2 Allah'ı bilmenin vücûbu · 3 tevhid ve zâtî sıfatlar · 4 fiilî sıfatlar ve tekvîn · 5 haberî sıfatlar · 6 kelâmullah · 7 rü'yetullah · 8 kader, irade, kesb · 9 hüsün ve kubuh · 10 iman · 11 büyük günah ve tekfir · 12 peygamberlik, mûcize, kerâmet · 13 âhiret · 14 sahâbe ve imâmet
 - **Selef:** *el-Fıkhü'l-ebsat* 6387, *el-Fıkhü'l-ekber* 6388, Ahmed b. Hanbel 6418, Müzenî 6484, Tahâvî 574, Ebû Ubeyd 11316, İbn Ebî Şeybe 7767, Harb el-Kirmânî 121
-- **Dört imam, kaynaklar:** F *el-Fıkhü'l-ekber* 6388 · İ İbn Abdülber, *el-İntikâ* 6733 · K Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, IV, 234 (9062/1354) · T Kādî İyâz, *Tertîbü'l-medârik*, II (31215, sayfa kimliği = basılı + 222) · B Beyhakī, *Menâkıbü'ş-Şâfiî*, I (22797, kimlik = basılı + 42) · Z Zehebî, *el-Arş*, II, 293 (7350/645) · U Ahmed, *Usûlü's-sünne* 6418 · A Temîmîlerin Ahmed akîdesi (1049; 265–290 Rizkullah, 293–308 Ebü'l-Fazl; Ahmed'in kendi metni değil, "şöyle derdi" diye aktarım). Ayrıca Lâlekâî 9200 (Mâlik 1913, 943; Ahmed 1970), İbn Ebî Hâtim 1485
+- **Dört imam, kaynaklar:** F *el-Fıkhü'l-ekber* 6388 · İ İbn Abdülber, *el-İntikā* 6733 · K Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, IV, 234 (9062/1354) · T Kādî İyâz, *Tertîbü'l-medârik*, II (31215, sayfa kimliği = basılı + 222) · B Beyhakī, *Menâkıbü'ş-Şâfiî*, I (22797, kimlik = basılı + 42) · Z Zehebî, *el-Arş*, II, 293 (7350/645) · U Ahmed, *Usûlü's-sünne* 6418 · A Temîmîlerin Ahmed akîdesi (1049; 265–290 Rizkullah, 293–308 Ebü'l-Fazl; Ahmed'in kendi metni değil, "şöyle derdi" diye aktarım). Ayrıca Lâlekâî 9200 (Mâlik 1913, 943; Ahmed 1970), İbn Ebî Hâtim 1485
 
 | Konu | Ebû Hanîfe | Mâlik | Şâfiî | Ahmed |
 |---|---|---|---|---|
@@ -98,7 +109,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 - **Konu 2, Ebû Hanîfe'nin sözü** Hâkim eş-Şehîd'in *el-Müntekā*'sından, Ebû Yûsuf rivayetidir. Buhâra âlimleri "peygamber gönderildikten sonra" diye anlar (*Teysîrü't-Tahrîr*, II, 152, 6327/537). Ayrıca Zerkeşî, *el-Bahr*, I, 186 (21593/184).
 - **İmanda imamlar arası fark:** F 55 (6388/27): ikrar ve tasdik; inanılacak şeyler bakımından artmaz ve eksilmez, yakîn ve tasdik bakımından artar ve eksilir (cümle eksiltilmeden aktarılır). Öbür üçü: söz ve amel, artar ve eksilir. Mâlik'ten iki rivayet daha: eksilmesinde durur (İ 33, T 43); "Biz müminiz deyip susun" (T 42). Beyhakī, Şâfiî'nin sözünü imanın kemâline hamleder (B 394).
 - **Numune konu, iman (kitap/sayfa kimliği → basılı):**
-  - Karşı görüşler: Eş'arî, *Makâlât* 37614: Hâricîler 86, Cehm 132 ve 279, Kerrâmiyye 141, Mu'tezile 266
+  - Karşı görüşler: Eş'arî, *Makālât* 37614: Hâricîler 86, Cehm 132 ve 279, Kerrâmiyye 141, Mu'tezile 266
   - Şâfiî: B 388 (22797/430), 393 (/435), Beyhakī'nin "kemâl" açıklaması 394 (/436)
   - Selef: Ebû Ubeyd 11316/36 → 38 (Evzâî, istisnâ), /43 → 45; Tahâvî 574/139–140 → 153–154
   - Mâtürîdî, *Kitâbü't-Tevhîd* 6365: 371–373 → 373–375 (kalp), 378 → 380 (tasdik, marifet değil), 383 (imanın yaratılması), 386–388 → 388–390 (istisnâyı terk), 391 → 393 (İslâm ve iman). Gaznevî 6371/172–178 → 250–258
@@ -110,7 +121,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 - **Konu 12'nin karşı görüşleri:** Berâhime peygamberliği inkâr eder (*el-Milel*, III, 95–96, 11812/590–591; *el-Fasl*, I, 63, 6521/55; *Temhîd*, 126, 6389/104). Mu'tezile velînin kerâmetini inkâr eder (*el-Fark*, 334–335, 6520/332–333). Nazzâm, Kur'ân'ın nazmındaki i'câzı inkâr eder (*el-Fark*, 114, 6520/113).
 - **Mâtürîdî:** *Kitâbü't-Tevhîd* 6365, *Te'vîlât* 95590, Gaznevî 6371, Ömer en-Nesefî *et-Teysîr* 2063
 - **Eş'arî:** *el-İbâne* 8178, *Risâle ilâ ehli's-sagr* 11214, Bâkıllânî 6389, Cüveynî 6398, Gazzâlî 9217 ve 6397, Râzî 6372, Halîmî 18567
-- **Fırkalar:** Şehristânî, *el-Milel* 11812: Mu'tezile 45–52, Cebriyye ve Cehmiyye 96–100, Sıfâtiyye ve selef 106–108, Müşebbihe ve Kerrâmiyye 120–129, Hâricîler 130–133, Mürcie 162–172 (Ebû Hanîfe bahsi 166), Şîa 173–176, tarih 27–31. Bu neşirde dizgi hataları var; alıntılanacak cümle sınanır. Eş'arî, *Makâlât* 37614: on sınıf 5, Hâricîler 86, Mürcie 132, Mu'tezile 155 ve beş esas 278, Cehm 279, ehl-i hadis 290–298. Bağdâdî 6520, İbn Hazm 6521
+- **Fırkalar:** Şehristânî, *el-Milel* 11812: Mu'tezile 45–52, Cebriyye ve Cehmiyye 96–100, Sıfâtiyye ve selef 106–108, Müşebbihe ve Kerrâmiyye 120–129, Hâricîler 130–133, Mürcie 162–172 (Ebû Hanîfe bahsi 166), Şîa 173–176, tarih 27–31. Bu neşirde dizgi hataları var; alıntılanacak cümle sınanır. Eş'arî, *Makālât* 37614: on sınıf 5, Hâricîler 86, Mürcie 132, Mu'tezile 155 ve beş esas 278, Cehm 279, ehl-i hadis 290–298. Bağdâdî 6520, İbn Hazm 6521
 - **Orta yol haritası:** Tahâvî 574/154–155
 - **Tarihler (Zehebî, *Siyer* 10906):** Ma'bed el-Cühenî 80'de asıldı, Halîfe'ye göre 90'dan önce öldü (3340); Vâsıl 80–131 (4236–4237, vefat "kîle" ile); Cehm (4276–4277); Mihne 218 (6532); Mütevekkil mihneyi kaldırdı (7520), 234 (7523); Eş'arî ö. 324 (9357). Mâtürîdî ö. 333: 1130/610. Sıffîn 37 (Fesevî, *el-Ma'rife ve't-târîh*, III, 313, 12403/1864). Cehm'in ölümü 128/745-46; *el-Milel*'de (I, 86) yalnız "Emevîlerin sonunda Merv'de öldürüldü" geçer.
 - **Mâtürîdî–Eş'arî farkları:** Sübkî, *Tabakāt* 6739/1052–1061 (III, 378–387), on üç mesele. Lafzî yedi: istisnâ (10), saadet ve şekavet (8), kâfire nimet (8), vefattan sonra risâlet (12, Eş'arî'ye iftira der), irade ve rızâ (8), mukallidin imanı (2), kesb (8). Mânevî altı: itaat edene azap (9), marifetullahın vücûbu (2), fiilî sıfatların kıdemi (4), mushafta yazılan (6), güç yetirilemeyenin teklifi (9), peygamberden küçük günah (12). Parantezdeki sayı konu numarasıdır.
@@ -143,6 +154,10 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | İlk cilt mezhepler tarihidir, kitap çok ciltli olur | Kullanıcı: "kitabın ilk cildine mezhepler tarihi olsun" |
 | 2026-12-29 | İzahtaki kaynaklar da dipnotta basılır | Claude: ana metinde kaynaklar dipnotta; parantezler cümleyi kesiyordu |
 | 2026-12-29 | Âyet mealleri de bu kitap için yapılır; künyedeki "Diyanet İşleri meali" satırı kaldırıldı | Claude: delil mealleri zaten bizimdi, künye yanlış bilgi veriyordu; yalnız Tevbe 9/124 Diyanet mealinden geliyordu |
+| 2026-12-29 | Tasarım da sayfa sayfa yapılır, her sayfa bitmiş verilir | Kullanıcı: "Şimdi paragraf paragraf ya da sayfa sayfa tasarlamanı yap, yani parça parça; gözden bir şey kaçırma, uzun sürmesi sorun yok" |
+| 2026-12-29 | 1. bölümün ekseni: görüş mezheptir, o görüşü benimseyen topluluk fırkadır | Claude; Şehristânî (I, 13) böyle tarif eder |
+| 2026-12-29 | Bölüm Eş'arî'nin sözüyle açılır (*Makālât*, 1–2); akıl haritası ikinci sayfada | Claude: söz ayrılığı da birliği de haber verir; kullanıcı haritayı okuyucuya kolaylık için istedi |
+| 2026-12-29 | TASLAK uyarısı bölüm başındaki boşluğa alındı | Claude: uyarı metni aşağı itmesin, sayfa düzeni baskıdakiyle aynı kalsın |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -170,6 +185,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | İlk izah yazıldı: "Beş Delil, İki Okuyuş" (iman, s. 4–9). İzahın kaynakları dipnota alındı; dizgi programının sayfa sonunda düşürdüğü bir dipnot ve satır sonunda bölünen kısaltmalar düzeltildi | ana oturum |
 | 2026-12-29 | İzahın bağımsız denetimi: 25 bulgu, atıf ve sayfa hatası yok. Her bulgu kaynağından okunup metne işlendi (en önemlileri: Mâtürîdî'nin "iman ile İslâm dinde birdir" hükmü eklendi, İbnü's-Salâh'a eklenmiş "yalnız" sözü çıkarıldı) | denetim ayrı ajan, düzeltme ana oturum |
 | 2026-12-29 | Tevbe 9/124 yeniden çevrildi, künyedeki meal satırı düzeltildi. İman konusu 44 sayfa olarak gönderildi (`Iman_Tam_7.pdf`; 131 dipnot, kayıp yok); Word ve e-kitap da hatasız çıkıyor | ana oturum |
+| 2026-12-29 | 1. cildin ilk bölümü için otuza yakın eserin ilgili yerleri Şâmile'de okundu, bölüm 21 sayfa olarak planlandı. İlk sayfa (açılış) yazıldı, dizildi, Arapçası kaynağıyla harf harf karşılaştırıldı ve gönderildi | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -197,7 +213,7 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [x] Yeni skill sürümüne geçiş; sürümün ve üç dizgi düzeltmesinin ana dala alınması
 - [x] 3a Boy: 16 × 24 cm seçildi, iman bu boyda dizildi (`Iman_Tam_6.pdf`)
 - [x] 3a ek: Cilt boya geçildi: 17 × 24 cm, sert kapak, 11 punto (kullanıcı: "güzel olmuş")
-- [ ] 3b Sayfa sonları, bütün izahlar girdikten sonra: altı boş kalan 15 sayfa, bölünen 3 kutu, kutusundan ayrı kalan 7 giriş cümlesi. Kayan dipnot kalmadı (`dizgi_yama.py`). Taslak hâlindeki sayfa sonu düzenleyicisi: `sayfasonu.py` (yarım, çıktısı kullanılmaz). Ölçüm aracı: `olcu.py` (ikisi de Drive'daki iş klasöründe)
+- [ ] 3b İmanın sayfa sonları, sayfa sayfa: altı boş kalan 15 sayfa, bölünen 3 kutu, kutusundan ayrı kalan 7 giriş cümlesi. Kayan dipnot kalmadı (`dizgi_yama.py`). Taslak hâlindeki sayfa sonu düzenleyicisi: `sayfasonu.py` (yarım, çıktısı kullanılmaz). Ölçüm aracı: `olcu.py` (ikisi de Drive'daki iş klasöründe)
 - [ ] 3c Satır sonları: paragrafın son satırında tek kalan kelime ya da hece (29 yer); başlıktaki dipnot numarasının sayfa üstündeki başlığa geçmesi
 - [ ] 4 Dil ve üslup okuması (`klasik-tercume/references/turkce-sinamasi.md`'ye göre)
 - [ ] 5 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
@@ -215,7 +231,25 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [ ] 9 Mukayese
 
 1. cilt, Mezhepler Tarihi (her turda bir parça; bölüm uzunsa bölünür, sonunda haritası çizilir):
-- [ ] 1 Mezhep, fırka, Ehl-i sünnet ne demek? **(sıradaki parça)**
+- [ ] 1 Mezhep, fırka, Ehl-i sünnet ne demek? (yaklaşık 21 sayfa, her sayfa bir parça)
+  - [x] s. 1 Açılış: Eş'arî'nin sözü
+  - [ ] s. 2 Önce kelimeler: beş soruluk akıl haritası **(sıradaki parça)**
+  - [ ] s. 3 Mezhep: gidilen yol, fıkıhtaki terim
+  - [ ] s. 4 Mezhep itikadda; bir kişi iki mezhep (tablo)
+  - [ ] s. 5 Fırka: sözlükte ve Kur'ân'da
+  - [ ] s. 6 Görüş mezheptir, topluluk fırkadır
+  - [ ] s. 7 Fırkaları doğuran dört ana soru (tablo)
+  - [ ] s. 8 Aynı fırkalar, üç sayım (tablo: Eş'arî, İbn Hazm, Şehristânî)
+  - [ ] s. 9 Milel, nihal, makālât
+  - [ ] s. 10 Ehl-i kıble: kim bu ümmetten sayılır
+  - [ ] s. 11 Bid'at ve bid'at ehli
+  - [ ] s. 12 Sünnet ve cemâat (tablo: cemâatin beş anlamı)
+  - [ ] s. 13 Adın ilk izleri: İbn Sîrîn ve dört imam
+  - [ ] s. 14 Ehl-i sünnet'e kimler girer, kolları
+  - [ ] s. 15 Geniş ve dar anlam; Mâtürîdî ve Eş'arî'nin kullanımı
+  - [ ] s. 16 Bu adları kim koydu (tablo)
+  - [ ] s. 17–20 Geniş izah
+  - [ ] s. 21 Claude'un yorumu ve özet
 - [ ] 2 Yetmiş üç fırka hadisi
 - [ ] 3 Kaynaklar ve nasıl okunmalı
 - [ ] 4 Zaman çizelgesi (h. 11–333)
@@ -240,6 +274,6 @@ Ardından:
 - Numuneyi hangi hoca okuyacak? Ona sorulacak dört tereddüt `tercume-notlari.md`'de (Drive'daki iş klasörü)
 - Kitabın adı, hazırlayan adı
 - Kaç cilt? Claude üç cilt önerdi; kullanıcı yalnız ilk cildin mezhepler tarihi olduğunu söyledi
-- İzahların uzunluğu uygun mu? İlk örnek (yaklaşık 1.450 kelime, beş buçuk sayfa) gönderildi, cevap bekleniyor
+- İzahların uzunluğu: ilk örnek (yaklaşık 1.450 kelime, beş buçuk sayfa) gönderildi, itiraz gelmedi; aynı ölçüyle sürüyor
 
 ## Elle kontroller
