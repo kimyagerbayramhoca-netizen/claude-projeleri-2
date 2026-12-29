@@ -43,6 +43,9 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Özet cümlesinde ve tabloda kaynağın kaydı düşürülmez (şart, "umarım", "belki", "yakîn ve tasdik"). İmanın denetiminde en çok çıkan hata buydu.
 - Her konu bitince metni yazmamış bir denetçi kaynaklarla karşılaştırır; bulgular kaynak sayfasından doğrulanıp işlenir, konu ondan sonra gönderilir.
 - Bir müellifin görüşü yazılmadan önce Şâmile'de olmayan ana kitabı da aranır (örnek: *el-Lüma'*).
+- Arapçadaki tazim sözü Türkçede düşmez: `تعالى` "Allah Teâlâ", `سبحانه` "Allah Sübhânehû", `عز وجل` `{cc}`.
+- Lügat tanımı bir isimle ya da "-ma/-me" ile biter, içine iki nokta konmaz.
+- Her konu yazılınca `tahlil` çalıştırılır; ✗ düzeltilir, her "?" Arapçasıyla okunur, doğru olan kitabın `sozluk.yaml` dosyasındaki `karsilastirma_tamam` listesine yazılır.
 
 **Yayın standardı** (kullanıcı: "Bu profesyonel bir kitap olacak"):
 - Dil ilmî, cümle sade. Terim ilk geçtiği yerde açıklanır, lügatçeye girer.
@@ -51,6 +54,8 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - "Claude'un yorumu" kalır, gerekçesiyle tercih eder, nakilden ayrı durur.
 - Uzman onayı olmadan TASLAK işareti kaldırılmaz, kitap basılmaz.
 - Yazı tipi: Türkçe "Kitap Serif" (Source Serif 4'e ḳ harfi eklenmiş hâli), 10 punto, satır aralığı 1,5; Arapça "Scheherazade New"; âyetler KFGQPC Hafs. İkisi de açık lisanslı (OFL). Dosyalar Drive'daki iş klasöründe `yazitipi.zip`; yeni makinede önce `python3 kur.py` çalıştırılır. Ayarlar `kitap.md` künyesinde ve `ek.css`'te.
+- Skill sürümü: kitap `islami-kitap` ve `klasik-tercume` skill'lerinin `3e147d3` sürümüyle dizilir (29 Aralık 2026; `claude/relaxed-archimedes-8jmkjf` dalı, PR #6). Ana daldaki sürüm daha eskidir. PR #6 birleşene kadar skill oradan ayrı bir klasöre çıkarılır: `git archive origin/claude/relaxed-archimedes-8jmkjf .claude/skills/islami-kitap .claude/skills/klasik-tercume | tar -x -C <klasör>`.
+- `ek.css` ve `dizgi.py` yeni sürümde de gereklidir: dipnot numarasının satır başına düşmemesi, Arapçanın son satırında tek kelime kalmaması ve Arapça yazı tipi seçimi skill'in kendisinde yok.
 
 ## Bağlam ve kaynaklar
 Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
@@ -116,6 +121,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-26 | Bu işin PR'ları sorulmadan birleştirilir | Kullanıcı: "Birleştir ve daha sorma sen yap" |
 | 2026-12-26 | İman konusu durmadan tamamlanıp topluca gösterilir | Kullanıcı: "Herşeyi görmek istiyorum ona göre değerlendirelim" |
 | 2026-12-29 | Türkçe yazı Source Serif 4, Arapça yazı Scheherazade New | Kullanıcı dört örnekten seçti: "Arapça için 2 Latince yazı olarak 4 kullan" |
+| 2026-12-29 | Kitap, `islami-kitap` skill'inin yeni sürümüyle yürür | Kullanıcı: "yeni kitap skill ile birleşebiliyormusun" |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -135,6 +141,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-26 | Aslı görülmeyen kitaplar basılı nüshaların taramasından okundu; *el-Lüma'* sayfası düzeltildi, Cüveynî'nin "tasdik artmaz" görüşü ve Teftâzânî'nin mezhep kaydı eklendi; tereddüt dörtten üçe indi | ana oturum |
 | 2026-12-26 | Dört yazı tipi takımı aynı sayfada dizilip karşılaştırma gönderildi | ana oturum |
 | 2026-12-29 | Seçilen yazı tipleri kitaba işlendi; birbirine değen hareke satırları, satır başına düşen dipnot numarası ve son satırda tek kalan Arapça kelime düzeltildi (iman 36, toplam 44 sayfa) | ana oturum |
+| 2026-12-29 | Kitap yeni skill sürümüne geçirildi. Sayfa düzeni aynı kaldı. Yeni karşılaştırma sayılabilen fark bulmadı; dört ipucuna bakılırken Türkçede düşmüş dört tazim sözü ve bir hasr düzeltildi, iki lügat tanımı açıldı (`Iman_Tam_5.pdf`) | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -159,8 +166,9 @@ Numune konu, iman:
 Numuneyi yayınevi ölçüsüne getirme:
 - [x] 1 Kaynaklar basılı nüshadan doğrulanır
 - [x] 2 Yazı tipi seçimi
-- [ ] 3 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar; numarasından sonraki sayfaya kayan dipnotlar; Arapçası bir sayfada, tercümesi öbür sayfada kalan kutular)
-- [ ] 4 Dil ve üslup okuması
+- [x] Yeni skill sürümüne geçiş
+- [ ] 3 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar; numarasından sonraki sayfaya kayan dipnotlar; Arapçası bir sayfada, tercümesi öbür sayfada kalan kutular; paragrafın son satırında tek kalan kelime ya da hece)
+- [ ] 4 Dil ve üslup okuması (`klasik-tercume/references/turkce-sinamasi.md`'ye göre)
 - [ ] 5 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
 - [ ] 6 Hoca okuması
 
@@ -171,5 +179,6 @@ Ardından:
 - Satılacak mı, iç baskı renkli mi? (varsayılan: siyah-beyaz)
 - Numuneyi hangi hoca okuyacak? Ona sorulacak üç tereddüt `tercume-notlari.md`'de (Drive'daki iş klasörü)
 - Kitabın adı, hazırlayan adı
+- Yeni skill sürümü, bu kitabın üç dizgi düzeltmesiyle birlikte ana dala alınsın mı?
 
 ## Elle kontroller
