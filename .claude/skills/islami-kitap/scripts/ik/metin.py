@@ -59,7 +59,10 @@ class MetinYazar:
     def kutu(self, b):
         tur = b["kutu"]
         og = b["ogeler"]
-        dn = self.dn(b["dipnot"]) if b.get("dipnot") else ""
+
+        def dn():  # kutunun metninden sonra çağrılır: numara okuma sırasına göre artsın
+            return self.dn(b["dipnot"]) if b.get("dipnot") else ""
+
         kaynak_kutuda = self.k.meta["kaynak_yeri"] != "dipnot" or b["kisim"] == "acilis"
         self.bos()
         if tur == "ayet":
@@ -74,7 +77,7 @@ class MetinYazar:
                 metin = self.d(o[1])
                 if not metin.lstrip().startswith(("“", '"')):
                     metin = f"“{metin}”"
-                self.yaz(metin + (dn if i == len(trler) - 1 else ""))
+                self.yaz(metin + (dn() if i == len(trler) - 1 else ""))
             if b.get("atif"):
                 ek = f', {b["meal_kaynak"]}' if b.get("meal_kaynak") else ""
                 self.yaz(f'({b["atif"].goster(self.k.meta["yazim"])}{ek})')
@@ -95,22 +98,22 @@ class MetinYazar:
         trler = [i for i, o in enumerate(og) if o[0] in ("tr", "okunus", "misra", "beyit")]
         son = trler[-1] if trler else None
         for i, o in enumerate(og):
-            ek = dn if (i == son and not kaynak_kutuda) else ""
+            ek = dn if (i == son and not kaynak_kutuda) else lambda: ""
             if o[0] == "ar":
                 self.yaz(self.d(o[1]))
             elif o[0] == "okunus":
-                self.yaz("Okunuşu: " + self.d(o[1]) + ek)
+                self.yaz("Okunuşu: " + self.d(o[1]) + ek())
             elif o[0] == "tr":
                 on = "Anlamı: " if tur == "dua" and any(x[0] == "okunus" for x in og) else ""
-                self.yaz(on + self.d(o[1]) + ek)
+                self.yaz(on + self.d(o[1]) + ek())
             elif o[0] == "beyit":
-                self.yaz(self.d(o[1][0]) + "   " + self.d(o[1][1]) + ek)
+                self.yaz(self.d(o[1][0]) + "   " + self.d(o[1][1]) + ek())
             elif o[0] == "misra":
-                self.yaz(self.d(o[1]) + ek)
+                self.yaz(self.d(o[1]) + ek())
             elif o[0] == "bosluk":
                 self.yaz("")
-        if son is None and dn and not kaynak_kutuda:
-            self.yaz(dn)
+        if son is None and b.get("dipnot") and not kaynak_kutuda:
+            self.yaz(dn())
         if kaynak_kutuda and b.get("kaynak"):
             self.yaz("— " + self.d(b["kaynak"]))
         self.yaz("")
