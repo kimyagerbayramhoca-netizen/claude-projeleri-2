@@ -30,6 +30,9 @@ Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** 
 - İlk soru sol sayfadaki örneğin aynısı olmaz. Bir çözüm hem ileri hem geri sorulur.
 - Soruların istediği sabit ya da atom kütleleri sayfanın başında yazar (`"sabit"`).
 - Her yanlış şık gerçek bir hatadan doğar: hesabı `"hesap"`, nedeni `"neden"` alanına yazılır, betik ikisini de denetler.
+- Neden cümlesi o şıktaki **bütün** hatayı söyler. Yargılı soruda yanlış değerlendirilen her yargı anılır: "I yanlış, II doğru: 5 · 0,1 = 0,5 mol." Hepsi tek bir yanılgıdan doğuyorsa o yanılgının hesabı `"sanki"` alanına yazılır; betik, o hesabın tam bu şıkka vardığını denetler.
+- Sıralama sorusunda verilerin yalnız birine bakmak doğru sırayı vermez. Öğrenci molleri hiç kullanmadan, yalnız molekülün atom sayısına bakarak doğruyu buluyorsa sayıları değiştir. Betik bunu da denetler.
+- Köşedeki cevap, sol sayfada gösterilen yöntemin verdiği biçimde yazılır (2 · 6,02 = 12,04·10²³); öğrenci kendi sonucunu tanısın.
 - Köşedeki cevap kısa olur (sekizinci satırda yalnız bir harf sığar). Bu yüzden testler sona konur.
 
 **Hangi ünitede hangi düzen**
@@ -46,7 +49,7 @@ Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** 
 2. Ünitenin `uretec/kur.py` dosyasına `import talim` ve `talim.bagla(u)`, şablonun `<head>` bölümüne `{{talim-stil}}` ekle.
 3. Soruları `uretec/talim.json` dosyasına yaz (alanlar `talim.py` başında). Sayfa, köşe, öğretmen nüshası ve denetim aynı dosyadan çıkar; cevap elle ikinci kez yazılmaz.
 4. `uretec/dogrula.py` içine `talim.denetle(__file__, html)` ekle.
-5. Kur, sonra dört denetim: `render.js` (taşma), `node talim_olc.js unite.html` (üst üste binen kutular; `render.js` bunu görmez), `dogrula.py`, gözle bakış.
+5. Kur, sonra dört denetim: `render.js` (taşma), `node talim_olc.js unite.html` (üst üste binen kutular; `render.js` bunu görmez), `dogrula.py`, gözle bakış. Sonra soruları cevap anahtarını görmeyen bir danışman ajana çözdür: betikler sorunun kolay yoldan çözüldüğünü, eksik nedeni ve belirsiz kökü göremez.
 6. Katlamayı kâğıtta dene: `python3 yerel-ortak/talim.py <ünite> 3` tek yapraklık deneme dosyası yapar; arkalı önlü, uzun kenardan çevirerek basılır.
 
 `meta.json > akce_toplam` yeni toplama göre değişir; unvan eşikleri aynı oranda kaydırılır.

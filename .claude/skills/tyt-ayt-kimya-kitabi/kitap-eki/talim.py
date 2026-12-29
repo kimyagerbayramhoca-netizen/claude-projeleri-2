@@ -32,9 +32,12 @@ talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamakl
     dy      ifadeler: [{"metin", "dogru": true, "hesap"}]                          doğru mu, yanlış mı
     tablo   sutunlar: […], satirlar: [["12,04·10^23", {"bos": "2", "hesap"}] …]     boş hücreleri doldur
     kisa    cevap, birim, hesap (isteğe bağlı: resim)                              kısa cevap, çözüm alanı
-    sirala  ogeler: [{"ad": "I", "metin", "resim", "hesap"}], cevap: ["III", …]     çoktan aza sırala
+    sirala  ogeler: [{"ad": "I", "metin", "resim", "hesap"}], cevap: ["III", …]     çoktan aza sırala (verilerden yalnız birine
+            bakmak doğru sırayı vermemeli; denetlenir)
     test    siklar: {"A": {"metin", "hesap", "neden"} …, "dogru": true}            beş şık; ya da
-            yargilar: [{"metin", "dogru", "hesap"}] + siklar: {"A": {"kume": ["I"], "neden"} …}
+            yargilar: [{"metin", "dogru", "hesap"}] + siklar: {"A": {"kume": ["I"], "neden"} …}; neden, o şıkta yanlış
+            değerlendirilen yargıların hepsini anar ("I yanlış, II doğru: …"); hepsi tek bir yanılgıdan doğuyorsa
+            "sanki": [yargıların yanılgıyla hesabı …] yazılır ve o hesabın tam bu şıkka vardığı denetlenir
   Ortak alanlar: et (başlık), soru, resim ({{yer-tutucu}} olabilir), kose (köşedeki kısa cevap; yoksa cevaptan yazılır),
   yanilgi: {"cevap", "neden"} (açık uçlu soruda sık yapılan yanlış). Metinlerde kur_ortak.zengin kısa yazımı geçer.
   hesap: Python ifadesi; NA, M, mk("CO2"), atom("CO2"), formul("CO2"), yakin(a, b) kullanılabilir. Sonuç, sayfadaki
@@ -77,6 +80,15 @@ def oku(uretec):
 
 def sorular(v, *adlar):
     return [s for b in v["basamaklar"] if not adlar or b["ad"] in adlar for s in b["sorular"]]
+
+
+def nedenli_sorular(v):
+    """Ters yazılı kutuda nedeni bulunan sorular, bulunma ekiyle: 4–8’de · ardışık değilse 4, 5 ve 7’de."""
+    from kur_ortak import sayi_eki
+    n = [s["no"] for s in sorular(v) if s.get("yanilgi") or s["tur"] == "test"]
+    ardisik = len(n) > 2 and n[-1] - n[0] == len(n) - 1
+    metin = f"{n[0]}–{n[-1]}" if ardisik else " ve ".join(x for x in (", ".join(map(str, n[:-1])), str(n[-1])) if x)
+    return f"{metin}’{sayi_eki(n[-1])}"
 
 
 def kume_metni(kume):
@@ -283,9 +295,11 @@ class _Yapi:
                         neden.setdefault(x["neden"], []).append(h)
                 for n, h in neden.items():
                     o.append(f'<p><b>{s["no"]} {", ".join(h)}</b>{self.c(bolunmez(n))}</p>')
+        if not o:                             # açık uçlu soruların yanılgısı da yazılmamışsa kutu konmaz
+            return ""
         ikon = self.u.yt["kikon"]("rontgen")
         return (f'<div class="kart kirec-z tl-rontgen"><div class="tl-rb"><span class="et mer">{ikon}Çeldirici röntgeni</span>'
-                f'<em>Yanlışın mı var? Kitabı ters çevir, nedenini oku.</em></div><div class="tl-ters">{"".join(o)}</div></div>')
+                f'<em>{nedenli_sorular(v)} yanlışın mı var? Kitabı ters çevir, nedenini oku.</em></div><div class="tl-ters">{"".join(o)}</div></div>')
 
     def skor(self, v):
         don = " · ".join(f'<span class="n"><b>{", ".join(map(str, d["sorular"]))}</b> {self.c(d["baslik"])}</span>' for d in v["donus"])
@@ -379,6 +393,17 @@ def _esit_mi(islem):
     return len(deger) > 1 and all(abs(a - deger[0]) <= 1e-9 * max(1.0, abs(deger[0])) for a in deger)
 
 
+def _kestirmeler(hesaplar, h):
+    """Sıralama sorusunda verilerin yalnız birine bakan kısa yollar: "3 * atom('O2')" → ilk çarpan, son çarpan … tek başına.
+    Bunlardan biri doğru sırayı verirse öğrenci işlemi yapmadan doğruya ulaşır ve soru bir şey ölçmez."""
+    parca = [re.split(r" ([*/]) ", x) for x in hesaplar]
+    n = len(parca[0])
+    if n == 1 or any(len(p) != n for p in parca):      # biçimler farklıysa denetle() ayrıca hata yazar
+        return
+    for i in range(0, n, 2):
+        yield f"{i // 2 + 1}. çarpana ({', '.join(p[i] for p in parca)})", [h(p[i]) if i == 0 or p[i - 1] == "*" else 1 / h(p[i]) for p in parca]
+
+
 def denetle(dogrula_dosyasi, html=None):
     """Bütün talim sayfalarını denetler; dogrula_ortak.kontrol satırları yazar. html: unite.html metni (işaretler için)."""
     from dogrula_ortak import NA, M, mk, atom_sayisi, formul, yakin, kontrol, isaretli_dogrular
@@ -415,6 +440,10 @@ def denetle(dogrula_dosyasi, html=None):
                 for x in s["ogeler"]:
                     kontrol(f"{k} {x['ad']}: {x['ara']} {s['ara_birim']} = {x['hesap']}", yakin(sayi(x["ara"]), h(x["hesap"])))
                 kontrol(f"{k}: sıra {' > '.join(s['cevap'])} {d}", sorted(d, key=lambda a: -d[a]) == s["cevap"] and len(set(d.values())) == len(d))
+                kontrol(f"{k}: hesaplar aynı biçimde (1 mol için de “1 * …” yazılır)", len({len(re.split(r" [*/] ", x["hesap"])) for x in s["ogeler"]}) == 1)
+                for ad, deger in _kestirmeler([x["hesap"] for x in s["ogeler"]], h):
+                    sira = sorted(range(len(deger)), key=lambda i: -deger[i])
+                    kontrol(f"{k}: yalnız {ad} bakan doğru sırayı bulamıyor", [s["ogeler"][i]["ad"] for i in sira] != s["cevap"] or len(set(deger)) < len(deger))
             if s.get("yanilgi", {}).get("hesap"):
                 y = s["yanilgi"]
                 m = sayi(re.sub(r"\s*(mol|g|L|mL|tane|atom)$", "", y["cevap"]))
@@ -429,6 +458,15 @@ def denetle(dogrula_dosyasi, html=None):
                 if s.get("yargilar"):
                     for r, x in zip(ROMA, s["yargilar"]):
                         kontrol(f"{k}: {r}. yargı {'D' if x['dogru'] else 'Y'} · {x['hesap']}", bool(h(x["hesap"])) == x["dogru"])
+                    for a, x in s["siklar"].items():
+                        if a in dogru:
+                            continue
+                        fark = [r for r in ROMA if (r in x["kume"]) != (r in s["siklar"][dogru[0]]["kume"])]
+                        if x.get("sanki"):            # tek yanılgı: o yanılgıyla hesaplayan tam bu şıkka varıyor
+                            kontrol(f"{k} {a}: yanılgıyla hesaplayan {x['kume']} buluyor", [r for r, e in zip(ROMA, x["sanki"]) if h(e)] == x["kume"])
+                        else:
+                            kontrol(f"{k} {a}: neden, yanlış değerlendirilen yargıların hepsini anıyor {fark}",
+                                    all(re.search(rf"\b{r}\b", x["neden"]) for r in fark))
                 else:
                     deger = [sayi(x["metin"]) for x in s["siklar"].values()]
                     if all(d is not None for d in deger):
@@ -473,7 +511,7 @@ STIL = """
 .tl-bas > svg.av { width: 11mm; height: 11mm; }
 .tl-blok { display: flex; flex-direction: column; gap: 2.1mm; }
 .tl-basamak { display: grid; grid-template-columns: 9.6mm 1fr; gap: 1.9mm; }
-.talim.ic > .tl-basamak { flex: 2 0 auto; } .talim.ic > .tl-basamak.cirak { flex-grow: 1; }
+.talim.ic > .tl-basamak { flex: 1 0 auto; } .talim.ic > .tl-basamak.usta { flex-grow: 4; }
 .tl-basamak.cirak { --tl: var(--gol-k); --tl-a: var(--gol-a); }
 .tl-basamak.kalfa { --tl: var(--keh-k); --tl-a: var(--keh-a); }
 .tl-basamak.usta { --tl: var(--kob-k); --tl-a: var(--kob-a); }
@@ -535,7 +573,7 @@ STIL = """
 .tl-rb .et { font-size: 7.6pt; } .tl-rb .et svg { width: 4mm; height: 4mm; }
 .tl-rb em { font-style: normal; font-size: 8.2pt; font-weight: 800; color: var(--mer-k); }
 .tl-ters { transform: rotate(180deg); columns: 2; column-gap: 3.4mm; flex: 1; column-fill: balance; margin-top: .8mm; }
-.kose-ic .tl-ters p { font-size: 8.4pt; line-height: 1.19; font-weight: 700; break-inside: avoid; padding-bottom: .7mm; }
+.kose-ic .tl-ters p { font-size: 8.4pt; line-height: 1.19; font-weight: 700; break-inside: avoid; padding-bottom: .5mm; }
 .tl-ters p b { color: var(--mer-k); font-weight: 900; margin-right: 1.2mm; } .tl-ters .n { white-space: nowrap; }
 .kose-ic.tl-iki { display: grid; grid-template: minmax(0, 1fr) / 1fr 45mm; gap: 2.4mm; }
 .tl-sol { display: flex; flex-direction: column; gap: 2.2mm; min-width: 0; min-height: 0; }

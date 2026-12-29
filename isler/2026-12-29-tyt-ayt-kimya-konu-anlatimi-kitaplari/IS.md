@@ -60,7 +60,6 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Sayfaya "sık sorulur" gibi sıklık işareti konmaz | Çıkma sıklığı resmî kaynaktan doğrulanmadı |
 | 2026-12-29 | "Desteyle sayar" yazılmaz; deste hep "kimyacının destesi: 6,02·10²³ tanecik" diye anlatılır | Okulda deste 10 demektir; öğrenci onar onar saymak sanabilir |
 | 2026-12-29 | Örnek ve sorular TYT kapsamına göre 2027 kazanım belgesiyle karşılaştırılır | 10. sınıf ünitesi belgeyle birebir örtüşmüyor |
-
 | 2026-12-29 | Altı öneriden 1–5 bütün kitaplara uygulanacak, 6 (karekodlu video) yok | Kullanıcı seçti: "6 hariç bütün kitaplara uyarlayacak şekilde ayarla" |
 | 2026-12-29 | Önce ortak düzen ve TYT örneği yapılır; hazır 11 üniteye (60 durak, 468 yeni soru) uygulama ayrı onay ister ve 9/03 deneme baskısının kâğıt sonucunu bekler | Büyük iş; katlama ve gözlük kâğıtta denenmedi |
 | 2026-12-29 | Karşı sayfanın adı "Talim", basamakları Çırak, Kalfa, Usta; 8 soru, 50 akçe | Kitabın diline uyar; Üstad adı zor sorular sayfasında kalır |
@@ -76,6 +75,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | Kullanıcı sade sayfayı geri çevirdi. Depodaki 10. sınıf Mol Kavramı ünitesi (Van Gölü Turu, 15 sayfa) aynı konuyu zaten işliyor; ona bakılmadan sıfırdan yazılması hataydı | ana oturum |
 | 2026-12-29 | TYT "Neden mol?" sayfası Kimya Rotası tasarımıyla yapıldı (Van Gölü Turu, 1. durak). Bağımsız okumada bilim hatası çıkmadı; anlatımdan 9, çizimden 4 düzeltme uygulandı. 34 denetim doğru, taşma yok, matbaa dosyasında 0 hata. Nüshalar: A4, öğretmen, siyah beyaz, CMYK | ana oturum; bağımsız okuma danışman ajandan |
 | 2026-12-29 | 2027 sınavının resmî kazanım belgesi ve 2026 kılavuzu bulundu, kimya kapsamı doğrulandı (iki yılın kimya bölümü aynı). Skill'in `references/kapsam.md` sayfası düzeltildi | ana oturum |
+| 2026-12-29 | Talim sayfası bitti: ortak kod (`kitap-eki/talim.py`, `talim_olc.js`) ve TYT 1. durağın karşı sayfası (8 soru). Bağımsız okuma sekiz cevabı da doğruladı; iki önemli, dokuz küçük kusur düzeltildi (sıralama sorusu molleri kullanmadan çözülüyordu, iki yanlış şıkkın nedeni eksikti). İkisi artık betikte denetleniyor. 96 denetim doğru, taşma yok, matbaa dosyasında 0 hata. Kâğıtta katlama denenmedi | ana oturum; bağımsız okuma danışman ajandan, son göz kontrolü yardımcı ajandan |
 
 ## Sıradaki adımlar
 Beş yenilik, her "devam"da bir parça:
@@ -100,6 +100,6 @@ Ayrı onay ister:
 - Akıl haritası konu başına mı, ünite başına mı?
 - Kitap adı ve yazar.
 - 9/03 deneme baskısının kâğıt sonucu (3B gözlük, katlama).
-- Ünite sayfalarında bilinen kusurlar (ortak kod, onay ister): 9/03 s. 17'de üst bant deseni sağda taşma payına uzanmıyor ve "HÜLASA · KATLA" yazısı yukarıda; s. 8'de "HAP BİLGİ" kapsülünün ilk satırı üst kenara yapışık; s. 3'te 1,5 puntoluk yazı var. Katlanan köşelerin rengi kesim payına uzanmıyor (Talim sayfalarında düzeltildi). Sayfa numarası sol sayfalarda da sağda, yani sırta yakın kalıyor; dış kenara alınması sorulacak.
+- Ünite sayfalarında bilinen kusurlar (ortak kod, onay ister): 9/03 s. 17'de üst bant deseni sağda taşma payına uzanmıyor ve "HÜLASA · KATLA" yazısı yukarıda; s. 8'de "HAP BİLGİ" kapsülünün ilk satırı üst kenara yapışık; s. 3'te 1,5 puntoluk yazı var. Katlanan köşelerin rengi kesim payına uzanmıyor (Talim sayfalarında düzeltildi). "Tuzak!" şeridindeki üçgenin ünlemi beyaz üstüne beyaz, görünmüyor (`stil.css` içinde `.tuzak-ust b svg`; TYT sayfasında düzeltildi, öteki ünitelerde duruyor). Sayfa numarası sol sayfalarda da sağda, yani sırta yakın kalıyor; dış kenara alınması sorulacak.
 
 ## Elle kontroller

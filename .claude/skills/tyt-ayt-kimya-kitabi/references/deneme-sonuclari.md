@@ -104,11 +104,13 @@ Denemede çıkan ve düzeltilen eksikler:
 
 | Deneme | Sonuç |
 |---|---|
-| TYT 1. durak, sayfa 2–3 | Taşma yok, üst üste binme yok, 89 denetim doğru; öğretmen, siyah beyaz ve baskı nüshaları temiz; Type 3 yok; CMYK ön kontrol 0 hata, 4 uyarı, en çok mürekkep %294 |
+| TYT 1. durak, sayfa 2–3 | Taşma yok, üst üste binme yok, 96 denetim doğru; öğretmen, siyah beyaz ve baskı nüshaları temiz; Type 3 yok; CMYK ön kontrol 0 hata, 4 uyarı, en çok mürekkep %294 |
 | 9. sınıf (`cini-toprak`) ve 10. sınıf (`gol-rasathane`) renkleri | Temiz |
 | Gerçek 9/03 ünitesinin içinde: tam sayfa, yarım sayfa, cevap köşesi s. 4'te | Temiz (yalnız teknik deneme, ünite değişmedi) |
 | `"cevap": "ters"` düzeni | Temiz |
-| Bilerek bozulan 10 soru dosyası (yanlış cevap, iki doğru şık, yanlış işlem, eksik neden, sığmayan cevap …) ve uzatılmış metin | Hepsi hata kodu verdi |
+| Bilerek bozulan 15 soru dosyası (yanlış cevap, iki doğru şık, yanlış işlem, eksik neden, sığmayan cevap, işlem yapmadan bulunan sıra …) ve uzatılmış metin | Hepsi hata kodu verdi |
+| Bağımsız okuma: danışman ajan sekiz soruyu anahtarı görmeden çözdü | Sekiz cevap da aynı, bilim hatası yok. İki önemli kusur: sıralama molleri kullanmadan çözülüyordu; iki yanlış şıkkın nedeni eksikti. Dokuz küçük düzeltme. Hepsi yapıldı; önemli ikisi artık betikte denetleniyor |
+| Katlanan köşenin arka rengi | Kesim çizgisinin 2,8 mm dışında da var (baskı dosyasından ölçüldü) |
 | Köşe katlaması | Ekranda benzetildi: liste düz okunuyor. **Kâğıtta denenmedi** |
 
 Ortak kodda görülen iki eksik, modülün içinde giderildi: `render.js` üst üste binen kutuları görmüyor (`talim_olc.js` görüyor); köşe rengi kesim payına uzanmıyordu.
