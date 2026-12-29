@@ -175,6 +175,7 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [x] 2 Yazı tipi seçimi
 - [x] Yeni skill sürümüne geçiş; sürümün ve üç dizgi düzeltmesinin ana dala alınması
 - [x] 3a Boy: 16 × 24 cm seçildi, iman bu boyda dizildi (`Iman_Tam_6.pdf`)
+- [ ] 3a ek: Kullanıcı cilt boyu sordu. 17 × 24 cm sert kapak denendi, karar kullanıcıda. Ayarı `boyut: ders`, `cilt: sert`, `punto: 11`, `kenar: "17 19.2 24 18"`; yazı alanı 128 × 203,8 mm. Satırda 65 harf, sayfada 35 satır, iman yine 30 sayfa; sayfa sonları 16 × 24'tekiyle hemen hemen aynı
 - [ ] 3b Sayfa sonları: altı boş kalan sayfalar (s. 1, 12, 13, 16, 18, 25), bölünen kutular (s. 17→18, 24→25), kutusundan ayrı kalan giriş cümleleri (s. 2, 8, 12, 13, 20), sonraki sayfaya kayan dipnotlar (s. 3 ve 9). Tek ayar yetmiyor, biri düzelince öbürü artıyor; boşluk kutu aralarına dağıtılarak sayfa altları hizalanacak. Ölçüm aracı: `olcu.py` (Drive'daki iş klasöründe)
 - [ ] 3c Satır sonları: paragrafın son satırında tek kalan kelime ya da hece (25 yer); Arapça satırdan çağrılan Türkçe dipnotun ters dizilmesi; başlıktaki dipnot numarasının sayfa üstündeki başlığa geçmesi; "Lügatçe" başlığının "Kaynakça"dan yukarıda durması
 - [ ] 4 Dil ve üslup okuması (`klasik-tercume/references/turkce-sinamasi.md`'ye göre)
