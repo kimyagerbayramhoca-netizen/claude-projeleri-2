@@ -321,6 +321,8 @@ Neşir hiçbir yerde düzeltilmedi. Tercümede esas alınan okuma dipnottadır. 
 ### II. cilt için not
 III, 149'daki "إلَّا بِضْعَةَ عَشَرَ حَدِيثًا، وَالْبَاقِي سَمَاعٌ مِنْ غَيْرِهِ" cümlesinde İbn Abbâs'ın adı düşmüş görünüyor; aynı bilgi III, 98'de onun hakkında verilir.
 
+Mürsel bahsi (III, 145–154) için: Şâfiî, *er-Risâle*, s. 375–376 [8180/463–464]. Dört âdil fakih iki kişinin şahitliğini aktarsa, o ikisinin âdil olduğu bilinmedikçe hâkim onunla hükmetmez; doğruluğu bilinmeyen râvinin haberi de böyledir. İzah 34'ten çıkarıldı, yeri orasıdır.
+
 ### Araçta düzeltilenler
 Ayraçlı ya da üç noktalı Arapça ibarenin Türkçe satırda ters dizilmesi; italikten ve Arapçadan sonra gelen kapanış tırnağının yönü; dipnotun yazı yönü; kısa tablonun sayfa sonunda bölünmesi; sözlük madde başlarının küçük harfle basılması; sözlük ve dizinde "İ" ile "I" harflerinin yanlış sıralanması. Araç artık tanımı ilk cümlede verilmeyen kavramı ve yalnız harf büyüklüğüyle ayrılan iki maddeyi bildirir.
 
@@ -420,20 +422,43 @@ Baskının 101. sayfası ve altındaki dört muhakkik notu görüntüden okundu;
 
 **İzah için kayıt.** "[Ancak]" eki "herkes ittifak etmiştir" sözünün kapsamını genişletir; izahta Cessâs'ın açık bir icmâ nakli gibi kullanılmaz.
 
-## Sıradaki bloklar için hazır kaynaklar (III, 100–109)
+#### Geniş izah (blok 34, 2026-12-29)
+
+| Konu | Karar |
+|---|---|
+| Kazf haddi vurulmuş kimsenin rivayeti | Serahsî'ye göre mezhebin zâhir görüşünde tövbeden sonra kabul edilir; Hasan b. Ziyâd'ın Ebû Hanîfe'den naklinde kabul edilmez (*Usûl*, I, 354–355 [6301/346–347]). Metindeki "herkes ittifak etmiştir" sözünün "geniş tutulduğu" bu yüzden *Bize göre* ile söylendi. |
+| Zina davası ve Ömer'in sözü | Olay İbn Hacer'den anlatıldı (*Fethu'l-bârî*, V, 256 [1673/3038]). Oradaki lafız İbn İshâk yolundandır; Cessâs'ın itirazı ise İbn Uyeyne ve Leys yollarınadır (*Ahkâmü'l-Kur'ân*, V, 118). İkisi birbirine karıştırılmadı: Cessâs'ın "isnadı sağlam bulmadığı" değil, "kusurlu bir yolla rivayet edildiğini söylediği" yazıldı. |
+| Yaygın habere dayanan şahitlik | "İstisna" denmedi: Cessâs bu konularda yaygın haberin gözle görme gibi olduğunu söyler (*Şerhu Muhtasari't-Tahâvî*, VIII, 137 [16546/3504]). |
+| Cübbâî | Metindeki adsız muhatabın o olduğu söylenmez. İlleti ve zina hakkında dört kişi araması kendi adıyla, Basrî'den verildi (*el-Mu'temed*, II, 138, 140 [6319/557, 559]). |
+| "Bunu hiç kimse şart koşmamıştır" | Metinde yalnız iki erkek ya da bir erkek ile iki kadın şartı içindir; dört râvi için değil. |
+| Suçlanan kişi | Zina davasında suçlanan sahâbînin adı izahta anılmadı. |
+
+**İzahın bağımsız denetimi (2026-12-29, `opus-danisman`).** Ciddi hata yok; 13 orta, 6 küçük bulgu. Cilt ve sayfa hatası çıkmadı, alıntıların hepsi sayfasında bulundu. Her bulgu asıl sayfada doğrulandı; biri dışında hepsi işlendi.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| İllet gösteren olmuş mu? | Serahsî'nin I, 334'teki ilk sebebi atlanmıştı: Davada iddia ile inkâr çatışır, sayı bir tarafı pekiştirir. Dinî haberde bulunmayan şey hile değil, bu çekişmedir; sonuç cümlesi ona göre yazıldı. Basrî'nin "kesin bilgi gereken yerde" kaydı eklendi. |
+| Ebû Bekre ile Şibl | Ömer'in sözünün yalnız ikinci yarısı verilmişti; tamamı yazıldı ("من أكذب نفسه قبلت شهادته"). Cessâs'ın bu rivayete itirazı eklendi ("من وجه مطعون فيه", *Ahkâmü'l-Kur'ân*, V, 118–119 [23579/1664–1665]). Cessâs'a göre ikisi de tövbe etmemiştir ("غير تائبين منه", III, 174), İbn Hacer'in rivayetinde ise Şibl dönmüştür; fark ayraçla söylendi. |
+| Fark nereden doğar? | "Haber veren kimseyi bağlamaz" iki türlü okunuyordu; "Haber verenin sözü ise doğrudan kimseyi bağlamaz" yapıldı. Açıklama yalnız köle içindir (I, 353); kazf haddi vurulmuş kimsenin sebebi başkadır (I, 355). |
+| Haber-i vâhidle had | Birinci görüşün asıl gerekçesi (doğruluk yönünün ağır basması) eklendi; "rollerin değişmesi" yorumu çıkarıldı. |
+| Görmeden şahitlik | "Tek kişi bile yeter", mahkemede tek şahit yeter gibi okunuyordu; "şahidin tek kişiden duyması" denildi. Yorum yalnız ölüm örneğine indirildi: Nikâh, zifaf ve nesepte yaygın haber aranır. |
+| Yükleme | Fakihlerin ittifakı belli bir şekil içindir ("إذا كان وصفها على ما ذكرنا"). "Hâkim hükmetmedikçe şahitliğin kendi başına hükmü yoktur" cümlesi eklendi. **İşlenmeyen öneri:** Haddin şahitlik üzerine şahitlikle sabit olmaması izah 16'da var, tekrarlanmadı. |
+| Şahitliği örnek göstermesi | III, 91–92'de haberi şahitlikten ayıranın muhatap, "Bu yönden ikisi birdir" diyenin Cessâs olduğu eklendi. |
+| "Herkes" kimdir? | "Sayı" tartışılan noktanın kendisidir; yerine "bir erkek ile iki kadın ölçüsü" kondu. Serahsî'nin "بالاتفاق" sözü eklendi (I, 332). |
+| Aynı ayrım başka yerlerde | Tek kişinin haberinin yetmesi II, 224'te fark diye sayılır, burada ise tartışılan odur; listeden ayrıldı. Mürsel paragrafı aynı farkları yeniden sayıyordu; bununla birleştirildi. |
+| Şâfiî | Kıyası reddettiği yerde örnek vermeyi kabul ettiği eklendi (s. 372). |
+| Nispet ve söz | An'anede ittifak sözü Cessâs'a nispet edildi. Kelvezânî'nin naklindeki şart zina ile sınırlı değildir. Mahzûm hadisini bu delile bağlayan biziz (*Bize göre*). "Nâfi' b. el-Hâris" ve "Ebû Bekir el-İsmâîlî" tam adlarıyla yazıldı (*Siyer*, XVI, 292 [10906/10141]). |
+
+## Sıradaki bloklar için hazır kaynaklar (III, 101–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
 
 | Blok | Kaynak | Ne için |
 |---|---|---|
-| 34 | Müslim, *el-Câmiu's-sahîh*, Mukaddime, 1 [1727/9–10]; Nevevî, *Şerhu Sahîhi Müslim*, I, 61–62 [1711/61–62] | Haber ile şahitliğin birleştiği ve ayrıldığı yönler (Mukaddime izah 33'te kullanıldı) |
-| 34 | Cessâs, *Ahkâmü'l-Kur'ân*, II, 233 [23579/631]; II, 238 [23579/636]; II, 240 [23579/638] | Şahitliğin üç esası; "bilgi gerektirmeyen haberleri kabulün câiz olduğuna delâlet" |
-| 34 | Serahsî, *Usûl*, I, 353–355 [6301/345–347] | Aynı farklar: haber veren önce kendini bağlar; kadın sayısı yalnız şahitlikte şarttır; âmânın ve kazf haddi vurulmuşun rivayeti. **Kayıt:** Hasan b. Ziyâd'ın Ebû Hanîfe'den rivayetinde kazf haddi vurulmuşun rivayeti kabul edilmez; Cessâs'ın "herkes ittifak etmiştir" sözüyle birlikte anılacak |
-| 34 | Cessâs, *Şerhu Muhtasari't-Tahâvî*, II, 453 [16546/992]; IV, 69 [16546/1634]; VI, 177, 218, 293 [16546/2653, 2694, 2769]; *Ahkâmü'l-Kur'ân*, II, 223 [23579/621], V, 118 [23579/1664] | Hilâl haberinde köle, kazf haddi vurulmuş ve kadın; doğumda kadın şahitliği; hadlerde kadın; kölenin şahitliği; tövbeden sonra şahitlik |
-| 34 | Cessâs, *el-Fusûl*, III, 70 [676/699] | Doğumda tek kadının şahitliği yeter: "iki kişiden azı kabul edilmez" öncülü şahitlikte bile genel değildir |
-| 34 | Cessâs, *el-Fusûl*, III, 152–153 [676/770–771] | Aynı farklar mürsel bahsinde: "falan, falandan" sözü haberde kabul edilir, şahitlikte "beni şahitliğine şahit tuttu" demek gerekir; râvi "benden rivayet et" demese de nakil câizdir, şahitte yükleme şarttır |
-| 34 | Cessâs, *el-Fusûl*, III, 173–174 [676/788–789] | İki hürün şahitliğiyle hükmedilir, iki kölenin şahitliğiyle hükmedilmez, haberleri ise birdir; kazf haddi vurulmuş Ebû Bekre ile Şibl b. Ma'bed'in haberini seleften kimse ayırmamıştır |
-| 34 | Şâfiî, *er-Risâle*, s. 372 dolayı; Mevsılî, *el-İhtiyâr*, II, 139–143 | Rivayet ile şahitliğin farkı; muâyene şartının istisnaları. **Henüz açılmadı** |
+| 35, 37, 39, 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
+| 35, 37, 40 | Kelvezânî, *et-Temhîd*, III, 76–77 [14103/860–861]; Şîrâzî, *et-Tebsıra*, s. 312–313 [25787/296–297] | Zülyedeyn, nine ve izin isteme delillerine cevap |
+| 37–42 | Serahsî, *Usûl*, I, 331–333 [6301/323–325] | Ebû Bekir ile Ömer'in ikinci şahit istemesinin sebebi; Ömer'in Dahhâk b. Süfyân ile Abdurrahman b. Avf'ın haberini şahitsiz kabulü; Fâtıma bt. Kays ile Ebû Sinân'ın haberlerinin alınmaması; Huzeyme'nin şahitliği; Ali'nin râviye yemin ettirmesi |
+| 41 | Buhârî, no. 5321–5322 [1681/7951] | Âişe ile Mervân arasında Fâtıma bt. Kays'ın haberi |
 | 35 | Basılı neşir, III, 102, dipnot 1 | "حتى" yerine asıl nüshada "عيسى" yazılı |
 | 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci; Hakem b. Ebi'l-Âs |
 | 35 | Cessâs, *el-Fusûl*, III, 286–288 | Zülyedeyn kıssasında Îsâ b. Ebân'ın görüşü (izah 22'de kullanıldı) |
