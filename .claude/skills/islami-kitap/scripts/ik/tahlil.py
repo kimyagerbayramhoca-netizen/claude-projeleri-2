@@ -266,14 +266,22 @@ def _teknik_bicimler(t):
     return [(tr, d) for tr, d in t.tr_desenler if len(tr) > 3 and tr_sade(tr)[:4] == ana]
 
 
-def serbest_kelimeler(klasor):
-    """Kitabın sozluk.yaml'ındaki 'izah_serbest' listesi: izahta müellife nispet edilse de sorulmayan kelimeler."""
+def _kitap_sozlugu(klasor):
     import yaml
     yol = Path(klasor) / "sozluk.yaml"
-    if not yol.exists():
-        return set()
-    d = yaml.safe_load(yol.read_text(encoding="utf-8")) or {}
-    return {tr_sade(x) for x in _liste(d.get("izah_serbest"))}
+    return (yaml.safe_load(yol.read_text(encoding="utf-8")) or {}) if yol.exists() else {}
+
+
+def serbest_kelimeler(klasor):
+    """Kitabın sozluk.yaml'ındaki 'izah_serbest' listesi: izahta müellife nispet edilse de sorulmayan kelimeler."""
+    return {tr_sade(x) for x in _liste(_kitap_sozlugu(klasor).get("izah_serbest"))}
+
+
+def izah_bicimleri(klasor):
+    """Kitabın sozluk.yaml'ındaki 'izah_bicimleri': aynı kelimenin öteki biçimleri (باطل: [بطلان]). Yalnız izah
+    sınamasında sayılır; tercüme taramasına katılsa eş yazımlılar (تحريمة "tahrîme" ↔ "haram") yanlış alarm verirdi."""
+    d = _kitap_sozlugu(klasor).get("izah_bicimleri") or {}
+    return {ar_sade(str(a)): _liste(b) for a, b in d.items()}
 
 
 def nispet_tara(k):
@@ -291,7 +299,7 @@ def nispet_tara(k):
         return []
     alanlar = [f.stem for f in SOZLUK_KLASORU.glob("*.yaml") if f.stem != "kaliplar"]
     terimler, _ = sozluk_yukle(alanlar, k.klasor)
-    serbest = serbest_kelimeler(k.klasor)
+    serbest, oteki = serbest_kelimeler(k.klasor), izah_bicimleri(k.klasor)
     bicimler = {}  # Türkçe yazılış → (desen, [Arapça desenler], [Arapça yazılışlar])
     for t in terimler:
         if t.tur != "terim" or t.belirsiz:
@@ -303,8 +311,9 @@ def nispet_tara(k):
             if re.search("[âîû]", tr.lower()):  # şapkalı yazılış şapkasıyla aranır: hâdis ≠ hadis
                 d = re.compile(r"(?<![a-zçğıöşüâîû])" + re.escape(tr.lower().replace("’", "'")))
             g = bicimler.setdefault(st, (tr, d, [], []))
-            g[2].extend(t.desenler)
-            g[3].extend(a for a in t.ar if a not in g[3])
+            ek = [b for a in t.ar for b in oteki.get(ar_sade(a), [])]
+            g[2].extend(t.desenler + [_ar_desen(ar_sade(b)) for b in ek])
+            g[3].extend(a for a in t.ar + ek if a not in g[3])
     ad = tr_sade(muellif_adi(k))
     out = []
 
