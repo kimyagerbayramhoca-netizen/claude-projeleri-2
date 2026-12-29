@@ -325,6 +325,9 @@ Mürsel bahsi (III, 145–154) için: Şâfiî, *er-Risâle*, s. 375–376 [8180
 
 ### Araçta düzeltilenler
 Ayraçlı ya da üç noktalı Arapça ibarenin Türkçe satırda ters dizilmesi; italikten ve Arapçadan sonra gelen kapanış tırnağının yönü; dipnotun yazı yönü; kısa tablonun sayfa sonunda bölünmesi; sözlük madde başlarının küçük harfle basılması; sözlük ve dizinde "İ" ile "I" harflerinin yanlış sıralanması. Araç artık tanımı ilk cümlede verilmeyen kavramı ve yalnız harf büyüklüğüyle ayrılan iki maddeyi bildirir.
+- **Son satırda kelime parçası (2026-12-29).** 98 paragrafın son satırında yalnız bir kelime parçası kalıyordu, 46'sında parça beş harften kısaydı ("edilebi-/lir."); 19 yerde de tek sayı ("V,/279)."). İlk çözümde son kelime hiç bölünmedi; ölçünce bu kez önceki satırların seyrekleştiği görüldü (en kötüsünde kelime arası dört kat). Şimdiki kural: Son kelime ancak önceki satırda belirgin boşluk açılacaksa ve sona en az beş harf kalacaksa bölünür, sondaki sayı önündeki kısaltmadan ayrılmaz (`pdf.py` `son_soz`, `kitap.css` `.sk`; sınama `tests/test_son_soz.py`). Ölçüm: kelime parçası 98 → 33 (beş harften kısası kalmadı), tek sayı 19 → 7 (kalanlar tablo hücresinde ya da dipnot işareti); belirgin seyrek satır 7 → 8; hiçbir sayfada satır sayısı değişmedi.
+- **Arapça satırda düz tırnak (2026-12-29).** Düz tırnak sağdan sola satırda yanlış yana bakıyordu. `denetle` artık baştan sona Arapça satırdaki düz tırnağı satır numarasıyla bildirir (sınama `tests/test_ar_tirnak.py`).
+- **Açılımın sonunda kalan giriş cümlesi (2026-12-29).** "Buna cevap iki yöndendir:" gibi iki noktayla biten paragraf iki dilli açılımın sonunda tek kalıyordu; artık ardından gelen paragrafla birlikte sonraki açılıma geçer (`paralel.py` `planla`, sınama `tests/test_giris_cumlesi.py`).
 
 ## Basılı neşirle karşılaştırma ve III, 100–101 (2026-12-29)
 
@@ -361,11 +364,37 @@ Kural: Şâmile basılı neşirden ayrılıyorsa Arapça baskıya göre düzelti
 
 III, 96'da baskı "دليل على لزوم", Şâmile "دَلِيلًا عَلَى لُزُومِ" yazar; dil kuralına uygun olduğu için Şâmile'deki bırakıldı.
 
+Noktalama ve paragraf (2026-12-29): Şâmile bazı sayfaların sonundaki noktayı düşürmüştür; blok kuran betik bu yüzden sonraki sayfanın ilk paragrafını öncekine eklemişti. Sonunda noktalama olmayan 53 sayfa geçişinin metnine bakıldı, cümlenin yarıda kalmadığı sekizi baskı görüntüsünden kontrol edildi. Altısı (III, 75/76, 78/79, 80/81, 82/83, 85/86, 91/92) baskıya göre iki dilde de ayrı paragraf yapıldı, III, 102 ve 107'nin sonuna nokta kondu. III, 77/78 baskıda yeni paragraftır; âyet listesi tek cümle olarak sürdüğü için bitişik bırakıldı. Betik artık birleştirdiği her yeri ekrana yazar.
+
+III, 85'te "وإن كان ذلك كذلك." ile "فلولا أن خبر ذلك الواحد" baskıda bitişiktir, Şâmile ayrı paragrafa almıştı. Türkçesi de virgülle biten bir paragraf ile küçük harfle başlayan bir paragraf olmuştu; cümle iki dilde de birleştirildi. Baskıda önceki kısımla aynı paragraftadır; o paragraf bir sayfadan uzun olduğu için bölüm bu cümlenin başından yapıldı. III, 86'da "إلى يومنا هذا" sonundaki nokta kondu.
+
+Tırnak (2026-12-29): Baskı Arapça metinde « » kullanır, Şâmile bunların bir kısmını düz tırnağa çevirmiştir. III, 84 ve 86'da (blok 21, 22), sıradaki bloklar için de III, 103, 107 ve 108'de baskıdaki işaretler kondu. III, 84'te baskı ikinci sözün ("وأن الملائكة غسلت حنظلة") açılış işaretini düşürmüştür, tamamlandı. 2. ciltin Arapçasında aynı kusur 55 satırdadır; bloklar kurulurken baskıya bakılarak düzeltilir.
+
 **Okuma dipnotları.** "Neşirde …" diye alıntı yapan dipnotların alıntıları baskıda arandı: okuma98 ile okuma6'daki bir hemze dışında hepsi baskıda da var, yani bozuk okumalar Şâmile'nin değil neşrin. Yalnız harekeye dayanan on dipnotta (muhber, okuma26, 36, 68, 70, 76, 78, 79, 88, 99) ifade düzeltildi.
 
-**Muhakkik notu bir okumayı çözdü (okuma14, III, 46).** Neşirde "وخبر ان العادة" yazılıdır. Muhakkik asıl nüshadaki kelimenin "خبربان" diye de okunabildiğini söyler (dn. 3). Noktalar değişince kelime "وَجَرَيَانُ" olur; Cessâs "جَرَيَان الْعَادَةِ" sözünü III, 57'de iki kez, *Ahkâmü'l-Kur'ân*'da (III, 130; V, 197) ve *Şerhu Muhtasari't-Tahâvî*'de (III, 371; IV, 433) de kullanır. Eski okuyuş ("وَجَرَتْ بِهِ الْعَادَةُ") bırakıldı.
+**Muhakkik notu bir okumayı çözdü (okuma14, III, 46).** Neşirde "وخبر ان العادة" yazılıdır. Muhakkik asıl nüshadaki kelimenin "خبربان" diye de okunabildiğini söyler (dn. 3). Noktalar değişince kelime "وَجَرَيَانُ" olur; Cessâs "جَرَيَان الْعَادَةِ" sözünü III, 57'de, *Ahkâmü'l-Kur'ân*'da (III, 130; V, 197) ve *Şerhu Muhtasari't-Tahâvî*'de (III, 371; IV, 433) de kullanır. Eski okuyuş ("وَجَرَتْ بِهِ الْعَادَةُ") bırakıldı.
 
-**Yapılacak:** III, 31–100'ün altındaki öteki muhakkik notları henüz okuma dipnotlarıyla karşılaştırılmadı. Yukarıdaki örnek bunun işe yaradığını gösterir.
+### Muhakkik parantezleri: ek mi, düzeltme mi? (2026-12-29)
+
+Baskı, muhakkikin müdahalesini yuvarlak parantezle gösterir; ama parantez iki ayrı işi görür. Kimi asıl nüshada bulunmayan ektir ("لم ترد هذه الزيادة في الأصل"), kimi asıl nüshadaki yazılışın düzeltilmiş hâlidir ("كتبت في الأصل"). Hangisi olduğu yalnız sayfa altındaki nottan anlaşılır; Şâmile'de bu notlar yoktur. Okuma dipnotları ikisine de "muhakkik eklemesi" diyordu. Hepsi baskının görüntüsünden okunup düzeltildi:
+
+| Yer | Dipnot | Neşir | Asıl nüsha | Müdahale |
+|---|---|---|---|---|
+| III, 57 | okuma14 | "وجريان العادة أيضا" | "وجهت" | Düzeltme (dn. 2). Dipnottaki "iki kez kullanır" sözü "de kullanır" oldu; aynı sayfadaki ilk "بجريان العادة" için not yoktur |
+| III, 58 | okuma25 | "(لا)" | yok | Ek (dn. 2) |
+| III, 59 | okuma25 | "(من أخبارهم)" | "بأخبارهم" | Düzeltme (dn. 1) |
+| III, 75 | okuma58 | "(فلا يوجب خبرهم العلم)" | "لا يوجب خبر العلم" | Düzeltme (dn. 4) |
+| III, 78 | okuma33 | "(أمرنا بإقامتها)" | "أمرنا قامتها" | Düzeltme (dn. 2) |
+| III, 80 | okuma36 | "(مدعو من)" | yok | Ek (dn. 3) |
+| III, 87 | okuma61 | "(إلا)" | yok | Ek (dn. 7) |
+| III, 88 | okuma64 | "فهو أولى (من قبول) خبرهما" | "فهما أولى بقبول خبرهما" | Düzeltme (dn. 4–5). Asıl nüshadaki söz ardından gelen müftî örneğine daha uygundur; dipnotta anlamıyla gösterildi, tercüme neşre göre bırakıldı |
+| III, 89 | okuma41 | "(بدء دعائه)" | "بداما" | Düzeltme (dn. 10); muhakkik Cessâs'ın az sonraki cevabını dayanak gösterir |
+| III, 93 | okuma45 | "(كل ما)" | "كلما" | Bitişik yazım ayrılmış (dn. 2) |
+| III, 96 | okuma48 | "(وأنه واجب)" | "وإن وجب" | Düzeltme (dn. 2). Asıl nüshadaki söz de anlamlıdır ("vâcip olsa da"); tercümedeki "[bununla birlikte]" bunu karşılar |
+
+Aynı sayfalarda görülen öteki nüsha notları tercümeyi etkilemez (asıl nüsha → neşir): III, 57 "مشاهدته" → "شاهدته", "بخبر" → "بخبره", "الجها" → "الجهاد", "يكون" → "كون"; III, 59 "منا"dan sonra fazladan "لأن"; III, 75 "معنية" → "مغنية"; III, 78 "تظمنه" → "تضمنه"; III, 85 "أحد" → "أخبر", "الخبر" → "بالخبر", "رد" → "أورد"; III, 86 "الخلاف" → "والخلف"; III, 87 "لتصحيح" → "تصحيح", "يتفرد" → "تفرد", "لم" → "ولو"; III, 88 "سأل" → "يسأل", "حكم" → "بحكم", "أخبر" → "أخبرا"; III, 89 "يقتضي" → "يفضي", "برواية" → "براويه", "عليه" → "على"; III, 93 "لتصداقه" → "لتصديقه", "مجردة" → "مجردا"; III, 96 "ادعيا" → "دعيا". Asıl nüshada dört âyet yanlış yazılmıştır, muhakkik düzeltmiştir (III, 75 dn. 2, III, 77 dn. 2, III, 89 dn. 4–5).
+
+**Yapılacak:** III, 31–100'den on dokuz sayfanın notları okundu (42, 46, 57–59, 75, 77, 78, 80, 82, 84–89, 93, 96, 100); ayrıca 101–103, 107 ve 108. Öteki sayfalar duruyor. Metindeki on üç parantezin de dipnotu henüz yok (III, 38, 40, 42, 44'te iki, 47'de iki, 48, 49, 54, 56'da iki, 70); notları okununca yazılacak. III, 88 ve 96'daki örnekler, asıl nüshadaki yazılışın tercümeye ışık tutabildiğini gösterir.
 
 ### III, 100–101 (blok 33)
 
@@ -506,6 +535,30 @@ Baskının 101. ve 102. sayfası ile altlarındaki muhakkik notları görüntüd
 | Yer darlığından alınmayanlar | Buhârî'nin kendi görüşü (yanılan imam, haberi bilgi doğuran kimselerin sözüne döner; *Fethu'l-bârî*, XIII, 237) ve susmanın onay sayılmayacağı (22. izahta var). |
 | Blok 37–39 izahına bırakılanlar | Serahsî aynı şartı Muğîre olayına uygular (I, 332 [6301/324]); Cessâs, Îsâ b. Ebân'dan aynısını nakleder (III, 106). Bazı âlimler Zülyedeyn kıssasından böyle durumlarda sayı şartı çıkarmıştır (*Fethu'l-bârî*, III, 103 [1673/1770]). |
 
+### III, 102–103 (blok 36)
+
+Baskının 102. ve 103. sayfasının bu bloğa düşen kısmı görüntüden okundu. Kelimeler Şâmile ile aynı, yalnız 102. sayfanın sonundaki nokta eksikti; bu kısma ait muhakkik notu yok.
+
+| Yer | Neşir | Karar |
+|---|---|---|
+| III, 102 | "كتابه لعمرو بن حزم" | "Amr b. Hazm için yazdığı mektup". Rivayetlerin birinde mektup Yemen halkına yazılmış, Amr ile gönderilmiştir (Nesâî, *es-Sünenü'l-kübrâ*, no. 7029 [8361/9758]); ötekinde Necran'a gönderilirken Amr için yazılmıştır (no. 7031 [8361/9760]). Cessâs aynı mektubu *el-Fusûl*, II, 33'te [676/357] ve *Şerhu Muhtasari't-Tahâvî*, VIII, 42'de [16546/3409] de "لعمرو بن حزم" diye anar. |
+| III, 102 | "وكتابه إلى أبي بكر الصديق في الصدقات" | Rivayetlerde mektup Ebû Bekir'e hitaben yazılmış değildir. Peygamber {sav} zekât mektubunu yazdırmış, âmillerine çıkarmadan vefat etmiş, onunla önce Ebû Bekir, sonra Ömer amel etmiştir (Ebû Dâvûd, no. 1568 [1726/2096]). Ebû Bekir onu Bahreyn'e gönderdiği Enes için yazdırmıştır (Buhârî, no. 1454 [1681/2341]; Ebû Dâvûd, no. 1567 [1726/2095]). Cessâs II, 33'te "كتبه لأبي بكر الصديق" der. Tercüme metne göre yapıldı, rivayetin hâli ayraçta kısaca söylendi. |
+| III, 102 | "إلى ملوك الآفاق" | "Dört bir yandaki hükümdarlar". "الآفاق" burada ufuk değil, uzak yakın bölgelerdir. Aynı kelimenin geçtiği III, 82 ve 83 de ("ufuklardaki krallar", "ufuklara göndermesi") böyle değiştirildi; "ملوك" artık kitabın her yerinde "hükümdar". |
+| III, 102–103 | "لا للشهادة." / "وأيضا" | Baskıda 102. sayfa noktayla biter, 103. sayfa girintili yeni paragrafla başlar. Şâmile'de nokta düşmüştü, kondu; iki paragraf ayrı tutuldu. |
+| III, 103 | "بل المستفيض: أنه كان يشهد" | Şâmile nüshasında "يُشْهِدْ" diye cezimli harekelenmiştir; "يُشْهِدُ" olmalı. Baskı harekesizdir. Anlam değişmez, dipnot konmadı. |
+| III, 103 | "إشهاده على هذه الكتب من اثنين على بطلان" | "أكثر" baskıda da yoktur; "من اثنين" ile "على بطلان" arasında geniş bir boşluk görülür. Tercüme "[fazlasını]" ekiyle yapıldı (okuma108). |
+
+**Bağımsız denetim (2026-12-29, `opus-danisman`).** Anlamı bozan hata yok; 2 düzeltme, 2 öneri. Dördü de asıl sayfada doğrulandı ve işlendi.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| ¶3, Dahhâk | İbn Mâce, no. 2642'de mektubu yazan Dahhâk, alan Ömer'dir ("حتى كتب إليه الضحاك بن سفيان" [98138/1878]); Peygamber'in mektubu anılmaz. Yerine Tirmizî, no. 1415 kondu ("كتب إليه أن ورث امرأة أشيم" [1435/2448]). Blok 22'deki İbn Mâce atfı yerinde kaldı: Orada konu Dahhâk'ın Ömer'e verdiği haberdir. |
+| ¶3, zekât mektubu | Rivayet Ömer'le sürer ("ثم عمل به عمر حتى قبض"); ayraca eklendi. "عماله" bu tercümede "âmil"dir; "memurlarına" yerine "âmillerine" yazıldı. |
+| ¶3, son cümleler | Art arda üç "bunların" vardı. "… ve başka mektupları böyledir. Hiçbirinde şahit tutmamıştır; çünkü bu mektupların ispat yolu …" yapıldı. |
+| ¶3, Arapça | Baskıda cümle "لا للشهادة." diye noktayla biter; Şâmile'de nokta yoktu, kondu. |
+
+**İzah için kayıt.** Cessâs'ın hangi zekât mektubunu kastettiği kesin değildir: Peygamber'in {sav} kılıcına bağlanan mektup da olabilir (Ebû Dâvûd, no. 1568), Ebû Bekir'in Enes için yazdırdığı mühürlü mektup da (no. 1567; Buhârî, no. 1454). Cessâs fıkıh şerhinde ilkinin isnadına "فاسد السند" der (*Şerhu Muhtasari't-Tahâvî*, II, 235 [16546/775]); Nesâî, no. 7029'un da yolu olan Süleyman b. Dâvûd rivayetini çok zayıf bulur (II, 237 [16546/777]). Tefsirinde ise Amr b. Hazm mektubu için "أخبار متظاهرة" der (*Ahkâmü'l-Kur'ân*, V, 300 [23579/1846]). "فاحتاج"ın öznesi dilce Peygamber'dir; tercümedeki "ihtiyaç duyulmuştur" hem bunu hem "durum gerektirdi" anlamını karşılar.
+
 ### Şömiz ve kulak yazıları (2026-12-29)
 
 Kapakta kaynak gösterilmediği için müellif tanıtımının dayanakları burada durur.
@@ -523,11 +576,19 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 
 | Blok | Kaynak | Ne için |
 |---|---|---|
+| 36 | Nesâî, *es-Sünenü'l-kübrâ*, no. 7029–7031 [8361/9758–9760]; *es-Sünen*, no. 4853–4854 [829/7071–7072] | Amr b. Hazm mektubunun metni ve isnadı; Nesâî, Süleyman b. Erkam rivayetini doğruya daha yakın bulur, bu râvi metrûktür |
+| 36 | Ebû Dâvûd, no. 1567–1568 [1726/2095–2096]; Tirmizî, no. 621 [1435/1090]; Ahmed, no. 4632 [25794/3609]; Buhârî, no. 1454 ve 3106 [1681/2341, 4916] | Zekât mektubu: kılıca bağlanması, mühür, Enes'e yazılması |
+| 36 | Müslim, no. 1774 [1727/4550]; Tirmizî, no. 2716 [1435/4651] | Hükümdarlara yazılan mektuplar |
+| 36 | Cessâs, *el-Fusûl*, II, 33 [676/357], III, 192 [676/799]; *Şerhu Muhtasari't-Tahâvî*, VIII, 41–42 [16546/3408–3409], II, 235–237 [16546/775–777], II, 251 [16546/791]; *Ahkâmü'l-Kur'ân*, V, 300 [23579/1846] | Yazıyla beyan; mektup yazanın sözü yerine geçer; hâkim mektubu ancak şahitle sabit olur; zekât mektubunun rivayetlerini tenkidi; Amr mektubundan delil |
+| 36 | Şâfiî, *el-Ümm*, VI, 113 [1655/1595]; *er-Risâle*, s. 422 [8180/508]; Kelvezânî, *et-Temhîd*, III, 169 [14103/953] | Sahâbenin Peygamber'in mektuplarıyla ameli |
+| 36 | Açılmadı: İbn Sa'd'ın mektuplar bölümü [9351], Hudeybiye antlaşmasının ve Necran ahidnâmesinin şahitleri, Temîm ed-Dârî'ye iktâ; Cessâs'ın Bakara 2/282 tefsiri; *Şerhu Muhtasari't-Tahâvî*, II, 381 [16546/920] | Ahidnâme ve iktâlarda kaç şahit var? Cessâs'ın "ikiden fazla" sözünün örnekleri |
+| 40 | Basılı neşir, III, 107, dipnotlar (2026-12-29'da görüntüden okundu) | "(ابن)" ve "(أن)" asıl nüshada yoktur, muhakkik eklemiştir (dn. 1–2); muhakkike göre Cessâs cenin haberini daha önce muhatabın ağzından anmamıştır (dn. 2); asılda "سملة" (dn. 3); Hamel b. Mâlik rivayetlerinin karışıklığı için *Ahkâmü'l-Kur'ân*, II, 279 (dn. 4). Metinde baskı "ذكر الله أمرأ" yazar, Şâmile "أُذَكِّرْ اللَّهَ امْرَأً" yapmıştır; "في الخبر" baskıda da böyledir |
+| 41 | Basılı neşir, III, 108, dipnotlar (2026-12-29'da görüntüden okundu) | Hammâd b. Seleme (ö. 167); asılda "حماد بن سلمان" yazılıdır, "ابن أبي سليمان" muhakkikin düzeltmesidir (dn. 3); İbrâhîm en-Nehaî, Ömer'in vefatından iki yıl sonra doğmuştur, rivayeti mürseldir (dn. 4, *Tuhfetü'l-ahvezî*, IV, 353'ten) |
 | 37, 39, 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
 | 37, 40 | Kelvezânî, *et-Temhîd*, III, 76–77 [14103/860–861]; Şîrâzî, *et-Tebsıra*, s. 312–313 [25787/296–297] | Zülyedeyn, nine ve izin isteme delillerine cevap |
 | 37–42 | Serahsî, *Usûl*, I, 331–333 [6301/323–325] | Ebû Bekir ile Ömer'in ikinci şahit istemesinin sebebi; Ömer'in Dahhâk b. Süfyân ile Abdurrahman b. Avf'ın haberini şahitsiz kabulü; Fâtıma bt. Kays ile Ebû Sinân'ın haberlerinin alınmaması; Huzeyme'nin şahitliği; Ali'nin râviye yemin ettirmesi |
 | 41 | Buhârî, no. 5321–5322 [1681/7951] | Âişe ile Mervân arasında Fâtıma bt. Kays'ın haberi |
-| 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci; Hakem b. Ebi'l-Âs |
+| 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci (103 dn. 1); asılda "سكانها", metinde "وسكناها" (103 dn. 2); Hakem b. Ebi'l-Âs (103 dn. 4); Osman'ın "Peygamber'den söz almıştım" demesi, *el-İsâbe*, I, 345–346'dan (103 dn. 5). Baskı her örneği (Fâtıma bt. Kays, Hakem) ayrı paragraf yapar |
 | 37–40 | Şâfiî, *er-Risâle*, s. 432–435 ve 444 [8180/518–520, 530]; Gazâlî, *el-Mustasfâ*, s. 122, 124 [5459/120, 122] | Halifelerin ikinci râvi istemesinin sebepleri |
 | 40 | Gazâlî, *el-Mustasfâ*, s. 135–136 [5459/133–134]; Cessâs, *el-Fusûl*, III, 114–118 [676/737–741] | Umûm-ı belvâ |
 | 40 | Ebû Dâvûd 3044 [117359/2539] | İbn Abbâs: İnsanlar Abdurrahman'ın sözünü aldı |

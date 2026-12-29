@@ -19,9 +19,11 @@ Ve Ramazan ayında hilâlin görülmesi hususunda bir bedevînin şahitliğini k
 
 Nidâ da böyledir: Münâdînin —ki o tek kişidir— sözüyle amel etmek lâzım olmasaydı, onu emretmenin bir anlamı olmazdı.
 
-Bunun bir başka türü de Peygamber'in {sav} ufuklardaki krallara gönderdiği elçilerdir. O {sav} bu krallardan her birine bir elçi ve bir mektup göndermiştir. Onlara yazdığı mektuplarda tevhide davet, risâleti tasdik [daveti] ve hükümlerden bazı toplu esaslar vardı. Eğer bunları kabul etmek ve içerdikleri hükümle amel etmek onlara lâzım olmasaydı, elçileri göndermenin ve onlarla birlikte mektuplar yazmanın bir anlamı olmazdı.
+Bunun bir başka türü de Peygamber'in {sav} dört bir yandaki hükümdarlara gönderdiği elçilerdir. O {sav} bu hükümdarlardan her birine bir elçi ve bir mektup göndermiştir. Onlara yazdığı mektuplarda tevhide davet, risâleti tasdik [daveti] ve hükümlerden bazı toplu esaslar vardı. Eğer bunları kabul etmek ve içerdikleri hükümle amel etmek onlara lâzım olmasaydı, elçileri göndermenin ve onlarla birlikte mektuplar yazmanın bir anlamı olmazdı.
 
-Biri şöyle derse: Risâleti tasdik ve tevhid, hükmü haberle ilgili olan şeyler değildir. Ona denir ki: Tevhide gelince, ona inanmak, Peygamber'in {sav} davetinden önce, ancak onu gerektiren delillerle lâzım olur. Risâlete gelince, Peygamber'in {sav} insanları kendisini tasdike çağırdığı ve onun elinde nübüvvetinin sıhhatini gerektiren mûcizelerin zuhur ettiği haberi onlara tevâtürle ulaşmıştı. Peygamber {sav} onlara [gönderdiği] mektup ve risâlelerin içerdiği hükümler için elçileri göndermeden önce onun durumunu, neye davet ettiğini, mûcizelerini ve nübüvvetinin delillerini incelemek onlara düşüyordu.
+Biri şöyle derse: Risâleti tasdik ve tevhid, hükmü haberle ilgili olan şeyler değildir. Ona denir ki: Tevhide gelince, ona inanmak, Peygamber'in {sav} davetinden önce, ancak onu gerektiren delillerle lâzım olur.
+
+Risâlete gelince, Peygamber'in {sav} insanları kendisini tasdike çağırdığı ve onun elinde nübüvvetinin sıhhatini gerektiren mûcizelerin zuhur ettiği haberi onlara tevâtürle ulaşmıştı. Peygamber {sav} onlara [gönderdiği] mektup ve risâlelerin içerdiği hükümler için elçileri göndermeden önce onun durumunu, neye davet ettiğini, mûcizelerini ve nübüvvetinin delillerini incelemek onlara düşüyordu.
 
 [Elçileri,] tevhide ve risâleti tasdike daveti önceden yaptıktan sonra [göndermişti].
 

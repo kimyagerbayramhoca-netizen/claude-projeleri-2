@@ -42,6 +42,6 @@ Haber-i vâhidi kabul edenler başka âyetleri de delil getirmiştir. Cessâs bu
 **Zayıf delil boşa gitmez.** Cessâs "kulak" âyetini tefsirinde de ele alır ve onun muâmelât haberlerinin kabulüne delâlet ettiğini açıkça söyler. Din haberlerinde ise Peygamber'in {sav} onları başkasından duymaya ihtiyacı yoktur; herkes bunları ondan alır (Cessâs, *Ahkâmü'l-Kur'ân*, IV, 348). *Bize göre* âyet böylece önceki babda anlatılan muâmelât bahsine bir delil daha ekler. Hucurât 49/6 da babın ikinci yarısında geri dönecektir: İki kişi şartını koyan muhatap ona tutununca Cessâs, âyetin bağlandığı olayda haber-i vâhidin kabulüne delâlet bulunduğunu söyler. Peygamber {sav} Velîd b. Ukbe'yi güvenilir bildiği için zekât toplamakla görevlendirmiş, böylece onu tek başına haberi kabul edilecek yere koymuştur (Cessâs, *el-Fusûl fi'l-usûl*, III, 100).
 
 ::: not Sıradaki kısım
-Cessâs âyetlerden sünnete geçer: Peygamber'in {sav} sözünü başkasına ulaştırmayı istemesi, münâdî çıkarması ve krallara elçi göndermesi.
+Cessâs âyetlerden sünnete geçer: Peygamber'in {sav} sözünü başkasına ulaştırmayı istemesi, münâdî çıkarması ve hükümdarlara elçi göndermesi.
 :::
 :::

@@ -1,6 +1,6 @@
 ::: izah Sünnetten Deliller: Tebliğ, Nidâ ve Elçiler
 ### Ne yapıyor?
-Cessâs âyetlerden sonra sünnete geçer. Delilleri iki türdür: Peygamber'in {sav} tek kişinin sözüyle amel ettirdiğini gösteren hadisler ve krallara gönderdiği elçiler. İkisinin de ardından bir itirazı cevaplar. Birincisi delilin yoluyla ilgilidir: Haber-i vâhidi reddedene karşı mürsel haberle delil getirilir mi? İkincisi delilin konusuyla ilgilidir: Tevhid ve risâlet haberle bilinir mi?
+Cessâs âyetlerden sonra sünnete geçer. Delilleri iki türdür: Peygamber'in {sav} tek kişinin sözüyle amel ettirdiğini gösteren hadisler ve hükümdarlara gönderdiği elçiler. İkisinin de ardından bir itirazı cevaplar. Birincisi delilin yoluyla ilgilidir: Haber-i vâhidi reddedene karşı mürsel haberle delil getirilir mi? İkincisi delilin konusuyla ilgilidir: Tevhid ve risâlet haberle bilinir mi?
 
 ### Akış
 1. **Ulaştırma emri:** Peygamber {sav}, sözünü işitip başkasına ulaştırana dua eder. Veda Haccında da "Burada bulunan, bulunmayana tebliğ etsin" buyurur.
@@ -9,8 +9,8 @@ Cessâs âyetlerden sonra sünnete geçer. Delilleri iki türdür: Peygamber'in 
 4. **Bu haberlerin derecesi:** Hepsi âhâd yoluyla gelmiştir ama ümmet içinde yaygındır. Ümmet onları kabulle karşılamış; ilmi naklederken ve münâdînin sözüne uyarken kullanmıştır.
 5. **İtiraz: Mürselle delil getirilir mi?** Îsâ b. Ebân bu haberlerin bazısını mürsel rivayet etmiştir. Buna şaşanlar şöyle der: Mürsel, haber-i vâhidi kabul edenler arasında bile ihtilaflıdır. Haber-i vâhidi hiç kabul etmeyene karşı nasıl delil olur?
 6. **Cevap:** Bu haberleri kimse reddetmemiştir. Delâletleri de açıktır: Hadis, tek kişinin taşıdığı şeye "fıkıh" der; haber, ulaştığı kimseyi bağlamasaydı ona fıkıh denmezdi. Münâdînin sözüyle amel gerekmeseydi nidâyı emretmenin de anlamı kalmazdı.
-7. **Elçiler ve mektuplar:** Peygamber {sav} her krala bir elçi ve bir mektup göndermiştir. Mektuplarda tevhide davet, risâleti tasdik ve hükümlerin toplu esasları vardır. Bunları kabul etmek gerekmeseydi elçi göndermenin anlamı olmazdı.
-8. **İtiraz: Tevhid ve risâlet haberle bilinmez.** Cevap: Tevhide inanmak, davetten önce, delilleriyle gerekir. Peygamber'in {sav} daveti ve mûcizeleri ise krallara tevâtürle ulaşmıştı. Elçiler bundan sonra, mektuplardaki hükümler için gönderilmiştir.
+7. **Elçiler ve mektuplar:** Peygamber {sav} her hükümdara bir elçi ve bir mektup göndermiştir. Mektuplarda tevhide davet, risâleti tasdik ve hükümlerin toplu esasları vardır. Bunları kabul etmek gerekmeseydi elçi göndermenin anlamı olmazdı.
+8. **İtiraz: Tevhid ve risâlet haberle bilinmez.** Cevap: Tevhide inanmak, davetten önce, delilleriyle gerekir. Peygamber'in {sav} daveti ve mûcizeleri ise hükümdarlara tevâtürle ulaşmıştı. Elçiler bundan sonra, mektuplardaki hükümler için gönderilmiştir.
 
 ### Kilit kavramlar
 - **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den aktardığı haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Cessâs, mezhebinin sahâbe ve tâbiîn mürsellerini kabul ettiğini söyler. Îsâ b. Ebân'ın "Mürsel bence müsnedden daha kuvvetlidir" sözünü de nakleder (Cessâs, *el-Fusûl fi'l-usûl*, III, 145–146).
@@ -24,7 +24,7 @@ Cessâs âyetlerden sonra sünnete geçer. Delilleri iki türdür: Peygamber'in 
 | Ehlî eşek eti yasaktır | Hayber günü | Ebû Talha [Müslim, no. 1940] |
 | Namazı konakladığınız yerde kılın | Yolculukta, soğuk ya da yağmurlu gecede | Müezzin [Müslim, no. 697] |
 
-### Krallara giden elçiler
+### Hükümdarlara giden elçiler
 | Elçi | Kime gönderildi? |
 |---|---|
 | Dihye b. Halîfe el-Kelbî | Bizans kayseri Hirakl'e |
@@ -63,11 +63,11 @@ Abdülazîz el-Buhârî bu adları valilerle ve zekât memurlarıyla birlikte sa
 
 **Evlerdeki tebliğ.** Serahsî günlük hayattan bir örnek de verir: Evlerinden pek çıkmayan kadınlar her olayda Peygamber'in {sav} meclisine gelmezdi. Kocaları dinin hükümlerini ondan dinler, dönünce onlara öğretirdi. Haber-i vâhid hüccet olmasaydı Peygamber {sav} kadınların da gelip kendisinden dinlemesini isterdi; isteseydi bu meşhur olurdu (Serahsî, *Usûl*, I, 325). Cessâs aynı delili ileride Îsâ b. Ebân'dan nakledecektir.
 
-**Davet önce, elçi sonra.** Cessâs'ın ikinci cevabı Şâfiî'de de vardır: Peygamber {sav} aynı dönemde on iki krala on iki elçi göndermiş, onları ancak davetin ulaştığı ve hüccetin kâim olduğu kimselere yollamıştır (Şâfiî, *er-Risâle*, s. 418). Gazâlî de sınırı aynı yere koyar: Risâletin aslı, iman ve nübüvvet alâmetleri elçinin sözüyle kabul ettirilemez; çünkü risâleti bilmeyen kimseye "Beni tasdik etmeniz vâciptir" denemez. Tasdik ettikten sonra elçilere kulak vermesi mümkündür (Gazâlî, *el-Mustasfâ*, s. 121).
+**Davet önce, elçi sonra.** Cessâs'ın ikinci cevabı Şâfiî'de de vardır: Peygamber {sav} aynı dönemde on iki hükümdara on iki elçi göndermiş, onları ancak davetin ulaştığı ve hüccetin kâim olduğu kimselere yollamıştır (Şâfiî, *er-Risâle*, s. 418). Gazâlî de sınırı aynı yere koyar: Risâletin aslı, iman ve nübüvvet alâmetleri elçinin sözüyle kabul ettirilemez; çünkü risâleti bilmeyen kimseye "Beni tasdik etmeniz vâciptir" denemez. Tasdik ettikten sonra elçilere kulak vermesi mümkündür (Gazâlî, *el-Mustasfâ*, s. 121).
 
 **Haber ulaşmadan hüküm bağlamaz.** Cessâs, akılla bilinen ile işitmeyle bilineni tefsirinde de ayırır. "Biz bir resûl göndermedikçe azap edecek değiliz" [İsrâ 17/15] âyetine verilen iki mânâdan birine göre, akılla değil işitmeyle bilinen konularda azap, ancak resûlün bildirmesiyle hüccet kâim olunca vardır. Bu yüzden dârülharp halkından Müslüman olup namazı ve zekâtı duymayan kimse, öğrenince bunları kaza etmez (Cessâs, *Ahkâmü'l-Kur'ân*, V, 17). *Bize göre* bu, buradaki ayrımın öteki yüzüdür: Hüküm ancak haberle bilinir; haber ulaşınca da bağlar.
 
 ::: not Sıradaki kısım
-Cessâs krallardan valilere geçer: Muâz'ın, Ebû Mûsâ'nın ve Alâ b. el-Hadramî'nin gönderilmesi ile "Onların doğru söyleyeceği zaten biliniyordu" itirazı.
+Cessâs hükümdarlardan valilere geçer: Muâz'ın, Ebû Mûsâ'nın ve Alâ b. el-Hadramî'nin gönderilmesi ile "Onların doğru söyleyeceği zaten biliniyordu" itirazı.
 :::
 :::

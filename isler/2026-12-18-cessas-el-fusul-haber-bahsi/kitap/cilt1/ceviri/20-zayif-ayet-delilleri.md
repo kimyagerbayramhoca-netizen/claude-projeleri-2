@@ -33,7 +33,9 @@ Birincisi: Mecaz ancak delilin ona delâlet ettiği yerde kullanılır.
 
 İkincisi: Lafız hakikat anlamıyla hâsıl olunca ona mecazın girmesi ortadan kalkar.
 
-Ayrıca hasmı şöyle diyebilir: Tek kişi gelip Resûlullah tarafından çağrıldığını söylediğinde, orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat et; çünkü bilgi gerektiren birinin haberi onu nakletmedikçe bunun Resûl'den bir çağrı olduğu bana göre sabit olmaz.[^okuma36] Böylece onunla ihticac düşer; zira orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat edecek bir delile ihtiyaç vardır. Bazıları da [birinin] haber-i vâhide Allah Teâlâ'nın şu sözüyle ihticac ettiğini zikretmiştir: "'O, [her söyleneni dinleyen] bir kulaktır' diyorlar. De ki: O sizin için bir hayır kulağıdır; Allah'a inanır, mü'minlere inanır." [Tevbe 9/61] [Bu kişi] dedi ki: Kulak [diye nitelenen], kendisine söyleneni kabul eden kimsedir. Allah onu bundan dolayı övmüştür; bu da din işinde haber-i vâhidin kabulüne delâlet eder.
+Ayrıca hasmı şöyle diyebilir: Tek kişi gelip Resûlullah tarafından çağrıldığını söylediğinde, orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat et; çünkü bilgi gerektiren birinin haberi onu nakletmedikçe bunun Resûl'den bir çağrı olduğu bana göre sabit olmaz.[^okuma36] Böylece onunla ihticac düşer; zira orada Peygamber'den {sav} bir çağrı hâsıl olduğunu ispat edecek bir delile ihtiyaç vardır.
+
+Bazıları da [birinin] haber-i vâhide Allah Teâlâ'nın şu sözüyle ihticac ettiğini zikretmiştir: "'O, [her söyleneni dinleyen] bir kulaktır' diyorlar. De ki: O sizin için bir hayır kulağıdır; Allah'a inanır, mü'minlere inanır." [Tevbe 9/61] [Bu kişi] dedi ki: Kulak [diye nitelenen], kendisine söyleneni kabul eden kimsedir. Allah onu bundan dolayı övmüştür; bu da din işinde haber-i vâhidin kabulüne delâlet eder.
 
 [Yine] dedi ki: Bununla din işindeki ve onunla ilgili şeylerdeki sözü kastettiğinin delili, "Allah'a inanır, mü'minlere inanır" [Tevbe 9/61] demesidir.
 
