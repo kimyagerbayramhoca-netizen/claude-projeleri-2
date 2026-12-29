@@ -9,14 +9,14 @@ etiketler: kitap,akaid,tercume,belge
 # Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 
 ## Amaç
-Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, çok ciltli bir kitap. İlk cildi mezhepler tarihidir. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk sayfası hazır.**
+Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, iki ciltlik bir kitap: birinci cilt mezhepler tarihi, ikinci cilt akaid. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk iki sayfası hazır.**
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
 - [x] Kitap taslağı (PDF, v5, 6 sayfa; sonunda iman konusunun iskeleti)
 - [ ] 1. cilt: Mezhepler Tarihi, her bölümde bir akıl haritası
 - [x] Numune konu: iman (13 parça ve Mu'tezile haritası; hoca okuması bekliyor)
-- [ ] 2. ve 3. cilt: on dört konu geniş izahla, genel mukayese tablosu, imamlar ve eserleri, lügatçe, dizin
+- [ ] 2. cilt: Akaid; on dört konu geniş izahla, genel mukayese tablosu, imamlar ve eserleri, lügatçe, dizin
 
 ## Ticari bilgiler
 Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
@@ -34,7 +34,9 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Selef kısmı dört mezhep imamıyla başlar (Ebû Hanîfe, Mâlik, Şâfiî, Ahmed; vefat sırasıyla). Nakil bulunmayan konuda "nakil bulamadık" denir, sonraki mezhep görüşü imama mal edilmez. Naklin durumu ve imamlar arasındaki fark yazılır.
 - Arapça metin konur, tercümeyi Claude yapar (`klasik-tercume`, `islami-kitap`). Âyet mealleri de bizimdir: künyede `meal: yok` ve `kunye_ek` durur, her `::: ayet` kutusuna meal elle yazılır. Yayımlanmış Türkçe tercümelerden ve muhakkik notlarından metin alınmaz.
 - "Claude'un yorumu" ayrı kutuda ve imzalıdır; nakiller kaynaklı, fetva ve tekfir yok. Kitabın başında Claude'un yapay zekâ olduğu yazılır. Mukayese tarafsızdır, tercih yalnız yorumda bulunur.
-- Akıl haritaları Görsel Stüdyo ile, siyah-beyaz baskıya göre çizilir.
+- Akıl haritaları Görsel Stüdyo ile, siyah-beyaz baskıya göre ve **kitabın kendi harita biçimiyle** çizilir: yazı Kitap Serif, kutu beyaz, çizgi ince ve tam siyah, dallar numaralı, ikon yok. Kaynağı 1. cildin `harita/` klasöründedir (`kur.sh`, `harita.css`, haritanın `.html` dosyası). `./uret.sh <gorsel-studyo> <ad>` haritayı `resim/` klasörüne iki biçimde koyar: Word ve e-kitap için PNG, baskı için vektör SVG (`dizgi.py` PDF'te SVG'yi seçer).
+- Haritaya kaynaksız madde konmaz; her maddenin dayanağı bölümün plan dosyasında yazılıdır. Harita gövde yazısının altında kalmasın diye maddeleri en az 9,5 punto olur.
+- Sol sayfanın üst bilgisi cilt adı ("Mezhepler Tarihi"), sağ sayfanınki bölüm adıdır.
 - **1. cildin bölümleri** kısa bir açılış sözüyle başlar (`::: soz`): Arapçası anlam satırlarına bölünür, her satırın tercümesi altta aynı sırada durur. Bölümün akıl haritası ikinci sayfadadır. Tablo ve harita sayfayı bölmez; bir sayfada en çok bir büyük öge bulunur. Karşılıklı sayfalar (2–3, 4–5 …) birlikte düşünülür.
 - **Fırka adını kimin koyduğu söylenir.** Muhalifin verdiği ad, o topluluğun kendi adıymış gibi yazılmaz. "Ehl-i sünnet" sözünün geniş, dar ya da hadisçilere mahsus anlamından hangisinin kastedildiği her yerde belli olur.
 - Yazım: ق ve غ harfinden sonraki uzun a `ā` ile yazılır (*Makālât*, *Tabakāt*, *el-İntikā*, Kādî); ك harfinden sonraki `â` kalır (zekât, inkâr, kâfir).
@@ -70,7 +72,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 ## Bağlam ve kaynaklar
 Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 
-- **Ciltler** (Claude'un planı; sayfa sayıları tahmin): 1. cilt Mezhepler Tarihi, 250–300 sayfa · 2. cilt konu 1–7, Allah ve sıfatları · 3. cilt konu 8–14, kul, iman, peygamberlik, âhiret, sahâbe; sonunda genel mukayese tablosu, lügatçe, dizin. İzahatla bir konu 45–60 sayfa tutabilir.
+- **Ciltler** (sayfa sayıları tahmin): 1. cilt Mezhepler Tarihi, 250–300 sayfa · 2. cilt Akaid, on dört konunun hepsi; sonunda genel mukayese tablosu, lügatçe, dizin. İzahatla bir konu 45–60 sayfa tutabilir, ikinci cilt 630–840 sayfayı bulur. Plan haritası Drive'da `cilt-plani.png`.
 - **1. cildin fihristi** (her bölümde bir harita; kaynak sayfaları aşağıda, "Fırkalar", "Tarihler", "73 fırka hadisi" ve "Mâtürîdî–Eş'arî farkları" maddelerinde):
   - Giriş: 1 mezhep, fırka, Ehl-i sünnet ne demek · 2 yetmiş üç fırka hadisi · 3 kaynaklar ve nasıl okunmalı (Eş'arî, Bağdâdî, İbn Hazm, Şehristânî) · 4 zaman çizelgesi (h. 11–333)
   - İlk ayrılıklar: 5 ilk ihtilaflar · 6 Hâricîler · 7 Şîa · 8 Mürcie
@@ -80,10 +82,11 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 - **1. cilt, 1. bölümün kaynakları** (Arapça metinler Drive'da `bolum1-kaynaklar.md`, sayfa planı `bolum1-plan.md`):
   - Mezhep: Zebîdî, *Tâcü'l-arûs*, II, 450 (7030/969) · Feyyûmî, *el-Misbâh*, I, 210–211 (12145/1069) · Hattâb, *Mevâhibü'l-celîl*, I, 24 (569/23) · Heytemî, *Tuhfetü'l-muhtâc*, I, 38 (9059/39) · itikadda kullanımı: Lâlekâî, I, 197 (9200/349) · Sübkî, *Muîdü'n-niam*, 62 (16728/60)
   - Fırka: İbn Fâris, *Mekāyîsü'l-luga*, IV, 493–494 (21710/2033–2034) · Zebîdî, XXVI, 290 (7030/13946) · sayım ölçüsü ve dört kaide: Şehristânî, I, 11–14 (11812/9–12) · İbn Hazm'ın beş fırkası ve umdeleri: *el-Fasl*, II, 88–90 (6521/245–247)
+  - Ehl-i kıble: Buhârî, Salât, nr. 391 (1681/665; bâb numarası basılıdan doğrulanacak) · Tahâvî, 150 ve 152 (574/136, 138)
   - Kim ümmetten sayılır: Bağdâdî, *el-Fark*, 8–11 (6520/7–10); Ehl-i sünnet'in sekiz sınıfı 302–303 (6520/300–301; ilk üçü bu neşirde düşmüş) · Eş'arî'nin son sözü, *Siyer*, XV, 88 (10906/9359)
   - Bid'at, sünnet, cemâat: Şâtıbî, *el-İ'tisâm*, I, 47 (36558/155) ve III, 209–217 (36558/1173–1181) · İbn Receb, *Câmiu'l-ulûm*, II, 120 (4268/637)
   - Adın ilk izleri: İbn Sîrîn, Müslim, Mukaddime, I, 11 (711/39) · Mâlik, İ 35 (6733/28; senedinde adı verilmeyen râvi var) · Şâfiî, *er-Risâle*, nr. 1316–1320 (8180/560–561; iki dizgi hatası, basılıdan doğrulanacak) · Ebû Hanîfe'nin Bettî'ye mektubu Şâmile'de yok, asıl neşir görülmeden kullanılmaz
-  - Adları kim koydu: Lâlekâî, III, 588 (9200/1029) · Şehristânî, I, 43 (11812/45) · geniş ve dar anlam: İbn Teymiyye, *Minhâc*, II, 221 (927/778) · kolları: Seffârînî, I, 73 (8353/73)
+  - Adları kim koydu: Lâlekâî, III, 588 (9200/1029) · Şehristânî, I, 43 (11812/45) · Mu'tezile'nin kendine verdiği ad: Zemahşerî, *el-Keşşâf*, Mukaddime, 3 (23627/3) · geniş ve dar anlam: İbn Teymiyye, *Minhâc*, II, 221 (927/778) · kolları: Seffârînî, I, 73 (8353/73)
 - **On dört konu:** 1 akıl ve nakil · 2 Allah'ı bilmenin vücûbu · 3 tevhid ve zâtî sıfatlar · 4 fiilî sıfatlar ve tekvîn · 5 haberî sıfatlar · 6 kelâmullah · 7 rü'yetullah · 8 kader, irade, kesb · 9 hüsün ve kubuh · 10 iman · 11 büyük günah ve tekfir · 12 peygamberlik, mûcize, kerâmet · 13 âhiret · 14 sahâbe ve imâmet
 - **Selef:** *el-Fıkhü'l-ebsat* 6387, *el-Fıkhü'l-ekber* 6388, Ahmed b. Hanbel 6418, Müzenî 6484, Tahâvî 574, Ebû Ubeyd 11316, İbn Ebî Şeybe 7767, Harb el-Kirmânî 121
 - **Dört imam, kaynaklar:** F *el-Fıkhü'l-ekber* 6388 · İ İbn Abdülber, *el-İntikā* 6733 · K Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, IV, 234 (9062/1354) · T Kādî İyâz, *Tertîbü'l-medârik*, II (31215, sayfa kimliği = basılı + 222) · B Beyhakī, *Menâkıbü'ş-Şâfiî*, I (22797, kimlik = basılı + 42) · Z Zehebî, *el-Arş*, II, 293 (7350/645) · U Ahmed, *Usûlü's-sünne* 6418 · A Temîmîlerin Ahmed akîdesi (1049; 265–290 Rizkullah, 293–308 Ebü'l-Fazl; Ahmed'in kendi metni değil, "şöyle derdi" diye aktarım). Ayrıca Lâlekâî 9200 (Mâlik 1913, 943; Ahmed 1970), İbn Ebî Hâtim 1485
@@ -158,6 +161,9 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | 1. bölümün ekseni: görüş mezheptir, o görüşü benimseyen topluluk fırkadır | Claude; Şehristânî (I, 13) böyle tarif eder |
 | 2026-12-29 | Bölüm Eş'arî'nin sözüyle açılır (*Makālât*, 1–2); akıl haritası ikinci sayfada | Claude: söz ayrılığı da birliği de haber verir; kullanıcı haritayı okuyucuya kolaylık için istedi |
 | 2026-12-29 | TASLAK uyarısı bölüm başındaki boşluğa alındı | Claude: uyarı metni aşağı itmesin, sayfa düzeni baskıdakiyle aynı kalsın |
+| 2026-12-29 | Kitap iki cilt: 1. cilt Mezhepler Tarihi, 2. cilt Akaid (on dört konunun hepsi) | Kullanıcı: "2.cilt akaid"; Claude'un üç ciltlik planı kalktı |
+| 2026-12-29 | Haritadaki beş soru, 1. bölümün beş ara başlığıdır | Claude: okuyucu haritadan bölüme yürür |
+| 2026-12-29 | Haritalar kitabın yazı tipiyle, ince siyah çizgiyle çizilir; baskıya vektör olarak girer | Claude: imandaki kalın siyah harita gövde yazısına ağır kalıyordu; vektör çizgi baskıda tırtıklanmaz |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -186,6 +192,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | İzahın bağımsız denetimi: 25 bulgu, atıf ve sayfa hatası yok. Her bulgu kaynağından okunup metne işlendi (en önemlileri: Mâtürîdî'nin "iman ile İslâm dinde birdir" hükmü eklendi, İbnü's-Salâh'a eklenmiş "yalnız" sözü çıkarıldı) | denetim ayrı ajan, düzeltme ana oturum |
 | 2026-12-29 | Tevbe 9/124 yeniden çevrildi, künyedeki meal satırı düzeltildi. İman konusu 44 sayfa olarak gönderildi (`Iman_Tam_7.pdf`; 131 dipnot, kayıp yok); Word ve e-kitap da hatasız çıkıyor | ana oturum |
 | 2026-12-29 | 1. cildin ilk bölümü için otuza yakın eserin ilgili yerleri Şâmile'de okundu, bölüm 21 sayfa olarak planlandı. İlk sayfa (açılış) yazıldı, dizildi, Arapçası kaynağıyla harf harf karşılaştırıldı ve gönderildi | ana oturum |
+| 2026-12-29 | 1. cildin 2. sayfası bitti: kısa giriş ve beş soruluk akıl haritası (beş soru, on dokuz madde; her maddenin kaynağı plan dosyasında). Baskı, Word ve telefon görüntüsüne bakıldı. Plan iki cilde çevrildi, yeni plan haritası gönderildi | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -215,11 +222,12 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [x] 3a ek: Cilt boya geçildi: 17 × 24 cm, sert kapak, 11 punto (kullanıcı: "güzel olmuş")
 - [ ] 3b İmanın sayfa sonları, sayfa sayfa: altı boş kalan 15 sayfa, bölünen 3 kutu, kutusundan ayrı kalan 7 giriş cümlesi. Kayan dipnot kalmadı (`dizgi_yama.py`). Taslak hâlindeki sayfa sonu düzenleyicisi: `sayfasonu.py` (yarım, çıktısı kullanılmaz). Ölçüm aracı: `olcu.py` (ikisi de Drive'daki iş klasöründe)
 - [ ] 3c Satır sonları: paragrafın son satırında tek kalan kelime ya da hece (29 yer); başlıktaki dipnot numarasının sayfa üstündeki başlığa geçmesi
+- [ ] 3d Mu'tezile haritası, kitabın yeni harita biçimiyle yeniden çizilir
 - [ ] 4 Dil ve üslup okuması (`klasik-tercume/references/turkce-sinamasi.md`'ye göre)
 - [ ] 5 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
 - [ ] 6 Hoca okuması
 
-İmanın izahları (her turda biri; ilki örnektir, kalanı üçüncü cilt sırası gelince ya da kullanıcı isterse daha önce yazılır):
+İmanın izahları (her turda biri; ilki örnektir, kalanı ikinci ciltte sırası gelince ya da kullanıcı isterse daha önce yazılır):
 - [x] 1 İman nedir? — "Beş Delil, İki Okuyuş"
 - [ ] 2 İman artar ve eksilir mi?
 - [ ] 3 "İnşallah müminim" denir mi?
@@ -233,8 +241,8 @@ Numuneyi yayınevi ölçüsüne getirme:
 1. cilt, Mezhepler Tarihi (her turda bir parça; bölüm uzunsa bölünür, sonunda haritası çizilir):
 - [ ] 1 Mezhep, fırka, Ehl-i sünnet ne demek? (yaklaşık 21 sayfa, her sayfa bir parça)
   - [x] s. 1 Açılış: Eş'arî'nin sözü
-  - [ ] s. 2 Önce kelimeler: beş soruluk akıl haritası **(sıradaki parça)**
-  - [ ] s. 3 Mezhep: gidilen yol, fıkıhtaki terim
+  - [x] s. 2 Önce kelimeler: beş soruluk akıl haritası
+  - [ ] s. 3 Mezhep: gidilen yol, fıkıhtaki terim **(sıradaki parça)**
   - [ ] s. 4 Mezhep itikadda; bir kişi iki mezhep (tablo)
   - [ ] s. 5 Fırka: sözlükte ve Kur'ân'da
   - [ ] s. 6 Görüş mezheptir, topluluk fırkadır
@@ -245,8 +253,8 @@ Numuneyi yayınevi ölçüsüne getirme:
   - [ ] s. 11 Bid'at ve bid'at ehli
   - [ ] s. 12 Sünnet ve cemâat (tablo: cemâatin beş anlamı)
   - [ ] s. 13 Adın ilk izleri: İbn Sîrîn ve dört imam
-  - [ ] s. 14 Ehl-i sünnet'e kimler girer, kolları
-  - [ ] s. 15 Geniş ve dar anlam; Mâtürîdî ve Eş'arî'nin kullanımı
+  - [ ] s. 14 Geniş ve dar anlam
+  - [ ] s. 15 Ehl-i sünnet'e kimler girer, kolları; Mâtürîdî ve Eş'arî'nin kullanımı
   - [ ] s. 16 Bu adları kim koydu (tablo)
   - [ ] s. 17–20 Geniş izah
   - [ ] s. 21 Claude'un yorumu ve özet
@@ -267,13 +275,13 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [ ] 16 Mâtürîdî–Eş'arî farkları ve "kim, hangi soruda, nerede durur" haritası
 
 Ardından:
-- [ ] 2. ve 3. cilt: kalan on üç konu, aynı usulle
+- [ ] 2. cilt, Akaid: kalan on üç konu, aynı usulle
 
 ## Açık sorular
 - Satılacak mı, iç baskı renkli mi? (varsayılan: siyah-beyaz)
 - Numuneyi hangi hoca okuyacak? Ona sorulacak dört tereddüt `tercume-notlari.md`'de (Drive'daki iş klasörü)
 - Kitabın adı, hazırlayan adı
-- Kaç cilt? Claude üç cilt önerdi; kullanıcı yalnız ilk cildin mezhepler tarihi olduğunu söyledi
+- 2. cilt 630–840 sayfayı bulabilir. Tek kitap mı olsun, iki kitaba mı bölünsün? Yazı ilerleyince sorulur
 - İzahların uzunluğu: ilk örnek (yaklaşık 1.450 kelime, beş buçuk sayfa) gönderildi, itiraz gelmedi; aynı ölçüyle sürüyor
 
 ## Elle kontroller
