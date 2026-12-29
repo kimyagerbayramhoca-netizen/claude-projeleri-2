@@ -40,3 +40,8 @@
 - PDF/X-4 uyumu bağımsız bir doğrulayıcıyla sınanmadı; matbaanın ön kontrolü gerekir.
 - Kâğıt üzerinde renk denemesi yapılmadı.
 - Üst baskı (overprint) ayarı eklenmez; siyah yazı için matbaanın yazılımı çoğunlukla kendisi ekler.
+
+## Betiğin renk kararları
+- 3B gözlük çizimi (her pikselinde G = B olan gömülü RGB görüntü) kendiliğinden ayrılır: kırmızı yalnız M + Y, camgöbeği yalnız C, örtüşme yalnız K. Bu görüntülerde JPEG kullanılmaz.
+- Kanalları arasında en çok 6/255 fark olan renk gri sayılır, yalnız K basılır. Küçük koyu yazı yalnız K, belirgin lacivert küçük yazı K + C olur.
+- Açık mavi zeminden sarı çıkarılır, macenta azaltılır; yoksa kart baskıda griye kayar.

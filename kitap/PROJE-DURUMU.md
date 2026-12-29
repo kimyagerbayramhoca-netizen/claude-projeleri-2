@@ -11,6 +11,7 @@ Yeni oturumda yalnızca bunu oku. Ayrıntı gerekirse `kitap/PROJE-AYRINTI.md` i
 - Skill'de eksik: sınav yapısı, program geçişi ve künye kurallarının resmî kaynaktan doğrulanması; skill'in sınama koşuları.
 - Karar bekleyenler: hedef sınav yılı, kitap boyu ve kâğıt, oyun ögelerinin (akçe, rota) kalıp kalmayacağı, haritanın konu başına mı ünite başına mı olacağı.
 - Bekleyen soru: otomatik sıfırlama sınırı (`autoCompactWindow`) 100 binden 300 bine çıkarılsın mı? Onaysız değiştirme.
+- **Sıradaki iş:** skill düzeltmeleri ve skill denemesi. Adımlar ve görevler: `kitap/SKILL-DEVIR.md`. Yeni oturum oradan sürdürür.
 
 ## Kurallar
 Depo kökündeki `CLAUDE.md` dosyasında; oturum başında kendiliğinden yüklenir.

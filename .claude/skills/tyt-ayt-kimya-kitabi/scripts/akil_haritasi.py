@@ -65,10 +65,15 @@ SIMGE = {        # 100x100 kutuda küçük simgeler; a = ana, k = koyu renk
 # ---------------------------------------------------------------- yazı: çözme, ölçme, sarma
 KALIP = re.compile(r'\[\[(?P<b>.+?)\]\]|\^\{(?P<yu>[^}]*)\}_\{(?P<ya>[^}]*)\}'
                    r'|\^(?:\{(?P<u1>[^}]*)\}|(?P<u2>\d*[+−-]|\d+))|_(?:\{(?P<a1>[^}]*)\}|(?P<a2>\d+|[A-Za-z]))')
+YIGIN_ARA = 4.5  # üst üste iki sayının rakamları arasındaki en az boşluk (0,45 mm)
+SIRA_SAYISI = re.compile(r'\(?\d+\.')  # satır sonunda sonraki sözcükten ayrılmayan sıra sayısı
+NOKTALAMA = ".,;:!?…)'’"  # boşluk kutusuna bitişik yazılan işaretler
+KUTU_NOKTA = re.compile(r'\]\]\s+(?=[.,;!?…)]|:(?!\s*(?:\d|\[\[)))')  # kutu ile noktalama arasındaki boşluk (1 : 8 gibi oran kalır)
 
 
 def coz(metin):
     """Metni sözcüklere ayırır. Sözcük = parça listesi: n düz, u üst, a alt, y üst üste, b boşluk."""
+    metin = KUTU_NOKTA.sub(']]', metin)
     sozcukler, acik, son = [], [], 0
 
     def duz(t):
@@ -97,6 +102,11 @@ def coz(metin):
     return sozcukler + ([acik] if acik else [])
 
 
+def acik_metin(parcalar):
+    """Sözcüğün düz yazısı; boşluk kutusunun içi dahil."""
+    return ''.join(acik_metin(p[1]) if p[0] == 'b' else ''.join(p[1:]) for p in parcalar)
+
+
 class Olcer:
     def __init__(self, fontlar):
         self.f = {k: ImageFont.truetype(str(y), 1000) for k, y in fontlar.items()}
@@ -115,6 +125,13 @@ class Olcer:
             return max(sum(self.parca(q, aile, 800, b) for q in p[1]) + .6 * b, 3.2 * b)
         return max(self.en(q, aile, w, b * KUCUK) for q in p[1:])
 
+    def yigin_tabani(self, p, aile, w, b):
+        """Üst üste iki sayının taban çizgileri; rakamların arasında en az YIGIN_ARA kalır."""
+        ust, alt = (self.f[(aile, w)].getbbox(q, anchor='ls') for q in p[1:])
+        ara = .53 * b - (ust[3] - alt[1]) / 1000 * b * KUCUK
+        ek = max(0, YIGIN_ARA - ara) / 2
+        return -.36 * b - ek, .17 * b + ek
+
     def satir(self, st, aile, b):
         return (sum(self.parca(p, aile, w, b) for s, w, _ in st for p in s)
                 + sum(self.en(' ', aile, w, b) for _, w, _ in st[1:]))
@@ -129,8 +146,12 @@ class Olcer:
                     raise Hata(f'"{metin[:40]}": bir sözcük sütundan geniş; kısalt ya da böl.', 2)
                 ara = self.en(' ', aile, w, b) if st else 0
                 if st and dolu + ara + g > en:
-                    satirlar.append(st)
-                    st, dolu, ara = [], 0, 0
+                    tasi = st[-1:] if len(st) > 1 and SIRA_SAYISI.fullmatch(acik_metin(st[-1][0])) else []
+                    if self.satir(tasi + [(s, w, renk)], aile, b) > en:
+                        tasi = []
+                    satirlar.append(st[:len(st) - len(tasi)])
+                    st, dolu = tasi, self.satir(tasi, aile, b)
+                    ara = self.en(' ', aile, w, b) if st else 0
                 st.append((s, w, renk))
                 dolu += ara + g
         return satirlar + ([st] if st else [])
@@ -160,23 +181,27 @@ def yaz(o, st, x, y, b, sinir, aile='N', hiza=0, bosluklu=False, vurgu=MK):
             ekle(p[1], w, renk, 0, b)
         elif p[0] == 'y':
             gu, ga = (o.en(q, aile, w, kb) for q in p[1:])
-            ekle(p[1], w, renk, -.36 * b, kb, max(gu, ga) - gu)
-            ekle(p[2], w, renk, .17 * b, kb, -ga)
+            yu, ya = o.yigin_tabani(p, aile, w, b)
+            ekle(p[1], w, renk, yu, kb, max(gu, ga) - gu)
+            ekle(p[2], w, renk, ya, kb, -ga)
         else:
             ekle(p[1], w, renk, (-.36 if p[0] == 'u' else .17) * b, kb)
-    for p, w, renk in duz:
+    for i, (p, w, renk) in enumerate(duz):
         g = o.parca(p, aile, w, b)
         if p[0] == 'b':
             kutu.append(f'<rect x="{px + .08 * b:.1f}" y="{y - .86 * b:.1f}" width="{g - .16 * b:.1f}" height="{1.14 * b:.1f}" rx="{.24 * b:.1f}" fill="#fff"'
                         + (f' stroke="{vurgu}" stroke-width="2.5" stroke-dasharray="9 6"' if bosluklu else '') + '/>')
-            yan = (g - sum(o.parca(q, aile, 800, b) for q in p[1])) / 2
+            pay = g - sum(o.parca(q, aile, 800, b) for q in p[1])
+            ardi = duz[i + 1][0] if i + 1 < len(duz) else ('', '')
+            # kutudan hemen sonra noktalama varsa cevap sağa yaslanır; kutu iki nüshada aynı yerde kalır
+            sag = .08 * b if ardi[0] == 'n' and ardi[1][0] in NOKTALAMA else pay / 2
             if bosluklu:
                 d['atla'] += g
             else:
-                d['atla'] += yan
+                d['atla'] += pay - sag
                 for q in p[1]:
                     parca(q, 800, vurgu)
-                d['atla'] += yan
+                d['atla'] += sag
         else:
             parca(p, w, renk)
         px += g

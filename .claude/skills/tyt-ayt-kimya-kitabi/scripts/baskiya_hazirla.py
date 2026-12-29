@@ -5,7 +5,7 @@
       [--kagit kuse|hamur] [--profil matbaanin.icc] [--murekkep 300]
       [--sabit E30613=0,100,100,0] [--yazi-siniri 14] [--kesim 210x297] [--tasma 3]
 
-Gri ve siyah renkler ile küçük koyu yazı yalnız siyah kalıba (K) gider; öteki renkler ICC ile çevrilir.
+Gri ve siyah renkler ile küçük koyu yazı yalnız siyah kalıba (K) gider, belirgin lacivert küçük yazı K + C olur; öteki renkler ICC ile çevrilir.
 Çıkış kodu: 0 temiz · 1 girdi ya da araç hatası · 2 çevrilemeyen öge kaldı."""
 import argparse, collections, datetime, io, math, sys, time, uuid
 from pathlib import Path
@@ -56,8 +56,10 @@ class Cevirici:
         if k not in self.bellek:
             sabit = next((c for s, c in self.sabit.items() if all(abs(x - y) <= 2 for x, y in zip(s, k))), None)
             if sabit is not None: c = sabit
-            elif max(k) - min(k) <= 3: c = (0, 0, 0, round(1 - sum(k) / 765, 4))
+            elif max(k) - min(k) <= 6: c = (0, 0, 0, round(1 - sum(k) / 765, 4))
             else: c = tuple(0 if v < 4 else round(float(v) / 255, 4) for v in self.dizi(np.array([[k]], np.uint8))[0, 0])
+            if sabit is None and min(k) >= 215 and k[0] <= k[1] and k[2] - k[1] >= k[1] - k[0] and k[2] - k[0] > 6:
+                c = (c[0], min(c[1], round(.6 * c[0], 4)), 0, 0)  # açık mavi zemin: sarı ve fazla macenta onu griye çevirir
             self.bellek[k] = c
         return self.bellek[k]
 
@@ -66,8 +68,16 @@ class Cevirici:
         l = [v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4 for v in rgb]
         return .2126 * l[0] + .7152 * l[1] + .0722 * l[2] < .05
 
+    @staticmethod
+    def yazi_rengi(rgb):
+        """Küçük koyu yazı: siyah, gri ve siyaha yakın renk yalnız K; belirgin lacivert K + C (iki mürekkep)."""
+        r, g, b = rgb
+        if b >= .27 and r <= g <= b and b - r > 6 / 255:
+            return round((b - r) / b, 4), 0, 0, round(1 - ((g + b) / 2) ** 1.5, 4)  # üs, özgün koyuluğu korur
+        return 0, 0, 0, 1
+
     def islem(self, rgb, op, siyah=False):
-        return (list((0, 0, 0, 1) if siyah else self.renk(rgb)), Operator(op))
+        return (list(self.yazi_rengi(rgb) if siyah else self.renk(rgb)), Operator(op))
 
     def uzay(self, cs):
         if cs is None: return None
@@ -126,7 +136,7 @@ class Cevirici:
             if op == 'BT':
                 kucuk = 0 < self.punto(liste, i, d) < self.yazi; zorlandi = False
                 if kucuk and d['f'] is not None and self.koyu(d['f']) and self.renk(d['f']) != (0, 0, 0, 1):
-                    zorlandi = True; cikti.append(self.islem(None, 'k', True)); self.say['siyaha alınan yazı'] += 1
+                    zorlandi = True; cikti.append(self.islem(d['f'], 'k', True)); self.say['K+C lacivert yazı' if self.yazi_rengi(d['f'])[0] else 'siyaha alınan yazı'] += 1
             elif op == 'ET':
                 if zorlandi and d['f'] is not None: cikti.append(self.islem(d['f'], 'k'))
                 kucuk = zorlandi = False
@@ -139,6 +149,12 @@ class Cevirici:
         x.write(self.akis(x, x.get('/Resources', ust), s))
 
     # --- görsel ve renk geçişi ---
+    @staticmethod
+    def anaglif(a):
+        """3B gözlük çizimi mi: her pikselde G = B, hem kırmızı hem camgöbeği var."""
+        r, g, b = (a[..., i].astype(int) for i in range(3))
+        return bool((abs(g - b) <= 6).mean() > .999 and (r - g > 60).mean() > .0005 and (g - r > 60).mean() > .0005)
+
     def resim(self, o):
         if self.uzay(o.get('/ColorSpace')) not in ('RGB', 'DIZIN-RGB'): return
         try: im = pikepdf.PdfImage(o).as_pil_image().convert('RGB')
@@ -147,6 +163,10 @@ class Cevirici:
         fark = max(ImageChops.difference(r, g).getextrema()[1], ImageChops.difference(g, b).getextrema()[1])
         jpg = 'DCTDecode' in str(o.get('/Filter', '')) or w * h > 90000
         if fark <= 4: yeni, uz = g, Name.DeviceGray
+        elif self.anaglif(np.asarray(im)):  # kırmızı yalnız M+Y, camgöbeği yalnız C, örtüşme yalnız K; JPEG kalıplara kalıntı bulaştırır
+            d = 255 - np.asarray(im).astype(int); c, my = d[..., 0], (d[..., 1] + d[..., 2]) // 2; k = np.minimum(c, my)
+            a = np.stack([c - k, my - k, my - k, k], axis=2).astype(np.uint8)
+            yeni, uz, jpg = Image.frombytes('CMYK', (w, h), a.tobytes()), Name.DeviceCMYK, False; self.say['3B görsel'] += 1
         else:
             a = np.clip(self.dizi(np.asarray(im)), 0, 255).astype(np.uint8)
             yeni, uz = Image.frombytes('CMYK', (w, h), a.tobytes()), Name.DeviceCMYK
