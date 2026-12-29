@@ -1,0 +1,39 @@
+# Akıl haritası ve görseller
+
+## Harita içeriği nasıl seçilir
+
+1. Konunun ana başlıklarını dal yap (5–7 dal).
+2. Her dala öğrencinin sınavda kullanacağı 2–5 bilgi koy: tanım, bağıntı, karşılaştırma, örnek.
+3. "Sınavda dikkat" kutusuna en çok karıştırılan 2–3 noktayı yaz.
+4. Boşlukları seç: hatırlanması gereken sözcük ya da sayı `[[...]]` içine girer. Düğüm başına en fazla bir boşluk; her şey boş olursa harita ipucu vermez. Bir boşluğun cevabı aynı haritada başka yerde açıkça yazılı olmasın.
+5. Doğrula: sayıları kodla hesapla, terimlerin konu anlatımında geçtiğini `grep` ile denetle. Özet, anlatılmayan bilgi içermez.
+
+## JSON alanları
+
+- `ust`, `baslik`, `alt_not`
+- `merkez`: `ad`, `alt`, `sekil` ("atom", simge adı ya da .svg yolu), `atom` (`p`, `n`, `katman`), `sekil_notu`, `formuller`
+- `dallar`: 4–8 dal; her birinde `ad`, `simge`, `renk`, `dugumler` (1–6; `ad`, `not`, `alt`)
+- `dikkat`, `dikkat_baslik`
+
+İşaretleme: `H_2O`, `Ca^{2+}`, `^{23}_{11}Na` (üst üste), `[[cevap]]` (boşluk), `~` (bölünmez aralık).
+"Sınavda dikkat" yazısı küçük olduğu için oradaki boşluk kutuları betikte en az 21 × 5 mm yapılır.
+Simgeler: atom, cekirdek, formul, gosterim (kütle ve atom numarası), simsek, zaman, ikiz, katman, merdiven, bag, beher, terazi, mercek, isi, yaprak.
+Renkler: cini, nar, gece, safran, mor, zeytin, gul, toprak.
+
+## Seçenekler
+
+`--bosluklu` boşluklu nüsha · `--basliksiz` ünite sayfasına gömmek için · `--svg` vektör çıktı · `--png` önizleme · `--en 195 --boy 275` sayfa boyu (mm) · `--fontlar KLASÖR`.
+Çıkış kodu 0 temiz, 1 girdi hatası, 2 sığmadı ya da çakıştı. Kod 2'de ifadeleri kısalt, dal sayısını azalt ya da konuyu ikiye böl.
+
+## Baskı kuralları
+
+- Yazılar açık zeminde ve siyah; konturlu yazı ve CSS `filter` yok.
+- PDF'te Type 3 font sayısı 0 olmalı. Betik bunu kendisi denetler.
+- Harita kitaba tek sayfa olarak girecekse taşmalı zemin isteme; beyaz zeminli harita kesimde sorun çıkarmaz.
+
+## Öteki görseller
+
+- Şema, düzenek ve grafik: vektör çiz (SVG). Yazı içeren görseli resim olarak koyma.
+- Fotoğraf ya da resim: basılacağı boyda en az 300 ppi. Kaynağını ve kullanım iznini kaydet.
+- Skill listesinde `gorsel-studyo` varsa poster, infografik ve kapak çizimi için yükle; çıktısını yine `baskiya_hazirla.py` ve `on_kontrol.py`'den geçir. Bu depoda henüz birlikte denenmedi.
+- Gerçek kişi, cami, kilise ve manastır sahnesi oyun ögesi yapılmaz; logo kullanılmaz.
