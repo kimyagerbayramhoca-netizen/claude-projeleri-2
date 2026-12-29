@@ -56,9 +56,8 @@ CMYK hazır: 26 sayfa · profil FOGRA39L_coated.icc · 15.3 MB · 8 sn
 
 - Kâğıt üzerinde baskı ve renk provası
 - Bağımsız PDF/X-4 doğrulayıcısı
-- `--kagit hamur`, `--profil`, 210×297 dışındaki iç sayfa boyları
+- `--profil`, 210×297 dışındaki iç sayfa boylarında gerçek içerik
 - Akıl haritasında `alt` düğümleri ve dışarıdan SVG merkez şekli
-- Skill’in yeni bir oturumda baştan sona kullanılması
 
 ## Göz kontrolü ve düzeltmeler (29 Aralık 2026)
 
@@ -76,3 +75,21 @@ CMYK hazır: 26 sayfa · profil FOGRA39L_coated.icc · 15.3 MB · 8 sn
 
 Yeniden denenenler: harita dolu, boşluklu, `--basliksiz`, `--en 195 --boy 275`, 4 ve 7 dal (hepsi kod 0, Type 3 yok); kapak 210×297 ve 165×235, kısa, uzun ve sığmayan ad. Dolu ve boşluklu haritanın kutuları aynı yerde.
 Bilinen: 3B çizimlerdeki koyu gri, düzeltmeden sonra biraz daha açık basılır. Kâğıtta gözlükle denenmedi.
+
+## Uçtan uca deneme (29 Aralık 2026, sürüyor)
+
+Skill, ilk kez kullanan biri gibi izlenerek Mol Kavramı'ndan 4 sayfa yapılıyor: 2 anlatım, 1 akıl haritası, 1 soru. Sayfalar depoya konmaz.
+
+| Sayfa | Sonuç |
+|---|---|
+| 1. anlatım (tanecik sayısı ve mol) | Sayfa denetimi 0 hata, 0 uyarı · 18 sayı ve çizim denetimi doğru · CMYK ön kontrol 0 hata, 0 uyarı · kesim 209,99 × 297,01 mm ölçüldü |
+
+Denemede çıkan ve düzeltilen eksikler:
+
+| Eksik | Çözüm |
+|---|---|
+| Konu anlatımı sayfasını dizen araç yoktu; 7. adım yalnız kitap dalındaki `render.js`'i gösteriyordu | `sayfa_yap.py`, `assets/sayfa.css`, `assets/sayfa-iskelet.html` |
+| Ön kontrol küçük renkli yazıyı sayıyor ama hangisi olduğunu söylemiyordu | `sayfa_yap.py` yazıyı ve puntosunu söyler |
+| Açık pembe ve camgöbeği kart zeminleri baskıda griye kaçıyordu | En çok iki mürekkep, oranı profilden. Açık zeminlerin ortalama renk farkı (ΔE) Mol sayfasında 2,6'dan 0,9'a, haritada 2,8'den 1,2'ye, 26 sayfalık ünitede 2,4'ten 1,6'ya indi |
+
+`sayfa_yap.py` ayrıca bilerek bozulan girdilerle sınandı: sığmayan içerik, kutusundan taşan, üst üste binen ve kesime yakın yazı, eksik resim, fontta olmayan işaret, emoji (hepsi kod 2); sağ ve sol sayfa birlikte, 165×235 mm boy ve 1. hamur kâğıt profili de denendi.

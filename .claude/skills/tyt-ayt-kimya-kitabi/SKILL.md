@@ -8,7 +8,7 @@ description: >-
 
 Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kadar düzgün konu anlatımı kitabı. İki kural her şeyin önündedir: **içerik doğru olur** (her sayı kodla hesaplanır) ve **konu özeti akıl haritasıdır** (düz metin özet yazılmaz).
 
-`$S` bu skill'in klasörüdür. Komutlar depo kökünde çalıştırılır. Harita ve kapak yazı tipleri `$S/fontlar` içindedir.
+`$S` bu skill'in klasörüdür. Komutlar depo kökünde çalıştırılır. Sayfa, harita ve kapak yazı tipleri `$S/fontlar` içindedir.
 
 **Kitabın kendisi başka daldadır:** 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 540 MB, ana dalla ortak geçmişi yok, birleştirilmez). `kitap/` ile başlayan bir yol gerekiyorsa o dalı ayrı bir klasöre `git worktree add --no-checkout` ve seyrek çekimle (sparse-checkout) aç; yalnız gereken üniteyi al.
 
@@ -57,11 +57,20 @@ Kullanıcı yalnız örnek istediyse yalnız örneği yap.
 3. **Konu anlatımı.** `sayfa-tarifleri.md` sırasını izle. Metni kendin yaz; yayınevi ve ÖSYM metninden cümle, soru ya da sayı seti alma.
 4. **Akıl haritası özeti.** Her konunun sonuna bir harita (aşağıda).
 5. **Sorular.** `soru-yazimi.md` kuralları. Her sorunun çözümünü ve çeldirici nedenini yaz.
-6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
-7. **PDF.** Depoda `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --baski` taşmalı ve kesim izli nüshayı verir.
+6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Yeni sayfanın yanına küçük bir `dogrula.py` koy: sayfanın HTML'sini okusun, her sayıyı hesaplasın, çizimdeki adetleri saysın, denetlenmeyen sayı kalırsa hata versin. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
+7. **PDF.** Yeni sayfayı `sayfa_yap.py` dizer (aşağıda). 9 ve 10. sınıf ünitelerinde `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --baski` kullanılır. İkisi de taşmalı ve kesim izli PDF verir.
 8. **Baskıya hazırlama ve ön kontrol** (aşağıda).
 9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Büyük görseller bağlamı doldurur.
 10. **Teslim.** Dosyaları gönder; ne denendiğini ve ne denenmediğini açıkça söyle.
+
+## Konu anlatımı sayfası
+
+```bash
+cp $S/assets/sayfa-iskelet.html sayfa-1.html      # köşeli ayraçları doldur, kullanmadığın bloğu sil
+python3 $S/scripts/sayfa_yap.py sayfa-1.html -o sayfa-1.pdf --ekran sayfa-1-a4.pdf --png sayfa-1.png --baslik "Kitap adı"
+```
+
+Biçim `$S/assets/sayfa.css` dosyasından gelir; renkler akıl haritası ve kapakla aynıdır. Tek numara sağ, çift numara sol sayfadır, cilt payı kendiliğinden sırta geçer. `-o` kesim izli matbaa nüshasıdır, `--ekran` kullanıcıya gösterilecek izsiz nüshadır. Betik sayfayı tarayıcıda ölçer ve kalan boş yeri yazar. İçerik sığmazsa, yazı kutusundan taşar, üst üste biner ya da kesime yaklaşırsa, bir işaret yazı tipinde yoksa çıkış kodu 2 olur. O zaman yazıyı küçültme: metni kısalt ya da konuyu iki sayfaya böl. Dolu bir sayfada blokların arasında 4–5 mm boşluk kalmalı.
 
 ## Konu özeti = akıl haritası
 

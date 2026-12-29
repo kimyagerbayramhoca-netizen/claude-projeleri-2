@@ -31,12 +31,21 @@ def olcek(m):
     return math.sqrt(abs(a * d - b * c)) or 1e-6
 
 
+def lab(c):
+    """sRGB (0–255) → CIE Lab; iki renk arasındaki görünen farkı ölçmek için."""
+    c = np.asarray(c, float) / 255; c = np.where(c <= .04045, c / 12.92, ((c + .055) / 1.055) ** 2.4)
+    x = c @ np.array([[.4124, .2126, .0193], [.3576, .7152, .1192], [.1805, .0722, .9505]]) / np.array([.9505, 1, 1.089])
+    f = np.where(x > .008856, np.cbrt(x), 7.787 * x + 16 / 116)
+    return np.stack([116 * f[..., 1] - 16, 500 * (f[..., 0] - f[..., 1]), 200 * (f[..., 1] - f[..., 2])], -1)
+
+
 class Cevirici:
     def __init__(self, pdf, profil, sinir, sabit, yazi):
         self.pdf, self.sinir, self.sabit, self.yazi = pdf, sinir * 2.55, sabit, yazi
         self.t = ImageCms.buildTransform(ImageCms.createProfile('sRGB'), str(profil), 'RGB', 'CMYK',
                                          renderingIntent=1, flags=0x2000)
-        self.bellek, self.bitti = {}, set()
+        self.geri = ImageCms.buildTransform(str(profil), ImageCms.createProfile('sRGB'), 'CMYK', 'RGB', renderingIntent=1, flags=0x2000)
+        self.bellek, self.bitti, self.tablo = {}, set(), None
         self.say, self.sorun = collections.Counter(), collections.Counter()
 
     # --- renk ---
@@ -58,10 +67,26 @@ class Cevirici:
             if sabit is not None: c = sabit
             elif max(k) - min(k) <= 6: c = (0, 0, 0, round(1 - sum(k) / 765, 4))
             else: c = tuple(0 if v < 4 else round(float(v) / 255, 4) for v in self.dizi(np.array([[k]], np.uint8))[0, 0])
-            if sabit is None and min(k) >= 215 and k[0] <= k[1] and k[2] - k[1] >= k[1] - k[0] and k[2] - k[0] > 6:
-                c = (c[0], min(c[1], round(.6 * c[0], 4)), 0, 0)  # açık mavi zemin: sarı ve fazla macenta onu griye çevirir
+            if sabit is None and min(k) >= 215 and max(k) - min(k) > 6: c = self.acik_zemin(k, c)
             self.bellek[k] = c
         return self.bellek[k]
+
+    def kagitta(self, n):
+        """(m, 4) uint8 mürekkep → kâğıtta görünecek renk (Lab)."""
+        return lab(np.asarray(ImageCms.applyTransform(Image.frombytes('CMYK', (len(n), 1), n.tobytes()), self.geri))[0])
+
+    def acik_zemin(self, k, c):
+        """Profil açık zemine gereksiz üçüncü mürekkep katar, renk griye kaçar. İki mürekkeple kâğıtta en yakın
+        rengi veren karışımı dener; profilin verdiği daha yakınsa ona dokunmaz."""
+        if self.tablo is None:
+            a, b = (x.ravel() for x in np.meshgrid(np.arange(103), np.arange(103))); z = 0 * a  # her mürekkep %0–40
+            n = np.concatenate([np.stack(q, -1) for q in ((a, b, z, z), (a, z, b, z), (z, a, b, z))]).astype(np.uint8)
+            self.tablo = n, self.kagitta(n)
+        n, renkler = self.tablo; hedef = lab(k); fark = ((renkler - hedef) ** 2).sum(-1); i = int(fark.argmin())
+        eski = np.array([[round(v * 255) for v in c]], np.uint8)
+        if fark[i] >= ((self.kagitta(eski)[0] - hedef) ** 2).sum(): return c
+        self.say['iki mürekkebe indirilen açık zemin'] += 1
+        return tuple(round(int(v) / 255, 4) for v in n[i])
 
     @staticmethod
     def koyu(rgb):

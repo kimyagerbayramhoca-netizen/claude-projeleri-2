@@ -1,0 +1,75 @@
+<!-- Konu anlatımı sayfası kalıbı. Kopyala, köşeli ayraçları doldur, kullanmadığın bloğu sil.
+     Önce olay, sonra ad. Sayfada tek ana fikir, en çok iki kutu, paragraf en çok 4 satır.
+     Yalnız bu sayfaya özel biçimi buradaki <style> içine yaz; ortak biçim assets/sayfa.css dosyasındadır. -->
+<style>
+</style>
+<section class="sayfa" data-no="1">
+  <div class="sekme"></div>
+  <header class="ust"><span>TYT Kimya</span><span>[Konu adı]</span><span class="no">1</span></header>
+
+  <h1>[Öğrencinin soracağı soru?]</h1>
+
+  <div class="iki giris">
+    <p>[Olay: öğrencinin bildiği gündelik bir durum. Terim henüz yok.]</p>
+    <p>[Aynı olayın kimyadaki karşılığı. Terim burada ilk kez söylenir: <b>terim</b>.]</p>
+  </div>
+
+  <!-- Şekil: vektör çiz (satır içi SVG). Dört eşit sütun için class="dort", iki sütun için class="iki" -->
+  <div class="dort">
+    <p>[şekil 1]</p><p>[şekil 2]</p><p>[şekil 3]</p><p>[şekil 4]</p>
+  </div>
+
+  <!-- İsteğe bağlı: kenardan kenara koyu bant. Yalnız akılda kalacak tek sayı ya da bağıntı için -->
+  <div class="serit tam">[Sayfanın tek sayısı ya da bağıntısı]</div>
+
+  <div class="iki">
+    <div>
+      <p><dfn>Terim</dfn>, [tek cümlelik tanım]. [Sembolü ve birimi].</p>
+      <p><b>[Kısa soru?]</b> [Terimi somutlaştıran bir karşılaştırma].</p>
+    </div>
+    <div class="formul">
+      <div class="bag">
+        <span class="buyuk">x = <span class="kesir"><span>A</span><span>B</span></span></span>
+        <dl><dt>x</dt><dd>[adı] ([birimi])</dd><dt>A</dt><dd>[adı] ([birimi])</dd><dt>B</dt><dd>[adı] ([birimi])</dd></dl>
+      </div>
+      <div class="yol">
+        <span class="uc">[A]</span>
+        <span class="ara"><span>[B’ye böl]</span>
+          <svg viewBox="0 0 24 3" style="width:24mm;height:3mm"><path d="M0 1.5H21.8" stroke="#0B4F59" stroke-width=".6"/><path d="M24 1.5l-3-1.5v3z" fill="#0B4F59"/></svg>
+          <svg viewBox="0 0 24 3" style="width:24mm;height:3mm"><path d="M24 1.5H2.2" stroke="#0B4F59" stroke-width=".6"/><path d="M0 1.5l3-1.5v3z" fill="#0B4F59"/></svg>
+          <span>[B ile çarp]</span></span>
+        <span class="uc">[x]</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kutu türleri: dikkat (sık hata), tuzak (sınavda şaşırtan), puf (kısa yol) -->
+  <aside class="kutu dikkat">
+    <h3>Dikkat</h3>
+    <p>[Öğrencinin en sık yaptığı hata ve doğrusu].</p>
+  </aside>
+
+  <section class="ornek iki">
+    <div>
+      <h3>Çözümlü örnek 1</h3>
+      <p class="soru">[Soru. Gerekli bütün değerler burada verilir.]</p>
+      <h4>Düşünme yolu</h4>
+      <p>[Ne verilmiş, ne isteniyor, hangi yoldan gidilir?]</p>
+    </div>
+    <div>
+      <h4>İşlem</h4>
+      <p>x = <span class="kesir"><span>[değer]</span><span>[değer]</span></span> = <b>[sonuç ve birimi]</b></p>
+      <h4>Denetim</h4>
+      <p>[Sonucun akla uygun olduğunu başka bir yoldan göster.]</p>
+    </div>
+  </section>
+
+  <section class="sira iki">
+    <div>
+      <h3>Sıra sende 1</h3>
+      <p>[Örneğin benzeri; sayılar ve olay farklı.]</p>
+      <p class="ters">[cevap]</p>
+    </div>
+    <div class="alan"><i></i><i></i><i></i></div>
+  </section>
+</section>

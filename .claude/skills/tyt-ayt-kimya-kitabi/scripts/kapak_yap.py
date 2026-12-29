@@ -27,6 +27,11 @@ def fontlar(kls):
     return css
 
 
+def font_klasoru(verilen=None):
+    """Verilen klasör; yoksa çalışma klasöründe ve üst klasörlerde kitap/fontlar ya da fontlar."""
+    return verilen or next((q for k in [Path.cwd(), *Path(__file__).resolve().parents] for q in (k / 'kitap/fontlar', k / 'fontlar') if q.is_dir()), None)
+
+
 def karis(h, o):
     a, b = ([int(x[i:i + 2], 16) for i in (1, 3, 5)] for x in (h, ZEMIN)); return '#%02x%02x%02x' % tuple(round(p * o + q * (1 - o)) for p, q in zip(a, b))
 
@@ -68,7 +73,7 @@ def main():
     p.add_argument('--tasma', type=float, default=3); p.add_argument('--png'); p.add_argument('--taslak', action='store_true'); p.add_argument('--fontlar')
     a = p.parse_args(); v = json.loads(Path(a.json).read_text()); en, boy = (float(x) for x in a.boy.lower().split('x')); t, sr = a.tasma, a.sirt
     e = lambda k: html.escape(str(v.get(k) or ''))
-    kls = a.fontlar or next((q for k in [Path.cwd(), *Path(__file__).resolve().parents] for q in (k / 'kitap/fontlar', k / 'fontlar') if q.is_dir()), None)
+    kls = font_klasoru(a.fontlar)
     if not kls or not (css := fontlar(kls)): sys.exit('Statik Baloo/Nunito TTF bulunamadı; --fontlar ile klasörü ver.')
     W, H = 2 * en + sr + 2 * (t + PAY), boy + 2 * (t + PAY); yw, yh = W - 2 * PAY, H - 2 * PAY; r1, r2, r3 = (v.get('renkler') or ['#0f6f86', '#c8452f', '#e3a62b'])[:3]
     uz = max(len(s) for s in str(v['baslik']).split()); punto = min(98, 480 * en / 210 / (.62 * uz)); ox = t + en + sr

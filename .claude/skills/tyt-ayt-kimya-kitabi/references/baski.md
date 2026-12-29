@@ -2,7 +2,7 @@
 
 ## Zincir
 
-1. Taşmalı RGB PDF: depoda `render.js … --baski` (kesim 210×297, her yanda 3,2 mm taşma, kesim izleri).
+1. Taşmalı RGB PDF: yeni sayfada `sayfa_yap.py`, 9 ve 10. sınıf ünitelerinde `render.js … --baski` (kesim 210×297, her yanda en az 3 mm taşma, kesim izleri).
 2. `baskiya_hazirla.py`: CMYK, siyah yazı, mürekkep sınırı, PDF/X-4 etiketi.
 3. `on_kontrol.py`: ölçüm. HATA varsa kaynağa dön, düzelt, yeniden üret.
    Beyaz zeminli tek sayfa (örneğin yalnız akıl haritası) için `--tasma 0` ver; yoksa taşma yok diye HATA yazar.
@@ -15,7 +15,8 @@
 - Toplam mürekkebi `--murekkep` sınırına indirir (varsayılan %300). Fazla mürekkep kurumaz, arka sayfaya geçer.
 - `--sabit E30613=0,100,100,0` bir rengi elle belirler. Saf kırmızı ve camgöbeği zaten sabittir (gözlüklü 3B sayfalar için).
 - Görüntü olarak gömülü 3B gözlük çizimi kendiliğinden tanınır (her pikselde G = B, hem kırmızı hem camgöbeği var): camgöbeği yalnız C, kırmızı yalnız M+Y, iki gözde de koyu olan yer K. Çıktıdaki "3B görsel" sayısı 3B sayfalardaki çizim sayısıyla aynı olmalı.
-- Kanal farkı 6/255'i geçmeyen çizim ve yazı rengi gri sayılır, yalnız K olur. Açık mavi zeminden sarı çıkarılır; yoksa baskıda gri görünür.
+- Kanal farkı 6/255'i geçmeyen çizim ve yazı rengi gri sayılır, yalnız K olur.
+- Açık kart zeminleri (bütün kanallar 215 ve üstü) en çok iki mürekkeple basılır. Profil bunlara gereksiz üçüncü mürekkep katar ve renk griye kaçar; betik kâğıtta en yakın rengi veren karışımı profille arar, profilinki daha yakınsa ona dokunmaz.
 - Geniş siyah zemin soluk basılırsa `--sabit 000000=60,40,40,100` ver; küçük yazı yine yalnız siyah kalır.
 - Bağlantıları siler, çünkü PDF/X kesim alanında bağlantı kabul etmez. Ekranda okunacak nüsha için RGB dosyayı kullan.
 - Koni biçimli geçişler (`conic-gradient`) yaklaşık çevrilir; önemli yerde kullanma.

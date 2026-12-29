@@ -1,6 +1,6 @@
 # Kapsam: TYT ve AYT kimya konuları
 
-**Doğrulama durumu:** Bu sayfadaki sınav bilgileri resmî kaynaktan henüz doğrulanmadı. Kitaba başlamadan önce o yılın YKS kılavuzunu (osym.gov.tr) ve öğretim programını (mufredat.meb.gov.tr) aç, tabloyu düzelt, yanına adres ve tarih yaz. Doğrulanmayan sayıyı kitaba basma.
+**Doğrulama durumu:** Bu sayfadaki sınav bilgileri resmî kaynaktan henüz doğrulanmadı. Kitaba başlamadan önce o yılın YKS kılavuzunu (osym.gov.tr) ve öğretim programını (mufredat.meb.gov.tr) aç, tabloyu düzelt, yanına adres ve tarih yaz. Doğrulanmayan sayıyı kitaba basma. (29 Aralık 2026'da arandı: 2027 YKS kılavuzuna ulaşılamadı, bulunanlar dershane ve rehber siteleriydi.)
 
 ## Sınav yapısı (doğrulanacak)
 

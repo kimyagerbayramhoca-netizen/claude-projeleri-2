@@ -23,6 +23,27 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 - Şekil metnin söylediğini gösterir; süs için şekil konmaz.
 - TYT anlatımında ileri konuya girme; "AYT'de ayrıntısı var" notu yeter.
 
+## Sayfayı dizmek
+
+`assets/sayfa-iskelet.html` yukarıdaki sırayı hazır bloklarla verir, `scripts/sayfa_yap.py` dizer ve denetler.
+
+| Blok | Ne için |
+|---|---|
+| `.iki`, `.dort` | İki ve dört eşit sütun; bütün bloklar aynı ızgaraya oturur |
+| `.giris` | Konuyu açan olay, iki kısa paragraf |
+| `.serit tam` | Kenardan kenara koyu bant; sayfanın akılda kalacak tek sayısı ya da bağıntısı |
+| `dfn` | İlk kez tanımlanan terim (siyah, altı çizili) |
+| `.formul`, `.yol` | Bağıntı, harflerin adı ve birimi, iki yönlü geçiş (böl, çarp) |
+| `.kutu` + `.dikkat`, `.tuzak`, `.puf` | Uyarı kutuları, sayfada en çok iki |
+| `.ornek`, `.sira`, `.alan` | Çözümlü örnek, öğrencinin sırası, elle yazılacak satırlar |
+| `.kesir`, `.n` | Kesir; satır sonunda bölünmeyecek sayı ve birim |
+
+- 10–11 punto metni iki sütuna böl; sayfa boyunca uzanan satır zor okunur.
+- 12 puntodan küçük yazı siyah olur. Renkli küçük yazı üç dört mürekkeple basılır, betik bunu uyarır.
+- Şekilde adet yazıyorsa çizimde de o kadar olsun (10 kalem yazıyorsa 10 kalem).
+- 0,3 mm'den ince çizgiyi siyah ya da gri çiz; çok mürekkepli ince çizgi baskıda titrer.
+- Baş aşağı cevap (`.ters`) öğrencinin hemen denetlemesi içindir; tam çözüm cevap anahtarında olur.
+
 ## Neden boşluklu harita ayrı yaprakta
 
 Öğrenci dolu haritaya bakmadan hatırlamaya çalışınca öğrenir. İki nüsha karşı karşıya durursa bakarak doldurur.
