@@ -5,6 +5,7 @@
   python3 plan.py TYT             bir sınavın ünite tablosu
   python3 plan.py TYT 9           ünite kartı: iki kitaptaki sayfalar, duraklar, testler, süreler
   python3 plan.py TYT 9.4         durak kartı: soruyu yazmadan önce bunu oku (ne sorulur, sınır nerede, sınavda ne çıktı, testin karışımı)
+  python3 plan.py TYT deneme      her denemenin durakları
   python3 plan.py --denetle       kurallar, 93 çıktı ve 180 çıkmış soru birbirini tutuyor mu; hata varsa çıkış kodu 1
 
 AYT'nin 0. ünitesi "Köprü"dür (9 ve 10. sınıftan AYT'de sorulan konular). Veri: plan/plan_veri.py, sınırlar: plan/program.json.
@@ -94,6 +95,19 @@ def sarmal_dagilimi(sinav, unite):
     elif not eskiler:
         bu, eski = bu + eski, 0
     return [(u, n) for u, n in (([unite], bu), (onceki, once), (eskiler, eski)) if n]
+
+
+def deneme_dagilimi(sinav):
+    """Her denemenin durakları, program sırasıyla. Durağın payı test sayısı kadardır (çok çıkan ve yeni konu daha çok test almıştı).
+    Liste program sırasında dağıtıldığı için her deneme bütün kitaba yayılır, bir denemede aynı duraktan iki soru çıkmaz."""
+    nd, nq, _ = KURAL["soru"]["deneme"][sinav]
+    d = [(x["kod"], len(x["testler"])) for u in kitap(sinav)["uniteler"] for x in u["duraklar"]]
+    birim = nd * nq / sum(n for _, n in d)
+    pay = {k: math.floor(n * birim) for k, n in d}
+    for k, _ in sorted(d, key=lambda x: -(x[1] * birim % 1))[:nd * nq - sum(pay.values())]:
+        pay[k] += 1
+    liste = [k for k, _ in d for _ in range(pay[k])]
+    return [liste[i::nd] for i in range(nd)]
 
 
 # ------------------------------------------------------------------ hesap
@@ -192,6 +206,14 @@ def unite_karti(sinav, no):
         print(f"\nAçmak için: python3 $S/scripts/sb_kur.py <kitap klasörü> {sinav} {u['no']}")
 
 
+def deneme_karti(sinav):
+    k, ad = kitap(sinav)["sb"], {d["kod"]: d["ad"] for u in kitap(sinav)["uniteler"] for d in u["duraklar"]}
+    print(f"{sinav}: {k['deneme']} deneme, {k['deneme_soru']} soru, {sure(sinav, k['deneme_soru'])} dk, {k['deneme_sayfa']} sayfa; ilk deneme s. {k['deneme_bas']}\n")
+    for i, liste in enumerate(deneme_dagilimi(sinav), 1):
+        print(f"  Deneme {i} s. {k['deneme_bas'] + (i - 1) * k['deneme_sayfa']}: " + " · ".join(f"{c} {ad[c]}" for c in liste))
+    print(f"\nAçmak için: python3 $S/scripts/sb_kur.py <kitap klasörü> {sinav} deneme")
+
+
 def durak_karti(sinav, kod):
     u, d = durak(sinav, kod)
     p, t = program(), test_plani(sinav, d["hesap"])
@@ -244,6 +266,8 @@ def denetle():
             bak(not u["yeni"] or all(d["agirlik"] == 0 for d in u["duraklar"]), f"{s} {u['no']}: yeni konu denmiş ama çıkmış sorusu var")
             if u["no"]:
                 bak(sum(n for _, n in sarmal_dagilimi(s, u["no"])) == KURAL["soru"]["sarmal"][s], f"{s} {u['no']}: sarmal dağılımı {sarmal_dagilimi(s, u['no'])}")
+        dd = deneme_dagilimi(s)
+        bak(len(dd) == k["sb"]["deneme"] and all(len(set(x)) == len(x) == k["sb"]["deneme_soru"] for x in dd), f"{s}: deneme dağılımı bozuk (yinelenen durak ya da eksik soru)")
         t = [test_plani(s, d["hesap"]) for u in k["uniteler"] for d in u["duraklar"] for _ in d["testler"]]
         asil = [q for q in c.values() if q["sinav"] == s]
         n = KURAL["soru"]["durak_testi"][s]
@@ -267,7 +291,7 @@ def main(arg):
         sys.exit(__doc__)
     if len(arg) == 1:
         return tablo(s)
-    return durak_karti(s, arg[1]) if "." in arg[1] else unite_karti(s, arg[1])
+    return deneme_karti(s) if arg[1] == "deneme" else durak_karti(s, arg[1]) if "." in arg[1] else unite_karti(s, arg[1])
 
 
 if __name__ == "__main__":

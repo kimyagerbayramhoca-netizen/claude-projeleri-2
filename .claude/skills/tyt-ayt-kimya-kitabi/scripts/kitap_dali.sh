@@ -20,5 +20,5 @@ elif [ ${#UNITE[@]} -gt 0 ]; then
   git -C "$H" sparse-checkout add "${UNITE[@]}"
 fi
 for u in "$@"; do u=${u#kitap/}; git -C "$H" cat-file -e "HEAD:kitap/${u%/}" 2>/dev/null || { echo "HATA: kitap/$u bu dalda yok. Üniteler:"; git -C "$H" ls-tree -d --name-only HEAD kitap/9-sinif-yerel/ kitap/10-sinif-yerel/; exit 2; }; done
-cp "$S"/kitap-eki/*.* "$H/kitap/yerel-ortak/"      # yalnız dosyalar (önbellek klasörü değil)
+cp "$S"/kitap-eki/*.* "$S/scripts/akil_haritasi.py" "$H/kitap/yerel-ortak/"      # yalnız dosyalar (önbellek klasörü değil); harita, soru bankasının açılışında
 echo "hazır: $H/kitap  (ekler yerel-ortak/ içinde; bu dala kayıt yalnız kullanıcı isterse yapılır)"
