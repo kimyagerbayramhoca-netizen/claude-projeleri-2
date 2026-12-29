@@ -164,6 +164,13 @@ def _iyon(x, y, art, o=1.0):
             f'<text x="{f(x)}" y="{f(y + 8 * o)}" text-anchor="middle" {B} font-size="{f(24 * o)}" fill="#FFFFFF">{isaret}</text>')
 
 
+# Kristaldeki ve ayrılan iyonlar: (x, y, artı mı). Kristal nötrdür (4 artı, 4 eksi) ve ayrılınca iyon sayısı değişmez;
+# dogrula.py iki öbeği de sayfadaki çizimden sayar.
+KRISTAL = [(74 + i * 42, 151 + j * 42, (i + j) % 2 == 0) for j in range(4) for i in range(2)]
+AYRILAN = [(258, 130, True), (342, 120, False), (430, 142, True), (292, 202, False), (378, 206, True),
+           (438, 262, False), (264, 282, True), (348, 304, False)]
+
+
 def cozunme_basamaklari(onek="inf-bas"):
     s = Svg(onek)
     W, H = 1500, 430
@@ -175,13 +182,10 @@ def cozunme_basamaklari(onek="inf-bas"):
         s += f'<text x="{x + 230}" y="62" text-anchor="middle" {B} font-size="32" fill="{OBS}">{bas}</text>'
         s += f'<rect x="{x + 130}" y="360" width="200" height="38" rx="19" fill="{acik(renk, .82)}" stroke="{renk}" stroke-width="3"/>'
         s += f'<text x="{x + 230}" y="387" text-anchor="middle" {T} font-size="24" fill="{koyu(renk, .25)}">{en}</text>'
-    # 1: kristal kafes → ayrılan iyonlar
-    for i in range(3):
-        for j in range(3):
-            s += _iyon(80 + i * 44, 140 + j * 44, (i + j) % 2 == 0, .9)
-    s += f'<path d="M230 186 h60" stroke="{OBS}" stroke-width="5"/><path d="M290 176 l18 10 l-18 10 Z" fill="{OBS}"/>'
-    for k, (x, y) in enumerate(((350, 120), (420, 160), (360, 230), (430, 280), (380, 320))):
-        s += _iyon(x, y, k % 2 == 0, .9)
+    # 1: kristal kafes → ayrılan iyonlar (aynı sekiz iyon)
+    s += '<g data-iyon="kristal">' + "".join(_iyon(x, y, art, 1.1) for x, y, art in KRISTAL) + "</g>"
+    s += f'<path d="M158 214 h44" stroke="{OBS}" stroke-width="5"/><path d="M200 204 l18 10 l-18 10 Z" fill="{OBS}"/>'
+    s += '<g data-iyon="ayrilan">' + "".join(_iyon(x, y, art, 1.1) for x, y, art in AYRILAN) + "</g>"
     # 2: su molekülleri itilip boşluk açılıyor
     r = RNG(5)
     for k in range(12):
@@ -191,16 +195,15 @@ def cozunme_basamaklari(onek="inf-bas"):
     s += f'<circle cx="770" cy="210" r="56" fill="none" stroke="{GOL}" stroke-width="3" stroke-dasharray="9 7"/>'
     s += f'<text x="770" y="219" text-anchor="middle" {T} font-size="22" fill="{GOL_K}">boşluk</text>'
     # 3: Na⁺ çevresinde O'lar, Cl⁻ çevresinde H'ler
-    for cx, cy, art in ((1150, 200, True), (1340, 250, False)):
-        s += _iyon(cx, cy, art, 1.1)
+    for cx, art, uc, iyon in ((1136, True, "O ucu (−)", ("Na", "+", "’ya bakar")), (1364, False, "H ucu (+)", ("Cl", "−", "’ye bakar"))):
+        cy, R = 178, 56 if art else 66
+        s += _iyon(cx, cy, art, 1.3)
         for k in range(6):
             a = k / 6 * 2 * math.pi
-            R = 54 if art else 62
-            x, y = cx + R * math.cos(a), cy + R * math.sin(a)
-            yon = math.degrees(a) if art else math.degrees(a) + 180
-            s += _su(x, y, yon, .78)
-    s += f'<text x="1150" y="312" text-anchor="middle" {T} font-size="20" fill="{GUM_K}">O ucu (−) Na<tspan dy="-8" font-size="15">+</tspan><tspan dy="8">’ya</tspan></text>'
-    s += f'<text x="1340" y="345" text-anchor="middle" {T} font-size="20" fill="{GUM_K}">H ucu (+) Cl<tspan dy="-8" font-size="15">−</tspan><tspan dy="8">’ye</tspan></text>'
+            s += _su(cx + R * math.cos(a), cy + R * math.sin(a), math.degrees(a) + (0 if art else 180), 1)
+        s += f'<text x="{cx}" y="298" text-anchor="middle" {T} font-size="28" fill="{OBS}">{uc}</text>'
+        s += (f'<text x="{cx}" y="331" text-anchor="middle" {T} font-size="28" fill="{OBS}">{iyon[0]}<tspan dy="-9" font-size="21">{iyon[1]}</tspan>'
+              f'<tspan dy="9">{iyon[2]}</tspan></text>')
     return s.cikti(f"0 0 {W} {H}", cls="info basamak-info")
 
 

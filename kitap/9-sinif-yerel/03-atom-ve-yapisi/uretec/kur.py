@@ -68,6 +68,10 @@ SIMDI = {1: -1, 2: 0, 3: 0, 4: 1, 5: 1, 6: 2, 7: 2, 8: 2, 9: 2, 10: 3, 11: 3, 12
          16: 6, 17: 6, 18: 6, 19: 7, 20: 8, 21: 9, 22: 10, 23: 10, 24: 11, 25: 11, 26: 11}
 
 u = KO.Unite(__file__, SAYFA, SIMDI)
+import radar  # noqa: E402
+import sayfa_duzeni  # noqa: E402
+radar.bagla(u)          # Sınav Radarı kutularındaki soru sayısı ve yıllar (cikmis_sorular.json)
+sayfa_duzeni.serit(u)   # uzun yer adında üst şerit (akçe kutusu ve çubuğu) sayfanın sağından taşmasın
 import sahneler_unite as SU  # noqa: E402  (Unite uretec'i sys.path'e ekledikten sonra)
 
 # ------------------------------------------------------------------ açılış panoramasının durak etiketleri

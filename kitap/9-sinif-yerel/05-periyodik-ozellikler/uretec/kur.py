@@ -49,6 +49,8 @@ SAYFA = {
 SIMDI = {1: -1, 2: 0, 3: 1, 4: 2, 5: 3, 6: 4, 7: 5, 8: 6, 9: 7, 10: 8, 11: 9, 12: 10, 13: 10, 14: 11, 15: 11, 16: 11}
 
 u = KO.Unite(__file__, SAYFA, SIMDI)
+import sayfa_duzeni  # noqa: E402
+sayfa_duzeni.serit(u)   # uzun yer adında üst şerit (akçe kutusu ve çubuğu) sayfanın sağından taşmasın
 
 # ------------------------------------------------------------------ açılış haritasının etiketleri (HTML; sayfa no kaymalı)
 # rozet merkezine göre (sol mm, üst mm) ofsetleri; konumlar sahneler_unite.HARITA'dan

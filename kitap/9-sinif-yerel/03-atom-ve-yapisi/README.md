@@ -16,7 +16,7 @@ node ../../yerel-ortak/render.js . --hepsi --onizleme                      # be�
 python3 uretec/kur.py --3b                                                 # 3B resimlerini (gorsel/) baştan çizer
 ```
 
-`dogrula.py` 324 denetim yapar ve `SONUÇ: hepsi doğru` ile biter. İçinde küçük bir **dizilim motoru** vardır (Aufbau sırası,
+`dogrula.py` 331 denetim yapar ve `SONUÇ: hepsi doğru` ile biter. İçinde küçük bir **dizilim motoru** vardır (Aufbau sırası,
 Cr/Cu istisnaları, katyonda önce en dış katman, Hund ile yarı dolu sayısı, küresel simetri, değerlik, enerji düzeyi sayısı).
 Eski denetimlerin hepsi durur (p/n/e, izo ilişkileri, orbital şemaları, 6. durak tablosu, Rydberg çizgileri, enerji düzeyleri,
 tek doğru şık, meclis, anahtar, öğretmen metinleri, Medeniyetimizden yılları, A–E dağılımı). Yeni düzen denetimleri:
@@ -25,7 +25,7 @@ karma s.18), 7 köşe cevabı (hesap = kartın öğretmen cevabı = arka yüz; c
 `.ogr`), durak başına 1 Bir bakışta + 1 Kendini dene + 1 köşe + en az 3 Hap Bilgi, sayfa başına en çok 4 Hap Bilgi (aynı türden ≤ 2),
 kat cümleleri (açık hâli yanlış, katlı hâli doğru, genişlikler kat çizgilerinin 1,2 mm içinde), Şifreli Kapı (PROTON; okunabilir
 25 dizinin hepsi PRO?O?), Çeldirici Röntgeni (her şık tanıdaki hatadan), Robot (tek hata, Rydberg ile), Heybe (9/01 ve 9/02
-hazine kartlarıyla), 3B (8 resim, ayrıklık ≤ 3 mm, mm = piksel / 300 dpi), akçe 1600 ve HUD çubukları sayfa sayfa.
+hazine kartlarıyla), Sınav Radarı kutuları (soru sayısı ve yıllar `yerel-ortak/cikmis_sorular.json` verisiyle aynı), 3B (8 resim, ayrıklık ≤ 3 mm, mm = piksel / 300 dpi), akçe 1600 ve HUD çubukları sayfa sayfa.
 
 ## Klasör
 

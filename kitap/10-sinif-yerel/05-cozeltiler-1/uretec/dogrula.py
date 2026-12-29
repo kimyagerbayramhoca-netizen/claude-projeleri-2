@@ -271,6 +271,13 @@ if html:
         kontrol(f"sayfada '{metin}' var", metin in html)
     for h in ("H" + str(i) for i in range(1, 13)):
         kontrol(f"hazine kartı {h} sayfada bir kez", html.count(f'<b>{h}</b>') >= 1)
+    # s.2 "Çözünmenin üç basamağı": iyonlar sayfadaki çizimden sayılır (kristal nötr mü, ayrılınca sayı korunuyor mu?)
+    iyon = {}
+    for ad in ("kristal", "ayrilan"):
+        g = re.search(rf'<g data-iyon="{ad}">(.*?)</g>', html, re.S)
+        iyon[ad] = (g.group(1).count(">+</text>"), g.group(1).count(">−</text>")) if g else (0, 0)
+    kontrol(f"s.2 çözünme çizimi: kristalde (+, −) = {iyon['kristal']}, ayrılınca {iyon['ayrilan']}; kristal nötr ve sayılar aynı",
+            iyon["kristal"][0] == iyon["kristal"][1] > 0 and iyon["kristal"] == iyon["ayrilan"])
 else:
     print("UYARI: unite.html yok; önce python3 uretec/kur.py çalıştır.")
 

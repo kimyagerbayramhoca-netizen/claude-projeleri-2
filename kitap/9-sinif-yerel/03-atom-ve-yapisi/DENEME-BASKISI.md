@@ -1,6 +1,8 @@
 # Deneme baskısı · 9/03 Atom ve Yapısı
 
-**Durum (21.11.2026):** PDF hazır (10 sayfa, A4, Type 3 yok). Kâğıt denemesi bekleniyor.
+**Durum:** PDF hazır (10 sayfa, A4, Type 3 yok). Kâğıt denemesi bekleniyor.
+
+29.12.2026'da yenilendi: üst şerit ve iki Sınav Radarı kutusu (deneme s. 3 ve 6) değişti. Köşeler, kat izleri, 3B resimler ve gözlük aynı; 21.11.2026 baskısı elinizdeyse deneme onunla da yapılabilir.
 
 ## Amaç
 Yeni dört parça önce kâğıtta denenir: köşeyi katla, kat sayfası, 3B (anaglif) sayfaları ve gözlük şablonu. Kâğıtta sorun çıkarsa ortak kodda (`kitap/yerel-ortak`) bir kez düzeltilir, sonra bütün ünitelere geçilir.

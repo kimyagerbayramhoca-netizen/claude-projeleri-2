@@ -2,16 +2,21 @@
 
 Yeni oturumda yalnızca bunu oku. Ayrıntı gerekirse `kitap/PROJE-AYRINTI.md` içinde ilgili başlığı bul ve yalnız o bölümü oku.
 
-## TYT/AYT konu anlatımı kitapları (yeni hedef, 29 Aralık 2026)
+## TYT/AYT konu anlatımı kitapları
 
-- Kullanıcının isteği: TYT ve AYT konu anlatımı için profesyonel, baskıya hazır kitaplar; konu özetleri **akıl haritası** olarak.
-- Araç hazır: `tyt-ayt-kimya-kitabi` skill'i (`.claude/skills/tyt-ayt-kimya-kitabi`). Bu işe başlarken onu yükle.
-- Betikler gerçek dosyalarla denendi; sonuçlar skill'in `references/deneme-sonuclari.md` dosyasında. Düzeltilecek deneme: yok.
-- Sıradaki adım: kullanıcı akıl haritası örneğini değerlendirir; sonra **tek konuluk** örnek yapılır (öneri: Atom ve Yapısı). Ünite dalgası ayrıca onay ister.
-- Skill'de eksik: sınav yapısı, program geçişi ve künye kurallarının resmî kaynaktan doğrulanması; skill'in sınama koşuları.
-- Karar bekleyenler: hedef sınav yılı, kitap boyu ve kâğıt, oyun ögelerinin (akçe, rota) kalıp kalmayacağı, haritanın konu başına mı ünite başına mı olacağı.
-- Bekleyen soru: otomatik sıfırlama sınırı (`autoCompactWindow`) 100 binden 300 bine çıkarılsın mı? Onaysız değiştirme.
-- **Sıradaki iş:** skill düzeltmeleri ve skill denemesi. Adımlar ve görevler: `kitap/SKILL-DEVIR.md`. Yeni oturum oradan sürdürür.
+- Bu iş `claude/upbeat-rubin-zlk1sh` dalında yürüyor (birleşince ana hatta): skill `.claude/skills/tyt-ayt-kimya-kitabi`, iş günlüğü `isler/2026-12-29-tyt-ayt-kimya-konu-anlatimi-kitaplari/IS.md`. Oradan sürdür; `kitap/SKILL-DEVIR.md` eskidi.
+- Bu daldaki hazır üniteler temel alınır. Gereken üniteyi ayrı klasöre skill'in `scripts/kitap_dali.sh` betiği açar.
+- Otomatik sıfırlama sınırı 100 binde kalıyor (kullanıcı kararı), yeniden sorma.
+- Karar bekleyenler: hedef sınav yılı, kitap boyu ve kâğıt, haritanın konu başına mı ünite başına mı olacağı.
+
+## Hazır ünitelerde giderilen üç eski kusur (29 Aralık 2026, kullanıcı onayladı)
+
+- **Üst şerit, 11 ünite:** uzun yer adlarında akçe kutusu sayfanın sağından taşıyordu, 65 sayfada kesikti. Şimdi sığmayan 99 sayfada rota adı yazılmıyor, durak ve yer adı kalıyor. Ünitenin `uretec/kur.py` dosyasında tek satır: `sayfa_duzeni.serit(u)`. `yeni_unite.py` ile açılan üniteye de eklenir.
+- **9/03:** s.12'de üst üste binen kartlar ayrıldı. Dört Sınav Radarı kutusunda "sık sorulur" yerine gerçek soru sayısı ve yıllar var: `{{radar-sayi|kazanım}}`, `yerel-ortak/radar.py`, `cikmis_sorular.json`.
+- **10/05 s.2:** çözünme çiziminde kristalde 4 artı 4 eksi iyon var, ayrılınca aynı sekiz iyon kalıyor. `dogrula.py` bunu sayfadan sayar.
+- 9/03 dışındaki on ünite yeniden kurulunca Kasım'daki yazı tipi düzeltmesi de sayfalara geçti: ortak rozet yazıları Baloo oldu, taşan yok. Dokuz ünitenin kendi çizimlerinde (9/03 ve 10/02 dışında, `uretec/*.py`) ad hâlâ tırnaksız; o yazılar Nunito görünüyor.
+- `onizleme/` görüntüleri bilerek yenilenmedi (170 dosya, 181 MB; her oturum bütün depoyu indiriyor). Güncel olan PDF'lerdir. Önizleme gerekirse `render.js` üretir; toplu kayıtta dışarıda bırak.
+- Görüldü, dokunulmadı: 10/05 ve 9/05'te mühürlerin altında "VAN GÖLÜ TURU" yazıyor, yol adı olmalı (10/06'nın `kur.py` dosyasındaki `muhur` satırı gibi). 9/03 s.2'de iki balonun ok ucu başlıktaki bir harfi kapatıyor ("KORUNUMU", "LEVHA").
 
 ## Kurallar
 Depo kökündeki `CLAUDE.md` dosyasında; oturum başında kendiliğinden yüklenir.
@@ -19,7 +24,7 @@ Depo kökündeki `CLAUDE.md` dosyasında; oturum başında kendiliğinden yükle
 ## Şu an
 - Kullanıcı "başla" dedi (21 Kasım 2026): yaygınlaştırma planı (AYRINTI §4) başladı. Şimdilik yalnız tasarım yapılıyor.
 - Adım 1 bitti: özellikler ortak kütüphanede. API: `yerel-ortak/TASARIM-SISTEMI.md` §16; örnek: `yerel-ortak/katalog/bilesenler/`.
-  - Tırnaksız font hatası düzeltildi. SVG yazıları artık Baloo; biten üniteler yeniden kurulunca görsel kontrol gerekir.
+  - Tırnaksız font hatası ortak kodda düzeltildi; biten üniteler 29 Aralık 2026'da yeniden kuruldu ve kontrol edildi.
   - `yeni_unite.py` iskelete sınıfa göre `palet` alanını koyuyor (9 → `cini-toprak`, 10 → `gol-rasathane`; `--palet` seçeneği var).
 - Adım 2: 9/03 pilotu kuruldu (16 → 26 sayfa; dogrula 324 denetim doğru, taşma yok, Type 3 = 0). Planı ve sapmalar: `9-sinif-yerel/03-atom-ve-yapisi/PILOT-PLAN.md` §0.1.
   - Kullanıcı onayladı ("olur yap bakalım"): ünitenin 10 sayfa uzaması, iki sayfa 3B, ünite başına 1600 akçe (Kalfa 450, Usta 900, Üstad 1300).
@@ -54,4 +59,4 @@ Depo kökündeki `CLAUDE.md` dosyasında; oturum başında kendiliğinden yükle
 - Ünite: `cd <ünite> && python3 uretec/kur.py && python3 uretec/dogrula.py && bash uretec/olc.sh`
 - Sürümler: `node kitap/yerel-ortak/render.js <ünite> --hepsi`
 - Kontrol: `pdffonts x.pdf | grep -c "Type 3"` → 0 olmalı
-- Kayıt: `git add -A kitap ':!kitap/kimya-rotasi-*-yerel*.pdf'`, ardından commit ve push
+- Kayıt: `git add -A kitap ':!kitap/kimya-rotasi-*-yerel*.pdf' ':!kitap/*-sinif-yerel/*/onizleme/*'`, ardından commit ve push

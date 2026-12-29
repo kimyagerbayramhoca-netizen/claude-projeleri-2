@@ -33,6 +33,7 @@ sys.path.insert(0, BURA)
 from dogrula_ortak import (D, kontrol, tek_sik, yargi, dagilim, sayfa_oku, sayfa_isaretleri_ayni,  # noqa: E402
                            meclis_hukumleri, ogretmen_metinleri, anahtar_izgarasi, kendini_dene_ayni, sifreli_kapi_ayni,
                            celdirici_ayni, robot_ayni, katla_ayni, uc_boyut_resimleri)
+import radar  # noqa: E402  (Sınav Radarı kutuları: sayım veriden yeniden yapılır)
 import infografik_unite as IU  # noqa: E402  (çizimdeki veriler: spektrum çizgileri, kıssa grafiği, enerji düzeyleri)
 
 META = json.load(open(os.path.join(BURA, "meta.json"), encoding="utf-8"))
@@ -582,5 +583,8 @@ kontrol("model yılları: Dalton 1803–1808, Thomson 1897 · 1904, Rutherford 1
 kontrol("keşif yılları: elektron 1897, proton 1919, nötron 1932", re.search(r"proton \(p\)</td><td>\+1</td><td>≈ 1</td><td>çekirdek</td><td>1919", SABLON)
         and re.search(r"nötron \(n\)</td><td>0</td><td>≈ 1</td><td>çekirdek</td><td>1932", SABLON) and "<td>bulut</td><td>1897" in SABLON)
 kontrol("cami/kilise/manastır sahne adı yok", not re.search(r"\{\{sahne\|[^}]*(cami|kilise|manastir|balikli)", SABLON, re.I))
+
+print("— Sınav Radarı")
+radar.denetle(HTML)
 
 D.sonuc()

@@ -147,7 +147,7 @@ Mevcut kalınlıklar: Baloo 400–800, Nunito 400–900 (italik 400, 600–900),
 |---|---|
 | `.sayfa` | 210×297 mm, `overflow:hidden`, `@page A4 margin 0` |
 | `{{zemin}}` → `svg.zemin` | çok açık Selçuklu yıldız geçmesi; **tek vektör path** (CSS desen değil, bkz. §14); kenarlardan 7,5 mm taşar |
-| `{{hud|n}}` → `.hud` | koyu üst şerit: logo "Kimya Rotası 9/10", "<rota> · <yer>", ilerleme noktaları (duraklar ●, Hülasa ■, 3 yan yol ◆, kale), akçe kutusu + çubuk |
+| `{{hud|n}}` → `.hud` | koyu üst şerit: logo "Kimya Rotası 9/10", "<rota> · <yer>", ilerleme noktaları (duraklar ●, Hülasa ■, 3 yan yol ◆, kale), akçe kutusu + çubuk. Uzun yer adında kutu sayfanın sağından taşar: `kur.py`'de `sayfa_duzeni.serit(u)` sığmayan sayfada rota adını düşürür, durak ve yer adı kalır |
 | `{{cini}}` → `svg.cini-serit` | HUD altında İznik çini şeridi (kobalt zemin, beyaz yıldız, turkuaz göbek, mercan nokta) |
 | `.bant` (`.b30 .b36 .b40 .b62`, `.final-bant`) | kenardan kenara sahne bandı (varsayılan 46 mm) — `data-serbest` |
 | `.levha` (`.keh .mer .kob .kucuk .ustad`) | bandın sol üstündeki beyaz başlık levhası: rozet + üst etiket + h1 + alt başlık + `.hedef` satırları |
@@ -582,7 +582,7 @@ Tuzak! yanlış inancı, Dikkat! işlem/okuma hatasını yakalar.
 | Hap Bilgi (kapsül) | `<div class="hb hb-hap"><span class="kap">{{hbi|hap}}Hap<br>bilgi</span><p>Tek bilgi<small>açıklama</small></p></div>` · kapak rengi `.gol .kob .mer` |
 | Altın Kural (tezhipli) | `<div class="hb hb-kural">{{kose}}<span class="serit">{{hbi|yildiz}}ALTIN KURAL</span><p class="kural">… <em>…</em></p><p class="alt-not">…</p></div>` |
 | Unutma! (yapışkan not) | `<div class="hb hb-unutma"><b class="bas">Unutma!</b><p>…</p></div>` |
-| Sınav Radarı | `<div class="hb hb-radar"><span class="kurdele"><span>TYT</span></span>{{hbi|radar}}<div><b class="bas">Sınav radarı</b><p>…</p><span class="siklik">sık sorulur {{siklik|3|3}}</span></div></div>` |
+| Sınav Radarı | `<div class="hb hb-radar"><span class="kurdele"><span>TYT</span></span>{{hbi|radar}}<div><b class="bas">Sınav radarı</b><p>…</p>{{radar-sayi|9.2.1}}</div></div>` · sayım veriden gelir (`radar.py`), ipucuna sıklık sözü yazılmaz |
 | Dikkat! | `<div class="hb hb-dikkat">{{hbi|dikkat}}<div><b class="bas">Dikkat!</b><p>… <span class="cizgi-alti">…</span></p></div></div>` |
 | Kilit Bilgi | `<div class="hb hb-kilit"><span class="madalyon">{{hbi|anahtar}}</span><div><b class="bas">Kilit bilgi</b><p>…</p></div>{{hbi|delik|anahtar-delik}}</div>` |
 | Sohbet şeridi | `<div class="kart sohbet-serit"><b>#yol-<br>sohbeti</b>` + 3 × `.mesaj` (§5) `</div>` |
@@ -684,7 +684,8 @@ Karma sayfa bileşenleri:
 |---|---|
 | `{{kk|kimlik|sınıf}}` | konu karakteri `svg.konu-k` (16.1) |
 | `{{hbi|ad|sınıf}}` | Hap Bilgi ikonu (`hap yildiz radar dikkat anahtar delik carpi tik ciftok`; sınıf yoksa `hbi`, `{{hbi|ad|}}` sınıfsız) |
-| `{{ok}}` · `{{siklik|dolu|toplam}}` | metin içi SVG ok · radar sıklık noktaları |
+| `{{ok}}` · `{{siklik|dolu|toplam}}` | metin içi SVG ok · radar sıklık noktaları (yeni kutuda kullanma: `{{radar-sayi}}`) |
+| `{{radar-sayi|9.2.1}}` · `{{radar-stil}}` | 2018–2026 TYT/AYT'de o konudan çıkan soru sayısı ve yıl kutucukları · `<head>` stili. Kurulum: `kur.py`'de `radar.bagla(u)`, `dogrula.py`'de `radar.denetle(html)`; veri `cikmis_sorular.json` |
 | `{{hud|n|kat}}` · `{{alt|n|kat}}` | kat sayfası şeridi (logo solda, yer sağ parçada) · düz alt şerit (dikişte kopmaz) |
 | `{{alt|n|kose-on}}` · `{{alt|n|kose-arka}}` | köşe boş kalan altbilgi (ön: sağ alt · arka: sol alt) |
 | `{{zemin14}}` · `{{cini14}}` | kat sayfasının 14 mm adımlı zemini · 7 mm karolu çini şeridi |

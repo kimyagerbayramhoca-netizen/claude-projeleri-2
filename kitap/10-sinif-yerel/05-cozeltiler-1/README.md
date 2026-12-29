@@ -13,7 +13,7 @@ node ../../yerel-ortak/render.js . --hepsi [--onizleme]                     # + 
 node ../../yerel-ortak/render.js . --pdfsiz 3 4                             # yalnız 3. ve 4. sayfanın PNG'si
 ```
 
-`dogrula.py` 172 denetim yapar (bütün sayılar, tek doğru şık, grafik verisi ↔ soru, sayfadaki `data-dogru` işaretleri,
+`dogrula.py` 173 denetim yapar (bütün sayılar, s.2 çözünme çizimindeki iyonlar, tek doğru şık, grafik verisi ↔ soru, sayfadaki `data-dogru` işaretleri,
 Cevaplar ızgarası ve çözüm satırları, meclis hükümleri, öğretmen metinleri, akçe ve HUD çubuğu) → `SONUÇ: hepsi doğru`.
 
 ## Dosyalar

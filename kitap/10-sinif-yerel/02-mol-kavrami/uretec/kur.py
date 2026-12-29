@@ -51,6 +51,8 @@ SAYFA = {
 SIMDI = {1: -1, 2: 0, 3: 1, 4: 2, 5: 3, 6: 4, 7: 5, 8: 6, 9: 7, 10: 8, 11: 9, 12: 9, 13: 10, 14: 10, 15: 10}
 
 u = KO.Unite(__file__, SAYFA, SIMDI)
+import sayfa_duzeni  # noqa: E402
+sayfa_duzeni.serit(u)   # uzun yer adında üst şerit (akçe kutusu ve çubuğu) sayfanın sağından taşmasın
 
 
 # ------------------------------------------------------------------ üniteye özel: Van Gölü panoramasının durak etiketleri
