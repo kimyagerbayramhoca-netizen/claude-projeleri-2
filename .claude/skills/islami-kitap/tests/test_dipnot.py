@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Sayfa altı dipnotlar: WeasyPrint 70'in kaybettiği not düzeltmeyle yerine geliyor mu, kaybolan not denetimden kaçıyor mu?
+"""Sayfa altı dipnotlar: WeasyPrint 70'in kaybettiği not düzeltmeyle yerine geliyor mu, kaybolan not denetimden kaçıyor mu,
+künyedeki `dipnot_numara: sayfa` numarayı her sayfada 1'den başlatıyor mu?
 
 Çalıştırma (depo kökünden): python3 -m pytest -q .claude/skills/islami-kitap/tests
 Küçük kitaplar iki kez dizilir: önce hatayı göstermek için düzeltmesiz, sonra skill'in kendi hâliyle.
@@ -23,7 +24,7 @@ from ik import denetim, dipnot, kaynak, pdf  # noqa: E402
 KUNYE = {"baslik": "Dipnot Sınaması", "boyut": "cep", "tasma": 0, "kesim_isareti": "hayır", "acilis_sayfasi": "hayır",
          "besmele_sayfasi": "hayır", "icindekiler": "hayır", "bolum_sag_sayfa": "hayır"}
 SAYFA_ADI = ".dnp, .dn::footnote-marker { page: dipnot; }"
-ISLEVLER = [(block, "_linebox_layout"), (page, "make_all_pages"), (layout, "make_all_pages")]
+ISLEVLER = [(block, "_linebox_layout"), (page, "make_all_pages"), (layout, "make_all_pages"), (page, "make_page")]
 
 
 def dibe_rastlayan(bolum, once, uzun):
@@ -68,11 +69,21 @@ def diz(klasor, metin, **kunye):
     bilgi = pdf.uret(k, klasor / "kitap.pdf", html_kaydet=False)
     basilan = re.findall(r"NOT(\d+)X", yaziya(klasor / "kitap.pdf"))
     hepsi = re.findall(r"\]: NOT(\d+)X", yol.read_text(encoding="utf-8"))
-    return bilgi, denetim.dipnot_denetle(k, bilgi), [n for n in hepsi if basilan.count(n) != 1]
+    return bilgi, denetim.dipnot_denetle(bilgi), [n for n in hepsi if basilan.count(n) != 1]
 
 
 def yaziya(yol):
     return subprocess.run(["pdftotext", str(yol), "-"], capture_output=True, text=True, check=True).stdout
+
+
+def sayfa_sayfa(yol):
+    """PDF'in metninden, notu olan her sayfa için: {sayfa: ([işaretlerin numaraları], [sayfa altındaki numaralar])}. İşaretten önce "yer" yazılmış olmalı."""
+    out = {}
+    for s, metin in enumerate(yaziya(yol).split("\f"), 1):
+        isaretler, notlar = ([int(x) for x in re.findall(desen, metin)] for desen in (r"yer\W*(\d+)", r"(\d+)\. NOT\d+X"))
+        if isaretler or notlar:
+            out[s] = isaretler, notlar
+    return out
 
 
 def kayan(bilgi):
@@ -171,10 +182,64 @@ def test_bir_kez_uygulanir_baska_yamayla_catismaz(monkeypatch):
     assert dipnot.duzelt() == "" and block._linebox_layout._asil is not ilk[0]._asil  # üstüne yazılırsa yeniden uygulanır
 
 
-def denetle(isaretler, notlar, numara="bolum"):
-    k = SimpleNamespace(meta={"dipnot_numara": numara})
-    bolumler = [{"isaretler": [(no, s, f"not {no}") for no, s in i], "notlar": n, "tasanlar": []} for i, n in zip(isaretler, notlar)]
-    return denetim.dipnot_denetle(k, {"dipnotlar": bolumler})
+PARAGRAF = "okumak anlamak ve anladığını yaşamak birbirinden ayrılmaz " * 5
+IKI_BOLUM = "\n\n".join(f"# Bölüm {b}\n\n" + f"{PARAGRAF}yer{{5}} {PARAGRAF}yer{{5}}\n\n" * 6 for b in range(2))
+
+
+def test_her_sayfada_birden_baslar(tmp_path):
+    bilgi, hatalar, eksik = diz(tmp_path, IKI_BOLUM, dipnot_numara="sayfa", dipnot_ayni_sayfada="evet", icindekiler="evet")
+    basilan = sayfa_sayfa(tmp_path / "kitap.pdf")
+    assert (hatalar, eksik) == ([], []) and sum(len(i) for i, _ in basilan.values()) == 24
+    assert all(i == n == list(range(1, len(i) + 1)) for i, n in basilan.values())
+    assert len(basilan) > 5 and max(len(i) for i, _ in basilan.values()) > 1
+    assert [len(b["notlar"]) for b in bilgi["dipnotlar"]] == [len(n) for _, n in basilan.values()]
+
+
+def test_sayfaya_sigmayan_tablo_satirinda_sayfadaki_sirayla(tmp_path):
+    """İkinci hücre sayfanın başından başlar, birinci hücrenin sonu ertesi sayfaya kalır: işaretler sayfada belgedeki sırayla gelmez."""
+    hucre = PARAGRAF * 2 + "yer{3} " + PARAGRAF * 5 + "yer{3}"
+    _, hatalar, eksik = diz(tmp_path, f"# Bir\n\n| A | B |\n|---|---|\n| {hucre} | {hucre} |\n\nSon satır yer{{3}}", dipnot_numara="sayfa")
+    assert (hatalar, eksik) == ([], [])
+    assert re.findall(r"(\d+)\. NOT(\d+)X", yaziya(tmp_path / "kitap.pdf"))[:3] == [("1", "1"), ("2", "3"), ("1", "2")]
+
+
+def test_yinelenen_tablo_basligindaki_isaret_karismaz(tmp_path):
+    """Başlık yinelenince işareti basılmaz: notu önceki sayfadadır, bu sayfanın 1 numaralı notuyla karışırdı."""
+    metin = "# Bir\n\n| Kavram yer{6} | Anlamı |\n|---|---|\n" + "| Söz | anlamı |\n" * 30 + "| Söz yer{3} | anlamı |\n" + "| Söz | anlamı |\n" * 9
+    _, hatalar, eksik = diz(tmp_path, metin, dipnot_numara="sayfa")
+    basilan = sayfa_sayfa(tmp_path / "kitap.pdf")
+    assert (hatalar, eksik) == ([], []) and yaziya(tmp_path / "kitap.pdf").count("Kavram") > 1
+    assert list(basilan.values()) == [([1], [1]), ([1], [1])]
+
+
+def test_kayan_not_yuzunden_aynilasan_numaralar_duyurulur(tmp_path, monkeypatch, capsys):
+    """Sonraki sayfaya kayan not, işaretindeki numarayı taşır; kaydığı sayfanın altında o numaradan bir not daha olabilir."""
+    yol = kur(tmp_path, "# Bir\n\n" + f"{PARAGRAF}yer{{60}}\n\n" * 9, dipnot_numara="sayfa")
+    kod, cikti = calistir(monkeypatch, capsys, "yap", yol, "--cevrimdisi", "--bicim", "pdf")
+    ikiz = [str(s) for s, (_, n) in sayfa_sayfa(tmp_path / "cikti" / "Dipnot_Sinamasi.pdf").items() if len(set(n)) < len(n)]
+    assert kod == 0 and ikiz and f"; altında aynı numaradan iki not bulunan sayfalar: {', '.join(ikiz)};" in cikti
+
+
+def test_sayfa_ayari_duzeltmesiz_sessiz_kalmaz(tmp_path, monkeypatch):
+    duzelt = dipnot.duzelt
+    duzeltmesiz(monkeypatch)
+    _, hatalar, _ = diz(tmp_path / "a", IKI_BOLUM, dipnot_numara="sayfa", dipnot_ayni_sayfada="evet")
+    assert any("1 numaralı not beklenirken" in h for h in hatalar)  # numara sayfa başında 1'e dönmezse denetim yakalar
+    monkeypatch.setattr(dipnot, "duzelt", duzelt)
+    monkeypatch.setattr(weasyprint, "__version__", "71.0")
+    bilgi, hatalar, _ = diz(tmp_path / "b", IKI_BOLUM, dipnot_numara="sayfa")
+    assert "'dipnot_numara: sayfa' bu yüzden uygulanamadı" in bilgi["notlar"][1] and hatalar == []
+    assert [[no for no, _ in b["notlar"]] for b in bilgi["dipnotlar"]] == [list(range(1, 13))] * 2  # her bölümde 1'den
+
+
+def test_surekli_numara_butun_kitapta_tek_dizi(tmp_path):
+    bilgi, hatalar, eksik = diz(tmp_path, IKI_BOLUM, dipnot_numara="surekli")
+    assert (hatalar, eksik) == ([], []) and [[no for no, _ in b["notlar"]] for b in bilgi["dipnotlar"]] == [list(range(1, 25))]
+
+
+def denetle(isaretler, notlar):
+    kumeler = [{"isaretler": [(no, s, f"not {no}") for no, s in i], "notlar": n, "tasanlar": []} for i, n in zip(isaretler, notlar)]
+    return denetim.dipnot_denetle({"dipnotlar": kumeler})
 
 
 def test_denetim_numaralar():
@@ -188,8 +253,7 @@ def test_denetim_numaralar():
     assert "6. sayfasının altında 2 numaralı not beklenirken 3" in denetle([uc], [[(1, 5), (3, 6), (2, 6)]])[0]
     assert "1 numaralı not beklenirken 2" in denetle([uc[1:]], [uc[1:]])[0]  # işareti de notu da yok: numara 1'den başlamıyor
     surer = [(4, 7), (5, 8)]
-    assert denetle([uc, surer], [uc, surer], "surekli") == []
-    assert "1 numaralı not beklenirken 4" in denetle([uc, surer], [uc, surer])[0]
+    assert "1 numaralı not beklenirken 4" in denetle([uc, surer], [uc, surer])[0]  # yeni bölümde (ya da sayfada) numara 1'e dönmemiş
 
 
 def test_sayfadan_uzun_not_yakalanir(tmp_path):
@@ -226,6 +290,6 @@ def test_kayip_varsa_derleme_durur(tmp_path, monkeypatch, capsys):
 
 def test_dokum_okunamazsa_derleme_cokmez_uyarir(tmp_path, monkeypatch, capsys):
     assert dipnot.dokum(SimpleNamespace(pages=[SimpleNamespace()])) is None
-    monkeypatch.setattr(dipnot, "dokum", lambda belge: None)
+    monkeypatch.setattr(dipnot, "dokum", lambda *_: None)
     kod, cikti = calistir(monkeypatch, capsys, "yap", kur(tmp_path, "# Bir\n\nSatır.{3}"), "--cevrimdisi", "--bicim", "pdf")
     assert kod == 0 and "• dipnotlar denetlenemedi" in cikti

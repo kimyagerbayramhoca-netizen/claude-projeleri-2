@@ -38,7 +38,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `tasma`, `kesim_isareti` | Kesim payı mm (3) ve kesim işaretleri |
 | `forma` | 0 = cilt türüne göre; 16 / 32 yazılırsa sayfa sayısı o katına tamamlanır |
 | `bolum_sag_sayfa` | Bölümler sağ (tek) sayfadan başlasın (evet) |
-| `dipnot_numara` | `bolum` (her bölümde 1'den), `surekli`, `sayfa` |
+| `dipnot_numara` | `bolum` (her bölümde 1'den), `surekli` (bütün kitapta tek dizi), `sayfa` (her sayfada 1'den; EPUB ve TXT'de sayfa olmadığı için her bölümde 1'den) |
 | `dipnot_ayni_sayfada` | `evet` → sayfa altına sığmayan not sonraki sayfaya kaymaz, işaretinin bulunduğu satır da notla birlikte sonraki sayfaya iner (PDF). Sayfa altına tek başına sığmayan çok uzun notlar yine kayar. Seyrek dipnotlu kitapta fark etmez; sık dipnotlu kitapta sayfa altı boşluğu biraz artar, kitap yüzde bir kadar uzayabilir (hayır) |
 | `kaynak_yeri` | Kutu kaynakları `dipnot`'a mı (varsayılan) yoksa kutunun altına mı (`kutu`) |
 | `meal` | Meali yazılmayan âyete otomatik meal: `diyanet`, `elmalili`, `vakfi` (Diyanet Vakfı), `ates` (Süleyman Ateş), `yildirim` (Suat Yıldırım), `golpinarli`, `bulac`, `ozturk`, `yuksel`, `yok`. Adla da yazılabilir: `"Süleyman Ateş"` |

@@ -170,7 +170,7 @@ def komut_yap(a):
                     f"katlanınca {bilgi['kitap_olcu'][0]}×{bilgi['kitap_olcu'][1]} mm"
                     + (f", {bilgi['deste']} deste" if bilgi["deste"] > 1 else "") + ")")
         ozet.append("       yazdırırken: çift taraflı, KISA kenardan çevir, gerçek boyut (%100); yaprakları sırayla üst üste koyup ortadan katla, sırttan zımbala")
-        if basilmaz(denetim.dipnot_denetle(k, bilgi, "kitapçığın")):  # sayfaları ayrı dizilir, ayrı sınanır
+        if basilmaz(denetim.dipnot_denetle(bilgi, "kitapçığın")):  # sayfaları ayrı dizilir, ayrı sınanır
             return 1
     if a.kapak:
         from ik import kapak

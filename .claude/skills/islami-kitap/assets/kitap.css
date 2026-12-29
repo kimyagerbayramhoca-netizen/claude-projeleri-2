@@ -24,7 +24,7 @@
 @page on { @top-center { content: none; } @bottom-center { content: counter(page, lower-roman); font-family: {{METIN_AILE}}; font-size: 8.5pt; vertical-align: top; padding-top: 4mm; } }
 /* Bölüm açılış sayfasında üst başlık yok */
 @page :nth(1 of bolum) { @top-center { content: none; } }
-@page :nth(1 of ilk) { counter-reset: page 1; @top-center { content: none; } }
+@page :nth(1 of ilk) { counter-reset: page 1{{DN_ILK}}; @top-center { content: none; } }
 
 html { font-family: {{METIN_AILE}}; font-size: {{PUNTO}}; line-height: {{SATIR}}; color: #000;
   font-variant-ligatures: common-ligatures; font-kerning: normal; }
