@@ -40,7 +40,7 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 ## Bağlam ve kaynaklar
 - **Kitap ayrı daldadır:** `claude/max-file-upload-limit-62wc8f`. Yaklaşık 540 MB, ana dalla ortak geçmişi yok, birleştirilmez. Durum: o daldaki `kitap/PROJE-DURUMU.md`, ayrıntı: `kitap/PROJE-AYRINTI.md`.
 - **Skill'in güncel sürümü ana hattadır:** `.claude/skills/tyt-ayt-kimya-kitabi` (yazı tipleri `fontlar/` içinde, SIL OFL lisansı). Kitap dalındaki kopya geridedir (91f0a5f: yalnız harita dizgisi ve baskı rengi var; kutu, örnek harita, kapak ve yazı tipleri yok). O daldaki `kitap/SKILL-DEVIR.md` listesinden 6A, 6B, 7A ve 7B bitti; kalan 5, 8 ve 1.
-- Kitap dalını açmak için skill'deki `scripts/kitap_dali.sh <klasör> <ünite>` (birkaç saniye, yalnız gereken dosyalar). Bütün nüshalar ve denetimler: `scripts/nushalar.sh <ünite klasörü> <hedef>`.
+- Kitap dalını açmak için skill'deki `scripts/kitap_dali.sh <klasör> <ünite>` (birkaç saniye, yalnız gereken dosyalar). Yazarken hızlı denetim: `scripts/nushalar.sh <ünite klasörü>`; bütün nüshalar ve denetimler: sonuna `<hedef>` eklenir.
 - Ünite durumu (yeni tasarım): tamam 10/01–10/06, 9/03, 9/04, 9/05; göz kontrolü eksik 9/01, 9/02; başlanmadı 9/06–9/10. AYT (11 ve 12. sınıf) ünitesi yok.
 - Deneme sonuçları: skill içinde `references/deneme-sonuclari.md`.
 - Sınav kapsamı resmî belgeden doğrulandı (2027 kazanım belgesi, 2026 kılavuzu): adresler ve ünite karşılaştırması skill içinde `references/kapsam.md`.
@@ -87,7 +87,8 @@ TYT ve AYT için baskıya hazır, profesyonel kimya konu anlatımı kitapları. 
 | 2026-12-29 | 2027 sınavının resmî kazanım belgesi ve 2026 kılavuzu bulundu, kimya kapsamı doğrulandı (iki yılın kimya bölümü aynı). Skill'in `references/kapsam.md` sayfası düzeltildi | ana oturum |
 | 2026-12-29 | Talim sayfası bitti: ortak kod (`kitap-eki/talim.py`, `ek_olc.js`) ve TYT 1. durağın karşı sayfası (8 soru). Bağımsız okuma sekiz cevabı da doğruladı; iki önemli, dokuz küçük kusur düzeltildi (sıralama sorusu molleri kullanmadan çözülüyordu, iki yanlış şıkkın nedeni eksikti). İkisi artık betikte denetleniyor. 96 denetim doğru, taşma yok, matbaa dosyasında 0 hata. Kâğıtta katlama denenmedi | ana oturum; bağımsız okuma danışman ajandan, son göz kontrolü yardımcı ajandan |
 | 2026-12-29 | Kalan dört ek skill'e girdi: 3B sayfası, çark yaprağı, Sınav Radarı (2018–2026 kitapçıklarından 180 sorunun sayımı) ve mini sınav. TYT Mol Kavramı ünitesinde gerçek sayfa olarak kuruldu (7 sayfa, 253 denetim, dört nüsha temiz). Danışman yedi soruyu anahtarı görmeden aynı çözdü | ana oturum; ikinci sayım okuyucusu ve göz kontrolü yardımcı ajandan, soru denetimi danışman ajandan |
-| 2026-12-29 | Ekler 9/04 ve 10/05'te gerçek sorularla denendi (geçici kopyada; kitap dalı değişmedi). Çıkan kusurlardan sonra tek komutluk kurulum yazıldı (`ek_kur.py`); 11 hazır ünite, üç boş ünite ve AYT düzeninde denendi. 81 bilerek bozma denemesinin hepsi yakalandı. Danışman 15 soruyu anahtarsız çözdü, hepsi aynı; altı ifade düzeltildi | ana oturum; iki deneme ve göz kontrolü yardımcı ajandan, soru denetimi danışman ajandan |
+| 2026-12-29 | Ekler 9/04 ve 10/05'te gerçek sorularla denendi (geçici kopyada; kitap dalı değişmedi). Çıkan kusurlardan sonra tek komutluk kurulum yazıldı (`ek_kur.py`); 11 hazır ünite, üç boş ünite ve AYT düzeninde denendi. Danışman 15 soruyu anahtarsız çözdü, hepsi aynı; altı ifade düzeltildi | ana oturum; iki deneme yardımcı ajandan, soru denetimi danışman ajandan |
+| 2026-12-29 | Skill baştan denendi: onu ilk kez gören bir yardımcı ajan yalnız belgeyi izleyerek 10/06'ya ekleri koydu, dokuz yerde takıldı; dokuzu da giderildi (kısa denetim komutu, ileti tablosu, yarım kalan ÖRNEK uyarısı). 14 sayfalık göz kontrolünde 9. sınıf çarkının arka yüzündeki iki kusur düzeltildi. Son kodla bütün denemeler yinelendi: 11 hazır ünite, üç boş ünite, 86 bilerek bozma (hepsi yakalandı), TYT, 9/04 ve 10/05'in dört nüshası temiz | ana oturum; üçüncü deneme ve göz kontrolü yardımcı ajandan |
 
 ## Sıradaki adımlar
 Beş yenilik bitti ve skill'de. TYT Mol Kavramı ünitesinin kalanı, her turda bir sayfa:
@@ -97,7 +98,7 @@ Beş yenilik bitti ve skill'de. TYT Mol Kavramı ünitesinin kalanı, her turda 
 4. Açılış sayfası: `meta.json`'da `"sinif": "TYT"` iken `{{rota-haritasi}}` ortak kodda hata verir; panorama kullan ya da `kur.py` içinde çöz.
 
 Ayrı onay ister:
-5. Hazır ünitelerdeki eski kusurların (üst şerit, 9/03; aşağıda) düzeltilmesi ve kitap dalına kaydı.
+5. Hazır ünitelerdeki eski kusurların (üst şerit, 9/03, 10/05 s. 2; aşağıda) düzeltilmesi ve kitap dalına kaydı.
 6. Hazır 11 üniteye uygulama (tablo: `references/bes-yenilik.md`; her ünite `ek_kur.py` ile başlar, 468 yeni soru yazılır). Önce 9/03 deneme baskısının kâğıt sonucu.
 7. `kitap-eki/` dosyalarının kitap dalına da kaydedilmesi.
 
@@ -110,6 +111,7 @@ Ayrı onay ister:
 - 9/03 deneme baskısının kâğıt sonucu (3B gözlük, katlama).
 - **9/03'te bulunan iki kusur** (ünite değiştirilmedi, kullanıcıya sorulacak): s. 12'de "Görev 5" kartının SONUÇ şeridini alttaki "Soy gaz kısaltması" kartı kesiyor (7,7 mm üst üste). Dört radar kutusu "sık sorulur ●●●" diyor; sayım bunu doğrulamıyor (atom modelleri 9 yılda 1 soru, ışık yayma ve soğurma 0, izotop–izoton 3).
 - **Üst şerit (hazır 11 ünite, ünite değiştirilmedi):** uzun yer adlı 65 sayfada akçe kutusunun sağ ucu kesiliyor (9/01 2, 9/02 11, 9/03 9, 9/04 1, 9/05 4, 10/01 8, 10/02 2, 10/03 5, 10/04 7, 10/05 14, 10/06 2). Düzeltmesi hazır: ünite başına tek satır (`sayfa_duzeni.serit`).
+- **10/05 s. 2'deki "Üç basamak" çizimi (ünite değiştirilmedi):** kristalde 5 (+) ve 4 (−) iyon var, ayrılınca 3 (+) ve 2 (−) kalıyor; tanecik sayısı korunmuyor. Üçüncü kutudaki "O ucu (−) Na⁺'ya" yazıları çok küçük ve soluk.
 - **10/05'te iki söz birbirine ters düşüyor (danışman notu):** "sulu çözeltide çözücü sudur" ile "çok olan çözücüdür" 80 derece kolonyada çatışır, hangisinin önce geldiği yazılmalı. Hidratasyonun dar anlamı (yalnız 3. adım) bir kez belirtilmeli.
 - Mini sınavın, 3B sayfasının ve çark yaprağının ünitedeki kesin sayfa numaraları (şimdilik 14–15, 12, 17–18).
 - Ünite sayfalarında bilinen kusurlar (ortak kod, onay ister): 9/03 s. 17'de üst bant deseni sağda taşma payına uzanmıyor ve "HÜLASA · KATLA" yazısı yukarıda; s. 8'de "HAP BİLGİ" kapsülünün ilk satırı üst kenara yapışık; s. 3'te 1,5 puntoluk yazı var. Katlanan köşelerin rengi kesim payına uzanmıyor (Talim sayfalarında düzeltildi). "Tuzak!" şeridindeki üçgenin ünlemi beyaz üstüne beyaz, görünmüyor (`stil.css` içinde `.tuzak-ust b svg`; TYT sayfasında düzeltildi, öteki ünitelerde duruyor). Sayfa numarası sol sayfalarda da sağda, yani sırta yakın kalıyor; dış kenara alınması sorulacak.

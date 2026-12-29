@@ -122,7 +122,7 @@ Dört ek, TYT Mol Kavramı ünitesinde gerçek sayfa olarak denendi (yedi sayfa:
 | Deneme | Sonuç |
 |---|---|
 | TYT ünitesi, bütün nüshalar (`nushalar.sh`) | Taşma yok, yerleşim temiz, denetimler doğru, Type 3 yok; CMYK 0 hata, 4 uyarı |
-| Mini sınav 9 ve 10. sınıfta; AYT düzeninde (13 yer doldurma soru, 4 sayfa) | Temiz: 109, 109 ve 184 denetim |
+| Mini sınav 9 ve 10. sınıfta; AYT düzeninde (13 yer doldurma soru, 4 sayfa) | Temiz: 111, 111 ve 188 denetim |
 | Çark 9, 10, TYT, AYT | Temiz. Diskler PDF'ten kesilip ekranda döndürüldü: pencerelerdeki yazı ve okun gösterdiği sayı doğru |
 | 3B sayfası: köşesiz ve iki köşeli düzen | Temiz; küplerin boyu basılan resimden ölçüldü (fark en çok 0,3 mm) |
 | Radar: sıfır soruluk konu, bir ünite, iki konu birlikte, AYT konusu, elle kurulmuş eski kutu | Sekiz kutunun sayısı ham veriden yeniden sayıldı, hepsi doğru |
@@ -139,15 +139,17 @@ Ek sayfalar önce iki gerçek ünitede elle kondu (9/04 mini sınav ve çark, 10
 
 | Deneme | Sonuç |
 |---|---|
-| Tek komutla Talim + 3B + mini sınav + çark, 11 hazır ünite | 10'u temiz: taşma yok, yerleşim temiz, ünite başına 556–821 denetim doğru. 9/03'te yalnız kitabın bilinen eski kusurları (iki kart üst üste, dört elle yazılmış radar kutusu) |
-| Aynısı, `yeni_unite.py` ile açılan 4, 5 ve 6 duraklı boş üniteler | Temiz: 446, 501, 556 denetim |
-| Örnek sorular silinmeden | Denetim hata veriyor ("sorular hâlâ ÖRNEK"); yanlışlıkla basılamaz |
+| Tek komutla Talim + 3B + mini sınav + çark, 11 hazır ünite | 10'u temiz: taşma yok, yerleşim temiz, ünite başına 571–821 denetim doğru. 9/03'te yalnız kitabın bilinen eski kusurları (iki kart üst üste, dört elle yazılmış radar kutusu) |
+| Aynısı, `yeni_unite.py` ile açılan 4, 5 ve 6 duraklı boş üniteler | Temiz: 447, 502, 557 denetim |
+| Örnek sorular silinmeden; `"taslak"` satırı silinip tek bir ÖRNEK sözü unutulduğunda | Denetim hata veriyor; yanlışlıkla basılamaz |
 | Köşe durumları: ikinci kez çalıştırma, var olan soru dosyası, yanlış klasör, yanlış seçenek, yanlış konu kodu | Beşinde de hiçbir dosya değişmeden anlaşılır iletiyle durdu |
 | Yalnız bazı ekler (`--yok 3b`, `--yok talim`, `--yok mini`, yalnız `--cark`) ve AYT düzeni (13 soru, 4 sayfa) | Temiz: 569, 327, 464, 208 ve 691 denetim |
-| Gerçek sorularla 9/04 ve 10/05: öğrenci, öğretmen, siyah beyaz, matbaa nüshaları | Temiz: 294 ve 235 denetim, Type 3 yok, ön kontrol 0 hata |
+| Gerçek sorularla 9/04 ve 10/05: öğrenci, öğretmen, siyah beyaz, matbaa nüshaları | Temiz: 295 ve 235 denetim, Type 3 yok, ön kontrol 0 hata |
 | TYT Mol Kavramı ünitesi, bütün nüshalar | Temiz: 253 denetim |
-| Bilerek bozma: 15 + 43 + 23 deneme | 81'i de yakalandı |
+| Bilerek bozma: 15 + 43 + 28 deneme | 86'sı da yakalandı |
 | Danışman ajan 9/04 mini sınavını ve 10/05 Talim'ini anahtarı görmeden çözdü | 15 cevabın hepsi aynı; 9 sözlü bilginin işareti doğru. Altı ifade düzeltildi, kuralları `soru-yazimi.md` içinde |
+| Skill'i ilk kez gören yardımcı ajan yalnız belgeyi izleyerek 10/06'ya beş eki koydu, 15 deneme sorusu yazdı | Kurulum çalıştı; dokuz yerde takıldı, dokuzu da giderildi (aşağıdaki son dört satır). O 15 soru danışmana gösterilmedi, kullanılmaz |
+| Göz kontrolü, 14 sayfa (yardımcı ajan) | 9. sınıf çarkının arka yüzünde iki kusur: süsler kutunun üstüne biniyordu, dördüncü sorunun iki ayrı cevabı vardı. İkisi de düzeltildi; süs payı artık betikte (4,7 mm) |
 
 Denemede çıkan ve düzeltilen eksikler:
 
@@ -158,6 +160,10 @@ Denemede çıkan ve düzeltilen eksikler:
 | Uzun yer adında üst şeridin sağ ucu kesiliyor (kitapta 65 sayfada var) | `sayfa_duzeni.serit`: sığmayan sayfada rota adı yazılmaz |
 | 3B sayfası yarı boş kalabiliyordu | `ek_olc.js` satır arası 8 mm'yi geçince yazar |
 | 9 ve 10. sınıfta gaz yasaları gibi AYT konusunun kodu geri çevriliyordu | İki sınavın kodu da kabul edilir; TYT ve AYT kitabında edilmez |
+| Yazarken denetim uzun bir komut zinciriydi | `nushalar.sh` hedef klasör verilmeden çalışınca yalnız öğrenci nüshasını birkaç saniyede kurar ve denetler |
+| İletiler hangi sayfayı anlattığını ve ne yapılacağını söylemiyordu | Basılan numara ve kimlik birlikte yazılır; `uniteye-ekleme.md` içinde ileti tablosu |
+| Yarım kalan ÖRNEK metin gözden kaçabiliyordu | Tek bir ÖRNEK sözü kalsa da denetim hata verir |
+| Neden cümlelerinin ne kadar uzun olabileceği yazmıyordu | Ölçü belgede ve iletide: iki sütunda yedişer satır, satır yaklaşık 45 karakter |
 | "Erimek" sözlükte suda çözünmeyi de karşılıyor; "K tuzu" potasyum sanılıyor; bir soru ötekinin cevabını şıkkında veriyor | Sorular düzeltildi, kural yazıldı |
 
 **Denenmedi:** kâğıtta gözlük, kesme ve katlama; çarkın çatal çiviyle birleşmesi; AYT'de gerçek içerik.

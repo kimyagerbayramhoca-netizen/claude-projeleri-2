@@ -46,7 +46,7 @@ bash $S/scripts/nushalar.sh $U
 bash $S/scripts/nushalar.sh $U <hedef klasör> [dosya adı]
 ```
 
-`HATA` satırı, tutması gerekirken **tutmayan** koşulu yazar. `BİLGİ` satırı kusur değildir. "s.5 (kimlik 17)": basılan numara 5, json'daki ve şablondaki numara 17.
+`HATA` satırı, tutması gerekirken **tutmayan** koşulu yazar. `BİLGİ` satırı kusur değildir. "s.5 (kimlik 17)": basılan numara 5, json'daki ve şablondaki numara 17. Sorular da böyle anılır: "S17-1" 17 kimlikli Talim'in 1. sorusu, "MS-5" mini sınavın 5. sorusudur.
 
 | İleti | Ne yapılır |
 |---|---|
