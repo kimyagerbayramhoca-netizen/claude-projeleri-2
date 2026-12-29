@@ -144,6 +144,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Seçilen yazı tipleri kitaba işlendi; birbirine değen hareke satırları, satır başına düşen dipnot numarası ve son satırda tek kalan Arapça kelime düzeltildi (iman 36, toplam 44 sayfa) | ana oturum |
 | 2026-12-29 | Kitap yeni skill sürümüne geçirildi. Sayfa düzeni aynı kaldı. Yeni karşılaştırma sayılabilen fark bulmadı; dört ipucuna bakılırken Türkçede düşmüş dört tazim sözü ve bir hasr düzeltildi, iki lügat tanımı açıldı (`Iman_Tam_5.pdf`) | ana oturum |
 | 2026-12-29 | Skill'in yeni sürümü üç dizgi düzeltmesiyle ana dala alındı. İman konusu bu sürümle birebir aynı çıkıyor (44 sayfa); altı başka kitapta 610 sayfanın yalnız üçü değişti, üçü de düzelen satır | ana oturum |
+| 2026-12-29 | Skill düzeltmesi: e-kitap, web ve TXT'de dipnot numaraları okuma sırasına göre verilir, yan yana iki dipnotun arasına virgül konur; yalnız okunuşu olan kutuda kaynağın kaybolması giderildi. Bu kitabın PDF'i aynı kaldı (44 sayfada fark yok). PR açıldı, birleştirme kullanıcıya soruldu | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -169,7 +170,7 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [x] 1 Kaynaklar basılı nüshadan doğrulanır
 - [x] 2 Yazı tipi seçimi
 - [x] Yeni skill sürümüne geçiş; sürümün ve üç dizgi düzeltmesinin ana dala alınması
-- [ ] 3 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar; numarasından sonraki sayfaya kayan dipnotlar; Arapçası bir sayfada, tercümesi öbür sayfada kalan kutular; paragrafın son satırında tek kalan kelime ya da hece)
+- [ ] 3 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar; numarasından sonraki sayfaya kayan dipnotlar; Arapçası bir sayfada, tercümesi öbür sayfada kalan kutular; paragrafın son satırında tek kalan kelime ya da hece; Arapça satırdan çağrılan Türkçe dipnotun ters dizilmesi; başlıktaki dipnot numarasının sayfa üstündeki başlığa geçmesi)
 - [ ] 4 Dil ve üslup okuması (`klasik-tercume/references/turkce-sinamasi.md`'ye göre)
 - [ ] 5 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
 - [ ] 6 Hoca okuması
