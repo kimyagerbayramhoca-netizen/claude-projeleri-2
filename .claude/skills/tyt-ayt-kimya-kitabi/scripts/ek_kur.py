@@ -225,8 +225,9 @@ class Ekle:
                 print(f"  basılan {i:>2} · s{n} · {self.kunye[n][1]}")
         for x in self.not_:
             print("  NOT: " + x)
-        print(f"Şimdi: uretec/ içinde {', '.join(self.json)} sorularını yaz, \"taslak\" satırlarını sil (bes-yenilik.md); sonra\n  python3 uretec/kur.py && bash uretec/olc.sh"
-              " && node ../../yerel-ortak/ek_olc.js unite.html; python3 uretec/dogrula.py | grep \"HATA\\|SONUÇ\"")
+        if self.json:
+            print(f"Şimdi: uretec/ içinde {', '.join(self.json)} sorularını, başlıklarını ve ipuçlarını yaz, \"taslak\" satırlarını sil (bes-yenilik.md).")
+        print(f"Kur ve denetle: bash {SKILL}/scripts/nushalar.sh {self.k}")
 
 
 if __name__ == "__main__":

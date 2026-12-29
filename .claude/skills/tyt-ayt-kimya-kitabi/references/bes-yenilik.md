@@ -39,7 +39,7 @@ Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavram�
 - **Sayı:** `"hesap"` alanına Python ifadesi yazılır: `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
 - **Söz:** hesaplanamayan bilgide `"dayanak": [2, "Çok olan çözücü"]` yazılır: bu söz, 2 kimlikli sayfada aynen geçmelidir ve bilginin **doğrusunu** söyler (yanlış ifadede doğrusunu gösteren cümle). Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
 - `"1 == 1"`, `"True"`, `"6"` gibi hiçbir şey hesaplamayan ifade hatadır.
-- `"taslak": true` duran dosya örnek sorudur; denetim hata verir. Soruların bitince bu satırı sil.
+- `"taslak": true` duran dosya örnek sorudur; denetim hata verir. Soruların, başlıkların ve ipucun bitince bu satırı sil. Tek bir ÖRNEK sözü kalsa da hata verir.
 
 ## 1. Talim
 
@@ -51,10 +51,11 @@ Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavram�
 | Kalfa | 3 | 5 | İki adım: hesap, geriye gitme, sıralama |
 | Usta | 2 | 10 | Beş şıklı sınav sorusu; 9, 10 ve TYT'de TYT düzeyi, AYT'de AYT düzeyi (`"alt"` alanı) |
 
-- Bütün sorular sol sayfada öğretilenle çözülür. Her sorunun sol sayfada bir dönüş adresi vardır; adres bulunamıyorsa soru o durağa ait değildir.
+- Bütün sorular sol sayfada öğretilenle çözülür. Her sorunun sol sayfada bir dönüş adresi vardır (`"donus"`: `"baslik"` o sayfadaki bir başlığın aynısıdır); adres bulunamıyorsa soru o durağa ait değildir.
 - İlk soru sol sayfadaki örneğin aynısı olmaz. Bir çözüm hem ileri hem geri sorulur.
 - Soruların istediği sabit ya da atom kütleleri sayfanın başında yazar (`"sabit"`).
 - Her yanlış şık gerçek bir hatadan doğar: hesabı `"hesap"`, nedeni `"neden"` alanına yazılır, betik ikisini de denetler.
+- Neden cümlesi kısadır, bir satır yaklaşık 45 karakterdir. Kutuda iki sütunda yedişer satır vardır: 10 nedenin en çok 4'ü iki satır olabilir.
 - Neden cümlesi o şıktaki **bütün** hatayı söyler. Yargılı soruda yanlış değerlendirilen her yargı anılır: "I yanlış, II doğru: 5 · 0,1 = 0,5 mol." Hepsi tek bir yanılgıdan doğuyorsa o yanılgının hesabı `"sanki"` alanına yazılır; betik, o hesabın tam bu şıkka vardığını denetler.
 - Sıralama sorusunda verilerin yalnız birine bakmak doğru sırayı vermez. Öğrenci molleri hiç kullanmadan, yalnız molekülün atom sayısına bakarak doğruyu buluyorsa sayıları değiştir. Betik bunu da denetler.
 - Köşedeki cevap, sol sayfada gösterilen yöntemin verdiği biçimde yazılır (2 · 6,02 = 12,04·10²³); öğrenci kendi sonucunu tanısın.
@@ -97,7 +98,7 @@ Kırmızı–camgöbeği gözlükle bakılan tam sayfa. Hazır örneği "1 mol n
 - Kitapta bir yapraktır, **sonuna** konur, arkalı önlü basılır (uzun kenardan çevirerek).
 - Talim varsa, çarkı kullandıran en az bir soru ilgili durağın taliminde olur.
 - Sayfanın üst şeridi `{{hud|…}}` değil `{{cark-hud|…}}` ile yazılır.
-- Kesmeden denemek için: `python3 ../../yerel-ortak/cark.py <ünite.pdf> <ön yüzün PDF sırası> <hedef klasör>` diskleri PDF'ten keser, birleştirir, döndürür; resimlerde pencere ile yazının hizasına bakılır.
+- Kesmeden denemek için: `python3 $K/kitap/yerel-ortak/cark.py <ünite.pdf> <ön yüzün PDF sırası> <hedef klasör>` diskleri PDF'ten keser, birleştirir, döndürür; resimlerde pencere ile yazının hizasına bakılır.
 
 ## 4. Sınav Radarı (çıkmış soru sayımı)
 

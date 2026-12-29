@@ -76,7 +76,7 @@ SINIF_AD = {"metal": "metal", "ametal": "ametal", "yari": "yarı metal", "soy": 
 
 # ------------------------------------------------------------------ veri
 # (Z, simge, ad, sınıf, periyot, grup). Yaygın iyon kuralı: 1, 2 ve 13. grup metalleri e⁻ verir (+); 15–17. grup ametalleri
-# e⁻ alır (−); H hem H⁺ hem H⁻ (hidrür); soy gaz iyon oluşturmaz. C, Si ve B için iyon değil, ortak bağ sayısı yazılır
+# e⁻ alır (−); H hem H⁺ hem H⁻ (hidrür); soy gaz iyon oluşturmaz. C, Si ve B için iyon değil, kovalent bağ sayısı yazılır
 # (C ve Si 4, B 3): C⁴⁻ (karbür) yalnız birkaç bileşikte görülür.
 ELEMENT = """1 H Hidrojen ametal 1 1|2 He Helyum soy 1 18|3 Li Lityum metal 2 1|4 Be Berilyum metal 2 2|5 B Bor yari 2 13|6 C Karbon ametal 2 14
 7 N Azot ametal 2 15|8 O Oksijen ametal 2 16|9 F Flor ametal 2 17|10 Ne Neon soy 2 18|11 Na Sodyum metal 3 1|12 Mg Magnezyum metal 3 2
@@ -454,7 +454,7 @@ def on_Q(kitap="TYT"):
                  + yazi(x + 4.6, y, SINIF_AD[sk], 6.8, 900, renk=koyu, hiza="start"))
     # kural notu (üstte; çatal çivinin bacakları dikeyde merkezden ±22 mm, burası daha yukarıda)
     eksi = ust_tspan("−", 6.6)
-    for i, metin in enumerate((f"metal e{eksi}verir (+) · ametal e{eksi}alır (−)", "soy gaz: iyon yok", "B, C, Si: ortak bağ")):
+    for i, metin in enumerate((f"metal e{eksi}verir (+) · ametal e{eksi}alır (−)", "soy gaz: iyon yok", "B, C, Si: kovalent bağ")):
         o.append(yazi(0, -45.4 + i * 4.1, metin, 6.6, 800, renk=OBS2))
     o.append(f'<path d="M-3.4 -24 V-31 M3.4 -24 V-31" stroke="{CIZGI}" stroke-width=".25" stroke-dasharray=".8 .6"/>')
     o.append(merkez_isareti())
@@ -576,15 +576,20 @@ def arka_Q():
 
 
 # ------------------------------------------------------------------ 9. sınıf: sade arka yüz (mol çarkı yok)
+SADE_KUTU = (-36.0, 9.0, 72.0, 28.0)                      # iyon kuralı kutusu: sol, üst, en, boy (mm)
+SADE_HANCER = (47.0, 60.0, tuple(range(0, 360, 60)))      # süs hançerleri: iç ve dış yarıçap, açılar (kutuya değmeyecek yerlerde)
+
+
 def arka_P_sade(kitap="9"):
     o = [daire(R_P, KIREC), f'<path d="{dilim_d(66.0, 75.5, 0, 359.99)}" fill="{GOLAA}"/>', daire(66.0, cizgi=ALTIN, en=.5), daire(73.6, cizgi=OBS2, en=.2)]
-    o += [hancer(47.0, 60.0, a) for a in range(0, 360, 45)]
+    o += [hancer(SADE_HANCER[0], SADE_HANCER[1], a) for a in SADE_HANCER[2]]
     o.append(yay_yolu("uas-b", 41.0, 0, aci=120) + yay_yazi("uas-b", f"ELEMENT ÇARKI · {KITAP[kitap]['ad']}", 10.0, 800, BALOO, LAJ, harf=.3))
     for i, ad in enumerate(("Adım", "Sınıfım")):
         y = -19 + i * 10.5
         o.append(yazi(-31, y, ad, 7.4, 900, renk=GUMK, hiza="start") + f'<path d="M-15 {f(y + .8)} H31" stroke="{OBS2}" stroke-width=".25" stroke-dasharray=".5 .7"/>')
-    kural = ["1, 2 ve 13. grup metalleri elektron verir: +", "15, 16 ve 17. grup ametalleri elektron alır: −", "Soy gazlar iyon oluşturmaz.", "B, C ve Si ortak bağ kurar."]
-    o.append(f'<rect x="-36" y="9" width="72" height="28" rx="2.4" fill="{GOLA}" stroke="{GOLK}" stroke-width=".35"/>' + yazi(0, 14.6, "İYON KURALI", 6.6, 900, renk=GOLK))
+    kural = ["1, 2 ve 13. grup metalleri elektron verir: +", "15, 16 ve 17. grup ametalleri elektron alır: −", "Soy gazlar iyon oluşturmaz.", "B, C ve Si kovalent bağ kurar."]
+    x, y, en, boy = SADE_KUTU
+    o.append(f'<rect x="{f(x)}" y="{f(y)}" width="{f(en)}" height="{f(boy)}" rx="2.4" fill="{GOLA}" stroke="{GOLK}" stroke-width=".35"/>' + yazi(0, 14.6, "İYON KURALI", 6.6, 900, renk=GOLK))
     o += [yazi(0, 19.6 + i * 4.6, s, 6.4, 800, renk=OBS) for i, s in enumerate(kural)]
     return "".join(o) + daire(5.2, ALTINA, ALTIN, .35) + merkez_isareti(1.4)
 
@@ -645,7 +650,7 @@ def sayfa_on(kitap="TYT"):
            "<p><b>Sol pencere:</b> periyot ve grup.</p>")
     iyon = ('<p class="ust">İyon kuralı</p><p>1, 2 ve 13. grup metalleri e<sup>−</sup> verir: Na<sup>+</sup>, Mg<sup>2+</sup>, Al<sup>3+</sup>.</p>'
             "<p>15–17. grup ametalleri e<sup>−</sup> alır: N<sup>3−</sup>, O<sup>2−</sup>, F<sup>−</sup>.</p><p>H: H<sup>+</sup> ve H<sup>−</sup>.</p>"
-            "<p>Soy gaz: iyon yok.</p><p>B, C ve Si için iyon yazılmaz, ortak bağ sayısı yazılır.</p>")
+            "<p>Soy gaz: iyon yok.</p><p>B, C ve Si için iyon yazılmaz, kovalent bağ sayısı yazılır.</p>")
     return svg_on(kitap) + _kutu(11, 170, 69, kur) + _kutu(163, 14.6, 36, oku, iyon)
 
 
@@ -655,7 +660,7 @@ GOREV_MOL = [("36 g su kaç moldür?", "2 mol", ("n", 36, "H₂O")), ("11 g CO<s
 GOREV_ELEMENT = [("3. periyot, 16. grup elementi hangisidir?", "S", lambda e: (e["periyot"], e["grup"]) == (3, 16)),
                  ("Dizilimi 2·8·2 olan element hangisidir?", "Mg", lambda e: e["dizilim"] == [2, 8, 2]),
                  ("Hangi iki element 3− yüklü iyon oluşturur?", "N, P", lambda e: ("3−" in iyon_metin(e["iyon"]))),
-                 ("Hangi elementler iyon oluşturmaz?", "He, Ne, Ar", lambda e: e["iyon"] == "yok")]
+                 ("Hangi üç element ne iyon oluşturur ne kovalent bağ kurar?", "He, Ne, Ar", lambda e: e["iyon"] == "yok")]
 
 
 def _gorev(gorevler):
@@ -803,6 +808,10 @@ def denetle(html, kitap=None):
         for soru, cevap, sart in GOREV_ELEMENT:
             bul = ", ".join(e["sembol"] for e in veri() if sart(e))
             kontrol(f"{t}: “{re.sub('<[^>]+>', '', soru)}” → {bul}", bul == cevap)
+        x, y, en, boy = SADE_KUTU                             # süs hançeri kutunun altında kalmasın (yarı eni 1,7 mm)
+        uz = min(math.hypot(max(x - a, 0, a - x - en), max(y - b, 0, b - y - boy)) for aci in SADE_HANCER[2]
+                 for a, b in (kut(SADE_HANCER[0] + i * (SADE_HANCER[1] + 2.4 - SADE_HANCER[0]) / 20, aci) for i in range(21)))
+        kontrol(f"{t}: iyon kuralı kutusu süs hançerlerine değmiyor (en yakın {uz:.1f} mm)", uz >= 3)
         return
     tm, tM = _tikler(html, "P-arka", "m"), _tikler(html, "Q-arka", "M")
     sap = max(abs(a - theta(v)) for v, a in tm + [x for x in tM if x[0] > 1])

@@ -10,36 +10,57 @@ Talim, 3B sayfası, Sınav Radarı, mini sınav ve çarkın **içerik** kurallar
 
 ## Adımlar
 
+Bütün komutlar tam yolla çalışır; hangi klasörde olduğun önemli değildir. Üç değişkeni her yeni kabukta yeniden yaz:
+
+```bash
+S=/tam/yol/.claude/skills/tyt-ayt-kimya-kitabi          # bu skill
+K=/tam/yol/kimya                                        # kitabın açılacağı klasör; bu deponun dışında
+U=$K/kitap/9-sinif-yerel/04-periyodik-tablo             # ünite
+```
+
 **1. Kitabı aç.** Yalnız gereken dosyalar iner, birkaç saniye sürer. Aynı klasörle yeniden çalıştırınca ünite ekler.
 
 ```bash
-S=$(git rev-parse --show-toplevel)/.claude/skills/tyt-ayt-kimya-kitabi      # bu skill, tam yol
-bash $S/scripts/kitap_dali.sh <klasör> 9-sinif-yerel/04-periyodik-tablo
-cd <klasör>/kitap/9-sinif-yerel/04-periyodik-tablo
+bash $S/scripts/kitap_dali.sh $K 9-sinif-yerel/04-periyodik-tablo
 ```
 
-**2. Sayfaları yerleştir.** Betik şablonu, `kur.py` ve `dogrula.py` dosyalarını kendisi düzenler, soruları ÖRNEK olarak açar:
+**2. Sayfaları yerleştir.** Ünite başına **bir kez** çalışır; seçenekleri aynı satıra yaz. Betik şablonu, `kur.py` ve `dogrula.py` dosyalarını kendisi düzenler, soruları ÖRNEK olarak açar.
 
 ```bash
-python3 $S/scripts/ek_kur.py .              # Talim, 3B sayfası, mini sınav (gerekirse Notlar)
-python3 $S/scripts/ek_kur.py . --cark       # kitabın SON ünitesiyse çark yaprağı da
-python3 $S/scripts/ek_kur.py . --yok 3b     # istenmeyen ek
+python3 $S/scripts/ek_kur.py $U
 ```
 
-**3. Soruları yaz.** `uretec/talim.json`, `uc_sayfa.json`, `mini_sinav.json` (kurallar `bes-yenilik.md`, alanların tam listesi modüllerin başında). Bir sayfanın soruları bitince onun `"taslak": true` satırını sil. İşaret durdukça denetim hata verir; örnek soru basılamaz. Konu sayfalarındaki radar kutularını da koy: `{{radar|10.1.2|ipucu}}`.
+| Seçenek | Ne zaman |
+|---|---|
+| (yok) | Talim, 3B sayfası, mini sınav; gerekirse Notlar sayfası |
+| `--cark` | Kitabın **son** ünitesi: 9'da 9/10, 10'da 10/06, TYT ve AYT'de son ünite. Çark yaprağı da girer |
+| `--yok 3b` | İstenmeyen ek: `talim`, `3b`, `mini`; birden çoksa `--yok talim,3b` |
+| `--kod 9.3.1` | Mini sınavdaki radar kutusunun konusu. Hazır ünitelerde kendiliğinden yazılır; yenilerde kodu `python3 $S/kitap-eki/radar.py` listesinden bul |
 
-**4. Kur ve denetle.** İlk komut yazarken, ikincisi teslimden önce:
+**3. Soruları yaz.** `$U/uretec/` içindeki `talim.json`, `uc_sayfa.json`, `mini_sinav.json` (kurallar `bes-yenilik.md`, alanların tam listesi modüllerin başında). Başlıkları, üst satırı ve radar ipucunu da kendin yaz. Bir sayfa bitince onun `"taslak": true` satırını sil. İşaret ya da tek bir ÖRNEK sözü kaldıkça denetim hata verir; örnek soru basılamaz. Konu sayfalarındaki radar kutularını da koy: `{{radar|10.1.2|ipucu}}`.
+
+**4. Kur ve denetle.** İlk satır yazarken (birkaç saniye), ikincisi teslimden önce (öğrenci, öğretmen, siyah beyaz, matbaa CMYK nüshaları):
 
 ```bash
-python3 uretec/kur.py && bash uretec/olc.sh && node ../../yerel-ortak/ek_olc.js unite.html; python3 uretec/dogrula.py | grep "HATA\|SONUÇ\|ELLE"
-bash $S/scripts/nushalar.sh . <hedef klasör> [dosya adı]     # öğrenci, öğretmen, siyah beyaz, matbaa CMYK + bütün denetimler
+bash $S/scripts/nushalar.sh $U
+bash $S/scripts/nushalar.sh $U <hedef klasör> [dosya adı]
 ```
 
-`ek_olc.js`, `render.js`'in görmediği yerleşim kusurlarını bulur: üst üste binen kutu, köşeye ya da çarka giren kart, sığmayan ters yazı, yarı boş kalan 3B sayfası, sayfadan taşan üst şerit. Öğretmen nüshası için sona `ogretmen` yaz.
+`HATA` satırı, tutması gerekirken **tutmayan** koşulu yazar. `BİLGİ` satırı kusur değildir. "s.5 (kimlik 17)": basılan numara 5, json'daki ve şablondaki numara 17.
+
+| İleti | Ne yapılır |
+|---|---|
+| `kutu taşması [kose-ic …]`, `neden kutusundan taşıyor` | Ters yazılı neden kutusu dolu. Nedenleri kısalt: iki sütunda yedişer satır, satır yaklaşık 45 karakter |
+| `talim satırları skor şeridine … biniyor`, `alan dışı` | Kökleri kısalt, resmi küçült. Yazıyı küçültme |
+| `dönüş adresi … YOK` | `"baslik"` anlatım sayfasındaki bir başlığın aynısı olur; başka söz için `"ara"` ekle |
+| `dayanak sözü … YOK` | Sözü sayfadan aynen al, en az 8 harf |
+| `hiçbir şey hesaplamıyor` | Veriden hesapla ya da `"dayanak"` yaz |
+| `3B sayfası yarı boş` | Resmi büyüt (`"en"`, `"yuk"`) ya da bir kart ekle |
+| `birlikte okunan iki sayfa …` (bilgi) | Ünitenin çift sayfası ayrılmış: araya giren tek sayfayı sona al |
 
 **5. Betiğin göremediği iki şey.**
 - **Sorular:** cevap anahtarını görmeyen bir danışman ajana (`opus-danisman`) çözdür. Soruları cevapsız, düz metin olarak ver; cevap dizisini ve yalnız sorunlu maddeleri iste. `ELLE` satırlarındaki sözlü bilgileri de ona sor. İki anlama gelen kökü, işlem yapmadan elenen şıkkı ve sözlükle itiraz edilebilecek sözcüğü ancak böyle görürsün.
-- **Görüntü:** sayfaları 900 piksele küçültüp bir yardımcı ajana baktır, kısa metin raporu iste.
+- **Görüntü:** sayfaları 900 piksele küçültüp bir yardımcı ajana baktır, kısa metin raporu iste. Üst üste binen süs, sayısı tutmayan tanecik, soluk yazı ancak böyle görülür.
 
 ## Numara kimliktir
 
@@ -78,7 +99,7 @@ bash $S/scripts/nushalar.sh . <hedef klasör> [dosya adı]     # öğrenci, öğ
 ## Yeni 9 ya da 10. sınıf ünitesi
 
 ```bash
-python3 ../../yerel-ortak/yeni_unite.py 9-sinif-yerel 06-<kisa-ad> --yol 6 --rota "Rota Adı" --unite "Ünite Adı" --durak 5
+python3 $K/kitap/yerel-ortak/yeni_unite.py 9-sinif-yerel 06-<kisa-ad> --yol 6 --rota "Rota Adı" --unite "Ünite Adı" --durak 5
 ```
 
 4, 5 ya da 6 durakla kurulur, 1600 akçelik düzen hazır gelir; bütün sayfa türleri örnek içerikle doludur. Sonra `ek_kur.py`. Durak sayısı tekse iskeletin "Bir bakışta" bonus sayfasını betik ünitenin sonuna alır, böylece Katla sağ sayfada kalır.

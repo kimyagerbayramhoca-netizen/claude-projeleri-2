@@ -47,6 +47,12 @@ def basili(html):
     return o
 
 
+def ad(html, no):
+    """Denetim iletilerinde sayfanın adı: "s.5"; json'daki kimliği başkaysa "s.5 (kimlik 17)"."""
+    b = basili(html).get(int(no), int(no))
+    return f"s.{b}" if b == int(no) else f"s.{b} (kimlik {no})"
+
+
 def komsu(html, no, adim=1):
     """Basılan numarası `no`nunkinden `adim` sonra (−1: önce) olan sayfanın HTML'i; yoksa ""."""
     b = basili(html)
@@ -144,10 +150,22 @@ def bagla(u):
 
 
 # ------------------------------------------------------------------ denetim
+def _metinler(v):
+    """json verisindeki bütün metinler."""
+    if isinstance(v, str):
+        yield v
+    for x in v.values() if isinstance(v, dict) else v if isinstance(v, list) else ():
+        yield from _metinler(x)
+
+
 def taslak_mi(ad, v, kontrol):
-    """ek_kur.py örnek soruları "taslak": true ile yazar. İşaret durdukça denetim hata verir, örnek sorular basılamaz."""
+    """ek_kur.py örnek soruları "taslak": true ile yazar, her örnek metinde ÖRNEK sözü geçer. İkisinden biri durdukça denetim hata
+    verir: örnek soru, başlık ya da kutu basılamaz."""
     if v.get("taslak"):
-        kontrol(f"{ad}: sorular hâlâ ÖRNEK; kendi sorularını yaz, sonra json'daki \"taslak\" satırını sil", False)
+        return kontrol(f"{ad}: sorular hâlâ ÖRNEK; kendi sorularını yaz, sonra json'daki \"taslak\" satırını sil", False)
+    kalan = [re.sub(r"<[^>]+>", "", m) for m in _metinler(v) if "ÖRNEK" in m]
+    if kalan:
+        kontrol(f"{ad}: {len(kalan)} yerde ÖRNEK yazı kalmış; ilki “{kalan[0][:44]}”", False)
 
 
 def _yer(sayfa):

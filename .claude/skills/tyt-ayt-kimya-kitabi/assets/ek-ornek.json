@@ -1,13 +1,13 @@
 {
  "talim": {
-  "taslak": true, "ust": "Talim", "baslik": "Örnek <em>sorular</em>", "akce": 0, "cevap": "ters",
+  "taslak": true, "ust": "Talim", "baslik": "ÖRNEK <em>sorular</em>", "akce": 0, "cevap": "ters",
   "basamaklar": [
    {"ad": "cirak", "sorular": [
     {"tur": "dy", "et": "Doğru mu, yanlış mı?", "ifadeler": [
      {"metin": "ÖRNEK: {CO2} molekülünde 3 atom vardır.", "dogru": true, "hesap": "atom('CO2') == 3"},
      {"metin": "ÖRNEK: {H2O} molekülünde 2 oksijen atomu vardır.", "dogru": false, "hesap": "formul('H2O')['O'] == 2"},
      {"metin": "ÖRNEK: {NH3} iki cins atomdan oluşur.", "dogru": true, "hesap": "min(formul('NH3')['N'], 1) + min(formul('NH3')['H'], 1) == 2"}]},
-    {"tur": "tablo", "et": "Tabloyu tamamla", "sutunlar": ["Molekül", "Atom sayısı"], "satirlar": [
+    {"tur": "tablo", "et": "ÖRNEK: tabloyu tamamla", "sutunlar": ["Molekül", "Atom sayısı"], "satirlar": [
      ["{H2O}", {"bos": "3", "hesap": "atom('H2O')"}], ["{NH3}", {"bos": "4", "hesap": "atom('NH3')"}], ["{CH4}", {"bos": "5", "hesap": "atom('CH4')"}]]},
     {"tur": "kisa", "et": "Hesapla", "soru": "ÖRNEK: 3 {H2O} molekülünde kaç hidrojen atomu vardır?", "cevap": "6", "birim": "atom", "hesap": "3 * formul('H2O')['H']"}]},
    {"ad": "kalfa", "sorular": [
@@ -37,7 +37,7 @@
      "E": {"kume": ["I", "II", "III"], "neden": "II yanlış: formüldeki 3, H atomlarının sayısıdır."}}}]}]
  },
  "uc_sayfa": {
-  "taslak": true, "baslik": "Örnek <em>3B sayfası</em>", "giris": "Gözlüğünü tak, molekülleri say.", "not": "ünitenin 3B sayfası", "kose": null,
+  "taslak": true, "baslik": "ÖRNEK <em>3B sayfası</em>", "giris": "ÖRNEK: Gözlüğünü tak, molekülleri say.", "not": "ünitenin 3B sayfası", "kose": null,
   "resimler": {"ch4": {"en": 60, "yuk": 72, "mm_birim": 17, "duz": [28, 25]}, "nh3": {"en": 60, "yuk": 72, "mm_birim": 17, "duz": [28, 25]}, "h2o": {"en": 60, "yuk": 72, "mm_birim": 17, "duz": [28, 25]}, "co2": {"en": 60, "yuk": 72, "mm_birim": 17, "duz": [28, 25]}},
   "satirlar": [
    [{"tur": "uc", "et": "ÖRNEK", "sekil": "{CH4}", "resim": "ch4", "metin": "Ortadaki atom C. Çevresindekileri say."},
@@ -52,7 +52,7 @@
      {"soru": "ÖRNEK: Dört resimde toplam kaç H atomu var?", "cevap": "9", "hesap": "say('ch4', 'H') + say('nh3', 'H') + say('h2o', 'H')"}]}]]
  },
  "mini_sinav": {
-  "taslak": true, "ust": "Örnek", "baslik": "Örnek <em>mini sınav</em>", "ipucu": "ÖRNEK: Sorunun <b>neresine</b> bakılacağını yaz.",
+  "taslak": true, "ust": "ÖRNEK", "baslik": "ÖRNEK <em>mini sınav</em>", "ipucu": "ÖRNEK: Sorunun <b>neresine</b> bakılacağını yaz.",
   "sorular": [
    {"soru": "ÖRNEK: 3 {H2SO4} molekülünde toplam kaç atom vardır?", "cozum": "2 + 1 + 4 = 7; 3 · 7 = 21", "siklar": {
     "A": {"metin": "7", "hesap": "atom('H2SO4')", "neden": "Tek molekülü saydın: 2 + 1 + 4 = 7."},

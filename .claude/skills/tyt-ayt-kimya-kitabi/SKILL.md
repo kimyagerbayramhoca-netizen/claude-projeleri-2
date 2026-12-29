@@ -8,7 +8,7 @@ description: >-
 
 Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kadar düzgün konu anlatımı kitabı. İki kural her şeyin önündedir: **içerik doğru olur** (her sayı kodla hesaplanır) ve **konu özeti akıl haritasıdır** (düz metin özet yazılmaz).
 
-`$S` bu skill'in klasörüdür. Komutlar depo kökünde çalıştırılır. Sayfa, harita ve kapak yazı tipleri `$S/fontlar` içindedir.
+`$S` bu skill'in klasörüdür. `S` tam yolla yazılır ve her yeni kabukta yeniden verilir; o zaman komutun çalıştırıldığı klasör önemli değildir. Sayfa, harita ve kapak yazı tipleri `$S/fontlar` içindedir.
 
 **Kitabın kendisi başka daldadır:** 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 540 MB, ana dalla ortak geçmişi yok, birleştirilmez). `kitap/` ile başlayan bir yol gerekiyorsa o dalı bu depoya çekme; betik yalnız gereken üniteyi ayrı bir klasöre birkaç saniyede açar:
 
@@ -65,7 +65,7 @@ Kullanıcı yalnız örnek istediyse yalnız örneği yap.
 4. **Akıl haritası özeti.** Her konunun sonuna bir harita (aşağıda).
 5. **Sorular.** `soru-yazimi.md` kuralları. Her sorunun çözümünü ve çeldirici nedenini yaz.
 6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Yeni sayfanın yanına küçük bir `dogrula.py` koy: sayfanın HTML'sini okusun, her sayıyı hesaplasın, çizimdeki adetleri saysın, denetlenmeyen sayı kalırsa hata versin. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
-7. **PDF ve ön kontrol.** `bash $S/scripts/nushalar.sh <ünite klasörü> <hedef klasör>` öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshalarını kurar; taşma, üst üste binme, hesap ve baskı ön kontrolünü çalıştırır. Kusur varsa çıkış kodu 2 olur ve satırını yazar.
+7. **PDF ve ön kontrol.** Yazarken `bash $S/scripts/nushalar.sh <ünite klasörü>` birkaç saniyede kurar ve denetler. Teslimden önce `<hedef klasör>` da verilir: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap ve baskı ön kontrolü çalışır. Kusur varsa çıkış kodu 2 olur ve satırını yazar.
 8. **Kapak, sırt, forma** (aşağıda, "Baskı zinciri").
 9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Bilim, öğrencinin yanlış anlayacağı ifade, Türkçe ve çizim ayrı ayrı sorulur; betikler bunları göremez. Büyük görseller bağlamı doldurur.
 10. **Teslim.** Dosyaları gönder; ne denendiğini ve ne denenmediğini açıkça söyle.

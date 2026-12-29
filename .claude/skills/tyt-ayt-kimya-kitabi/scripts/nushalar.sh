@@ -1,33 +1,48 @@
 #!/bin/bash
-# nushalar.sh: ünitenin bütün nüshalarını kurar, denetler ve hedef klasöre koyar (öğrenci, öğretmen, siyah beyaz, matbaa CMYK).
-#   bash nushalar.sh <ünite klasörü> <hedef klasör> [dosya adı] [kuse|hamur]
+# nushalar.sh: üniteyi kurar ve denetler; hedef klasör verilirse bütün nüshaları oraya koyar (öğrenci, öğretmen, siyah beyaz, matbaa CMYK).
+#   bash nushalar.sh <ünite klasörü>                                           yazarken: kur, taşma, yerleşim, hesaplar (birkaç saniye)
+#   bash nushalar.sh <ünite klasörü> <hedef klasör> [dosya adı] [kuse|hamur]   teslimden önce: dört nüsha ve bütün denetimler
 #   bash nushalar.sh /tmp/kimya/kitap/9-sinif-yerel/04-periyodik-tablo /tmp/teslim 9-04-periyodik-tablo
-# Günlükler <hedef>/gunluk/ içindedir. Önce bir kez: bash araclari_kur.sh
-# Çıkış kodu: 0 temiz · 1 kurulamadı · 2 düzeltilecek kusur var (taşma, çakışma, yanlış hesap, Type 3, ön kontrol hatası)
+# Günlükler <hedef>/gunluk/ içindedir. CMYK için önce bir kez: bash araclari_kur.sh
+# Çıkış kodu: 0 temiz · 1 kurulamadı · 2 düzeltilecek kusur var (taşma, çakışma, yanlış hesap, örnek kalmış soru, Type 3, ön kontrol hatası)
 set -uo pipefail
-[ $# -ge 2 ] || { sed -n '2,6p' "$0" | cut -c3-; exit 1; }
+[ $# -ge 1 ] || { sed -n '2,7p' "$0" | cut -c3-; exit 1; }
 export PYTHONDONTWRITEBYTECODE=1
-S=$(cd "$(dirname "$0")" && pwd); U=$(cd "$1" && pwd) || exit 1; mkdir -p "$2/gunluk"; C=$(cd "$2" && pwd); G=$C/gunluk
-KOK=$(basename "$U"); AD=${3:-$KOK}; KAGIT=${4:-kuse}; KUSUR=0
+S=$(cd "$(dirname "$0")" && pwd); U=$(cd "$1" 2>/dev/null && pwd) || { echo "HATA: $1 klasörü yok"; exit 1; }
+[ -f "$U/uretec/kur.py" ] || { echo "HATA: $U/uretec/kur.py yok; ünite klasörünü ver"; exit 1; }
+HEDEF=${2:-}; KOK=$(basename "$U"); AD=${3:-$KOK}; KAGIT=${4:-kuse}; KUSUR=0; EN=12
+if [ -n "$HEDEF" ]; then mkdir -p "$HEDEF/gunluk"; C=$(cd "$HEDEF" && pwd); G=$C/gunluk; else G=$(mktemp -d); EN=40; fi
 O=$U; while [ "$O" != / ] && [ ! -d "$O/yerel-ortak" ]; do O=$(dirname "$O"); done; O=$O/yerel-ortak
 [ -f "$O/ek_olc.js" ] || { echo "HATA: $O/ek_olc.js yok; önce kitap-eki/* dosyalarını yerel-ortak/ içine kopyala (kitap_dali.sh)"; exit 1; }
 cd "$U" || exit 1
-python3 uretec/kur.py > "$G/kur.log" 2>&1 && python3 uretec/kur.py --fotokopi >> "$G/kur.log" 2>&1 || { tail -5 "$G/kur.log"; echo "HATA: ünite kurulamadı"; exit 1; }
+kur() { python3 uretec/kur.py "$@" >> "$G/kur.log" 2>&1 || { tail -5 "$G/kur.log"; echo "HATA: ünite kurulamadı (günlük: $G/kur.log)"; exit 1; }; }
+: > "$G/kur.log"; kur; [ -z "$HEDEF" ] || kur --fotokopi
 grep -i "uyarı" "$G/kur.log"
 ( node "$O/render.js" .; node "$O/ek_olc.js" unite.html ) > "$G/ogrenci.log" 2>&1 &
-( node "$O/render.js" . --ogretmen --baski; node "$O/ek_olc.js" unite.html ogretmen ) > "$G/ogretmen.log" 2>&1 &
-( node "$O/render.js" . --fotokopi; node "$O/ek_olc.js" unite-fotokopi.html ) > "$G/siyah-beyaz.log" 2>&1 &
+if [ -n "$HEDEF" ]; then
+  ( node "$O/render.js" . --ogretmen --baski; node "$O/ek_olc.js" unite.html ogretmen ) > "$G/ogretmen.log" 2>&1 &
+  ( node "$O/render.js" . --fotokopi; node "$O/ek_olc.js" unite-fotokopi.html ) > "$G/siyah-beyaz.log" 2>&1 &
+fi
 python3 uretec/dogrula.py > "$G/dogrula.log" 2>&1 &
 wait
 bak() { # ad, günlük, aranan satır: yoksa kusurdur
   if grep -q "$3" "$G/$2.log"; then echo "temiz  $1"; return; fi
   KUSUR=2; echo "KUSUR  $1 → $G/$2.log"
-  { if [ "$2" = dogrula ]; then grep "^HATA" "$G/$2.log"; tail -2 "$G/$2.log"; else grep "^s[0-9]*: \|HATA\|taş" "$G/$2.log" | grep -v "'de bitiyor"; fi; } | head -12 | cut -c1-200 | sed 's/^/         /'; }
+  { if [ "$2" = dogrula ]; then grep "^HATA" "$G/$2.log"; tail -2 "$G/$2.log" | sed 's/: \[.*//'; else grep "^s\.\?[0-9]*\( (kimlik\|: \)\|HATA\|taş\|Error" "$G/$2.log"; fi; } | head -$EN | cut -c1-260 | sed 's/^/         /'; }
 bak "öğrenci: taşma" ogrenci "^Taşma yok"; bak "öğrenci: yerleşim" ogrenci "^yerleşim temiz"
-bak "öğretmen: taşma" ogretmen "taşma yok"; bak "öğretmen: yerleşim" ogretmen "^yerleşim temiz"
-bak "siyah beyaz: yerleşim" siyah-beyaz "^yerleşim temiz"; bak "hesaplar: $(grep -c '^OK' "$G/dogrula.log") denetim" dogrula "SONUÇ: hepsi doğru"
-ELLE=$(grep -c '^ELLE' "$G/dogrula.log"); [ "$ELLE" = 0 ] || echo "bak    $ELLE sözlü bilgi hesapla değil sayfadaki sözle bağlandı; doğruluğunu danışmana sor (gunluk/dogrula.log, ELLE satırları)"
+if [ -n "$HEDEF" ]; then
+  bak "öğretmen: taşma" ogretmen "taşma yok"; bak "öğretmen: yerleşim" ogretmen "^yerleşim temiz"
+  bak "siyah beyaz: yerleşim" siyah-beyaz "^yerleşim temiz"
+fi
+bak "hesaplar: $(grep -c '^OK' "$G/dogrula.log") denetim doğru" dogrula "SONUÇ: hepsi doğru"
+grep -q "kutu taşması \[kose-ic" "$G/ogrenci.log" && echo "         (kose-ic: ters yazılı neden kutusu dolu; nedenleri kısalt, iki sütunda 7'şer satır var, satır yaklaşık 45 karakter)"
+ELLE=$(grep -c '^ELLE' "$G/dogrula.log"); [ "$ELLE" = 0 ] || echo "bak    $ELLE sözlü bilgi hesapla değil sayfadaki sözle bağlandı; doğruluğunu danışmana sor ($G/dogrula.log, ELLE satırları)"
 grep "BİLGİ:" "$G/dogrula.log" | cut -c1-300 | sed 's/^ *BİLGİ:/bak   /'
+[ $KUSUR = 0 ] || echo "         HATA satırı, tutması gerekirken TUTMAYAN koşulu yazar. \"kimlik\", json'daki ve şablondaki sayfa numarasıdır."
+if [ -z "$HEDEF" ]; then
+  [ $KUSUR = 0 ] && echo "SONUÇ: temiz (yalnız öğrenci nüshası; teslimden önce hedef klasörle çalıştır)" || echo "SONUÇ: düzeltilecek kusur var"
+  exit $KUSUR
+fi
 cp "$KOK.pdf" "$C/$AD.pdf"; cp "$KOK-ogretmen.pdf" "$C/$AD-ogretmen.pdf"; cp "$KOK-fotokopi.pdf" "$C/$AD-siyah-beyaz.pdf"
 BASLIK=$(sed -n 's#.*<title>\(.*\)</title>.*#\1#p' unite.html | head -1)
 python3 "$S/baskiya_hazirla.py" "$KOK-baski.pdf" -o "$C/$AD-matbaa-cmyk.pdf" --baslik "${BASLIK:-$AD}" --kagit "$KAGIT" > "$G/cmyk.log" 2>&1 || { KUSUR=2; echo "KUSUR  CMYK → $G/cmyk.log"; tail -4 "$G/cmyk.log"; }

@@ -202,7 +202,7 @@ def denetle(dogrula_dosyasi, html=None):
     """Bütün 3B sayfalarını denetler; dogrula_ortak.kontrol satırları yazar."""
     from dogrula_ortak import kontrol
     from talim import _esit_mi, _esitlikler, bilgi_denetle, bos_hesap, hesap_alani
-    from sayfa_duzeni import basili, taslak_mi
+    from sayfa_duzeni import ad as sayfa_adi, taslak_mi
     alan = {k: getattr(uc_cisim, k) for k in dir(uc_cisim) if k[0] != "_"}
     alan.update(hesap_alani(), pi=math.pi)
     h = lambda ifade: eval(ifade, dict(alan))
@@ -217,7 +217,7 @@ def denetle(dogrula_dosyasi, html=None):
     except ImportError:
         moduller = (uc_cisim,)
     for no, v in oku(uretec).items():
-        t = f"3B s.{basili(html).get(int(no), no)}"
+        t = f"3B {sayfa_adi(html, no)}"
         kur = lambda ad, v=v: UB.yapi_kur(UB.tanim({"ad": ad, **{k: x for k, x in v["resimler"][ad].items() if k != "gercek"}}), moduller)
         alan["say"] = lambda ad, el, kur=kur: sum(k["el"] == el for k in kur(ad).kure)
         kullanilan = [k["resim"] for k in kartlar(v) if k["tur"] == "uc"]

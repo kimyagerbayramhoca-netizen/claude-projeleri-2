@@ -28,7 +28,8 @@ Denetim (uretec/dogrula.py):
 Yerleşim (üst üste binen kutular): node yerel-ortak/ek_olc.js unite.html
 
 talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamaklar": [{"ad": "cirak", "akce": 5, "sorular": […]}…],
-  "donus": [{"sorular": [1, 4], "baslik": "Köprü"}…], "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
+  "donus": [{"sorular": [1, 4], "baslik": "Köprü"}…] (yanlış yapan nereye dönecek: "baslik" anlatım sayfasındaki bir başlığın
+  aynısıdır; başka bir söz yazacaksan "ara": "sayfada aynen geçen söz" ekle), "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
   atom kütleleri; başlıkta yazar)}}. "akce": 0 → bonus sayfa: akçe yazılmaz, ünitenin toplamı değişmez (basamaklarda "akce" gerekmez).
   Soru türleri ("tur"):
     dy      ifadeler: [{"metin", "dogru": true, "hesap"}]                          doğru mu, yanlış mı
@@ -489,9 +490,10 @@ def bilgi_denetle(ad, x, olur, h, kontrol, html=None):
         return kontrol(f"{ad} · {x['hesap']}", bool(olur(h(x["hesap"]))))
     if x.get("dayanak"):
         no, soz = x["dayanak"]
-        s = SD.basili(html).get(int(no), no)
-        print(f"ELLE  {ad} ← s.{s} “{soz}”")
-        return html is None or kontrol(f"{ad}: dayanağı s.{s} sayfasında yazıyor “{soz}”", len(soz) >= 8 and SD.geciyor(html, no, soz))
+        s, var = SD.ad(html, no), html is None or len(soz) >= 8 and SD.geciyor(html, no, soz)
+        print(f"ELLE  {ad} ← {s} “{soz}”")
+        return html is None or kontrol(f"{ad}: dayanağı {s} sayfasında yazıyor “{soz}”" if var else
+                                       f"{ad}: dayanak sözü {s} sayfasında YOK ya da 8 harften kısa: “{soz}”; sözü sayfadan aynen al", var)
     return kontrol(f"{ad}: ne hesabı var ne dayanağı", False)
 
 
@@ -545,7 +547,7 @@ def denetle(dogrula_dosyasi, html=None):
     anahtar, bas = {}, SD.basili(html)
     for no, v in veri.items():
         sag, sol = bas.get(int(no), int(no)), bas.get(int(v["anlatim"]), int(v["anlatim"]))          # basılan numaralar
-        t = f"talim s.{sag}"
+        t = f"talim {SD.ad(html, no)}"
         yan = sag % 2 == 1 and sol == sag - 1
         kontrol(f"{t}: anlatımının karşısında, sağ sayfada (anlatım s.{sol})" + ("" if yan else f"; talim, anlatımın HEMEN ardındaki tek numaralı sayfa "
                 f"olmalı: şablonda s{v['anlatim']}'nin arkasına yaz, araya sayfa ekleme sayfa_duzeni.py'de"), yan)
@@ -590,7 +592,9 @@ def denetle(dogrula_dosyasi, html=None):
         if html:
             for d in v["donus"]:
                 b = d.get("ara") or d["baslik"]
-                kontrol(f"{t}: dönüş adresi “{b}” s.{sol} sayfasında var", SD.geciyor(html, v["anlatim"], b))
+                var = SD.geciyor(html, v["anlatim"], b)
+                kontrol(f"{t}: dönüş adresi “{b}” " + (f"s.{sol} sayfasında var" if var else f"s.{sol} sayfasında YOK; \"baslik\" o sayfadaki bir başlığın aynısı olur "
+                                                       "(başka söz için \"ara\" ekle)"), var)
             arka = SD.komsu(html, no)
             if arka and v.get("cevap") != "ters":
                 kontrol(f"{t}: cevap köşesi hemen arkadaki sayfada", "data-talim-kose" in arka)

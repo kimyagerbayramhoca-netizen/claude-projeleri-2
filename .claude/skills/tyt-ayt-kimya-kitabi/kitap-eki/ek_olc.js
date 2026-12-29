@@ -6,6 +6,7 @@
 //             7) "ogretmen" kipinde sağ üstteki kırmızı nüsha şeridi hiçbir yazının üstüne binmesin
 //             8) uzun yer adı üst şeridi (akçe kutusu ve çubuğu) sayfanın sağından taşırmasın
 //             9) 3B sayfasında satırların arasında 8 mm'den çok boşluk kalmasın (az resimli sayfa yarı boş görünür)
+// Sayfa adı: basılan numara; json'daki kimliği başkaysa o da: "s.5 (kimlik 17)". BİLGİ satırı kusur değildir.
 // Sorun yoksa "yerleşim temiz" yazar; varsa çıkış kodu 2.
 const { chromium } = require('playwright');
 const path = require('path');
@@ -24,7 +25,8 @@ const path = require('path');
     const ad = el => (el.dataset.soru || el.className.baseVal || el.className || el.tagName) + ' "' + (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 26) + '"';
     const yaz = k => `${k.x0.toFixed(1)}–${k.x1.toFixed(1)} × ${k.y0.toFixed(1)}–${k.y1.toFixed(1)} mm`;
     document.querySelectorAll('.sayfa').forEach((s, i) => {
-      const e = `s${i + 1}: `, W = 210, H = 297;
+      const no = ((s.querySelector('footer.alt .no b') || {}).textContent || String(i + 1)).trim(), kim = (s.className.match(/\bs(\d+)\b/) || [])[1];
+      const e = `s.${no}${kim && kim !== no ? ` (kimlik ${kim})` : ''}: `, W = 210, H = 297;
       const kart = [...s.querySelectorAll('.kart,.tuzak,.hb,.hazine,.tl-serit,.tl-say')].filter(x => x.getBoundingClientRect().width);
       for (let a = 0; a < kart.length; a++) for (let b = a + 1; b < kart.length; b++) {
         if (kart[a].contains(kart[b]) || kart[b].contains(kart[a])) continue;
@@ -57,13 +59,12 @@ const path = require('path');
       const skor = s.querySelector('.kose-ic.talim'), son = [...s.querySelectorAll('.ic.talim > .tl-basamak')].pop();
       if (skor && son) {
         const a = kutu(son, s), b = kutu(skor, s);
-        bilgi.push(e + `talim satırları ${a.y1.toFixed(1)} mm'de bitiyor, skor şeridi ${b.y0.toFixed(1)} mm'de başlıyor`);
-        if (a.y1 > b.y0 - .8) out.push(e + 'talim satırları skor şeridine biniyor');
-        
+        if (a.y1 > b.y0 - .8) out.push(e + `talim satırları skor şeridine ${(a.y1 - b.y0 + .8).toFixed(1)} mm biniyor: soruları kısalt ya da resmi küçült`);
+        else bilgi.push(`BİLGİ  ${e}talim sorularının altında ${(b.y0 - a.y1).toFixed(1)} mm yer var`);
       }
       s.querySelectorAll('.tl-ters').forEach(q => {
         const k = kutu(q.closest('.kart'), s), rb = kutu(q.parentNode.querySelector('.tl-rb'), s);
-        q.querySelectorAll('p').forEach(x => { const c = kutu(x, s); if (c.x0 < k.x0 + .8 || c.x1 > k.x1 - .8 || c.y0 < rb.y1 - .2 || c.y1 > k.y1 - .4) out.push(e + `neden kutusundan taşıyor: ${ad(x)} ${yaz(c)}`); });
+        q.querySelectorAll('p').forEach(x => { const c = kutu(x, s); if (c.x0 < k.x0 + .8 || c.x1 > k.x1 - .8 || c.y0 < rb.y1 - .2 || c.y1 > k.y1 - .4) out.push(e + `neden kutusundan taşıyor: ${ad(x)} ${yaz(c)}; nedenleri kısalt (iki sütunda 7'şer satır, satır yaklaşık 45 karakter)`); });
       });
       s.querySelectorAll('.tl-ogeler > div').forEach(d => {
         const b = d.querySelector('b'), g = d.querySelector('.tl-resim svg'); if (!b || !g) return;
