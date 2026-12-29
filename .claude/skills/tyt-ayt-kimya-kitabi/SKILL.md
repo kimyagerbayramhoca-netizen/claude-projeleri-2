@@ -1,7 +1,7 @@
 ---
 name: tyt-ayt-kimya-kitabi
 description: >-
-  TYT ve AYT kimya konu anlatımı kitabı, fasikülü ya da tek konu hazırlar ve matbaaya hazır PDF çıkarır. Konu anlatımını, akıl haritası biçiminde konu özetlerini (dolu ve öğrencinin dolduracağı boşluklu hâli), çözümlü örnekleri ve testleri planlar; PDF'i CMYK'ya çevirir, taşma, kesim, font, çözünürlük ve mürekkep ön kontrolü yapar, sırt ve forma hesaplar, kapak yaprağı üretir. Kullanıcı TYT, AYT, YKS, kimya kitabı, konu anlatımı, fasikül, konu özeti, akıl haritası, kavram haritası, matbaa, baskıya hazır, CMYK, PDF/X, kapak, sırt, forma, künye ya da ISBN dediğinde; "bu üniteyi bastıracağım", "özetini harita yap", "matbaa bu dosyayı kabul eder mi" gibi isteklerde skill'in adını anmasa da bunu kullan.
+  TYT, AYT, 9 ve 10. sınıf kimya konu anlatımı kitabı (Kimya Rotası), fasikülü ya da tek konu hazırlar ve matbaaya hazır PDF çıkarır: konu anlatımı, akıl haritası özeti (dolu ve boşluklu), Talim (karşı sayfa alıştırması), süreli mini sınav, çıkmış soru sayımı (Sınav Radarı), gözlükle bakılan 3B sayfası, kesilen mol ve element çarkı; öğretmen ve siyah beyaz nüsha, CMYK çevrimi, baskı ön kontrolü, sırt, forma, kapak. Kullanıcı TYT, AYT, YKS, kimya kitabı, Kimya Rotası, konu anlatımı, fasikül, konu özeti, akıl haritası, deneme, mini sınav, çıkmış soru, 3B gözlük, çark, matbaa, CMYK, PDF/X, kapak, sırt, forma, künye ya da ISBN dediğinde; "bu üniteyi bastıracağım", "özetini harita yap", "bu konudan kaç soru çıktı", "matbaa bu dosyayı kabul eder mi" gibi isteklerde skill'in adını anmasa da bunu kullan.
 ---
 
 # TYT / AYT kimya kitabı
@@ -10,7 +10,11 @@ Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kad
 
 `$S` bu skill'in klasörüdür. Komutlar depo kökünde çalıştırılır. Sayfa, harita ve kapak yazı tipleri `$S/fontlar` içindedir.
 
-**Kitabın kendisi başka daldadır:** 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 540 MB, ana dalla ortak geçmişi yok, birleştirilmez). `kitap/` ile başlayan bir yol gerekiyorsa o dalı ayrı bir klasöre `git worktree add --no-checkout` ve seyrek çekimle (sparse-checkout) aç; yalnız gereken üniteyi al.
+**Kitabın kendisi başka daldadır:** 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 540 MB, ana dalla ortak geçmişi yok, birleştirilmez). `kitap/` ile başlayan bir yol gerekiyorsa o dalı bu depoya çekme; betik yalnız gereken üniteyi ayrı bir klasöre birkaç saniyede açar:
+
+```bash
+bash $S/scripts/kitap_dali.sh <klasör> 9-sinif-yerel/04-periyodik-tablo
+```
 
 ## Hangi dosya ne zaman okunur
 
@@ -18,7 +22,8 @@ Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kad
 |---|---|
 | Konu seçimi, ünite planı, eksik konular | `references/kapsam.md` |
 | Sayfa düzeni, konu akışı | `references/sayfa-tarifleri.md` |
-| Karşı sayfa alıştırması (Talim), 3B sayfası, çark, çıkmış soru sayımı, mini sınav | `references/bes-yenilik.md` |
+| Talim (karşı sayfa alıştırması), 3B sayfası, çark, Sınav Radarı, mini sınav: ekleme, kurallar, denetim | `references/bes-yenilik.md` |
+| Hangi konudan kaç soru çıktı, yeni yılın kitapçığını sayıma ekleme | `references/cikmis-sorular.md` |
 | Akıl haritası, öteki görseller | `references/gorsel-ve-akil-haritasi.md` |
 | Soru ve çözüm yazımı | `references/soru-yazimi.md` |
 | CMYK, taşma, matbaaya teslim | `references/baski.md` |
@@ -59,14 +64,16 @@ Kullanıcı yalnız örnek istediyse yalnız örneği yap.
 4. **Akıl haritası özeti.** Her konunun sonuna bir harita (aşağıda).
 5. **Sorular.** `soru-yazimi.md` kuralları. Her sorunun çözümünü ve çeldirici nedenini yaz.
 6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Yeni sayfanın yanına küçük bir `dogrula.py` koy: sayfanın HTML'sini okusun, her sayıyı hesaplasın, çizimdeki adetleri saysın, denetlenmeyen sayı kalırsa hata versin. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
-7. **PDF.** `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --ogretmen --fotokopi --baski` öğretmen, siyah beyaz ve taşmalı, kesim izli nüshaları verir.
-8. **Baskıya hazırlama ve ön kontrol** (aşağıda).
+7. **PDF ve ön kontrol.** `bash $S/scripts/nushalar.sh <ünite klasörü> <hedef klasör>` öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshalarını kurar; taşma, üst üste binme, hesap ve baskı ön kontrolünü çalıştırır. Kusur varsa çıkış kodu 2 olur ve satırını yazar.
+8. **Kapak, sırt, forma** (aşağıda, "Baskı zinciri").
 9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Bilim, öğrencinin yanlış anlayacağı ifade, Türkçe ve çizim ayrı ayrı sorulur; betikler bunları göremez. Büyük görseller bağlamı doldurur.
 10. **Teslim.** Dosyaları gönder; ne denendiğini ve ne denenmediğini açıkça söyle.
 
 ## Konu anlatımı sayfası
 
-**Varsayılan tasarım Kimya Rotası'dır** (yöresel tur, karakterler, akçe, köşeyi katla). Kullanıcı sade tasarımı geri çevirdi. Yeni TYT ya da AYT sayfası kitap dalının çalışma kopyasında, hazır üniteden başlayarak yapılır: `uretec/sablon.html` + `meta.json` + `kur.py`, ortak kod `kitap/yerel-ortak/`. Her durak iki sayfadır: solda anlatım, sağda Talim (`references/bes-yenilik.md`, kod `$S/kitap-eki/`).
+**Varsayılan tasarım Kimya Rotası'dır** (yöresel tur, karakterler, akçe, köşeyi katla). Kullanıcı sade tasarımı geri çevirdi. Yeni TYT ya da AYT sayfası kitap dalının çalışma kopyasında, hazır üniteden başlayarak yapılır: `uretec/sablon.html` + `meta.json` + `kur.py`, ortak kod `kitap/yerel-ortak/`. Her durak iki sayfadır: solda anlatım, sağda Talim.
+
+**Ek sayfalar** bütün kitaplarda ortaktır, kodu `$S/kitap-eki/` içindedir: Talim (her durak), 3B sayfası (ünitede bir), Sınav Radarı kutusu (gerçek sayım), mini sınav (ünite sonu), çark yaprağı (kitap sonu). Nasıl eklendiği ve soru kuralları `references/bes-yenilik.md` içinde. Hazır 11 üniteye eklemek ayrı onay ister.
 
 **Sade sayfa** yalnız kullanıcı isterse (Kimya Rotası dışındaki fasikül, tek yapraklık ders notu):
 

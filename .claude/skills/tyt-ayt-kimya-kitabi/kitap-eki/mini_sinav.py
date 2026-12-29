@@ -173,6 +173,11 @@ def bagla(u, zengin=None):
 
 
 # ------------------------------------------------------------------ denetim
+def _metin(s):
+    """Sorunun öğrencinin gördüğü metni: kök, yargılar, şıklar (nedenler ve çözüm hariç)."""
+    return " ".join([s["soru"], s.get("son", "")] + [y["metin"] for y in s.get("yargilar", [])] + [x.get("metin", "") for x in s["siklar"].values()])
+
+
 def denetle(dogrula_dosyasi, html=None):
     """Mini sınavı denetler; dogrula_ortak.kontrol satırları yazar."""
     from dogrula_ortak import yakin, kontrol, isaretli_dogrular
@@ -215,6 +220,14 @@ def denetle(dogrula_dosyasi, html=None):
     hepsi = [r for r in radar.VERI["sorular"] if r["sinav"] == sinav]
     oran = sum(r["yargi"] for r in hepsi) / len(hepsi) * len(sor)
     kontrol(f"{t}: {y} yargılı soru; {sinav} oranı {oran:.1f} (bir fazla ya da eksik olabilir)", math.floor(oran) - 1 <= y <= math.ceil(oran) + 1)
+    metin = {s["no"]: _metin(s) for s in sor}
+    eksik = [n for n, m in metin.items() if re.search("normal şart", m, re.I) and re.search(r"\bL\b|hacim|hacmi", m) and "ideal" not in m]
+    kontrol(f"{t}: normal şartlarda gaz hacmi soran soruda ideal gaz notu var {eksik or ''}", not eksik)
+    kisa = [n for n, m in metin.items() if "N_A" in m and "Avogadro" not in m]
+    kontrol(f"{t}: N_A yazan soru “Avogadro sayısı”nı da yazıyor {kisa or ''}", not kisa)
+    ezber = {s["no"] for s in sor if "22.4" in json.dumps(s, ensure_ascii=False) and "22,4 L" not in metin[s["no"]]}   # 22,4 L’yi ezbere isteyenler
+    veren = [n for n, m in metin.items() if "22,4 L" in m and ezber - {n}]
+    kontrol(f"{t}: 22,4 L’yi başka bir sorunun metni ele vermiyor {veren or ''}", not veren)
     if v.get("kod"):
         kontrol(f"{t}: radar kodu {v['kod']}, {sinav} konusu", radar.sinav(radar.kodlar(v["kod"])[0]) == sinav)
     if html:

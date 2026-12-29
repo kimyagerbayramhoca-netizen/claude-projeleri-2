@@ -143,7 +143,7 @@ _ISLEM = re.compile(rf"{_SAY}(?: [·+−÷=] {_SAY})+(?: (?:mol|g|L|mL|tane)\b)?
 _BIRIM = re.compile(r"(\d) (?=(?:mol|g|L|mL|cm|tane|atom|atm|akçe|kat)\b|°C)")
 
 
-_SABIT = re.compile(r"\b([A-Z][a-z]?|N<sub>A</sub>) = (?=\d)")
+_SABIT = re.compile(r"\b([A-Z][a-z]?|N<sub>A</sub>|sayısı) = (?=\d)")
 
 
 def bagla_birim(metin):
