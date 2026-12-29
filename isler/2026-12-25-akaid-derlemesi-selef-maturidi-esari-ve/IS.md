@@ -9,7 +9,7 @@ etiketler: kitap,akaid,tercume,belge
 # Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 
 ## Amaç
-Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, iki ciltlik bir kitap: birinci cilt mezhepler tarihi, ikinci cilt akaid. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk üç sayfası hazır.**
+Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, iki ciltlik bir kitap: birinci cilt mezhepler tarihi, ikinci cilt akaid. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk beş sayfası hazır.**
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
@@ -39,8 +39,10 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Sol sayfanın üst bilgisi cilt adı ("Mezhepler Tarihi"), sağ sayfanınki bölüm adıdır.
 - **1. cildin bölümleri** kısa bir açılış sözüyle başlar (`::: soz`): Arapçası anlam satırlarına bölünür, her satırın tercümesi altta aynı sırada durur. Bölümün akıl haritası ikinci sayfadadır. Tablo ve harita sayfayı bölmez; bir sayfada en çok bir büyük öge bulunur. Karşılıklı sayfalar (2–3, 4–5 …) birlikte düşünülür.
 - **Soru başlıkları:** haritadaki her soru bölümde aynı numarayla ara başlık olur (`## 1. Mezhep Nedir?`). Numara baskıda haritadaki siyah daireyle, Word ve e-kitapta düz "1." olarak çıkar; bunu `dizgi.py` yapar. Ana başlıkta ve `##` başlıkta her kelime büyük harfle başlar, `###` başlık ve harita maddeleri cümle gibi yazılır.
-- **Kısa Arapça alıntı** (en çok dört satır) anlam satırlarına bölünür; `kitap.md`'de satırlar arasına boş satır konur. Uzun alıntı düz akar.
+- **Kısa Arapça alıntı** (en çok dört satır) anlam satırlarına bölünür; `kitap.md`'de satırlar arasına boş satır konur. Uzun alıntı düz akar. Satır içindeki harekeli Arapça kelime üst satıra değiyorsa kendi satırına alınır (`::: ortala`; yan yana iki kelime de böyle dizilir, büyük basılır).
 - Âlim ilk anışta mezhebiyle ya da ilmiyle tanıtılır ("Mâlikî âlimi Hattâb"), vefat tarihi yanına yazılır.
+- Kuralı koyan âlimin adı metinde söylenir; kural kitabın kendi hükmü gibi yazılmaz. Tablo yalnız örnek veriyorsa altında bu yazılır, ne kadar yaygın olduğu ileri sürülmez.
+- Mezhep ya da fırka örnekleri tek taraftan seçilmez; bir sayfa bir mezhepten örnekle bitiyorsa yanına öbüründen de örnek konur.
 - **Fırka adını kimin koyduğu söylenir.** Muhalifin verdiği ad, o topluluğun kendi adıymış gibi yazılmaz. "Ehl-i sünnet" sözünün geniş, dar ya da hadisçilere mahsus anlamından hangisinin kastedildiği her yerde belli olur.
 - Yazım: ق ve غ harfinden sonraki uzun a `ā` ile yazılır (*Makālât*, *Tabakāt*, *el-İntikā*, Kādî); ك harfinden sonraki `â` kalır (zekât, inkâr, kâfir).
 - Kitap dosyaları depoya konmaz, kullanıcıya doğrudan gönderilir.
@@ -49,12 +51,13 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Tabloda Arapça satırlar üst üste biniyor; Arapça ibare tabloya değil, listeye satır içi konur.
 - Üretim: `python3 dizgi.py <islami-kitap>/scripts/kitap.py yap kitap.md --bicim pdf`. Yanında `ek.css`, `izahdn.py` ve `dizgi_yama.py` bulunur (hepsi Drive'daki iş klasöründe). 1. cildin kendi klasörü vardır (Drive'da `Cilt 1 - Mezhepler Tarihi`); orada `./yap.sh <ad>` dizer ve sayfaları resme çevirir.
 - Arapça, kaynağıyla `harfkars.py kitap.txt kaynak.txt` ile harf harf karşılaştırılır (hareke ve noktalama sayılmaz).
-- Kısa söz kutuları sayfa sonunda bölünebilir. "(ö. 37/657)", "s. 272", "Hz. Peygamber", "124. âyet" satır sonunda bölünmez.
+- Kısa söz kutuları sayfa sonunda bölünebilir. "(ö. 37/657)", "s. 272", "Hz. Peygamber", "124. âyet", "Ehl-i sünnet"teki "Ehl-i", sayfa aralığı ("194–195"), cilt ile sayfa ("III, 527") ve "(r.anhümâ)" satır sonunda bölünmez; bunu `dizgi_yama.py` yapar. Tablo hücresinde tarih bölünmez boşlukla yazılır, Lügatçe terimi `{lugat:terim\|tanım}` biçimindedir.
+- Kaynak defteri her parçadan sonra `python3 defterde.py kaynak-defteri.yaml` ile sınanır: her Arapça alıntı linkindeki Şâmile sayfasında aranır, basılı sayfa numarası da karşılaştırılır. Tek sayfayı okumak için `smsayfa.py kitap/sayfa` (ikisi de Drive'da).
 - Her dizgiden sonra `python3 -I kayipnot.py cikti.pdf` çalıştırılır. WeasyPrint 70 sayfa sonunda bir dipnotu hiç basmayabiliyor; `dizgi_yama.py` bunu giderir, `kayipnot.py` sınar.
 - Bir söz nakille geliyorsa nakleden metinde de söylenir (örnek: Teftâzânî'nin sözü, Remlî'nin naklinden).
 - Olmayan ihtilaf varmış gibi gösterilmez (bkz. Sübkî satırı).
 - Özet cümlesinde ve tabloda kaynağın kaydı düşürülmez (şart, "umarım", "belki", "yakîn ve tasdik"). İmanın denetiminde en çok çıkan hata buydu.
-- Her konu bitince metni yazmamış bir denetçi kaynaklarla karşılaştırır; bulgular kaynak sayfasından doğrulanıp işlenir, konu ondan sonra gönderilir.
+- Her konu (1. ciltte her ara başlık) bitince metni yazmamış bir denetçi kaynaklarla karşılaştırır; bulgular kaynak sayfasından doğrulanıp işlenir, konu ondan sonra gönderilir.
 - Bir müellifin görüşü yazılmadan önce Şâmile'de olmayan ana kitabı da aranır (örnek: *el-Lüma'*).
 - Arapçadaki tazim sözü Türkçede düşmez: `تعالى` "Allah Teâlâ", `سبحانه` "Allah Sübhânehû", `عز وجل` `{cc}`.
 - Lügat tanımı bir isimle ya da "-ma/-me" ile biter, içine iki nokta konmaz.
@@ -83,8 +86,8 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
   - Ehl-i sünnet: 12 selef, ehl-i hadis ve dört imam · 13 Mâtürîdîlik · 14 Eş'arîlik · 15 Ehl-i sünnet'in birleştiği esaslar · 16 Mâtürîdî–Eş'arî farkları (on üç mesele, hangi konuda ele alındığı)
   - Sonda "kim, hangi soruda, nerede durur" haritası
 - **1. cilt, 1. bölümün kaynakları** (Arapça metinler Drive'da `bolum1-kaynaklar.md`, sayfa planı `bolum1-plan.md`):
-  - Mezhep: Zebîdî, *Tâcü'l-arûs*, II, 450 (7030/969) · Feyyûmî, *el-Misbâh*, I, 210–211 (12145/1069) · Hattâb, *Mevâhibü'l-celîl*, I, 24 (569/23) · Hamevî, *Gamzü uyûni'l-besâir*, I, 30 (21588/22) · Karâfî, *el-İhkâm*, 192 ve 194–195 (14218/191, 193–194) · Heytemî, *Tuhfetü'l-muhtâc*, I, 38 (9059/39) · Büceyrimî, *Tuhfetü'l-habîb*, I, 51 (21599/47; izah için) · itikadda kullanımı: Lâlekâî, I, 197 (9200/349) · Sübkî, *Muîdü'n-niam*, 62 (16728/60)
-  - Fırka: İbn Fâris, *Mekāyîsü'l-luga*, IV, 493–494 (21710/2033–2034) · Zebîdî, XXVI, 290 (7030/13946) · sayım ölçüsü ve dört kaide: Şehristânî, I, 11–14 (11812/9–12) · İbn Hazm'ın beş fırkası ve umdeleri: *el-Fasl*, II, 88–90 (6521/245–247)
+  - Mezhep: Zebîdî, *Tâcü'l-arûs*, II, 450 (7030/969) · Feyyûmî, *el-Misbâh*, I, 210–211 (12145/1069) · Hattâb, *Mevâhibü'l-celîl*, I, 24 (569/23) · Hamevî, *Gamzü uyûni'l-besâir*, I, 30 (21588/22) · Karâfî, *el-İhkâm*, 192 ve 194–195 (14218/191, 193–194) · Heytemî, *Tuhfetü'l-muhtâc*, I, 38 (9059/39) · Büceyrimî, *Tuhfetü'l-habîb*, I, 51 (21599/47; izah için) · itikadda kullanımı: İbn Sîde, *el-Muhkem*, IV, 295 (9757/1916) · Lâlekâî, I, 197–198, nr. 321 (9200/349) · Sübkî, *Muîdü'n-niam*, 62 (16728/60) · bir âlim iki mezhep: Hatîb, *Târîhu Bağdâd*, XII, 414 (736/6945); tablodaki dokuz âlimin kaynakları kaynak defterinde
+  - Fırka: Râgıb, *el-Müfredât*, 632–634 (23636/614–616) · Cevherî, *es-Sıhâh*, IV, 1541–1542 (23235/3047–3050) · Taberî (Türkî neşri), XII, 83 ve V, 648, 663 (7798/8156, 3765, 3780) · İbn Fâris, *Mekāyîsü'l-luga*, IV, 493–494 (21710/2033–2034) · Zebîdî, XXVI, 290 (7030/13946) · fırkayı ne fırka yapar: Şehristânî, I, 13 (11812/11), Şâtıbî, III, 139 (36558/1103), Bağdâdî, 7 ve 19 (6520/6, 18) · sayım ölçüsü ve dört kaide: Şehristânî, I, 11–14 (11812/9–12) · İbn Hazm'ın beş fırkası ve umdeleri: *el-Fasl*, II, 88–90 (6521/245–247)
   - Ehl-i kıble: Buhârî, Salât, nr. 391 (1681/665; bâb numarası basılıdan doğrulanacak) · Tahâvî, 150 ve 152 (574/136, 138)
   - Kim ümmetten sayılır: Bağdâdî, *el-Fark*, 8–11 (6520/7–10); Ehl-i sünnet'in sekiz sınıfı 302–303 (6520/300–301; ilk üçü bu neşirde düşmüş) · Eş'arî'nin son sözü, *Siyer*, XV, 88 (10906/9359)
   - Bid'at, sünnet, cemâat: Şâtıbî, *el-İ'tisâm*, I, 47 (36558/155) ve III, 209–217 (36558/1173–1181) · İbn Receb, *Câmiu'l-ulûm*, II, 120 (4268/637)
@@ -169,6 +172,9 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Haritalar kitabın yazı tipiyle, ince siyah çizgiyle çizilir; baskıya vektör olarak girer | Claude: imandaki kalın siyah harita gövde yazısına ağır kalıyordu; vektör çizgi baskıda tırtıklanmaz |
 | 2026-12-29 | Önce 1. cilt, sayfa sayfa; 1. bölüm bitince durulup baştan sona okunur | Claude önerdi, kullanıcı: "Devam et 1.cildi aşama aşama işle" |
 | 2026-12-29 | Haritadaki numara ara başlıkta da basılır; kısa Arapça alıntı anlam satırlarıyla dizilir | Claude: okuyucu haritadan başlığa numarayla geçer; Arapça satır anlamın ortasında bölünmez |
+| 2026-12-29 | 4. sayfada dokuz âlimlik çapraz tablo (fıkıh × itikad); sütun adı "Ehl-i hadis", Lügatçe "Eserî de denir" der | Claude: "Hanefî" ya da "Şâfiî" sözünün itikadı göstermediği tek bakışta görülür; tablodaki âlimlerin kendi kullandığı ad "ehl-i hadis"tir |
+| 2026-12-29 | Fırka kelimesi önce sözlük ve Kur'ân'la açıklanır: topluluğu gösterir, hükmü bildirmez; yasaklanan furkadır (ayrılık) | Claude: okuyucu "fırka"yı baştan "sapkın topluluk" diye okumasın; terim kullanımı 6. sayfada |
+| 2026-12-29 | Tevbe 9/122'nin yalnız ilk yarısı konur, meal "…" ile biter | Claude: kimin öğreneceğinde tefsirciler ayrılır; kelimeyi göstermek için gerekmez, izahta ele alınır |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -199,6 +205,9 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | 1. cildin ilk bölümü için otuza yakın eserin ilgili yerleri Şâmile'de okundu, bölüm 21 sayfa olarak planlandı. İlk sayfa (açılış) yazıldı, dizildi, Arapçası kaynağıyla harf harf karşılaştırıldı ve gönderildi | ana oturum |
 | 2026-12-29 | 1. cildin 2. sayfası bitti: kısa giriş ve beş soruluk akıl haritası (beş soru, on dokuz madde; her maddenin kaynağı plan dosyasında). Baskı, Word ve telefon görüntüsüne bakıldı. Plan iki cilde çevrildi, yeni plan haritası gönderildi | ana oturum |
 | 2026-12-29 | 1. cildin 3. sayfası bitti: "Mezhep Nedir?" (sözlük anlamı, Hattâb'ın tarifi Arapçasıyla, Karâfî'nin iki örneği, kavram kutusu; altı kaynak). Sayfaya sığması için metin kısaltıldı. 2. sayfadaki haritanın soruları başlıklarla aynı harf düzenine getirildi. Baskı, Word ve telefon görüntüsüne bakıldı; ortak dizgi betiği iman kitabında denendi, 44 sayfada fark yok | ana oturum |
+| 2026-12-29 | 1. cildin 4. sayfası bitti: itikadda mezhep, Hatîb'in Kādî Abdülcebbâr hakkındaki sözü ve dokuz âlimlik çapraz tablo (on bir kaynak) | ana oturum |
+| 2026-12-29 | 1. başlığın (s. 3–4) bağımsız denetimi: yanlış bilgi ya da yanlış nispet yok, 14 öneri. Her öneri kaynağından okunup işlendi (Karâfî'nin kuralı ona nispet edildi, vitir örneği düzeltildi, ictihad tanımına zan kaydı girdi, tablonun yalnız örnek olduğu söylendi, son paragrafa ikinci mezhepten örnek eklendi) | denetim ayrı ajan, düzeltme ana oturum |
+| 2026-12-29 | 1. cildin 5. sayfası bitti: "Fırka Nedir, Nasıl Sayılır?" (sözlük anlamı, Tevbe 9/122, yasaklanan parçalanma, fırka ile furka). Kaynak defterindeki bütün alıntılar Şâmile sayfalarıyla makineyle karşılaştırıldı, uymayan yok; baskı, Word ve telefon görüntüsüne bakıldı. 4. ve 5. sayfa birlikte gönderildi | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -232,6 +241,7 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [ ] 4 Dil ve üslup okuması (`klasik-tercume/references/turkce-sinamasi.md`'ye göre)
 - [ ] 5 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
 - [ ] 6 Hoca okuması
+- [ ] İman yeniden dizilirken 1. cildin yenilikleri alınır: künyede `alt_baslik: "İkinci Cilt: Akaid"`, yeni `dizgi.py` ve `dizgi_yama.py`, kısa Arapça alıntının anlam satırları; Kaynakça'da Sübkî'nin künyesi "(2. baskı, Kahire: Dâru Hecer, 1413)"
 
 İmanın izahları (her turda biri; ilki örnektir, kalanı ikinci ciltte sırası gelince ya da kullanıcı isterse daha önce yazılır):
 - [x] 1 İman nedir? — "Beş Delil, İki Okuyuş"
@@ -249,12 +259,13 @@ Numuneyi yayınevi ölçüsüne getirme:
   - [x] s. 1 Açılış: Eş'arî'nin sözü
   - [x] s. 2 Önce kelimeler: beş soruluk akıl haritası
   - [x] s. 3 Mezhep: gidilen yol, fıkıhtaki terim
-  - [ ] s. 4 Mezhep itikadda; bir kişi iki mezhep (tablo) **(sıradaki parça)**
-  - [ ] s. 5 Fırka: sözlükte ve Kur'ân'da
-  - [ ] s. 6 Görüş mezheptir, topluluk fırkadır
+  - [x] s. 4 Mezhep itikadda; bir âlim iki mezhep (tablo)
+  - [x] 1. başlığın (s. 3–4) bağımsız denetimi
+  - [x] s. 5 Fırka: sözlükte ve Kur'ân'da
+  - [ ] s. 6 Görüş mezheptir, topluluk fırkadır **(sıradaki parça)**
   - [ ] s. 7 Fırkaları doğuran dört ana soru (tablo)
   - [ ] s. 8 Aynı fırkalar, üç sayım (tablo: Eş'arî, İbn Hazm, Şehristânî)
-  - [ ] s. 9 Milel, nihal, makālât
+  - [ ] s. 9 Milel, nihal, makālât; ardından 2. başlığın (s. 5–9) bağımsız denetimi
   - [ ] s. 10 Ehl-i kıble: kim bu ümmetten sayılır
   - [ ] s. 11 Bid'at ve bid'at ehli
   - [ ] s. 12 Sünnet ve cemâat (tablo: cemâatin beş anlamı)
