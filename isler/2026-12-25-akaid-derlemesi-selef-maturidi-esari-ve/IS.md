@@ -2,7 +2,7 @@
 baslik: Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 durum: aktif
 baslangic: 2026-12-25
-guncelleme: 2026-12-26
+guncelleme: 2026-12-29
 etiketler: kitap,akaid,tercume,belge
 ---
 
@@ -50,6 +50,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Eser adları transkripsiyonla yazılır (*el-Îmân*, *Kitâbü't-Tevhîd*), metindeki yaygın kelimeler Türkçe yazımıyla (iman, tevhid, akaid).
 - "Claude'un yorumu" kalır, gerekçesiyle tercih eder, nakilden ayrı durur.
 - Uzman onayı olmadan TASLAK işareti kaldırılmaz, kitap basılmaz.
+- Yazı tipi: Türkçe "Kitap Serif" (Source Serif 4'e ḳ harfi eklenmiş hâli), 10 punto, satır aralığı 1,5; Arapça "Scheherazade New"; âyetler KFGQPC Hafs. İkisi de açık lisanslı (OFL). Dosyalar Drive'daki iş klasöründe `yazitipi.zip`; yeni makinede önce `python3 kur.py` çalıştırılır. Ayarlar `kitap.md` künyesinde ve `ek.css`'te.
 
 ## Bağlam ve kaynaklar
 Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
@@ -114,6 +115,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-26 | Kitap yayınevi ölçüsünde hazırlanır; dil, uzunluk ve yorum kararları buna göre verilir | Kullanıcı: "Bu profesyonel bir kitap olacak ona göre haraket et" |
 | 2026-12-26 | Bu işin PR'ları sorulmadan birleştirilir | Kullanıcı: "Birleştir ve daha sorma sen yap" |
 | 2026-12-26 | İman konusu durmadan tamamlanıp topluca gösterilir | Kullanıcı: "Herşeyi görmek istiyorum ona göre değerlendirelim" |
+| 2026-12-29 | Türkçe yazı Source Serif 4, Arapça yazı Scheherazade New | Kullanıcı dört örnekten seçti: "Arapça için 2 Latince yazı olarak 4 kullan" |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -131,6 +133,8 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-26 | Bağımsız denetim: 23 bulgu; doğrulanıp metne işlendi (en önemlisi Eş'arî'nin *el-Lüma'*daki tarifi) | Opus denetimi, düzeltme ana oturum |
 | 2026-12-26 | İman konusunun tamamı (32 sayfa, kaynakça ve lügatçe) kullanıcıya gönderildi | ana oturum |
 | 2026-12-26 | Aslı görülmeyen kitaplar basılı nüshaların taramasından okundu; *el-Lüma'* sayfası düzeltildi, Cüveynî'nin "tasdik artmaz" görüşü ve Teftâzânî'nin mezhep kaydı eklendi; tereddüt dörtten üçe indi | ana oturum |
+| 2026-12-26 | Dört yazı tipi takımı aynı sayfada dizilip karşılaştırma gönderildi | ana oturum |
+| 2026-12-29 | Seçilen yazı tipleri kitaba işlendi; birbirine değen hareke satırları, satır başına düşen dipnot numarası ve son satırda tek kalan Arapça kelime düzeltildi (iman 36, toplam 44 sayfa) | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -154,10 +158,11 @@ Numune konu, iman:
 
 Numuneyi yayınevi ölçüsüne getirme:
 - [x] 1 Kaynaklar basılı nüshadan doğrulanır
-- [ ] 2 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar)
-- [ ] 3 Dil ve üslup okuması
-- [ ] 4 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
-- [ ] 5 Hoca okuması
+- [x] 2 Yazı tipi seçimi
+- [ ] 3 Boy ve sayfa düzeni (16 × 24 cm denemesi; sayfa sonunda kalan boşluklar; numarasından sonraki sayfaya kayan dipnotlar; Arapçası bir sayfada, tercümesi öbür sayfada kalan kutular)
+- [ ] 4 Dil ve üslup okuması
+- [ ] 5 Ön kısım: önsöz, kitabın usulü, kısaltmalar, yazım ve transkripsiyon
+- [ ] 6 Hoca okuması
 
 Ardından:
 - [ ] Mezhepler tarihi ve kalan on üç konu, aynı usulle
