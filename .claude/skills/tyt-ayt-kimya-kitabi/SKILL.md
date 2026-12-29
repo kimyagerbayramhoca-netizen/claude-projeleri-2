@@ -34,7 +34,7 @@ Depoda `CLAUDE.md` ve `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le
 
 | Bilgi | Varsayılan | Neden önemli |
 |---|---|---|
-| Sınav (TYT/AYT), yıl, program | TYT, o yılın ÖSYM kılavuzu | Konu listesi yıla göre değişir |
+| Sınav (TYT/AYT), yıl, program | TYT, o yılın MEB kazanım belgesi ve ÖSYM kılavuzu (adresler `kapsam.md` içinde) | Konu listesi yıla göre değişir |
 | Kitap boyu | 210×297 mm | Sonradan değişirse bütün sayfalar yeniden dizilir |
 | Kâğıt | Kuşe (`--kagit kuse`) | Renk profili ve mürekkep sınırı kâğıda bağlıdır |
 | Cilt | Tutkal, 16'lık forma | Sırt genişliğini ve boş sayfa sayısını belirler |
