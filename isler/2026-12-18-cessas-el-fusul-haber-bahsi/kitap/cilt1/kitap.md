@@ -18,6 +18,7 @@ acilis_sayfasi: evet
 acilis_yeri: ilk
 besmele_sayfasi: evet
 icindekiler: evet
+icindekiler_konular: evet   # her konunun Türkçe başlığı İçindekiler'de (kullanıcı onayı, 2026-12-29)
 paralel_sira: ar-tr   # sol sayfa Arapça, sağ sayfa Türkçe (kullanıcı isteği, 2026-12-24)
 
 # ── Ağır metin ──
@@ -45,7 +46,28 @@ yazim: diyanet
 saygi_bicimi: kisaltma
 
 # ── Dış kapak ──
-arka_kapak: "Hanefî usûl geleneğinin temel eserlerinden el-Fusûl fi'l-usûl'ün haber bahsi: haberin kısımları, tevâtür, haber-i vâhid ve rivayetin şartları. Sol sayfada Arapça asıl metin, karşısında Türkçe tercüme; her bölümün ardında akışı ve kilit kavramları açan bir izah."
+arka_kapak: "Hanefî usûl geleneğinin temel eserlerinden *el-Fusûl fi'l-usûl*'ün haber bahsi: haberin kısımları, tevâtür, haber-i vâhid ve rivayetin şartları. Sol sayfada Arapça asıl metin, karşısında Türkçe tercüme; her bölümün ardında akışı ve kilit kavramları açan bir izah."
+somiz: evet   # kâğıt ceket, kapak PDF'inin 2. sayfası (kullanıcı onayı, 2026-12-29)
+somiz_on_kulak: |
+  Bir haberin doğru olduğu ne zaman kesin olarak bilinir? Kaç kişinin haberi bilgi verir? Tek kişinin haberiyle dinî bir hüküm sabit olur mu?
+
+  Cessâs bu soruları, farklı görüşleri ve onların delillerini tek tek ele alarak cevaplar.
+
+  **Bu ciltte**
+
+  Haberler hakkındaki ihtilaflar
+
+  Haberlerin türleri, mertebeleri ve hükümleri
+
+  Âhâd haberlerin gerektirdiği şey
+
+  Âhâd haberlerin dinî konularda kabulü
+somiz_arka_kulak: |
+  **Ebû Bekir er-Râzî el-Cessâs**
+
+  Hanefî fakihi ve usûl âlimi. 305/917 yılında doğdu. Genç yaşta Bağdat'a geldi ve Ebü'l-Hasan el-Kerhî'den fıkıh okudu. Hocasından sonra Bağdat'ta Hanefîlerin önderi oldu. Zühd ve takvâsıyla tanındı; başkadılık kendisine iki defa teklif edildi, ikisinde de kabul etmedi. 370/981 yılında Bağdat'ta vefat etti.
+
+  Başlıca eserleri: *Ahkâmü'l-Kur'ân*, *el-Fusûl fi'l-usûl*, *Şerhu Muhtasari't-Tahâvî*, *Şerhu Muhtasari'l-Kerhî*.
 kapak_desen: sekizgen
 kapak_desen_alani: kenar
 kagit_gramaj: 70
