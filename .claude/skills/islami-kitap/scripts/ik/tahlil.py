@@ -7,6 +7,8 @@ Tercümeyi yapan da denetleyen de insandır (ya da Claude); bu modül yalnızca 
   2. Tercih ve şerh kalıpları (el-esah, fî'z-zâhir, kîle, fe-in kîle…): her biri anlamıyla listelenir.
   3. İktibas taraması: Arapçada Kur'ân'dan en az dört kelimelik bir parça var mı (gizli alıntılar).
   4. Tereddüt işaretleri: {tereddut:…} notları (baskıda görünmez) satır numarasıyla toplanır.
+  5. Mekanik karşılaştırma (karsilastir.py): salât, sayı, âyet yeri, hasr, olumsuzluk… Arapça ile Türkçede eşit mi;
+     belirsiz zamir ve çok uzun cümle var mı.
 
 Sözlükler: assets/sozluk/*.yaml (taslak; uzman onayı gerekir). Kitap klasöründeki sozluk.yaml
 aynı biçimde yazılır ve ortak sözlüğün önüne geçer: kullanıcının düzeltmeleri buraya işlenir.
@@ -178,23 +180,32 @@ class KuranDizini:
 
 # ---------------------------------------------------------------- tahlil
 
-def birimler(k):
-    """Tahlil birimleri: iki dilli kutularda paragraf çiftleri (sayılar eşitse), yoksa bütün kutu."""
+def ham_birimler(k):
+    """Tahlil birimleri, işaretleri duran ham metinle: iki dilli kutularda paragraf çiftleri (sayılar eşitse), yoksa
+    bütün kutu. Her birim: {"ad", "satir", "ar", "tr", "tur"}; tur "paralel" ya da kutunun adı (hadis, dua…)."""
     from .satir import duz
     for b in k.bloklar:
         if b["tur"] == "paralel":
-            ar, tr = b["ar"], [duz(p, k) for p in b["tr"]]
             ad = duz(b.get("tr_baslik") or "", k) or f"satır {b['satir']}"
-            if len(ar) == len(tr) and len(ar) > 1:
-                for i, (a, t) in enumerate(zip(ar, tr), 1):
-                    yield f"{ad} ¶{i}", b["satir"], a, t
+            ciftler = list(zip(b["ar"], b["tr"])) if len(b["ar"]) == len(b["tr"]) else []
+            if len(ciftler) > 1:
+                for i, (a, t) in enumerate(ciftler, 1):
+                    yield {"ad": f"{ad} ¶{i}", "satir": b["satir"], "ar": a, "tr": t, "tur": "paralel"}
             else:
-                yield ad, b["satir"], " ".join(ar), " ".join(tr)
+                yield {"ad": ad, "satir": b["satir"], "ar": " ".join(b["ar"]), "tr": " ".join(b["tr"]), "tur": "paralel"}
         elif b["tur"] == "kutu":
             ar = " ".join(o[1] for o in b["ogeler"] if o[0] == "ar" and isinstance(o[1], str))
-            tr = " ".join(duz(o[1], k) for o in b["ogeler"] if o[0] == "tr" and isinstance(o[1], str))
+            tr = " ".join(o[1] for o in b["ogeler"] if o[0] == "tr" and isinstance(o[1], str))
             if ar and tr:
-                yield duz(b.get("baslik") or "", k) or f"{b['kutu']} (satır {b['satir']})", b["satir"], ar, tr
+                ad = duz(b.get("baslik") or "", k) or f"{b['kutu']} (satır {b['satir']})"
+                yield {"ad": ad, "satir": b["satir"], "ar": ar, "tr": tr, "tur": b["kutu"]}
+
+
+def birimler(k):
+    """ham_birimler'in (ad, satır, Arapça, düz Türkçe) biçimi: terim ve iktibas taraması bunu kullanır."""
+    from .satir import duz
+    for b in ham_birimler(k):
+        yield b["ad"], b["satir"], b["ar"], duz(b["tr"], k)
 
 
 def tahlil(k, cevrimdisi=False):
@@ -226,6 +237,8 @@ def tahlil(k, cevrimdisi=False):
     sonuc["nispet"] = nispet_tara(k)
     ham = (k.kaynak_dosya.read_text(encoding="utf-8") if k.kaynak_dosya else "").splitlines()
     sonuc["tereddut"] = [(i, m.group(1).strip()) for i, s in enumerate(ham, 1) for m in TEREDDUT_RE.finditer(s)]
+    from .karsilastir import karsilastir  # karsilastir bu modülün araçlarını kullanır; döngü olmasın diye burada
+    sonuc["karsilastirma"] = karsilastir(k)
     return sonuc
 
 
@@ -351,7 +364,10 @@ def _kelime_sonu(c, son):
 
 
 def rapor_yaz(k, s, yol: Path):
+    from .karsilastir import rapor_satirlari
     from .veri import sure_adi
+    kars = s["karsilastirma"]
+    kesin = sum(1 for x in kars["bulgular"] if x[3] == "✗")
     t = [f"# Tahlil raporu: {k.meta['baslik']}", "",
          "Bu rapor tercümenin mekanik denetimidir; doğruluk hükmü vermez. Her ✗ ve ? satırını metne dönerek inceleyin, "
          "her tercih ifadesinin Türkçede ağırlığıyla (zayıf görüş, sahih görüş, fetvâ) karşılandığını görün, "
@@ -378,7 +394,8 @@ def rapor_yaz(k, s, yol: Path):
           f"- İktibas adayı: {ikt}",
           f"- Birden çok karşılıkla çevrilen terim: {len(tutarsiz)}",
           f"- Tereddüt işareti: {len(s['tereddut'])}",
-          f"- İzahta müellife nispet edilip Arapçada karşılığı bulunmayan terim: {len(s.get('nispet') or [])}", ""]
+          f"- İzahta müellife nispet edilip Arapçada karşılığı bulunmayan terim: {len(s.get('nispet') or [])}",
+          f"- Mekanik karşılaştırma: {kesin} sayılabilen fark (✗), {len(kars['bulgular']) - kesin} ipucu (?)", ""]
     if s.get("nispet"):
         t += ["## İzahta müellife nispet", "",
               f"Aşağıdaki terimler izahta {muellif_adi(k)}'ye nispet edilen bir cümlede geçiyor (\"Ne yapıyor?\", \"Akış\" ya da "
@@ -399,6 +416,7 @@ def rapor_yaz(k, s, yol: Path):
         for a, v in tutarsiz.items():
             t.append(f"- **{a}**: " + "; ".join(f"{kar} ({n} birim)" for kar, n in v.items()))
         t.append("")
+    t += rapor_satirlari(kars)
     t += ["## Birim birim", ""]
     for b in s["birimler"]:
         t += [f"### {b['ad']} (satır {b['satir']})", ""]
@@ -430,4 +448,5 @@ def rapor_yaz(k, s, yol: Path):
     yol.write_text("\n".join(t) + "\n", encoding="utf-8")
     return {"birim": len(s["birimler"]), "terim": sum(len(b["terimler"]) for b in s["birimler"]),
             "eksik": eksik, "tercih": tercih, "iktibas": ikt, "tutarsiz": len(tutarsiz), "tereddut": len(s["tereddut"]),
-            "nispet": len(s.get("nispet") or [])}
+            "nispet": len(s.get("nispet") or []), "kesin": kesin, "ipucu": len(kars["bulgular"]) - kesin,
+            "kaynak": kars["kaynak"]}

@@ -21,10 +21,10 @@ VARSAYILAN = {
     "tasma": 3, "kesim_isareti": True, "bolum_sag_sayfa": True,
     "dipnot_numara": "bolum", "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet", "okunus": False, "ayet_karekod": False,
     "saygi_bicimi": "kisaltma", "forma": 0, "dizin": None, "ust_baslik": True,
-    "arka_kapak": "", "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
+    "arka_kapak": "", "barkod_yeri": True, "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
     "kapak_desen": "yok", "kapak_desen_boyu": 16, "kapak_desen_koyuluk": 0.16, "kapak_desen_alani": "kenar",
     "acilis_sayfasi": True, "acilis_yeri": "ilk", "acilis_dosyasi": "",
-    "lugatce": True, "lugatce_baslik": "Lügatçe", "muellif_kisa": "", "uzman_onayi": "", "sozluk": "", "kitapcik_kagit": "a4", "kitapcik_deste": 0,
+    "lugatce": True, "lugatce_baslik": "Lügatçe", "paralel_sira": "tr-ar", "muellif_kisa": "", "uzman_onayi": "", "sozluk": "", "kitapcik_kagit": "a4", "kitapcik_deste": 0,
     "kagit_gramaj": 70, "kagit_hacim": 1.25, "sirt_ek": 0.0,
     "mukavva": 2.5, "katlama_payi": 15, "oluk": 7, "somiz": False, "somiz_kulak": 80,
 }
@@ -49,11 +49,18 @@ INLINE_AYET = re.compile(r"\{ayet:([^}|]+)(?:\|([^}]*))?\}")
 
 
 def arapca_mi(metin: str) -> bool:
+    """Harflerinin %60'ından çoğu Arapça olan paragraf Arapçadır (sağdan sola dizilir). Uzun Arapça alıntı taşıyan ama
+    Türkçe cümleyle başlayan paragraf (okuma dipnotu gibi) Arapça sayılmaz."""
     harfler = HARF.findall(metin)
     if not harfler:
         return False
-    ar = sum(1 for h in harfler if AR_HARF.match(h))
-    return ar / len(harfler) > 0.6
+    oran = sum(1 for h in harfler if AR_HARF.match(h)) / len(harfler)
+    if oran <= 0.6:
+        return False
+    if oran > 0.9:
+        return True
+    ilk = HARF.search(re.sub(r"\{[^}]*\}|\[[^\]]*\]", " ", metin))
+    return bool(ilk and AR_HARF.match(ilk.group(0)))
 
 
 def _deger(v):
@@ -234,6 +241,11 @@ def _lugat_topla(k: Kitap):
         if not anlam:
             k.hatalar.append(f"{{lugat:{kelime}}}: anlamı hiçbir yerde yazılmamış ({{lugat:{kelime}|anlamı}} biçiminde en az bir kez yazın)")
             del k.lugat[kelime]
+    gorulen = {}  # yalnız büyük/küçük harfle ayrılan maddeler Lügatçe'de iki kez çıkar
+    for kelime in k.lugat:
+        ilk = gorulen.setdefault(kelime.replace("İ", "i").replace("I", "ı").lower(), kelime)
+        if ilk != kelime:
+            k.uyarilar.append(f"Lügatçe: '{ilk}' ile '{kelime}' yalnız büyük/küçük harfle ayrılıyor; aynı kavramsa tek yazımda birleştirin")
     if k.meta.get("lugatce") is False:
         k.lugat = {}
 
@@ -246,7 +258,10 @@ def lugat_listesi(k: Kitap):
         ilk = buyuk_harf(kelime[:1]).replace("Â", "A").replace("Î", "İ").replace("Û", "U")
         if not out or out[-1][0] != ilk:
             out.append((ilk, []))
-        out[-1][1].append((kelime, k.lugat[kelime]))
+        # Madde başları tek biçimde: metinde cümle ortasında geçtiği için küçük yazılan kelime de sözlükte
+        # büyük harfle başlar ("kesbî" → "Kesbî"); "el-Fusûl" gibi harf-i tarifli adlar olduğu gibi kalır.
+        bas = kelime if re.match(r"\w{1,3}[-'’]\w", kelime) else buyuk_harf(kelime[:1]) + kelime[1:]
+        out[-1][1].append((bas, k.lugat[kelime]))
     return out
 
 

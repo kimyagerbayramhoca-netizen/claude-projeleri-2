@@ -340,6 +340,13 @@ def komut_tahlil(a):
     if say["nispet"]:
         print(f"  • izahta müellife nispet: {say['nispet']} terimin Arapçası açıklanan metinde yok; raporun "
               "'İzahta müellife nispet' bölümüne bakın")
+    if say["kesin"] or say["ipucu"]:
+        print(f"  • mekanik karşılaştırma: {say['kesin']} sayılabilen fark (✗), {say['ipucu']} ipucu (?); raporun "
+              "'Mekanik karşılaştırma' bölümüne bakın, bakılıp doğru bulunanı sozluk.yaml'a yazın")
+    if say["kaynak"]:
+        ky = say["kaynak"]
+        print(f"  {'✗' if ky['fark'] else '✓'} kitaptaki Arapça ile arapca-metin.md: {ky['kelime']} kelime, {ky['ayet']} âyet, "
+              + (f"{len(ky['fark'])} fark (raporda)" if ky["fark"] else "fark yok"))
     if say["eksik"] or say["tutarsiz"] or say["tereddut"]:
         print("  • Raporu okuyun: ✗ satırları ya düzeltin ya bilinçli tercihse kitap klasöründeki sozluk.yaml'a işleyin.")
     return 0

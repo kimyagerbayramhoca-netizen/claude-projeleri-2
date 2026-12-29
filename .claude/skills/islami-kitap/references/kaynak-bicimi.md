@@ -22,6 +22,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `baslik`, `alt_baslik` | Kitap adı ve alt başlık (iç kapak, üst başlık, dış kapak) |
 | `yazar`, `hazirlayan`, `cevirmen`, `editor`, `tashih`, `kapak_tasarim`, `sayfa_duzeni` | Künye sayfası katkı satırları |
 | `yayinevi`, `dizi`, `yayin_no`, `sertifika`, `matbaa`, `matbaa_sertifika`, `isbn`, `baski`, `sehir`, `yil`, `adres`, `iletisim` | Künye sayfası; `isbn` geçerliyse dış kapağa barkod çizilir |
+| `barkod_yeri` | ISBN boşken arka kapağa barkod için kesikli yer kutusu konsun mu (evet). Satılmayacak kitapta `hayır`: kutu hiç basılmaz |
 | `telif` | Telif metni; boşsa yayınevi/yazar adıyla standart metin yazılır |
 | `kunye_ek` | Künyeye eklenecek satır(lar): `- "Bandrol uygulamasına …"` |
 | `ithaf` | İthaf sayfası (sağ sayfa, italik, sağa yaslı) |
@@ -197,7 +198,7 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 | `{ayet:2:255}` | Âyetin tamamı, satır içinde ﴿ … ﴾, Mushaf hattıyla |
 | `{ayet:67:2@5-8}` | Âyetin 5-8. kelimeleri |
 | `{ayet:2:255\|اللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ}` | Elle verilen parça (Mushaf metninde var mı diye denetlenir) |
-| `{ar:بسم الله}` | Satır içi Arapça (Amiri) |
+| `{ar:بسم الله}` | Satır içi Arapça (Amiri). Düz yazılan Arapça da kendiliğinden tanınır; ibare, içindeki parantez, köşeli ayraç ve üç noktayla tek parça dizilir |
 | `{kuran:…}` | Atıfsız Kur'ân ibaresi (denetlenmez; mümkünse `{ayet:…}` kullan) |
 | `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
 | `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rama}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (r.anhümâ) (rh.a.) (c.c.) — biçimi künyeden |
@@ -224,6 +225,10 @@ Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik 
 ```
 
 SON KISIM'daki madde işaretsiz liste kaynakça biçiminde (asılı girinti) dizilir.
+
+**Tablo sayfa sonuna gelirse.** Beş satıra kadar olan tablo bölünmez, bütünüyle sonraki sayfaya geçer. Daha uzun tablo bölünebilir: Başlık satırı yeni sayfada yinelenir, hiçbir sayfada tek satır kalmaz. Kısa tutulabilen tabloyu beş satırda tutmak en temiz sonucu verir.
+
+**İç içe liste yazma.** Numaralı maddenin altında ikinci bir sıralama gerekiyorsa cümle içinde (a), (b), (c) diye ver; alt satıra girintili liste açma.
 
 **Kare kod** (tek başına satır): `[karekod https://quran.com/36 | Yâsîn sûresini dinleyin]` → ortalı kare kod ve altında açıklama. Ses kaydı, web sayfası, video için. EPUB'da tıklanabilir bağlantı, TXT'de adres olarak çıkar.
 
