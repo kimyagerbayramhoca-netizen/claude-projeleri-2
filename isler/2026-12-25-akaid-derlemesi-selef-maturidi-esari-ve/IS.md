@@ -9,7 +9,7 @@ etiketler: kitap,akaid,tercume,belge
 # Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 
 ## Amaç
-Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, iki ciltlik bir kitap: birinci cilt mezhepler tarihi, ikinci cilt akaid. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk iki sayfası hazır.**
+Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, iki ciltlik bir kitap: birinci cilt mezhepler tarihi, ikinci cilt akaid. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk üç sayfası hazır.**
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
@@ -38,6 +38,9 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Haritaya kaynaksız madde konmaz; her maddenin dayanağı bölümün plan dosyasında yazılıdır. Harita gövde yazısının altında kalmasın diye maddeleri en az 9,5 punto olur.
 - Sol sayfanın üst bilgisi cilt adı ("Mezhepler Tarihi"), sağ sayfanınki bölüm adıdır.
 - **1. cildin bölümleri** kısa bir açılış sözüyle başlar (`::: soz`): Arapçası anlam satırlarına bölünür, her satırın tercümesi altta aynı sırada durur. Bölümün akıl haritası ikinci sayfadadır. Tablo ve harita sayfayı bölmez; bir sayfada en çok bir büyük öge bulunur. Karşılıklı sayfalar (2–3, 4–5 …) birlikte düşünülür.
+- **Soru başlıkları:** haritadaki her soru bölümde aynı numarayla ara başlık olur (`## 1. Mezhep Nedir?`). Numara baskıda haritadaki siyah daireyle, Word ve e-kitapta düz "1." olarak çıkar; bunu `dizgi.py` yapar. Ana başlıkta ve `##` başlıkta her kelime büyük harfle başlar, `###` başlık ve harita maddeleri cümle gibi yazılır.
+- **Kısa Arapça alıntı** (en çok dört satır) anlam satırlarına bölünür; `kitap.md`'de satırlar arasına boş satır konur. Uzun alıntı düz akar.
+- Âlim ilk anışta mezhebiyle ya da ilmiyle tanıtılır ("Mâlikî âlimi Hattâb"), vefat tarihi yanına yazılır.
 - **Fırka adını kimin koyduğu söylenir.** Muhalifin verdiği ad, o topluluğun kendi adıymış gibi yazılmaz. "Ehl-i sünnet" sözünün geniş, dar ya da hadisçilere mahsus anlamından hangisinin kastedildiği her yerde belli olur.
 - Yazım: ق ve غ harfinden sonraki uzun a `ā` ile yazılır (*Makālât*, *Tabakāt*, *el-İntikā*, Kādî); ك harfinden sonraki `â` kalır (zekât, inkâr, kâfir).
 - Kitap dosyaları depoya konmaz, kullanıcıya doğrudan gönderilir.
@@ -80,7 +83,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
   - Ehl-i sünnet: 12 selef, ehl-i hadis ve dört imam · 13 Mâtürîdîlik · 14 Eş'arîlik · 15 Ehl-i sünnet'in birleştiği esaslar · 16 Mâtürîdî–Eş'arî farkları (on üç mesele, hangi konuda ele alındığı)
   - Sonda "kim, hangi soruda, nerede durur" haritası
 - **1. cilt, 1. bölümün kaynakları** (Arapça metinler Drive'da `bolum1-kaynaklar.md`, sayfa planı `bolum1-plan.md`):
-  - Mezhep: Zebîdî, *Tâcü'l-arûs*, II, 450 (7030/969) · Feyyûmî, *el-Misbâh*, I, 210–211 (12145/1069) · Hattâb, *Mevâhibü'l-celîl*, I, 24 (569/23) · Heytemî, *Tuhfetü'l-muhtâc*, I, 38 (9059/39) · itikadda kullanımı: Lâlekâî, I, 197 (9200/349) · Sübkî, *Muîdü'n-niam*, 62 (16728/60)
+  - Mezhep: Zebîdî, *Tâcü'l-arûs*, II, 450 (7030/969) · Feyyûmî, *el-Misbâh*, I, 210–211 (12145/1069) · Hattâb, *Mevâhibü'l-celîl*, I, 24 (569/23) · Hamevî, *Gamzü uyûni'l-besâir*, I, 30 (21588/22) · Karâfî, *el-İhkâm*, 192 ve 194–195 (14218/191, 193–194) · Heytemî, *Tuhfetü'l-muhtâc*, I, 38 (9059/39) · Büceyrimî, *Tuhfetü'l-habîb*, I, 51 (21599/47; izah için) · itikadda kullanımı: Lâlekâî, I, 197 (9200/349) · Sübkî, *Muîdü'n-niam*, 62 (16728/60)
   - Fırka: İbn Fâris, *Mekāyîsü'l-luga*, IV, 493–494 (21710/2033–2034) · Zebîdî, XXVI, 290 (7030/13946) · sayım ölçüsü ve dört kaide: Şehristânî, I, 11–14 (11812/9–12) · İbn Hazm'ın beş fırkası ve umdeleri: *el-Fasl*, II, 88–90 (6521/245–247)
   - Ehl-i kıble: Buhârî, Salât, nr. 391 (1681/665; bâb numarası basılıdan doğrulanacak) · Tahâvî, 150 ve 152 (574/136, 138)
   - Kim ümmetten sayılır: Bağdâdî, *el-Fark*, 8–11 (6520/7–10); Ehl-i sünnet'in sekiz sınıfı 302–303 (6520/300–301; ilk üçü bu neşirde düşmüş) · Eş'arî'nin son sözü, *Siyer*, XV, 88 (10906/9359)
@@ -164,6 +167,8 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Kitap iki cilt: 1. cilt Mezhepler Tarihi, 2. cilt Akaid (on dört konunun hepsi) | Kullanıcı: "2.cilt akaid"; Claude'un üç ciltlik planı kalktı |
 | 2026-12-29 | Haritadaki beş soru, 1. bölümün beş ara başlığıdır | Claude: okuyucu haritadan bölüme yürür |
 | 2026-12-29 | Haritalar kitabın yazı tipiyle, ince siyah çizgiyle çizilir; baskıya vektör olarak girer | Claude: imandaki kalın siyah harita gövde yazısına ağır kalıyordu; vektör çizgi baskıda tırtıklanmaz |
+| 2026-12-29 | Önce 1. cilt, sayfa sayfa; 1. bölüm bitince durulup baştan sona okunur | Claude önerdi, kullanıcı: "Devam et 1.cildi aşama aşama işle" |
+| 2026-12-29 | Haritadaki numara ara başlıkta da basılır; kısa Arapça alıntı anlam satırlarıyla dizilir | Claude: okuyucu haritadan başlığa numarayla geçer; Arapça satır anlamın ortasında bölünmez |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -193,6 +198,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Tevbe 9/124 yeniden çevrildi, künyedeki meal satırı düzeltildi. İman konusu 44 sayfa olarak gönderildi (`Iman_Tam_7.pdf`; 131 dipnot, kayıp yok); Word ve e-kitap da hatasız çıkıyor | ana oturum |
 | 2026-12-29 | 1. cildin ilk bölümü için otuza yakın eserin ilgili yerleri Şâmile'de okundu, bölüm 21 sayfa olarak planlandı. İlk sayfa (açılış) yazıldı, dizildi, Arapçası kaynağıyla harf harf karşılaştırıldı ve gönderildi | ana oturum |
 | 2026-12-29 | 1. cildin 2. sayfası bitti: kısa giriş ve beş soruluk akıl haritası (beş soru, on dokuz madde; her maddenin kaynağı plan dosyasında). Baskı, Word ve telefon görüntüsüne bakıldı. Plan iki cilde çevrildi, yeni plan haritası gönderildi | ana oturum |
+| 2026-12-29 | 1. cildin 3. sayfası bitti: "Mezhep Nedir?" (sözlük anlamı, Hattâb'ın tarifi Arapçasıyla, Karâfî'nin iki örneği, kavram kutusu; altı kaynak). Sayfaya sığması için metin kısaltıldı. 2. sayfadaki haritanın soruları başlıklarla aynı harf düzenine getirildi. Baskı, Word ve telefon görüntüsüne bakıldı; ortak dizgi betiği iman kitabında denendi, 44 sayfada fark yok | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -242,8 +248,8 @@ Numuneyi yayınevi ölçüsüne getirme:
 - [ ] 1 Mezhep, fırka, Ehl-i sünnet ne demek? (yaklaşık 21 sayfa, her sayfa bir parça)
   - [x] s. 1 Açılış: Eş'arî'nin sözü
   - [x] s. 2 Önce kelimeler: beş soruluk akıl haritası
-  - [ ] s. 3 Mezhep: gidilen yol, fıkıhtaki terim **(sıradaki parça)**
-  - [ ] s. 4 Mezhep itikadda; bir kişi iki mezhep (tablo)
+  - [x] s. 3 Mezhep: gidilen yol, fıkıhtaki terim
+  - [ ] s. 4 Mezhep itikadda; bir kişi iki mezhep (tablo) **(sıradaki parça)**
   - [ ] s. 5 Fırka: sözlükte ve Kur'ân'da
   - [ ] s. 6 Görüş mezheptir, topluluk fırkadır
   - [ ] s. 7 Fırkaları doğuran dört ana soru (tablo)
@@ -258,6 +264,7 @@ Numuneyi yayınevi ölçüsüne getirme:
   - [ ] s. 16 Bu adları kim koydu (tablo)
   - [ ] s. 17–20 Geniş izah
   - [ ] s. 21 Claude'un yorumu ve özet
+  - [ ] Bölümün baştan sona okunması: önce bağımsız denetim, sonra (varsa) hoca
 - [ ] 2 Yetmiş üç fırka hadisi
 - [ ] 3 Kaynaklar ve nasıl okunmalı
 - [ ] 4 Zaman çizelgesi (h. 11–333)
@@ -283,5 +290,6 @@ Ardından:
 - Kitabın adı, hazırlayan adı
 - 2. cilt 630–840 sayfayı bulabilir. Tek kitap mı olsun, iki kitaba mı bölünsün? Yazı ilerleyince sorulur
 - İzahların uzunluğu: ilk örnek (yaklaşık 1.450 kelime, beş buçuk sayfa) gönderildi, itiraz gelmedi; aynı ölçüyle sürüyor
+- 1. bölüm bitip üslup oturunca parça bir sayfadan bir başlığa (3–5 sayfa) büyüsün mü? Önerildi; bölüm sonunda sorulur
 
 ## Elle kontroller
