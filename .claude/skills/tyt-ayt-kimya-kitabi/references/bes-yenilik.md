@@ -9,6 +9,7 @@ Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** 
 | 3 | **Çark** (kes, çevir) | kitapta bir yaprak | 2 | `cark.py` | yok, veri modülde | `cark-on`, `cark-arka`, `cark-hud` |
 | 4 | **Sınav Radarı** (çıkmış soru sayımı) | konu sayfalarındaki kutu | – | `radar.py`, `cikmis_sorular.json` | yok, sayım hazır | `radar`, `radar-sayi` |
 | 5 | **Mini sınav** | ünite sonu | 2 (AYT 4) | `mini_sinav.py` | `uretec/mini_sinav.json` | `mini-sinav` |
+| | Notlar sayfası | mini sınavı sola, çarkı sağa düşürmek için | 1 | `sayfa_duzeni.py` | yok | `notlar` |
 
 Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavramı; sayfaları ve soruları Drive'dadır, depoda değildir. Modüller `kitap-eki/` içindedir. Json alanlarının tam listesi her modülün başındaki açıklamada yazar; json yazmadan önce ilk 60 satırını oku.
 
@@ -18,75 +19,9 @@ Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavram�
 
 **Depo kuralı.** Depo herkese açıktır. Soruların, cevapların ve sayfa metninin durduğu dosyalar (`talim.json`, `mini_sinav.json`, `uc_sayfa.json`, `sablon.html`) buraya konmaz; yalnız araç konur.
 
-## Kurulum (bütün ekler için aynı)
+**Üniteye koymak tek komuttur** (`scripts/ek_kur.py`): sayfaları yerleştirir, soruları ÖRNEK olarak açar. Sayfa sırası, numaralar, akçe, denetim ve nüshalar: `uniteye-ekleme.md`. Bu dosya soruların ve yazıların **kurallarıdır**.
 
-**1. Kitabı aç.** Yalnız gereken dosyalar iner, birkaç saniye sürer; ekleri `yerel-ortak/` içine de kopyalar. Aynı klasörle yeniden çalıştırınca ünite ekler, modülleri tazeler.
-
-```bash
-S=$(git rev-parse --show-toplevel)/.claude/skills/tyt-ayt-kimya-kitabi      # bu skill, tam yol
-bash $S/scripts/kitap_dali.sh <klasör> 9-sinif-yerel/04-periyodik-tablo
-cd <klasör>/kitap/9-sinif-yerel/04-periyodik-tablo
-```
-
-**2. `uretec/kur.py`**: `u = KO.Unite(…)` satırından sonra. Yalnız kullandıklarını yaz; Talim, 3B ve mini sınav json dosyasını ister, yoksa kurulum durur.
-
-```python
-import talim, uc_sayfa, radar, mini_sinav, cark  # noqa: E402
-talim.bagla(u)
-uc_sayfa.bagla(u)
-radar.bagla(u)                 # mini sınavdan ÖNCE: ilk sayfadaki radar kutusu buradan gelir
-mini_sinav.bagla(u)
-cark.bagla(u)                  # kitap meta.json "sinif" alanından okunur (9, 10, "TYT", "AYT")
-```
-
-Yeni sayfaların numarasını aynı dosyadaki `SAYFA` (üst şeritteki yer, altbilgi yazısı, akçe çubuğu %) ve `SIMDI` (üst şeritteki nokta) sözlüklerine ekle. Akçe kazandırmayan ekte (3B, çark, mini sınav) çubuk bir önceki sayfanınki kalır.
-
-**3. `uretec/sablon.html`**: `<head>` içine, ünitenin kendi `<style>` bölümünden sonra, kullandıklarının stili; `<body>` içine sayfalar.
-
-```html
-{{talim-stil}}{{uc-stil}}{{radar-stil}}{{mini-stil}}{{cark-stil}}
-</head>
-…
-<section class="sayfa s3">{{zemin}}{{hud|3}}{{cini}}{{talim|3}}{{alt|3|kose-on}}</section>
-<section class="sayfa s12 uc-sayfa">{{zemin}}{{hud|12}}{{cini}}{{uc-sayfa|12}}{{alt|12}}</section>
-<section class="sayfa s14">{{zemin}}{{hud|14}}{{cini}}{{mini-sinav|14}}{{alt|14}}</section>
-<section class="sayfa s15">{{zemin}}{{hud|15}}{{cini}}{{mini-sinav|15}}{{alt|15}}</section>
-<section class="sayfa s17 cark-sayfa">{{zemin}}{{cark-hud|17}}{{cini}}{{cark-on}}{{alt|17}}</section>
-<section class="sayfa s18 cark-sayfa">{{zemin}}{{cark-hud|18}}{{cini}}{{cark-arka}}{{alt|18}}</section>
-```
-
-| Ek | Hangi sayfada başlar | Neden |
-|---|---|---|
-| Talim | tek (sağ) | Sağ alt köşesi katlanır, karşısında anlatım durur |
-| Mini sınav | çift (sol) | İki sayfa karşı karşıya gelir; çevirmeden çözülür |
-| Çarkın ön yüzü | tek (sağ), kitabın sonunda | Yaprak kesilir; arka yüz hemen ardındaki sayfadır |
-
-Hazır üniteler 15 ya da 16 sayfadır (9/03: 26). 15 sayfalık ünitede mini sınav 16–17'ye oturur. 16 sayfalıkta araya tek sayfalık bir ek girer: 17 3B sayfası, 18–19 mini sınav. Numara zorlanmaz.
-
-**4. `uretec/dogrula.py`**: en alttaki `D.sonuc()` satırından önce.
-
-```python
-import talim, uc_sayfa, radar, mini_sinav, cark
-from dogrula_ortak import sayfa_oku
-ek_html = sayfa_oku(__file__)            # unite.html
-talim.denetle(__file__, ek_html); uc_sayfa.denetle(__file__, ek_html)
-radar.denetle(ek_html); mini_sinav.denetle(__file__, ek_html); cark.denetle(ek_html)
-```
-
-`radar.denetle` hazır ünitelerdeki elle yazılmış "sık sorulur ●●●" kutularını da hata sayar; onları `{{radar|…}}` ile değiştir.
-
-**5. Kur ve denetle.** İlk komut yazarken, ikincisi teslimden önce:
-
-```bash
-python3 uretec/kur.py && bash uretec/olc.sh && node ../../yerel-ortak/ek_olc.js unite.html; python3 uretec/dogrula.py | grep "HATA\|SONUÇ"
-bash $S/scripts/nushalar.sh . <hedef klasör> [dosya adı]     # öğrenci, öğretmen, siyah beyaz, matbaa CMYK + bütün denetimler
-```
-
-`ek_olc.js` üst üste binen kutuları, köşeye ya da çarka giren kartı, sığmayan ters yazıyı ve öğretmen şeridinin altında kalan yazıyı bulur; `render.js` bunları görmez. Kendi başına öğretmen nüshası için: `node ../../yerel-ortak/ek_olc.js unite.html ogretmen`.
-
-**6. Betiğin göremediği iki şey.**
-- **Sorular:** cevap anahtarını görmeyen bir danışman ajana (`opus-danisman`) çözdür. Soruları cevapsız, düz metin olarak ver; cevap dizisini ve yalnız sorunlu maddeleri iste. İşlem yapmadan elenen şıkkı, iki anlama gelen kökü ve eksik nedeni ancak böyle görürsün.
-- **Görüntü:** sayfaları 900 piksele küçültüp bir yardımcı ajana baktır, kısa metin raporu iste.
+## Bütün eklerde ortak
 
 ### Kısa yazım (json dosyalarındaki bütün metinlerde)
 
@@ -97,12 +32,17 @@ bash $S/scripts/nushalar.sh . <hedef klasör> [dosya adı]     # öğrenci, öğ
 | `N_A`, `n_{gaz}` | alt simge | `<b>…</b>`, `<span class="cizgi-alti">…</span>` | kalın, altı çizili |
 
 - Ondalık virgülle, çarpma `·`, bölme `÷`, eksi `−` ile yazılır. Çözüm satırındaki her "… = …" işlemi yeniden hesaplanır.
-- `hesap` alanı Python'dur: `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`.
 - Şablondaki `{{…}}` içinde `{ }` ve `|` kullanılamaz: formülü `H<sub>2</sub>O` diye yaz.
+
+### Her bilgi bir şeye bağlanır
+
+- **Sayı:** `"hesap"` alanına Python ifadesi yazılır: `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
+- **Söz:** hesaplanamayan bilgide `"dayanak": [2, "Çok olan çözücü"]` yazılır: bu söz, 2 kimlikli sayfada aynen geçmelidir ve bilginin **doğrusunu** söyler (yanlış ifadede doğrusunu gösteren cümle). Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
+- `"1 == 1"`, `"True"`, `"6"` gibi hiçbir şey hesaplamayan ifade hatadır.
 
 ## 1. Talim
 
-Üç basamak, 8 soru, 50 akçe. Adlar Ahilik sırasından gelir; Üstad adı zor sorular sayfasında kalır.
+Üç basamak, 8 soru. Adlar Ahilik sırasından gelir; Üstad adı zor sorular sayfasında kalır. Akçe yalnız TYT ve AYT'de yazılır (toplam 50); 9 ve 10'da sayfa bonustur, `"akce": 0`.
 
 | Basamak | Soru | Akçe | Ne ister |
 |---|---|---|---|
@@ -123,13 +63,11 @@ bash $S/scripts/nushalar.sh . <hedef klasör> [dosya adı]     # öğrenci, öğ
 
 | Ünite | Düzen | Cevaplar |
 |---|---|---|
-| Yeni yazılanlar (TYT, AYT, 9/06–9/10) | Sol anlatım, sağ tam sayfa (`talim`) | Köşe. Arkadaki sol sayfanın sol alt 64 × 64 mm'si boş bırakılır (`talim-kose`) |
-| Tek sayfalık duraklar (9/03 dışındaki 10 hazır ünite) | Durak sol sayfaya geçer, talim karşısına eklenir; ünite durak sayısı kadar uzar | Arkadaki sayfanın sol altındaki kart kaldırılabiliyorsa köşe; kaldırılamıyorsa `"cevap": "ters"` (aynı sayfada ters yazılı kutu) |
+| Yeni yazılanlar (TYT, AYT, 9/06–9/10) | Sol anlatım, sağ tam sayfa (`talim`) | Köşe. Arkadaki sol sayfanın sol alt 64 × 64 mm'si boş bırakılır (`talim-kose`). `ek_kur.py` `"ters"` ile kurar; köşeye çevrilişi `uniteye-ekleme.md` içinde |
+| Tek sayfalık duraklar (9/03 dışındaki 10 hazır ünite) | Durak sol sayfaya geçer, talim karşısına girer; ünite durak sayısı kadar uzar | `"cevap": "ters"` (aynı sayfada ters yazılı kutu). Arkadaki sayfanın sol altındaki kart kaldırılabiliyorsa köşe |
 | 9/03 (sağ sayfaları dolu) | Yarım sayfa (`talim-basamak`): 6 soru, 30 akçe; "Kendini dene" ve "Hızlı görev" yerine | Köşe zaten var: tek cevap yerine liste (`talim-kose`) |
 
 Şablonda: soru sayfası `{{talim|3}}` ve `{{alt|3|kose-on}}`; hemen arkasındaki sayfa `{{talim-kose|3}}` ve `{{alt|4|kose-arka}}`; yarım sayfa düzeni `{{talim-basamak|3|cirak|kalfa}}`. Katlamayı kâğıtta dene: `python3 yerel-ortak/talim.py <ünite> 3` tek yapraklık deneme dosyası yapar; arkalı önlü, uzun kenardan çevirerek, %100 ölçekte basılır.
-
-`meta.json > akce_toplam` yeni toplama göre değişir; unvan eşikleri aynı oranda kaydırılır.
 
 ## 2. 3B sayfası
 
@@ -137,11 +75,12 @@ Kırmızı–camgöbeği gözlükle bakılan tam sayfa. Hazır örneği "1 mol n
 
 - Ünite başına bir sayfa, renkli. Gözlük şablonu kitapta bir kez basılır. Bonus sayfadır, akçe vermez.
 - Her 3B resmin yanında küçük düz resmi durur: gözlüğü olmayan ve siyah beyaz çalışan öğrenci bilgiyi oradan alır.
-- Sayfanın bir işi olsun: ölç, say, karşılaştır. Süs için 3B yapılmaz.
+- Sayfanın bir işi olsun: ölç, say, karşılaştır. Süs için 3B yapılmaz. Sayılacak şeyin sayısı aynı sayfada yazmaz.
+- Sayfa dolu dursun: 3–4 resim ya da daha büyük `"en"`, `"yuk"`. Satırların arasında 8 mm'den çok boşluk kalırsa `ek_olc.js` yazar.
 - Kartlar: `uc` (resim, yazı, isteğe bağlı tablo), `kilit`, `dikkat`, `unutma` (toplam 3–4), `dene` (kısa sorular, cevabı ters yazılı).
 - Metindeki sayı `"denetim": [["28 cm", "mol_kenari('gaz')"]]` ile hesaba bağlanır. `"gercek": true` olan resimde küpün boyu basılan resimden ölçülür.
 - **Köşesi dolu sayfa:** arkasında talim varsa `"kose": "arka"` (sol alt 64 × 64 mm önceki sayfanın cevaplarıdır), kendi köşesi katlanıyorsa `"kose": "on"`. Üstte 191 mm, köşenin yanında 129 × 51 mm yer kalır; dar alana giren kartlar `"alt"` listesine yazılır (3 kısa soru ya da iki hap + 2 soru).
-- **Yeni sahne:** motorda molekül ve kristal kurucuları hazırdır (`ch4`, `nh3`, `h2o`, `co2`, `bf3`, `nacl`, `elmas`, `grafit`, `buz`, `gaz_kutusu`, `hidrasyon:Na` …); listesi `yerel-ortak/cizim/uc_boyut.py` içindeki `KATALOG`. Başka sahne, ünitenin `uretec/sahneler_unite.py` dosyasında `uc_cisim.Cisim` döndüren bir fonksiyondur; `mol_uclu` ve `mol_gaz` örnek alınır.
+- **Yeni sahne:** resmin **adı** katalogdaysa başka bir şey yazılmaz (`ch4`, `nh3`, `h2o`, `co2`, `bf3`, `nacl`, `elmas`, `grafit`, `buz`, `gaz`, `kup`, `hid-na`, `hid-cl`; listesi `yerel-ortak/cizim/uc_boyut.py` içindeki `KATALOG`). Kendi adını verirsen `"yapi"` alanına kurucusu yazılır (`gaz_kutusu`, `hidrasyon:Na`, `mol_uclu` …). Başka sahne, ünitenin `uretec/sahneler_unite.py` dosyasında `uc_cisim.Cisim` döndüren bir fonksiyondur; `mol_uclu` ve `mol_gaz` örnek alınır.
 - İki göz resmi arasındaki kayma en çok 3 mm'dir; denetim ölçer. Gözlükle ancak kâğıtta denenir.
 
 ## 3. Çark
@@ -155,7 +94,7 @@ Kırmızı–camgöbeği gözlükle bakılan tam sayfa. Hazır örneği "1 mol n
 | AYT | orbital dizilimi ([Ne] 3s² 3p⁴) | mol çarkı |
 
 - Kitapta bir yapraktır, **sonuna** konur, arkalı önlü basılır (uzun kenardan çevirerek).
-- Çarkı kullandıran en az bir soru, ilgili durağın taliminde olur.
+- Talim varsa, çarkı kullandıran en az bir soru ilgili durağın taliminde olur.
 - Sayfanın üst şeridi `{{hud|…}}` değil `{{cark-hud|…}}` ile yazılır.
 - Kesmeden denemek için: `python3 ../../yerel-ortak/cark.py <ünite.pdf> <ön yüzün PDF sırası> <hedef klasör>` diskleri PDF'ten keser, birleştirir, döndürür; resimlerde pencere ile yazının hizasına bakılır.
 
@@ -198,6 +137,7 @@ Yazarken (✓ = betik denetler):
 - ✓ Yargılı soru sayısı gerçek orana yakın: TYT'de 7 soruda 2–3 (betik 1–4'e izin verir).
 - ✓ Normal şartlarda gaz hacmi soran soruda "gaz ideal kabul edilecektir" notu var; 22,4 L sorunun içinde verilmez ve başka bir soru onu ele vermez.
 - ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10^23".
+- ✓ Yargılı şıklar hep aynı sırada: önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü.
 - Sabitler sınavdaki gibi sorunun içinde, ayraçta yazar. Konu etiketi yazılmaz: hangi durağın sorusu olduğunu öğrenci sınavdan sonra tablodan görür.
 - Şık işlem yapmadan elenmesin. 22 g'lık karışımda "32 g" şıkkı boştur.
 - Uzun sözlü şıklarda `"dizilis": "tek"` (alt alta) ya da `"iki"`; "hangisinin kütlesi en büyüktür" türünde `"sec": "en büyük"`.

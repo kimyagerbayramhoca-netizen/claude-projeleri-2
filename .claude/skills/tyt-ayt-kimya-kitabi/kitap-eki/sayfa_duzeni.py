@@ -144,6 +144,12 @@ def bagla(u):
 
 
 # ------------------------------------------------------------------ denetim
+def taslak_mi(ad, v, kontrol):
+    """ek_kur.py örnek soruları "taslak": true ile yazar. İşaret durdukça denetim hata verir, örnek sorular basılamaz."""
+    if v.get("taslak"):
+        kontrol(f"{ad}: sorular hâlâ ÖRNEK; kendi sorularını yaz, sonra json'daki \"taslak\" satırını sil", False)
+
+
 def _yer(sayfa):
     """Üst şeritteki yer adı, "1/2" gibi bölüm yazısı olmadan: aynı yerdeki iki sayfa birlikte okunur."""
     m = re.search(r'<span class="yer">(.*?)</span>', sayfa, re.S)

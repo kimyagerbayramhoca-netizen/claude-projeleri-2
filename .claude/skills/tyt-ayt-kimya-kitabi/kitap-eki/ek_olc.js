@@ -5,6 +5,7 @@
 //             5) kart çarkın disklerine girmesin (makas payı)  6) radar satırı kutusundan taşmasın
 //             7) "ogretmen" kipinde sağ üstteki kırmızı nüsha şeridi hiçbir yazının üstüne binmesin
 //             8) uzun yer adı üst şeridi (akçe kutusu ve çubuğu) sayfanın sağından taşırmasın
+//             9) 3B sayfasında satırların arasında 8 mm'den çok boşluk kalmasın (az resimli sayfa yarı boş görünür)
 // Sorun yoksa "yerleşim temiz" yazar; varsa çıkış kodu 2.
 const { chromium } = require('playwright');
 const path = require('path');
@@ -44,6 +45,10 @@ const path = require('path');
         const [cx, cy, r] = g.dataset.disk.split(' ').map(Number), m = g.ownerSVGElement.getScreenCTM(), z = s.getBoundingClientRect();
         const X = mm(cx * m.a + m.e - z.left), Y = mm(cy * m.d + m.f - z.top), R = mm(r * m.a);
         kart.forEach(k => { const c = kutu(k, s), u = Math.hypot(Math.max(c.x0 - X, 0, X - c.x1), Math.max(c.y0 - Y, 0, Y - c.y1)) - R; if (u < 1) out.push(e + `kart çark diskine ${u.toFixed(1)} mm: ${ad(k)} (${g.dataset.yuz})`); });
+      });
+      s.querySelectorAll('.uc-ic').forEach(m => {
+        const k = [...m.children].map(x => kutu(x, s)), ara = Math.max(0, ...k.slice(1).map((c, n) => c.y0 - k[n].y1));
+        if (ara > 8) out.push(e + `3B sayfası yarı boş: satırların arasında ${ara.toFixed(1)} mm (toplam ${(ara * (k.length - 1)).toFixed(0)} mm); resmi büyüt ("en", "yuk") ya da bir kart ekle`);
       });
       const on = s.querySelector(':scope > svg.kose-svg.on'), arka = s.querySelector(':scope > svg.kose-svg.arka');
       // katlanan köşe bir üçgendir: kartın köşeye bakan ucu kat çizgisini geçiyorsa yazı katın altında kalır

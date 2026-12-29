@@ -191,6 +191,7 @@ def denetle(dogrula_dosyasi, html=None):
     sinav, n, dk = kural(meta["sinif"])
     t, sor = "mini sınav", v["sorular"]
     kontrol(f"{t}: {len(sor)} soru, {dk} dakika ({sinav}: {n} soru)", len(sor) == n)
+    SD.taslak_mi(t, v, kontrol)
     bas = SD.basili(html)
     B = lambda n: bas.get(n, n)                                                       # basılan numara
     sayfalar = [B(n) for n in v["sayfalar"]]
@@ -231,7 +232,8 @@ def denetle(dogrula_dosyasi, html=None):
     veren = [n for n, m in metin.items() if "22,4 L" in m and ezber - {n}]
     kontrol(f"{t}: 22,4 L’yi başka bir sorunun metni ele vermiyor {veren or ''}", not veren)
     if v.get("kod"):
-        kontrol(f"{t}: radar kodu {v['kod']}, {sinav} konusu", radar.sinav(radar.kodlar(v["kod"])[0]) == sinav)
+        soran = radar.sinav(radar.kodlar(v["kod"])[0])                                 # 9 ve 10'daki bazı konuları (gaz yasaları, orbital) AYT sorar
+        kontrol(f"{t}: radar kodu {v['kod']}, {soran} konusu", soran == sinav or str(meta["sinif"]) in ("9", "10"))
     if html:
         isaret = isaretli_dogrular(html)
         for k, a in harf.items():

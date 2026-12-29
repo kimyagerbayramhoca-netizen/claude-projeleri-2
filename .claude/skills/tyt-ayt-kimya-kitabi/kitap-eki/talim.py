@@ -504,6 +504,8 @@ def test_denetle(k, s, h, kontrol, yakin, html=None):
     kontrol(f"{k}: her yanlış şıkkın nedeni var", all(x.get("neden") for a, x in s["siklar"].items() if a not in dogru)
             and not any(s["siklar"][a].get("neden") for a in dogru))
     if s.get("yargilar"):
+        dizi = [[ROMA.index(r) for r in x["kume"]] for x in s["siklar"].values()]
+        kontrol(f"{k}: yargılı şıklar sırayla (önce tekler, sonra ikililer; I ve II, II ve III’ten önce)", dizi == sorted(dizi, key=lambda x: (len(x), x)))
         for r, x in zip(ROMA, s["yargilar"]):
             bilgi_denetle(f"{k}: {r}. yargı {'D' if x['dogru'] else 'Y'}", x, lambda d, x=x: bool(d) == x["dogru"], h, kontrol, html)
         for a, x in s["siklar"].items():
@@ -548,6 +550,7 @@ def denetle(dogrula_dosyasi, html=None):
         kontrol(f"{t}: anlatımının karşısında, sağ sayfada (anlatım s.{sol})" + ("" if yan else f"; talim, anlatımın HEMEN ardındaki tek numaralı sayfa "
                 f"olmalı: şablonda s{v['anlatim']}'nin arkasına yaz, araya sayfa ekleme sayfa_duzeni.py'de"), yan)
         kontrol(f"{t}: {v['sayi']} soru (6–8)", 6 <= v["sayi"] <= 8)
+        SD.taslak_mi(t, v, kontrol)
         adlar = [b["ad"] for b in v["basamaklar"]]
         kontrol(f"{t}: basamaklar sırayla {adlar}", adlar == [a for a in SIRA if a in adlar] and len(adlar) >= 2)
         toplam = sum(b.get("akce", 0) * len(b["sorular"]) for b in v["basamaklar"])

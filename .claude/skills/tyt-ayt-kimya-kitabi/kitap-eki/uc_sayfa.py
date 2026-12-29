@@ -202,7 +202,7 @@ def denetle(dogrula_dosyasi, html=None):
     """Bütün 3B sayfalarını denetler; dogrula_ortak.kontrol satırları yazar."""
     from dogrula_ortak import kontrol
     from talim import _esit_mi, _esitlikler, bilgi_denetle, bos_hesap, hesap_alani
-    from sayfa_duzeni import basili
+    from sayfa_duzeni import basili, taslak_mi
     alan = {k: getattr(uc_cisim, k) for k in dir(uc_cisim) if k[0] != "_"}
     alan.update(hesap_alani(), pi=math.pi)
     h = lambda ifade: eval(ifade, dict(alan))
@@ -221,6 +221,7 @@ def denetle(dogrula_dosyasi, html=None):
         kur = lambda ad, v=v: UB.yapi_kur(UB.tanim({"ad": ad, **{k: x for k, x in v["resimler"][ad].items() if k != "gercek"}}), moduller)
         alan["say"] = lambda ad, el, kur=kur: sum(k["el"] == el for k in kur(ad).kure)
         kullanilan = [k["resim"] for k in kartlar(v) if k["tur"] == "uc"]
+        taslak_mi(t, v, kontrol)
         kontrol(f"{t}: her resim bir kartta {kullanilan}", sorted(kullanilan) == sorted(v["resimler"]))
         hap = sum(k["tur"] in HAP for k in kartlar(v))
         kontrol(f"{t}: {hap} hap bilgi kutusu (en çok 4)", hap <= 4)
