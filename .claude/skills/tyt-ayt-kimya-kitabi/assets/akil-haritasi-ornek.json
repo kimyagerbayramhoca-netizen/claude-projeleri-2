@@ -1,0 +1,40 @@
+{
+  "ust": "TYT Kimya · Konu özeti",
+  "baslik": "Atom ve Yapısı",
+  "merkez": {"ad": "ATOM", "alt": "maddenin yapı taşı", "sekil": "atom", "atom": {"p": 6, "n": 6, "katman": [2, 4]},
+             "sekil_notu": "karbon-12 atomu (temsilî)", "formuller": ["A = p + n", "yük = p − e"]},
+  "dallar": [
+    {"ad": "Atom altı tanecikler", "simge": "cekirdek", "dugumler": [
+      {"ad": "Proton (p^+)", "not": "çekirdekte, yükü [[+1]]; sayısı elementin kimliğidir"},
+      {"ad": "Nötron (n^0)", "not": "çekirdekte, [[yüksüz]]; kütlesi protona çok yakın"},
+      {"ad": "Elektron (e^−)", "not": "çekirdeğin çevresinde, yükü [[−1]]; kütlesi protonunkinin yaklaşık 1/1836'sı"}]},
+    {"ad": "Atom modelleri", "simge": "zaman", "dugumler": [
+      {"ad": "Dalton", "not": "içi dolu, [[bölünemez]] küre"},
+      {"ad": "Thomson", "not": "artı yüklü küreye gömülü [[elektronlar]]"},
+      {"ad": "Rutherford", "not": "artı yük çok küçük [[çekirdekte]]; atomun çoğu boşluk"},
+      {"ad": "Bohr", "not": "elektronlar belirli enerjili [[katmanlarda]]"},
+      {"ad": "Bulut modeli", "not": "elektronun bulunma olasılığı yüksek bölge: [[orbital]]"}]},
+    {"ad": "Sayılar ve gösterim", "simge": "formul", "dugumler": [
+      {"ad": "Atom numarası (Z)", "not": "= [[proton]] sayısı"},
+      {"ad": "Kütle numarası (A)", "not": "= proton + [[nötron]] sayısı"},
+      {"ad": "Nötr atomda", "not": "proton sayısı = [[elektron]] sayısı"},
+      {"ad": "Örnek", "not": "^{23}_{11}Na: 11~p^+, [[12]]~n^0, 11~e^−"}]},
+    {"ad": "Atom türleri", "simge": "ikiz", "dugumler": [
+      {"ad": "İzotop", "not": "[[proton]] sayısı aynı, nötron sayısı farklı: ^{12}_{6}C ve ^{14}_{6}C"},
+      {"ad": "İzoton", "not": "[[nötron]] sayısı aynı, proton sayısı farklı: ^{13}_{6}C ve ^{14}_{7}N"},
+      {"ad": "İzobar", "not": "[[kütle numarası]] aynı, proton sayısı farklı: ^{40}_{18}Ar ve ^{40}_{20}Ca"},
+      {"ad": "İzoelektronik", "not": "elektron sayısı ve [[dizilimi]] aynı: Na^+, Ne, F^−"}]},
+    {"ad": "İyonlar", "simge": "simsek", "dugumler": [
+      {"ad": "Katyon", "not": "elektron [[vermiş]], artı yüklü: Na^+, Mg^{2+}"},
+      {"ad": "Anyon", "not": "elektron [[almış]], eksi yüklü: Cl^−, O^{2−}"},
+      {"ad": "Örnek", "not": "_{12}Mg^{2+} iyonunda 12~p^+ ve [[10]]~e^− bulunur"}]},
+    {"ad": "Katman dizilimi", "simge": "katman", "dugumler": [
+      {"ad": "En çok", "not": "1. katman [[2]], 2. katman [[8]] elektron"},
+      {"ad": "Örnek", "not": "_{11}Na: 2, 8, 1"},
+      {"ad": "Değerlik elektronu", "not": "en dış katmandaki elektronlar; Na için [[1]]"}]}
+  ],
+  "dikkat": [
+    "Atom iyona dönüşünce [[proton]] sayısı değişmez; değişen elektron sayısıdır.",
+    "Kütle numarası tanecik [[sayısıdır]]; tartılan bir kütle değildir.",
+    "Nötr izotopların kimyasal özellikleri aynı, fiziksel özellikleri [[farklıdır]]."]
+}

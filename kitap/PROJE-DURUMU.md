@@ -2,6 +2,16 @@
 
 Yeni oturumda yalnızca bunu oku. Ayrıntı gerekirse `kitap/PROJE-AYRINTI.md` içinde ilgili başlığı bul ve yalnız o bölümü oku.
 
+## TYT/AYT konu anlatımı kitapları (yeni hedef, 29 Aralık 2026)
+
+- Kullanıcının isteği: TYT ve AYT konu anlatımı için profesyonel, baskıya hazır kitaplar; konu özetleri **akıl haritası** olarak.
+- Araç hazır: `tyt-ayt-kimya-kitabi` skill'i (`.claude/skills/tyt-ayt-kimya-kitabi`). Bu işe başlarken onu yükle.
+- Betikler gerçek dosyalarla denendi; sonuçlar skill'in `references/deneme-sonuclari.md` dosyasında. Düzeltilecek deneme: yok.
+- Sıradaki adım: kullanıcı akıl haritası örneğini değerlendirir; sonra **tek konuluk** örnek yapılır (öneri: Atom ve Yapısı). Ünite dalgası ayrıca onay ister.
+- Skill'de eksik: sınav yapısı, program geçişi ve künye kurallarının resmî kaynaktan doğrulanması; skill'in sınama koşuları.
+- Karar bekleyenler: hedef sınav yılı, kitap boyu ve kâğıt, oyun ögelerinin (akçe, rota) kalıp kalmayacağı, haritanın konu başına mı ünite başına mı olacağı.
+- Bekleyen soru: otomatik sıfırlama sınırı (`autoCompactWindow`) 100 binden 300 bine çıkarılsın mı? Onaysız değiştirme.
+
 ## Kurallar
 Depo kökündeki `CLAUDE.md` dosyasında; oturum başında kendiliğinden yüklenir.
 

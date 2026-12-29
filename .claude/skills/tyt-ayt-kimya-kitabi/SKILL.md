@@ -1,0 +1,108 @@
+---
+name: tyt-ayt-kimya-kitabi
+description: >-
+  TYT ve AYT kimya konu anlatımı kitabı, fasikülü ya da tek konu hazırlar ve matbaaya hazır PDF çıkarır. Konu anlatımını, akıl haritası biçiminde konu özetlerini (dolu ve öğrencinin dolduracağı boşluklu hâli), çözümlü örnekleri ve testleri planlar; PDF'i CMYK'ya çevirir, taşma, kesim, font, çözünürlük ve mürekkep ön kontrolü yapar, sırt ve forma hesaplar, kapak yaprağı üretir. Kullanıcı TYT, AYT, YKS, kimya kitabı, konu anlatımı, fasikül, konu özeti, akıl haritası, kavram haritası, matbaa, baskıya hazır, CMYK, PDF/X, kapak, sırt, forma, künye ya da ISBN dediğinde; "bu üniteyi bastıracağım", "özetini harita yap", "matbaa bu dosyayı kabul eder mi" gibi isteklerde skill'in adını anmasa da bunu kullan.
+---
+
+# TYT / AYT kimya kitabı
+
+Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kadar düzgün konu anlatımı kitabı. İki kural her şeyin önündedir: **içerik doğru olur** (her sayı kodla hesaplanır) ve **konu özeti akıl haritasıdır** (düz metin özet yazılmaz).
+
+`$S` bu skill'in klasörüdür. Komutlar depo kökünde çalıştırılır.
+
+## Hangi dosya ne zaman okunur
+
+| İş | Oku |
+|---|---|
+| Konu seçimi, ünite planı, eksik konular | `references/kapsam.md` |
+| Sayfa düzeni, konu akışı | `references/sayfa-tarifleri.md` |
+| Akıl haritası, öteki görseller | `references/gorsel-ve-akil-haritasi.md` |
+| Soru ve çözüm yazımı | `references/soru-yazimi.md` |
+| CMYK, taşma, matbaaya teslim | `references/baski.md` |
+| Kapak, künye, ISBN | `references/kapak-ve-kunye.md` |
+| Betikler en son nasıl sonuç verdi | `references/deneme-sonuclari.md` |
+
+Yalnız o iş için gereken dosyayı aç; hepsini birden okuma.
+
+## Başlamadan önce
+
+Depoda `CLAUDE.md` ve `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le çelişirse onlar geçerlidir.
+
+Şunları kullanıcıdan ya da matbaadan öğren. Yanıt yoksa varsayılanla ilerle ve teslimde hangi varsayımı yaptığını söyle; eksik bilgi yüzünden işi durdurma.
+
+| Bilgi | Varsayılan | Neden önemli |
+|---|---|---|
+| Sınav (TYT/AYT), yıl, program | TYT, o yılın ÖSYM kılavuzu | Konu listesi yıla göre değişir |
+| Kitap boyu | 210×297 mm | Sonradan değişirse bütün sayfalar yeniden dizilir |
+| Kâğıt | Kuşe (`--kagit kuse`) | Renk profili ve mürekkep sınırı kâğıda bağlıdır |
+| Cilt | Tutkal, 16'lık forma | Sırt genişliğini ve boş sayfa sayısını belirler |
+| Matbaanın istediği dosya | PDF/X-4, CMYK, 3 mm taşma | Bazı matbaalar başka standart ister |
+
+## Onay kapıları
+
+Kitap büyük iştir; yanlış yönde giden bir ünite günlerce emek kaybıdır. Bu yüzden:
+
+1. Önce **tek konu** örneği yap: anlatım, örnek, akıl haritası, kısa test.
+2. Kullanıcı beğenince **bir ünite** yap.
+3. Ünite de onaylanınca ötekilere geç. Ünite dalgası ve birleşik kitap için ayrı onay al.
+
+Kullanıcı yalnız örnek istediyse yalnız örneği yap.
+
+## İş akışı
+
+1. **Kapsam.** Konuyu `kapsam.md` haritasında bul. Depoda işlenmiş ünite varsa ondan başla, sıfırdan yazma.
+2. **Plan.** Kazanımları, sayfa sırasını ve soru dağılımını tek sayfalık listeye yaz.
+3. **Konu anlatımı.** `sayfa-tarifleri.md` sırasını izle. Metni kendin yaz; yayınevi ve ÖSYM metninden cümle, soru ya da sayı seti alma.
+4. **Akıl haritası özeti.** Her konunun sonuna bir harita (aşağıda).
+5. **Sorular.** `soru-yazimi.md` kuralları. Her sorunun çözümünü ve çeldirici nedenini yaz.
+6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
+7. **PDF.** Depoda `node kitap/yerel-ortak/render.js <ünitenin tam yolu> --baski` taşmalı ve kesim izli nüshayı verir.
+8. **Baskıya hazırlama ve ön kontrol** (aşağıda).
+9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Büyük görseller bağlamı doldurur.
+10. **Teslim.** Dosyaları gönder; ne denendiğini ve ne denenmediğini açıkça söyle.
+
+## Konu özeti = akıl haritası
+
+```bash
+python3 $S/scripts/akil_haritasi.py harita.json -o harita.pdf                # dolu
+python3 $S/scripts/akil_haritasi.py harita.json -o harita-bos.pdf --bosluklu # öğrenci dolduracak
+```
+
+`$S/assets/akil-haritasi-ornek.json` dosyasını kopyalayıp içeriğini değiştir. Dolu ve boşluklu nüsha aynı yerleşimdedir; dolu harita cevap anahtarı olur. Betik gerçek tarayıcıyla ölçer: yazı taşarsa, çakışırsa ya da font bozulursa çıkış kodu 2 olur. Bu durumda yazıyı küçültmeye çalışma, ifadeleri kısalt ya da konuyu iki haritaya böl.
+
+İyi harita: 5–7 dal, dal başına 2–5 düğüm, düğüm başına tek düşünce. Cümle değil anahtar ifade yaz. Öğrencinin hatırlaması gereken yeri `[[...]]` içine al.
+
+## Baskı zinciri
+
+```bash
+bash $S/scripts/araclari_kur.sh                                     # oturum başına bir kez
+python3 $S/scripts/baskiya_hazirla.py ic-baski.pdf -o ic-cmyk.pdf --baslik "Kitap adı" --kagit kuse
+python3 $S/scripts/on_kontrol.py ic-cmyk.pdf --boy 210x297 --kat 16
+python3 $S/scripts/sirt_forma.py 186 --gramaj 80 --hacim 1.25        # sırt ve forma
+python3 $S/scripts/kapak_yap.py kapak.json -o kapak.pdf --sirt 10.2 --png kapak.png
+python3 $S/scripts/baskiya_hazirla.py kapak.pdf -o kapak-cmyk.pdf --baslik "Kitap adı, kapak"
+```
+
+- Ön kontrolde **HATA** varken dosyayı matbaaya hazır diye teslim etme. **UYARI** satırlarını kullanıcıya sade dille aktar.
+- `kapak-ornek.json` dosyası `$S/assets/` içindedir. ISBN alınmadan barkod alanı boş kalır.
+- PDF/X-4 etiketi eklenir ama bağımsız bir doğrulayıcıyla sınanmaz. Matbaadan kendi ön kontrolünü yapmasını iste ve bunu teslimde söyle.
+- Baskıdan önce matbaadan renkli prova istemeyi öner; ekrandaki renk kâğıttaki renk değildir.
+
+## Görsel stüdyo skill'i
+
+Skill listesinde `gorsel-studyo` varsa poster, infografik, kapak çizimi ve tanıtım görseli için onu yükle. Akıl haritasını ise bu skill'in betiğiyle yap, çünkü boşluklu nüsha, font ve baskı denetimi buradadır. Görsel stüdyo yoksa iş durmaz. Dışarıdaki tasarım hizmetlerine içerik gönderme; kullanıcı açıkça isterse gönder.
+
+## Baskıda sorun çıkaran şeyler
+
+- Değişken font, emoji ve CSS `filter` PDF'te Type 3 font ya da düşük çözünürlüklü resim üretir. Statik TTF kullan.
+- SVG'de konturlu yazı kullanma; yazıyı açık zemine koy.
+- Gövde yazısı saf siyah (#000) olsun. Üç dört mürekkeple basılan küçük yazı, kalıplar kayınca bulanıklaşır.
+- → ↓ ↑ δ α Δ Σ ↔ ✓ ★ işaretlerini kalın yazıda kullanma; şekille çiz. Fontta yoksa başka font araya girer.
+- Zemin rengi ve resim kesim çizgisinin 3 mm dışına uzansın; yazı kesimden en az 5 mm içeride dursun.
+
+## Teslim listesi
+
+- İç sayfalar CMYK PDF ve ön kontrol sonucu
+- Kapak CMYK PDF (sırt genişliği matbaanın kâğıdına göre)
+- Öğretmen nüshası ya da cevap anahtarı
+- Yapılan varsayımlar ve matbaaya sorulacaklar (`references/baski.md` sonunda)

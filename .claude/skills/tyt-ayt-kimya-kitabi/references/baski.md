@@ -1,0 +1,42 @@
+# Baskıya hazırlık
+
+## Zincir
+
+1. Taşmalı RGB PDF: depoda `render.js … --baski` (kesim 210×297, her yanda 3,2 mm taşma, kesim izleri).
+2. `baskiya_hazirla.py`: CMYK, siyah yazı, mürekkep sınırı, PDF/X-4 etiketi.
+3. `on_kontrol.py`: ölçüm. HATA varsa kaynağa dön, düzelt, yeniden üret.
+4. Gözle kontrol: RGB ve CMYK sayfaları yan yana karşılaştır.
+
+## `baskiya_hazirla.py` ne yapar
+
+- Rengi ICC profiliyle çevirir: kuşe için FOGRA39, 1. hamur için FOGRA47 (Ubuntu `colord-data` paketi). Matbaa kendi profilini verirse `--profil`.
+- Gri ve siyahı yalnız siyah kalıba alır. 14 puntodan küçük koyu yazıyı da %100 siyah yapar; böylece kalıp kayması yazıyı bulanıklaştırmaz.
+- Toplam mürekkebi `--murekkep` sınırına indirir (varsayılan %300). Fazla mürekkep kurumaz, arka sayfaya geçer.
+- `--sabit E30613=0,100,100,0` bir rengi elle belirler. Saf kırmızı ve camgöbeği zaten sabittir (gözlüklü 3B sayfalar için).
+- Geniş siyah zemin soluk basılırsa `--sabit 000000=60,40,40,100` ver; küçük yazı yine yalnız siyah kalır.
+- Bağlantıları siler, çünkü PDF/X kesim alanında bağlantı kabul etmez. Ekranda okunacak nüsha için RGB dosyayı kullan.
+- Koni biçimli geçişler (`conic-gradient`) yaklaşık çevrilir; önemli yerde kullanma.
+
+## Kavramlar, sade dille
+
+- **Taşma:** Zeminin kesim çizgisinden dışarı uzaması. Olmazsa kenarda beyaz çizgi kalır.
+- **Güvenli alan:** Yazının kesimden en az 5 mm içeride durması.
+- **Cilt payı:** Sayfanın sırta bakan kenarındaki fazladan boşluk. Tutkal ciltte 12–15 mm iyi bir başlangıçtır; kalın kitapta matbaaya sor.
+- **Forma:** Bir tabakaya basılan sayfa grubu, çoğunlukla 16 sayfa. Sayfa sayısı forma katı değilse boş sayfa çıkar.
+- **Sırt:** Yaprak sayısı × kâğıt kalınlığı + kapak. `sirt_forma.py` hesaplar; kesin kalınlığı matbaa verir.
+- **Montaj:** Sayfaları tabakaya dizmek matbaanın işidir. Tek tek, sıralı sayfa gönder.
+
+## Matbaaya sorulacaklar
+
+1. Hangi PDF standardını ve renk profilini istiyorsunuz?
+2. Kâğıdın cinsi, gramajı ve kalınlığı (mikron) nedir?
+3. Forma kaç sayfa? Cilt türü ne, cilt payı kaç mm olmalı?
+4. Taşma 3 mm yeterli mi, kesim izi ister misiniz?
+5. Toplam mürekkep sınırınız kaç?
+6. Renkli prova verir misiniz?
+
+## Bilinen sınırlar
+
+- PDF/X-4 uyumu bağımsız bir doğrulayıcıyla sınanmadı; matbaanın ön kontrolü gerekir.
+- Kâğıt üzerinde renk denemesi yapılmadı.
+- Üst baskı (overprint) ayarı eklenmez; siyah yazı için matbaanın yazılımı çoğunlukla kendisi ekler.
