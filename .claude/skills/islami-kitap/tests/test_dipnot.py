@@ -173,7 +173,7 @@ def test_bir_kez_uygulanir_baska_yamayla_catismaz(monkeypatch):
 
 def denetle(isaretler, notlar, numara="bolum"):
     k = SimpleNamespace(meta={"dipnot_numara": numara})
-    bolumler = [{"isaretler": [(no, s, f"not {no}") for no, s in i], "notlar": n} for i, n in zip(isaretler, notlar)]
+    bolumler = [{"isaretler": [(no, s, f"not {no}") for no, s in i], "notlar": n, "tasanlar": []} for i, n in zip(isaretler, notlar)]
     return denetim.dipnot_denetle(k, {"dipnotlar": bolumler})
 
 
@@ -190,6 +190,13 @@ def test_denetim_numaralar():
     surer = [(4, 7), (5, 8)]
     assert denetle([uc, surer], [uc, surer], "surekli") == []
     assert "1 numaralı not beklenirken 4" in denetle([uc, surer], [uc, surer])[0]
+
+
+def test_sayfadan_uzun_not_yakalanir(tmp_path):
+    """WeasyPrint notu sayfalara bölmez: numarası yerindedir ama sonu sayfanın dışında kalır."""
+    _, hatalar, eksik = diz(tmp_path, "# Bir\n\nSatır.{700} Öbür satır.{3}")
+    assert yaziya(tmp_path / "kitap.pdf").count("kelime") < 703 and not eksik
+    assert len(hatalar) == 1 and re.match(r"taşan dipnot: PDF'in \d+\. sayfasında 1 numaralı not", hatalar[0])
 
 
 def test_yinelenen_tablo_basligi_yanlis_alarm_vermez(tmp_path, monkeypatch, capsys):

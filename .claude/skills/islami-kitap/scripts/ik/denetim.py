@@ -184,16 +184,18 @@ def denetle(k):
 
 def dipnot_denetle(k, bilgi, neyin="PDF'in"):
     """Sayfa altı dipnotların kesin hataları: metinde işareti olup kendisi basılmayan not; her bölümde 1'den başlayıp
-    atlamadan gitmeyen numara. Numarası atlamayan kayıp da (bölümün son notu) işaretinden yakalanır."""
+    atlamadan gitmeyen numara; sayfanın altından taşan not. Numarası atlamayan kayıp da (bölümün son notu) işaretinden yakalanır."""
     bolumler = bilgi["dipnotlar"] or []
     if k.meta.get("dipnot_numara") != "bolum":  # numara yalnız bu ayarda bölüm başında 1'e döner
-        bolumler = [{a: [x for b in bolumler for x in b[a]] for a in ("isaretler", "notlar")}]
+        bolumler = [{a: [x for b in bolumler for x in b[a]] for a in ("isaretler", "notlar", "tasanlar")}]
     out = []
     for b in bolumler:
         basilan = {no for no, _ in b["notlar"]}
         kayip = {no for no, _, _ in b["isaretler"]} - basilan
         out += [f"kayıp dipnot: {neyin} {s}. sayfasında {no} numaralı işaret var, notun kendisi hiçbir sayfanın altında yok: {bas}"
                 for no, s, bas in b["isaretler"] if no in kayip]
+        out += [f"taşan dipnot: {neyin} {s}. sayfasında {no} numaralı not sayfa altına sığmıyor, sayfa numarasının üstüne ya da sayfanın dışına taşıyor"
+                for no, s in b["tasanlar"]]
         for (no, s), sira in zip(b["notlar"], (x for x in count(1) if x not in kayip)):
             if no != sira:
                 out.append(f"dipnot sırası bozuk: {neyin} {s}. sayfasının altında {sira} numaralı not beklenirken {no} numaralı not var")

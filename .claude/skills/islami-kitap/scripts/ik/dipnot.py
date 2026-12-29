@@ -16,6 +16,7 @@ import ast
 import importlib
 import inspect
 import re
+from collections import defaultdict
 
 SURUM = "70"
 DUZELTMELER = {
@@ -89,27 +90,33 @@ def duzelt():
 
 
 def dokum(belge):
-    """Dizilen belgede her bölümün dipnotları: [{"isaretler": [(no, sayfa, notun başı)], "notlar": [(no, sayfa)]}].
+    """Dizilen belgede her bölümün dipnotları: [{"isaretler": [(no, sayfa, notun başı)], "notlar": [(no, sayfa)], "tasanlar": [(no, sayfa)]}].
 
     İşaret metindeki numara, not sayfa altındaki numaradır; ikisi de basıldıkları sırayla gelir, sayfa PDF'in sayfasıdır.
+    Taşan, sayfa altına tek başına sığmayan nottur: WeasyPrint notu sayfalara bölmez, metin alanının altından aşağı akıtır.
     PDF'in metninden değil kutulardan okunur: satır başına düşen "527." gibi bir sayı dipnot sanılmaz.
     WeasyPrint'in iç yapısı değişmişse None döner."""
-    bolumler, yeri = [{"isaretler": [], "notlar": []}], {}
+    bolumler, yeri, tasan = [defaultdict(list)], {}, set()
     try:
         for e in belge.pages[0]._page_box.children[0].element.iter():
             sinif = (e.get("class") or "").split()
             if e.tag == "section" and "bolum" in sinif:
-                bolumler.append({"isaretler": [], "notlar": []})
+                bolumler.append(defaultdict(list))
             elif "dn" in sinif:
                 yeri[e] = bolumler[-1]
         for s, sayfa in enumerate(belge.pages, 1):
+            metin_alti = sayfa._page_box.content_box_y() + sayfa._page_box.height
             for kutu in sayfa._page_box.descendants(True):
+                if type(kutu).__name__ == "FootnoteAreaBox":  # kutular dıştan içe gelir: önce alan, sonra notların numaraları
+                    tasan.update(n.element for n in kutu.children if n.position_y + n.margin_height() > metin_alti + 8)  # 8 px: yarım satır
                 tur = (kutu.element_tag or "").partition("::")[2]
                 if tur not in ("footnote-call", "footnote-marker") or hasattr(kutu, "text"):  # kutunun içindeki yazı da aynı adı taşır
                     continue
                 no = int(re.search(r"\d+", "".join(getattr(c, "text", "") for c in kutu.descendants())).group())
                 if tur == "footnote-marker":
                     yeri[kutu.element]["notlar"].append((no, s))
+                    if kutu.element in tasan:
+                        yeri[kutu.element]["tasanlar"].append((no, s))
                 else:
                     bas = " ".join("".join(kutu.element.itertext()).split())
                     yeri[kutu.element]["isaretler"].append((no, s, bas[:50] + "…" if len(bas) > 50 else bas))
