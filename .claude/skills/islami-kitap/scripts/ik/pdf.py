@@ -14,7 +14,7 @@ from . import paralel as paralelmod
 from .duzen import Duzen
 from .satir import buyuk_harf, cozumle, tipografi, tr_sira
 from .veri import MEALLER, OKUNUS
-from .yazitipi import YaziTipleri, hecelemeyi_kaydet
+from .yazitipi import YaziTipleri, hecelemeyi_kaydet, yaslamayi_duzelt
 
 SKILL = Path(__file__).resolve().parents[2]
 E = html.escape
@@ -536,6 +536,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
     import weasyprint
 
     hecelemeyi_kaydet()
+    yaslamayi_duzelt()
     yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"))
     d = Duzen(k.meta)
     notlar = list(yt.notlar)
