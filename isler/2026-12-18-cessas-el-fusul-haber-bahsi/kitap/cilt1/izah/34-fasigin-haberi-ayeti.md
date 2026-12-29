@@ -56,6 +56,6 @@ Muhatap buraya kadar, haber-i vâhidi kabul edenlerin delillerine itiraz ediyord
 **Müslim'in ilk delili.** Müslim, *Sahîh*'inin mukaddimesinde hadisin güvenilir râvilerden alınması gerektiğini anlatırken önce bu âyeti, ardından şahitlik âyetlerini [Bakara 2/282; Talâk 65/2] okur. Ona göre haber ile şahitlik bazı yönlerden ayrılır, ama en önemli noktada birleşir: İlim ehli fâsığın ne haberini ne şahitliğini kabul eder (Müslim, *el-Câmiu's-sahîh*, Mukaddime, 1). *Bize göre* âyet iki alanda da haber verenin hâline bakar; şahitlikteki sayı şartı başka âyetlerdendir.
 
 ::: not Sıradaki kısım
-Şahitlikte iki kişi aranırken haberde neden bir kişi yetsin? Muhatap bu kez haberi şahitliğe kıyaslar.
+Şahitlikte iki kişi aranırken haberde neden bir kişi yetsin? Muhatap bu kez haberi şahitliğe kıyas eder.
 :::
 :::

@@ -3416,13 +3416,41 @@ Muhatap buraya kadar, haber-i vâhidi kabul edenlerin delillerine itiraz ediyord
 **Müslim'in ilk delili.** Müslim, *Sahîh*'inin mukaddimesinde hadisin güvenilir râvilerden alınması gerektiğini anlatırken önce bu âyeti, ardından şahitlik âyetlerini [Bakara 2/282; Talâk 65/2] okur. Ona göre haber ile şahitlik bazı yönlerden ayrılır, ama en önemli noktada birleşir: İlim ehli fâsığın ne haberini ne şahitliğini kabul eder (Müslim, *el-Câmiu's-sahîh*, Mukaddime, 1). *Bize göre* âyet iki alanda da haber verenin hâline bakar; şahitlikteki sayı şartı başka âyetlerdendir.
 
 ::: not Sıradaki kısım
-Şahitlikte iki kişi aranırken haberde neden bir kişi yetsin? Muhatap bu kez haberi şahitliğe kıyaslar.
+Şahitlikte iki kişi aranırken haberde neden bir kişi yetsin? Muhatap bu kez haberi şahitliğe kıyas eder.
 :::
 :::
 
 [^okuma98]: Şâmile nüshasındaki "أَنَّهُمَا" (o ikisi) basılı neşre göre "أَنَّهُمْ" (onlar) diye düzeltildi (III, 100). Kastedilenler, Velîd'in gönderildiği Benî Mustalik kabilesidir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 278).
 
 [^okuma99]: Şâmile nüshasında "وَجَعْلَهُ فَاسِقًا" diye harekelenmiştir; bu hâliyle söz "onun fâsıklığını ve fâsık sayılmasını bilmiyorsak" anlamına gelir. Basılı neşirde hareke yoktur (III, 100). Tercümede "وَجَعَلَهُ" okundu: Onu fâsık sayan Allah'tır. Cessâs aşağıda da "Allah Teâlâ onun fâsıklığına hükmedince" der.
+
+::: paralel Haberi Şahitliğe Kıyas Eden İtiraz ve Cevabı | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 101 (Şâmile neşri, kitap nr. 676)
+وَاسْتَدَلَّ عَلَى اعْتِبَارِ خَبَرِ الِاثْنَيْنِ: أَنَّ الشَّهَادَاتِ عَلَى الْحُقُوقِ لَا يُقْبَلُ فِيهَا أَقَلُّ مِنْ الِاثْنَيْنِ، وَأَنَّ الْوَاحِدَ غَيْرُ مَقْطُوعٍ بِشَهَادَتِهِ، فَكَذَلِكَ يَجِبُ أَنْ يَكُونَ حُكْمُهُ فِي أُمُورِ الدِّيَانَاتِ، ثُمَّ لَمْ يَجْمَعْ بَيْنَهُمَا لِعِلَّةٍ تُوجِبُ قِيَاسَ الْأَخْبَارِ عَلَى الشَّهَادَاتِ.
+
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: وَلَيْسَتْ الشَّهَادَةُ أَصْلًا لِلْأَخْبَارِ، لِاتِّفَاقِ الْجَمِيعِ عَلَى قَبُولِ أَخْبَارِ الْعَبِيدِ، وَالْمَحْدُودِينَ فِي الْقَذْفِ، وَخَبَرِ النِّسَاءِ وَحْدَهُنَّ.
+
+وَاتَّفَقَ الْجَمِيعُ أَيْضًا: عَلَى أَنَّ الشَّهَادَاتِ فِي الْأَمْوَالِ غَيْرُ مَقْبُولَةٍ، إلَّا مِنْ الْأَحْرَارِ غَيْرِ الْمَحْدُودِينَ فِي الْقَذْفِ، وَأَنَّ (شَهَادَةَ) النِّسَاءِ وَحْدَهُنَّ مَقْبُولَةٌ فِي الْوِلَادَةِ، وَنَحْوِهَا، فَثَبَتَ أَنَّ الشَّهَادَاتِ لَيْسَتْ بِأَصْلٍ لِلْأَخْبَارِ.
+
+وَلَوْ كَانَتْ الشَّهَادَاتُ أَصْلًا لِذَلِكَ لَوَجَبَ أَنْ لَا يُقْبَلَ الْخَبَرُ فِي إثْبَاتِ حَدِّ الزِّنَا إلَّا أَرْبَعَةٌ، كَمَا لَا يُقْبَلُ عَلَى الزِّنَا إلَّا شَهَادَةُ أَرْبَعَةٍ، وَلَوَجَبَ أَنْ لَا يُقْبَلَ خَبَرُ النِّسَاءِ، وَإِنْ كَثُرْنَ، مَعَ الرِّجَالِ فِي الْحُدُودِ، كَمَا لَا يُقْبَلُ شَهَادَتُهُنَّ فِيهَا، فَدَلَّ عَلَى مَا وَصَفْنَا: أَنَّ الْأَخْبَارَ غَيْرُ مُعْتَبَرَةٍ بِالشَّهَادَاتِ.
+
+وَيَلْزَمُهُ أَيْضًا أَنْ يَعْتَبِرَ فِي الْأَخْبَارِ، رَجُلَيْنِ أَوْ رَجُلًا وَامْرَأَتَيْنِ، فِيمَا يُقْبَلُ فِيهِ شَهَادَةُ النِّسَاءِ مَعَ الرِّجَالِ: أَنَّ الشَّهَادَاتِ كَذَلِكَ حُكْمُهَا فِي هَذَا الْوَجْهِ، وَلَمْ يَعْتَبِرْ ذَلِكَ أَحَدٌ فِي الْأَخْبَارِ، فَدَلَّ عَلَى صِحَّةِ مَا وَصَفْنَا.
+
+وَيَدُلُّ أَيْضًا عَلَى ذَلِكَ: أَنَّ الشَّهَادَةَ لَا تُقْبَلُ إلَّا عَلَى الْمُعَايَنَةِ. وَالْأَخْبَارُ يُقْبَلُ فِيهَا: فُلَانٌ عَنْ فُلَانٍ، وَيُعْتَبَرُ فِي الشَّهَادَاتِ ذِكْرُ لَفْظِ الشَّهَادَةِ، وَلَا يُعْتَبَرُ ذَلِكَ فِي الْخَبَرِ، وَالْخَبَرُ يَصِحُّ نَقْلُهُ عَنْ السَّامِعِ وَإِنْ لَمْ يَأْمُرْهُ بِالنَّقْلِ عَنْهُ، وَالشَّهَادَةُ عَلَى الشَّهَادَةِ لَا تَصِحُّ، إلَّا بِتَحْمِيلِ الشَّاهِدِ إيَّاهُ، وَأَمْرِهِ بِالشَّهَادَةِ عَلَى شَهَادَتِهِ.
+---
+[Bu kimse], iki kişinin haberinin şart koşulacağına da şöyle istidlâl etmiştir: Haklara dair şahitliklerde iki kişiden azı kabul edilmez, tek kişinin şahitliğiyle de hüküm verilmez. O hâlde din işlerinde de [tek kişi hakkındaki] hükmün böyle olması gerekir. Bununla birlikte [bu kimse], haberlerin şahitliklere kıyas edilmesini gerektiren bir illetle ikisini birleştirmemiştir.
+
+Ebû Bekir {rh} dedi ki: Şahitlik, haberler için asıl değildir. Çünkü kölelerin ve kazf haddi vurulmuş kimselerin haberlerinin, bir de kadınların tek başlarına [verdikleri] haberin kabulünde herkes ittifak etmiştir.
+
+Herkes şunda da ittifak etmiştir: Mallar hakkındaki şahitlikler ancak hür olan ve kazf haddi vurulmamış kimselerden kabul edilir; kadınların tek başlarına şahitliği de [ancak] doğum ve benzeri konularda kabul edilir.[^okuma105] Böylece şahitliklerin haberler için asıl olmadığı sabit olmuştur.
+
+Şahitlikler [haberler] için asıl olsaydı, zina haddinin [bir hüküm olarak] ispatında haberin ancak dört kişiden kabul edilmesi gerekirdi; nitekim zina hakkında ancak dört kişinin şahitliği kabul edilir. Hadler hakkında kadınların haberinin de, sayıları çok olsa ve erkeklerle birlikte [haber verseler] bile, kabul edilmemesi gerekirdi; nitekim hadlerde [kadınların] şahitliği kabul edilmez. Bu da vasfettiğimiz şeye delâlet eder: Haberler şahitliklerle ölçülmez.
+
+[Bu kimseye] şu da lâzım gelir: Kadınların erkeklerle birlikte şahitliğinin kabul edildiği konularda, haberlerde de iki erkeği ya da bir erkek ile iki kadını şart koşmalıdır; çünkü şahitliklerin bu yöndeki hükmü böyledir. Hâlbuki haberlerde bunu hiç kimse şart koşmamıştır. Bu da vasfettiğimiz şeyin doğruluğuna delâlet eder.
+
+Buna şu da delâlet eder: Şahitlik ancak gözle görmeye (muâyene) dayanırsa kabul edilir; haberlerde ise "falan, falandan" [diye nakletmek] kabul edilir. Şahitliklerde şahitlik lafzının söylenmesi şarttır, haberde bu şart değildir. Haberi, onu işitmiş olan kimseden nakletmek, o kimse kendisinden nakledilmesini emretmemiş olsa bile sahihtir. Şahitlik üzerine şahitlik ise ancak [asıl] şahidin bunu [kendisinden nakledecek kimseye] yüklemesi (tahmîl) ve ona, kendi şahitliğine şahitlik etmesini emretmesiyle sahih olur.
+:::
+
+[^okuma105]: Neşirde "وَأَنَّ (شَهَادَةَ) النِّسَاءِ وَحْدَهُنَّ مَقْبُولَةٌ فِي الْوِلَادَةِ، وَنَحْوِهَا" şeklindedir. Parantez içi muhakkik eklemesidir; asıl nüshada "وَحْدَهُنَّ"den sonra bir de "غَيْرُ" vardır, muhakkik onu çıkarmıştır (III, 101, dn. 1–2). Bu kelimeyle cümle "doğum ve benzeri konularda kabul edilmez" anlamına gelir. Cessâs'ın kastı bu olamaz: Doğumda tek bir kadının şahitliğinin kabul edildiğini söylemişti (III, 70). Kadınların tek başlarına doğuma şahitliğinin câiz olduğunda ilim ehli arasında ihtilaf bulunmadığını da belirtir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, IV, 69). Belki de "غَيْرُ" doğrudur, "مَقْبُولَةٍ"den sonraki bir "إلَّا" düşmüştür; önceki cümle de böyle kurulmuştur ("غَيْرُ مَقْبُولَةٍ، إلَّا مِنْ …"). O takdirde anlam "ancak doğum ve benzeri konularda kabul edilir" olur. "[Ancak]" eki buna ve delilin akışına göre konuldu: Önceki paragrafta haberi kabul edilen üç zümre (köleler, kazf haddi vurulmuş kimseler, tek başlarına kadınlar) burada aynı sırayla şahitlikte sınırlanır.
 
 == SON KISIM ==
 

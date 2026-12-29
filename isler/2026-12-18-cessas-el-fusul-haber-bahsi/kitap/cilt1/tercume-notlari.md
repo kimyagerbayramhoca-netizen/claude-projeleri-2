@@ -395,6 +395,31 @@ III, 96'da baskı "دليل على لزوم", Şâmile "دَلِيلًا عَل�
 | Ebû Hanîfe'nin istisnası | Cessâs yalnız hadleri anar (*Şerh*, VIII, 32); Mergînânî kısası da ekler (*el-Hidâye*, III, 118). Metinde "hadler dışında" kaldı, çünkü söz Cessâs'tan aktarılıyor. |
 | Ali'nin sözü (Buhârî, Diyât, 21) | Buhârî'de muallaktır. Geçersiz sayılan, ikinci adam hakkındaki şahitliktir (*Mebsût*: "لَا أُصَدِّقُكُمَا عَلَى الثَّانِي"; İbn Hacer de böyle der, *Fethu'l-bârî*, XII, 227). "Diyet" kesilen elin diyetidir (*Mebsût*, IX, 169). Serahsî "ellerinizi keserdim" sözünü tehdit sayar; aynı sayfada Şâfiî'nin bununla şahitlere kısası gerekli gördüğünü de aktarır. |
 
+### III, 101 (blok 34)
+
+Baskının 101. sayfası ve altındaki dört muhakkik notu görüntüden okundu; metin Şâmile ile aynı.
+
+| Yer | Neşir | Karar |
+|---|---|---|
+| III, 101 | "وأن (شهادة) النساء وحدهن مقبولة في الولادة ونحوها" | "(شهادة)" muhakkik eklemesidir (dn. 1). Asıl nüshada "وحدهن"den sonra "غير" vardır, muhakkik onu çıkarmıştır (dn. 2). "غير مقبولة في الولادة" bu hâliyle olamaz: *Şerhu Muhtasari't-Tahâvî*, IV, 69 [16546/1634] "ولا خلاف بين أهل العلم في جواز شهادة النساء وحدهن في الولادة" der. Ya "غير" fazladır (neşrin tercihi) ya da ardından gelen "إلا" düşmüştür. "[Ancak]" eki iki ihtimalde de doğrudur, çünkü delil şahitliğin burada sınırlı oluşuna dayanır (okuma105). Yazma nüshaya bakılmadan kesinleşmez. |
+| III, 101 | "أَنَّ الشَّهَادَاتِ كَذَلِكَ حُكْمُهَا" | "Çünkü" diye çevrildi (لِأَنَّ takdiri). "أنّ"den önce harf-i cerrin düşmesi Arapçada olağandır; dipnot konmadı. |
+| III, 101 | "وَإِنْ كَثُرْنَ، مَعَ الرِّجَالِ" | "Sayıları çok olsa ve erkeklerle birlikte [haber verseler] bile". Ara söz yalnız "وإن كثرن"dir; "مع الرجال" kadınların haberinin kaydıdır. Serahsî aynı delili kurarken "وروايتهن في باب الحدود كرواية الرجال" der (*Usûl*, I, 355 [6301/347]). |
+| III, 101 | "أَصْلًا لِذَلِكَ" | "[Haberler] için asıl". "Bunun için" denirse Türkçede "bu sebeple" anlaşılıyor. |
+| III, 101 | "إلَّا عَلَى الْمُعَايَنَةِ" | "Gözle görmeye (muâyene) dayanırsa". Muhakkik, Hanefîlerin bu şarttan istisnaları için Mevsılî'nin *el-İhtiyâr*'ına gönderir (II, 139, 140, 143; dn. 4). |
+
+**Bağımsız denetim (2026-12-29, `opus-danisman`).** Ciddi hata yok; 2 orta, 7 küçük bulgu ve dipnot için üç öneri. Dayanak gösterilen yerler metinde tek tek doğrulandı, hepsi işlendi.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| ¶1 | "Kesin hüküm verilmez" → "hüküm verilmez". "Kesin hüküm" bu kitapta yakîn için kullanılıyor (III, 54); burada yargı kastediliyor, krş. III, 173: "لأن شهادتهما تقطع بها الأحكام" ve "الحران يقطع بشهادتهما ولا يقطع بشهادة العبدين". |
+| ¶1 | "O hâlde" (فكذلك) ve "[tek kişi hakkındaki] hükmün"; "ikisini" sözü haber ile şahitlikten hemen sonraya alındı, yoksa "iki kişi" anlaşılıyordu. |
+| ¶4 | "[Haberler] için asıl"; "[kadınların] şahitliği"; "(itibar)" ayracı kaldırıldı, çünkü çekimli fiilden sonra terim ayracı oturmuyor. |
+| ¶5, ¶6 | "[Bu kimseye]"; "[kendisinden nakledecek kimseye] yüklemesi (tahmîl)", krş. III, 153: "حتى يقول له: اشهد على شهادتي بذلك، فيحملها إياه". |
+| Başlık | "Kıyaslayan" günlük dilde "karşılaştıran" demektir; "Kıyas Eden" yapıldı (izah 33'ün son notunda da). |
+| okuma105 | III, 70 ("فيقبل فيها شهادة امرأة واحدة") ve üç zümrenin aynı sırayla sınırlanması eklendi. |
+
+**İzah için kayıt.** "[Ancak]" eki "herkes ittifak etmiştir" sözünün kapsamını genişletir; izahta Cessâs'ın açık bir icmâ nakli gibi kullanılmaz.
+
 ## Sıradaki bloklar için hazır kaynaklar (III, 100–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
@@ -403,6 +428,12 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 |---|---|---|
 | 34 | Müslim, *el-Câmiu's-sahîh*, Mukaddime, 1 [1727/9–10]; Nevevî, *Şerhu Sahîhi Müslim*, I, 61–62 [1711/61–62] | Haber ile şahitliğin birleştiği ve ayrıldığı yönler (Mukaddime izah 33'te kullanıldı) |
 | 34 | Cessâs, *Ahkâmü'l-Kur'ân*, II, 233 [23579/631]; II, 238 [23579/636]; II, 240 [23579/638] | Şahitliğin üç esası; "bilgi gerektirmeyen haberleri kabulün câiz olduğuna delâlet" |
+| 34 | Serahsî, *Usûl*, I, 353–355 [6301/345–347] | Aynı farklar: haber veren önce kendini bağlar; kadın sayısı yalnız şahitlikte şarttır; âmânın ve kazf haddi vurulmuşun rivayeti. **Kayıt:** Hasan b. Ziyâd'ın Ebû Hanîfe'den rivayetinde kazf haddi vurulmuşun rivayeti kabul edilmez; Cessâs'ın "herkes ittifak etmiştir" sözüyle birlikte anılacak |
+| 34 | Cessâs, *Şerhu Muhtasari't-Tahâvî*, II, 453 [16546/992]; IV, 69 [16546/1634]; VI, 177, 218, 293 [16546/2653, 2694, 2769]; *Ahkâmü'l-Kur'ân*, II, 223 [23579/621], V, 118 [23579/1664] | Hilâl haberinde köle, kazf haddi vurulmuş ve kadın; doğumda kadın şahitliği; hadlerde kadın; kölenin şahitliği; tövbeden sonra şahitlik |
+| 34 | Cessâs, *el-Fusûl*, III, 70 [676/699] | Doğumda tek kadının şahitliği yeter: "iki kişiden azı kabul edilmez" öncülü şahitlikte bile genel değildir |
+| 34 | Cessâs, *el-Fusûl*, III, 152–153 [676/770–771] | Aynı farklar mürsel bahsinde: "falan, falandan" sözü haberde kabul edilir, şahitlikte "beni şahitliğine şahit tuttu" demek gerekir; râvi "benden rivayet et" demese de nakil câizdir, şahitte yükleme şarttır |
+| 34 | Cessâs, *el-Fusûl*, III, 173–174 [676/788–789] | İki hürün şahitliğiyle hükmedilir, iki kölenin şahitliğiyle hükmedilmez, haberleri ise birdir; kazf haddi vurulmuş Ebû Bekre ile Şibl b. Ma'bed'in haberini seleften kimse ayırmamıştır |
+| 34 | Şâfiî, *er-Risâle*, s. 372 dolayı; Mevsılî, *el-İhtiyâr*, II, 139–143 | Rivayet ile şahitliğin farkı; muâyene şartının istisnaları. **Henüz açılmadı** |
 | 35 | Basılı neşir, III, 102, dipnot 1 | "حتى" yerine asıl nüshada "عيسى" yazılı |
 | 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci; Hakem b. Ebi'l-Âs |
 | 35 | Cessâs, *el-Fusûl*, III, 286–288 | Zülyedeyn kıssasında Îsâ b. Ebân'ın görüşü (izah 22'de kullanıldı) |
