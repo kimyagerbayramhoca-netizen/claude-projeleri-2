@@ -189,7 +189,8 @@ def pdf_denetle(yol, k, bilgi):
         gomulmemis = [s.split()[0] for s in satirlar if len(s.split()) > 4 and s.split()[-5] == "no"]
         if gomulmemis:
             out.append("gömülmemiş yazı tipi: " + ", ".join(gomulmemis) + " (matbaa reddeder)")
-        beklenen = {bilgi["yazi_tipi"].replace(" ", "").lower(), "amiri", "amiriquran", "qpchafs", "hafs"}
+        beklenen = {bilgi["yazi_tipi"].replace(" ", "").lower(), "amiri", "amiriquran", "qpchafs", "hafs",
+                    str(bilgi.get("arapca_yazi_tipi") or "Amiri").replace(" ", "").lower()}
         yabanci = []
         for s in satirlar:
             ad = s.split()[0].split("+")[-1].replace("-", "").lower() if s.split() else ""

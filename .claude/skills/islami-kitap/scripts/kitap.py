@@ -266,7 +266,7 @@ def komut_kontrol(a):
     yt = YaziTipleri("Gentium Book Plus")
     print(f"Metin yazı tipi : {yt.metin}")
     print(f"Kur'ân hattı    : {'KFGQPC Hafs (Medine Mushafı)' if yt.qpc else 'Amiri Quran (Hafs indirilemedi)'}")
-    print(f"Arapça          : Amiri (skill içinde)")
+    print("Arapça          : Amiri (künyede arapca_yazi_tipi ile Scheherazade New; ikisi de skill içinde)")
     for arac, ne, pk in (("pdftoppm", "önizleme", "poppler-utils"), ("pdffonts", "yazı tipi denetimi", "poppler-utils"),
                          ("soffice", "Word dosyasını gözle kontrol", "libreoffice-writer")):
         durum = "var" if shutil.which(arac) else f"yok → apt-get install {pk}"

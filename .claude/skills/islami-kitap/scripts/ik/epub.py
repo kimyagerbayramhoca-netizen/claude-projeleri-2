@@ -40,6 +40,8 @@ def _xhtml(s: str) -> str:
 
 
 class EpubYazar(HtmlYazar):
+    SON_BAGLI = False
+
     def __init__(self, k, yt, d):
         super().__init__(k, yt, d)
         self.dn_no = 0
@@ -142,7 +144,7 @@ def _kucult(kaynak: Path, hedef: Path, metin: str):
 
 
 def uret(k, hedef: Path):
-    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"))
+    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"), k.meta.get("arapca_yazi_tipi"))
     d = Duzen(k.meta)
     m = k.meta
     y = EpubYazar(k, yt, d)
@@ -224,8 +226,12 @@ def uret(k, hedef: Path):
             fontlar.append((ad, yol, aile, kalin, False))
         if yt.qpc:
             fontlar.append(("qpc-hafs.ttf", Path(yt.qpc), "QPC Hafs", False, False))
+        if yt.arapca != "Amiri":
+            for ad, s in (("arapca", "Regular"), ("arapca-bold", "Bold")):
+                yol = Path(yt.arapca_dosyalari[s])
+                fontlar.append((ad + yol.suffix.lower(), yol, yt.arapca, s == "Bold", False))
 
-        css = _css(k, fontlar, bool(yt.qpc))
+        css = _css(k, fontlar, bool(yt.qpc)) + yt.arapca_css()
         manifest, spine = [], []
         z = zipfile.ZipFile(hedef, "w")
         z.writestr(zipfile.ZipInfo("mimetype"), "application/epub+zip", compress_type=zipfile.ZIP_STORED)

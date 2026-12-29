@@ -41,6 +41,24 @@ def izah_bosluklari(k, belge):
     return out
 
 
+def son_kelimeyi_bagla(parcalar):
+    """Ortalanan Arapçanın son iki kelimesini bölünmez boşlukla bağlar: son satırda tek kelime kalmaz. Kaynak metin değişmez."""
+    if sum(len(p["s"].split()) for p in parcalar if p["t"] in ("yazi", "ar")) < 4:
+        return parcalar
+    for p in reversed(parcalar):
+        if p["t"] == "dn":
+            continue
+        if p["t"] not in ("yazi", "ar"):  # sonda âyet ya da saygı ifadesi var: dokunulmaz
+            break
+        s = p["s"].rstrip()
+        i = s.rfind(" ")
+        if i >= 0:
+            p["s"] = s[:i] + "\u00a0" + s[i + 1:] + p["s"][len(s):]
+            if any(h.isalpha() for h in s[i + 1:]):  # yalnız noktalama bağlandıysa bir önceki kelimeye geç
+                break
+    return parcalar
+
+
 def _url(p):
     return Path(p).resolve().as_uri()
 
@@ -54,6 +72,8 @@ def dipnot_ayir(html):
 
 
 class HtmlYazar:
+    SON_BAGLI = True  # yalnız PDF: e-kitapta ve web'de satır sonları okuyucuya göre değişir
+
     def __init__(self, k, yt: YaziTipleri, duzen: Duzen, dizin_sayfalari=None, bos_sayfa=0):
         self.k = k
         self.yt = yt
@@ -65,9 +85,10 @@ class HtmlYazar:
         self.kullanilan_dn = set()
 
     # ---------- satır içi ----------
-    def ic(self, metin):
+    def ic(self, metin, son_bagli=False):
         out = []
-        for p in cozumle(metin, self.k):
+        parcalar = cozumle(metin, self.k)
+        for p in son_kelimeyi_bagla(parcalar) if son_bagli else parcalar:
             t = p["t"]
             if t == "yazi":
                 s = E(p["s"])
@@ -117,7 +138,7 @@ class HtmlYazar:
         if t == "p":
             return f"<p>{self.ic(b['metin'])}</p>"
         if t == "ar":
-            return f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(b["metin"])}</p>'
+            return f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(b["metin"], self.SON_BAGLI)}</p>'
         if t == "baslik":
             h = f"h{b['seviye']}"
             return f'<{h} id="{b["id"]}">{self.ic(b["metin"])}</{h}>'
@@ -222,7 +243,7 @@ class HtmlYazar:
         else:
             for i, o in enumerate(og):
                 if o[0] == "ar":
-                    parcalar.append(f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(o[1])}</p>')
+                    parcalar.append(f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(o[1], self.SON_BAGLI)}</p>')
                 elif o[0] == "okunus":
                     parcalar.append(f'<p class="okunus"><span class="etk">Okunuşu: </span>{self.ic(o[1])}</p>')
                 elif o[0] == "tr":
@@ -455,7 +476,7 @@ class HtmlYazar:
         }
         for a, v in degiskenler.items():
             sablon = sablon.replace("{{" + a + "}}", v)
-        return sablon
+        return sablon + self.yt.arapca_css(_url)
 
     def html(self):
         govde = dipnot_ayir("\n".join(self.belge()))
@@ -489,7 +510,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
     import weasyprint
 
     hecelemeyi_kaydet()
-    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"))
+    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"), k.meta.get("arapca_yazi_tipi"))
     d = Duzen(k.meta)
     notlar = list(yt.notlar)
 
@@ -563,7 +584,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
             if a.startswith("b") and a[1:].isdigit():
                 bolum_sayfalari.setdefault(a, i + 1)
     return {"sayfa": toplam, "notlar": notlar, "ana_baslangic": (ana_i + 1) if ana_i is not None else None,
-            "yazi_tipi": yt.metin, "duzen": d, "bolum_sayfalari": bolum_sayfalari,
+            "yazi_tipi": yt.metin, "arapca_yazi_tipi": yt.arapca, "duzen": d, "bolum_sayfalari": bolum_sayfalari,
             "dizin": y1.dizin_listesi() if y1.dizin_sayfalari else [],
             "dizin_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "dizin" in s.anchors), None),
             "lugat_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "lugatce" in s.anchors), None)}

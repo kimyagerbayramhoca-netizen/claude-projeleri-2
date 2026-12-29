@@ -60,7 +60,8 @@ h1 .dn, h2 .dn, h3 .dn { font-size: 1rem; font-weight: normal; font-style: norma
 /* Dipnotlar */
 .dn { float: footnote; font-size: 8.4pt; line-height: 1.32; text-align: justify; text-indent: 0; hyphens: auto;
   font-weight: normal; font-style: normal; color: #000; letter-spacing: 0; text-transform: none; }
-.dn::footnote-call { content: counter(footnote); font-size: 0.68em; vertical-align: super; line-height: 0; padding-left: 0.05em; font-weight: normal; font-style: normal; }
+/* \2060 (kelime birleştirici): işaret, ait olduğu kelimeden kopup satır başına düşmez */
+.dn::footnote-call { content: "\2060" counter(footnote); font-size: 0.68em; vertical-align: super; line-height: 0; padding-left: 0.05em; font-weight: normal; font-style: normal; }
 .dn::footnote-marker { content: counter(footnote) ". "; }
 .dn-ara { font-size: 0.68em; vertical-align: super; line-height: 0; font-weight: normal; font-style: normal; } /* yan yana iki dipnot: 5,6 */
 .dnp { display: block; }

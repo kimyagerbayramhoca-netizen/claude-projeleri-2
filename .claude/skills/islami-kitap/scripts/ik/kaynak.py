@@ -16,7 +16,7 @@ VARSAYILAN = {
     "isbn": "", "baski": "1. Baskı", "yil": "", "sehir": "", "adres": "", "iletisim": "", "telif": "",
     "kunye_ek": [], "ithaf": "", "besmele_sayfasi": True, "icindekiler": True,
     "boyut": "roman", "cilt": "amerikan", "kenar": None, "punto": None, "satir_araligi": 1.42,
-    "yazi_tipi": "Gentium Book Plus", "word_yazi_tipi": None,
+    "yazi_tipi": "Gentium Book Plus", "word_yazi_tipi": None, "arapca_yazi_tipi": "Amiri",
     "renk": "siyah", "vurgu_rengi": "#1F4E5F",
     "tasma": 3, "kesim_isareti": True, "bolum_sag_sayfa": True,
     "dipnot_numara": "bolum", "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet", "okunus": False, "ayet_karekod": False,

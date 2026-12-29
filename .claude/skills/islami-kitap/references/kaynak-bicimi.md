@@ -33,6 +33,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `kenar` | Elle kenar boşluğu, mm: `"18 20 19 14"` (üst alt iç dış). Boşsa boy ve cilde göre hesaplanır |
 | `punto`, `satir_araligi` | Metin puntosu (boşsa boydan) ve satır aralığı (1.42) |
 | `yazi_tipi`, `word_yazi_tipi` | Metin yazı tipi (Gentium Book Plus; yoksa Gentium Plus / Libertine / Noto Serif) |
+| `arapca_yazi_tipi` | Arapça metnin yazı tipi: `Amiri` (varsayılan) ya da `Scheherazade New` (daha açık ve yuvarlak nesih; ikisi de skill'le gelir). Bilgisayarda kurulu başka bir yazı tipinin adı da yazılabilir. Âyetler Mushaf hattıyla, süs ve âyet ayraçları Amiri ile kalır. Scheherazade New biraz daha büyük ve açık aralıklı dizilir, bu yüzden sayfa sayısı değişebilir |
 | `renk`, `vurgu_rengi` | `siyah` (tek renk iç baskı, varsayılan) ya da `renkli` + başlık/çerçeve rengi |
 | `tasma`, `kesim_isareti` | Kesim payı mm (3) ve kesim işaretleri |
 | `forma` | 0 = cilt türüne göre; 16 / 32 yazılırsa sayfa sayısı o katına tamamlanır |
