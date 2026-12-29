@@ -18,10 +18,12 @@ cd "$U" || exit 1
 kur() { python3 uretec/kur.py "$@" >> "$G/kur.log" 2>&1 || { tail -5 "$G/kur.log"; echo "HATA: ünite kurulamadı (günlük: $G/kur.log)"; exit 1; }; }
 : > "$G/kur.log"; kur; [ -z "$HEDEF" ] || kur --fotokopi
 grep -i "uyarı" "$G/kur.log"
-( node "$O/render.js" .; node "$O/ek_olc.js" unite.html ) > "$G/ogrenci.log" 2>&1 &
+SB=0; grep -q '<section class="sayfa s1 sb ' unite.html && SB=1        # soru bankası: sütunlar, şıklar ve çalışma yeri ayrıca ölçülür
+olc() { node "$O/ek_olc.js" "$@"; [ $SB = 0 ] || node "$O/sb_olc.js" "$@" | sed 's/^yerleşim temiz/soru sayfaları temiz/'; }
+( node "$O/render.js" .; olc unite.html ) > "$G/ogrenci.log" 2>&1 &
 if [ -n "$HEDEF" ]; then
-  ( node "$O/render.js" . --ogretmen --baski; node "$O/ek_olc.js" unite.html ogretmen ) > "$G/ogretmen.log" 2>&1 &
-  ( node "$O/render.js" . --fotokopi; node "$O/ek_olc.js" unite-fotokopi.html ) > "$G/siyah-beyaz.log" 2>&1 &
+  ( node "$O/render.js" . --ogretmen --baski; olc unite.html ogretmen ) > "$G/ogretmen.log" 2>&1 &
+  ( node "$O/render.js" . --fotokopi; olc unite-fotokopi.html ) > "$G/siyah-beyaz.log" 2>&1 &
 fi
 python3 uretec/dogrula.py > "$G/dogrula.log" 2>&1 &
 wait
@@ -30,14 +32,17 @@ bak() { # ad, günlük, aranan satır: yoksa kusurdur
   KUSUR=2; echo "KUSUR  $1 → $G/$2.log"
   { if [ "$2" = dogrula ]; then grep "^HATA" "$G/$2.log"; tail -2 "$G/$2.log" | sed 's/: \[.*//'; else grep "^s\.\?[0-9]*\( (kimlik\|: \)\|HATA\|taş\|Error" "$G/$2.log"; fi; } | head -$EN | cut -c1-260 | sed 's/^/         /'; }
 bak "öğrenci: taşma" ogrenci "^Taşma yok"; bak "öğrenci: yerleşim" ogrenci "^yerleşim temiz"
+[ $SB = 0 ] || bak "öğrenci: soru sayfaları" ogrenci "^soru sayfaları temiz"
 if [ -n "$HEDEF" ]; then
   bak "öğretmen: taşma" ogretmen "taşma yok"; bak "öğretmen: yerleşim" ogretmen "^yerleşim temiz"
   bak "siyah beyaz: yerleşim" siyah-beyaz "^yerleşim temiz"
+  [ $SB = 0 ] || { bak "öğretmen: soru sayfaları" ogretmen "^soru sayfaları temiz"; bak "siyah beyaz: soru sayfaları" siyah-beyaz "^soru sayfaları temiz"; }
 fi
 bak "hesaplar: $(grep -c '^OK' "$G/dogrula.log") denetim doğru" dogrula "SONUÇ: hepsi doğru"
 grep -q "kutu taşması \[kose-ic" "$G/ogrenci.log" && echo "         (kose-ic: ters yazılı neden kutusu dolu; nedenleri kısalt, iki sütunda 7'şer satır var, satır yaklaşık 45 karakter)"
 ELLE=$(grep -c '^ELLE' "$G/dogrula.log"); [ "$ELLE" = 0 ] || echo "bak    $ELLE sözlü bilgi hesapla değil sayfadaki sözle bağlandı; doğruluğunu danışmana sor ($G/dogrula.log, ELLE satırları)"
 grep "BİLGİ:" "$G/dogrula.log" | cut -c1-300 | sed 's/^ *BİLGİ:/bak   /'
+[ $SB = 0 ] || grep "^BİLGİ" "$G/ogrenci.log" | sed 's/^BİLGİ */bak    /' | head -6
 [ $KUSUR = 0 ] || echo "         HATA satırı, tutması gerekirken TUTMAYAN koşulu yazar. \"kimlik\", json'daki ve şablondaki sayfa numarasıdır."
 if [ -z "$HEDEF" ]; then
   [ $KUSUR = 0 ] && echo "SONUÇ: temiz (yalnız öğrenci nüshası; teslimden önce hedef klasörle çalıştır)" || echo "SONUÇ: düzeltilecek kusur var"

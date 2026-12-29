@@ -40,7 +40,6 @@ uretec/kur.py:      u = KO.Unite(__file__, {}); SB.bagla(u); u.calistir()
 uretec/dogrula.py:  SB.denetle(__file__, sayfa_oku(__file__)); D.sonuc()
 Yerleşim denetimi:  node yerel-ortak/sb_olc.js unite.html [ogretmen]
 """
-import difflib
 import hashlib
 import html as _html
 import itertools
@@ -69,6 +68,7 @@ SERIT, DIP = 270.0, 266.5                # alt şeridin üstü, sütunların bit
 PAY = 4.0                                # iki soru arasında en az boşluk
 COZUM_EN = (EN - 2 * 5.0) / 3            # çözüm sayfası: üç sütun, 5 mm ara
 COZUM_UST, COZUM_DIP = 21.0, 281.0
+AN_BAS, AN_SATIR, AN_ARA = 9.0, 9.2, 5.0  # cevap anahtarı: ünite başlığı, test satırı, üniteler arası (stildeki .an yükseklikleriyle aynı)
 
 
 # ================================================================== veri
@@ -124,6 +124,8 @@ def topla(uretec):
         yol = os.path.join(kok, ad, "uretec", "unite.json")
         if os.path.exists(yol) and _json(yol)["tur"] in ("unite", "deneme"):
             o.append(oku(os.path.dirname(yol)))
+            for t in o[-1]["testler"]:
+                t["unite"] = f'{o[-1]["no"]}. {o[-1]["ad"]}' if o[-1]["tur"] == "unite" and o[-1]["no"] else o[-1]["ad"]
     return sorted(o, key=lambda v: (v["tur"] == "deneme", v.get("no", 0)))
 
 
@@ -269,6 +271,10 @@ def dagit(boylar, agirlik, kaplar, pay=PAY):
     return en_iyi[1], en_iyi[2]
 
 
+NASIL = ('<div class="cz-nasil"><b>Nasıl okunur?</b> Dairedeki harf doğru şıktır. Çizgili satır, en çok seçilen yanlış şıkkın hangi yanılgıdan doğduğunu söyler: '
+         'sen de onu işaretlediysen testin altında yazan konu anlatımı sayfasını aç.</div>')
+
+
 # ================================================================== sayfalar
 class _Kitap:
     """unite.json'daki bütün sayfaları sırayla kurar."""
@@ -312,7 +318,7 @@ class _Kitap:
 
     def don(self, t):
         d = next((x for x in self.v["duraklar"] if x["kod"] == t["durak"]), None) if t.get("durak") else None
-        s = f'konu anlatımı s. {d["ka"]}' if d else "konu anlatımı s. " + " · ".join(f'{x["ka"]} <small>({x["kod"]})</small>' for x in self.v["duraklar"])
+        s = f'konu anlatımı s. {d["ka"]}' if d else "konu anlatımı s. " + " · ".join(f'<i>{x["ka"]} <small>({x["kod"]})</small></i>' for x in self.v["duraklar"])
         return f'<div class="sb-don{"" if d else " cok"}"><span>Yanlışın varsa aç:</span><b>{s}</b></div>'
 
     def pusula(self, t):
@@ -321,7 +327,7 @@ class _Kitap:
         for s in t["sorular"]:
             ad, ka = self.v["kaynak"].get(s.get("kaynak"), ("?", "?"))
             o += f'<span data-pusula="{s["no"]}"><b>{s["no"]}</b>{s.get("kaynak", "?")} <i>s. {ka}</i></span>'
-        return f'<div class="sb-pusula"><em>Yanlışın hangi duraktan?</em><div style="--k:{math.ceil(len(t["sorular"]) / 2)}">{o}</div></div>'
+        return f'<div class="sb-pusula"><em>Yanlışın varsa aç: durak ve konu anlatımı sayfası</em><div style="--k:{math.ceil(len(t["sorular"]) / 2)}">{o}</div></div>'
 
     def serit(self, *ic):
         return f'<div class="sb-serit">{"".join(ic)}</div>'
@@ -386,20 +392,6 @@ class _Kitap:
         return (f'<header class="hud"><span class="logo"><svg viewBox="0 0 24 24"><use href="#logo-yildiz"/></svg>Kimya Rotası {v["sinav"]}</span>'
                 f'<span class="yer">Soru bankası · <b>{v["no"]}. ünite</b></span></header>{self.u.yt["cini"]()}')
 
-    def harita(self, en, boy):
-        import akil_haritasi as AH
-        from pathlib import Path
-        yol = os.path.join(self.v["uretec"], "harita.json")
-        if not os.path.exists(yol):
-            return '<p class="sb-yok">uretec/harita.json daha yazılmadı</p>'
-        fontlar = AH.fontlari_bul(os.path.join(os.path.dirname(ORTAK), "fontlar"))
-        try:
-            svg, _ = AH.haritala(AH.Olcer(fontlar), _json(yol), en * 10, boy * 10, True, False, Path(yol).parent)
-        except AH.Hata as e:
-            self.u._uyar(f"harita sayfaya sığmıyor (uretec/harita.json): {e}; ifadeleri kısalt ya da düğüm azalt")
-            return '<p class="sb-yok">Harita sığmıyor: uretec/harita.json ifadelerini kısalt</p>'
-        return svg
-
     def yil_cizgesi(self):
         """Sınavda bu ünite: yıl yıl çıkan soru sayısı (koyu: konusu yeni programda aynen var, açık: bir bölümü var)."""
         y = self.v["yillar"]
@@ -412,7 +404,7 @@ class _Kitap:
             for j in range(tam + kis):
                 o.append(f'<rect x="{x:.2f}" y="{alt - bir * (j + 1) + .4:.2f}" width="{w:.2f}" height="{bir - .5:.2f}" rx=".5" fill="{"var(--sb)" if j < tam else "var(--sb-a)"}" stroke="var(--sb-k)" stroke-width=".3"/>')
             o.append(f'<text x="{x + w / 2:.2f}" y="{alt - bir * (tam + kis) - 1.2:.2f}" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="3.1" fill="var(--obs)">{tam + kis}</text>')
-            o.append(f'<text x="{x + w / 2:.2f}" y="{alt + 4.4:.2f}" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="2.9" fill="var(--obs-2)">{yil}</text>')
+            o.append(f'<text x="{x + w / 2:.2f}" y="{alt + 4.4:.2f}" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="2.9" fill="var(--ko)">{yil}</text>')
         return f'<svg class="sb-yil" viewBox="0 0 {en} {boy}" role="img" aria-label="Yıllara göre çıkmış soru sayısı">{"".join(o)}</svg>'
 
     def merdiven(self):
@@ -427,12 +419,13 @@ class _Kitap:
         return f'<div class="sb-merdiven">{o}</div>'
 
     def acilis(self):
+        import harita
         import mini_sinav as MS
         v, y = self.v, self.u.yt
-        self.ekle(f'{y["zemin"]()}{self.hud()}<main class="ic sb-ac"><div class="sb-acb">{y["rozet"](str(v["no"]), "ÜNİTE", "keh" if v["sinav"] == "TYT" else "kob")}'
-                  f'<div><span class="ust">Hatırlatma haritası</span><h1>{self.y.c(v["ad"])}</h1></div>'
+        self.ekle(f'{y["zemin"]()}{self.hud()}<main class="ic sb-ac"><div class="sb-acb">{y["rozet"](str(v["no"]), "-", "keh" if v["sinav"] == "TYT" else "kob")}'
+                  f'<div><span class="ust">{v["no"]}. ünite · hatırlatma haritası</span><h1>{self.y.c(v["ad"])}</h1></div>'
                   f'<div class="balon">Önce haritaya bak. Sonra kitabı kapat, dalları aklından say. Miyav!</div>{y["av"]("pamuk")}</div>'
-                  f'<div class="sb-harita">{self.harita(186, 226)}</div></main>', "sb-acilis")
+                  f'<div class="sb-harita">{harita.ciz(self.u, False, 186, 226)}</div></main>', "sb-acilis")
         sat = ""
         for t in v["testler"]:
             sat += (f'<tr data-plan="{t["kod"]}"><td><b>{t["etiket"]}</b></td><td>{self.y.c(t["ad"])}</td><td>{t["sayfa"]}</td><td>{t["soru"]}</td><td>{t["sure"]}</td>'
@@ -455,25 +448,44 @@ class _Kitap:
 
     # ---- kitabın sonu
     def anahtar(self, testler, sayfa):
-        """Cevap anahtarı: her test bir satır, dörder dörder; sayfada üç sütun."""
+        """Cevap anahtarı ünite ünite: bir ünite iki sütuna bölünmez, sütunlar olabildiğince eşit dolar."""
+        kume = [(ad, list(ts)) for ad, ts in itertools.groupby(testler, key=lambda t: t["unite"])]
+        boy = [AN_BAS + AN_SATIR * len(ts) for _, ts in kume]
+
+        def doldur(kap):
+            sut, dolu = [[]], 0.0
+            for k, b in zip(kume, boy):
+                if sut[-1] and dolu + AN_ARA + b > kap:
+                    sut.append([])
+                    dolu = 0.0
+                dolu += b + (AN_ARA if sut[-1] else 0)
+                sut[-1].append(k)
+            return sut
+        kap = max(boy, default=0)
+        while len(doldur(kap)) > 3 * sayfa:
+            kap += 2
+        if kap > COZUM_DIP - 23:
+            self.u._uyar(f"cevap anahtarı {sayfa} sayfaya sığmıyor (sütun {kap:.0f} mm); plan_veri.py'deki \"anahtar\" sayfasını artır")
+        sut = doldur(kap)
+
         def satir(t):
             c = cevaplar(t)
-            g = "".join(f"<i>{c[i:i + 5]}</i>" for i in range(0, len(c), 5))
-            return f'<div class="an" data-an="{t["kod"]}"><b>{t["etiket"].replace("Test ", "")}</b><span>{g}</span></div>'
-        kap = math.ceil(len(testler) / sayfa / 3)
+            return f'<div class="an" data-an="{t["kod"]}"><b>{t["etiket"].split()[0] if t["tur"] in ("baglam", "sarmal") else t["etiket"].split()[-1]}</b><span>{"".join(f"<i>{c[i:i + 5]}</i>" for i in range(0, len(c), 5))}</span></div>'
+        def unite(ad, ts):
+            uzun = ' class="uzun"' if len(ad) > 30 else ""
+            return f'<div class="an-unite"><h3{uzun}>{self.y.c(ad)}</h3>{"".join(map(satir, ts))}</div>'
         for p in range(sayfa):
-            dilim = testler[p * 3 * kap:(p + 1) * 3 * kap]
-            sut = "".join(f'<div class="an-sutun">{"".join(satir(t) for t in dilim[k * kap:(k + 1) * kap])}</div>' for k in range(3))
-            self.ekle(f'<div class="cz-bas"><h2>Cevap anahtarı</h2><span>Harfler beşer beşer yazılır: 1–5, 6–10, 11–15. sorular</span></div><div class="an-kap">{sut}</div>', "son")
+            ic = "".join('<div class="an-sutun">' + "".join(unite(*k) for k in x) + "</div>" for x in sut[3 * p:3 * p + 3])
+            self.ekle(f'<div class="cz-bas"><h2>Cevap anahtarı</h2><span>Harfler beşer beşer yazılır: 1–5, 6–10, 11–15. sorular</span></div><div class="an-kap">{ic}</div>', "son")
 
     def cozumler(self, testler):
         """Çözümler üç sütuna sırayla dökülür; test başlığı ilk çözümünden ayrılmaz."""
-        akis = []
+        akis = [(testler[0], NASIL, self.olcu["cz-nasil"][0])] if testler else []
         for t in testler:
             for i, s in enumerate(t["sorular"]):
                 bas = f'<h3 class="cz-test">{t["etiket"]}<span>{self.y.c(t["ad"])}</span></h3>' if i == 0 else ""
                 akis.append((t, bas + self.y.cozum(s), self.olcu["cz-" + s["kimlik"]][0]))
-        kap, sutunlar, dolu = COZUM_DIP - COZUM_UST, [[]], 0.0
+        kap, sutunlar, dolu = COZUM_DIP - COZUM_UST, [[]], 0.0             # test başlığı ilk çözümüyle aynı blokta ölçülür
         for t, h, boy in akis:
             if sutunlar[-1] and dolu + boy > kap:
                 sutunlar.append([])
@@ -493,7 +505,7 @@ class _Kitap:
             hepsi = [t for w in topla(v["uretec"]) for t in w["testler"]]
             testler = [t for t in hepsi if yazilmis(t)]
             v["_testler"], v["_eksik"] = testler, [t["etiket"] for t in hepsi if not yazilmis(t)]
-            blok = []
+            blok = [("cz-nasil", "cozum", NASIL)]
             for t in testler:
                 for i, s in enumerate(t["sorular"]):
                     bas = f'<h3 class="cz-test">{t["etiket"]}<span>{y.c(t["ad"])}</span></h3>' if i == 0 else ""
@@ -607,6 +619,24 @@ def _soru_denetle(k, s, t, v, h, kontrol, yakin):
     return harf
 
 
+def benzerleri_yaz(kokler, esik=.8):
+    """Yalnız sayısı değişmiş ya da neredeyse aynı kalmış sorular (BİLGİ). kokler: [(ad, soru metni)]. Ardışık kelime çiftleri karşılaştırılır."""
+    cift, yer, bulunan = [], {}, []
+    for i, (_, metin) in enumerate(kokler):
+        k = re.sub(r"\d+(?:,\d+)?", "#", re.sub(r"[^\w\s#]", " ", metin)).split()
+        c = set(zip(k, k[1:])) if len(k) >= 8 else set()
+        cift.append(c)
+        ortak = {}
+        for x in c:
+            for j in yer.get(x, ()):
+                ortak[j] = ortak.get(j, 0) + 1
+            yer.setdefault(x, []).append(i)
+        bulunan += [(kokler[j][0], kokler[i][0]) for j, n in ortak.items() if n / (len(c) + len(cift[j]) - n) >= esik]
+    if bulunan:
+        print(f"     BİLGİ: {len(bulunan)} soru çifti neredeyse aynı (belki yalnız sayısı farklı), birini değiştir: " + "; ".join(f"{a} ile {b}" for a, b in bulunan[:5]) + (" …" if len(bulunan) > 5 else ""))
+    return bulunan
+
+
 def _karisim(t, v, kontrol):
     """Durak testinin karışımı plandaki hedefe uyuyor mu?"""
     s, p = t["sorular"], t["plan"]
@@ -684,6 +714,8 @@ def denetle(dogrula_dosyasi, html=None):
         if t["tur"] in ("sarmal", "deneme"):
             yok = [(s["no"], s.get("kaynak")) for s in t["sorular"] if s.get("kaynak") not in v["kaynak"]]
             kontrol(f"{ad}: her sorunun durağı planda var {yok or ''}", not yok)
+        if t["tur"] == "deneme" and sorted(str(s.get("kaynak")) for s in t["sorular"]) != sorted(t["dagilim"]):
+            print(f"     BİLGİ: {ad}: durakları plandakinden farklı (plan: {', '.join(t['dagilim'])}); on deneme birlikte bütün kitabı tarar, değiştirdiğini öteki denemede dengele")
         if t["tur"] == "sarmal" and not yok:
             say = [sum(int(s["kaynak"].split(".")[0]) in us for s in t["sorular"]) for us, _ in t["dagilim"]]
             kontrol(f"{ad}: dağılım {say} (plan {[n for _, n in t['dagilim']]}: bu ünite, önceki, eskiler)", say == [n for _, n in t["dagilim"]])
@@ -704,9 +736,7 @@ def denetle(dogrula_dosyasi, html=None):
             plan = {k: int(s) for k, s in re.findall(r'<tr data-plan="([^"]+)"><td>.*?</td><td>.*?</td><td>(\d+)</td>', html)}
             yer = {t["kod"]: next((bas[n] for n, x in SD.sayfalar(html).items() if f'data-soru="{t["kod"]}-1"' in x), None) for t in v["testler"]}
             kontrol("test planındaki sayfa numaraları testlerin yeriyle aynı", all(yer[k] in (None, s) for k, s in plan.items()) and len(plan) == len(v["testler"]))
-    for (a, x), (b, y) in itertools.combinations(kokler, 2):
-        if len(x) > 40 and difflib.SequenceMatcher(None, x, y).quick_ratio() > .93 and difflib.SequenceMatcher(None, x, y).ratio() > .9:
-            print(f"     BİLGİ: {a} ile {b} neredeyse aynı soru; birini değiştir")
+    benzerleri_yaz(kokler)
     return anahtar
 
 
@@ -720,6 +750,7 @@ def _son_denetle(uretec, v, html, kontrol):
     hepsi = [t for w in topla(uretec) for t in w["testler"]]
     testler = [t for t in hepsi if yazilmis(t)]
     kontrol(f"kitabın sonunda {len(testler)} testin anahtarı ve çözümü var", bool(testler))
+    benzerleri_yaz([(f"{t['etiket']} · {s['no']}", duz(soru_metni(s, False))) for t in testler for s in t["sorular"]])
     if not html:
         return {}
     an = {k: re.sub(r"</?i>", "", c) for k, c in re.findall(r'data-an="([^"]+)"><b>.*?</b><span>(.*?)</span>', html)}
@@ -731,13 +762,15 @@ def _son_denetle(uretec, v, html, kontrol):
         print(f"     BİLGİ: {len(eksik)} test daha yazılmadığı için anahtarda ve çözümlerde yok: {', '.join(eksik[:12])}{' …' if len(eksik) > 12 else ''}")
     else:
         n = len(SD.sayfalar(html)) - v["anahtar"]
-        kontrol(f"çözümler {n} sayfa (plan {v['cozum']})", n == v["cozum"])
+        kontrol(f"çözümler {n} sayfaya sığıyor (planda {v['cozum']})", n <= v["cozum"])
+        if n < v["cozum"]:
+            print(f"     BİLGİ: çözümler plandan {v['cozum'] - n} sayfa kısa; artan sayfa not sayfası olur ya da plan_veri.py'deki KURAL[\"soru\"][\"cozum_sayfada\"] yükseltilir")
     return an
 
 
 # ================================================================== stil (ortak stil.css'e dokunmadan)
 STIL = """
-.sb { --sb: #F0A21A; --sb-k: #8C5500; --sb-a: #FFF0CF; --sb-y: #1B1D26; --sl: 12mm; --sg: 15mm; }
+.sb { --ko: #2E2E2E; --gr: #5C5C5C; --sb: #F0A21A; --sb-k: #8C5500; --sb-a: #FFF0CF; --sb-y: #1B1D26; --sl: 12mm; --sg: 15mm; }
 .sb.ayt { --sb: #2B50B5; --sb-k: #1B3584; --sb-a: #E6ECFB; --sb-y: #FFFFFF; }
 .sayfa.sb { background: #fff; } .sb.sag { --sl: 15mm; --sg: 12mm; }
 .sb-bas { position: absolute; left: var(--sl); right: var(--sg); top: 12.6mm; height: 17.4mm; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 3.6mm; align-items: center; border-bottom: .55mm solid var(--obs); padding-bottom: 2.4mm; }
@@ -747,7 +780,7 @@ STIL = """
 .sb-ad h2 { font-family: var(--baslik); font-weight: 800; font-size: 18pt; line-height: 1.04; margin-top: .4mm; color: var(--obs); }
 .sb-sure { border: .4mm solid var(--obs); border-radius: 2mm; height: 14mm; min-width: 24mm; padding: 0 2.6mm; display: grid; align-content: center; justify-items: center; gap: .5mm; font-size: 9.6pt; line-height: 1.15; white-space: nowrap; }
 .sb-sure b { font-weight: 900; }
-.sb-devam { position: absolute; left: var(--sl); right: var(--sg); top: 12.4mm; height: 5.4mm; display: flex; justify-content: flex-end; align-items: baseline; gap: 2mm; border-bottom: .3mm solid var(--obs); font-size: 8.4pt; font-weight: 700; color: var(--obs-2); }
+.sb-devam { position: absolute; left: var(--sl); right: var(--sg); top: 12.4mm; height: 5.4mm; display: flex; justify-content: flex-end; align-items: baseline; gap: 2mm; border-bottom: .3mm solid var(--obs); font-size: 8.4pt; font-weight: 700; color: var(--ko); }
 .sb-devam b { font-weight: 900; color: var(--sb-k); }
 .sb-sutunlar { position: absolute; left: var(--sl); right: var(--sg); display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
 .sb-sutunlar::before { content: ""; position: absolute; left: calc(50% - .12mm); top: 0; bottom: 0; width: .25mm; background: #C4CFD5; }
@@ -759,8 +792,8 @@ STIL = """
 .sb-no { min-width: 6.6mm; height: 5.8mm; padding: .7mm 1.2mm 0; border: .4mm solid var(--obs); border-radius: 1.5mm; display: grid; place-items: center; font-family: var(--baslik); font-weight: 800; font-size: 11pt; line-height: 1; background: #fff; }
 .sb-nokta { display: inline-flex; gap: .75mm; vertical-align: .1mm; } .sb-nokta i { width: 2mm; height: 2mm; border-radius: 50%; border: .3mm solid var(--sb-k); background: #fff; } .sb-nokta i.d { background: var(--sb-k); }
 .sb-ek { font-style: normal; font-weight: 900; font-size: 7pt; line-height: 1; border: .3mm solid var(--sb-k); color: var(--sb-k); border-radius: 1mm; padding: .5mm 1.2mm .4mm; }
-.sb-tekrar { margin-left: auto; display: flex; align-items: center; font-size: 7pt; font-weight: 800; line-height: 1; color: var(--gum-k); }
-.sb-tekrar i { width: 3mm; height: 3mm; border: .3mm solid var(--gum-k); border-radius: .5mm; margin: 0 .7mm 0 2mm; background: #fff; }
+.sb-tekrar { margin-left: auto; display: flex; align-items: center; font-size: 7pt; font-weight: 800; line-height: 1; color: var(--gr); }
+.sb-tekrar i { width: 3mm; height: 3mm; border: .3mm solid var(--gr); border-radius: .5mm; margin: 0 .7mm 0 2mm; background: #fff; }
 .sb-soru p, .sb-soru li { font-size: 9.7pt; line-height: 1.36; font-weight: 600; color: #000; } .sb-soru p + p { margin-top: 1mm; }
 .sb-soru p b { font-weight: 900; } .sb-soru p b.kok { font-weight: 800; } .sb-soru u, .sb-baglam u { text-decoration-thickness: .28mm; text-underline-offset: .55mm; }
 .sb-sabit { font-weight: 600; white-space: normal; }
@@ -774,7 +807,7 @@ STIL = """
 .sb .siklar.s5 { grid-template-columns: repeat(5, auto); justify-content: space-between; } .sb .siklar.s3 { grid-template-columns: repeat(3, 1fr); } .sb .siklar.s2 { grid-template-columns: repeat(2, 1fr); } .sb .siklar.s1 { grid-template-columns: 1fr; gap: .8mm; }
 .sb .sik { display: grid; grid-template-columns: 4.7mm minmax(0, 1fr); column-gap: 1.3mm; align-items: start; border: 0; border-radius: 0; padding: 0; background: none; font-size: 9.7pt; font-weight: 600; line-height: 1.32; white-space: normal; color: #000; }
 .sb .siklar.s5 .sik, .sb .siklar.s3 .sik, .sb .siklar.s2 .sik { white-space: nowrap; grid-template-columns: 4.7mm auto; justify-content: start; }
-.sb .sik b { display: grid; place-items: center; width: 4.7mm; height: 4.7mm; margin: 0; border: .3mm solid var(--obs-2); border-radius: 50%; background: #fff; font-size: 7.8pt; font-weight: 900; line-height: 1; }
+.sb .sik b { display: grid; place-items: center; width: 4.7mm; height: 4.7mm; margin: 0; border: .3mm solid var(--ko); border-radius: 50%; background: #fff; font-size: 7.8pt; font-weight: 900; line-height: 1; }
 .sb .siklar.tab { grid-template-columns: 1fr; gap: 0; } .sb .siklar.tab > div { display: grid; grid-template-columns: 4.7mm repeat(var(--n), 1fr); column-gap: 2mm; align-items: center; padding: .55mm 0; } .sb .siklar.tab > div + div { border-top: .2mm solid #D5DEE2; }
 .sb .siklar.tab span { text-align: center; } .sb .sik-bas { font-size: 9pt; font-weight: 900; line-height: 1.2; }
 .sb-baglam { background: var(--sb-a); border-radius: 3mm; padding: 3mm 4mm 3.4mm; }
@@ -784,13 +817,13 @@ STIL = """
 .bb-ic.yan { display: grid; grid-template-columns: 1fr auto; gap: 5mm; align-items: center; } .bb-ic.yan > div:last-child { background: #fff; border-radius: 2mm; padding: 1.6mm 2.4mm; max-width: 92mm; } .bb-ic .sb-gorsel, .bb-ic .sb-tablo { margin: 0; }
 .sb-baglam.dar { padding: 2.2mm 2.8mm 2.4mm; border-radius: 2.2mm; margin-bottom: 2.4mm; } .sb-baglam.dar .bb-bas { margin-bottom: 1.1mm; } .sb-baglam.dar .bb-bas span { margin-left: 0; } .sb-baglam.dar .bb-ic p { font-size: 9.5pt; line-height: 1.34; } .sb-baglam.dar .sb-gorsel, .sb-baglam.dar .sb-tablo { margin: 1.4mm auto 0; } .sb-baglam.dar .sb-tablo { background: #fff; }
 .sb-serit { position: absolute; left: var(--sl); right: var(--sg); top: 270mm; height: 12mm; display: flex; gap: 3mm; align-items: stretch; justify-content: flex-end; }
-.sb-lejant { flex: 1; display: flex; align-items: center; gap: 3mm; border-top: .3mm solid #C4CFD5; font-size: 8pt; font-weight: 800; color: var(--obs-2); line-height: 1.2; } .sb-lejant > span { white-space: nowrap; } .sb-lejant p { font-weight: 700; flex: 1; } .sb-lejant b { font-weight: 900; }
-.sb-tarih { display: flex; align-items: flex-end; gap: 1.4mm; } .sb-tarih i { width: 17mm; height: 5mm; border-bottom: .3mm dotted var(--obs); }
-.sb-don { flex: 1; background: var(--sb-a); border-radius: 2.4mm; padding: 0 4mm; display: flex; align-items: center; gap: 2.4mm; font-size: 9.4pt; line-height: 1.2; } .sb-don span { font-weight: 800; color: var(--sb-k); white-space: nowrap; } .sb-don b { font-weight: 900; font-size: 11pt; } .sb-don small { font-size: 8.4pt; font-weight: 800; color: var(--obs-2); } .sb-don.cok b { font-size: 9.4pt; }
-.sb-net { display: flex; gap: 2mm; flex: none; } .sb-net span { width: 18.5mm; border: .4mm solid var(--obs); border-radius: 2mm; background: #fff; font-size: 7.6pt; font-weight: 900; line-height: 1; padding: 1.2mm 1.6mm; color: var(--obs-2); } .sb-net .son { border-color: var(--sb-k); border-width: .6mm; color: var(--sb-k); }
-.sb-pusula { flex: 1; min-width: 0; background: var(--sb-a); border-radius: 2.4mm; padding: 0 3mm; display: grid; grid-template-columns: 17mm 1fr; gap: 2.6mm; align-items: center; } .sb-pusula em { font-style: normal; font-weight: 900; font-size: 7.8pt; line-height: 1.14; color: var(--sb-k); }
-.sb-pusula > div { display: grid; grid-template-columns: repeat(var(--k), auto); justify-content: space-between; gap: 1mm 1.6mm; } .sb-pusula span { font-size: 8pt; font-weight: 700; line-height: 1.1; white-space: nowrap; color: #000; } .sb-pusula span b { display: inline-block; min-width: 4mm; font-weight: 900; color: var(--sb-k); margin-right: .9mm; } .sb-pusula i { font-style: normal; color: var(--obs-2); }
-.alt.sb-alt { left: var(--sl); right: var(--sg); bottom: 5.4mm; justify-content: flex-start; gap: 3mm; letter-spacing: .02em; text-transform: none; font-size: 8pt; font-weight: 800; color: var(--obs-2); } .sag .alt.sb-alt { flex-direction: row-reverse; }
+.sb-lejant { flex: 1; display: flex; align-items: center; gap: 3mm; border-top: .3mm solid #C4CFD5; font-size: 8pt; font-weight: 800; color: var(--ko); line-height: 1.2; } .sb-lejant > span { white-space: nowrap; } .sb-lejant p { font-weight: 700; flex: 1; } .sb-lejant b { font-weight: 900; }
+.sb-tarih { display: flex; align-items: flex-end; gap: 1.4mm; font-size: 8pt; font-weight: 800; line-height: 1.2; color: var(--ko); } .sb-serit > .sb-tarih { padding-bottom: 1mm; } .sb-tarih i { width: 17mm; height: 5mm; border-bottom: .3mm dotted var(--obs); }
+.sb-don { flex: 1; background: var(--sb-a); border-radius: 2.4mm; padding: 0 4mm; display: flex; align-items: center; gap: 2.4mm; font-size: 9.4pt; line-height: 1.2; } .sb-don span { font-weight: 800; color: var(--sb-k); white-space: nowrap; } .sb-don b { font-weight: 900; font-size: 11pt; } .sb-don small { font-size: 8.4pt; font-weight: 800; color: var(--ko); } .sb-don.cok b { font-size: 9.4pt; } .sb-don i { font-style: normal; white-space: nowrap; }
+.sb-net { display: flex; gap: 2mm; flex: none; } .sb-net span { width: 18.5mm; border: .4mm solid var(--obs); border-radius: 2mm; background: #fff; font-size: 7.6pt; font-weight: 900; line-height: 1; padding: 1.2mm 1.6mm; color: var(--ko); } .sb-net .son { border-color: var(--sb-k); border-width: .6mm; color: var(--sb-k); }
+.sb-pusula { flex: 1; min-width: 0; background: var(--sb-a); border-radius: 2.4mm; padding: 0 3mm; display: grid; grid-template-columns: 27mm 1fr; gap: 2.6mm; align-items: center; } .sb-pusula em { font-style: normal; font-weight: 900; font-size: 7.8pt; line-height: 1.14; color: var(--sb-k); }
+.sb-pusula > div { display: grid; grid-template-columns: repeat(var(--k), auto); justify-content: space-between; gap: 1mm 1.6mm; } .sb-pusula span { font-size: 8pt; font-weight: 700; line-height: 1.1; white-space: nowrap; color: #000; } .sb-pusula span b { display: inline-block; min-width: 4mm; font-weight: 900; color: var(--sb-k); margin-right: .9mm; } .sb-pusula i { font-style: normal; color: var(--ko); }
+.alt.sb-alt { left: var(--sl); right: var(--sg); bottom: 5.4mm; justify-content: flex-start; gap: 3mm; letter-spacing: .02em; text-transform: none; font-size: 8pt; font-weight: 800; color: var(--ko); } .sag .alt.sb-alt { flex-direction: row-reverse; }
 .sb-alt .no { width: auto; height: auto; margin: 0; display: block; } .sb-alt .no b { display: block; background: var(--sb); color: var(--sb-y); border-radius: 1.6mm; min-width: 10mm; text-align: center; padding: 1.1mm 2mm .5mm; font-size: 11.5pt; line-height: 1; }
 .sb-konu { color: var(--sb-k); } .sb-yok { position: absolute; left: 30mm; right: 30mm; top: 130mm; text-align: center; font-weight: 900; font-size: 12pt; color: var(--mer-k); }
 .sb.sb-acilis .ic { left: 11mm; right: 11mm; top: 15mm; bottom: 15.4mm; gap: 3mm; }
@@ -803,13 +836,16 @@ STIL = """
 .sb-ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm; } .sb.sb-acilis .et { color: var(--sb-k); } .sb-yil { width: 100%; height: auto; display: block; margin-top: 1mm; } .sb-ikili .kart > p { font-size: 9.2pt; line-height: 1.3; font-weight: 700; margin-top: 1mm; }
 .sb-yol { list-style: none; counter-reset: a; display: grid; gap: 1.7mm; margin-top: 1.6mm; } .sb-yol li { counter-increment: a; position: relative; padding-left: 8mm; font-size: 9.6pt; line-height: 1.3; font-weight: 600; } .sb-yol li b { font-weight: 900; } .sb-yol li::before { content: counter(a); position: absolute; left: 0; top: .1mm; width: 5.6mm; height: 5.6mm; border-radius: 50%; background: var(--sb); color: var(--sb-y); display: grid; place-items: center; padding-top: .5mm; font-family: var(--baslik); font-weight: 800; font-size: 10pt; line-height: 1; }
 .sb-mk { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; } .sb-mb { display: flex; align-items: baseline; gap: 3mm; font-size: 9.2pt; font-weight: 700; line-height: 1.25; } .sb-mb .et { flex: none; } .sb-mb b { font-weight: 900; }
-.sb-merdiven { flex: 1; min-height: 40mm; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2.4mm; margin-top: 2mm; } .sb-merdiven > div { display: flex; flex-direction: column; gap: .7mm; max-width: 26mm; width: 100%; justify-self: center; } .sb-merdiven i { flex: 1; min-height: 2.6mm; border: .3mm solid var(--sb-k); border-radius: .8mm; background: #fff; font-style: normal; font-size: 7pt; font-weight: 800; line-height: 1; color: var(--gum-k); display: grid; place-items: center; } .sb-merdiven i.yok { border-color: transparent; background: none; } .sb-merdiven b { font-size: 8.8pt; font-weight: 900; text-align: center; line-height: 1.2; margin-top: .6mm; }
-.cz-bas { position: absolute; left: var(--sl); right: var(--sg); top: 12.2mm; height: 6.8mm; display: flex; align-items: baseline; justify-content: space-between; border-bottom: .5mm solid var(--obs); } .cz-bas h2 { font-family: var(--baslik); font-weight: 800; font-size: 13.5pt; line-height: 1; color: var(--sb-k); } .cz-bas span { font-size: 8.6pt; font-weight: 800; color: var(--obs-2); }
+.sb-merdiven { flex: 1; min-height: 40mm; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2.4mm; margin-top: 2mm; } .sb-merdiven > div { display: flex; flex-direction: column; gap: .7mm; max-width: 26mm; width: 100%; justify-self: center; } .sb-merdiven i { flex: 1; min-height: 2.6mm; border: .3mm solid var(--sb-k); border-radius: .8mm; background: #fff; font-style: normal; font-size: 7pt; font-weight: 800; line-height: 1; color: var(--gr); display: grid; place-items: center; } .sb-merdiven i.yok { border-color: transparent; background: none; } .sb-merdiven b { font-size: 8.8pt; font-weight: 900; text-align: center; line-height: 1.2; margin-top: .6mm; }
+.cz-bas { position: absolute; left: var(--sl); right: var(--sg); top: 12.2mm; height: 6.8mm; display: flex; align-items: baseline; justify-content: space-between; border-bottom: .5mm solid var(--obs); } .cz-bas h2 { font-family: var(--baslik); font-weight: 800; font-size: 13.5pt; line-height: 1; color: var(--sb-k); } .cz-bas span { font-size: 8.6pt; font-weight: 800; color: var(--ko); }
 .cz-kap { position: absolute; left: var(--sl); right: var(--sg); top: 21mm; height: 260mm; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 5mm; } .cz-sutun { min-width: 0; }
 .cz-test { font-family: var(--baslik); font-weight: 800; font-size: 10.4pt; line-height: 1.1; background: var(--sb-a); border-radius: 1.4mm; padding: 1.1mm 2mm .6mm; margin-bottom: 1.4mm; display: flow-root; } .cz-test span { font-family: var(--govde); font-size: 8.2pt; font-weight: 800; margin-left: 1.8mm; color: var(--sb-k); }
+.cz-nasil { border: .3mm solid var(--sb-k); border-radius: 1.8mm; padding: 1.4mm 2.2mm 1.2mm; margin-bottom: 2.4mm; font-size: 8.4pt; line-height: 1.32; font-weight: 700; color: var(--ko); display: flow-root; } .cz-nasil b { font-weight: 900; color: var(--sb-k); }
 .cz { padding-bottom: 1.7mm; } .cz p { font-size: 8.8pt; line-height: 1.32; font-weight: 600; color: #000; } .cz p b { font-weight: 900; } .cz .cz-no { margin-right: 1mm; color: var(--sb-k); } .cz .cz-harf { display: inline-block; min-width: 3.8mm; text-align: center; border: .3mm solid var(--obs); border-radius: 50%; font-size: 7.6pt; line-height: 3.5mm; margin-right: 1.4mm; }
-.cz p.cz-cel { font-size: 8.4pt; color: var(--obs-2); padding-left: 2.2mm; border-left: .5mm solid var(--sb); margin-top: .5mm; } .cz .cz-cel b { margin-right: 1.2mm; color: var(--sb-k); }
-.an-kap { position: absolute; left: var(--sl); right: var(--sg); top: 23mm; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 7mm; } .an { display: grid; grid-template-columns: 19mm 1fr; align-items: baseline; border-bottom: .2mm solid #C4CFD5; padding: 1.15mm 0 .9mm; font-size: 9.6pt; line-height: 1.2; } .an > b { font-weight: 900; color: var(--sb-k); } .an span { display: flex; gap: 2.2mm; } .an i { font-style: normal; font-weight: 800; letter-spacing: .12em; }
+.cz p.cz-cel { font-size: 8.4pt; color: var(--ko); padding-left: 2.2mm; border-left: .5mm solid var(--sb); margin-top: .5mm; } .cz .cz-cel b { margin-right: 1.2mm; color: var(--sb-k); }
+.an-kap { position: absolute; left: var(--sl); right: var(--sg); top: 23mm; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 6mm; } .an-sutun { min-width: 0; } .an-unite + .an-unite { margin-top: 5mm; }
+.an-unite h3 { height: 9mm; display: flex; align-items: center; background: var(--sb-a); border-radius: 1.6mm; padding: .6mm 2.4mm 0; font-family: var(--baslik); font-weight: 800; font-size: 10.6pt; line-height: 1; white-space: nowrap; overflow: hidden; } .an-unite h3.uzun { font-size: 9pt; white-space: normal; line-height: 1.02; }
+.an { height: 9.2mm; display: grid; grid-template-columns: 17mm 1fr; align-items: center; border-bottom: .2mm solid #C4CFD5; padding: .5mm 0 0 1mm; font-size: 9.8pt; line-height: 1; } .an > b { font-weight: 900; font-size: 9.2pt; color: var(--sb-k); white-space: nowrap; } .an span { display: flex; gap: 1.8mm; } .an i { font-style: normal; font-weight: 800; letter-spacing: .08em; }
 html.ogretmen .sayfa.sb:not(.sb-acilis)::after { top: 3mm; }
 html.ogretmen .sb .sik[data-dogru] { background: none; box-shadow: none; color: var(--ogr); font-weight: 900; } html.ogretmen .sb .sik[data-dogru] > b { background: var(--ogr); border-color: var(--ogr); color: #fff; }
 html.fotokopi .sb { --sb: #DADADA; --sb-k: #000; --sb-a: #F1F1F1; --sb-y: #000; } html.fotokopi .sb-nokta i { border-color: #000; }

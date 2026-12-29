@@ -505,7 +505,8 @@ def arka_P(kitap="TYT"):
     o.append(daire(r0, cizgi=OBS, en=.2))
     for k in range(1, 10):
         a = theta(k)
-        o.append(f'<g transform="rotate({f(a, 3)})">{yazi(0, -(r0 + 6.05), str(k), 10.5, 800, BALOO, OBS, ek=f" data-etiket=\"m{k}\"")}</g>')
+        etiket = f' data-etiket="m{k}"'
+        o.append(f'<g transform="rotate({f(a, 3)})">{yazi(0, -(r0 + 6.05), str(k), 10.5, 800, BALOO, OBS, ek=etiket)}</g>')
     for x in (1.5, 2.5, 3.5, 4.5):
         a = theta(x)
         o.append(f'<g transform="rotate({f(a, 3)})">{yazi(0, -(r0 + 4.1), _sayi_tr(x), 6.8, 900, renk=OBS2)}</g>')

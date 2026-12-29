@@ -68,7 +68,8 @@ const fs = require('fs'), path = require('path');
       const ad = s.querySelector('.sb-ad'), su = s.querySelector('.sb-sure');
       if (ad && su && kutu(ad.querySelector('h2'), s).x1 > kutu(su, s).x0 - 1) out.push(e + 'test adı süre kutusuna değiyor');
       s.querySelectorAll('.cz-sutun, .an-sutun').forEach((c, n) => { const son = c.lastElementChild; if (son && kutu(son, s).y1 > 281.6) out.push(e + `${n + 1}. sütun sayfadan taşıyor (${kutu(son, s).y1.toFixed(1)} mm)`); });
-      s.querySelectorAll('.cz-sutun > *, .an').forEach(x => { if (x.scrollWidth > x.clientWidth + 1) out.push(e + `sütundan yana taşıyor: ${kis(x)}`); });
+      s.querySelectorAll('.cz-sutun > *, .an, .an-unite h3, .an-kap').forEach(x => { if (x.scrollWidth > x.clientWidth + 1) out.push(e + `sütundan yana taşıyor: ${kis(x)}`); });
+      s.querySelectorAll('.an').forEach(x => { const [a, b] = x.children, r = document.createRange(); r.selectNodeContents(a); if (r.getBoundingClientRect().right > b.getBoundingClientRect().left - 2) out.push(e + `anahtarda ad harflere değiyor: ${kis(x)}`); });
       const har = s.querySelector('.sb-harita > svg');
       if (har) {
         const V = har.viewBox.baseVal, T = [...har.querySelectorAll('text[data-s]')].map(x => { const b = x.getBBox(), y = +x.getAttribute('y'), q = +x.getAttribute('font-size'); return { x0: b.x, x1: b.x + b.width, y0: y - .74 * q, y1: y + .2 * q, s: x.dataset.s.split(',').map(Number), m: x.textContent.trim().slice(0, 30) }; });
