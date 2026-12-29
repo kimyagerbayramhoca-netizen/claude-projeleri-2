@@ -449,6 +449,43 @@ Baskının 101. sayfası ve altındaki dört muhakkik notu görüntüden okundu;
 | Şâfiî | Kıyası reddettiği yerde örnek vermeyi kabul ettiği eklendi (s. 372). |
 | Nispet ve söz | An'anede ittifak sözü Cessâs'a nispet edildi. Kelvezânî'nin naklindeki şart zina ile sınırlı değildir. Mahzûm hadisini bu delile bağlayan biziz (*Bize göre*). "Nâfi' b. el-Hâris" ve "Ebû Bekir el-İsmâîlî" tam adlarıyla yazıldı (*Siyer*, XVI, 292 [10906/10141]). |
 
+### III, 101–102 (blok 35)
+
+Baskının 101. ve 102. sayfası ile altlarındaki muhakkik notları görüntüden okundu; bloğun metni Şâmile ile aynı.
+
+| Yer | Neşir | Karar |
+|---|---|---|
+| III, 102 | "بل لا يمكنه حتى إثبات خبر" | Asıl nüshada "حتى" yerinde "عيسى" yazılı (dn. 1). "عَسَى" (belki) olabilir: "أو عسى لم يكن" (III, 9 [676/650]); "لما عسى يجوز أن يكون ويجوز أن لا يكون" (*Ahkâmü'l-Kur'ân*, IV, 16 [23579/1162]). Tercüme neşre göre, öteki okuma dipnotta (okuma106). |
+| III, 102 | "إن لأخبار الآحاد عندنا شرائط في قبوله" | Asıl nüshada "اخبار" yazılı, muhakkik "لأخبار" yapmış (dn. 2). "قبوله"nin zamiri tekildir, haber cinsine döner. Anlam değişmez, dipnot konmadı. |
+| III, 102 | "ذكر أنه كان يحضره جماعة" | "بحضرة جماعة" da okunabilir; anlam aynı kalır, dipnot konmadı. |
+| III, 102 | "إنك صليت ركعة" | "[Yalnız]" eki III, 115'e göre: "إنما صليت ركعة واحدة" [676/738]. |
+| III, 102 | "لأنه يمتنع أن لا يحضر جماعات كثيرة لطلب الهلال، فينفرد برؤيته واحد دونهم" | Tercüme neşre göre. "لا" fazla olabilir; *Ahkâmü'l-Kur'ân*, I, 251'de [23579/249] imkânsız olan tek şeydir: "فغير جائز أن يطلبه الجمع الكثير … ثم يراه النفر اليسير منهم ولا يراه الباقون". Dipnotta söylendi (okuma107). |
+| III, 102 | Zülyedeyn hadisi | Metindeki lafız rivayetlerin birleşmiş hâlidir. "كل ذلك لم يكن" Müslim'de (no. 573 [1727/1233]), "أحق ما يقول" Buhârî'de (no. 1227 [1681/1981]), sorunun Ebû Bekir ile Ömer'e yöneltilmesi Ahmed'in *el-Müsned*'indedir (no. 16708, Abdullah b. Ahmed'in ziyadesi [25794/13203–13204]). Bu lafzın bütününü Kādî Ebû Ya'lâ da verir (*et-Ta'lîkatü'l-kebîre*, I, 211 [127663/196]). |
+
+**Bağımsız denetim (2026-12-29, `opus-danisman`).** Atlanan ya da fazladan cümle yok; 2 orta, 4 küçük bulgu. Dayanak gösterilen yerler (III, 105 [676/731]; III, 115 [676/738]) açılıp doğrulandı, hepsi işlendi.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| ¶1 | "Bir haberi bile ispat etmesi mümkün değildir" sözü, böyle bir haber varmış da ispat edilemiyormuş gibi okunuyordu. "Bir haber [bulunduğunu] ispat etmesi bile" yapıldı. Cessâs aynı sözü III, 105'te açar: "لا يمكن من قال بخبر الاثنين إثبات شيء من هذه الأخبار التي ذكرناها بنقل اثنين، حتى يبلغ به أقصاه". |
+| ¶2 | 16708 numaralı hadis, Ahmed'in değil, oğlu Abdullah'ın rivayetidir; ayraçta söylendi. |
+| ¶4 | Topluluğun nerede bulunduğu açık değildi; "o sırada bir topluluğun da hazır bulunduğunu söyler" yapıldı. |
+| ¶5 | Son cümle iki okuyuşu karıştırıyordu ("hazır bulunmaması" ile "aralarından"). Yalnız neşir okuyuşuna göre yeniden kuruldu; ikinci fiilin birincinin sonucu olduğu (فـ) "… bulunmasın da … görsün, bu imkânsızdır" kalıbıyla verildi. |
+| okuma106 | "حتى"nın muhakkikin düzeltmesi olduğu açıkça yazıldı, III, 105 paraleli eklendi. |
+| okuma107 | "لا"nın fazla olmasının daha muhtemel olduğu *Bize göre* ile söylendi. Dayanak: III, 115'teki "إذا طلبوا الهلال" ve *Ahkâmü'l-Kur'ân*, I, 251. *Şerhu Muhtasari't-Tahâvî*, II, 454 [16546/993] dipnota alınmadı, çünkü oradaki "لأنه لا يمتنع في العادة" sözü de bozuk görünüyor. |
+
+**İzah için kayıt.** III, 115'te "يمتنع في العادة" (âdette imkânsız) kaydı vardır, burada yoktur; kayıt metne değil izaha girer. "أحق ما يقول" sorusunun kime sorulduğu rivayetlerde değişir.
+
+### Şömiz ve kulak yazıları (2026-12-29)
+
+Kapakta kaynak gösterilmediği için müellif tanıtımının dayanakları burada durur.
+
+| Bilgi | Kaynak |
+|---|---|
+| Doğumu 305, Kerhî'den okuması, başlıca eserleri, 7 Zilhicce 370'te Bağdat'ta vefatı | İbn Kutluboğa, *Tâcü't-terâcim*, s. 96 [10925/19] |
+| Genç yaşta Bağdat'a gelişi, Hanefîlerin önderi oluşu, başkadılığı iki defa kabul etmeyişi | Hatîb el-Bağdâdî, *Târîhu Bağdâd*, V, 513–514 [736/2836–2837] |
+| Bağdat'a 325'te girişi, 344'te Nîşâbûr'dan dönüşü, 65 yaşında vefatı | Kureşî, *el-Cevâhirü'l-mudıyye*, I, 84–85 [6725/83–84] |
+| Zühdü ve ilmî yeri | Zehebî, *Siyer*, XVI, 340–341 [10906/10189–10190] |
+
 ## Sıradaki bloklar için hazır kaynaklar (III, 101–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
@@ -461,6 +498,12 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 | 41 | Buhârî, no. 5321–5322 [1681/7951] | Âişe ile Mervân arasında Fâtıma bt. Kays'ın haberi |
 | 35 | Basılı neşir, III, 102, dipnot 1 | "حتى" yerine asıl nüshada "عيسى" yazılı |
 | 37 | Basılı neşir, III, 103–104, dipnotlar | İzin isteme hadisinin ve İbn Mes'ûd haberinin tahrîci; Hakem b. Ebi'l-Âs |
+| 35 | Cessâs, *el-Fusûl*, III, 115 [676/738] | Aynı üç örnek (hilâl, cuma, Zülyedeyn) ve ölçü: Çok sayıda insanın bilmesi gereken şeyi tek kişinin bilmesi âdette imkânsızdır; iki kişilik namazda ise ötekinin sözü alınır |
+| 35 | Cessâs, *el-Fusûl*, III, 185 [676/795], III, 9 [676/650], II, 289 [676/572] | Kıssa râvinin unutması bahsinde (2. cilt); namazda konuşmanın mubah olduğu dönem ve Zülyedeyn'in Bedir'de şehit düşmesi; Zührî: "farzlar sağlamlaşmadan önce" |
+| 35 | Cessâs, *Ahkâmü'l-Kur'ân*, II, 158–160 [23579/556–558], I, 251–254 [23579/249–252] | Zülyedeyn hadisinin uzun tahlili; açık havada hilâl için kalabalık şartı ve umûm-ı belvâ |
+| 35 | Cessâs, *Şerhu Muhtasari't-Tahâvî*, II, 16 [16546/557], II, 453–456 [16546/992–995] | Kıssa kendi isnadıyla; hilâl şahitliği ve bedevînin haberi |
+| 35 | Abdülazîz el-Buhârî, *Keşfü'l-esrâr*, III, 60 [9062/779]; Kudûrî, *et-Tecrîd*, II, 614 [17768/551] | Zülyedeyn haberi (önizlemede görüldü, açılıp okunacak) |
+| 35 | Zülyedeyn hadisinin öteki rivayetleri: Buhârî, no. 482, 714, 1228, 6051, 7250 [1681/812, 1173, 1983, 9064, 10811]; Müslim, no. 573 [1727/1231, 1233]; Taberânî, no. 4224 [1733/5112] | Sorunun kime ve nasıl sorulduğu |
 | 35 | Cessâs, *el-Fusûl*, III, 286–288 | Zülyedeyn kıssasında Îsâ b. Ebân'ın görüşü (izah 22'de kullanıldı) |
 | 37–40 | Şâfiî, *er-Risâle*, s. 432–435 ve 444 [8180/518–520, 530]; Gazâlî, *el-Mustasfâ*, s. 122, 124 [5459/120, 122] | Halifelerin ikinci râvi istemesinin sebepleri |
 | 40 | Gazâlî, *el-Mustasfâ*, s. 135–136 [5459/133–134]; Cessâs, *el-Fusûl*, III, 114–118 [676/737–741] | Umûm-ı belvâ |

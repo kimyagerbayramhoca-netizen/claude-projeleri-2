@@ -15,7 +15,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - [ ] Arapça metin: Şâmile neşrinden harfi harfine, bab bab (`kitap/` içindeki kaynak dosyalarda)
 - [ ] Türkçe tercüme (ağır metin yöntemi) + `tercume-notlari.md` + tahlil raporu
 - [ ] Baskıya hazır PDF (17 × 24 cm, sert kapaklı cilt; kesim paylı, gömülü yazı tipi)
-- [ ] Sert kapak PDF'i (mukavva, oluk ve katlama paylı; sırt kalınlığı sayfa sayısından)
+- [ ] Sert kapak ve şömiz (kâğıt ceket) PDF'i, iki sayfa (mukavva, oluk, katlama ve kulak paylı; sırt kalınlığı sayfa sayısından)
 - [ ] Son kalite kontrolü (`kitap.py denetle` + `tahlil`; isteğe bağlı `teslim-kontrolu`)
 
 ## Bu işe özel kurallar
@@ -35,7 +35,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Şâmile: *el-Fusûl fi'l-usûl*, kitap no 676 (4 cilt; Kuveyt Evkaf neşri sayfalamasıyla). Haber bahsi: [3/31, sayfa 665](https://shamela.ws/book/676/665) → [3/214, sayfa 811](https://shamela.ws/book/676/811). Sonraki bab: [3/215 Ef'âlü'n-Nebî](https://shamela.ws/book/676/812).
 - **Basılı neşrin taraması (2026-12-29'da bulundu):** [İnternet Arşivi, `hanafi_01_20150718_1543`](https://archive.org/details/hanafi_01_20150718_1543), 3. cilt `03.pdf` (thk. Uceyl Câsim en-Neşemî, 2. baskı, 1414/1994; PDF sayfası = basılı sayfa). Şâmile aynı baskıyı kopyalar; baskı harekesizdir, harekeler Şâmile'nindir. Baskının altındaki nüsha farkları ve muhakkik notları Şâmile'de yoktur. Tarama depoya konmaz ve dağıtılmaz, yalnız bağlantısı yazılır.
 - Tespit edilen bablardan bazıları: Bâbü'l-kelâm fi'l-ahbâr ve ihtilâfi'n-nâs fî usûli'l-ahbâr (3/31) · Zikru vücûhi'l-ahbâr ve merâtibihâ (İsâ b. Ebân'dan, 3/35) · Mûcebü ahbâri'l-âhâd (3/63) · Kabûlü şerâiti ahbâri'l-âhâd (3/113) · el-Haberü'l-mürsel (3/145) · Ziyâdâtü elfâzi'l-hadîs (3/177) · (rivayet yolları/icâze-kitâbet, 3/193 civarı) · Râvinin/selefin hadise muhalefeti (3/208 civarı). Tam bab listesi metin alınırken çıkarılacak.
-- Hacim (yalnız Arapça kelimeler): 1. cilt 18.093, 2. cilt 14.943 kelime. 17 × 24 boyda 1. cilt III, 101'e kadar 416 sayfa; kalan sekiz blokla 500 sayfa dolayında bitmesi beklenir. 2. ciltin sayfa sayısı blokların büyüklüğüne bağlıdır (tahmin 400–650).
+- Hacim (yalnız Arapça kelimeler): 1. cilt 18.093, 2. cilt 14.943 kelime. 17 × 24 boyda 1. cilt III, 102'ye kadar 432 sayfa (sondaki boş sayfalar formayı tamamlar); kalan yedi blokla 500 sayfa dolayında bitmesi beklenir. 2. ciltin sayfa sayısı blokların büyüklüğüne bağlıdır (tahmin 400–650).
 
 ## Kararlar
 | Tarih | Karar | Neden |
@@ -69,6 +69,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-26 | Beş satıra kadar olan tablo sayfa sonunda bölünmez; sözlük tanımları "-ma/-me" ya da isimle biter | Okunurluk ve biçim birliği; kural `islami-kitap` belgelerinde |
 | 2026-12-29 | Şâmile nüshası basılı neşirden ayrılıyorsa basılı neşir esas alınır; hareke için "Neşirde" değil "Şâmile nüshasında" denir | Basılı neşrin taraması bulundu; baskı harekesiz, Şâmile'de birkaç yazım hatası var |
 | 2026-12-29 | Boy 17 × 24 cm, sert kapaklı cilt | Kullanıcının isteği ("cilt boy olsun"; sorulunca "Sert kapaklı cilt, 17 × 24"). Kenar ölçüsünü Opus seçti: aracın kendi kenarında satır 81 harfe çıkıyor ve altı izahın son sayfasında 6–8 satır kalıyordu; seçilen kenarda satır 78 harf, izahlar çift sayfada bitiyor |
+| 2026-12-29 | İçindekiler'e konu başlıkları (`icindekiler_konular: evet`) ve şömiz (`somiz: evet`) | Kullanıcının onayı ("Olur"). İzah başlıkları İçindekiler'e girmez. Kulak yazılarını Opus yazdı: ön kulak kitabı, arka kulak müellifi tanıtır; kaynakları `tercume-notlari.md`'de. Ayarlar iki cilt için de geçerli |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -91,6 +92,8 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-29 | Blok 33'ün geniş izahı yazıldı (`izah/34-…`, PDF 392–397, 23 yeni kaynak kaydı). Bağımsız denetim 19 bulgu verdi; hepsi asıl sayfada doğrulanıp işlendi. Kullanıcının kuralı skill'lere eklendi: önce aç, kendin dene, hata varsa düzelt, sonra getir (`is-yonetimi`, `islami-kitap`; yeni komut `kitap.py dene`). Kural ilk kez bu izahta uygulandı: 7. sayfaya taşan beş satır getirilmeden düzeltildi, altı sayfa dizilmiş hâlinden okundu. `sozluk.yaml`'a `izah_bicimleri` eklendi; `tahlil`'in izah nispetindeki yanlış alarmlar 24'ten 10'a indi, kalan 10 satıra bakıldı (hepsi açıklama kelimesi). Skill sınamaları 20/20; `denetle` 0 uyarı; Arapça kaynakla fark yok (15.478 kelime, 64 âyet). PDF 408 sayfa + kapak (sırt 18,5 mm) | opus-danisman (denetim), iki sonnet-yardimci (skill denemesi) + Opus (yazım, doğrulama, araç) |
 | 2026-12-29 | Blok 34'ün tercümesi yazıldı (III, 101, `ceviri/35-…`, PDF 398–401, okuma dipnotu 105). Baskının sayfası ve dört muhakkik notu görüntüden okundu; asıl nüshadaki "غير" kelimesinin çıkarıldığı bu notlardan anlaşıldı. Bağımsız denetim ciddi hata bulmadı; 2 orta, 7 küçük bulgu ve dipnot için üç öneri verdi. Dayanakları metinde doğrulandı (III, 70, 153, 173) ve hepsi işlendi. Değişen sayfalar dizilmiş hâlinden okundu. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (15.704 kelime, 64 âyet). PDF 412 sayfa + kapak (sırt 18,6 mm) | opus-danisman (denetim) + Opus (tercüme, doğrulama) |
 | 2026-12-29 | Blok 34'ün geniş izahı yazıldı (`izah/35-…`, PDF 398–403, 21 yeni kaynak kaydı, toplam 425). Bağımsız denetim ciddi hata bulmadı; 13 orta, 6 küçük bulgu verdi. Hepsi asıl sayfalarda doğrulandı, 16. izahta zaten duran bir kayıt dışında hepsi işlendi; mürsel paragrafı bir öncekiyle birleştirildi. Kitap kullanıcının isteğiyle 17 × 24 cm sert kapaklı cilde çevrildi (yazı alanı 122 → 128 mm); bütün izahların son sayfası yeni boyda yeniden sayıldı, kapak yeniden çizildi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (15.704 kelime, 64 âyet). PDF 416 sayfa + sert kapak (sırt 25,2 mm) | opus-danisman (denetim) + Opus (yazım, doğrulama, dizgi) |
+| 2026-12-29 | İçindekiler'e konu başlıkları eklendi (iki sayfaya çıktı; başlıkların sayfa numaraları betikle karşılaştırıldı). Şömiz hazırlandı (542 × 246 mm, kulaklar 80 mm); denerken araçta iki kusur bulunup düzeltildi: kulak yazıları ve sırt yönü künyeden okunmuyordu, yüz ölçüsü oluğu saymıyordu. `kitap.py dene` artık şömizin varlığını, ölçüsünü ve taşan yazıyı da denetliyor. Skill sınamaları 23/23 | Opus (ana oturum) |
+| 2026-12-29 | Blok 35'in tercümesi yazıldı (III, 101–102, `ceviri/36-…`, PDF 404–407, okuma dipnotları 106–107, bir kaynak kaydı, toplam 426). Baskının iki sayfası ve muhakkik notları görüntüden okundu. Bağımsız denetim anlamı bozan hata bulmadı; 2 orta, 4 küçük bulgu verdi, dayanakları asıl sayfalarda doğrulandı ve hepsi işlendi (hilâl cümlesi yeniden kuruldu, iki dipnot tamamlandı). `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (15.935 kelime, 64 âyet). PDF 432 sayfa + sert kapak ve şömiz (sırt 25,9 mm) | opus-danisman (denetim) + Opus (tercüme, doğrulama) |
 
 ## Sıradaki adımlar
 İş parça parça yürür: Her turda bir parça yapılır, gösterilir ve durulur; kullanıcı "devam" deyince sıradakine geçilir. Bir bloğun tercümesi bir parça, izahı ayrı bir parçadır.
@@ -100,14 +103,14 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 
 - **Her yeni blokta önce basılı neşrin sayfası ve altındaki muhakkik notları görüntüden okunur** (tarama bağlantısı "Bağlam ve kaynaklar"da).
 
-1. **Sıradaki parça: blok 35'in tercümesi** (III, 101–102: Zülyedeyn kıssası, âhâd haberin kabul şartları, cuma ve hilâl örnekleri; dosya `ceviri/36-…`, okuma dipnotu `okuma106`). Önce baskının 101–102. sayfaları ve muhakkik notları görüntüden okunur; III, 102 dn. 1'deki "عيسى" notu (→ "عَسَى", belki) şüpheli okuma için kullanılır. Hazır malzeme `tercume-notlari.md` son bölümde.
-2. **1. ciltte kalan metin: III, 101–109.** Sıradaki tercüme dosyası `ceviri/36-…`, sıradaki okuma dipnotu `okuma106`. Bir blok aslın aşağı yukarı bir sayfasıdır; 38 ve 40 uzun gelirse ikiye bölünür.
+1. **Sıradaki parça: blok 35'in geniş izahı** (III, 101–102, `izah/36-…`): Peygamber {sav} Zülyedeyn'in sözüyle neden yetinmedi; topluluğun bilmesi gereken haberi tek kişinin vermesi; cuma ve hilâl örnekleri. Kaynakların yerleri `tercume-notlari.md` son tabloda; izah 21 ve 22'de işlenenler tekrarlanmaz.
+2. **1. ciltte kalan metin: III, 102–109.** Sıradaki tercüme dosyası `ceviri/37-…`, sıradaki okuma dipnotu `okuma108`. Bir blok aslın aşağı yukarı bir sayfasıdır; 38 ve 40 uzun gelirse ikiye bölünür.
 
 | Blok | Yer | Konu | Kelime | Şüpheli okuma (→ düşünülen); **B:** basılı neşirde |
 |---|---|---|---|---|
 | **33** | III, 100–101 | Hucurât 49/6 ve Velîd b. Ukbe ile delil; cevap; "belki şimdi fâsık olmuştur" itirazı | 248 | **Tercümesi ve izahı bitti.** "أَنَّهُمَا" baskıya göre "أَنَّهُمْ" yapıldı; öteki okumalar okuma 98–99'da ve notlarda |
 | **34** | III, 101 | Haberi şahitliğe kıyas; cevap: Şahitlik haberin aslı değildir | 228 | **Tercümesi ve izahı bitti.** "أَنَّ الشَّهَادَاتِ كَذَلِكَ حُكْمُهَا" "çünkü" diye okundu; asıl nüshadaki "غير" okuma 105'te |
-| **35** | III, 101–102 | Zülyedeyn kıssası; âhâd haberin kabul şartları; cuma ve hilâl örnekleri | 242 | **Sırada.** "لَا يُمْكِنُهُ حَتَّى إثْبَاتُ" (fazla "حَتَّى"). **B:** aynı; muhakkik notu: asıl nüshada "عيسى" yazılı (→ "عَسَى", belki) |
+| **35** | III, 101–102 | Zülyedeyn kıssası; âhâd haberin kabul şartları; cuma ve hilâl örnekleri | 242 | **Tercümesi bitti, izahı sırada.** "حَتَّى" / "عَسَى" okuma 106'da, "أَنْ لَا يَحْضُرَ" okuma 107'de |
 | 36 | III, 102–103 | Ahidnâme ve iktâlarda iki şahit; Peygamber'in hüküm mektupları | 189 | "مِنْ اثْنَيْنِ" önünde "أَكْثَرَ" düşmüş olabilir. **B:** aynı |
 | 37 | III, 103–105 | Halifelerin uygulamalarıyla delil: nine, izin isteme, cenin, Fâtıma bt. Kays, Hakem, Berva', kunut sureleri, Hişâm b. Hakîm | 272 | "فِي الْحَبْسِ" (→ الْجَنِينِ); "الْعِلَّةُ مُوجِبَةٌ" (→ مَوْجُودَةٌ). **B:** ikisi de aynı |
 | 38 | III, 105–106 | Toplu cevap: Bu haberleri âhâd olduğu için değil, illetleri sebebiyle reddettiler | 346 | "كَأَنْ يَكُونَ" Şâmile'nin hatasıydı, metinde baskıya göre "كَانَ يَكُونُ" yapıldı; III, 106 başında yinelenen cümle |
@@ -123,7 +126,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 7. Bitişte uzman kontrolü önerilir. Baskıyla karşılaştırma makine okumasına dayanır; makinenin Şâmile ile aynı yanlışı okuduğu bir harf gözden kaçmış olabilir.
 8. İsteğe bağlı: az dolu izah sonlarını (6 ve 29; yedişer satır) kaynaklı içerikle doldurmak.
 
-**Gelinen yer:** Tercüme III, 101'in sonu (4. bab, blok 34). 34 bloğun hepsi bağımsız denetimden geçti, hepsinin geniş izahı var. PDF 416 sayfa (2026-12-29, 17 × 24 cm). `dene`nin bıraktığı uyarılar bilinçlidir: iki izahın son sayfası yedişer satır (PDF 81, 351); beş satırdan uzun dört tablo iki sayfaya bölünüyor (PDF 174–175, 187–188, 199–200, 275–276), başlık satırı ikinci sayfada tekrar ediyor.
+**Gelinen yer:** Tercüme III, 102'nin ortası (4. bab, blok 35). 35 bloğun hepsi bağımsız denetimden geçti; ilk 34'ünün geniş izahı var. PDF 432 sayfa (2026-12-29, 17 × 24 cm). `dene`nin bıraktığı uyarılar bilinçlidir: iki izahın son sayfası yedişer satır (PDF 81, 351); beş satırdan uzun dört tablo iki sayfaya bölünüyor (PDF 174–175, 187–188, 199–200, 275–276), başlık satırı ikinci sayfada tekrar ediyor.
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?
@@ -131,7 +134,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Baskıda da şüpheli olan okumalar (dipnotlarda gösterildi) ancak yazma nüshaya bakılarak kesinleşir.
 - Bişr el-Merîsî'nin vefat yılı kaynaklarda farklı (218, 219, 228); metinde 218/833 yazılı. Dahhâk b. Süfyân ile Hamel b. Mâlik'in vefat yılı bulunamadı.
 - Matbaa 32'lik forma isterse künyeye `forma: 32` yazılır. Mücellit başka ölçü verirse sırt, oluk, katlama payı ve mukavva `sirt_ek`, `oluk`, `katlama_payi`, `mukavva` ile eşitlenir.
-- Şömiz (kâğıt ceket) istenirse künyeye `somiz: evet` yazılır; şimdilik yok.
+- Kapağın ve şömizin ölçüsü yaygın formülle hesaplandı, dış kaynakla teyit edilemedi; baskıdan önce mücellidin şablonuyla karşılaştırılır.
 
 ## Elle kontroller
 <!-- teslim-kontrolu raporundaki ELLE satırları buraya eklenir; yalnız gerçekten yapılan kontrol [x] olur. -->
