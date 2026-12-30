@@ -30,7 +30,7 @@ Elinizdeki kitapçık, İmam Nevevî'nin *el-Erbaûn* adlı eserinin ilk beş ha
 
 Arapça metin, el-Mektebetü'ş-Şâmile'deki *el-Erbaûn en-Neveviyye* neşrinden harfi harfine alınmıştır; her hadisin altındaki dipnot, metnin bu neşirdeki yerini gösterir. Rivayet bilgisi ("Buhârî ve Müslim rivayet etti" gibi) Nevevî'nin kendi ifadesidir.
 
-Tercümede metne bağlı kalınmış, anlamı açmak için eklenen birkaç kelime parantez içinde gösterilmiştir. Güç ifadeler İbn Dakîk el-Îd'in *Şerhu'l-Erbaîn*'i, Nevevî'nin Müslim şerhi ve İbn Receb'in *Câmiu'l-ulûm*'u ile karşılaştırılmış; farklı yorumlar dipnotlarda sahiplerine nispet edilerek gösterilmiştir. Geçen bazı kelimelerin sözlük anlamları kitabın sonundaki Lügatçe'de bulunur.
+Tercümede metne bağlı kalınmış, anlamı açmak için eklenen kelimeler köşeli ayraç, bir kelimenin eşi yuvarlak ayraç içinde gösterilmiştir. Güç ifadeler İbn Dakîk el-Îd'in *Şerhu'l-Erbaîn*'i, Nevevî'nin Müslim şerhi ve İbn Receb'in *Câmiu'l-ulûm*'u ile karşılaştırılmış; farklı yorumlar dipnotlarda sahiplerine nispet edilerek gösterilmiştir. Geçen bazı kelimelerin sözlük anlamları kitabın sonundaki Lügatçe'de bulunur.
 
 == ANA METİN ==
 
@@ -81,7 +81,7 @@ Buhârî ve Müslim rivayet etmiştir.
 ---
 Ebû Abdirrahmân Abdullah b. Mes'ûd {ra} şöyle dedi: Doğru sözlü ve kendisine doğru haber verilmiş olan[^masduk] Resûlullah {sav} bize şunu anlattı: "Sizden birinizin yaratılışı annesinin karnında kırk gün {lugat:nutfe|az miktardaki su; insanın yaratıldığı ilk madde} olarak bir araya getirilir. Sonra bir o kadar süre {lugat:alaka|bir yere tutunup asılı duran şey; pıhtı} olur, sonra bir o kadar süre {lugat:mudga|bir çiğnemlik et parçası} olur. Sonra ona melek gönderilir; melek ona ruhu üfler ve dört şeyi yazmakla emrolunur: rızkını, ecelini, amelini ve bedbaht mı yoksa bahtiyar mı olacağını.
 
-Kendisinden başka ilâh olmayan Allah'a yemin ederim ki sizden biri cennet ehlinin amelini işler; öyle ki cennetle arasında bir arşınlık mesafe kalır. Derken (kader) yazısı önüne geçer de cehennem ehlinin amelini işler ve oraya girer. Sizden biri de cehennem ehlinin amelini işler; öyle ki cehennemle arasında bir arşınlık mesafe kalır. Derken (kader) yazısı önüne geçer de cennet ehlinin amelini işler ve oraya girer."
+Kendisinden başka ilâh olmayan Allah'a yemin ederim ki sizden biri cennet ehlinin amelini işler; öyle ki cennetle arasında bir arşınlık mesafe kalır. Derken [kader] yazısı önüne geçer de cehennem ehlinin amelini işler ve oraya girer. Sizden biri de cehennem ehlinin amelini işler; öyle ki cehennemle arasında bir arşınlık mesafe kalır. Derken [kader] yazısı önüne geçer de cennet ehlinin amelini işler ve oraya girer."
 
 Buhârî ve Müslim rivayet etmiştir.
 :::

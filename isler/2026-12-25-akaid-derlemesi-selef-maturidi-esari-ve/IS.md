@@ -79,6 +79,22 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Skill sürümü: kitap, depodaki `islami-kitap` ve `klasik-tercume` skill'leriyle dizilir (29 Aralık 2026'dan beri ana dalda; dipnot işareti, Arapçanın son satırı ve Arapça yazı tipi seçimi artık skill'in içinde).
 - Yazı tipleri künyede seçilir: `yazi_tipi: "Kitap Serif"`, `arapca_yazi_tipi: "Scheherazade New"`. `ek.css` yalnız bu kitaba özel ayarları taşır: bölünebilen söz kutuları, Arapçanın tam satır genişliği, bölünmeyen tablolar, âyet boyu. `dizgi.py` bu dosyayı skill'e ekler; dizgi hep onunla yapılır.
 
+**Doğruluk** (kullanıcının doğruluk belgesinin bu işe uyarlanışı; ayrıntısı `dogruluk` skill'inde, çatışırsa yukarıdaki kurallar geçerlidir):
+- Nakil ve tercüme kaynağa kilitlidir (Mod 1). İzah, tablo ve tasnif bizimdir (Mod 2) ve yukarıdaki kuralla kaynaklı yazılır.
+- Belgenin "Claude kendi adına tercih bildirmez" sözü "Claude'un yorumu" kutusunda uygulanmaz: o bölümü kullanıcı istedi. Kutunun dışında tercih yine bulunmaz.
+- `[GENEL BİLGİ]`, `[ÇIKARIM]`, `[DOĞRULANAMADI]` işaretleri kitaba girmez; emin olunmayan yere `{tereddut:…}` konur.
+- `harfkars.py` harekeyi saymaz, yani Claude'un koyduğu hareke makineyle sınanmış değildir. Okunuşu şüpheli kelimeye `{tereddut:…}` konur; ara başlık bitince bu durum notta söylenir.
+- Kaynak yalnız hicrî yılı veriyorsa milâdî karşılığı kodla hesaplanır; çevrimin bizden olduğu kitabın usul yazısında söylenir.
+- Sayfa sayfa gönderirken yalnız emin olunmayan nokta bir cümleyle söylenir. Doğruluk Notu ara başlık bitip bağımsız denetimi yapılınca yazılır ve o başlığın bütün sayfalarını kapsar.
+
+## Doğrulanacaklar
+Kapanan satıra nasıl doğrulandığı yazılır.
+- [ ] s. 8, yazmadan önce: on sınıf Eş'arî, *Makālât* 37614/5; beş fırka İbn Hazm 6521/245–247; dört kaide Şehristânî 11812/9–12. Üç sayım da asıl sayfasından alınır, Şehristânî'nin cümlesi basılıyla sınanır
+- [ ] s. 10: Buhârî nr. 391'in bâb numarası basılıdan
+- [ ] s. 13: *er-Risâle* nr. 1316–1320'deki iki dizgi hatası basılıdan; Mâlik İ 35'in senedinde adı verilmeyen râvi var, metinde söylenir; Bettî'ye mektup asıl neşri görülmeden kullanılmaz
+- [ ] s. 15: Bağdâdî'nin sekiz sınıfından ilk üçü Şâmile neşrinde düşmüş; taramadan (`1786Pdf`) okunur
+- Bu dosyadaki Şâmile atıflarından rastgele beşi 29 Aralık 2026'da açıldı, beşi de tuttu: İbn Receb II, 120 · *el-Fıkhü'l-ekber* 55 · *el-Keşşâf*, Mukaddime 3 · *Keşfü'l-esrâr* IV, 234 · Ebû Dâvûd 4596. Ötekiler sırası gelince yazmadan önce açılır
+
 ## Bağlam ve kaynaklar
 Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 
@@ -222,6 +238,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Sözlük kaynakları kuralı `klasik-tercume` skill'ine eklendi: kaynak listesi, karar sırası, *Kâmûs Tercümesi*'nde arama betiği. Kullanıcının verdiği hazır protokolden ham metin ayıklama, tek metin çıktısı ve bağlaç karşılıkları alındı. Ana dala girdi (PR #26) | ana oturum |
 | 2026-12-29 | İlk yedi sayfanın Lügatçe tanımları bu sözlüklerle sınandı: "örfî hakikat" ve "hareke" düzeltildi, "Vaîdiyye" eklendi, dayanaklar kaynak defterine yazıldı | ana oturum |
 | 2026-12-29 | 1. cildin 7. sayfası bitti: "Fırkaları ayıran dört ana konu" (dört satırlık tablo, üç dipnot). Kaynak defterindeki 64 kaydın hepsi kaynağıyla uyuşuyor; Şehristânî'nin iki cümlesindeki Şâmile dizgi hatası basılı neşirden düzeltildi. Denetimde Word tablosunun iki sayfaya bölündüğü görüldü, düzeltildi | ana oturum |
+| 2026-12-29 | Doğruluk kuralları bu işe uyarlandı, "Doğrulanacaklar" listesi açıldı; kitabın metnine dokunulmadı | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
