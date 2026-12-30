@@ -757,7 +757,46 @@ Tercüme hazırlanırken açılan sayfalar. İzah yazılırken yeniden bakılır
 
 Muhakkikin açıklama notları: Hakem (III, 103, dn. 4–5), Ma'kıl b. Sinân (III, 104, dn. 1), Berva' (dn. 3), İbn Mes'ûd ve Muavvizeteyn (dn. 7), Hişâm b. Hakîm (III, 105, dn. 1–2). III, 104, dn. 5 toplu cevap için *Keşfü'l-esrâr*, II, 368'e gönderir.
 
-Dikkat: Bakılan rivayetlerde Ebû Bekir ile Ömer'in Osman'dan ikinci bir haberci istediği, Zeyd b. Sâbit'in de Ebû Sinân'ın haberini reddettiği geçmez; ikisi muhatabın sözüdür. Belâzürî rivayetinde Osman, Peygamber'in vaadini iki halifeye değil, kendi halifeliğinde sahâbeye söyler. Tirmizî, no. 1145 Ali ile Zeyd'in yalnız görüşünü bildirir, haberi reddettiklerini söylemez. Kişiler hakkında ölçülü dil kullanılır (Hakem, Fâtıma bt. Kays, Ma'kıl, Übey, İbn Mes'ûd).
+Dikkat: Bakılan rivayetlerde Ebû Bekir ile Ömer'in Osman'dan ikinci bir haberci istediği, Zeyd b. Sâbit'in de Ebû Sinân'ın haberini reddettiği geçmez; ikisi muhatabın sözüdür. İki halifenin Hakem için şahit istemesi, izah yazılırken yalnız isnadsız iki aktarımda görüldü (Gazâlî, s. 122; İbnü'l-Arabî, *el-Avâsım mine'l-kavâsım*, s. 286). Belâzürî rivayetinde Osman, Peygamber'in vaadini iki halifeye değil, kendi halifeliğinde sahâbeye söyler. Tirmizî, no. 1145 Ali ile Zeyd'in yalnız görüşünü bildirir, haberi reddettiklerini söylemez. Kişiler hakkında ölçülü dil kullanılır (Hakem, Fâtıma bt. Kays, Ma'kıl, Übey, İbn Mes'ûd).
+
+#### Geniş izah (blok 37, 2026-12-30)
+
+| Konu | Karar |
+|---|---|
+| Delilin iki halkası | "Reddettiler" ile "tek kişinin haberi olduğu için reddettiler" ayrıldı. İkincisi metinde "واستدل أيضا على أنهم إنما ردوها لأنها كانت أخبار آحاد" diye muhatabın istidlâlidir (III, 104). Rivayetlerdeki sözler beş satırlık tabloda verildi. |
+| Muhatabın kimliği | Cessâs ad vermez. Cübbâî'nin (Basrî, II, 138–139 [6319/557–558]) ve Serahsî'nin aktardığı delillerle (I, 331 [6301/323]) karşılaştırıldı; aynı kişi olduğu ileri sürülmedi. |
+| Fâtıma haberinde iki lafız | "Belledi mi, unuttu mu" Müslim'dedir, "doğru mu, yalan mı" metindedir. İbn Kayyim ikinci lafzı yanlış sayar (I, 578 [201/629]); *Müsned*'de bulunduğu dipnota gönderilerek söylendi. Cessâs'ın kendi nakli de iki türlüdür: "لعلها أوهمت", "لعلها كذبت" (*Ahkâmü'l-Kur'ân*, V, 357–358 [23579/1903–1904]). |
+| Şahit isteyen rivayetler | Muhataba yarasa da konuldu: Ömer Fâtıma'dan iki şahit ister, "إن جئت بشاهدين يشهدان أنهما سمعاه من رسول الله" (Nesâî, *es-Sünenü'l-kübrâ*, no. 5712 [8361/7934]); İbn Mes'ûd Eşca'lıdan iki şahit ister, "هلم شاهداك" (Ahmed, no. 18460 [25794/14981–14982]). |
+| Cessâs'ın ölçüsü | İki yorum çıkarıldı: "Bir sahâbînin kabul etmediği haber delil olmaktan çıkmaz" (ilk taslak; "ومن شرط قبول أخبار الآحاد تعريها من نكير السلف" sözüyle çelişiyordu, *Ahkâm*, V, 357 [23579/1903]) ve "Ne haber verenlerin sayısına bakar" (denetim). Yerine Berva' ve Fâtıma haberlerini ayıran sebep kondu. |
+| Hakem haberi | İki ayrı söz iki ayrı atıfla verildi: "Sen tek bir şahitsin" sözünü Cübbâî nakleder (Basrî, II, 138–139), şahitlik cevabı Basrî'nindir (II, 139 [6319/558]). Cessâs'ın kendi cevabına yalnız gönderme yapıldı, cevap 42. bloktadır. İki halifenin şahit istemesi yalnız isnadsız iki aktarımda görüldü: Gazâlî'nin aktardığı itiraz (s. 122 [5459/120]) ve İbnü'l-Arabî'nin kendi âlimlerinden naklettiği cevap (*el-Avâsım mine'l-kavâsım*, s. 286 [96180/284]). |
+| Kur'ân metni ile hüküm | Dayanak III, 88'dir [676/714]; II, 254'teki "peş peşe" örneği (izah 23) tekrarlanmadı. "لا نثبت القراءة بخبر الواحد" sözü (III, 109) blok 42'ye bırakıldı. |
+| Kādî Ebû Hâzim'in ölçüsü | Söz Cessâs'ın değildir; hocalarından birinin naklidir (III, 301 [676/879]) ve öyle verildi. |
+| Aktarılmayanlar | Hakem ile çocukları hakkındaki ağır rivayetler (Belâzürî, VI, 135–136), Ali'ye nispet edilen ağır ifadeli lafız (Demîrî, VII, 333 nispeti reddeder), Ömer'in Hişâm'a "كذبت" demesi (Buhârî, no. 4992). |
+| Sıhhati araştırılmayanlar | Taberânî (no. 3168 [1733/3781]), Beyhakî (no. 14536 [148486/8261]) ve Nesâî (no. 5712) rivayetleri. İzahta sıhhat hükmü verilmedi. |
+| Sonraki bloklara bırakılanlar | "İki kişiden iki kişiye" cevabı (Serahsî, I, 331–332) ve hâkim–şahitlik benzetmesi (Gazâlî, s. 122; Basrî, II, 139) blok 38'e; Fâtıma'nın haberinde Selef'in itirazlarının ayrıntısı (*Ahkâm*, V, 357–359 [23579/1903–1905]), "أوهمت" açıklaması (III, 108) ve "وسنة نبينا" sözünün sıhhati (İbn Kayyim, I, 577 [201/628]) blok 41'e; Hakem cevabı ve kıraat sözü blok 42'ye. |
+| Tekrarlanmayanlar | Nine, izin isteme ve cenin olaylarında şahit istenmesinin sebepleri izah 22'dedir; oraya gönderildi. |
+
+**Bağımsız denetim (2026-12-30, `opus-danisman`).** 28 bulgu: 4 hata, 14 düzeltme, 10 öneri. Cilt, sayfa ve hadis numaralarında yanlış yok; hatalar yorum cümlelerindeydi. Bulguların dayanakları asıl sayfalarda açıldı, hepsi doğru çıktı. "Görmedik" denen dört nokta Şâmile'de yeniden ve daha geniş arandı.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| İki şahit isteyen rivayet (hata) | "Ömer'in Fâtıma'dan ikinci bir kişi istediğini görmedik" cümlesi yanlıştı: Nesâî'nin bir rivayetinde Ömer iki şahit ister (*es-Sünenü'l-kübrâ*, no. 5712 [8361/7934]; *es-Sünen*, no. 3549 [829/5327]). Muhatabın elini güçlendiren bu rivayet izaha kondu. Berva' haberini verenin tek kişi olmadığı da eklendi (Ebû Dâvûd, no. 2116). |
+| Cessâs'ın ölçüsü (hata) | "Ne haber verenlerin sayısına bakar …" yorumu, aynı tartışmadaki "فكيف يرد خبر صحابيين" sözüyle (*Şerh*, IV, 410 [16546/1975]) ve III, 107'deki illetle çelişiyordu; çıkarıldı. Yerine iki haberi ayıran sebep kondu: Selef'in karşı çıkması (*Ahkâm*, V, 357) ve İbn Mes'ûd'un kabulü. |
+| Tesebbüt ile ret (hata) | Yorum III, 107'yle çelişiyordu: Cessâs da olaya "ret" der, sebep olarak haberin tek kişiden gelişini gösterir. "Tek kişinin haberinin hiçbir yerde yetmediğini göstermez" diye sınırlandı. |
+| Hakem satırı (hata) | "Üçünde haberin karşısına … konur" genellemesi yanlıştı; Taberânî'nin rivayetinde (no. 3168) bir haber geçmez. Satırlar ayrı ayrı anlatıldı. |
+| "Görmedik" hükümleri | İki halifenin Hakem için şahit istemesi, isnadsız olarak İbnü'l-Arabî'nin *el-Avâsım mine'l-kavâsım*'ında bulundu (s. 286 [96180/284]) ve izaha kondu. Zeyd b. Sâbit'in haberi reddettiğine, Osman'ın Übey'in sözünü geri çevirdiğine ve Ali'nin ikinci kişi istediğine dair rivayet bulunamadı; hüküm "baktığımız rivayetlerde" diye sınırlı kaldı. |
+| Fâtıma haberiyle amel edenler | Yalnız Şa'bî anılıyordu. Tirmizî'nin saydığı beş ad, Şâfiî'nin nafakada aynı habere dayanması (no. 1180 [1435/2046]) ve Cessâs'ın "sahâbeden, İbn Abbâs'tan gelen bir rivayet dışında, amel eden yok" sözü (*Ahkâm*, V, 358 [23579/1904]) eklendi. |
+| Fâtıma'nın boşanması | "Üç talâkla boşamış" bir defada üç gibi anlaşılıyordu; rivayetlerin bir kısmı üç talâkın sonuncusunu anar. Cümle ikisine de uyacak biçimde kuruldu. Mescidin Kûfe mescidi olduğu Müslim baskısının notundandır [1727/3638]. |
+| İki lafzın etkisi | Fark fazla keskin kurulmuştu. Gazâlî'nin ikinci lafzı da râvinin hâline bağladığı eklendi (s. 123 [5459/121]). Denetimin andığı "الوهم والغلط لكل بني آدم منه نصيب" sözü (III, 130) Îsâ b. Ebân'dan nakildir; Cessâs'a yazılmadı. |
+| Cessâs ve Fâtıma haberi | "Kabul etmez" yerine "genel hükme delil saymaz"; haberin ona göre doğru bir açıklaması bulunduğu eklendi (*Ahkâm*, V, 358). Açıklamanın ayrıntısı blok 41'e bırakıldı. |
+| Kur'ân metni ile hüküm | "Peş peşe" örneği (II, 254) yerine müellifin doğrudan sözü kondu: Kur'ân haber-i vâhidle sabit olmaz, hüküm sabit olur (III, 88 [676/714]). |
+| Gazâlî'nin cevabı | Yalnız haber-i vâhidi büsbütün reddedene verdiği cevap vardı. Muhataba yarayan kabulü (s. 122) ile sayı arayana verdiği cevap (s. 124 [5459/122]) kondu. |
+| Tablo | Muhataba yarayan iki söz dışarıda kalmıştı: Ömer'in "Bana seninle birlikte şahitlik edecek birini getir" (Müslim, no. 1683) ve "mutlaka bir delil getireceksin" (no. 2154) sözleri eklendi. |
+| Basrî'nin cevabı | "Çünkü" ile verilen sebep Basrî'nindir, iki halifenin değil; cümle buna göre ayrıldı. |
+| Hişâm b. Hakîm | "Ömer'i durduran" yerine "Ömer'in gösterdiği sebep" (Cessâs'ın cevabı başkadır: III, 109). "Sözün sahibine götürmüştür" çıkarıldı. |
+| Dil | "usûlcü" yazımı, belirsiz zamirler, "icmâ bahsinde", "muhataptan aktarılan liste". |
+| Yer darlığından çıkanlar | Gazâlî'nin, yakını hakkında konuşan kimsenin sözünde araştırma ihtimali (s. 123); kocasının ailesinin sözü; Şa'bî'nin kendi görüşüne dair cümle. |
+| Alınmayanlar | Dört öneri: râvide erkekle kadının eşitliği (III, 138 [676/758]), yer darlığından; Mervân'ın "Bu hadisi senden önce kimseden işitmedim" sözü (*Ahkâm*, V, 358), blok 41'e bırakıldı; Osman'ın üç metinden ikisini bırakması (Bâkıllânî, I, 323 [1397/271]), aynı anlam dipnotta Ebû Ubeyd'den verilmişti; tablo kayıtlarına "soyleyen" yazmak, defter kuralına aykırı. Bir düzeltmenin içindeki isteğe bağlı ek de konmadı: dört halifeye muhalefetin cevazına dair söz (III, 335 [676/900]), yer darlığından. |
 
 ### Şömiz ve kulak yazıları (2026-12-29)
 
@@ -770,7 +809,7 @@ Kapakta kaynak gösterilmediği için müellif tanıtımının dayanakları bura
 | Bağdat'a 325'te girişi, 344'te Nîşâbûr'dan dönüşü, 65 yaşında vefatı | Kureşî, *el-Cevâhirü'l-mudıyye*, I, 84–85 [6725/83–84] |
 | Zühdü ve ilmî yeri | Zehebî, *Siyer*, XVI, 340–341 [10906/10189–10190] |
 
-## Sıradaki bloklar için hazır kaynaklar (III, 103–109)
+## Sıradaki bloklar için hazır kaynaklar (III, 105–109)
 
 Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Şâmile kitap/sayfa numarasıdır. Kullanılmadan önce sayfa yeniden açılıp okunur, sonra deftere yazılır.
 
@@ -778,16 +817,18 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 |---|---|---|
 | 40 | Basılı neşir, III, 107, dipnotlar (2026-12-29'da görüntüden okundu) | "(ابن)" ve "(أن)" asıl nüshada yoktur, muhakkik eklemiştir (dn. 1–2); muhakkike göre Cessâs cenin haberini daha önce muhatabın ağzından anmamıştır (dn. 2); asılda "سملة" (dn. 3); Hamel b. Mâlik rivayetlerinin karışıklığı için *Ahkâmü'l-Kur'ân*, II, 279 (dn. 4). Metinde baskı "ذكر الله أمرأ" yazar, Şâmile "أُذَكِّرْ اللَّهَ امْرَأً" yapmıştır; "في الخبر" baskıda da böyledir |
 | 41 | Basılı neşir, III, 108, dipnotlar (2026-12-29'da görüntüden okundu) | Hammâd b. Seleme (ö. 167); asılda "حماد بن سلمان" yazılıdır, "ابن أبي سليمان" muhakkikin düzeltmesidir (dn. 3); İbrâhîm en-Nehaî, Ömer'in vefatından iki yıl sonra doğmuştur, rivayeti mürseldir (dn. 4, *Tuhfetü'l-ahvezî*, IV, 353'ten) |
-| 37, 39, 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
-| 37, 40 | Kelvezânî, *et-Temhîd*, III, 76–77 [14103/860–861]; Şîrâzî, *et-Tebsıra*, s. 312–313 [25787/296–297] | Zülyedeyn, nine ve izin isteme delillerine cevap |
-| 37–42 | Serahsî, *Usûl*, I, 331–333 [6301/323–325] | Ebû Bekir ile Ömer'in ikinci şahit istemesinin sebebi; Ömer'in Dahhâk b. Süfyân ile Abdurrahman b. Avf'ın haberini şahitsiz kabulü; Fâtıma bt. Kays ile Ebû Sinân'ın haberlerinin alınmaması; Huzeyme'nin şahitliği; Ali'nin râviye yemin ettirmesi |
+| 39, 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
+| 40 | Kelvezânî, *et-Temhîd*, III, 76–77 [14103/860–861]; Şîrâzî, *et-Tebsıra*, s. 312–313 [25787/296–297] | Zülyedeyn, nine ve izin isteme delillerine cevap |
+| 38 | Serahsî, *Usûl*, I, 331–332 [6301/323–324]; Gazâlî, *el-Mustasfâ*, s. 122 [5459/120]; Ebü'l-Hüseyin el-Basrî, II, 139 [6319/558] | "İki kişiden iki kişiye" cevabı: Muhatabın kendi haberleri de iki kişiden iki kişiye nakledilmemiştir. Hâkim de kimi şahitliği reddeder, kimi zaman üçüncü şahit ister; şahitliğin aslı bundan zarar görmez |
+| 41 | Cessâs, *Ahkâmü'l-Kur'ân*, V, 355–359 [23579/1901–1905]; İbn Kayyim el-Cevziyye, *Tehzîbü Süneni Ebî Dâvûd*, I, 577 [201/628]; Müslim, no. 1480 [1727/3632] | Fâtıma'nın haberine Âişe, İbnü'l-Müseyyeb, Ebû Seleme, Üsâme ve Mervân'ın itirazları (Mervân: "لم نسمع هذا الحديث إلا من امرأة"); haberin Cessâs'a göre sahih bir yorumu; "وسنة نبينا" sözünün sübutu |
+| 42 | İbnü'l-Arabî, *el-Avâsım mine'l-kavâsım*, s. 286 [96180/284] | Hakem için şahit istenmesi (isnadsız) ve Osman'ın kendi bilgisiyle hükmettiği cevabı |
+| 38–42 | Serahsî, *Usûl*, I, 331–333 [6301/323–325] | Ebû Bekir ile Ömer'in ikinci şahit istemesinin sebebi; Ömer'in Dahhâk b. Süfyân ile Abdurrahman b. Avf'ın haberini şahitsiz kabulü; Fâtıma bt. Kays ile Ebû Sinân'ın haberlerinin alınmaması; Huzeyme'nin şahitliği; Ali'nin râviye yemin ettirmesi |
 | 41 | Buhârî, no. 5321–5322 [1681/7951] | Âişe ile Mervân arasında Fâtıma bt. Kays'ın haberi |
-| 37 | Bu dosya, § "III, 103–105 (blok 37)", "İzah için kayıt" | Halifelerin uygulamaları hakkındaki rivayetlerin asılları, müellifin paralelleri ve usulcülerin cevapları |
-| 37–40 | Şâfiî, *er-Risâle*, s. 432–435 ve 444 [8180/518–520, 530]; Gazâlî, *el-Mustasfâ*, s. 122, 124 [5459/120, 122] | Halifelerin ikinci râvi istemesinin sebepleri |
+| 38–42 | Bu dosya, § "III, 103–105 (blok 37)", "İzah için kayıt" | Halifelerin uygulamaları hakkındaki rivayetlerin asılları, müellifin paralelleri ve usulcülerin cevapları |
+| 38–40 | Şâfiî, *er-Risâle*, s. 432–435 ve 444 [8180/518–520, 530]; Gazâlî, *el-Mustasfâ*, s. 122, 124 [5459/120, 122] | Halifelerin ikinci râvi istemesinin sebepleri |
 | 40 | Gazâlî, *el-Mustasfâ*, s. 135–136 [5459/133–134]; Cessâs, *el-Fusûl*, III, 114–118 [676/737–741] | Umûm-ı belvâ |
 | 40 | Ebû Dâvûd 3044 [117359/2539] | İbn Abbâs: İnsanlar Abdurrahman'ın sözünü aldı |
 | 38–42 | Cessâs, *el-Fusûl*, III, 204–207 [676/806–809] | Îsâ b. Ebân: rivayete aykırı davranma (2. ciltte gelecek) |
 | 40 | Tûfî, *Şerhu Muhtasari'r-Ravza*, II, 234–235 [10781/759–760] | Hanefîlere vitir ve kahkaha itirazı |
-| 37 | İbn Hacer, *Fethu'l-bârî*, XIII, 237–238 [1673/7668–7669] | Ömer'in ikinci râvi istemesi |
 
-**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** ahidnâme ve iktâ belgelerinin şahitleri, mektup ile senet farkı, hadis mektubu, Amr b. Hazm ve zekât mektupları izah 36'da; Zülyedeyn kıssası, tek kişinin bilmesinin beklenmediği haber, Ammâr ile Ömer arasındaki teyemmüm olayı, hilâlde Tahâvî'nin görüşü ve elli kişi rivayeti izah 35'te; nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe ve Hucurât 49/6 izah 33'te genişçe, izah 19 ve 21'de kısaca; haberin fâsık kılıp kılmayacağı, liân, şahitlerin dönmesi, âdil tarifi izah 33'te; umûm-ı belvâ izah 14'te.
+**Önceki izahlarda işlenenler (tekrarlanmaz, oraya gönderilir):** Fâtıma bt. Kays haberindeki lafız farkı, İbn Mes'ûd'un Berva' haberini kabulü ve Cessâs'ın onu delil getirmesi, Hakem haberinin şahitlik sayılması, Muavvizeteyn ve kunut metinleri, Hişâm b. Hakîm olayı, Ebû Hâzim'in dört halife ölçüsü izah 37'de; ahidnâme ve iktâ belgelerinin şahitleri, mektup ile senet farkı, hadis mektubu, Amr b. Hazm ve zekât mektupları izah 36'da; Zülyedeyn kıssası, tek kişinin bilmesinin beklenmediği haber, Ammâr ile Ömer arasındaki teyemmüm olayı, hilâlde Tahâvî'nin görüşü ve elli kişi rivayeti izah 35'te; nine olayı, "belki karînelerle amel ettiler" itirazı, susmanın ölçüsü ve Zülyedeyn'de Îsâ'nın görüşü izah 22'de; Ebû Bekir ile Ömer'in ikinci râvi istemesinin sebepleri izah 22'de; rivayet ile şahitlik farkı (Karâfî, Mâzerî) izah 18'de; cuma ve hilâl örneği izah 21'de; Velîd b. Ukbe ve Hucurât 49/6 izah 33'te genişçe, izah 19 ve 21'de kısaca; haberin fâsık kılıp kılmayacağı, liân, şahitlerin dönmesi, âdil tarifi izah 33'te; umûm-ı belvâ izah 14'te.

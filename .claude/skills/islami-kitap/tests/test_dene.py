@@ -169,6 +169,30 @@ def test_birkac_satirda_kalan_sayfa():
     assert az_satirli([ustte] * 3, [dolu, sayfa(34, "نص عربي"), sayfa(3)], 20) == []  # iki dilli açılımın kısa yüzü
 
 
+def test_kelime_arasi_acilan_satir(kitap):
+    """Satır sonunda ayrılmayan uzun parça topluca alta geçince üstteki satırın kelime arası açılır."""
+    sys.path.insert(0, str(KITAP.parent))
+    from ik.dene import seyrek_satirlar
+
+    def satir(y, aralar, metin):
+        x, out = 40, []
+        for s, ara in zip(metin.split(), [*aralar, 0]):
+            out.append(f'<word xMin="{x}" yMin="{y}" xMax="{x + 5 * len(s)}" yMax="{y + 15}">{s}</word>')
+            x += 5 * len(s) + ara
+        return "\n".join(out)
+    acik = "Kitab’ı bırakmayacağını söylemiştir [Nesâî,"
+    sayfa = '<page width="9" height="9">'
+    bbox = (sayfa + satir(100, [3] * 3, acik) + "</page>"
+            + sayfa + satir(100, [10] * 3, acik) + satir(115, [3] * 3, acik) + satir(130, [10] * 3, "هذا نص قصير للتجربة")
+            + satir(145, [10, 10], "üç kelimelik satır") + satir(160, [60, 25, 90], "Rivayet Bedir Uhud Hendek") + "</page>")
+    assert seyrek_satirlar(bbox) == [(2, acik)]
+
+    degistir(kitap, "# Üçüncü Bölüm\n", "# Üçüncü Bölüm\n\nBu satırda yalnız beş kelime " + "\u00a0".join(["uzun"] * 9) + " vardır.\n")
+    calistir("yap", kitap / "kitap.md", "--cevrimdisi", "--bicim", "pdf", "--kapak")
+    _, c = calistir("dene", kitap / "kitap.md")
+    assert "• kelime arası fazla açılan satır: PDF s. " in c and "“Bu satırda yalnız beş kelime …”" in c, c
+
+
 def test_yarim_kalmis_pdf(kitap):
     f = kitap / "cikti" / "Deneme_Kitabi.pdf"
     f.write_bytes(f.read_bytes()[:3000])

@@ -108,6 +108,17 @@ def tire_bagla(parcalar: list) -> list:
     return parcalar
 
 
+_KISALTMA = re.compile(r"(?<![^\s(\[])([Nn]o|[Nn]r|dn|vr|[Ss]|[Cc]|ö|d|h|m)\. (?=\d)")
+
+
+def kisaltma_bagla(parcalar: list) -> list:
+    """Kısaltma ile sayısı satır sonunda ayrılmasın: "s. 122", "no. 2154", "(ö. 43/663)" bölünmez boşlukla bağlanır."""
+    for p in parcalar:
+        if p["t"] == "yazi":
+            p["s"] = _KISALTMA.sub("\\1.\u00a0", p["s"])
+    return parcalar
+
+
 def buyuk_harf(s: str) -> str:
     """Türkçe büyük harf: i → İ, ı → I."""
     return s.replace("i", "İ").replace("ı", "I").upper()

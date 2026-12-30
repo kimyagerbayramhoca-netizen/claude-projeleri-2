@@ -19,7 +19,7 @@ Görmez misin ki Allah Teâlâ "Erkeklerinizden iki şahit tutun" [Bakara 2/282]
 
 Ayrıca Peygamber'den {sav} bir hüküm işiten herkes, onu işitmekte tek başına olsun ya da başkasıyla ortak olsun, âyetin zâhiriyle onu tebliğ etmekle emrolunmuştur. Bu da hükmün gerekliliğinin onun haberine bağlandığına delâlet etmiştir. Şahide gelince, orada kendisinden başka bir şahit yoksa şahitliği edâ etmek ona düşmez. Bu da haberin hükümlerinden birinin, onun kabulünün yalnızca haber verenin haberine bağlanması; şahitliğin hükümlerinden birinin ise onun sıhhatinin hem ona hem başkasına bağlanması olduğuna delâlet etmiştir.
 
-Ayrıca Allah Teâlâ "Kavimlerine döndüklerinde onları uyarmaları için; umulur ki sakınırlar" [Tevbe 9/122] buyurunca —mânâsı "sakınsınlar diye"dir— onlara işittikleri şeye muhalefet etmekten sakınmayı vâcip kılmıştır. Nitekim "O'nun emrine aykırı davrananlar sakınsınlar" [Nûr 24/63] buyurmuştur. Bu da onunla amel etmenin gerekliliğine delâlet etmiştir.
+Ayrıca Allah Teâlâ "Kavimlerine döndüklerinde onları uyarmaları için; umulur ki sakınırlar" [Tevbe 9/122] buyurduğunda —mânâsı "sakınsınlar diye"dir— onlara işittikleri şeye muhalefet etmekten sakınmayı vâcip kılmıştır. Nitekim "O'nun emrine aykırı davrananlar sakınsınlar" [Nûr 24/63] buyurmuştur. Bu da onunla amel etmenin gerekliliğine delâlet etmiştir.
 
 Denilirse ki: [Allah'ın] bir tâifenin uyarısıyla sakınmayı vâcip kılmasında, onun haberini kabul etmenin gerekliliğine bir delâlet yoktur. Çünkü sakınmak, tâifenin haberinin içerdiği hükümden hiçbir şey değildir. İnsanın, bütün hâllerinde Allah Teâlâ'nın haklarında kendisinden bir kusur sâdır olmasından sakınması vâcip olabilir.
 

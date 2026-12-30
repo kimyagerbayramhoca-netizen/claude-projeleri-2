@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Ara sözün çizgisi satır başında ya da sonunda yalnız kalmıyor mu; iç tırnak doğru yana bakıyor mu?"""
+"""Ara sözün çizgisi satır başında ya da sonunda yalnız kalmıyor mu; iç tırnak doğru yana bakıyor mu; kısaltma sayısından ayrılmıyor mu?"""
 import re
 import sys
 from pathlib import Path
@@ -8,7 +8,7 @@ import pytest
 
 SKILL = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SKILL / "scripts"))
-from ik.satir import arasoz_bagla, cozumle, tipografi, tire_bagla  # noqa: E402
+from ik.satir import arasoz_bagla, cozumle, kisaltma_bagla, tipografi, tire_bagla  # noqa: E402
 
 B, K = "\u00a0", "\u2060"  # bölünmez boşluk, kelime birleştirici
 AR = ("وَلَمْ يَكُنْ النَّبِيُّ - عَلَيْهِ السَّلَامُ - يُكَلِّفُهُنَّ الْحُضُورَ لِذَلِكَ، وَقَدْ كَانَ أَزْوَاجُ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - "
@@ -84,3 +84,26 @@ def test_dizilince_cizgi_yalniz_kalmaz():
     eski, yeni = _satirlar(AR, TR), _satirlar(arasoz_bagla(AR), "".join(p["s"] for p in tire_bagla(cozumle(TR))))
     assert min(acikta(eski)) > 0  # kural olmasa açıkta kalırdı
     assert acikta(yeni) == (0, 0)
+
+
+KISALTMA = ("Haber iki yoldan gelir (Gazâlî, *el-Mustasfâ*, s. 122); Ömer (ö. 23/644) sebebini kendisi söyler [Müslim, no. 2154; "
+            "Buhârî, no. 6245]. Asıl nüshada kelime başkadır (III, 104, dn. 4).")
+
+
+def _kisa(metin, bagla=True):
+    parcalar = cozumle(metin)
+    return "".join(p.get("s", "") for p in (kisaltma_bagla(parcalar) if bagla else parcalar))
+
+
+def test_kisaltma_sayisina_baglanir():
+    assert _kisa("(*Usûl*, s. 122), [Müslim, no. 5], (ö. 43/663), dn. 4") == f"(Usûl, s.{B}122), [Müslim, no.{B}5], (ö.{B}43/663), dn.{B}4"
+    for ayri in ("Bu bir iştir. 5 kişi geldi", "dersler. 5", "s. III", "b. Kays", f"s.{B}122"):  # cümle sonu, Roma rakamı, ad
+        assert _kisa(ayri) == ayri
+
+
+def test_dizilince_kisaltma_satir_sonunda_kalmaz():
+    def acikta(satirlar):
+        return sum(bool(re.search(r"(?:^|[\s(\[])(?:s|no|ö|dn)\.$", s)) for s in satirlar)
+
+    assert acikta(_satirlar(AR, _kisa(KISALTMA, bagla=False))) > 0  # kural olmasa ayrılırdı
+    assert acikta(_satirlar(AR, _kisa(KISALTMA))) == 0

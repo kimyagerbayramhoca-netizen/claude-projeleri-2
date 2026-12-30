@@ -9,7 +9,7 @@ ayet: 7:33@23-29
 
 Biri şöyle derse: Din işlerine dair gelen âhâd haberler; şahitliklerden, ikrarlardan ve muâmelât haberlerinden farklıdır. Şöyle ki: Biz şahitlik ve ikrarda ancak ikrarın ve şahitliğin [vâki olduğunu] bilmekle ve bunlarla hükmetmekle yükümlü tutulduk; ikrarın konusu olan şeyi ve şahitliğin üzerine kâim olduğu şeyi bilmekle yükümlü tutulmadık.
 
-Allah Teâlâ'nın "Eğer onların mü'min kadınlar olduğunu bilirseniz" [Mümtehine 60/10] sözü de böyledir: Onlar hakkında, gizli olanı değil, ancak [imanın] onlarda zâhir olduğunu bilmekle yükümlü tutulduk. Bu ise dindeki haber-i vâhidden farklıdır; çünkü orada Allah Teâlâ'nın "[Rabbim] Allah hakkında bilmediğiniz şeyleri söylemenizi [haram kılmıştır]" [A'râf 7/33], "Allah hakkında haktan başkasını söylemeyin" [Nisâ 4/171] ve "Şüphesiz ki zan, haktan hiçbir şey ifade etmez" [Yûnus 10/36] sözleri gereğince, haber verilen şeyi bilmekle yükümlü tutulduk.
+Allah Teâlâ'nın şu sözü de böyledir: "Eğer onların mü'min kadınlar olduğunu bilirseniz" [Mümtehine 60/10]. Onlar hakkında, gizli olanı değil, ancak [imanın] onlarda zâhir olduğunu bilmekle yükümlü tutulduk. Bu ise dindeki haber-i vâhidden farklıdır; çünkü orada Allah Teâlâ'nın "[Rabbim] Allah hakkında bilmediğiniz şeyleri söylemenizi [haram kılmıştır]" [A'râf 7/33], "Allah hakkında haktan başkasını söylemeyin" [Nisâ 4/171] ve "Şüphesiz ki zan, haktan hiçbir şey ifade etmez" [Yûnus 10/36] sözleri gereğince, haber verilen şeyi bilmekle yükümlü tutulduk.
 
 Denir ki: Buna cevap iki yöndendir:
 

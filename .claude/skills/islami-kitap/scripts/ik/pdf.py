@@ -13,7 +13,7 @@ from . import dipnot as dipnotmod
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
 from .duzen import Duzen
-from .satir import arasoz_bagla, buyuk_harf, cozumle, tipografi, tire_bagla, tr_sira
+from .satir import arasoz_bagla, buyuk_harf, cozumle, kisaltma_bagla, tipografi, tire_bagla, tr_sira
 from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri, hecelemeyi_kaydet, yaslamayi_duzelt
 
@@ -133,7 +133,7 @@ class HtmlYazar:
     def ic(self, metin, son_bagli=False):
         out = []
         if self.SON_BAGLI:
-            parcalar = tire_bagla(cozumle(arasoz_bagla(metin), self.k))
+            parcalar = kisaltma_bagla(tire_bagla(cozumle(arasoz_bagla(metin), self.k)))
         else:
             parcalar = cozumle(metin, self.k)
         for p in son_kelimeyi_bagla(parcalar) if son_bagli else parcalar:

@@ -213,7 +213,7 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 | `{tereddut:not}` | Tercümanın şüphe notu: baskıda, e-kitapta ve seste **görünmez**; `tahlil` raporunda satır numarasıyla listelenir ve `denetle` sayısını söyler. Emin olunmayan her okumaya konur; uzman bakmadan kitap yayımlanmaz |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 
-Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –. Ara söz uzun tireyle, kelimeye bitişik yazılır (`Cevap —başarı Allah'tandır— şudur`). PDF'te tire bitişik olduğu kelimeden, Arapçada da iki çizgi arasındaki dua ya da kısa söz (`- عليه السلام -`) çizgisinden ayrılmaz; çizgi satır sonunda ya da başında yalnız kalmaz.
+Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –. Ara söz uzun tireyle, kelimeye bitişik yazılır (`Cevap —başarı Allah'tandır— şudur`). PDF'te tire bitişik olduğu kelimeden, Arapçada da iki çizgi arasındaki dua ya da kısa söz (`- عليه السلام -`) çizgisinden ayrılmaz; çizgi satır sonunda ya da başında yalnız kalmaz. Kısaltma da ardındaki sayıdan ayrılmaz (`s. 122`, `no. 2154`, `ö. 43/663`).
 
 ## 7. Liste, tablo, resim, alıntı
 

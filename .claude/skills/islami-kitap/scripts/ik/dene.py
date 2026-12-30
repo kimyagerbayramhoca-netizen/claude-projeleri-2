@@ -2,8 +2,9 @@
 """Bitmiş çıktıları okuyucu gibi açıp dener (kitap.py dene): "önce aç, kendin dene, hata varsa düzelt, sonra getir".
 
 Dosya açılıyor mu, kitap.md'nin son hâlinden mi üretilmiş; boş, taşan ya da birkaç satırda kalan sayfa, bölünen tablo,
-baskıya geçmiş işaret ({lugat:…}, **, :::) var mı; başlıkların hepsi yerinde mi, iç bağlantılar bir yere gidiyor mu;
-kapağın sırtı kitabın sayfa sayısına uyuyor mu. Sonra son bakıştan beri değişen sayfaları resme dizer.
+kelime arası fazla açılan satır, baskıya geçmiş işaret ({lugat:…}, **, :::) var mı; başlıkların hepsi yerinde mi, iç
+bağlantılar bir yere gidiyor mu; kapağın sırtı kitabın sayfa sayısına uyuyor mu. Sonra son bakıştan beri değişen sayfaları
+resme dizer.
 Mekanik sınama gözün yerini tutmaz: resimler açılıp bakılmadan çıktı kullanıcıya götürülmez.
 """
 import hashlib
@@ -23,6 +24,7 @@ COZ = 40          # sayfa yoklaması (nokta/inç); yer ölçmeye yeter, 400 sayf
 KOYU = 190        # bundan açık griler (kutu zemini, filigran) yazı sayılmaz
 PAY_MM = 2.0      # yazı kenar boşluğuna bundan fazla girerse taşmıştır
 AZ_SATIR = 5      # önceki sayfadan taşıp bu kadar ya da daha az satırda kalan sayfa toplanmalıdır
+SEYREK = 0.55     # kelime arası, satır yüksekliğinin bu katını geçerse satır gözle görülür biçimde açıktır (olağanı 0,2)
 _H = "A-Za-zçğıöşüÇĞİÖŞÜâîûÂÎÛ"
 # Tanınmayan ya da yanlış yazılmış işaret okuyucuya olduğu gibi gider: {sav }, {lügat:…}, ##Başlık, *yarım italik
 ISARET = re.compile(rf"\{{[^{{}}]{{0,80}}[{_H}][^{{}}]{{0,80}}\}}|:::|\*\*|\*(?=[{_H}])|(?<=[{_H}])\*|\[\^[^\]\s]+\]|\ufffd"
@@ -314,6 +316,12 @@ def pdf_sina(yol, k, r, klasor, bakilan, secili=None, hepsi=False):
     kisa = az_satirli([o for o, _ in olculer[:son]], sayfalar, d.ust)
     if kisa:
         r.bak(f"birkaç satırda kalan sayfa: PDF s. {araliklar(kisa)} (önceki sayfadan taşmış; kısaltın ya da doldurun)")
+    kutular = subprocess.run(["pdftotext", "-bbox", str(yol), "-"], capture_output=True).stdout
+    seyrek = seyrek_satirlar(kutular.decode("utf-8", "replace"))
+    if seyrek:
+        r.bak("kelime arası fazla açılan satır: " + "; ".join(f"PDF s. {p} “{s} …”" for p, s in seyrek[:6])
+              + (f" ve {len(seyrek) - 6} satır daha" if len(seyrek) > 6 else "")
+              + " (cümleyi birkaç harf uzatın ya da kısaltın)")
     bolunen = _tablo_bolunen(k, sayfalar)
     for p, satir, yer in bolunen:
         r.bak(f"tablo bölünmüş: PDF s. {p}–{p + 1} ({satir} satırlık, kitap.md satır {yer})")
@@ -330,7 +338,8 @@ def pdf_sina(yol, k, r, klasor, bakilan, secili=None, hepsi=False):
     else:
         ornek = {1, 2, 3, 4, 5, n - 1, n} | {round(1 + j * (n - 1) / 20) for j in range(21)}
         bakilacak, neden = sorted(p for p in ornek if p in set(dolu)), "ilk bakış: baş, son ve aradan örnekler"
-    bakilacak = sorted(set(bakilacak) | (set() if secili else set(tasan) | set(sagbos) | set(kisa) | {p for p, _, _ in bolunen}))
+    bakilacak = sorted(set(bakilacak) | (set() if secili else set(tasan) | set(sagbos) | set(kisa)
+                                             | {p for p, _, _ in bolunen} | {p for p, _ in seyrek}))
     if not bakilacak:
         r.iyi("son bakıştan beri değişen sayfa yok")
     else:
@@ -357,6 +366,31 @@ def az_satirli(olculer, sayfalar, ust):
                 and _satir_say(sayfalar[i - 2]) >= 20
                 and not any(_arapca_mi(sayfalar[j - 1]) for j in (i, i ^ 1) if j <= len(sayfalar))):
             out.append(i)
+    return out
+
+
+def seyrek_satirlar(bbox):
+    """İki yana yaslanırken kelime arası fazla açılan satırlar: [(sayfa, satırın başı)]. bbox: `pdftotext -bbox` çıktısı.
+    Satır sonunda ayrılmayan bir parça ("no. 5712", "[Tevbe 9/122]") topluca alta geçince üstteki satır açılır.
+    Aralık çok açılınca pdftotext satırı parçaladığı için kelimeler satıra yüksekliklerinden toplanır. Tablo satırında ve yan
+    yana sütunlarda aralıklar birbirine eşit olmaz; onlar sayılmaz."""
+    out = []
+    for no, sayfa in enumerate(bbox.split("<page ")[1:], 1):
+        satirlar = []
+        for ust, alt, sol, sag, soz in sorted((float(b), float(d), float(a), float(c), html.unescape(t)) for a, b, c, d, t in re.findall(
+                r'<word xMin="([-\d.]+)" yMin="([-\d.]+)" xMax="([-\d.]+)" yMax="([-\d.]+)">([^<]*)</word>', sayfa)):
+            if not satirlar or ust - satirlar[-1][0][2] > 2:
+                satirlar.append([])
+            satirlar[-1].append((sol, sag, ust, alt, soz))
+        for k in satirlar:
+            k.sort()
+            metin = " ".join(x[4] for x in k)
+            ara = sorted(b[0] - a[1] for a, b in zip(k, k[1:]) if b[0] > a[1])  # dipnot rakamı kelimeye değer, sayılmaz
+            if len(ara) < 3 or re.search(r"[\u0600-\u06ff\ufb50-\ufeff]", metin):
+                continue
+            orta = ara[len(ara) // 2]
+            if orta > SEYREK * (k[0][3] - k[0][2]) and sum(abs(x - orta) < 0.15 * orta for x in ara) >= 0.7 * len(ara):
+                out.append((no, metin[:45].rstrip()))
     return out
 
 
