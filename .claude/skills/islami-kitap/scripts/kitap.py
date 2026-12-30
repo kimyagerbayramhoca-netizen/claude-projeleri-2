@@ -114,6 +114,16 @@ def komut_yap(a):
     ad = dosya_adi(k)
     ozet = []
     pdf_bilgi = None
+
+    def basilmaz(hatalar):
+        """Üretilen PDF'in kesin hatalarını özete yazar. Hata varsa ve --zorla denmediyse derleme burada durur."""
+        ozet.extend(f"       ✗ {h}" for h in hatalar)
+        if not hatalar or a.zorla:
+            return False
+        print("\n" + "\n".join(ozet))
+        print(f"\n✗ Son yazılan PDF'te {len(hatalar)} kesin hata var: bu dosya basılmaz. Gerisi üretilmedi (yalnızca görünüşe bakmak için --zorla).")
+        return True
+
     if "pdf" in bicimler:
         from ik import pdf
         hedef = cikti / f"{ad}.pdf"
@@ -125,6 +135,8 @@ def komut_yap(a):
             ozet.append(f"       not: {nt}")
         for b in denetim.pdf_denetle(hedef, k, pdf_bilgi):
             ozet.append(f"       • {b}")
+        if basilmaz(k.hatalar[n:]):
+            return 1
         if a.onizleme:
             secili = denetim.onizleme_sayfalari(pdf_bilgi)
             resimler = onizleme(hedef, yol.parent / "onizleme", secili)
@@ -158,6 +170,8 @@ def komut_yap(a):
                     f"katlanınca {bilgi['kitap_olcu'][0]}×{bilgi['kitap_olcu'][1]} mm"
                     + (f", {bilgi['deste']} deste" if bilgi["deste"] > 1 else "") + ")")
         ozet.append("       yazdırırken: çift taraflı, KISA kenardan çevir, gerçek boyut (%100); yaprakları sırayla üst üste koyup ortadan katla, sırttan zımbala")
+        if basilmaz(denetim.dipnot_denetle(k, bilgi, "kitapçığın")):  # sayfaları ayrı dizilir, ayrı sınanır
+            return 1
     if a.kapak:
         from ik import kapak
         sayfa = pdf_bilgi["sayfa"] if pdf_bilgi else None
@@ -252,13 +266,14 @@ def komut_kontrol(a):
     import importlib
     import shutil
     import subprocess
+    from ik.dipnot import SURUM
     eksik = []
     for modul, paket in (("weasyprint", "weasyprint"), ("docx", "python-docx"), ("pyphen", "pyphen"),
                          ("yaml", "pyyaml"), ("PIL", "pillow"), ("fontTools", "fonttools"), ("segno", "segno")):
         try:
             importlib.import_module(modul)
         except ImportError:
-            eksik.append(paket)
+            eksik.append(paket if paket != "weasyprint" else f"{paket}=={SURUM}.*")  # dipnot düzeltmesi bu sürüm içindir
     if eksik:
         print("Kuruluyor:", " ".join(eksik))
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", *eksik])
