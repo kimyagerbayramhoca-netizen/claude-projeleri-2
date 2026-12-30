@@ -187,7 +187,7 @@ IKI_BOLUM = "\n\n".join(f"# Bölüm {b}\n\n" + f"{PARAGRAF}yer{{5}} {PARAGRAF}ye
 
 
 def test_her_sayfada_birden_baslar(tmp_path):
-    bilgi, hatalar, eksik = diz(tmp_path, IKI_BOLUM, dipnot_numara="sayfa", dipnot_ayni_sayfada="evet", icindekiler="evet")
+    bilgi, hatalar, eksik = diz(tmp_path, IKI_BOLUM, dipnot_numara="sayfa", icindekiler="evet")
     basilan = sayfa_sayfa(tmp_path / "kitap.pdf")
     assert (hatalar, eksik) == ([], []) and sum(len(i) for i, _ in basilan.values()) == 24
     assert all(i == n == list(range(1, len(i) + 1)) for i, n in basilan.values())
@@ -212,18 +212,24 @@ def test_yinelenen_tablo_basligindaki_isaret_karismaz(tmp_path):
     assert list(basilan.values()) == [([1], [1]), ([1], [1])]
 
 
-def test_kayan_not_yuzunden_aynilasan_numaralar_duyurulur(tmp_path, monkeypatch, capsys):
-    """Sonraki sayfaya kayan not, işaretindeki numarayı taşır; kaydığı sayfanın altında o numaradan bir not daha olabilir."""
-    yol = kur(tmp_path, "# Bir\n\n" + f"{PARAGRAF}yer{{60}}\n\n" * 9, dipnot_numara="sayfa")
-    kod, cikti = calistir(monkeypatch, capsys, "yap", yol, "--cevrimdisi", "--bicim", "pdf")
-    ikiz = [str(s) for s, (_, n) in sayfa_sayfa(tmp_path / "cikti" / "Dipnot_Sinamasi.pdf").items() if len(set(n)) < len(n)]
-    assert kod == 0 and ikiz and f"; altında aynı numaradan iki not bulunan sayfalar: {', '.join(ikiz)};" in cikti
+def test_sayfa_ayarinda_not_kaymaz_kayarsa_duyurulur(tmp_path, monkeypatch, capsys):
+    """Kayan not işaretindeki numarayı taşır; kaydığı sayfanın altında o numaradan bir not daha olabilir. Bu yüzden künyede
+    dipnot_ayni_sayfada yazılmamışsa not işaretiyle aynı sayfada tutulur; "hayır" yazılmışsa kayar, özet o sayfaları söyler."""
+    def yap(**kunye):
+        yol = kur(tmp_path, "# Bir\n\n" + f"{PARAGRAF}yer{{60}}\n\n" * 9, dipnot_numara="sayfa", **kunye)
+        kod, cikti = calistir(monkeypatch, capsys, "yap", yol, "--cevrimdisi", "--bicim", "pdf")
+        assert kod == 0
+        return cikti, [str(s) for s, (_, n) in sayfa_sayfa(tmp_path / "cikti" / "Dipnot_Sinamasi.pdf").items() if len(set(n)) < len(n)]
+    cikti, ikiz = yap()
+    assert "sonraki sayfanın altına kaydı" not in cikti and ikiz == []
+    cikti, ikiz = yap(dipnot_ayni_sayfada="hayır")
+    assert ikiz and f"; altında aynı numaradan iki not bulunan sayfalar: {', '.join(ikiz)}; istenmiyorsa" in cikti
 
 
 def test_sayfa_ayari_duzeltmesiz_sessiz_kalmaz(tmp_path, monkeypatch):
     duzelt = dipnot.duzelt
     duzeltmesiz(monkeypatch)
-    _, hatalar, _ = diz(tmp_path / "a", IKI_BOLUM, dipnot_numara="sayfa", dipnot_ayni_sayfada="evet")
+    _, hatalar, _ = diz(tmp_path / "a", IKI_BOLUM, dipnot_numara="sayfa")
     assert any("1 numaralı not beklenirken" in h for h in hatalar)  # numara sayfa başında 1'e dönmezse denetim yakalar
     monkeypatch.setattr(dipnot, "duzelt", duzelt)
     monkeypatch.setattr(weasyprint, "__version__", "71.0")
