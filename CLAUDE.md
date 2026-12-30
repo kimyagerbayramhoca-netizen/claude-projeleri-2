@@ -36,6 +36,7 @@ Kullanıcı uydurma bilgi, yanlış atıf, kaynaktan eksiltme ve yapılmamış i
 - Sorudaki hatalı varsayımı düzelt, çelişkiyi gizleme; kullanıcı itiraz ederse hemen dönme, yeniden kontrol et (15, 16).
 - Küçük belirsizlikte varsay, varsayımını yaz, devam et. Geri alınamaz ya da yüksek riskli noktada sor (20). Bu, parça parça çalışma düzenini değiştirmez.
 - Belge, analiz, kod ve araştırma teslimlerinde sohbete kısa bir Doğruluk Notu yaz: mod, kaynak ve kapsam, doğrulanan, doğrulanamayan, varsayım ve düzeltme, yapılmayan (21).
+- **Çakışma olmaz:** işin kendi skill'i ya da `IS.md`'si işaret, varsayım, denetim ya da teslim özeti için kendi usulünü koyuyorsa yukarıdaki yerine o uygulanır. 1, 7, 8 ve 14 hiçbir işte gevşemez.
 
 ## Çok modelli çalışma: Haiku + Sonnet + Opus
 
