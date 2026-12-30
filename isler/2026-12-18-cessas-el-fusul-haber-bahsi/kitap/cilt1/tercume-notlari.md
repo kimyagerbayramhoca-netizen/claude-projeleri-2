@@ -308,6 +308,10 @@ Neşir hiçbir yerde düzeltilmedi. Tercümede esas alınan okuma dipnottadır. 
 | *el-Fusûl*, I, 103 | "وَالشَّافِعِيُّ" | "وَالشَّافِعِيِّ" |
 | *el-Fark*, s. 129 | "وَاقعا لحجة", "لم يُوجد" | muhtemelen "دافعا", "لم يوجب" |
 | Semerkandî, *Mîzân*, s. 430 | "الحصر الثاني" | "العصر الثاني" |
+| Semerkandî, *Mîzân*, s. 424 | "القائلون أبـ ن المتواتر" (Şâmile) | "بأن المتواتر" |
+| Debûsî, *Takvîm*, s. 208 | "بقيام الذليل الموجب للصدق" (Şâmile) | "الدليل" |
+| Bâkıllânî, *et-Takrîb*, III, 180 | "إجماع الآمةً" (Şâmile) | "إجماع الأمة" |
+| *Ahkâmü'l-Kur'ân*, I, 124 | "عَلَى عَلَى سَبَبٍ" (Şâmile) | "عَلَى سَبَبٍ" |
 | İsnevî, s. 261 | "شرطا خاصا" | "شرعا خاصا" olabilir |
 | *Ahkâmü'l-Kur'ân*, II, 235 | "أثبتوا له صلاحا وعدالة" | bağlama göre "لم يثبتوا"; bu yüzden "onu itham ediyoruz" örneği izaha alınmadı |
 | *Ahkâmü'l-Kur'ân*, V, 116 | "بخبر يخبر" | "يخبر بخبر" |
@@ -797,6 +801,25 @@ Dikkat: Bakılan rivayetlerde Ebû Bekir ile Ömer'in Osman'dan ikinci bir haber
 | Dil | "usûlcü" yazımı, belirsiz zamirler, "icmâ bahsinde", "muhataptan aktarılan liste". |
 | Yer darlığından çıkanlar | Gazâlî'nin, yakını hakkında konuşan kimsenin sözünde araştırma ihtimali (s. 123); kocasının ailesinin sözü; Şa'bî'nin kendi görüşüne dair cümle. |
 | Alınmayanlar | Dört öneri: râvide erkekle kadının eşitliği (III, 138 [676/758]), yer darlığından; Mervân'ın "Bu hadisi senden önce kimseden işitmedim" sözü (*Ahkâm*, V, 358), blok 41'e bırakıldı; Osman'ın üç metinden ikisini bırakması (Bâkıllânî, I, 323 [1397/271]), aynı anlam dipnotta Ebû Ubeyd'den verilmişti; tablo kayıtlarına "soyleyen" yazmak, defter kuralına aykırı. Bir düzeltmenin içindeki isteğe bağlı ek de konmadı: dört halifeye muhalefetin cevazına dair söz (III, 335 [676/900]), yer darlığından. |
+
+### Mukabele: alıntıların sayfalarıyla karşılaştırılması (2026-12-30)
+
+Ana daldan gelen `kitap.py mukabele` komutu defterdeki her Arapça alıntıyı, bağlantısındaki Şâmile sayfasıyla harf harf karşılaştırır. İlk çalıştırmada 508 kaydın 464'ü sayfasında aynen vardı, 2'si uymuyordu, 42'si bakılacaktı. 44'ünün de sayfası okundu ve kitaptaki cümleyle karşılaştırıldı. Son çalıştırmada 511 kaydın hepsi uyuyor (10 kaydın farkı defterde `denetim` ya da `dizgi_hatasi` ile açıklanmıştır).
+
+| Ne çıktı | Nerede | Ne yapıldı |
+|---|---|---|
+| Kitaptaki cümle kaynağın bir kaydını düşürmüştü | İzah 37: "الأصل فيهم الصحة والعدالة حتى يثبت غيرها" (*Şerh*, IV, 409 [16546/1974]) | "Aksi sabit oluncaya kadar" eklendi |
+| | İzah 33: "ولم يسأل عنه إذا كملت عدة الشهود" (*Şerh*, VIII, 30 [16546/3397]) | "Şahit sayısı tamamsa" eklendi |
+| | İzah 28: "إلا أن الفقهاء والمفسرين يقولون فيها مرة …" (İbn Fâris, III, 432–433 [21710/1498–1499]) | Fakihlerle müfessirlerin verdiği sayılar eklendi |
+| Sayılan sebeplerden biri atlanmıştı | İzah 18: İzzeddin b. Abdüsselâm'ın üç sebebinin üçüncüsü (Zerkeşî, VI, 371 [21593/2438]) | Kin ve düşmanlık sebebi eklendi |
+| Söz iki sayfaya yayılıyordu, atıf birini söylüyordu | Serahsî I, 324; Debûsî s. 172; Zerkeşî VI, 371; *el-Fusûl* I, 183; *Ahkâm* IV, 235 | I, 323–324; s. 171–172; VI, 370–371; I, 182–183; IV, 234–235 yazıldı |
+| Defterdeki alıntı eksikti (istisna, şart, olumsuzluk, "قيل" ya da saygı ifadesi dışarıda kalmış, bir parça da iki kelimelikti); kitaptaki cümle doğruydu | 22 kayıt | Alıntı tamamlandı |
+| Atıf bir aralık gösteriyor, alıntı yalnız bir ucundan alınmıştı | Şâfiî s. 430–431; *Ahkâm* V, 28–29; İbn Sa'd I, 258–291 | Öbür uçtan da alıntı eklendi |
+| Sayfa geçişinde araya metin giriyordu | *Keşf* II, 372–373 | Yeri "…" ile gösterildi |
+| Şâmile'nin dizgi hatası | 4 kayıt | `dizgi_hatasi` ve `denetim` ile gösterildi (yukarıdaki kusurlar tablosunda); basılı nüshalarına bakılmadı |
+| Yer bab ya da madde numarasıyla yazılmış, bir cümle başka neşirden tamamlanmış | 6 kayıt | `denetim` notunda Şâmile'deki yeri yazıldı |
+
+Satır içinde kaynağı bulunamayan 59 ibareden biri düz terimdir (عموم البلوى), 58'i okuma dipnotlarındadır: önerdiğimiz okumalar ve baskının sayfa altı notlarından alınan asıl nüsha okumaları. Bunların Şâmile'de bulunmaması beklenir. Yazım ya da hareke farkıyla bulunan 12 ibare de okuma önerisidir. `mukabele` tercümenin doğruluğuna, sözün bağlamına ve kime ait olduğuna bakmaz.
 
 ### Şömiz ve kulak yazıları (2026-12-29)
 
