@@ -1,6 +1,6 @@
 ---
 # ── DERLEME KİTAP ÖRNEĞİ ──  Bir konu, birçok kaynak. Usulü: references/derleme-kitap.md
-# Örnek konu baştan sona doludur: iskeleti, kutuları, izahı, yorumu ve özeti gösterir. Yanındaki
+# Örnek konu baştan sona doludur: iskeleti, haritası, kutuları, izahı, yorumu ve özeti gösterir. Yanındaki
 # denetim/kaynak-defteri.yaml nakillerin defteri, notlar/bolum1-plan.md bölümün planıdır.
 # Kendi kitabına başlarken künyeyi doldur, "Bu Kitap Hakkında" sayfasını uyarla, örnek konunun yerine kendi konunu yaz.
 baslik: "Dört Mezhepte Abdest"
@@ -40,7 +40,7 @@ uzman_onayi: gerekli    # uzman okuyana kadar her sayfaya TASLAK basılır
 
 # Bu Kitap Hakkında
 
-Bu kitap her konuyu tek eserden değil, birçok eserden okur. Konular aynı sırayla yürür: mesele, deliller, görüşler, mukayese, izah, yorum ve özet.
+Bu kitap her konuyu tek eserden değil, birçok eserden okur. Konular aynı sırayla yürür: mesele, harita, deliller, görüşler, mukayese, izah, yorum ve özet.
 
 **Görüşlerin sırası.** Mezhepler imamlarının vefat tarihine göre dizildi. Sıra üstünlük bildirmez.
 
@@ -70,8 +70,29 @@ Bu soru eski kitaplarda da vardır. Cevabını konu boyunca arayacağız.
 
 **Deliller abdest için niyeti ister mi?** Abdest âyeti yıkamayı emreder, niyetin adını anmaz. Niyet hadisi amellerden söz eder, abdestin adını anmaz.
 
+Şu sırayla ilerleyeceğiz: Önce iki delili okuyacak, sonra dört mezhebi kendi kitaplarından dinleyeceğiz. Ardından görüşleri yan yana koyup ayrılığın sebebini arayacağız. En son, her tarafın delilleri nasıl anladığına bakacağız. Harita bu yolu bir bakışta gösterir.
+
 [^ittifak]: İbn Rüşd, *Bidâyetü'l-müctehid*, I, 15.
 [^kalp]: İbn Kudâme, *el-Muğnî*, I, 156–157.
+
+::: harita Konunun haritası | sayfa
+- Deliller
+  - Âyet: yıkamayı emreder, niyeti anmaz
+  - Hadis: "Ameller ancak niyetlere göredir"
+- Görüşler
+  - Hanefîler: niyet sünnettir
+  - Mâlikîler: niyet şarttır
+  - Şâfiîler: niyet şarttır
+  - Hanbelîler: niyet şarttır
+- Mukayese
+  - Dört mezhep bir tabloda
+  - Ayrılığın sebebi: ibadet mi, temizlik mi?
+- İzah
+  - Âyet: yıkamak mı, namaz için yıkamak mı?
+  - Hadis: niyetsiz iş geçersiz mi, sevapsız mı?
+  - Teyemmüm: abdestten nasıl ayrılır?
+  - Kıyas: abdest neye benzer?
+:::
 
 ## Deliller
 

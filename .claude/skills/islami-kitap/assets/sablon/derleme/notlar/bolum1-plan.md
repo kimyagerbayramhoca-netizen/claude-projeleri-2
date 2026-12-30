@@ -1,6 +1,6 @@
 # 1. konu: sayfa sayfa plan
 
-**Abdestte Niyet Şart mı?** Dokuz sayfa. Her sayfa bir parçadır; yazısı, tablosu, dipnotu ve sayfa düzeni bitmiş verilir.
+**Abdestte Niyet Şart mı?** On sayfa. Her sayfa bir parçadır; yazısı, tablosu, dipnotu ve sayfa düzeni bitmiş verilir.
 Eksen: aynı olay bütün mezheplere sorulur. Bir hoca öğretmek için abdest alıyor, bu abdest kendisine yeter mi?
 
 ## Kaynak tablosu
@@ -24,14 +24,15 @@ Mezheplerin dışında: birleşilen nokta ve ayrılığın sebebi İbn Rüşd, I
 | s. | Konu | Büyük öge | Kaynak | Durum |
 |---|---|---|---|---|
 | 1 | Açılış; Mesele Nedir? | | İbn Rüşd, I, 15; *el-Muğnî*, I, 156–157 | bitti (30.12.2026) |
-| 2 | Deliller; Hanefîler'in başı | | Mâide 5/6; Buhârî 1, Müslim 1907; *el-Asl*, I, 5, 40 | bitti (30.12.2026) |
-| 3 | Hanefîler; Mâlik'in sözü | | *el-Asl*, I, 40; Cessâs, III, 336; *el-Hidâye*, I, 16; *el-Evsat*, II, 11; *el-Müdevvene*, I, 137 | bitti (30.12.2026) |
-| 4 | Mâlikîler, Şâfiîler | | *el-Müdevvene*, I, 137; *en-Nevâdir*, I, 45; *el-Evsat*, II, 11–12; *el-Üm*, I, 44; *Muhtasar*, s. 94 | bitti (30.12.2026) |
-| 5 | Hanbelîler; Mukayese | tablo: dört mezhep | Kevsec, II, 273; *el-Muğnî*, I, 156–157 | bitti (30.12.2026) |
-| 6 | Ayrılığın sebebi; izahın başı: âyet | | İbn Rüşd, I, 15; *el-Hidâye*, I, 16; Cessâs, III, 335–336 | bitti (30.12.2026) |
-| 7 | İzah: âyetin devamı, hadis, teyemmüm, kıyas | | *el-Muğnî*, I, 156–157; Cessâs, III, 336, 338–340; *Muhtasar*, s. 94; *el-Hidâye*, I, 16, 28 | bitti (30.12.2026) |
-| 8 | İzah: bir bakışta, kavramlar, önemi | tablo: dört delil | *el-Muğnî*, I, 157; *el-Külliyyât*, s. 724; *et-Ta'rîfât*, s. 96; *el-Hidâye*, I, 16 | bitti (30.12.2026) |
-| 9 | Claude'un Yorumu; Özet | | yeni kaynak yok | bitti (30.12.2026) |
+| 2 | Konunun haritası | harita | yeni kaynak yok | bitti (30.12.2026) |
+| 3 | Deliller; Hanefîler'in başı | | Mâide 5/6; Buhârî 1, Müslim 1907; *el-Asl*, I, 5, 40 | bitti (30.12.2026) |
+| 4 | Hanefîler; Mâlik'in sözü | | *el-Asl*, I, 40; Cessâs, III, 336; *el-Hidâye*, I, 16; *el-Evsat*, II, 11; *el-Müdevvene*, I, 137 | bitti (30.12.2026) |
+| 5 | Mâlikîler, Şâfiîler | | *el-Müdevvene*, I, 137; *en-Nevâdir*, I, 45; *el-Evsat*, II, 11–12; *el-Üm*, I, 44; *Muhtasar*, s. 94 | bitti (30.12.2026) |
+| 6 | Hanbelîler; Mukayese | tablo: dört mezhep | Kevsec, II, 273; *el-Muğnî*, I, 156–157 | bitti (30.12.2026) |
+| 7 | Ayrılığın sebebi; izahın başı: âyet | | İbn Rüşd, I, 15; *el-Hidâye*, I, 16; Cessâs, III, 335–336 | bitti (30.12.2026) |
+| 8 | İzah: âyetin devamı, hadis, teyemmüm, kıyas | | *el-Muğnî*, I, 156–157; Cessâs, III, 336, 338–340; *Muhtasar*, s. 94; *el-Hidâye*, I, 16, 28 | bitti (30.12.2026) |
+| 9 | İzah: bir bakışta, kavramlar, önemi | tablo: dört delil | *el-Muğnî*, I, 157; *el-Külliyyât*, s. 724; *et-Ta'rîfât*, s. 96; *el-Hidâye*, I, 16 | bitti (30.12.2026) |
+| 10 | Claude'un Yorumu; Özet | | yeni kaynak yok | bitti (30.12.2026) |
 
 ## Yazarken dikkat
 

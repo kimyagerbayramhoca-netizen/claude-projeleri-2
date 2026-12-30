@@ -14,7 +14,7 @@ import pytest
 
 SKILL = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SKILL / "scripts"))
-from ik import atif, defter, denetim, kaynak, mukabele, pdf, samile  # noqa: E402
+from ik import atif, defter, denetim, harita, kaynak, mukabele, pdf, samile  # noqa: E402
 
 DOSYALAR = ["denetim/kaynak-defteri.yaml", "kitap.md", "notlar/bolum1-plan.md"]
 IZAH = ["Ne aranıyor?", "Delil delil", "Bir bakışta", "Kilit kavramlar", "Neden önemli?"]
@@ -77,6 +77,8 @@ def test_ornek_usule_uyar(ornek):
     basliklar = {s: [b["metin"] for b in ana if b["tur"] == "baslik" and b["seviye"] == s] for s in (2, 3)}
     assert basliklar[2] == ["Mesele Nedir?", "Deliller", "Görüşler", "Mukayese", "Claude'un Yorumu", "Özet"]
     assert basliklar[3][-len(IZAH):] == IZAH
+    (h,) = [b for b in ana if b["tur"] == "harita"]            # dallar: haritadan sonraki ara başlıklar ve izah; yorum ve özet girmez
+    assert [d["metin"] for d in h["dallar"]] == [*basliklar[2][1:4], "İzah"] and h["boy"] == harita.SAYFA
     belge = (SKILL / "references" / "derleme-kitap.md").read_text(encoding="utf-8")
     assert re.findall(r"(?m)^\| ([^|]+\?|Delil delil|Bir bakışta|Kilit kavramlar) \|", belge) == ["Mesele nedir?", *IZAH]
 
