@@ -115,7 +115,9 @@ def kosu_html(y, kosu, plan):
 
 
 def olc(k, yt, d):
-    """Her paralel kutunun iki yüzünün yüksekliği (mm) ve dipnot taşıyıp taşımadığı: {anahtar: (tr, ar, dn_tr, dn_ar)}."""
+    """Her paralel kutunun iki yüzünün yüksekliği (mm) ve dipnot taşıyıp taşımadığı: {anahtar: (tr, ar, dn_tr, dn_ar)}.
+    Dipnotlar basılan sayfadaki gibi metnin altında ölçülür. Paragrafın ortasına konursa her biri satırı böler, yükseklik
+    olduğundan fazla çıkar ve sığan bir çift boş yere iki açılıma bölünür."""
     import weasyprint
 
     from .pdf import HtmlYazar
@@ -126,8 +128,8 @@ def olc(k, yt, d):
             if not paralar or fid in self.kullanilan_dn:
                 return ""
             self.kullanilan_dn.add(fid)
-            ic = " ".join(self.ic(m) for _, m in paralar)
-            return f'<span class="dn-olc">0. {ic}</span>'
+            self.altta.append(" ".join(self.ic(m) for _, m in paralar))
+            return '<span class="dn-ara">00</span>'
 
     bloklar = [b for b in k.bloklar if b["tur"] == "paralel" and b["kisim"] != "acilis"]
     if not bloklar:
@@ -136,13 +138,15 @@ def olc(k, yt, d):
     govde = []
     for n, b in enumerate(bloklar):
         for yon, f in (("t", yuz_tr), ("a", yuz_ar)):
-            govde.append(f'<section class="olc"><div class="o-isaret" id="o{n}{yon}0"></div>{f(y, b)}'
+            y.altta = []
+            yuz = f(y, b)
+            dipnotlar = "".join(f'<div class="dn-olc">00. {x}</div>' for x in y.altta)
+            govde.append(f'<section class="olc"><div class="o-isaret" id="o{n}{yon}0"></div>{yuz}{dipnotlar}'
                          f'<div class="o-isaret" id="o{n}{yon}1"></div></section>')
     css = y.css() + (f"@page olcum {{ size: {d.gen}mm 3000mm; margin: 0 {d.dis}mm 0 {d.ic}mm; bleed: 0; marks: none;"
                      " @top-center { content: none; } @bottom-center { content: none; } }"
                      ".olc { page: olcum; break-before: page; } "
-                     ".dn-olc { display: block; font-size: 8.4pt; line-height: 1.32; text-align: justify; text-indent: 0;"
-                     " font-weight: normal; font-style: normal; margin-top: 2mm; }")
+                     ".dn-olc { font-size: 8.4pt; line-height: 1.32; text-align: justify; text-indent: 0; hyphens: auto; }")
     sayfa = f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(govde)}</body></html>'
     belge = weasyprint.HTML(string=sayfa, base_url=str(k.klasor)).render()
     konum = {}
