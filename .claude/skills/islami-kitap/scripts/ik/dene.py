@@ -75,12 +75,15 @@ def _kayit(cikti, ad, veri=None):
     return veri
 
 
-def kaydet(cikti, dosyalar, iz):
-    """Üretilen dosyaların hangi metinden çıktığını yazar (cikti/.ara/surum.json)."""
-    d = _kayit(cikti, "surum.json")
+def kaydet(cikti, dosyalar, iz, kesin=None):
+    """Üretilen dosyaların hangi metinden çıktığını (cikti/.ara/surum.json) ve üretilirken bulunan kesin hataları yazar
+    (kesin-hata.json; kesin: {dosya adı: [hata]}). Kaybolan dipnot bitmiş PDF'ten okunamaz, dene onu buradan öğrenir."""
+    d, h = _kayit(cikti, "surum.json"), _kayit(cikti, "kesin-hata.json")
     for f in dosyalar:
         d[Path(f).name] = iz
+        h[Path(f).name] = (kesin or {}).get(Path(f).name, [])
     _kayit(cikti, "surum.json", d)
+    _kayit(cikti, "kesin-hata.json", h)
 
 
 def guncel_mi(kitap, dosya, iz, surum, r):
@@ -586,6 +589,7 @@ def dene(k, kitap, ad, secili=None, hepsi=False):
     cikti, klasor = kitap.parent / "cikti", kitap.parent / "onizleme"
     r = Rapor()
     iz, surum, bakilan = kaynak_izi(kitap), _kayit(cikti, "surum.json"), _kayit(cikti, "bakilan.json")
+    kesin = _kayit(cikti, "kesin-hata.json")
     n = 0
     sinamalar = [
         ("PDF", f"{ad}.pdf", lambda f: pdf_sina(f, k, r, klasor, bakilan, secili, hepsi)),
@@ -604,7 +608,9 @@ def dene(k, kitap, ad, secili=None, hepsi=False):
             continue
         var += 1
         r.baslik(f"{tur}: {dosya}")
-        guncel_mi(kitap, f, iz, surum, r)
+        if guncel_mi(kitap, f, iz, surum, r):
+            for h in kesin.get(f.name, []):
+                r.kotu(h)
         sonuc = sina(f)
         if tur == "PDF":
             n = sonuc

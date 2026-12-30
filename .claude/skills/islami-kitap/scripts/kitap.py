@@ -120,12 +120,18 @@ def komut_yap(a):
     ad = dosya_adi(k)
     ozet = []
     pdf_bilgi = None
+    kesin = {}
 
-    def basilmaz(hatalar):
-        """Üretilen PDF'in kesin hatalarını özete yazar. Hata varsa ve --zorla denmediyse derleme burada durur."""
+    def kaydet():
+        dene.kaydet(cikti, [f for f in cikti.glob(ad + "*") if f.is_file() and f.stat().st_mtime >= t0 - 1], iz, kesin)
+
+    def basilmaz(dosya, hatalar):
+        """Üretilen PDF'in kesin hatalarını özete ve dene'nin kaydına yazar. Hata varsa ve --zorla denmediyse derleme burada durur."""
         ozet.extend(f"       ✗ {h}" for h in hatalar)
+        kesin[dosya.name] = hatalar
         if not hatalar or a.zorla:
             return False
+        kaydet()
         print("\n" + "\n".join(ozet))
         print(f"\n✗ Son yazılan PDF'te {len(hatalar)} kesin hata var: bu dosya basılmaz. Gerisi üretilmedi (yalnızca görünüşe bakmak için --zorla).")
         return True
@@ -141,7 +147,7 @@ def komut_yap(a):
             ozet.append(f"       not: {nt}")
         for b in denetim.pdf_denetle(hedef, k, pdf_bilgi):
             ozet.append(f"       • {b}")
-        if basilmaz(k.hatalar[n:]):
+        if basilmaz(hedef, k.hatalar[n:]):
             return 1
         if a.onizleme:
             secili = denetim.onizleme_sayfalari(pdf_bilgi)
@@ -176,7 +182,7 @@ def komut_yap(a):
                     f"katlanınca {bilgi['kitap_olcu'][0]}×{bilgi['kitap_olcu'][1]} mm"
                     + (f", {bilgi['deste']} deste" if bilgi["deste"] > 1 else "") + ")")
         ozet.append("       yazdırırken: çift taraflı, KISA kenardan çevir, gerçek boyut (%100); yaprakları sırayla üst üste koyup ortadan katla, sırttan zımbala")
-        if basilmaz(denetim.dipnot_denetle(k, bilgi, "kitapçığın")):  # sayfaları ayrı dizilir, ayrı sınanır
+        if basilmaz(hedef, denetim.dipnot_denetle(k, bilgi, "kitapçığın")):  # sayfaları ayrı dizilir, ayrı sınanır
             return 1
     if a.kapak:
         from ik import kapak
@@ -186,7 +192,7 @@ def komut_yap(a):
         ozet.append(f"Kapak: {hedef}  (sırt {bilgi['sirt']:.1f} mm, açık ölçü {bilgi['gen']:.1f}×{bilgi['yuk']:.1f} mm kesim payı dahil)")
         for nt in bilgi["notlar"]:
             ozet.append(f"       not: {nt}")
-    dene.kaydet(cikti, [f for f in cikti.glob(ad + "*") if f.is_file() and f.stat().st_mtime >= t0 - 1], iz)
+    kaydet()
     print("\n" + "\n".join(ozet))
     print(f"\nSüre: {time.time() - t0:.1f} sn")
     hatirlat(yol)
