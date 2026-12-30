@@ -18,6 +18,7 @@ KUNYE = ["baslik: Onay Sınaması", "boyut: cep", "tasma: 0", "acilis_sayfasi: h
 BOLUMSUZ = "## Mesele nedir?\n\nBirinci cümle.[^1]\n\n### Deliller\n\nİkinci cümle.\n\n[^1]: Dipnot."
 BOLUMLU = "# Bir\n\nMetin.\n\n# İki\n\nMetin."
 IZAHLI = "# Bir\n\nMetin.\n\n::: izah Açıklama\nİzah cümlesi.\n:::"
+TERCUMELI = "# Bir\n\n::: paralel Başlık | عنوان\nنص.\n\n---\n\nTercüme.\n:::\n\n::: izah Açıklama\nİzah cümlesi.\n:::"
 ON_SON = "== ÖN KISIM ==\n\n# Bu Kitap Hakkında\n\nTanıtım.\n\n== ANA METİN ==\n\n{}\n\n== SON KISIM ==\n\n# Kaynakça\n\n- Eser."
 
 
@@ -42,8 +43,13 @@ def kisimlar(k):
     ("::: hadis Buhârî, Îmân, 1\nHadisin tercümesi.\n:::", [("bolum", "Ana metin")]),
     (BOLUMLU, [("bolum", "Bir"), ("bolum", "İki")]),
     (ON_SON.format(BOLUMLU), [("bolum", "Bir"), ("bolum", "İki")]),
-    (IZAHLI, [("izah", "Açıklama")]),
-], ids=["bölümsüz", "bölümsüz, ön ve son kısımlı", "başlıksız", "yalnız kutu", "bölümlü", "bölümlü, ön ve son kısımlı", "izahlı"])
+    ("Baş paragraf.\n\n" + BOLUMLU, [("bolum", "Ana metnin başı"), ("bolum", "Bir"), ("bolum", "İki")]),
+    (IZAHLI, [("bolum", "Bir")]),
+    (TERCUMELI, [("tercume", "Başlık"), ("izah", "Açıklama")]),
+    (TERCUMELI + "\n\n# İki\n\nMetin.", [("tercume", "Başlık"), ("izah", "Açıklama"), ("bolum", "İki")]),
+    ("== ÖN KISIM ==\n\n# Giriş\n\n::: izah Ön\nMetin.\n:::\n\n== ANA METİN ==\n\n" + IZAHLI, [("izah", "Ön"), ("bolum", "Bir")]),
+], ids=["bölümsüz", "bölümsüz, ön ve son kısımlı", "başlıksız", "yalnız kutu", "bölümlü", "bölümlü, ön ve son kısımlı",
+        "bölümden önce metin", "izahlı", "iki dilli", "iki dilli ve düz bölüm", "ön kısımda izah"])
 def test_onaysiz_kitap_taslaktir(tmp_path, metin, beklenen):
     k = oku(kur(tmp_path, metin))
     assert kisimlar(k) == beklenen
@@ -63,6 +69,25 @@ def test_bolumsuz_kitapta_onay_kaydi(tmp_path):
         assert k.taslak and k.onay[0][2] == "değişti", f"onay düşmedi: {eski}"
     yol.write_text(metin.replace("Tanıtım.", "Başka tanıtım."), encoding="utf-8")
     assert not oku(yol).taslak, "ön kısım değişince ana metnin onayı düşmemeli"
+
+
+def test_yalniz_izahin_onayi_yetmez(tmp_path):
+    """İki dilli kutusu olmayan kitapta izah, bölümünün parçasıdır; ana metin okunmadan TASLAK kalkmaz."""
+    yol = kur(tmp_path, IZAHLI)
+    with pytest.raises(ValueError):
+        onay.kaydet(oku(yol), "izah", "Açıklama", "Sınama Uzmanı")
+    onay.kaydet(oku(yol), "bolum", "Bir", "Sınama Uzmanı")
+    assert not oku(yol).taslak
+    metin = yol.read_text(encoding="utf-8")
+    for eski in ("Metin.", "İzah cümlesi."):
+        yol.write_text(metin.replace(eski, "Değişti."), encoding="utf-8")
+        assert oku(yol).onay[0][2] == "değişti", f"onay düşmedi: {eski}"
+
+
+@pytest.mark.parametrize("ek", ["\n\n# İki\n\nMetin.", "\n\n\n== SON KISIM ==\n\n# Kaynakça\n\n- Eser."], ids=["yeni bölüm", "kaynakça"])
+def test_ardina_eklenen_metin_onayi_dusurmez(tmp_path, ek):
+    onay.kaydet(oku(kur(tmp_path, IZAHLI)), "bolum", "Bir", "Sınama Uzmanı")
+    assert oku(kur(tmp_path, IZAHLI + ek)).onay[0][2] == "onaylı"
 
 
 @pytest.mark.parametrize("deger", ["yok", "hayır", '""'])
