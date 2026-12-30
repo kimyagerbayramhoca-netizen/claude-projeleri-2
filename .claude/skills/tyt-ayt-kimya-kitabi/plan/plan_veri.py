@@ -181,7 +181,7 @@ KURAL = dict(
             # sarmal: bu ünite / önceki / daha eski. TYT 1. ünite 12+0+0, 2. ünite 8+4+0. AYT ilk iki ünitede eksik kalan soru köprüden
             sarmal_dagilim={"TYT": (6, 4, 2), "AYT": (5, 3, 2)},
             deneme={"TYT": (10, 7, 1), "AYT": (8, 13, 2)}, on=9, anahtar=2,
-            cozum_sayfada={"TYT": 30, "AYT": 24},      # ölçüldü: 8,8 punto, 3 sütun, bir yanlış şık nedeniyle 36 ve 34 sığıyor; pay bırakıldı
+            cozum_sayfada={"TYT": 30, "AYT": 24},      # ölçüldü: 8,8 punto, 3 sütun; örnekle 36 ve 34, gerçek TYT çözümleriyle (20 soru) 33 sığdı; pay bırakıldı
             usta={"TYT": 3, "AYT": 3}),                # her durak testinin son 3 sorusu kısa bağlamlı
   sure={"TYT": 165 / 120, "AYT": 180 / 80},      # dakika / soru, 2026-YKS kılavuzu
 )

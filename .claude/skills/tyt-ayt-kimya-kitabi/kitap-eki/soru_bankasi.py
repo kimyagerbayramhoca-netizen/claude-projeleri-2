@@ -13,7 +13,7 @@ Kurulum: skill'deki sb_kur.py klasörü açar (kur.py, dogrula.py, unite.json, �
 Dosyalar (uretec/): unite.json plandan gelir, elle değiştirilmez.
   testler/9-4.json   {"sorular": [soru, …]}                                          durak testi (kod 9.4; 6.5A için 6-5a.json)
   sarmal.json        {"sorular": [soru, …]}            her soruda "kaynak": "8.2"     eski ünitelerle karışık
-  baglam.json        {"baglamlar": [{"baslik", "metin", "tablo" | "grafik" | "resim", "sorular": [4 soru]}, …]}
+  baglam.json        {"baglamlar": [{"baslik", "metin", "tablo" | "grafik" | "resim", "sabit", "sorular": [4 soru]}, …]}
   denemeler/3.json   {"sorular": [soru, …]}            her soruda "kaynak"; araya bağlam da girer: {"metin", "tablo" …, "sorular": [2–3 soru]}
   harita.json        ünitenin akıl haritası (akil_haritasi.py biçimi); konu anlatımındakiyle aynı dosyadır
 
@@ -145,12 +145,23 @@ def _nokta(n):
     return '<span class="sb-nokta">' + "".join('<i class="d"></i>' if i < n else "<i></i>" for i in range(3)) + "</span>"
 
 
+_BIRIM = re.compile(r"(\d) (?=(?:mg|kg|km|mm|nm|pm|mmHg|dk|sa|m|kJ|J|M|V|A|F|C|ppm|molekül|moldür|elektron|saat|gün|hafta|yıl|L|mL|g|mol)\b)")
+
+
+def islem_yaz(metin):
+    """Dar sütunda işlemler yalnız "=", "+" ve "−" işaretinden önce bölünsün; çarpma ve bölme hiç bölünmesin."""
+    def yaz(m):
+        return re.sub(r" ([+−=]) ", " \\1\u00a0", re.sub(r" ([·÷]) ", "\u00a0\\1\u00a0", m.group(0)))
+    return re.sub(r"\((I{1,3}) (doğru|yanlış)\)", "(\\1\u00a0\\2)", TL._ISLEM.sub(yaz, metin))
+
+
 class _Yapi(TL._Yapi):
     """Soru, bağlam ve çözüm parçalarını kurar."""
 
     def __init__(self, u, z, v):
         super().__init__(u, z)
-        self.v = v
+        self.v, c = v, self.c
+        self.c = lambda metin: c(_BIRIM.sub("\\1\u00a0", metin))
 
     # ---- soru
     def tablo_kutusu(self, t):
@@ -187,7 +198,7 @@ class _Yapi(TL._Yapi):
         if s.get("metin"):
             o.append('<div class="sb-metin">' + "".join(f"<p>{self.c(p)}</p>" for p in s["metin"].split("\n")) + "</div>")
         g, p = self.gorsel(s), lambda metin: f"<p>{self.c(metin)}</p>" if metin else ""
-        sabit = f' <span class="sb-sabit">({s["sabit"]})</span>' if s.get("sabit") else ""
+        sabit = f' <span class="sb-sabit">({s["sabit"]})</span>' if s.get("sabit") else ""     # satıra sığmazsa bütün olarak alta iner
         soru, son = s.get("soru", ""), s.get("son") or ("yargılarından hangileri doğrudur?" if s.get("yargilar") else None)
         if son:                               # bilgi, görsel, yargılar, en sonda soru cümlesi
             yargi = "".join(f"<li><b>{r}.</b>{self.c(y['metin'])}</li>" for r, y in zip(TL.ROMA, s.get("yargilar", [])))
@@ -200,27 +211,32 @@ class _Yapi(TL._Yapi):
         return f'<div class="sb-soru{" islem" if s.get("islem") else ""}" data-soru="{s["kimlik"]}">{"".join(o)}</div>'
 
     # ---- bağlam kutusu
+    def sabit(self, b):
+        """Bağlamın bütün sorularında kullanılan sabitler: kutunun altında tek satır."""
+        return f'<p class="bb-sabit">({self.c(b["sabit"])})</p>' if b.get("sabit") else ""
+
     def sutun_baglami(self, b):
         """Denemede bağlam: sütun genişliğinde kutu, ilk sorusuyla birlikte taşınır."""
         a, z = b["ilk"], b["son"]
         ad = f"{a} ve {z}. sorular" if z == a + 1 else f"{a}–{z}. sorular"
         metin = "".join(f"<p>{self.c(p)}</p>" for p in b["metin"].split("\n"))
-        return f'<div class="sb-baglam dar"><div class="bb-bas"><b>{ad}</b><span>aşağıdaki metne bağlıdır</span></div><div class="bb-ic">{metin}{self.gorsel(b)}</div></div>'
+        return f'<div class="sb-baglam dar"><div class="bb-bas"><b>{ad}</b><span>aşağıdaki metne bağlıdır</span></div><div class="bb-ic">{metin}{self.gorsel(b)}</div>{self.sabit(b)}</div>'
 
     def baglam(self, b, i, cok):
         g = self.gorsel(b)
         metin = "".join(f"<p>{self.c(p)}</p>" for p in b["metin"].split("\n"))
         yan = " yan" if g and b.get("yer", "yan") == "yan" else ""
         return (f'<div class="sb-baglam"><div class="bb-bas"><b>{f"{i}. bağlam" if cok else "Bağlam"}</b><h3>{self.c(b["baslik"])}</h3>'
-                f'<span>{b["ilk"]}–{b["son"]}. sorular bu metne bağlıdır</span></div><div class="bb-ic{yan}"><div>{metin}</div>{f"<div>{g}</div>" if g else ""}</div></div>')
+                f'<span>{b["ilk"]}–{b["son"]}. sorular bu metne bağlıdır</span></div><div class="bb-ic{yan}"><div>{metin}</div>{f"<div>{g}</div>" if g else ""}</div>{self.sabit(b)}</div>')
 
     # ---- çözüm
     def cozum(self, s):
+        """Yargılı soruda çözüm zaten her yargıyı söyler; çeldirici satırı yalnız öteki sorularda basılır."""
         h, cel = (TL.dogru_harf(s) + ["?"])[0], s.get("celdirici")
-        neden = s["siklar"].get(cel, {}).get("neden") if cel else None
-        o = f'<p><b class="cz-no">{s["no"]}</b><b class="cz-harf">{h}</b>{self.c(TL.bolunmez(s.get("cozum", "")))}</p>'
+        neden = s["siklar"].get(cel, {}).get("neden") if cel and not s.get("yargilar") else None
+        o = f'<p><b class="cz-no">{s["no"]}</b><b class="cz-harf">{h}</b>{self.c(islem_yaz(s.get("cozum", "")))}</p>'
         if neden:
-            o += f'<p class="cz-cel"><b>{cel}</b>{self.c(TL.bolunmez(neden))}</p>'
+            o += f'<p class="cz-cel"><b>{cel}</b>{self.c(islem_yaz(neden))}</p>'
         return f'<div class="cz" data-cozum="{s["kimlik"]}">{o}</div>'
 
 
@@ -271,7 +287,7 @@ def dagit(boylar, agirlik, kaplar, pay=PAY):
     return en_iyi[1], en_iyi[2]
 
 
-NASIL = ('<div class="cz-nasil"><b>Nasıl okunur?</b> Dairedeki harf doğru şıktır. Çizgili satır, en çok seçilen yanlış şıkkın hangi yanılgıdan doğduğunu söyler: '
+NASIL = ('<div class="cz-nasil"><b>Nasıl okunur?</b> Dairedeki harf doğru şıktır. Altındaki çizgili satır, en çok seçilen yanlış şıkkın hangi yanılgıdan doğduğunu söyler: '
          'sen de onu işaretlediysen testin altında yazan konu anlatımı sayfasını aç.</div>')
 
 
@@ -582,7 +598,8 @@ def cevap_dengesi(harfler):
 
 
 def _soru_denetle(k, s, t, v, h, kontrol, yakin):
-    ka = next((d["ka"] for d in v["duraklar"] if d["kod"] == (s.get("kaynak") or t.get("durak"))), None) or v["kaynak"].get(s.get("kaynak"), ("", 0))[1]
+    durak = s.get("kaynak") or t.get("durak")                            # bağlam sorusunda: konusu bu olan ilk durak
+    ka = next((d["ka"] for d in v["duraklar"] if d["kod"] == durak or not durak and s.get("konu") in d["cikti"]), None) or v["kaynak"].get(durak, ("", 0))[1]
     s = json.loads(json.dumps({a: x for a, x in s.items() if a != "baglam"}))
     for x in s.get("yargilar", []) + list(s["siklar"].values()):        # "dayanak": "söz" → [konu anlatımının sayfası, söz]
         if isinstance(x.get("dayanak"), str):
@@ -796,7 +813,7 @@ STIL = """
 .sb-tekrar i { width: 3mm; height: 3mm; border: .3mm solid var(--gr); border-radius: .5mm; margin: 0 .7mm 0 2mm; background: #fff; }
 .sb-soru p, .sb-soru li { font-size: 9.7pt; line-height: 1.36; font-weight: 600; color: #000; } .sb-soru p + p { margin-top: 1mm; }
 .sb-soru p b { font-weight: 900; } .sb-soru p b.kok { font-weight: 800; } .sb-soru u, .sb-baglam u { text-decoration-thickness: .28mm; text-underline-offset: .55mm; }
-.sb-sabit { font-weight: 600; white-space: normal; }
+.sb-sabit { font-weight: 600; white-space: normal; display: inline-block; max-width: 100%; }
 .sb-metin { border-left: .9mm solid var(--sb); padding-left: 2.4mm; margin-bottom: 1.6mm; }
 .sb-gorsel { margin: 1.6mm 0; display: flex; justify-content: center; } .sb-gorsel svg, .sb-gorsel img { display: block; max-width: 100%; }
 .sb-yargi { list-style: none; margin: 1.1mm 0; display: grid; gap: .5mm; } .sb-yargi li { position: relative; padding-left: 6.6mm; } .sb-yargi li b { position: absolute; left: 0; font-weight: 900; }
@@ -815,6 +832,7 @@ STIL = """
 .bb-bas h3 { font-family: var(--baslik); font-weight: 800; font-size: 13pt; line-height: 1.05; padding-top: .5mm; } .bb-bas span { margin-left: auto; font-size: 8.4pt; font-weight: 800; color: var(--sb-k); white-space: nowrap; }
 .bb-ic p { font-size: 9.9pt; line-height: 1.4; font-weight: 600; color: #000; } .bb-ic p + p { margin-top: 1.2mm; } .bb-ic p b { font-weight: 900; }
 .bb-ic.yan { display: grid; grid-template-columns: 1fr auto; gap: 5mm; align-items: center; } .bb-ic.yan > div:last-child { background: #fff; border-radius: 2mm; padding: 1.6mm 2.4mm; max-width: 92mm; } .bb-ic .sb-gorsel, .bb-ic .sb-tablo { margin: 0; }
+.bb-sabit { margin-top: 1.6mm; font-size: 9.2pt; line-height: 1.25; font-weight: 700; color: var(--ko); }
 .sb-baglam.dar { padding: 2.2mm 2.8mm 2.4mm; border-radius: 2.2mm; margin-bottom: 2.4mm; } .sb-baglam.dar .bb-bas { margin-bottom: 1.1mm; } .sb-baglam.dar .bb-bas span { margin-left: 0; } .sb-baglam.dar .bb-ic p { font-size: 9.5pt; line-height: 1.34; } .sb-baglam.dar .sb-gorsel, .sb-baglam.dar .sb-tablo { margin: 1.4mm auto 0; } .sb-baglam.dar .sb-tablo { background: #fff; }
 .sb-serit { position: absolute; left: var(--sl); right: var(--sg); top: 270mm; height: 12mm; display: flex; gap: 3mm; align-items: stretch; justify-content: flex-end; }
 .sb-lejant { flex: 1; display: flex; align-items: center; gap: 3mm; border-top: .3mm solid #C4CFD5; font-size: 8pt; font-weight: 800; color: var(--ko); line-height: 1.2; } .sb-lejant > span { white-space: nowrap; } .sb-lejant p { font-weight: 700; flex: 1; } .sb-lejant b { font-weight: 900; }
