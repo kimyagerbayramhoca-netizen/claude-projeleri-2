@@ -220,7 +220,7 @@ def unite_verisi(sinav, no):
         testler.append(dict(kod=f"S{no}", tur="sarmal", etiket=f"Sarmal {no}", ad=karisim, dosya="sarmal.json", soru=sk["sarmal"][sinav], sure=P.sure(sinav, sk["sarmal"][sinav]),
                             sayfa=u["sarmal_sayfa"], sayfalik=2, dagilim=[[list(us), q] for us, q in dagilim]))
     return dict(tur="unite", no=u["no"], ad=u["ad"], **_ortak_alan(sinav), bas=u["sb_bas"], sayfa=u["sb"],
-                duraklar=[dict(kod=d["kod"], ad=d["ad"], ka=d["ka_bas"], hesap=d["hesap"], cikti=d["cikti"]) for d in u["duraklar"]], testler=testler,
+                duraklar=[dict(kod=d["kod"], ad=d["ad"], ka=d["ka_bas"], **({"ka_son": d["ka_bas"] + d["sayfa"] - 2} if d["sayfa"] > 2 else {}), hesap=d["hesap"], cikti=d["cikti"]) for d in u["duraklar"]], testler=testler,
                 yillar={str(y): v for y, v in P.yillar(sinav, [d["kod"] for d in u["duraklar"]]).items()}, sinavlar=P.sinavlar(sinav, [d["kod"] for d in u["duraklar"]]))
 
 

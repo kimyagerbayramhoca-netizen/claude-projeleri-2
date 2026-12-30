@@ -117,7 +117,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 
 `dayanir`, cevabın bağlamda dayandığı sözdür. Bağlamda aynen geçmezse denetim hata verir: soru metni okumadan çözülüyordur. Bir sorunun cevabı ötekinin metninde yazmaz.
 
-**Sarmal test** (`uretec/sarmal.json`): eski ünitelerle karışıktır. Her soruda `"kaynak": "8.2"` (sorunun durağı) yazar; dağılım plandadır (TYT'de 6 soru bu üniteden, 4 öncekinden, 2 daha eskiden). Kitabın ilk ünitesinde eski ünite yoktur: test bütün ünitenin karışık tekrarı olur, adını betik "Ünitenin tamamından karışık" yazar.
+**Sarmal test** (`uretec/sarmal.json`): eski ünitelerle karışıktır. Her soruda `"kaynak": "8.2"` (sorunun durağı) yazar; aranan bilgi durağın ilk sayfasında değilse `"ka": 11` de eklenir, dönüş şeridi o sayfayı gösterir; dağılım plandadır (TYT'de 6 soru bu üniteden, 4 öncekinden, 2 daha eskiden). Kitabın ilk ünitesinde eski ünite yoktur: test bütün ünitenin karışık tekrarı olur, adını betik "Ünitenin tamamından karışık" yazar.
 
 **Deneme** (`sb_kur.py $K TYT deneme` → `uretec/denemeler/1.json …`): her sorunun durağını plan verir; denemeler birlikte bütün durakları tarar. Yarısını bugünkü sınav gibi, yarısını bağlamlı kur. Bağlamlı denemede soru listesinin içine `{"metin": "…", "sorular": [2 ya da 3 soru]}` girer; metin ilk sorusunun üstünde basılır.
 

@@ -11,7 +11,7 @@ Amaç: öğrencinin anlayacağı kadar sade, sınava uygun, matbaanın geri çev
 1. **İçerik doğrudur.** Her sayı ve cevap kodla yeniden hesaplanır; kimyasal gerçek ve günlük değer kaynaktan doğrulanır. Emin olunmayan değer kitaba girmez; "doğrulanamadı" gibi bir işaret de sayfaya yazılmaz, onun yerine değer değiştirilir.
 2. **Programın sınırı aşılmaz.** TYT ve AYT kitapları 2028 YKS'nin yeni programına göredir. Soru ya da sayfa yazmadan önce durağın kartı okunur (`plan.py TYT 9.4`).
 3. **Konu özeti akıl haritasıdır.** Düz metin özet yazılmaz.
-4. **Metin ve soru bizimdir.** ÖSYM, MEB ve yayınevi metninden cümle, soru, şık ya da sayı seti alınmaz. Ünite bitince `ozgunluk.py` ile taranır (`soru-yazimi.md`, "Telif").
+4. **Metin ve soru bizimdir.** ÖSYM, MEB ve yayınevi metninden cümle, soru, şık ya da sayı seti alınmaz. Ünite bitince `ozgunluk.py` ile taranır (`soru-yazimi.md`, "Telif"). **YGS ve LYS'ye hiç bakılmaz** (kullanıcının kuralı): ne kaynak olarak, ne çıkmış soru sayımında, ne özgünlük taramasında. Çıkmış soru, 2018'den bu yana TYT ve AYT'dir.
 
 `$S` bu skill'in klasörüdür, `$K` kitabın açıldığı çalışma klasörü. İkisi de tam yolla yazılır ve her yeni kabukta yeniden verilir; o zaman komutun nerede çalıştırıldığı önemli değildir.
 

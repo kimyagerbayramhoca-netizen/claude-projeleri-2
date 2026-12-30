@@ -33,6 +33,7 @@ Soru: {
   "celdirici": "B",               en çok seçilecek yanlış şık: nedeni çözüme eklenir
   "ek": "kuantum sayıları",       programdan çıkmış bilgi soruluyorsa (testte en çok bir soru; yanında "ek" yazar)
   "kaynak": "8.2",                sarmal ve denemede: sorunun durağı
+  "ka": 11,                       sarmal ve denemede: aranan bilgi durağın ilk sayfasında değilse konu anlatımı sayfası (dönüş şeridinde yazar)
   "dayanir": "bağlamdan aynen söz"  bağlam sorusunda: cevabın bağlamda dayandığı yer
 }
 hesap, neden, sanki, sec ve yargı kuralları talim.py'deki "test" türüyle aynıdır. Metinlerde kısa yazım geçer: {H2O}, 10^23, N_A.
@@ -371,9 +372,14 @@ class _Kitap:
     def net(self):
         return '<div class="sb-net"><span>Doğru</span><span>Yanlış</span><span class="son">Net</span></div>'
 
+    @staticmethod
+    def _ka(d):
+        """Durağın konu anlatımı sayfası; dört sayfalık durakta anlatım sayfalarının aralığı: 30–32."""
+        return f'{d["ka"]}–{d["ka_son"]}' if d.get("ka_son") else str(d["ka"])
+
     def don(self, t):
         d = next((x for x in self.v["duraklar"] if x["kod"] == t["durak"]), None) if t.get("durak") else None
-        s = f'konu anlatımı kitabı s. {d["ka"]}' if d else "konu anlatımı kitabı s. " + " ".join(f'<i>{x["ka"]} <small>({x["kod"]})</small>{"" if x is self.v["duraklar"][-1] else " ·"}</i>' for x in self.v["duraklar"])
+        s = f'konu anlatımı kitabı s. {self._ka(d)}' if d else "konu anlatımı kitabı s. " + " ".join(f'<i>{self._ka(x)} <small>({x["kod"]})</small>{"" if x is self.v["duraklar"][-1] else " ·"}</i>' for x in self.v["duraklar"])
         return f'<div class="sb-don{"" if d else " cok"}"><span>Yanlışın varsa aç:</span><b>{s}</b></div>'
 
     def pusula(self, t):
@@ -381,7 +387,7 @@ class _Kitap:
         o = ""
         for s in t["sorular"]:
             ad, ka = self.v["kaynak"].get(s.get("kaynak"), ("?", "?"))
-            o += f'<span data-pusula="{s["no"]}"><b>{s["no"]}</b>{s.get("kaynak", "?")} <i>s. {ka}</i></span>'
+            o += f'<span data-pusula="{s["no"]}"><b>{s["no"]}</b>{s.get("kaynak", "?")} <i>s. {s.get("ka", ka)}</i></span>'
         return f'<div class="sb-pusula"><em>Yanlışın varsa konu anlatımı kitabını aç</em><div style="--k:{math.ceil(len(t["sorular"]) / 2)}">{o}</div></div>'
 
     def serit(self, *ic):
@@ -669,13 +675,14 @@ def _yon_uyar(k, metin, yerler, kontrol):
 def _ka_arayan(uretec, v):
     """Sözlü bilginin dayanağını konu anlatımı kitabında arar. Dönen: (ara, özet). ara(ad, [ünite no, söz], kontrol) TL.bilgi_denetle'ye verilir.
     Konu anlatımının o ünitesi daha yazılmadıysa söz aranamaz; özet() kaç sözün açıkta kaldığını BİLGİ satırıyla yazar."""
-    kitap, metin, acik = os.path.dirname(os.path.dirname(os.path.dirname(uretec))), {}, {}
+    kitap, metin, acik, basili = os.path.dirname(os.path.dirname(os.path.dirname(uretec))), {}, {}, {}
 
     def sayfalar(no):
         if no not in metin:
             yol = sorted(glob.glob(os.path.join(kitap, v["sinav"].lower() + "-yerel", f"{no:02d}-*", "unite.html")))
             html = open(yol[0], encoding="utf-8").read() if yol else ""
             metin[no] = {SD.ad(html, n): SD.sade(s) for n, s in SD.sayfalar(html).items()}
+            basili[no] = set(SD.basili(html).values())
         return metin[no]
 
     def ara(ad, dayanak, kontrol):
@@ -695,6 +702,7 @@ def _ka_arayan(uretec, v):
             no = [f"{n}." for n in sorted(acik)]
             print(f"     BİLGİ: konu anlatımının {', '.join(no[:-1]) + ' ve ' * (len(no) > 1) + no[-1]} ünitesi daha yazılmadı, {sum(map(len, acik.values()))} dayanak sözü aranamadı: "
                   "bunlar o üniteye girecek cümlelerdir; doğruluğunu danışmana kaynakla denetlet, ünite yazılınca denetimi yinele")
+    ara.basili = lambda no: sayfalar(no) and basili[no] or set()             # o ünitenin basılı sayfa numaraları
     return ara, ozet
 
 
@@ -704,6 +712,8 @@ def _soru_denetle(k, s, t, v, h, kontrol, yakin, ara):
     baglam = s.get("baglam") or next((b for b in t["baglamlar"] if b["ilk"] <= s["no"] <= b["son"]), None)
     _yon_denetle(k, s, kontrol, baglam)
     kendi = duz(" ".join([(baglam or {}).get("metin", ""), soru_metni(s)]))
+    if s.get("ka") and v["kaynak"].get(f"{unite}.1", ("", 0))[1] in ara.basili(unite):      # konu anlatımı kendi sayfa numarasıyla kurulmuşsa
+        kontrol(f"{k}: dönüş sayfası s.{s['ka']}, konu anlatımının {unite}. ünitesinde", s["ka"] in ara.basili(unite))
 
     def bul(ad, dayanak, kontrol):
         """["metin", "söz"]: cevabı sorunun ya da bağlamın kendi metninde yazan soru; söz orada aranır, konu anlatımında değil."""
@@ -856,7 +866,7 @@ def _test_denetle(t, v, html, isaret, anahtar, kokler, kontrol, yakin, h, ara):
         kontrol(f"{ad}: sayfadaki işaretler cevaplarla aynı {farkli or ''}", not farkli)
         if t["tur"] in ("sarmal", "deneme"):
             pus = {int(a): (b, int(c)) for a, b, c in re.findall(r'<span data-pusula="(\d+)"><b>\d+</b>([\d.]+) <i>s\. (\d+)</i>', _test_metni(html, t))}
-            kontrol(f"{ad}: durak tablosu sorularla aynı", pus == {s["no"]: (s["kaynak"], v["kaynak"][s["kaynak"]][1]) for s in t["sorular"]})
+            kontrol(f"{ad}: durak tablosu sorularla aynı", pus == {s["no"]: (s["kaynak"], s.get("ka", v["kaynak"][s["kaynak"]][1])) for s in t["sorular"]})
 
 
 def denetle(dogrula_dosyasi, html=None):

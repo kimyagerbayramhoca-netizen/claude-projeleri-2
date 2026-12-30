@@ -30,7 +30,7 @@ Yerleşim (üst üste binen kutular): node yerel-ortak/ek_olc.js unite.html
 talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamaklar": [{"ad": "cirak", "akce": 5, "sorular": […]}…],
   "donus": [{"sorular": [1, 4], "baslik": "Köprü"}…] (yanlış yapan nereye dönecek: "baslik" anlatım sayfasındaki bir başlığın
   aynısıdır; başka bir söz yazacaksan "ara": "sayfada aynen geçen söz" ekle; dört sayfalık durakta başlık başka anlatım
-  sayfasındaysa "sayfa": o sayfanın kimliği), "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
+  sayfasındaysa "sayfa": o sayfanın kimliği; ifadeleri iki ayrı kutuya dayanan soru iki başlıkta geçebilir), "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
   atom kütleleri; başlıkta yazar)}}. "akce": 0 → bonus sayfa: akçe yazılmaz, ünitenin toplamı değişmez (basamaklarda "akce" gerekmez).
   Soru türleri ("tur"):
     dy      ifadeler: [{"metin", "dogru": true, "hesap"}]                          doğru mu, yanlış mı
@@ -606,7 +606,7 @@ def denetle(dogrula_dosyasi, html=None):
         toplam = sum(b.get("akce", 0) * len(b["sorular"]) for b in v["basamaklar"])
         kontrol(f"{t}: akçe {toplam} == {v['akce']}" + ("" if toplam else " (bonus)"), toplam == v["akce"])
         adres = sorted(n for d in v["donus"] for n in d["sorular"])
-        kontrol(f"{t}: her sorunun dönüş adresi bir tane {adres}", adres == list(range(1, v["sayi"] + 1)))
+        kontrol(f"{t}: her sorunun dönüş adresi var, en çok iki {adres}", set(adres) == set(range(1, v["sayi"] + 1)) and all(adres.count(n) <= 2 for n in adres))
         for s in sorular(v):
             k = f"S{no}-{s['no']}"
             if s["tur"] == "dy":
@@ -691,7 +691,7 @@ STIL = DUZELTME + """
 .tl-basamak.usta { --tl: var(--kob-k); --tl-a: var(--kob-a); }
 .tl-serit { border: var(--cz) solid var(--obs); border-radius: 3mm; background: var(--tl-a); display: grid; place-items: center; }
 .tl-serit > span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-size: 8pt; font-weight: 900; color: var(--obs-2); line-height: 1; }
-.tl-serit b { font-family: var(--baslik); font-weight: 800; font-size: 13.5pt; color: var(--tl); margin-bottom: 1.8mm; }
+.tl-serit b { font-family: var(--baslik); font-weight: 800; font-size: 13.5pt; color: var(--tl); margin-bottom: 1.2mm; }
 .tl-serit i { font-style: normal; font-weight: 800; color: var(--tl); margin-top: 1.8mm; }
 .tl-kartlar { display: grid; gap: 2.3mm; }
 .tl-basamak.k3 .tl-kartlar { grid-template-columns: repeat(3, 1fr); }
@@ -728,8 +728,8 @@ STIL = DUZELTME + """
 .tl-tablo td + td, .tl-tablo th + th { border-left: .3mm solid var(--cizgi); }
 .tl-tablo td.bos { background: var(--kirec); position: relative; }
 .tl-tablo td.bos::before { content: ""; position: absolute; left: 4mm; right: 4mm; bottom: 1.6mm; border-bottom: .3mm dotted var(--obs-2); }
-.tl-ogeler { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2mm; margin-top: 1.1mm; flex: 1; }
-.tl-ogeler > div { border: .3mm solid var(--obs-2); border-radius: 2.2mm; background: var(--tl-a); text-align: center; padding: .7mm .4mm .9mm; font-size: 9.2pt; line-height: 1.16; font-weight: 700; display: flex; flex-direction: column; align-items: center; }
+.tl-ogeler { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2mm; margin: 1mm 0 1.2mm; flex: 1; }
+.tl-ogeler > div { border: .3mm solid var(--obs-2); border-radius: 2.2mm; background: var(--tl-a); text-align: center; padding: .6mm .4mm .7mm; font-size: 9.2pt; line-height: 1.14; font-weight: 700; display: flex; flex-direction: column; align-items: center; }
 .tl-ogeler b { align-self: flex-start; margin-left: 1mm; font-family: var(--baslik); font-size: 11pt; line-height: 1; height: 3.6mm; color: var(--tl); }
 .tl-ogeler .tl-resim { flex: 1 1 10.4mm; min-height: 10.4mm; width: 100%; }
 .tl-ogeler small { font-size: 8.4pt; font-weight: 800; line-height: 1.1; margin-top: auto; padding-top: .5mm; display: flex; flex-direction: column; align-items: center; width: 100%; }

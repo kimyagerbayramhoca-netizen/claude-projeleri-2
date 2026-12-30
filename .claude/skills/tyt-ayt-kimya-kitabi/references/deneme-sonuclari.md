@@ -238,7 +238,7 @@ O gün denenmeyenlerden sarmal test, AYT içeriği, konu anlatımının iki yeni
 | Bağımsız çözüm (danışman ajan, anahtarı görmeden) | Soru bankalarının 146 sorusu ilk turda, düzeltilen 67 soru ikinci turda aynı çıktı. AYT konu anlatımının 45 sorusu da aynı. TYT konu anlatımında danışman 24 sorunun cevap satırını gördü, o tur sayılmadı |
 | Son kör çözüm: düzeltilen ve körlüğü bozulan sorular, `danisman_paketi.js` ile | Sürüyor: 68 soru ve 138 sözlü bilgi danışmanda |
 | Özgünlük taraması (`ozgunluk.py`) | 304 soru ve metin, 470 kaynak parçasıyla karşılaştırıldı: birebir söz dizisi yok, bakılacak üç satır rastlantı |
-| Taramanın kaynakları | TYT ve AYT 2018–2026, MSÜ 2019, MEB soru yazım kılavuzu, program metni. **Taranamadı:** YGS ve LYS 2010–2017, MSÜ 2018 ve 2020–2026 (`cikmis-sorular.md` sonunda) |
+| Taramanın kaynakları | TYT ve AYT 2018–2026, MSÜ 2018–2026 (yayımlanan bölümü), MEB 9 ve 11. sınıf ders kitapları, MEB soru yazım kılavuzu, program metni. YGS ve LYS'ye kullanıcının kuralı gereği bakılmaz |
 | Göz kontrolü (yardımcı ajan, 86 sayfa görüntüsü; bulgular tek tek doğrulandı) | Renkli nüshalarda taşma ve üst üste binme görülmedi. 26 bulgunun 22'si düzeltildi: çoğu siyah beyazda soluk işaret ve çizimde küçük yazıydı. Kalan 4'ü kusur sayılmadı |
 | Gerileme: 25 soru bankası ünitesi (TYT 1–14, AYT 1–11) örnek sorularla, üç hazır konu anlatımı eksiz ve ekli | Bir gerçek kusur: TYT 6'nın uzun adı ikinci satıra iniyor, harita kutusundan 8,5 mm taşıyordu. Ötekiler temiz |
 

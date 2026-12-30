@@ -38,7 +38,7 @@ Dört sayfalık durakta (sık çıkan ya da yeni konu) üç sayfa anlatım ve ö
 | Kalfa | 3 | 5 | İki adım: hesap, geriye gitme, sıralama |
 | Usta | 2 | 10 | Beş şıklı sınav sorusu; 9, 10 ve TYT'de TYT düzeyi, AYT'de AYT düzeyi (`"alt"` alanı) |
 
-- Bütün sorular sol sayfada öğretilenle çözülür. Her sorunun sol sayfada bir dönüş adresi vardır (`"donus"`: `"baslik"` o sayfadaki bir başlığın aynısıdır); adres bulunamıyorsa soru o durağa ait değildir.
+- Bütün sorular sol sayfada öğretilenle çözülür. Her sorunun sol sayfada bir dönüş adresi vardır; ifadeleri iki ayrı kutuya dayanan soru iki adreste geçebilir (`"donus"`: `"baslik"` o sayfadaki bir başlığın aynısıdır); adres bulunamıyorsa soru o durağa ait değildir.
 - İlk soru sol sayfadaki örneğin aynısı olmaz. Bir çözüm hem ileri hem geri sorulur.
 - Soruların istediği sabit ya da atom kütleleri sayfanın başında yazar (`"sabit"`).
 - **Çözüm alanı** soruya göre: yazılmazsa en az 10 mm; tek satırlık işlemde `"alan": "tek"` (7 mm); hesap istemeyen sözlü soruda `"alan": "yok"`. Sayfa sığmıyorsa önce buna bak, yazıyı küçültme.

@@ -34,6 +34,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - **Temel, daha önce çalışılan Kimya Rotası kitabıdır.** Sayfalar onun tasarımıyla (yöresel sahne, tur haritası, karakterler) ve depoda işlenmiş üniteden başlanarak yapılır; sıfırdan sade sayfa yapılmaz. Kullanıcı 29 Aralık 2026'da sade Mol Kavramı sayfasını "daha önce çalıştığımız bu değil" diyerek geri çevirdi. İlk isteği de "bunu daha da geliştirelim" idi.
 - Kitabı yazmak, ünite dalgası, birleşik kitap ve ünite sayfalarının ortak kodunu (`kitap/yerel-ortak`) değiştirmek ayrı ayrı kullanıcı onayı ister.
 - **Örnekler ve sorular özgündür; hiçbir kaynaktan iktibas yapılmaz, hepsi kendimizce türetilir ve yaratıcı olur** (kullanıcı, 30 Aralık 2026: "örnekler ve sorular özgün olmalı sakın iktibas yapma kendin türet sınırlarını zorla"). Ünite bitince özgünlük taraması yapılır.
+- **YGS ve LYS'ye bakılmaz** (kullanıcı, 30 Aralık 2026: "YGS ve LYS onlara bakma, kural olarak belirle"). Ne kaynak olarak, ne çıkmış soru sayımında, ne özgünlük taramasında kullanılır; ajanlara verilen göreve de yazılır.
 - Yayınevi ve ÖSYM metninden cümle, soru ya da sayı seti alınmaz. Her sayı ve cevap kodla yeniden hesaplanır; her soruda tek doğru şık olur.
 - Yer, tarih ve sınav bilgisi doğrulanmadan yazılmaz. Cami, kilise ve manastır oyun sahnesi yapılmaz, logo kullanılmaz.
 - İçerik dışarıdaki tasarım hizmetlerine gönderilmez.
