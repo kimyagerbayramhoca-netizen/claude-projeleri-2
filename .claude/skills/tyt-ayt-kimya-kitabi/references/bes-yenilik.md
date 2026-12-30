@@ -41,6 +41,8 @@ Dört sayfalık durakta (sık çıkan ya da yeni konu) üç sayfa anlatım ve ö
 - Bütün sorular sol sayfada öğretilenle çözülür. Her sorunun sol sayfada bir dönüş adresi vardır (`"donus"`: `"baslik"` o sayfadaki bir başlığın aynısıdır); adres bulunamıyorsa soru o durağa ait değildir.
 - İlk soru sol sayfadaki örneğin aynısı olmaz. Bir çözüm hem ileri hem geri sorulur.
 - Soruların istediği sabit ya da atom kütleleri sayfanın başında yazar (`"sabit"`).
+- **Çözüm alanı** soruya göre: yazılmazsa en az 10 mm; tek satırlık işlemde `"alan": "tek"` (7 mm); hesap istemeyen sözlü soruda `"alan": "yok"`. Sayfa sığmıyorsa önce buna bak, yazıyı küçültme.
+- **Eksi sayı** (AYT, entalpi) olduğu gibi yazılır: "4 · (−394) + 2272 = 696". Betik eksi sonucu ve "≈" ile yuvarlanan işlemi de yeniden hesaplar.
 - Her yanlış şık gerçek bir hatadan doğar: hesabı `"hesap"`, nedeni `"neden"` alanına yazılır, betik ikisini de denetler.
 - Neden cümlesi kısadır, bir satır yaklaşık 45 karakterdir. Kutuda iki sütunda yedişer satır vardır: 10 nedenin en çok 4'ü iki satır olabilir.
 - Neden cümlesi o şıktaki **bütün** hatayı söyler. Yargılı soruda yanlış değerlendirilen her yargı anılır: "I yanlış, II doğru: 5 · 0,1 = 0,5 mol." Hepsi tek bir yanılgıdan doğuyorsa o yanılgının hesabı `"sanki"` alanına yazılır; betik, o hesabın tam bu şıkka vardığını denetler.
@@ -107,6 +109,8 @@ Kutudaki sayı ÖSYM'nin 2018–2026 kitapçıklarından gelir: "TYT'de **2 soru
 | AYT | 13 | 30 dakika | 4: 1–4, 5–8, 9–12, 13 + sonuç | AYT: sayısal aday 180 dakikada iki test, 80 soru çözer; kimya 13 |
 
 Son sayfada işaretleme kutuları, net hesabı (doğru − yanlış ÷ 4), "yanlışın hangi duraktan" tablosu ve ters yazılı anahtar vardır. Hepsi `mini_sinav.json` dosyasından çıkar. Akçe vermez; ölçüsü nettir.
+
+AYT'de son sayfaya tek soru düşer. Boşluğu `"defter": 4` ile "Yanlış defterim" doldurur: öğrenci yanlış sorusunu yazar, nedenini işaretler (bilgi, işlem, dikkat), doğrusunu tek cümleyle kurar. Sayı, satır sayısıdır; alan yazılmazsa tablo basılmaz.
 
 ```json
 {"ust": "Van Gölü Turu · ünite sonu", "baslik": "Mini <em>sınav</em>", "kod": "10.1",

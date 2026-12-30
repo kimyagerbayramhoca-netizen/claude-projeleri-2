@@ -12,12 +12,11 @@
 
 - `ust`, `baslik`, `alt_not`
 - `merkez`: `ad`, `alt`, `sekil` ("atom", simge adı ya da .svg yolu), `atom` (`p`, `n`, `katman`), `sekil_notu`, `formuller`
-- `dallar`: 4–8 dal; her birinde `ad`, `simge`, `renk`, `dugumler` (1–6; `ad`, `not`, `alt`)
+- `dallar`: 4–8 dal; her birinde `ad`, `simge`, `renk`, `dugumler` (1–6; `ad`, `not`, `alt`). Simge dalın konusunu göstersin: `atom`, `cekirdek`, `gosterim`, `katman`, `bag`, `ikiz`, `olusum`, `formul`, `beher`, `kavanoz`, `etiket`, `isaret`, `gozluk`, `grafik`, `merdiven`, `terazi`, `zaman`, `simsek`, `isi`, `mercek`, `yaprak`
 - `dikkat`, `dikkat_baslik`
 
 İşaretleme: `H_2O`, `Ca^{2+}`, `^{23}_{11}Na` (üst üste), `[[cevap]]` (boşluk), `~` (bölünmez aralık).
 "Sınavda dikkat" yazısı küçük olduğu için oradaki boşluk kutuları betikte en az 21 × 5 mm yapılır.
-Simgeler: atom, cekirdek, formul, gosterim (kütle ve atom numarası), simsek, zaman, ikiz, katman, merdiven, bag, beher, terazi, mercek, isi, yaprak.
 Renkler: cini, nar, gece, safran, mor, zeytin, gul, toprak.
 
 ## Seçenekler
@@ -35,6 +34,9 @@ Renkler: cini, nar, gece, safran, mor, zeytin, gul, toprak.
 
 - Şema, düzenek ve grafik: vektör çiz (SVG). Yazı içeren görseli resim olarak koyma.
 - Atom renkleri kitap dizisiyle aynıdır: H `#F3F5F8`, C `#3A3F4B`, N `#2B50B5`, O `#E2533D`, S `#F2C230`, Cl `#39A85A`, Na `#8E5BD0`, Mg `#5FC08A`, Ca `#9DB7C6`, He `#5ED3F3`, Fe `#D96B2B`, Cu `#C8743A`. Mavi atom azottur, başka atom mavi çizilmez.
+- **Siyah beyaz nüsha:** dolgular açık griye döner, koyu çizgi koyu kalır. Dolguyla çizilip anlam taşıyan küçük parçaya sınıf ver, koyu basılır: ok ucuna `class="ok-uc"`, başka çizimin içine konan piktograma `ghs-ic`, güvenlik işaretine `isaret-ic`.
+- Çizimdeki en küçük yazı basılınca 5,5 puntonun altına inmez. Öğrencinin birbirinden ayıracağı piktogram (alev ile çember üstü alev) en az 8 mm basılır.
+- Harfle ya da sayıyla anılan parça (K, L, 1, 2) beyaz daire içinde yazılır ve hiçbir çizgiye değmez.
 - Ölçü kabında hacim su yüzeyinin en alt noktasından okunur; çizimde o nokta çizgiye gelir.
 - Fotoğraf ya da resim: basılacağı boyda en az 300 ppi. Kaynağını ve kullanım iznini kaydet.
 - Skill listesinde `gorsel-studyo` varsa poster, infografik ve kapak çizimi için yükle; çıktısını yine `baskiya_hazirla.py` ve `on_kontrol.py`'den geçir. Bu depoda henüz birlikte denenmedi.

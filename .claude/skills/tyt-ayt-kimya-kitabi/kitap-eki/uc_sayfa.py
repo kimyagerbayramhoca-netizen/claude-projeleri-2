@@ -48,7 +48,8 @@ import uc_cisim
 from cizim import uc_boyut as UB
 from cizim.temel import f
 
-GOZLUK = "<b>3B gözlükle bak:</b> kırmızı cam sol gözde, kitap 35–40 cm uzakta ve düz. Gözlüğün yoksa küçük düz resme bak."
+GOZLUK = ('<span class="uc-renkli"><b>3B gözlükle bak:</b> kırmızı cam sol gözde, kitap 35–40 cm uzakta ve düz. Gözlüğün yoksa küçük düz resme bak.</span>'
+          '<span class="uc-gri"><b>Siyah beyaz nüsha:</b> derinlik yalnız renkli sayfada, 3B gözlükle görünür. Burada aynı resmin düz hâli var; soruların hepsi ondan çözülür.</span>')
 HAP = {"kilit": "Kilit bilgi", "dikkat": "Dikkat!", "unutma": "Unutma!"}
 AYRIKLIK_UST = UB.AYRIKLIK_UST_MM
 GERCEK_PAY = .35                             # gerçek boyda izin verilen ölçme farkı (mm); kenar çizgisi kadar
@@ -279,4 +280,5 @@ main.uc-ic { justify-content: space-between; }
 .uc-dene .yaz { height: 5.4mm; }
 html.ogretmen .uc-tablo .bosluk > .ogr { left: 0; right: 0; }
 html.fotokopi .uc-tablo th, html.fotokopi .uc-tablo td.bos { background: #fff; }
+.uc-gri { display: none; } html.fotokopi .uc-renkli { display: none; } html.fotokopi .uc-gri { display: inline; }
 """

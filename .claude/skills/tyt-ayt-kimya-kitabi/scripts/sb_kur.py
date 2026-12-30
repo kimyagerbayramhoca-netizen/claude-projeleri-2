@@ -215,8 +215,10 @@ def unite_verisi(sinav, no):
     if u["no"]:
         testler.append(dict(kod=f"B{no}", tur="baglam", etiket=f"Bağlam {no}", ad="Bağlam soruları", dosya="baglam.json", soru=sk["baglam"], sure=P.sure(sinav, sk["baglam"]),
                             sayfa=u["baglam_sayfa"], sayfalik=2))
-        testler.append(dict(kod=f"S{no}", tur="sarmal", etiket=f"Sarmal {no}", ad="Önceki ünitelerle karışık", dosya="sarmal.json", soru=sk["sarmal"][sinav], sure=P.sure(sinav, sk["sarmal"][sinav]),
-                            sayfa=u["sarmal_sayfa"], sayfalik=2, dagilim=[[list(us), q] for us, q in P.sarmal_dagilimi(sinav, u["no"])]))
+        dagilim = P.sarmal_dagilimi(sinav, u["no"])
+        karisim = "Önceki ünitelerle karışık" if {x for us, _ in dagilim for x in us} - {u["no"]} else "Ünitenin tamamından karışık"     # ilk ünitenin öncesi yok
+        testler.append(dict(kod=f"S{no}", tur="sarmal", etiket=f"Sarmal {no}", ad=karisim, dosya="sarmal.json", soru=sk["sarmal"][sinav], sure=P.sure(sinav, sk["sarmal"][sinav]),
+                            sayfa=u["sarmal_sayfa"], sayfalik=2, dagilim=[[list(us), q] for us, q in dagilim]))
     return dict(tur="unite", no=u["no"], ad=u["ad"], **_ortak_alan(sinav), bas=u["sb_bas"], sayfa=u["sb"],
                 duraklar=[dict(kod=d["kod"], ad=d["ad"], ka=d["ka_bas"], hesap=d["hesap"], cikti=d["cikti"]) for d in u["duraklar"]], testler=testler,
                 yillar={str(y): v for y, v in P.yillar(sinav, [d["kod"] for d in u["duraklar"]]).items()}, sinavlar=P.sinavlar(sinav, [d["kod"] for d in u["duraklar"]]))
@@ -237,7 +239,7 @@ def son_verisi(sinav):
 
 def harita(v):
     """Başlangıç haritası: her durak bir dal, en az beş dal (iyi haritada 5–7 dal bulunur; betik 4–8 dalı çizer)."""
-    dal = [{"ad": d["ad"], "dugumler": [{"ad": "ÖRNEK anahtar söz", "not": "tek düşünce, [[boş kalacak]] söz"}, {"ad": "ÖRNEK bağıntı", "not": "formül ya da kısa kural"}]} for d in v["duraklar"]][:8]
+    dal = [{"ad": d["ad"], "dugumler": [{"ad": "ÖRNEK anahtar söz", "not": "tek düşünce, [[boşluk]]"}, {"ad": "ÖRNEK bağıntı", "not": "formül ya da kısa kural"}]} for d in v["duraklar"]][:8]
     for ek in ("Formüller", "Birimler", "Sık yapılan yanlış"):
         if len(dal) < 5:
             dal.append({"ad": ek, "dugumler": [{"ad": "ÖRNEK anahtar söz", "not": "tek düşünce"}]})

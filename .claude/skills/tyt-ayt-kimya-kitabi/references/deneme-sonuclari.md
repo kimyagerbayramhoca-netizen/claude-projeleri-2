@@ -1,6 +1,6 @@
 # Betiklerin son deneme sonuçları
 
-Hangi betik neyle denendi, ne çıktı, ne denenmedi. En yenisi: [Soru bankası hattı ve plan](#soru-bankası-hattı-ve-plan-30-aralık-2026). Aşağıdaki ilk bölümler baskı betiklerinin denemesidir.
+Hangi betik neyle denendi, ne çıktı, ne denenmedi. En yenisi: [İlk üniteler: TYT 1 ve AYT 1](#ilk-üniteler-tyt-1-ve-ayt-1-30-aralık-2026). Aşağıdaki ilk bölümler baskı betiklerinin denemesidir.
 
 29 Aralık 2026 tarihinde, 26 sayfalık gerçek bir ünitenin taşmalı PDF’i, örnek kapak ve örnek akıl haritasıyla denendi. Bu dosya deneme çıktısından üretildi.
 
@@ -219,4 +219,47 @@ Denemede çıkan ve düzeltilen eksikler:
 | Siyah beyaz nüshada grafiğin ok uçları solgundu | Ok ucu ve nokta koyu kalır |
 | Açılışta sıra numaraları birbirine değiyor, "1 ay" satır sonunda bölünüyordu | Satır arası açıldı, sayı birimiyle birlikte |
 
-**Denenmedi:** kâğıtta baskı; bağımsız PDF/X-4 doğrulayıcısı; gerçek sorularla sarmal test ve deneme; AYT'de gerçek içerik; konu anlatımının iki yeni sayfası (açılışın sağı, bağlam örneği) ve gerçek konu anlatımı sayfasında dayanak araması. Son üçü örnek ünitede (Mol Kavramı) denenecek.
+O gün denenmeyenlerden sarmal test, AYT içeriği, konu anlatımının iki yeni sayfası ve gerçek sayfada dayanak araması ilk ünitelerde denendi (aşağıda).
+
+## İlk üniteler: TYT 1 ve AYT 1 (30 Aralık 2026)
+
+İki sınavın ilk ünitesi, iki kitapta birden, gerçek içerikle baştan sona yapıldı. Sayfalar ve sorular depoda değil.
+
+| Kitapçık | Sayfa | Soru | Betikteki denetim |
+|---|---|---|---|
+| TYT 1 konu anlatımı | 16 | 39 (32 Talim, 7 mini sınav) | 372 |
+| TYT 1 soru bankası | 14, çözümü 4 | 68 | 803 |
+| AYT 1 konu anlatımı | 20 | 45 (32 Talim, 13 mini sınav) | 596 |
+| AYT 1 soru bankası | 18, çözümü 4 | 78 | 1439 |
+
+| Deneme | Sonuç |
+|---|---|
+| Öğrenci, öğretmen, siyah beyaz ve matbaa nüshaları | Dördü de temiz: taşma ve üst üste binme yok, Type 3 yok, CMYK ön kontrol 0 hata |
+| Bağımsız çözüm (danışman ajan, anahtarı görmeden) | Soru bankalarının 146 sorusu ilk turda, düzeltilen 67 soru ikinci turda aynı çıktı. AYT konu anlatımının 45 sorusu da aynı. TYT konu anlatımında danışman 24 sorunun cevap satırını gördü, o tur sayılmadı |
+| Son kör çözüm: düzeltilen ve körlüğü bozulan sorular, `danisman_paketi.js` ile | Sürüyor: 68 soru ve 138 sözlü bilgi danışmanda |
+| Özgünlük taraması (`ozgunluk.py`) | 304 soru ve metin, 470 kaynak parçasıyla karşılaştırıldı: birebir söz dizisi yok, bakılacak üç satır rastlantı |
+| Taramanın kaynakları | TYT ve AYT 2018–2026, MSÜ 2019, MEB soru yazım kılavuzu, program metni. **Taranamadı:** YGS ve LYS 2010–2017, MSÜ 2018 ve 2020–2026 (`cikmis-sorular.md` sonunda) |
+| Göz kontrolü (yardımcı ajan, 86 sayfa görüntüsü; bulgular tek tek doğrulandı) | Renkli nüshalarda taşma ve üst üste binme görülmedi. 26 bulgunun 22'si düzeltildi: çoğu siyah beyazda soluk işaret ve çizimde küçük yazıydı. Kalan 4'ü kusur sayılmadı |
+| Gerileme: 25 soru bankası ünitesi (TYT 1–14, AYT 1–11) örnek sorularla, üç hazır konu anlatımı eksiz ve ekli | Bir gerçek kusur: TYT 6'nın uzun adı ikinci satıra iniyor, harita kutusundan 8,5 mm taşıyordu. Ötekiler temiz |
+
+Denemede çıkan ve düzeltilen eksikler:
+
+| Eksik | Çözüm |
+|---|---|
+| Cevap danışmana iki kez sızdı (sayfa kaynağındaki cevap satırı, ters yazılı "Çeldirici röntgeni") | `danisman_paketi.js`: cevapsız metin, cevap yerleri kapatılmış sayfalar; cevaba benzeyen yazı kalırsa çıkış kodu 2 |
+| Bilmeden yazılan bir soru, 2019 MSÜ'de çıkmış bir soruya çok benziyordu; betik göremedi, danışman gördü | Soru atıldı, yerine bambaşkası yazıldı. Betik söze bakar, fikre bakmaz: çözene "tanıdık soru var mı?" diye sorulur |
+| Öncüllü soruların çoğunda I doğru, tam iki öncül doğruydu; öğrenci kalıbı sezip bilmeden bulabiliyordu | `desen_dengeli`: soru bankasında dengesiz desen hata, konu anlatımında bilgi |
+| Bağlam sorusunun doğru şıkkı metinde değil, konu anlatımındaydı; metin okunmadan çözülüyordu | `"dayanak": ["metin", "söz"]`: söz, bağlam metninde aranır |
+| "Buna göre," ile I. öncülün arasına çizim giriyordu | Çizim "Buna göre," sözünün üstüne basılır |
+| Sözlü soruda gereksiz büyük çalışma yeri | `"alan": "tek"` ya da `"yok"` |
+| Uzun ünite adı soru bankası açılışında iki satır oluyor, haritanın yerini yiyordu | 30 harften uzun ad 16 punto, tek satır |
+| Siyah beyazda piktogramların içi ve ok uçları neredeyse görünmüyordu: dolgular açılıyor, bunlar dolguyla çiziliyor | `ghs-ic`, `isaret-ic`, `ok-uc` sınıfları koyu basılır |
+| "Mavi ok", "kırmızı cam sol gözde" gibi sözler ve birkaç kartın rengi siyah beyaz nüshada kalıyordu | Renge bağlı söz iki hâliyle yazılır (`uc-renkli`, `uc-gri`); `gri_bak.js` kalanları `bak` satırında yazar |
+| Kalın sözlerin sarı zemininde ince koyu çizgi çıkıyordu (PDF'te, bazı okuyucularda) | Saydam geçiş yerine boyu kısaltılmış düz renk |
+| Dolaptaki şişelerin piktogramı 7 mm basılıyor, yanıcı ile yakıcı ayırt edilemiyordu | Resim genişledi, piktogram 10 mm oldu; ölçü `gorsel-ve-akil-haritasi.md`'de |
+| "ZnO / −351" ve "ΔH° =" satır sonunda ikiye bölünüyordu | Ad ile değeri, işlemin başı bölünmez boşlukla bağlanır |
+| Akıl haritasında dalın simgesi konusuyla ilgisizdi (etiket dalında beher) | Altı yeni simge: etiket, işaret, gözlük, kavanoz, grafik, oluşum |
+| AYT mini sınavının son sayfası yarı boştu | `"defter"`: "Yanlış defterim" tablosu |
+| Öğretmen nüshasında kırmızı cevaplar tablo satırını 0,9 mm uzatıyor; öğrenci nüshasında sığan Talim orada 0,1 mm bindi | `nushalar.sh` hızlı koşuda öğretmen yerleşimini de ölçer |
+
+**Denenmedi:** kâğıtta baskı, katlama ve gözlük; bağımsız PDF/X-4 doğrulayıcısı; gerçek sorularla deneme sınavı; Köprü ünitesi. Sınıfta, öğrenciyle de denenmedi.

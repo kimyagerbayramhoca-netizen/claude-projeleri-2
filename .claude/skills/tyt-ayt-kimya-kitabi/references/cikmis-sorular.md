@@ -92,4 +92,19 @@ Karar kuralı: soru, MEB belgesindeki açıklaması onu anan kazanıma yazılır
 | 2025 | `2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf` | `2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf` |
 | 2026 | `2026/YKS/TSK/yks_tyt_2026_kitapcik_d350.pdf` | `2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf` |
 
+**Eski sınavlar ve MSÜ** (yalnız özgünlük taraması için; radar kutusuna sayılmaz). Adresler `https://dokuman.osym.gov.tr/` ile başlar, sitenin kendi sayfalarından alındı (30 Aralık 2026). Yalnız 2019 MSÜ indirildi ve okundu: MSÜ'de soruların küçük bir bölümü yayımlanıyor, o yılın fen testinden iki soru var. Ötekileri indirirken site istekleri "Erişim Engellendi" diye geri çevirdi; zorlama, kullanıcıdan tarayıcısıyla indirip vermesini iste.
+
+| Yıl | YGS | LYS-2 kimya |
+|---|---|---|
+| 2010 | `web/eskidosyalar/276.pdf` (fen) | `web/eskidosyalar/282.pdf` |
+| 2011 | `web/eskidosyalar/209.pdf` | `web/eskidosyalar/214.pdf` |
+| 2012 | `pdfdokuman/2012/OSYS/2012YGSSorular.pdf` | `web/eskidosyalar/183.pdf` |
+| 2013 | `pdfdokuman/2013/OSYS/24.03.2013 YGS.pdf` | `web/eskidosyalar/144.pdf` |
+| 2014 | `pdfdokuman/2014/YGS/InternetKitapcigi29032018.pdf` | `pdfdokuman/2014/LYS/sorucevap/2014LYS2KiMYA22062014.pdf` |
+| 2015 | `pdfdokuman/2015/YGS/YGS-2015-INTERNET-KITAPCIGI19032015.pdf` (%20'si) | `pdfdokuman/2015/LYS/Sorular/2015_LYS2_KIMYA30062015.pdf` |
+| 2016 | `pdfdokuman/2016/YGS/YGS14032016.pdf` | `pdfdokuman/2016/LYS/Sorular/LYS2_KIMYA26062016.pdf` |
+| 2017 | `pdfdokuman/2017/OSYS/YGS/YGSkitapcigi12032017.pdf` | `pdfdokuman/2017/OSYS/LYS/LYS2KIMYA18062017.pdf` |
+
+MSÜ, `pdfdokuman/` altında: `2018/MSU/InternetKitapcigi20032018.pdf` · `2019/MSU/internetkitapcigi07042019.pdf` · `2020/MSU/internetkitapcik14062020.pdf` · `2021/MSU/kitapcik_04042021.pdf` · `2022/MSU/internetkitapcik27032022.pdf` · `2023/MSU/tsk_02042023.pdf` · `2024/MSU/tsk03032024.pdf` · `2025/MSU/tsk23022025.pdf` · `2026/MSU/msu_tskbd0103026.pdf`.
+
 Yeni yılın adresi duyuru sayfasındadır: `https://www.osym.gov.tr/<yıl>yks-tyt-ayt-ve-ydt-temel-soru-kitapciklari-ve-cevap-anahtarlari`. Ana sayfa yavaş açılır, duyuru sayfası ve `dokuman.osym.gov.tr` açılır.

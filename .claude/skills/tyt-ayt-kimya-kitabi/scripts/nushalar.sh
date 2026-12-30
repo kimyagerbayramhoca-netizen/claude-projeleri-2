@@ -24,6 +24,9 @@ olc() { node "$O/ek_olc.js" "$@"; [ $SB = 0 ] || node "$O/sb_olc.js" "$@" | sed 
 if [ -n "$HEDEF" ]; then
   ( node "$O/render.js" . --ogretmen --baski; olc unite.html ogretmen ) > "$G/ogretmen.log" 2>&1 &
   ( node "$O/render.js" . --fotokopi; olc unite-fotokopi.html ) > "$G/siyah-beyaz.log" 2>&1 &
+  node "$S/gri_bak.js" unite-fotokopi.html > "$G/gri-bak.log" 2>&1 &       # renkli kalan öğe, "mavi ok" gibi söz, küçük çizim yazısı
+else
+  olc unite.html ogretmen > "$G/ogretmen.log" 2>&1 &                       # kırmızı cevaplar satırı uzatır: öğrencide sığan sayfa burada taşabilir
 fi
 python3 uretec/dogrula.py > "$G/dogrula.log" 2>&1 &
 wait
@@ -37,17 +40,20 @@ if [ -n "$HEDEF" ]; then
   bak "öğretmen: taşma" ogretmen "taşma yok"; bak "öğretmen: yerleşim" ogretmen "^yerleşim temiz"
   bak "siyah beyaz: yerleşim" siyah-beyaz "^yerleşim temiz"
   [ $SB = 0 ] || { bak "öğretmen: soru sayfaları" ogretmen "^soru sayfaları temiz"; bak "siyah beyaz: soru sayfaları" siyah-beyaz "^soru sayfaları temiz"; }
+else
+  bak "öğretmen: yerleşim" ogretmen "^yerleşim temiz"
 fi
 bak "hesaplar: $(grep -c '^OK' "$G/dogrula.log") denetim doğru" dogrula "SONUÇ: hepsi doğru"
 grep -q "kutu taşması \[kose-ic" "$G/ogrenci.log" && echo "         (kose-ic: ters yazılı neden kutusu dolu; nedenleri kısalt, iki sütunda 7'şer satır var, satır yaklaşık 45 karakter)"
 ELLE=$(grep -c '^ELLE' "$G/dogrula.log"); [ "$ELLE" = 0 ] || echo "bak    $ELLE sözlü bilgi hesapla değil \"dayanak\" sözüyle bağlandı; doğruluğunu danışmana sor (dogrula.log, ELLE satırları)"
 grep "BİLGİ:" "$G/dogrula.log" | cut -c1-300 | sed 's/^ *BİLGİ:/bak   /'
 [ $SB = 0 ] || grep "^BİLGİ" "$G/ogrenci.log" | sed 's/^BİLGİ */bak    /' | head -6
+[ -z "$HEDEF" ] || grep "^bak\|Error" "$G/gri-bak.log" | cut -c1-300
 grep "^TESTLER" "$G/dogrula.log" | sed 's/^TESTLER */testler  /'      # soru bankasında test test durum: biri bitince ötekilerin ÖRNEK kalması onu kusurlu yapmaz
 echo "günlükler: $G/  (dogrula.log, ogrenci.log …)"
 [ $KUSUR = 0 ] || echo "         HATA satırı, tutması gerekirken TUTMAYAN koşulu yazar. \"kimlik\", json'daki ve şablondaki sayfa numarasıdır."
 if [ -z "$HEDEF" ]; then
-  [ $KUSUR = 0 ] && echo "SONUÇ: temiz (yalnız öğrenci nüshası; teslimden önce hedef klasörle çalıştır)" || echo "SONUÇ: düzeltilecek kusur var"
+  [ $KUSUR = 0 ] && echo "SONUÇ: temiz (öğrenci nüshası ve öğretmen yerleşimi; teslimden önce hedef klasörle çalıştır)" || echo "SONUÇ: düzeltilecek kusur var"
   exit $KUSUR
 fi
 cp "$KOK.pdf" "$C/$AD.pdf"; cp "$KOK-ogretmen.pdf" "$C/$AD-ogretmen.pdf"; cp "$KOK-fotokopi.pdf" "$C/$AD-siyah-beyaz.pdf"

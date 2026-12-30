@@ -11,7 +11,7 @@ Amaç: öğrencinin anlayacağı kadar sade, sınava uygun, matbaanın geri çev
 1. **İçerik doğrudur.** Her sayı ve cevap kodla yeniden hesaplanır; kimyasal gerçek ve günlük değer kaynaktan doğrulanır. Emin olunmayan değer kitaba girmez; "doğrulanamadı" gibi bir işaret de sayfaya yazılmaz, onun yerine değer değiştirilir.
 2. **Programın sınırı aşılmaz.** TYT ve AYT kitapları 2028 YKS'nin yeni programına göredir. Soru ya da sayfa yazmadan önce durağın kartı okunur (`plan.py TYT 9.4`).
 3. **Konu özeti akıl haritasıdır.** Düz metin özet yazılmaz.
-4. **Metin ve soru bizimdir.** ÖSYM, MEB ve yayınevi metninden cümle, soru, şık ya da sayı seti alınmaz.
+4. **Metin ve soru bizimdir.** ÖSYM, MEB ve yayınevi metninden cümle, soru, şık ya da sayı seti alınmaz. Ünite bitince `ozgunluk.py` ile taranır (`soru-yazimi.md`, "Telif").
 
 `$S` bu skill'in klasörüdür, `$K` kitabın açıldığı çalışma klasörü. İkisi de tam yolla yazılır ve her yeni kabukta yeniden verilir; o zaman komutun nerede çalıştırıldığı önemli değildir.
 
@@ -102,13 +102,14 @@ Dosya biçimi, iletiler ve kitap sonu `soru-bankasi.md` içindedir.
 
 ## Denetim
 
-Üçü de gerekir, çünkü her biri ötekinin göremediğini görür:
+Dördü de gerekir, çünkü her biri ötekinin göremediğini görür:
 
-1. **Betik.** Yazarken `bash $S/scripts/nushalar.sh <ünite>` (birkaç saniye). Soru bankasında `testler` satırı her testin durumunu ayrı yazar; yalnız bir testi yazdıysan ötekilerin ÖRNEK kalması onu kusurlu yapmaz. Teslimden önce hedef klasörle: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap, tek doğru şık ve ön kontrol denetlenir. `HATA` satırı, tutması gerekirken **tutmayan** koşuldur; çıkış kodu 2 ise teslim edilmez.
-2. **Bağımsız çözüm.** Soruları anahtarı görmeyen bir ajana (`opus-danisman`) çözdür. Betik iki anlama gelen kökü, eksik kabulü, gerçek dışı sayıyı göremez. İstenecek liste `soru-yazimi.md` "Doğrulama" bölümündedir. Ajan başlatamıyorsan bu adımı yapılmış sayma: kendi çözümün bağımsız değildir, teslimde "bağımsız çözüm yapılmadı" de.
-3. **Göz.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, en çok 15 satır rapor iste. Büyük görseller bağlamı doldurur.
+1. **Betik.** Yazarken `bash $S/scripts/nushalar.sh <ünite>` (birkaç saniye). Soru bankasında `testler` satırı her testin durumunu ayrı yazar; yalnız bir testi yazdıysan ötekilerin ÖRNEK kalması onu kusurlu yapmaz. Teslimden önce hedef klasörle: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap, tek doğru şık ve ön kontrol denetlenir. `HATA` satırı, tutması gerekirken **tutmayan** koşuldur; çıkış kodu 2 ise teslim edilmez. `bak` satırı kusur değildir ama okunur: siyah beyazda renkli kalan öğe, "mavi ok" gibi renge bağlı söz, 5,5 puntodan küçük çizim yazısı (`gri_bak.js`), yarı boş sütun.
+2. **Bağımsız çözüm.** Soruları anahtarı görmeyen bir ajana (`opus-danisman`) çözdür; cevapsız metni ve cevapları kapatılmış sayfaları `node $S/scripts/danisman_paketi.js <klasör> <ünite>` hazırlar. Betik iki anlama gelen kökü, eksik kabulü, gerçek dışı sayıyı göremez. İstenecek liste `soru-yazimi.md` "Doğrulama" bölümündedir. Ajan başlatamıyorsan bu adımı yapılmış sayma: kendi çözümün bağımsız değildir, teslimde "bağımsız çözüm yapılmadı" de.
+3. **Göz.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, en çok 15 satır rapor iste. Aralarına siyah beyaz nüshadan 4–6 sayfa kat: soluk piktogram ve kaybolan ok ucu yalnız orada görülür. Bulguyu kendin de doğrula; ajanın her bulgusu kusur değildir. Büyük görseller bağlamı doldurur.
+4. **Özgünlük.** `python3 $S/scripts/ozgunluk.py <ünite> … --kaynak <ÖSYM ve MEB metinleri>`: birebir söz dizisi, yakın anlatım, aynı sayı takımı, kendi sorularımızda yinelenen olay.
 
-Cevabı değişen ya da yeniden yazılan soru üçünden de yeniden geçer.
+Cevabı değişen ya da yeniden yazılan soru dördünden de yeniden geçer.
 
 ## Akıl haritası
 

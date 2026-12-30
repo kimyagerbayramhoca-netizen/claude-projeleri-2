@@ -26,7 +26,8 @@ Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geç
 - ✓ Olumsuz kök altı çizilir: `<u>yanlıştır</u>`. Çift olumsuz yazılmaz ("olmadığı söylenemez").
 - ✓ "Hepsi", "hiçbiri", "A ve B" şıkkı yoktur.
 - ✓ Öncüllü soruda şıklar önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü. Her öncül tek başına doğru ya da yanlıştır.
-- Öncüller birbirini dışlamaz ve biri ötekinin başka söylenişi olmaz; öğrenci birini bilince ikisini elememeli.
+- Öncüller birbirini dışlamaz ve biri ötekinin başka söylenişi olmaz; öğrenci birini bilince ikisini elememeli. Üçü de okunur okunmaz doğru görünen soru bir şey ölçmez.
+- ✓ Öncüllerin doğruluğu kalıba girmez: ünitedeki öncüllü soruların en az dörtte birinde, en çok dörtte üçünde I doğrudur; II ve III için de öyle. Yazarken "I doğru, III yanlış" kendiliğinden birikir, öğrenci de okumadan şık eler. Çaresi kolaydır: birkaç soruda öncüllerin yerini değiştir.
 - Eş anlamlı iki şık olmaz: biri doğruysa öteki de doğrudur.
 - Sözlü şıklar yaklaşık aynı uzunluktadır; doğru şıkkın uzunluğu ipucu olur.
 - Gerekli atom kütleleri ve sabitler soruda (`"sabit"`), Talim'de sayfanın başında yazar.
@@ -73,7 +74,7 @@ Her yanlış şık gerçek bir öğrenci hatasından doğar. Nedeni `"neden"` al
 MEB'in 2028 için yayımladığı soru yazım kılavuzunun (Mart 2026) istediği, kendi cümlemizle:
 
 - Bağlam okunmadan çözülen soru yeniden kurulur. ✓ Sorunun `"dayanir"` sözü bağlamda aynen geçer. Bunun tersi de kusurdur: cevap metinde hazır duruyorsa kimya değil okuma ölçülür.
-- Bir bağlama iki ile beş soru bağlanır, bizde dört. Sorular birbirinden bağımsızdır: "önceki soruda bulduğunuz" denmez.
+- Bir bağlama iki ile beş soru bağlanır, bizde dört. Sorular birbirinden bağımsızdır: "önceki soruda bulduğunuz" denmez, bir sorunun kökü ya da şıkkı öncekinin cevabını söylemez. Dört soru bitince yalnız bunun için bir kez daha oku.
 - Bağlam üç beş cümledir; çözüme yaramayan ayrıntı ve süs resim konmaz. Tablo ya da grafik, metnin söylemediği bir veriyi verir.
 - Bilgi bağlama yazılır, soru cümlesi yalnız sorar. "Sizce", "hangisi daha önemlidir" gibi kişiye göre değişen söz yoktur.
 - Olay öğrencinin görebileceği, herkese tanıdık bir olaydır; bir kesimin bildiği özel alan (borsa, pahalı spor) seçilmez. Kimseyi küçük düşürmez, marka anmaz.
@@ -106,7 +107,7 @@ Json dosyalarındaki bütün metinlerde geçer:
 ## Her bilgi bir şeye bağlanır
 
 - **Sayı → `"hesap"`:** Python ifadesi. `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); "hangisi olabilir?" sorusunda her şık aralıkta mı diye sınanır: `0 < 320.5 - 5*64 < 5`; "her zaman doğru" denen yargıda bütün olasılıklar denenir: `all(320 < 64*b + 65*(5-b) < 325 for b in (0.1, 1, 2, 3, 4, 4.9))`; 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
-- **Söz → `"dayanak"`:** hesaplanamayan bilgide, konu anlatımında aynen geçen ve bilginin **doğrusunu** söyleyen bir söz. Konu anlatımında `[2, "Çok olan çözücü"]` (2, sayfanın kimliği), soru bankasında yalnız söz: `"Çok olan çözücü"` (betik o ünitede arar, sayfasını kendisi yazar). Konu anlatımının ünitesi daha yazılmadıysa söz oraya girecek cümledir: doğru, tam ve tek başına anlaşılır yaz. Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
+- **Söz → `"dayanak"`:** hesaplanamayan bilgide, konu anlatımında aynen geçen ve bilginin **doğrusunu** söyleyen bir söz. Konu anlatımında `[2, "Çok olan çözücü"]` (2, sayfanın kimliği), soru bankasında yalnız söz: `"Çok olan çözücü"` (betik o ünitede arar, sayfasını kendisi yazar). Cevabı sorunun ya da bağlamın kendi metninde duran soruda ("haberdeki hangi cümle rapora uymaz?") `["metin", "metindeki söz"]` yazılır; konu anlatımından zorlama söz aranmaz. Konu anlatımının ünitesi daha yazılmadıysa söz oraya girecek cümledir: doğru, tam ve tek başına anlaşılır yaz. Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
 - ✓ `"1 == 1"`, `"True"` gibi hiçbir şey hesaplamayan ifade hatadır.
 - ✓ `"taslak": true` duran dosya örnek sorudur. Soruların bitince bu satırı sil; tek bir ÖRNEK sözü kalsa da hata verir.
 
@@ -124,23 +125,55 @@ Denemelerde çıkan, betiğin göremediği kusurlar:
 - **"İçerir" sözü:** 180 g su "10 tane molekül" de içerir, çünkü daha çoğunu içerir. Kesin sayı isteniyorsa "10 molekülden oluşur", "toplam 3 mol … içerir" denir.
 - **Sağlık öğüdü:** "yara temizlemede kullanılır" gibi bir söz öğüt yerine geçer ve bugünkü önerilere uymayabilir. Maddenin ne olduğu söylenir, ne işe yarayacağı öğütlenmez.
 - **Yapay kurgu:** hiçbir usta metali molle yazmaz. Kurgu inandırıcı değilse veri yalın verilir: "Her parça için ayrılan metalin mol sayısı ve kütlesi tabloda verilmiştir."
-- **Yer ve meslek bilgisi:** bir zanaatın nasıl yapıldığını kaynaktan doğrulayamıyorsan zanaatı adıyla anma, nötr bir yer seç.
+- **Yer ve meslek bilgisi:** bir zanaatın nasıl yapıldığını kaynaktan doğrulayamıyorsan zanaatı adıyla anma, nötr bir yer seç. Gerçek bir kurum ya da ürün için doğrulanmamış şey yazılmaz; "hayalî bir otobüs hattı" denir.
+- **Cevabı söyleyen ayrıntı:** kişinin unvanı ("biyokimyacı"), nesnenin rengi, yalnız bir şıkta geçen terim. Kökü kapatıp yalnız şıkları oku: biri ötekilerden ayrılıyorsa değiştir.
+- **Üçüncü kez aynı yanılgı:** bir yanılgı ünitede en çok iki kez baş çeldirici olur; üçüncüde öğrenci konuyu değil kalıbı bilir.
+- **Kural kökte duruyorsa** soru Çırak'tır. Usta'nın iyi bir kalıbı olayın adımını sormaktır: "Alev şişeye atladıktan **sonra** yangının büyümesini hangi önlem engellerdi?" Doğru önlemi bilmek yetmez, olayın hangi anında işe yaradığını da bulmak gerekir.
+- **"Olabilir" sorusu:** tek şık mümkün kalmalı; ötekilerin neden olamayacağı verilenlerden çıkmalı.
+- **Ünlü kişi ile çalıştığı dalı eşleştiren soru** çıkmış soru olmaya en yatkın sorudur. İlk ünitede böyle yazdığımız bir soru, 2019 MSÜ'de çıkmış soruya çok benziyordu; atıldı. Program kişinin adını istiyorsa onu konu anlatımında ve bir öncülde an.
+
+**Güvenlik soruları**
+
+- Kural kişiye ve yere göre değişiyorsa metinde verilir: temizlik maddesi evde yüksekte ve kilitli durur, laboratuvarda aşındırıcı alt rafa konur. İkisi bir soruda karışırsa iki doğru çıkar.
+- Numara ve kurum soruluyorsa tek kurum savunulabilir olmalı. Doğal gaz kokusunda 112 de 187 de savunulur; olay değiştirilir.
+
+**Tepkime ısısı soruları**
+
+- Bağ enerjisi sorusunda "tablodaki ortalama bağ enerjilerine göre" ve maddelerin gaz olduğu yazar; tablodan çıkan ΔH gerçek değere yakın olmalı.
+- Sayısal ΔH şıklarında aynı sayının artısı ile eksisi yalnız bir kez geçiyorsa cevap o ikiliden biridir. İkinci bir ikili koy; bazı sorularda cevap artı olsun.
+- 0 °C'deki su 0 °C'deki havaya ısı vermez: ısı, sıcaklık farkı varsa akar. Donma olayında havanın sıcaklığını sıfırın altında ver.
+- "Isı maddede saklı kalır" denmez: ısı aktarılan enerjidir. "Ürünlerin entalpisi daha yüksektir" yazılır.
+- İki bileşik için "aynı atomlardan oluşan" değil "formülü aynı olan" denir (metan ile etan da aynı atomlardan oluşur).
+- Hess adı programda yoktur. Döngü sorusunda "başlangıca dönülür" diye yazılır, öğrenci toplamın sıfır olduğunu buradan bulur.
+- Sınavın gösterimi kitaptakinden farklıysa (ΔH°<sub>ol</sub>) konu anlatımında bir kez anılır.
 
 ## Doğrulama
 
 1. **Betik:** `nushalar.sh`. Cevabı hesaplar, öteki dört şıkkın yanlışlığını, nedenleri, sırayı ve işlemleri denetler. İki doğru şık en sık görülen hatadır.
-2. **Bağımsız çözüm:** soruları anahtarı görmeyen bir danışman ajana (`opus-danisman`) çözdür. Soru bankasında cevapsız metni `python3 …/yerel-ortak/soru_bankasi.py <ünite> 9.4` verir. Seviye tablosunu da ver ve şunları iste, yalnız sorunlu maddeleri yazsın:
+2. **Bağımsız çözüm:** soruları anahtarı görmeyen bir danışman ajana (`opus-danisman`) çözdür. Cevapsız metni ve cevapları kapatılmış sayfaları `node $S/scripts/danisman_paketi.js <klasör> <ünite>[:13,15]` hazırlar; yalnız bunları ver. Ham `unite.html` verilmez: cevap köşesi ve ters yazılı neden kutusu dosyanın içinde yazar. Çözen bir cevabı gördüyse o sorular başka bir ajana yeniden çözdürülür. Seviye tablosunu da ver ve şunları iste, yalnız sorunlu maddeleri yazsın:
    - cevap dizisi, her soruda tek doğru şık;
    - iki anlama gelen söz, yazılmamış kabul, bağlamla çelişen soru;
    - işlem yapmadan elenen şık;
    - yanlış yolla doğru sayıya varma (sayıları kodla denesin: toplam, oran, düz ortalama);
    - seviye: Usta denen soru gerçekten birbirine bağlı iki adım istiyor mu;
-   - günlük değerlerin ve birimlerin gerçeğe uyması, zorlama Türkçe.
+   - günlük değerlerin ve birimlerin gerçeğe uyması, zorlama Türkçe;
+   - bildiği bir ÖSYM ya da yayınevi sorusuna benzeyen var mı.
+   Raporun haklı bulduğun maddesi düzeltilir ve o soru **yeni açılan** bir ajana çözdürülür; eskisi doğru cevabı artık bilir. Haksız bulduğun maddeyi de gerekçesiyle yaz.
 3. **Kaynak:** kimyasal gerçekleri (yük, değerlik, kaynama noktası, günlük değerler) kaynaktan doğrula. Emin olunmayan değer kullanılmaz.
 4. **Tek veri:** öğretmen nüshasındaki işaret, anahtar ve çözüm aynı json'dan çıkar; elle ikinci kez yazılmaz.
 
 ## Telif
 
-ÖSYM, MEB ve yayınevi soruları telif hakkıyla korunur. Metin, sayı seti, şekil ve şık dizisi kopyalanmaz; sayıları değiştirip aynı soruyu yazmak da kopyadır. Öğrenme çıktısından yola çıkıp kendi olayını kur.
+ÖSYM, MEB ve yayınevi soruları telif hakkıyla korunur. Metin, sayı seti, şekil ve şık dizisi kopyalanmaz; sayıları değiştirip aynı soruyu yazmak da kopyadır. Öğrenme çıktısından yola çıkıp kendi olayını kur. Kullanıcının isteği de budur: "örnekler ve sorular özgün olmalı, sakın iktibas yapma, kendin türet".
+
+**Özgün soru nasıl çıkar?** Önce olayı seç, sonra bilgiyi: "1 mol X'in ısısı" yerine "leblebiyle ısınan su", "kuru buzlu aşı kutusu", "iki kombi". Olayın verisi kaynaktan doğrulanır, sayısı sadeleştirilir. Aynı olay iki kitapta ve iki testte yinelenmez; kullanılan olayların listesini `IS.md`'de tut. Arada biçimi de değiştir: hata avı, tepkime kartları, "bu tabloyla sınanamaz", kulüp kapısı, dedektif.
+
+**Tara.** Ünite bitince cümleler kitapçıklarla karşılaştırılır (birkaç saniye):
+
+```bash
+python3 $S/scripts/ozgunluk.py $K/kitap/tyt-yerel/01-kimya-hayattir $K/kitap/tyt-soru/01-kimya-hayattir --kaynak <metin klasörü>
+```
+
+Metin klasörünü sen hazırlarsın: ÖSYM kitapçıkları (`cikmis-sorular.md` "Resmî adresler") ve MEB'in soru yazım kılavuzu indirilir, `pdftotext` ile çevrilir (iki sütunlu kitapçıkta `-layout` satırları karıştırır). TYT ve AYT yetmez: 2018 öncesinin YGS ve LYS'si ile MSÜ de aynı konulardan sorar. Site art arda gelen istekleri geri çevirebilir; o zaman zorlanmaz, hangi yılların tarandığı ve hangisinin taranamadığı teslimde yazılır. Metinler telifli olduğu için depoya konmaz. `KUSUR` satırı birebir söz dizisidir, soru değiştirilir; `bak` satırını kendin yargıla. Betik cümleye bakar, fikre bakmaz: bağımsız çözene ayrıca "tanıdık gelen soru var mı?" diye sor.
 
 Depo herkese açıktır: yazdığın sorular da (json dosyaları, PDF) depoya konmaz, dosya olarak gönderilir ve Drive'a yüklenir.

@@ -38,7 +38,7 @@ const path = require('path');
       s.querySelectorAll('.tl-soru').forEach(k => {
         const c = kutu(k, s), alan = k.querySelector('.tl-alan'), g = k.querySelector('.tl-resim.sag');
         for (const x of k.children) { const m = kutu(x, s); if (m.y1 > c.y1 - .3 || m.x1 > c.x1 - .3) out.push(e + `karttan taşıyor: ${ad(k)} ${yaz(m)}`); }
-        if (alan && kutu(alan, s).y1 - kutu(alan, s).y0 < 10) out.push(e + `çözüm alanı dar (${(kutu(alan, s).y1 - kutu(alan, s).y0).toFixed(1)} mm): ${ad(k)}`);
+        if (alan && kutu(alan, s).y1 - kutu(alan, s).y0 < (alan.classList.contains('tek') ? 6.9 : 10)) out.push(e + `çözüm alanı dar (${(kutu(alan, s).y1 - kutu(alan, s).y0).toFixed(1)} mm): ${ad(k)}`);
         if (g) [alan, k.querySelector('.siklar')].forEach(x => { if (x && biner(kutu(g, s), kutu(x, s), .2)) out.push(e + `resim ${x === alan ? 'çözüm alanına' : 'şıklara'} biniyor: ${ad(k)}`); });
       });
       s.querySelectorAll('.siklar .sik').forEach(x => { if (x.scrollWidth > x.clientWidth + 1) out.push(e + `şık kutusuna sığmıyor: ${ad(x)}`); });

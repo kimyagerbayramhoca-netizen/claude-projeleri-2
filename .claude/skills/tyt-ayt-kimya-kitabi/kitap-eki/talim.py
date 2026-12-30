@@ -29,7 +29,8 @@ Yerleşim (üst üste binen kutular): node yerel-ortak/ek_olc.js unite.html
 
 talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamaklar": [{"ad": "cirak", "akce": 5, "sorular": […]}…],
   "donus": [{"sorular": [1, 4], "baslik": "Köprü"}…] (yanlış yapan nereye dönecek: "baslik" anlatım sayfasındaki bir başlığın
-  aynısıdır; başka bir söz yazacaksan "ara": "sayfada aynen geçen söz" ekle), "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
+  aynısıdır; başka bir söz yazacaksan "ara": "sayfada aynen geçen söz" ekle; dört sayfalık durakta başlık başka anlatım
+  sayfasındaysa "sayfa": o sayfanın kimliği), "sabit": "N_A = 6,02·10^23" (sayfadaki bütün sorularda geçen sabitler ya da
   atom kütleleri; başlıkta yazar)}}. "akce": 0 → bonus sayfa: akçe yazılmaz, ünitenin toplamı değişmez (basamaklarda "akce" gerekmez).
   Soru türleri ("tur"):
     dy      ifadeler: [{"metin", "dogru": true, "hesap"}]                          doğru mu, yanlış mı
@@ -44,6 +45,7 @@ talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamakl
             "sec": "en büyük" (ya da "en küçük"): şıkların hesabı ölçülen niceliktir, doğru şık en büyüğüdür; sözlü şıkta hesap,
             ifadenin doğru olup olmadığını verir. "dizilis": "tek" (şıklar alt alta) ya da "iki" (iki sütun)
   Ortak alanlar: et (başlık), soru, resim ({{yer-tutucu}} olabilir), kose (köşedeki kısa cevap; yoksa cevaptan yazılır),
+  "alan": "yok" (hesapsız, sözlü soruda çözüm alanı basılmaz) ya da "tek" (tek satırlık işlem: alan 7 mm’ye inebilir; öbürlerinde en az 10 mm),
   yanilgi: {"cevap", "neden"} (açık uçlu soruda sık yapılan yanlış). Metinlerde kur_ortak.zengin kısa yazımı geçer.
   hesap: Python ifadesi; NA, M, mk("CO2"), atom("CO2"), formul("CO2"), yakin(a, b), Z("Fe"), periyot("Fe"), grup("Fe") (1–18),
   grupAB("Fe") ("8B"), sinif("Si") ("yarı metal"), all, any, range kullanılabilir. Sonuç, sayfadaki sayıyla karşılaştırılır; yanlış şıkların hesabı
@@ -123,6 +125,16 @@ def dogru_harf(s):
 ROMA = ("I", "II", "III", "IV")
 
 
+def oncul_deseni(liste):
+    """(öncüllü soru sayısı, [I, II, III kaçında doğru]). Bir öncül hep doğru çıkarsa öğrenci soruyu okumadan şık eler."""
+    o = [s["yargilar"] for s in liste if len(s.get("yargilar") or ()) == 3]
+    return len(o), [sum(bool(y[i]["dogru"]) for y in o) for i in range(3)]
+
+
+def desen_dengeli(n, d):
+    return all(n / 4 <= x <= n * .75 for x in d)
+
+
 def kose_cevabi(s):
     """Sorunun köşede görünen kısa cevabı."""
     if s.get("kose"):
@@ -147,10 +159,11 @@ def kose_yazimi(metin):
 
 _BINLIK = re.compile(r"(?<=\d)[ \u00a0](?=\d{3}(?!\d))")                 # 10 800: binlik boşluğu
 _SAY = r"\d+(?: \d{3}(?!\d))*(?:,\d+)?(?:·10\^[-−]?\d+)?"
-_ISLEM = re.compile(rf"{_SAY}(?: [·+−÷=] {_SAY})+(?: (?:mol|g|L|mL|tane)\b)?")
+_ISR = rf"(?:−?{_SAY}|\(−{_SAY}\))"                                       # eksi sayı: −98 ya da (−394)
+_ISLEM = re.compile(rf"{_ISR}(?: [·+−÷=≈] {_ISR})+(?: (?:mol|g|L|mL|tane|kJ)\b)?")
 
 
-_BIRIM = re.compile(r"(\d) (?=(?:mol|g|L|mL|cm|tane|atom|atm|akçe|kat)\b|°C)")
+_BIRIM = re.compile(r"(\d) (?=(?:mol|g|L|mL|cm|tane|atom|atm|akçe|kat|kJ)\b|°C)")
 
 
 _SABIT = re.compile(r"\b([A-Z][a-z]?|N<sub>A</sub>|sayısı) = (?=\d)")
@@ -234,6 +247,11 @@ class _Yapi:
     def cevap_satiri(self, ic):
         return f'<div class="tl-cevap"><span>Cevap</span>{ic}</div>'
 
+    def alan(self, s):
+        """Çözüm alanı: "alan" yazılmamışsa tam boy; "tek" tek satırlık işlem; "yok" sözlü soru."""
+        t = s.get("alan", "")
+        return "" if t == "yok" else f'<div class="karalama tl-alan{" tek" if t == "tek" else ""}"></div>'
+
     # ---- soru türleri
     def dy(self, s):
         o = []
@@ -249,7 +267,7 @@ class _Yapi:
         return f'<table class="tl-tablo"><tr>{bas}</tr>{sat}</table>'
 
     def kisa(self, s):
-        return ('<div class="karalama tl-alan"></div>' +
+        return (self.alan(s) +
                 self.cevap_satiri(f'<i class="bosluk"><span class="ogr">{self.c(s["cevap"])}</span></i><b>{self.c(s.get("birim", ""))}</b>'))
 
     def sirala(self, s):
@@ -269,7 +287,7 @@ class _Yapi:
         else:
             govde = self.sag_resim(s) + soru
         dizi = f' {s["dizilis"]}' if s.get("dizilis") else ""            # uzun şıklar: "tek" (alt alta) ya da "iki" (iki sütun)
-        return f'<div class="tl-kok">{govde}</div><div class="karalama tl-alan"></div><div class="siklar{dizi}">{sik}</div>'
+        return f'<div class="tl-kok">{govde}</div>{self.alan(s)}<div class="siklar{dizi}">{sik}</div>'
 
     # ---- kart
     def kart(self, s, no):
@@ -320,9 +338,12 @@ class _Yapi:
                 f'<em>{nedenli_sorular(v)} yanlışın mı var? Kitabı ters çevir, nedenini oku.</em></div><div class="tl-ters">{"".join(o)}</div></div>')
 
     def skor(self, v):
-        don = " · ".join(f'<span class="n"><b>{", ".join(map(str, d["sorular"]))}</b> {self.c(d["baslik"])}</span>' for d in v["donus"])
+        cok = any(d.get("sayfa") for d in v["donus"])            # dört sayfalık durak: her başlık kendi sayfasıyla yazılır
+        yer = lambda d: f's.&nbsp;{self.u.yt["sayfa"](d.get("sayfa", v["anlatim"]))} ' if cok else ""  # noqa: E731
+        don = " · ".join(f'<span class="n"><b>{", ".join(map(str, d["sorular"]))}</b> {yer(d)}{self.c(d["baslik"])}</span>' for d in v["donus"])
+        bas = "Yanlışın varsa dön:" if cok else f'Yanlışın varsa s. {self.u.yt["sayfa"](v["anlatim"], "e")} dön:'
         return (f'<div class="tl-skor"><div class="tl-say">Doğru <i></i> / {v["sayi"]}</div>'
-                f'<p>Yanlışın varsa s. {self.u.yt["sayfa"](v["anlatim"], "e")} dön:<br>{don}</p></div>')
+                f'<p>{bas}<br>{don}</p></div>')
 
     def ters_cevaplar(self, v):
         """Köşesi katlanmayan sayfada: cevaplar ters yazılı kutuda ("cevap": "ters")."""
@@ -398,22 +419,35 @@ def _nedenler(v):
 
 
 def _esitlikler(metin):
-    """Metindeki "a · b + c = d" biçimli işlemler (binlik boşluğu atılmış)."""
-    return [m.group(0) for m in _ISLEM.finditer(_BINLIK.sub("", metin)) if "=" in m.group(0)]
+    """Metindeki "a · b + c = d" ve "a ÷ b ≈ c" biçimli işlemler (binlik boşluğu atılmış)."""
+    return [m.group(0) for m in _ISLEM.finditer(_BINLIK.sub("", metin)) if re.search("[=≈]", m.group(0))]
+
+
+def _deger(y):
+    """"4 · (−394)" → −1576.0 · "1,2·10^24 ÷ 2" → 6e23. Yalnız sayı ve dört işlem."""
+    y = re.sub(r"\s*(mol|g|L|mL|tane|kJ)\s*$", "", y).strip()
+    y = re.sub(r"·10\^([−-]?)(\d+)", lambda m: f"e{'-' if m.group(1) else ''}{m.group(2)}", y)
+    y = y.replace("−", "-").replace(",", ".").replace("·", "*").replace("÷", "/")
+    if not re.fullmatch(r"[\de.+\-*/() ]+", y):
+        raise ValueError(y)
+    return float(eval(y, {"__builtins__": {}}))
+
+
+def islem_sonucu(islem):
+    """"3 · 852 = 2556 kJ" → 2556.0 (son eşitliğin sağındaki değer)."""
+    return _deger(re.split("[=≈]", islem)[-1])
 
 
 def _esit_mi(islem):
-    yanlar = [re.sub(r"\s*(mol|g|L|mL|tane)\s*$", "", y).strip() for y in islem.split("=")]
-    deger = []
-    for y in yanlar:
-        toplam = 0.0
-        for isaret, terim in re.findall(r"([+−]?)\s*([^+−]+)", y):
-            c = 1.0
-            for op, x in re.findall(r"( · | ÷ |^)\s*(\d+(?:,\d+)?(?:·10\^[-−]?\d+)?)", terim.strip()):
-                c = c / sayi(x) if "÷" in op else c * sayi(x)
-            toplam += -c if isaret == "−" else c
-        deger.append(toplam)
-    return len(deger) > 1 and all(abs(a - deger[0]) <= 1e-9 * max(1.0, abs(deger[0])) for a in deger)
+    """Eşitliğin yanları birbirini tutuyor mu? "=" tam eşitlik ister; "≈" sağdaki sayının yuvarlama payını kabul eder."""
+    yan = re.split(r"([=≈])", islem)
+    deger = [_deger(y) for y in yan[::2]]
+    for sol, isaret, sag, yazi in zip(deger, yan[1::2], deger[1:], yan[2::2]):
+        ondalik = re.search(r",(\d+)", yazi)
+        pay = 1e-9 * max(1.0, abs(sol)) if isaret == "=" else max(.51 * 10.0 ** -(len(ondalik.group(1)) if ondalik else 0), .015 * abs(sol))
+        if abs(sol - sag) > pay:
+            return False
+    return len(deger) > 1
 
 
 def _kestirmeler(hesaplar, h):
@@ -594,8 +628,11 @@ def denetle(dogrula_dosyasi, html=None):
                     kontrol(f"{k}: yalnız {ad} bakan doğru sırayı bulamıyor", [s["ogeler"][i]["ad"] for i in sira] != s["cevap"] or len(set(deger)) < len(deger))
             if s.get("yanilgi", {}).get("hesap"):
                 y = s["yanilgi"]
-                m = sayi(re.sub(r"\s*(mol|g|L|mL|tane|atom)$", "", y["cevap"]))
+                m = sayi(re.sub(r"\s*(mol|g|L|mL|tane|atom|kJ|kJ/mol)$", "", y["cevap"]))
                 kontrol(f"{k}: yanılgı {y['cevap']} = {y['hesap']}, doğru cevaptan farklı", yakin(m, h(y["hesap"])) and not (s.get("hesap") and yakin(m, h(s["hesap"]))))
+            if s.get("alan") == "yok":
+                hesapli = [x for x in [s] + s.get("yargilar", []) + list(s.get("siklar", {}).values()) if x.get("hesap")]
+                kontrol(f"{k}: çözüm alanı yalnız hesapsız soruda kaldırılmış", not hesapli)
             if s["tur"] == "test":
                 anahtar[k] = test_denetle(k, s, h, kontrol, yakin, html)
         for metin in _nedenler(v):
@@ -605,10 +642,11 @@ def denetle(dogrula_dosyasi, html=None):
             kontrol(f"{t}: {q['no']}. cevap köşeye sığıyor ({w:.1f} ≤ {en:.1f} mm)", w <= en)
         if html:
             for d in v["donus"]:
-                b = d.get("ara") or d["baslik"]
-                var = SD.geciyor(html, v["anlatim"], b)
-                kontrol(f"{t}: dönüş adresi “{b}” " + (f"s.{sol} sayfasında var" if var else f"s.{sol} sayfasında YOK; \"baslik\" o sayfadaki bir başlığın aynısı olur "
+                b, syf = d.get("ara") or d["baslik"], int(d.get("sayfa") or v["anlatim"])
+                var, yer = SD.geciyor(html, syf, b), bas.get(syf, syf)
+                kontrol(f"{t}: dönüş adresi “{b}” " + (f"s.{yer} sayfasında var" if var else f"s.{yer} sayfasında YOK; \"baslik\" o sayfadaki bir başlığın aynısı olur "
                                                        "(başka söz için \"ara\" ekle)"), var)
+                kontrol(f"{t}: dönüş sayfası s.{yer} bu talimden hemen önceki sayfalarda", sag - 5 <= yer < sag)
             arka = SD.komsu(html, no)
             if arka and v.get("cevap") != "ters":
                 kontrol(f"{t}: cevap köşesi hemen arkadaki sayfada", "data-talim-kose" in arka)
@@ -621,7 +659,19 @@ def denetle(dogrula_dosyasi, html=None):
 
 # ------------------------------------------------------------------ stil (ortak stil.css'e dokunmadan; renkler tokenlardan)
 
-STIL = """
+# İki kitapta da gereken düzeltmeler (soru_bankasi.py de kullanır).
+# vurgu: saydamlıktan renge geçen zemin, bazı PDF okuyucularda sözcüğün ortasında ince koyu çizgi bırakıyor; saydamsız, boyu kısaltılmış düz zemin bırakmaz
+# ghs, isaret: fotokopide dolgular açılır (fotokopi.py); piktogramın içi koyu kalmazsa seçilmez
+DUZELTME = """
+.vurgu { background: linear-gradient(#FFD978, #FFD978) 0 86.7% / 100% 40% no-repeat; }
+html.fotokopi .vurgu { background: linear-gradient(#E2E2E2, #E2E2E2) 0 86.7% / 100% 40% no-repeat; }
+html.fotokopi svg.ghs [fill="#CCCCCC"], html.fotokopi .ghs-ic [fill="#CCCCCC"], html.fotokopi svg.isaret [fill="#CCCCCC"], html.fotokopi .isaret-ic [fill="#CCCCCC"] { fill: #1A1A1A; }
+html.fotokopi :is(svg.isaret, .isaret-ic) :is([fill="#D9D9D9"], [fill="#DBDBDB"], [fill="#DDDDDD"]) { fill: #5A5A5A; }
+html.fotokopi .ok-uc { fill: #333; }
+.uc-gri { display: none; } html.fotokopi .uc-renkli { display: none; } html.fotokopi .uc-gri { display: inline; }
+"""
+
+STIL = DUZELTME + """
 .sayfa > svg.kose-svg { overflow: visible; }
 .talim { --tl: var(--gol-k); --tl-a: var(--gol-a); }
 .talim.ic { gap: 2.1mm; }
@@ -659,6 +709,8 @@ STIL = """
 .tl-resim > svg { display: block; height: auto; }
 .tl-alan { flex: 1 1 auto; min-height: 9mm; margin-top: 1.2mm; }
 .tl-alan::after { content: "çözüm"; }
+.tl-alan.tek { min-height: 7mm; }
+.tl-soru:not(:has(> .tl-alan)) > .tl-cevap, .tl-soru:not(:has(> .tl-alan)) > .tl-kok + .siklar { margin-top: auto; }
 .tl-cevap { display: flex; align-items: center; gap: 1.4mm; margin-top: 1.5mm; border: var(--cz) solid var(--obs); border-radius: 2.2mm; background: #fff; height: 7.2mm; padding: 0 2mm; font-size: 10pt; font-weight: 900; white-space: nowrap; }
 .tl-cevap > span:first-child { font-size: 7.2pt; letter-spacing: .08em; text-transform: uppercase; color: var(--gum-k); }
 .tl-cevap .bosluk { flex: 1; height: 5.2mm; border-bottom: .3mm dotted var(--obs-2); font-style: normal; }

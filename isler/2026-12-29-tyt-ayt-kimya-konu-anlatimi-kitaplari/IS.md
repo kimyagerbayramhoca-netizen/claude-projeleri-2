@@ -20,7 +20,8 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - [x] Sonradan bulunan iki küçük kusur (9/05 ve 10/05 mühür adı; 9/03'te harf kapatan balon uçları), kitap dalına kaydedildi (86fdf98)
 - [x] Dört kitabın genel taslağı (2028 YKS, yeni program): 8 sayfalık PDF, kullanıcı onayladı
 - [x] Skill'in iki hatlı olması: konu anlatımı ve soru bankası. Yeni programın 93 çıktısı, hesap sınırları, 180 çıkmış sorunun yeri ve dört kitabın sayfa planı içinde; tek komutla ünite açar, sayfayı dizer, denetler. Gerçek sorularla denendi (Test 9.4 ve bağlam testi, 20 soru)
-- [ ] Örnek ünite: Mol Kavramı, iki kitapta birden (18 + 16 sayfa; ayrı onay ister)
+- [ ] **İlk üniteler, iki kitapta birden** (kullanıcı 30 Aralık 2026'da seçti): TYT 1 Kimya Hayattır (konu anlatımı 16 sayfa, soru bankası 14 sayfa, 68 soru) ve AYT 1 Tepkimelerde Enerji (20 + 18 sayfa, 78 soru). Bitince birlikte değerlendirilecek
+- [ ] Mol Kavramı ünitesi, iki kitapta birden (18 + 16 sayfa): ilk ünitelerin değerlendirmesinden sonraya kaldı
 - [ ] Aynı beş yeniliğin hazır 11 üniteye uygulanması (ayrı onay ister)
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
 - [ ] TYT ve AYT kitapları (ayrı onay ister)
@@ -32,6 +33,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 ## Bu işe özel kurallar
 - **Temel, daha önce çalışılan Kimya Rotası kitabıdır.** Sayfalar onun tasarımıyla (yöresel sahne, tur haritası, karakterler) ve depoda işlenmiş üniteden başlanarak yapılır; sıfırdan sade sayfa yapılmaz. Kullanıcı 29 Aralık 2026'da sade Mol Kavramı sayfasını "daha önce çalıştığımız bu değil" diyerek geri çevirdi. İlk isteği de "bunu daha da geliştirelim" idi.
 - Kitabı yazmak, ünite dalgası, birleşik kitap ve ünite sayfalarının ortak kodunu (`kitap/yerel-ortak`) değiştirmek ayrı ayrı kullanıcı onayı ister.
+- **Örnekler ve sorular özgündür; hiçbir kaynaktan iktibas yapılmaz, hepsi kendimizce türetilir ve yaratıcı olur** (kullanıcı, 30 Aralık 2026: "örnekler ve sorular özgün olmalı sakın iktibas yapma kendin türet sınırlarını zorla"). Ünite bitince özgünlük taraması yapılır.
 - Yayınevi ve ÖSYM metninden cümle, soru ya da sayı seti alınmaz. Her sayı ve cevap kodla yeniden hesaplanır; her soruda tek doğru şık olur.
 - Yer, tarih ve sınav bilgisi doğrulanmadan yazılmaz. Cami, kilise ve manastır oyun sahnesi yapılmaz, logo kullanılmaz.
 - İçerik dışarıdaki tasarım hizmetlerine gönderilmez.
@@ -123,6 +125,9 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-30 | Soru bankasındaki sözlü bilginin dayanağı konu anlatımı kitabında aranır; o ünite yazılmadıysa söz oraya girecek cümledir ve danışman denetler | Söz havada kalmasın, iki kitap birbirini tutsun |
 | 2026-12-30 | Sayfa sırası ve akıl haritası sayısı onaylı taslaktaki gibidir: ünite başına bir boş ve bir dolu harita, 3B sayfası duraklardan sonra, mini sınav ünitenin sonunda, çark kitabın sonunda | Genel taslağı kullanıcı onayladı; "Açık sorular"daki iki madde böylece kapandı |
 | 2026-12-30 | "Yanlış yolla doğru şıkka varma" betikle aranmaz, soruları anahtarsız çözen ajana verilir | Betik on sorunun dördünde yanlış alarm verdi |
+| 2026-12-30 | İlk örnek Mol Kavramı değil, iki kitabın ilk üniteleri: TYT 1 Kimya Hayattır ve AYT 1 Tepkimelerde Enerji. Dört kitapçık durmadan yapılır, bittikçe gösterilir | Kullanıcı istedi. "İlk ünite" AYT'de Köprü değil 1. ünite sayıldı: Köprü TYT tekrarıdır |
+| 2026-12-30 | AYT 1'in yolu **Likya Yolu** (Antalya–Fethiye): Kemer/Phaselis koyu (denizden çıkınca üşümek), Çıralı–Yanartaş (kayadan çıkan gazın alevi), Elmalı (bağ bozumu, bağ enerjisi), Babadağ–Ölüdeniz (deniz seviyesi sıfır, oluşum entalpisi sıfırı) | Yer ile konu birbirini anlatsın; bu yol öteki ünitelerde kullanılmadı |
+| 2026-12-30 | TYT 1, hazır 9/01 ve 9/02'nin sahnelerini kullanır (İznik, Cumalıkızık, Safranbolu, Batı Karadeniz); metin, örnek ve sorular baştan yazılır | Kullanıcı TYT Mol Kavramı'nda da bu yolu seçmişti; özgünlük isteği içeriği kapsar |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -144,10 +149,16 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-30 | Skill iki hatlı oldu: konu anlatımı ve soru bankası. Yeni programın 93 öğrenme çıktısı, hesap sınırları, dört kitabın planı ve soru kuralları içinde. Soru bankasının ünitesini, denemelerini ve kitap sonunu tek komut açıyor, sayfayı diziyor, denetliyor. Denemeler: TYT 9'dan 20 gerçek soru (danışman anahtarı görmeden aynı çözdü, eleştirdiği sorular düzeltilip yeniden çözdürüldü), iki soru bankasının 26 ünitesi örnek sorularla, skill'i ilk kez gören bir yardımcı ajanın yalnız belgeyle açtığı ünite, konu anlatımı iskeletinin plan sırasında kurulması. Yedi örnek sayfa ve soru dosyaları Drive'a kondu | ana oturum; bağımsız çözüm danışman ajandan, taze göz denemesi ve göz kontrolü yardımcı ajandan |
 
 ## Sıradaki adımlar
-1. **Örnek ünite: Mol Kavramı**, iki kitapta birden: konu anlatımı s. 142–159 (18 sayfa), soru bankası s. 132–147 (16 sayfa). Kullanıcının onayını bekliyor. Başlarken: `python3 $S/scripts/plan.py TYT 9`, sonra skill'in `references/uniteye-ekleme.md` "TYT ve AYT ünitesi" ve `references/soru-bankasi.md` belgeleri.
-2. Örnek onaylanınca sıradaki ünite; ünite dalgası ve birleşik kitap ayrı onay ister.
+1. **İlk üniteler** (kullanıcı bütününü istedi, arada izin beklenmez; bittikçe gösterilir). Parçalar:
+   - [ ] TYT 1 konu anlatımı, s. 10–25: açılış, dört durak ve Talim'leri, 3B, boş ve dolu harita, bağlam örneği, mini sınav
+   - [ ] TYT 1 soru bankası, s. 10–23: Test 1.1–1.4 (12'şer), bağlam (8), sarmal (12), çözümler
+   - [ ] AYT 1 konu anlatımı, s. 22–41: açılış, üç iki sayfalık ve bir dört sayfalık durak, 3B, haritalar, bağlam örneği, mini sınav
+   - [ ] AYT 1 soru bankası, s. 20–37: Test 1.1, 1.2, 1.3, 1.4A–C (10'ar), bağlam (8), sarmal (10), çözümler
+   - [ ] Denetim: özgünlük taraması, anahtarsız bağımsız çözüm, göz kontrolü
+   - [ ] Teslim (sorular ve sayfalar Drive'a, depoya girmez) ve kullanıcıyla değerlendirme
+2. Değerlendirmeden sonra sıradaki ünite (Mol Kavramı: konu anlatımı s. 142–159, soru bankası s. 132–147; ya da 2. üniteler); ünite dalgası ve birleşik kitap ayrı onay ister.
 
-Örnek üniteye notlar:
+Mol Kavramı ünitesine notlar:
 - İlk kez çizilecek iki sayfa var: açılışın sağı ("Hazır mısın?", Sınav Radarı, durakların test numaraları) ve bağlam örneği. Beğenilince tarifleri skill'e yazılır.
 - Hazır sorular: Test 9.4 (12 soru), Bağlam 9 (8 soru) ve hatırlatma haritası Drive'da, `Soru bankası denemesi (TYT 9)` klasöründe. Kalan: Test 9.1, 9.2, 9.3, 9.5, sarmal, konu anlatımının Talim'leri ve mini sınavı.
 - İki bilinmeyenli karışım (Bağlam 9, 5 ve 6. soru) konu anlatımının 5. durağında çözümlü örnek ister.

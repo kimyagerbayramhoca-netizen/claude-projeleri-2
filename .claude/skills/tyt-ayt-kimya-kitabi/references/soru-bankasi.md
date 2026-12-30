@@ -29,7 +29,7 @@ U=$K/kitap/tyt-soru/09-mol-kavrami
 python3 $S/scripts/plan.py TYT 9.4                 # 3. durak kartı
 #                                                    4. $U/uretec/testler/9-4.json dosyasını yaz
 bash $S/scripts/nushalar.sh $U                     # 5. kur ve denetle (birkaç saniye)
-python3 $K/kitap/yerel-ortak/soru_bankasi.py $U 9.4 > sorular.txt      # 6. cevapsız metin
+node $S/scripts/danisman_paketi.js <paket klasörü> $U:140,141          # 6. cevapsız metin ve sayfalar
 bash $S/scripts/nushalar.sh $U <hedef klasör>      # 7. teslimden önce: dört nüsha
 ```
 
@@ -39,7 +39,7 @@ bash $S/scripts/nushalar.sh $U <hedef klasör>      # 7. teslimden önce: dört 
 
 **5. Denetle.** Çıktının `testler` satırı her testin durumunu yazar: `Test 9.3 ÖRNEK · Test 9.4 temiz · Bağlam 9 2 HATA`. Yazdığın test "temiz" ise o iş tamamdır; yazmadıkların için `sorular hâlâ ÖRNEK` satırı ve "düzeltilecek kusur var" sonucu beklenir. Bütün satırlar `günlükler:` diye verilen klasördeki `dogrula.log` içindedir. `ELLE` satırları hesaplanamayan sözlü bilgilerdir.
 
-**6. Bağımsız çözüm.** `sorular.txt` dosyasını ve sayfaların görüntüsünü (`$U/onizleme/`) cevabı görmeyen bir danışman ajana (`opus-danisman`) ver; json dosyalarını açmamasını söyle. Ne isteneceği `soru-yazimi.md` "Doğrulama" bölümünde yazar. Cevabı seninkinden farklı çıkan soruda önce soruyu sorgula, ajanı değil.
+**6. Bağımsız çözüm.** Paketi cevabı görmeyen bir danışman ajana (`opus-danisman`) ver: `1-sorular.txt` ile `sayfa/` baştan, `2-dayanaklar.txt` ancak cevaplarını yazdıktan sonra açılır. Ünite klasörünü açmamasını söyle. Yalnız metin istersen: `python3 $K/kitap/yerel-ortak/soru_bankasi.py $U 9.4`. Ne isteneceği `soru-yazimi.md` "Doğrulama" bölümünde yazar. Cevabı seninkinden farklı çıkan soruda önce soruyu sorgula, ajanı değil.
 
 **7. Göz.** Resimler `$U/onizleme/sNN.png`. NN = kitaptaki sayfa − ünitenin ilk sayfası + 1: TYT 9 kitapta 132'de başlar, Test 9.4 140. sayfadadır, resmi `s09.png` (140 − 132 + 1). Sayfaları 900 piksele küçültüp bir yardımcı ajana baktır (en çok 15 satır rapor). Betik yazının taştığını görür, sayfanın çirkin durduğunu görmez.
 
@@ -86,7 +86,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 | `tablo` | `{"bas": ["Tartım", "Kütle (g)"], "satir": [["Boş", "120"], ["Dolu", "210"]], "not": "…"}` |
 | `grafik` | Veriden çizilir: `{"tur": "egri" ya da "sutun", …}`; alanlar `kitap-eki/cizge.py` başında. Eksende sayı varsa başlangıca "0" kendiliğinden yazılır |
 | `resim` | `<svg …>` ya da şablondaki gibi bir çizim çağrısı |
-| `dayanak` | Yargıda ya da sözlü şıkta, hesaplanamayan bilgi için: konu anlatımından **düz söz** (`"dayanak": "buharlaşma her sıcaklıkta olur"`). Sayfa yazılmaz, betik bulur |
+| `dayanak` | Yargıda ya da sözlü şıkta, hesaplanamayan bilgi için: konu anlatımından **düz söz** (`"dayanak": "buharlaşma her sıcaklıkta olur"`). Sayfa yazılmaz, betik bulur. Cevap sorunun ya da bağlamın kendi metnindeyse `["metin", "oradaki söz"]` |
 | `soru` | Bilgi ve soru cümlesi; son soru cümlesi kendiliğinden kalın basılır |
 | `yargilar`, `son` | Öncüllü soru. `son` yazılmazsa "yargılarından hangileri doğrudur?" |
 | `sabit` | Sorunun sonunda ayraçta yazar. Üs burada `10<sup>23</sup>` diye yazılır |
@@ -97,7 +97,11 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 | `cozum` | Çözüm sayfasındaki metin; yargılıda her yargı "(I doğru)" diye söylenir |
 | `ek` | Programdan çıkmış bilgi soruluyorsa adı; testte en çok bir soru, yanında "ek" yazar |
 
-**Görselin yeri.** Tablo, grafik ve resim metnin altına basılır; soru cümlesi görselden sonra gelir. `metin` yoksa ya da soru yargılıysa görsel `soru`nun altında durur. Bu yüzden soruda "tabloda", "grafikte", "tabloya göre" yaz; "yukarıdaki", "aşağıdaki" deme. Yanlış yön sözünü betik yakalar.
+**Denklem ve çok satırlı çözüm.** Denklem ayrı satıra `<span class="denk sat">{CH4}(g) + 2{O2}(g) → {CO2}(g) + 2{H2O}(g)</span>`, satır içine `<span class="denk">…</span>` ile yazılır; ok işareti yalnız bu yazı tipinde vardır. Üçlü bağ "≡" diye yazılır (N≡N), betik onu çizer. Oluşum entalpisinin simgesi `ΔH<sub>f</sub>°`. "İlk hata hangi satırda?" sorusunda çözüm `<div class="cz-sat"><div><i>1.</i><span>…</span></div>…</div>` ile verilir; bu satırlarda `{…}` geçmez, `<sub>` yazılır.
+
+**Kalın basılan cümle.** Soru metninin son cümlesi kalın basılır. Cümlenin içinde nokta (4., "vb.") ya da tırnaklı tam cümle varsa bölünür: sayıyı yazıyla yaz ("dördüncü grubun"), hipotezi ve haberi `metin`'e al.
+
+**Görselin yeri.** Tablo, grafik ve resim metnin altına basılır; soru cümlesi görselden sonra gelir. `metin` yoksa görsel `soru`nun altında durur. Yargılı soruda bilgi cümlesinin altına, "Buna göre," sözünün üstüne girer (ÖSYM düzeni); bunun için `soru` "Bilgi cümlesi. Buna göre," biçiminde biter. Bu yüzden soruda "tabloda", "grafikte", "tabloya göre" yaz; "yukarıdaki", "aşağıdaki" deme. Yanlış yön sözünü betik yakalar.
 
 `hesap`, `sanki`, `dayanak` ve kısa yazım: `soru-yazimi.md`. Alanların tam listesi modülün başında: `sed -n 1,45p $S/kitap-eki/soru_bankasi.py`.
 
@@ -113,7 +117,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 
 `dayanir`, cevabın bağlamda dayandığı sözdür. Bağlamda aynen geçmezse denetim hata verir: soru metni okumadan çözülüyordur. Bir sorunun cevabı ötekinin metninde yazmaz.
 
-**Sarmal test** (`uretec/sarmal.json`): eski ünitelerle karışıktır. Her soruda `"kaynak": "8.2"` (sorunun durağı) yazar; dağılım plandadır (TYT'de 6 soru bu üniteden, 4 öncekinden, 2 daha eskiden).
+**Sarmal test** (`uretec/sarmal.json`): eski ünitelerle karışıktır. Her soruda `"kaynak": "8.2"` (sorunun durağı) yazar; dağılım plandadır (TYT'de 6 soru bu üniteden, 4 öncekinden, 2 daha eskiden). Kitabın ilk ünitesinde eski ünite yoktur: test bütün ünitenin karışık tekrarı olur, adını betik "Ünitenin tamamından karışık" yazar.
 
 **Deneme** (`sb_kur.py $K TYT deneme` → `uretec/denemeler/1.json …`): her sorunun durağını plan verir; denemeler birlikte bütün durakları tarar. Yarısını bugünkü sınav gibi, yarısını bağlamlı kur. Bağlamlı denemede soru listesinin içine `{"metin": "…", "sorular": [2 ya da 3 soru]}` girer; metin ilk sorusunun üstünde basılır.
 
@@ -134,6 +138,7 @@ Sarmalda ve denemede sorunun durağı testin altındaki tabloda yazar, yanında 
 | `işlemli, altında 6 mm çalışma yeri var (en az 10)` | O sütundaki sorulardan birini kısalt |
 | `seviyeler sırayla …`, `öncüllü soru (hedef 3 ± 1)`, `işlemli soru (hedef …)` | Karışım plandan sapmış; bir soruyu öteki türe çevir |
 | `cevap harfleri dengeli …` | Sayısal şık küçükten büyüğe durduğu için doğru harfi çeldiricilerin sayıları belirler: bir çeldiriciyi doğrunun öbür yanına geçir |
+| `öncüller cevabı kalıpla ele vermiyor: 26 öncüllü soruda I 21, II 13, III 6 kez doğru` | Birkaç soruda öncüllerin yerini değiştir; `kume`, `neden` ve `cozum` da buna göre yenilenir |
 | `neden, yanlış değerlendirilen yargıların hepsini anıyor ['I', 'III']` | Nedene bu yargıları da yaz; hepsi tek yanılgıysa `sanki` kullan |
 | `çözümdeki işlem doğru şıkka varıyor (0,3)` | Çözümün son işlemi şıktaki sayıyı vermeli |
 | `yeni programda olmayan söz yok ['molalite']` | Soruyu değiştir; gerekiyorsa testin tek `ek` sorusu yap |

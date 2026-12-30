@@ -28,6 +28,7 @@ mini_sinav.json: {
   "ipucu": "Önce <b>mole</b> git …",           radar kutusundaki cümle (sıklık sözü yazılmaz)
   "pamuk": "…",                                isteğe bağlı: ilk sayfadaki konuşma balonu
   "sayfalar": {"14": [1, 2, 3, 4], "15": [5, 6, 7]},          sayfa kimlikleri, basıldıkları sırayla
+  "defter": 4,                                 isteğe bağlı: son sayfada tek soru kalınca (AYT) boşluğu "Yanlış defterim" tablosu doldurur; satır sayısı
   "sorular": [{"durak": 1, "soru", "siklar", "cozum": "0,1 · 6 = 0,6 mol O; 0,6 ÷ 2 = 0,3 mol", …} …]}
   Soru alanları talim.py'deki "test" türüyle aynıdır (soru, resim, yargilar, siklar, neden, hesap, dayanak, sanki, sec, dizilis).
   Fazladan: durak (yanlış yapan nereye dönecek; numara meta.json'daki durak), cozum (anahtarda yazan tek satırlık çözüm).
@@ -132,6 +133,12 @@ class _Yapi(TL._Yapi):
                       f'{self.c(d["baslik"])}</span></div>')
         return f'<div class="kart ms-pusula"><span class="et">{self.u.yt["ikon"]("harita")}Yanlışın hangi duraktan? Soru numarasını bul, o sayfaya dön.</span><div class="ms-duraklar{cok}">{o}</div></div>'
 
+    def defter(self):
+        """Yanlışın nedenini sınıflayan kısa tablo; son sayfada yer kaldığında (veri: "defter": satır sayısı)."""
+        sat = "<tr><td></td>" + '<td><i class="ms-onay"></i></td>' * 3 + "<td></td></tr>"
+        return (f'<div class="kart ms-defter"><div class="tl-rb"><span class="et keh">{self.u.yt["ikon"]("hedef")}Yanlış defterim</span><em>Üç gün sonra yalnız bu soruları yeniden çöz.</em></div>'
+                f'<table><tr><th>Soru</th><th>Bilgi</th><th>İşlem</th><th>Dikkat</th><th>Doğrusu, tek cümleyle</th></tr>{sat * int(self.v["defter"])}</table></div>')
+
     def anahtar(self):
         o = "".join(f'<p data-anahtar="{s["no"]}"><b>{s["no"]} {TL.dogru_harf(s)[0]}</b>{self.c(TL.bolunmez(s["cozum"]))}</p>' for s in self.v["sorular"])
         return (f'<div class="kart kirec-z tl-rontgen ms-anahtar"><div class="tl-rb"><span class="et mer">Anahtar ve kısa çözüm</span>'
@@ -147,7 +154,7 @@ class _Yapi(TL._Yapi):
         alt = (f'<div class="kart ms-sonuc{tam}"><span class="et">{self.u.yt["ikon"]("hedef")}Şıkkını karala, netini bul</span><div>{self.optik()}{self.net()}</div></div>'
                if son else "")
         govde = f'<div class="ms-izgara">{kart}{alt}</div>'
-        return f'<main class="ic talim mini-sinav">{ust}{govde}{self.pusula() + self.anahtar() if son else ""}</main>'
+        return f'<main class="ic talim mini-sinav">{ust}{govde}{(self.defter() if self.v.get("defter") else "") + self.pusula() + self.anahtar() if son else ""}</main>'
 
 
 # ------------------------------------------------------------------ bağlama
@@ -210,8 +217,8 @@ def denetle(dogrula_dosyasi, html=None):
             kontrol(f"{k}: çözüm satırı “{e}”", TL._esit_mi(e))
         d = next((x for a, x in s["siklar"].items() if a == harf[k]), {})
         if d.get("metin") and TL.sayi(d["metin"]) is not None:
-            sonlar = [TL.sayi(re.sub(r"\s*(mol|g|L|mL|tane)\s*$", "", e.split("=")[-1])) for e in esit]
-            kontrol(f"{k}: çözüm satırı doğru şıkka varıyor ({d['metin']})", any(x is not None and yakin(x, TL.sayi(d["metin"])) for x in sonlar))
+            sonlar = [TL.islem_sonucu(e) for e in esit]
+            kontrol(f"{k}: çözüm satırı doğru şıkka varıyor ({d['metin']})", any(yakin(x, TL.sayi(d["metin"])) for x in sonlar))
         for a, x in s["siklar"].items():
             for e in TL._esitlikler(x.get("neden", "")):
                 kontrol(f"{k} {a}: nedendeki işlem “{e}”", TL._esit_mi(e))
@@ -219,6 +226,10 @@ def denetle(dogrula_dosyasi, html=None):
     ust = math.ceil(len(sor) / 5) + 1
     kontrol(f"{t}: cevap harfleri dengeli ({' '.join(dizi)}; bir harf en çok {ust} kez, üst üste en çok iki)",
             max(dizi.count(a) for a in HARF) <= ust and not any(dizi[i] == dizi[i + 1] == dizi[i + 2] for i in range(len(dizi) - 2)))
+    alistirma = TL.oku(uretec).values() if os.path.exists(os.path.join(uretec, "talim.json")) else []
+    m, desen = TL.oncul_deseni(sor + [s for x in alistirma for s in TL.sorular(x)])
+    if m >= 6 and not TL.desen_dengeli(m, desen):
+        print(f"     BİLGİ: ünitedeki {m} öncüllü soruda I {desen[0]}, II {desen[1]}, III {desen[2]} kez doğru; kalıp cevabı ele verir, birkaç soruda öncüllerin yerini değiştir")
     y = sum(bool(s.get("yargilar")) for s in sor)
     hepsi = [r for r in radar.VERI["sorular"] if r["sinav"] == sinav]
     oran = sum(r["yargi"] for r in hepsi) / len(hepsi) * len(sor)
@@ -304,6 +315,10 @@ STIL = """
 .ms-duraklar .soru-no { font-family: var(--baslik); font-weight: 800; font-size: 14pt; line-height: 1; color: var(--mer-k); padding-top: .8mm; }
 .ms-duraklar.cok > div { grid-template-columns: 1fr; gap: .5mm; align-content: start; } .ms-duraklar.cok .soru-no { font-size: 12.5pt; }
 .ms-duraklar b { display: block; font-weight: 900; white-space: nowrap; }
+.kart.ms-defter { padding: 1.6mm 2.6mm 2.2mm; } .ms-defter .tl-rb em { color: var(--obs-2); }
+.ms-defter table { width: 100%; border-collapse: collapse; margin-top: 1mm; table-layout: fixed; } .ms-defter th { font-size: 8.8pt; font-weight: 900; line-height: 1.1; padding-bottom: .5mm; } .ms-defter th:last-child { text-align: left; padding-left: 2.6mm; }
+.ms-defter td { height: 7.6mm; border: .3mm solid var(--gum); text-align: center; } .ms-defter th:first-child { width: 15mm; } .ms-defter th:not(:first-child):not(:last-child) { width: 14mm; }
+.ms-onay { display: inline-block; width: 4.2mm; height: 4.2mm; border: .35mm solid var(--obs); border-radius: 1mm; background: #fff; vertical-align: middle; }
 .kart.ms-anahtar { padding: 1.4mm 2.6mm 1.6mm; display: flex; flex-direction: column; border-style: dashed; box-shadow: none; }
 .ms-anahtar .tl-ters { flex: none; column-gap: 5mm; }
 .mini-sinav .ms-anahtar .tl-ters p { font-size: 8.8pt; line-height: 1.24; font-weight: 700; break-inside: avoid; padding-bottom: .6mm; }

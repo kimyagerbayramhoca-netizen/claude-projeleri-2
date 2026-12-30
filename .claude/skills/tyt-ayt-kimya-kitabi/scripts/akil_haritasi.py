@@ -61,6 +61,12 @@ SIMGE = {        # 100x100 kutuda küçük simgeler; a = ana, k = koyu renk
     'mercek': lambda a, k: daire(42, 42, 30, '#fff', a, 8) + f'<path d="M65 65l26 26" stroke="{k}" stroke-width="11" stroke-linecap="round"/>',
     'isi': lambda a, k: f'<path d="M50 6c6 20 30 30 30 56a30 30 0 0 1-60 0c0-14 8-22 14-32 4 8 8 12 12 12 2-14-2-24 4-36z" fill="{a}" stroke="{k}" stroke-width="4" stroke-linejoin="round"/>',
     'yaprak': lambda a, k: f'<path d="M14 84C10 36 40 12 88 12c2 50-24 78-74 72z" fill="{a}"/><path d="M14 88C34 60 50 44 70 30" stroke="{k}" stroke-width="6" fill="none" stroke-linecap="round"/>',
+    'etiket': lambda a, k: f'<path d="M10 45 46 9h38a7 7 0 0 1 7 7v38L55 90a7 7 0 0 1-10 0L10 55a7 7 0 0 1 0-10z" fill="#fff" stroke="{a}" stroke-width="7" stroke-linejoin="round"/>' + daire(72, 28, 8, k) + f'<path d="M34 50l17 17M47 38l17 17" stroke="{k}" stroke-width="7" stroke-linecap="round"/>',
+    'isaret': lambda a, k: f'<path d="M50 7 93 50 50 93 7 50z" fill="#fff" stroke="{a}" stroke-width="9" stroke-linejoin="round"/><path d="M50 30v24" stroke="{k}" stroke-width="11" stroke-linecap="round"/>' + daire(50, 70, 6.5, k),
+    'gozluk': lambda a, k: ''.join(f'<rect x="{x}" y="30" width="38" height="38" rx="15" fill="#fff" stroke="{a}" stroke-width="8"/><path d="M{x + 11} 50l9-9" stroke="{k}" stroke-width="6" stroke-linecap="round"/>' for x in (6, 56)) + f'<path d="M44 46q6-7 12 0" stroke="{k}" stroke-width="8" fill="none" stroke-linecap="round"/>',
+    'kavanoz': lambda a, k: f'<path d="M32 26h36c10 5 13 11 13 20v33a12 12 0 0 1-12 12H31a12 12 0 0 1-12-12V46c0-9 3-15 13-20z" fill="#fff" stroke="{k}" stroke-width="7"/><path d="M23 56h54v22a9 9 0 0 1-9 9H32a9 9 0 0 1-9-9z" fill="{a}"/><rect x="27" y="7" width="46" height="17" rx="5" fill="{k}"/>',
+    'grafik': lambda a, k: f'<path d="M24 58c14 0 12-38 28-38s12 48 36 48" stroke="{a}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M11 10v78h80" stroke="{k}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+    'olusum': lambda a, k: daire(17, 28, 13, a) + daire(17, 72, 12, '#fff', k, 6) + f'<path d="M36 50h17M46 41l10 9-10 9" stroke="{k}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' + daire(80, 63, 13, '#fff', k, 6) + daire(77, 38, 15, a),
 }
 
 # ---------------------------------------------------------------- yazı: çözme, ölçme, sarma

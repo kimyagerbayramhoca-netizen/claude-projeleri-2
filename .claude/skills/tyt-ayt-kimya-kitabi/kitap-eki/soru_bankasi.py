@@ -25,6 +25,7 @@ Soru: {
   "tablo": {"bas": ["Element", "Kütle (g)"], "satir": [["Fe", "56"], …]},   "grafik": {…cizge.py…},   "resim": "<svg…> ya da {{yer-tutucu}}",
   "soru": "Bilgi cümlesi. Buna göre … kaçtır?",        son soru cümlesi kendiliğinden kalın basılır
   "yargilar": [{"metin", "dogru": true, "hesap" | "dayanak": "konu anlatımından söz"}],  "son": "yargılarından hangileri doğrudur?"
+                                  cevabı kendi metninde yazan soruda "dayanak": ["metin", "söz"]
   "sabit": "H = 1, O = 16 g/mol",                      sorunun sonunda ayraç içinde yazar
   "siklar": {"A": {"metin" | "kume": ["I", "III"], "dogru": true, "hesap", "neden", "sanki"}, …},
   "sutunlar": ["Atom", "Molekül"],                     şıklar tablo gibiyse: her şıkkın metni "2 | 1" biçiminde yazılır
@@ -35,6 +36,8 @@ Soru: {
   "dayanir": "bağlamdan aynen söz"  bağlam sorusunda: cevabın bağlamda dayandığı yer
 }
 hesap, neden, sanki, sec ve yargı kuralları talim.py'deki "test" türüyle aynıdır. Metinlerde kısa yazım geçer: {H2O}, 10^23, N_A.
+Denklem: <span class="denk sat">{CH4}(g) + 2{O2}(g) → {CO2}(g) + 2{H2O}(g)</span> ayrı satıra, <span class="denk">…</span> satır içine basılır ("→" yalnız bu yazı tipinde vardır).
+Üçlü bağ "≡" ile yazılır (N≡N); kurucu onu çizer. Satır satır verilen çözüm (hata avı): <div class="cz-sat"><div><i>1.</i><span>…</span></div>…</div>.
 Görsel (tablo, grafik, resim) metnin altına, metni olmayan ya da yargılı soruda "soru"nun altına basılır. "Tabloda", "grafikte" yaz, "yukarıdaki" deme.
 Dayanak burada düz sözdür; betik onu <kitap>/<tyt|ayt>-yerel/<ünite>/unite.html içinde arar. Ünite daha yazılmadıysa kaç sözün aranamadığını bildirir.
 
@@ -143,12 +146,32 @@ def _kok(metin):
     return " ".join(p)
 
 
+_GIRIS = re.compile(r"(?:^|(?<=[.!?:])\s+|(?<=</span>)\s*)([^.!?:<>]{3,70}[,:])\s*$")
+
+
+def _giris(metin):
+    """Öncüllü soruda görsel, yargıları açan son sözün üstüne basılır: "Bilgi. Buna göre," → ("Bilgi.", "Buna göre,").
+    Görsel ikisinin arasına girmezse "Buna göre, [resim] I. …" diye cümle bölünür."""
+    m = _GIRIS.search(metin.strip())
+    return (metin.strip()[:m.start()].strip(), m.group(1)) if m else (metin, "")
+
+
 def _nokta(n):
     """Seviye noktaları: 1 Çırak, 2 Kalfa, 3 Usta."""
     return '<span class="sb-nokta">' + "".join('<i class="d"></i>' if i < n else "<i></i>" for i in range(3)) + "</span>"
 
 
 _BIRIM = re.compile(r"(\d) (?=(?:mg|kg|km|mm|nm|pm|mmHg|dk|sa|m|kJ|J|M|V|A|F|C|ppm|molekül|moldür|elektron|saat|gün|hafta|yıl|L|mL|g|mol)\b)")
+
+
+_DEGER = re.compile(r"(\((?:g|s|k|suda)\)|\}|\b[A-Z][A-Za-z]{0,3}) (?=[−+]\d)")          # {CO2}(g) −394 · ZnO −351: ad ile değeri
+_KUTLE = re.compile(r"(\}|\b[A-Z][a-z]?): (?=\d)")                                         # (S: 32) · ({NaHCO3}: 84 g/mol)
+_DELTA = re.compile(r"(ΔH(?:<sub>[^<]{1,8}</sub>)?°?) = (?=[−+]?\d)")                     # "ΔH° =" satır sonunda kalmasın
+
+
+def yapistir(metin):
+    """Birim sayısından, değer adından, işlemin ilk sayısı "ΔH° ="den ayrılmasın."""
+    return _DELTA.sub("\\1\u00a0=\u00a0", _KUTLE.sub("\\1:\u00a0", _DEGER.sub("\\1\u00a0", _BIRIM.sub("\\1\u00a0", metin))))
 
 
 def islem_yaz(metin):
@@ -158,13 +181,25 @@ def islem_yaz(metin):
     return re.sub(r"\((I{1,3}) (doğru|yanlış)\)", "(\\1\u00a0\\2)", TL._ISLEM.sub(yaz, metin))
 
 
+# üçlü bağ işareti (≡) kitabın yazı tiplerinde yok: üç çizgi olarak çizilir. Bağ yazımı (N≡N, C–H) satır sonunda bölünmez
+_UCBAG = '<svg class="ucbag" viewBox="0 0 12 10"><path d="M1 1.6H11M1 5H11M1 8.4H11" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+
+
+_EL = "(?:Si|Cl|Br|At|H|C|N|O|F|S|P|I)"
+
+
+def _ucbag(html):
+    html = re.sub(rf"\b({_EL}–{_EL})\b", r'<span class="nw">\1</span>', html)
+    return re.sub(r"([A-Z][a-z]?)≡([A-Z][a-z]?)", lambda m: f'<span class="nw">{m.group(1)}{_UCBAG}{m.group(2)}</span>', html).replace("≡", _UCBAG)
+
+
 class _Yapi(TL._Yapi):
     """Soru, bağlam ve çözüm parçalarını kurar."""
 
     def __init__(self, u, z, v):
         super().__init__(u, z)
         self.v, c = v, self.c
-        self.c = lambda metin: c(_BIRIM.sub("\\1\u00a0", metin))
+        self.c = lambda metin: _ucbag(c(yapistir(metin)))
 
     # ---- soru
     def tablo_kutusu(self, t):
@@ -203,9 +238,10 @@ class _Yapi(TL._Yapi):
         g, p = self.gorsel(s), lambda metin: f"<p>{self.c(metin)}</p>" if metin else ""
         sabit = f' <span class="sb-sabit">({s["sabit"]})</span>' if s.get("sabit") else ""     # satıra sığmazsa bütün olarak alta iner
         soru, son = s.get("soru", ""), s.get("son") or ("yargılarından hangileri doğrudur?" if s.get("yargilar") else None)
-        if son:                               # bilgi, görsel, yargılar, en sonda soru cümlesi
+        if son:                               # bilgi, görsel, "Buna göre,", yargılar, en sonda soru cümlesi
+            soru, giris = _giris(soru) if g else (soru, "")
             yargi = "".join(f"<li><b>{r}.</b>{self.c(y['metin'])}</li>" for r, y in zip(TL.ROMA, s.get("yargilar", [])))
-            o.append(p(soru) + g + (f'<ol class="sb-yargi">{yargi}</ol>' if yargi else "") + p(f'<b class="kok">{son}</b>{sabit}'))
+            o.append(p(soru) + g + p(giris) + (f'<ol class="sb-yargi">{yargi}</ol>' if yargi else "") + p(f'<b class="kok">{son}</b>{sabit}'))
         elif s.get("metin"):                  # kısa bağlam görseliyle biter, soru ondan sonra gelir
             o.append(g + p(_kok(soru) + sabit))
         else:
@@ -442,7 +478,7 @@ class _Kitap:
         import mini_sinav as MS
         v, y = self.v, self.u.yt
         self.ekle(f'{y["zemin"]()}{self.hud()}<main class="ic sb-ac"><div class="sb-acb">{y["rozet"](str(v["no"]), "-", "keh" if v["sinav"] == "TYT" else "kob")}'
-                  f'<div><span class="ust">{v["no"]}. ünite · hatırlatma haritası</span><h1>{self.y.c(v["ad"])}</h1></div>'
+                  f'<div><span class="ust">{v["no"]}. ünite · hatırlatma haritası</span><h1{" class=uzun" if len(v["ad"]) > 30 else ""}>{self.y.c(v["ad"])}</h1></div>'
                   f'<div class="balon">Önce haritaya bak. Sonra kitabı kapat, dalları aklından say. Miyav!</div>{y["av"]("pamuk")}</div>'
                   f'<div class="sb-harita">{harita.ciz(self.u, False, 186, 226)}</div></main>', "sb-acilis")
         sat = ""
@@ -611,11 +647,15 @@ def gorselli(x):
 
 
 def _yon_denetle(k, s, kontrol, baglam=None):
-    """"Yukarıdaki tablo", "aşağıdaki grafik" sözü görselin basıldığı yere uyuyor mu? Basım sırası (_Yapi.soru): yargılı soruda ve
-    metni olmayan soruda görsel sorunun altındadır; metinli soruda metinle sorunun arasındadır. Bağlamın görseli hep yukarıda kalır."""
+    """"Yukarıdaki tablo", "aşağıdaki grafik" sözü görselin basıldığı yere uyuyor mu? Basım sırası (_Yapi.soru): yargılı soruda
+    görsel "Buna göre," sözünün üstünde, ondan önceki bilginin altındadır; metni olmayan soruda sorunun altında, metinli soruda metinle sorunun arasındadır. Bağlamın görseli hep yukarıda kalır."""
     ust = {"yukarıda"} if gorselli(baglam) else set()
     alt = "aşağıda" if s.get("yargilar") or s.get("son") or not s.get("metin") else "yukarıda"
-    for metin, yer in [(s.get("metin"), "aşağıda"), (s.get("soru"), alt), (s.get("son"), "yukarıda")] + [(y["metin"], "yukarıda") for y in s.get("yargilar", [])]:
+    soru = [(s.get("soru"), alt)]
+    if s.get("yargilar") or s.get("son"):
+        bilgi, giris = _giris(s.get("soru", ""))
+        soru = [(bilgi, "aşağıda"), (giris, "yukarıda")]
+    for metin, yer in [(s.get("metin"), "aşağıda"), *soru, (s.get("son"), "yukarıda")] + [(y["metin"], "yukarıda") for y in s.get("yargilar", [])]:
         _yon_uyar(k, metin, ust | ({yer} if gorselli(s) else set()), kontrol)
 
 
@@ -661,12 +701,23 @@ def _ka_arayan(uretec, v):
 def _soru_denetle(k, s, t, v, h, kontrol, yakin, ara):
     durak = s.get("kaynak") or t.get("durak")                            # bağlam sorusunda konusu bu olan ilk durak; ünite numarası aynıdır
     unite = int(durak.split(".")[0]) if durak else v["no"]
-    _yon_denetle(k, s, kontrol, s.get("baglam") or next((b for b in t["baglamlar"] if b["ilk"] <= s["no"] <= b["son"]), None))
+    baglam = s.get("baglam") or next((b for b in t["baglamlar"] if b["ilk"] <= s["no"] <= b["son"]), None)
+    _yon_denetle(k, s, kontrol, baglam)
+    kendi = duz(" ".join([(baglam or {}).get("metin", ""), soru_metni(s)]))
+
+    def bul(ad, dayanak, kontrol):
+        """["metin", "söz"]: cevabı sorunun ya da bağlamın kendi metninde yazan soru; söz orada aranır, konu anlatımında değil."""
+        if dayanak[0] != "metin":
+            return ara(ad, dayanak, kontrol)
+        soz = duz(dayanak[1])
+        print(f"ELLE  {ad} ← sorunun kendi metni “{dayanak[1]}”")
+        return kontrol(f"{ad}: dayanağı sorunun kendi metninde yazıyor “{dayanak[1]}”", len(soz) >= 8 and soz in kendi)
+
     s = json.loads(json.dumps({a: x for a, x in s.items() if a != "baglam"}))
     for x in s.get("yargilar", []) + list(s["siklar"].values()):        # "dayanak": "söz" → [konu anlatımının ünitesi, söz]
         if isinstance(x.get("dayanak"), str):
             x["dayanak"] = [unite, x["dayanak"]]
-    harf = TL.test_denetle(k, s, h, kontrol, yakin, ara)
+    harf = TL.test_denetle(k, s, h, kontrol, yakin, bul)
     kontrol(f"{k}: çözümü yazılmış", len(duz(s.get("cozum"))) >= 12)
     cel = s.get("celdirici")
     kontrol(f"{k}: en çok seçilecek yanlış şık yazılmış ({cel})", cel in s["siklar"] and cel != harf and bool(s["siklar"][cel].get("neden")))
@@ -677,8 +728,8 @@ def _soru_denetle(k, s, t, v, h, kontrol, yakin, ara):
         kontrol(f"{k}: yazılan işlem “{e}”", TL._esit_mi(e))
     d = s["siklar"].get(harf, {})
     if esit and d.get("metin") and TL.sayi(d["metin"]) is not None:
-        son = [TL.sayi(re.sub(r"\s*(mol|g|L|mL|tane)\s*$", "", e.split("=")[-1])) for e in esit]
-        kontrol(f"{k}: çözümdeki işlem doğru şıkka varıyor ({d['metin']})", any(x is not None and yakin(x, TL.sayi(d["metin"])) for x in son))
+        son = [TL.islem_sonucu(e) for e in esit]
+        kontrol(f"{k}: çözümdeki işlem doğru şıkka varıyor ({d['metin']})", any(yakin(x, TL.sayi(d["metin"])) for x in son))
     if s.get("islem") and s["basamak"] == "usta" and t["tur"] != "deneme" and not s.get("yargilar") and len(esit) < 2:      # denemede seviye basılmaz
         print(f"     BİLGİ: {k}: Usta sorunun çözümünde tek işlem var; Kalfa say ya da bir adım daha iste")
     metin, kok = soru_metni(s), kok_cumlesi(s)
@@ -689,7 +740,7 @@ def _soru_denetle(k, s, t, v, h, kontrol, yakin, ara):
     if m:
         kontrol(f"{k}: olumsuz söz “{m.group(1)}” altı çizili (<u>…</u>)", "<u>" in kok)
     if not s.get("ek"):
-        dis = [w for w in DIS_SOZ if w in duz(metin)]
+        dis = [w for w in DIS_SOZ if w in duz(metin).replace("anorganik kimya", "")]      # dal adı 9.1.1'de öğretilir
         kontrol(f"{k}: yeni programda olmayan söz yok {dis or ''}" + ("" if not dis else "; soruyu değiştir ya da \"ek\" yaz"), not dis)
     if "normal şart" in duz(metin) and re.search(r"\b(l|litre|hacim|hacmi)\b", duz(metin)):
         kontrol(f"{k}: normal şartlarda gaz hacmi soruluyor, ideal gaz notu var", "ideal" in duz(metin))
@@ -834,6 +885,9 @@ def denetle(dogrula_dosyasi, html=None):
         yazili = all(yazilmis(t) for t in v["testler"] if t["tur"] == "durak")
         if yazili:
             kontrol(f"ünitenin her öğrenme çıktısı en az bir soruda {eksik or ''}", not eksik)
+        n, d = TL.oncul_deseni([s for t in v["testler"] if yazilmis(t) for s in t["sorular"]])
+        if n >= 8:
+            kontrol(f"öncüller cevabı kalıpla ele vermiyor: {n} öncüllü soruda I {d[0]}, II {d[1]}, III {d[2]} kez doğru (her biri {math.ceil(n / 4)}–{int(n * .75)} olmalı; birkaç soruda öncüllerin yerini değiştir)", TL.desen_dengeli(n, d))
         kontrol("açılıştaki hatırlatma haritası yazılmış (uretec/harita.json)", os.path.exists(os.path.join(uretec, "harita.json"))
                 and "ÖRNEK" not in json.dumps(_json(os.path.join(uretec, "harita.json")), ensure_ascii=False))
         if html:
@@ -910,7 +964,7 @@ def kor_metin(t):
 
 
 # ================================================================== stil (ortak stil.css'e dokunmadan)
-STIL = """
+STIL = TL.DUZELTME + """
 .sb { --ko: #2E2E2E; --gr: #5C5C5C; --sb: #F0A21A; --sb-k: #8C5500; --sb-a: #FFF0CF; --sb-y: #1B1D26; --sl: 12mm; --sg: 15mm; }
 .sb.ayt { --sb: #2B50B5; --sb-k: #1B3584; --sb-a: #E6ECFB; --sb-y: #FFFFFF; }
 .sayfa.sb { background: #fff; } .sb.sag { --sl: 15mm; --sg: 12mm; }
@@ -928,7 +982,7 @@ STIL = """
 .sb-sutun { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
 .sb-ust { position: absolute; left: var(--sl); right: var(--sg); }
 .sb-soru { flex: 1 0 auto; min-width: 0; } .sb-soru.islem { flex-grow: 2; } .sb-soru + .sb-soru { padding-top: 4mm; }
-.olc .sb-soru { display: block; }
+.olc .sb-soru { display: block; } .olc:has(> .cz-nasil) { display: flow-root; }
 .sb-kunye { display: flex; align-items: center; gap: 1.8mm; height: 5.8mm; margin-bottom: 1.3mm; }
 .sb-no { min-width: 6.6mm; height: 5.8mm; padding: .7mm 1.2mm 0; border: .4mm solid var(--obs); border-radius: 1.5mm; display: grid; place-items: center; font-family: var(--baslik); font-weight: 800; font-size: 11pt; line-height: 1; background: #fff; }
 .sb-nokta { display: inline-flex; gap: .75mm; vertical-align: .1mm; } .sb-nokta i { width: 2mm; height: 2mm; border-radius: 50%; border: .3mm solid var(--sb-k); background: #fff; } .sb-nokta i.d { background: var(--sb-k); }
@@ -938,6 +992,9 @@ STIL = """
 .sb-soru p, .sb-soru li { font-size: 9.7pt; line-height: 1.36; font-weight: 600; color: #000; } .sb-soru p + p { margin-top: 1mm; }
 .sb-soru p b { font-weight: 900; } .sb-soru p b.kok { font-weight: 800; } .sb-soru u, .sb-baglam u { text-decoration-thickness: .28mm; text-underline-offset: .55mm; }
 .sb-sabit { font-weight: 600; white-space: normal; display: inline-block; max-width: 100%; }
+.denk { font-family: var(--baslik); font-weight: 700; letter-spacing: .01em; white-space: nowrap; } .denk.sat { display: block; margin: .5mm 0; }
+.nw { white-space: nowrap; } svg.ucbag { display: inline-block; width: .72em; height: .6em; vertical-align: .02em; margin: 0 .04em 0 -.02em; }
+.cz-sat { display: grid; gap: .9mm; } .cz-sat div { display: grid; grid-template-columns: 6mm 1fr; align-items: baseline; border: .3mm solid #C4CFD5; border-radius: 1.4mm; padding: .7mm 1.6mm; font-size: 9.7pt; font-weight: 600; line-height: 1.32; } .cz-sat i { font-style: normal; font-weight: 900; }
 .sb-metin { border-left: .9mm solid var(--sb); padding-left: 2.4mm; margin-bottom: 1.6mm; }
 .sb-gorsel { margin: 1.6mm 0; display: flex; justify-content: center; } .sb-gorsel svg, .sb-gorsel img { display: block; max-width: 100%; }
 .sb-yargi { list-style: none; margin: 1.1mm 0; display: grid; gap: .5mm; } .sb-yargi li { position: relative; padding-left: 6.6mm; } .sb-yargi li b { position: absolute; left: 0; font-weight: 900; }
@@ -955,7 +1012,7 @@ STIL = """
 .bb-bas { display: flex; align-items: center; gap: 2.4mm; margin-bottom: 1.6mm; } .bb-bas b { background: var(--sb); color: var(--sb-y); border-radius: 1.4mm; padding: .9mm 2mm .7mm; font-size: 8.4pt; font-weight: 900; line-height: 1; white-space: nowrap; }
 .bb-bas h3 { font-family: var(--baslik); font-weight: 800; font-size: 13pt; line-height: 1.05; padding-top: .5mm; } .bb-bas span { margin-left: auto; font-size: 8.4pt; font-weight: 800; color: var(--sb-k); white-space: nowrap; }
 .bb-ic p { font-size: 9.9pt; line-height: 1.4; font-weight: 600; color: #000; } .bb-ic p + p { margin-top: 1.2mm; } .bb-ic p b { font-weight: 900; }
-.bb-ic.yan { display: grid; grid-template-columns: 1fr auto; gap: 5mm; align-items: center; } .bb-ic.yan > div:last-child { background: #fff; border-radius: 2mm; padding: 1.6mm 2.4mm; max-width: 92mm; } .bb-ic .sb-gorsel, .bb-ic .sb-tablo { margin: 0; }
+.bb-ic.yan { display: grid; grid-template-columns: 1fr auto; gap: 5mm; align-items: center; } .bb-ic.yan > div:last-child { background: #fff; border-radius: 2mm; padding: 1.6mm 2.4mm; max-width: 92mm; } .bb-ic .sb-gorsel, .bb-ic .sb-tablo { margin: 0; } .bb-ic:not(.yan) > div + div { margin-top: 1.6mm; }
 .bb-sabit { margin-top: 1.6mm; font-size: 9.2pt; line-height: 1.25; font-weight: 700; color: var(--ko); }
 .sb-baglam.dar { padding: 2.2mm 2.8mm 2.4mm; border-radius: 2.2mm; margin-bottom: 2.4mm; } .sb-baglam.dar .bb-bas { margin-bottom: 1.1mm; } .sb-baglam.dar .bb-bas span { margin-left: 0; } .sb-baglam.dar .bb-ic p { font-size: 9.5pt; line-height: 1.34; } .sb-baglam.dar .sb-gorsel, .sb-baglam.dar .sb-tablo { margin: 1.4mm auto 0; } .sb-baglam.dar .sb-tablo { background: #fff; }
 .sb-serit { position: absolute; left: var(--sl); right: var(--sg); top: 270mm; height: 12mm; display: flex; gap: 3mm; align-items: stretch; justify-content: flex-end; }
@@ -972,6 +1029,7 @@ STIL = """
 .sb-acb { display: grid; grid-template-columns: 17mm auto 1fr 13mm; gap: 3mm; align-items: center; } .sb-acb > svg.durak-rozet { width: 17mm; height: 17mm; } .sb-acb > svg.av { width: 13mm; height: 13mm; } .sb-acb.iki { grid-template-columns: 1fr 15mm; } .sb-acb.iki > svg.av { width: 15mm; height: 15.6mm; }
 .sb-acb .ust { display: block; font-size: 8pt; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: var(--sb-k); } .sb-acb h1 { font-family: var(--baslik); font-weight: 800; font-size: 24pt; line-height: 1; margin-top: .8mm; } .sb-acb h1 em { font-style: normal; color: var(--sb-k); }
 .sb-acb .balon { justify-self: end; max-width: 74mm; background: var(--sb-a); border: .35mm dashed var(--sb-k); border-radius: 3mm 3mm .5mm 3mm; padding: 1.6mm 3mm; font-size: 9.6pt; line-height: 1.24; font-weight: 700; }
+.sb-acb h1.uzun { font-size: 16pt; white-space: nowrap; }          /* uzun ünite adı tek satırda kalır; ikinci satır haritanın yerini yerdi */
 .sb-harita { flex: 1 1 auto; min-height: 0; background: #fff; border: var(--cz) solid var(--obs); border-radius: var(--r); display: grid; place-items: center; overflow: hidden; } .sb-harita > svg { display: block; width: 186mm; height: 226mm; }
 .sb-plan { width: 100%; border-collapse: collapse; font-size: 9.6pt; line-height: 1.2; } .sb-plan th { font-size: 8.2pt; font-weight: 900; color: var(--sb-k); text-align: center; padding: 0 1mm 1.2mm; border-bottom: .4mm solid var(--sb-k); } .sb-plan td { text-align: center; font-weight: 700; padding: 1.75mm 1mm 1.4mm; border-bottom: .2mm solid #B9C6CC; white-space: nowrap; }
 .sb-plan th:nth-child(-n+2), .sb-plan td:nth-child(-n+2) { text-align: left; } .sb-plan td b { font-weight: 900; } .sb-plan td.yaz { border-left: .2mm solid #B9C6CC; width: 16mm; } .sb-plan td.son { background: var(--sb-a); } p.sb-formul { font-size: 8.8pt; font-weight: 700; text-align: right; margin-top: 1.4mm; } .sb-formul b { font-weight: 900; color: var(--sb-k); }
@@ -989,7 +1047,7 @@ STIL = """
 .an-unite h3 { height: 9mm; display: flex; align-items: center; background: var(--sb-a); border-radius: 1.6mm; padding: .6mm 2.4mm 0; font-family: var(--baslik); font-weight: 800; font-size: 10.6pt; line-height: 1; white-space: nowrap; overflow: hidden; } .an-unite h3.uzun { font-size: 9pt; white-space: normal; line-height: 1.02; }
 .an { height: 9.2mm; display: grid; grid-template-columns: 17mm 1fr; align-items: center; border-bottom: .2mm solid #C4CFD5; padding: .5mm 0 0 1mm; font-size: 9.8pt; line-height: 1; } .an > b { font-weight: 900; font-size: 9.2pt; color: var(--sb-k); white-space: nowrap; } .an span { display: flex; gap: 1.8mm; } .an i { font-style: normal; font-weight: 800; letter-spacing: .08em; }
 html.ogretmen .sayfa.sb:not(.sb-acilis)::after { top: 3mm; }
-html.ogretmen .sb .sik[data-dogru] { background: none; box-shadow: none; color: var(--ogr); font-weight: 900; } html.ogretmen .sb .sik[data-dogru] > b { background: var(--ogr); border-color: var(--ogr); color: #fff; }
+html.ogretmen .sb .sik[data-dogru] { background: none; box-shadow: none; color: var(--ogr); font-weight: 900; letter-spacing: -.035em; } html.ogretmen .sb .sik[data-dogru] > b { background: var(--ogr); border-color: var(--ogr); color: #fff; }
 html.fotokopi .sb { --sb: #DADADA; --sb-k: #000; --sb-a: #F1F1F1; --sb-y: #000; } html.fotokopi .sb-nokta i { border-color: #000; }
 """
 

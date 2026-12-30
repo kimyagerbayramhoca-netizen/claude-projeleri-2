@@ -17,11 +17,28 @@ Hangi sayfanın kitabın kaçıncı sayfasında durduğunu `plan.py TYT 9` yazar
 
 Dört sayfalık durakta (sık çıkan ya da yeni konu) 3. sıra üç sayfa sürer: anlatım, örnekler, ikinci anlatım; Talim yine son sağ sayfadadır. Bir durakta 2–4 çözümlü örnek bulunur.
 
-**Hazır mısın?** Ünitenin istediği ön bilgiyi yoklar: durak kartlarındaki "Ön bilgi sayılan" maddelerinden 4–6 kısa soru. Cevapları ters yazılıdır; her cevabın yanında, bilmeyenin döneceği ünite ya da durak yazar. Bu sayfa not vermez, akçe de vermez.
+**Hazır mısın?** Ünitenin istediği ön bilgiyi yoklar: durak kartlarındaki "Ön bilgi sayılan" maddelerinden beş kısa soru, üç dakika. Yukarıdan aşağıya:
 
-**Bağlam örneği.** MEB'in 2028 için yayımladığı soru biçimine hazırlar: önce ortak metin, sonra iki ya da üç soru ve her birinin çözüm yolu. Çözümde öğrenciye şu sıra gösterilir: soruyu oku, metinde dayandığı sözün altını çiz, kimya bilgisini ekle, hesapla. Metnin kuralları `soru-yazimi.md` "Bağlamlı soru" bölümündedir. Soru bankasındaki bağlam testinin metni burada kullanılmaz.
+1. Beş soru kartı ve puan kartı (3 × 2). Her kartta bir çizim, iki ya da üç şık, ters yazılı cevap ve "Yanlışsa: 2. durak, s. 26". Puan kartı ne yapılacağını söyler: 5 → Talim'den başla, 3–4 → yanıldığın durağı oku, 0–2 → köprü ünitesine dön.
+2. **Yol planı:** her durağın satırında "önce oku", "aynı gün Talim", "ertesi gün soru bankası testi" ve işaretlenecek üç kutu. İki kitabın sayfa numaraları plandan gelir.
+3. Ünitenin Sınav Radarı (`{{radar|A1|…}}`) ve bir çalışma önerisi.
+4. Medeniyetimizden: üç kısa bilgi. Kişi, tarih ve olay kaynaktan doğrulanır.
 
-Bu iki sayfanın hazır tasarımı yoktur. İlk örnek ünitede çizilip onaya sunulur.
+Bu sayfa not vermez, akçe de vermez.
+
+**Bağlam örneği.** MEB'in 2028 için yayımladığı soru biçimine hazırlar: önce ortak metin, sonra iki ya da üç soru ve her birinin çözüm yolu. Çözümde öğrenciye şu sıra gösterilir: soruyu oku, metinde dayandığı sözün altını çiz, kimya bilgisini ekle, hesapla. Metnin kuralları `soru-yazimi.md` "Bağlamlı soru" bölümündedir. Soru bankasındaki bağlam testinin metni burada kullanılmaz. Düzeni **üç kalemdir**:
+
+| Kalem | Öğrenci ne yapar | Sayfada |
+|---|---|---|
+| Mavi | Önce soruyu okur, istenenin altını çizer | Sorudaki istenen mavi çizgilidir |
+| Turuncu | Metne döner, yalnız işe yarayan veriyi boyar | Metindeki veriler turuncu boyalıdır |
+| Yeşil | Verinin yanına bildiği kuralı yazar | Metnin altında iki kısa kural |
+
+Metinde bilerek iki üç "süs" ayrıntı durur (kutunun eni, kapağın rengi); **"Süs mü, veri mi?"** kartı altı ayrıntıyı V ya da S diye ayırtır, cevabı ters yazılıdır. Sonra iki çözümlü soru gelir: İstenen, Veri, Kural adımları ve her yanlış şıkkın hangi hatadan çıktığı ("Ele"). Sayfa iki açık uçlu soruyla biter ("Şimdi kalemler sende").
+
+**Önermeyi veriyle sına** (AYT, dört sayfalık durağın üçüncü sayfası). Programın "veriye dayalı olan ve olmayan önermeleri karşılaştırır" maddesini işler: birkaç önerme, bir veri tablosu; öğrenci her önerme için "doğru", "yanlış" ya da "bu tabloyla **sınanamaz**" der. Sınanamayan önerme doğru da olabilir; öğrenciye asıl bu fark öğretilir. Mini sınavda ve soru bankasında bu türden birer soru olur.
+
+Bu üç sayfa ilk kez TYT 1 ve AYT 1 ünitelerinde çizildi (30 Aralık 2026) ve kullanıcının değerlendirmesine sunuldu. Kaynakları depoda değildir, Drive'daki kaynak dosyasındadır; yeni ünite oradan kopyalanarak başlar.
 
 ## 9 ve 10. sınıf ünitesinin sayfaları
 

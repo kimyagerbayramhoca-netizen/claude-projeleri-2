@@ -59,9 +59,12 @@ bash $S/scripts/nushalar.sh $U <hedef klasör> [dosya adı]
 | `hiçbir şey hesaplamıyor` | Veriden hesapla ya da `"dayanak"` yaz |
 | `3B sayfası yarı boş` | Resmi büyüt (`"en"`, `"yuk"`) ya da bir kart ekle |
 | `birlikte okunan iki sayfa …` (bilgi) | Ünitenin çift sayfası ayrılmış: araya giren tek sayfayı sona al |
+| `siyah beyaz nüshada renkli kalan öğe` (bilgi) | HTML ile çizilen kartın rengi griye dönmemiş. Resmi satır içi SVG yap (kendiliğinden döner) ya da ünitenin `parca/bas.html` dosyasına `html.fotokopi …` kuralı yaz |
+| `renge bağlı söz` (bilgi) | "Mavi ok" siyah beyazda anlamını yitirir; iki söz yaz: `<span class="uc-renkli">Mavi ok</span><span class="uc-gri">İçeri giren ok</span>`. Rengin kendisi öğretiliyorsa (işaretlerin renkleri) bırak |
+| `çizimde 5,5 puntodan küçük yazı` (bilgi) | Çizimi genişlet ya da içindeki yazıyı büyüt. Süs saatindeki "dakika" gibi bilgi taşımayan yazı kalabilir |
 
 **5. Betiğin göremediği iki şey.**
-- **Sorular:** cevap anahtarını görmeyen bir danışman ajana (`opus-danisman`) çözdür. Soruları cevapsız, düz metin olarak ver; cevap dizisini ve yalnız sorunlu maddeleri iste. `ELLE` satırlarındaki sözlü bilgileri de ona sor. İki anlama gelen kökü, işlem yapmadan elenen şıkkı ve sözlükle itiraz edilebilecek sözcüğü ancak böyle görürsün.
+- **Sorular:** cevap anahtarını görmeyen bir danışman ajana (`opus-danisman`) çözdür. `node $S/scripts/danisman_paketi.js <klasör> <ünite>` soruları cevapsız metne ve cevapları kapatılmış sayfalara döker; cevap dizisini ve yalnız sorunlu maddeleri iste. `ELLE` satırlarındaki sözlü bilgiler `2-dayanaklar.txt` dosyasındadır: çözüm bitince onları da sor. İki anlama gelen kökü, işlem yapmadan elenen şıkkı ve sözlükle itiraz edilebilecek sözcüğü ancak böyle görürsün.
 - **Görüntü:** sayfaları 900 piksele küçültüp bir yardımcı ajana baktır, kısa metin raporu iste. Üst üste binen süs, sayısı tutmayan tanecik, soluk yazı ancak böyle görülür.
 
 ## Numara kimliktir
@@ -132,9 +135,10 @@ Sıra ve sayfa numaraları planındır: `python3 $S/scripts/plan.py TYT 9` ünit
 | 157 | 27 | Bağlam örneği: bir bağlam ve sorularının çözümü | yeni |
 | 158–159 | 22, 23 | Mini sınav (AYT'de 13 soru, 4 sayfa) | `ek_kur.py` |
 
-- **Dört sayfalık durak** (kartında 4 sayfa yazan: sık çıkan ya da yeni konu): üç sayfa anlatım ve örnek, son sağ sayfa Talim. `talim.json`'daki `"anlatim"`, Talim'in karşısındaki sol sayfadır.
+- **Dört sayfalık durak** (kartında 4 sayfa yazan: sık çıkan ya da yeni konu): üç sayfa anlatım ve örnek, son sağ sayfa Talim. `talim.json`'daki `"anlatim"`, Talim'in karşısındaki sol sayfadır; `"donus"` satırındaki başlık başka bir anlatım sayfasındaysa o satıra `"sayfa": <kimlik>` eklenir.
 - **Ünitede olmayanlar kitabın sonundadır:** mini sınav çözümleri, 3B gözlüğün kalıbı, çark, periyodik tablo, dizin.
-- **Yeni tasarım isteyen iki sayfa** vardır: açılışın sağı ve bağlam örneği. Hazır karşılıkları yoktur; ilk örnek ünitede (Mol Kavramı) çizilip onaya sunulur, onaydan sonra buraya yazılır.
+- **Açılışın sağı ve bağlam örneği** TYT 1 ve AYT 1'de çizildi; ne içerdikleri `sayfa-tarifleri.md` içindedir. Yeni ünitenin bu sayfaları o ikisinden biri kopyalanarak yazılır (kaynak dosyası Drive'da, "İlk üniteler" klasöründe).
+- **AYT'nin mini sınavı dört sayfadır:** 4, 4, 4 ve 1 soru; sonuncu sayfada işaretleme kutuları ve anahtar da durur. Örnek AYT 1'dir (20 sayfa, s. 22–41).
 
 Kurma:
 
@@ -164,6 +168,8 @@ Kurma:
    ```bash
    YEREL_SAYFA_BASLANGIC=142 bash $S/scripts/nushalar.sh $U
    ```
+
+**Baştan yazılan ünitede** her sayfa ayrı dosyada durur: `uretec/parca/01.html … 20.html` (ad = kimlik) ve ortak stil `parca/bas.html`. `kur.py` bunları `SIRA` listesine göre birleştirip `sablon.html`'i kendisi yazar; `sablon.html` elle düzeltilmez. Böylece bir sayfayı değiştirmek için yüzlerce satırlık şablon açılmaz.
 
 `{{rota-haritasi}}` "TYT" ile hata verir; yolu `{{sahne|…}}` ile çiz. Harita dosyası (`uretec/harita.json`) bitince soru bankasındaki aynı ünite onu kendiliğinden kullanır.
 
