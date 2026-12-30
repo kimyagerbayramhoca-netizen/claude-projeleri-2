@@ -204,7 +204,7 @@ def test_satirlar_anlamdan_bolunur(tmp_path):
     for x in ("Âyet: yıkamayı emreder,<br>niyeti anmaz", "Ayrılığın sebebi:<br>ibadet mi, temizlik mi?", "Âyet: yıkamak mı,<br>namaz için yıkamak mı?",
               "Kolları:<br>Eserî, Eş’arî, Mâtürîdî"):
         assert x in c
-    k, b = tek(tmp_path, """Merkez
+    k, b = tek(tmp_path, """Abdestte Niyet, Şart mı?
 - Dal bir
   - Hadis: niyetsiz iş geçersiz mi, sevapsız mı?
   - Âyet: yıkamak mı, namaz için yıkamak mı?
@@ -212,6 +212,9 @@ def test_satirlar_anlamdan_bolunur(tmp_path):
 - Dal üç
   - Uzun bir madde: birinci kısmı burada, kısa""")
     assert "Hadis: niyetsiz iş geçersiz mi, sevapsız mı?" in bosluksuz(harita.ciz(yazar(k), b)["html"])      # sütun bunun için genişlemez
+    k, b = tek(tmp_path, "Merkez\n- Deliller: âyet, hadis ve kıyas\n   - Birinci madde uzunca bir yazıdır\n- Kısa\n   - Öbürü", boyut="orta")
+    assert "Deliller: âyet,<br>hadis ve kıyas" in harita.ciz(yazar(k), b)["html"]                              # dalların sütunu da
+    assert harita._anlamdan_bol('<i style="a: b">Bir, iki</i>') == [(True, '<i style="a: b">Bir,<br>iki</i>')]     # etiketin içinden bölünmez
 
 
 def test_bolunmeyen_ibareler(tmp_path):
@@ -277,26 +280,47 @@ def test_kucuk_yazi_bildirilir(tmp_path):
     assert b["cizim"]["punto"] < 8.6
 
 
+PARAGRAF = "Bu paragraf iki satır tutar ve sayfayı yavaş yavaş doldurur, sonra yerini kendisinden sonra gelene bırakır.\n\n"
+
+
+def buyuk_harita(aciklama, dal=5):
+    return f"::: harita {aciklama}\nMerkez\n" + "\n".join(f"{i}. Dal {i}\n   - Birinci\n   - İkinci\n   - Üçüncü\n   - Dördüncü" for i in range(1, dal + 1)) + "\n:::\n\n"
+
+
+def sigma_notlari(klasor, govde):
+    """→ (kaynak, sayfaya sığmayan haritaların bildirimleri, PDF'in sayfa sayfa yazısı)"""
+    k = oku(klasor, govde, "orta")
+    assert not k.hatalar
+    notlar = [x for x in pdf.uret(k, klasor / "k.pdf", html_kaydet=False)["notlar"] if "sığ" in x]
+    return k, notlar, subprocess.run(["pdftotext", str(klasor / "k.pdf"), "-"], capture_output=True, text=True, check=True).stdout.split("\f")
+
+
 def test_sonraki_sayfaya_gecen_harita_bildirilir(tmp_path):
     """Önünde boşluk bırakıp sonraki sayfaya geçen haritaya oraya sığacağı boy önerilir; o boy yazılınca harita gerçekten oraya çizilir.
-    Yazı çok küçülecekse başka çare söylenir. Sayfası bilerek değişen harita bildirilmez."""
-    def ciz(aciklama, dal=5):
-        return f"::: harita {aciklama}\n" + "\n".join(f"{i}. Dal {i}\n   - Birinci\n   - İkinci\n   - Üçüncü\n   - Dördüncü" for i in range(1, dal + 1)) + "\n:::\n\n"
+    Üstündeki ara başlık da onunla birlikte yer değiştirir. Yazı çok küçülecekse başka çare söylenir."""
+    def diz(boylar=("", "")):
+        k, notlar, sayfalar = sigma_notlari(tmp_path, (
+            f"# Bölüm\n\nİlk.\n\n[sayfa]\n\n{PARAGRAF * 4}Sonuncu.[^a]\n\n[^a]: Dipnot.\n\n{buyuk_harita('Sığar' + boylar[0])}"
+            f"[sayfa]\n\n{PARAGRAF * 2}Bitti.\n\n## Üst başlık\n\n### Alt başlık\n\n{buyuk_harita('Başlıklı' + boylar[1])}"
+            f"[sayfa]\n\n{PARAGRAF * 11}{buyuk_harita('Sığmaz')}"))
+        assert [x.split(":")[0] for x in notlar] == [f"satır {b['satir']}" for b in haritalar(k)][-len(notlar):]
+        return notlar, [any(a in x and b in x for x in sayfalar) for a, b in (("Sonuncu", "Sığar"), ("Bitti", "Başlıklı"))]
+    notlar, yerinde = diz()
+    assert len(notlar) == 3 and yerinde == [False, False], notlar
+    for x, sayfa in zip(notlar, "46"):
+        assert re.search(rf"harita PDF'in {sayfa}\. sayfasının kalanına sığmadı, .* Boyunu '\| \d+mm' yazarsanız oraya sığar, yazısı (9|1\d)[,\d]* punto olur$", x), x
+    assert re.search(r"Oraya sığması için yazısı [1-7][,\d]* puntoya inmeli", notlar[2]), notlar
+    notlar, yerinde = diz([" " + re.search(r"\| \d+mm", x)[0] for x in notlar[:2]])
+    assert len(notlar) == 1 and yerinde == [True, True], notlar
 
-    def diz(boy):
-        p = "Bu paragraf iki satır tutar ve sayfayı yavaş yavaş doldurur, sonra yerini kendisinden sonra gelene bırakır.\n\n"
-        k = oku(tmp_path, f"# Bölüm\n\nİlk.\n\n[sayfa]\n\n{p * 4}Sonuncu.[^a]\n\n[^a]: Dipnot.\n\n{ciz('Sığar' + boy)}[sayfa]\n\n{p * 11}{ciz('Sığmaz')}"
-                f"[sayfa]\n\n{p}[sayfa]\n\n{ciz('Ayrı')}# Yeni\n\n{ciz('Başta', 2)}[sayfa]\n\n{p}{ciz('Tek | sayfa')}", "orta")
-        assert not k.hatalar
-        notlar = [x for x in pdf.uret(k, tmp_path / "k.pdf", html_kaydet=False)["notlar"] if "sığ" in x]
-        sayfalar = subprocess.run(["pdftotext", str(tmp_path / "k.pdf"), "-"], capture_output=True, text=True, check=True).stdout.split("\f")
-        return [f"satır {b['satir']}" for b in haritalar(k)], notlar, next(x for x in sayfalar if "Sığar" in x)
-    yer, notlar, sayfa = diz("")
-    assert [x.split(":")[0] for x in notlar] == yer[:2] and "Sonuncu" not in sayfa, notlar
-    assert re.search(r"harita PDF'in 4\. sayfasının kalanına sığmadı, .* Boyunu '\| \d+mm' yazarsanız oraya sığar, yazısı (9|1\d)[,\d]* punto olur$", notlar[0]), notlar
-    assert re.search(r"Oraya sığması için yazısı [1-7][,\d]* puntoya inmeli", notlar[1]), notlar
-    yer, notlar, sayfa = diz(" " + re.search(r"\| \d+mm", notlar[0])[0])
-    assert [x.split(":")[0] for x in notlar] == yer[1:2] and "Sonuncu" in sayfa
+
+def test_bilerek_degisen_sayfa_bildirilmez(tmp_path):
+    """[sayfa] satırının, bölüm başının ve iki dilli kutunun ardından harita zaten yeni sayfada başlar; '| sayfa' yazılan da öyledir."""
+    iki_dilli = "::: paralel Söz | Kaynak, I, 1\nإِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ\n\nAmeller ancak niyetlere göredir.\n:::\n\n"
+    assert not sigma_notlari(tmp_path, (
+        f"# Bölüm\n\n{PARAGRAF}[sayfa]\n\n{buyuk_harita('Ayrı')}# Yeni\n\n{buyuk_harita('Başta', 2)}[sayfa]\n\n{PARAGRAF}{buyuk_harita('Tek | sayfa')}"
+        f"{PARAGRAF}{iki_dilli}## Ara\n\n{buyuk_harita('Ardı')}"))[1]
+    assert not sigma_notlari(tmp_path, buyuk_harita("Kitabın başında", 2) + PARAGRAF * 14)[1]
 
 
 def test_word(kitap, tmp_path, monkeypatch):

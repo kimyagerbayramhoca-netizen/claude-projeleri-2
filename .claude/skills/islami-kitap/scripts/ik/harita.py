@@ -180,7 +180,7 @@ def _olc(y, istek, f):
     for sayfa in belge.pages:
         for kutu in sayfa._page_box.descendants():
             kimlik = kutu.element.get("id") if kutu.element is not None else None
-            if kimlik and kimlik.startswith("hrt") and kimlik not in sonuc:
+            if kimlik and kimlik not in sonuc:
                 satirlar = [x for x in kutu.children if isinstance(x, LineBox)]
                 sonuc[kimlik] = (len(satirlar), max((x.width for x in satirlar), default=0) * PX, kutu.height * PX)
     return [sonuc[f"hrt{i}"] for i in range(len(istek))]
@@ -205,14 +205,13 @@ def _kaplar(y, dugumler):
     for (i, w), (n, uzun, boy) in zip(yer, _olc(y, istek, f0)):
         sonuc[i].append((w, n, uzun / f0, boy / f0))
     for i, (n, uzun, boy) in enumerate(tek):
-        if uzun / f0 <= dugumler[i][2]:
-            sonuc[i].append((uzun / f0 + .02, n, uzun / f0, boy / f0))
+        sonuc[i].append((uzun / f0 + .02, n, uzun / f0, boy / f0))
     return sonuc
 
 
 def _sec(kaplar, en):
     """en genişliğine sığan en az satır; o satır sayısını veren en dar kap (satırlar birbirine yakın uzunlukta olur)."""
-    sigan = [x for x in kaplar if x[0] <= en + 1e-6] or kaplar[:1]
+    sigan = [x for x in kaplar if x[0] <= en + 1e-6]
     n = min(x[1] for x in sigan)
     return next(x for x in sigan if x[1] == n)
 
@@ -245,7 +244,7 @@ def _kol(x0, y0, x3, y3, a, b):
         u = 1 - t
         x, y = (sum(c * q[j] for c, q in zip((u ** 3, 3 * u * u * t, 3 * u * t * t, t ** 3), p)) for j in (0, 1))
         tx, ty = (sum(c * (p[z + 1][j] - p[z][j]) for z, c in enumerate((u * u, 2 * u * t, t * t))) for j in (0, 1))
-        boy = (tx * tx + ty * ty) ** .5 or 1
+        boy = (tx * tx + ty * ty) ** .5
         w = (a + (b - a) * t ** .8) / 2
         ust.append((x - ty / boy * w, y + tx / boy * w))
         alt.insert(0, (x + ty / boy * w, y - tx / boy * w))
@@ -295,7 +294,7 @@ def ciz(y, b):
     aday = [(i, sira, h) for i, x in enumerate(s) if i and x[1] == 2 for sira, h in _anlamdan_bol(hepsi[i][1])]
     bolunen = {}
     for (i, sira, h), (n, uzun, _) in zip(aday, _olc(y, [(hepsi[i][0], h, sutun[hepsi[i][0]] * f) for i, _, h in aday], f) if aday else []):
-        if n == 2 and uzun <= sutun[hepsi[i][0]] * f and (sira, uzun) < bolunen.get(i, (9,))[:2]:
+        if n == 2 and (sira, uzun) < bolunen.get(i, (9,))[:2]:
             bolunen[i] = sira, uzun, h
     for i, (_, uzun, h) in bolunen.items():
         hepsi[i], kap[i] = (hepsi[i][0], h, 0), uzun / f + .02
@@ -367,24 +366,23 @@ def _sayi(x):
 
 
 def _kalan_yer(belge, b):
-    """Önündeki yazının sayfasına sığmayıp sonraki sayfanın başına geçen harita → (o sayfanın sırası, orada çizime kalan boy, mm).
-    Sayfanın başında değilse ya da sayfa bilerek değişmişse (bölüm başı, [sayfa]) → (0, 0)."""
-    def ozellik(kutu, ad):
-        return kutu.element.get(ad) if kutu.element is not None else None
+    """Önündeki yazının sayfasına sığmayıp sonraki sayfaya geçen harita → (o sayfanın sırası, orada çizime kalan boy, mm). Haritayla
+    birlikte geçenlerin (üstündeki ara başlık) yeri düşülür. Sayfa bilerek değişmişse (bölüm başı, [sayfa], iki dilli kutu) → (0, 0)."""
+    def haritami(kutu):
+        return kutu.element is not None and kutu.element.get("id") == f"hr{b['satir']}"
 
-    kimlik = f"hr{b['satir']}"
-    i = next((i for i, s in enumerate(belge.pages) if kimlik in s.anchors), 0)
+    i = next((i for i, s in enumerate(belge.pages) if f"hr{b['satir']}" in s.anchors), 0)
     if not i:
         return 0, 0
-    ust = next(x for x in belge.pages[i]._page_box.descendants() if any(ozellik(c, "id") == kimlik for c in getattr(x, "children", ())))
-    sekil, sayfa = ust.children[0], belge.pages[i - 1]._page_box
-    onceki = next((x for x in sayfa.descendants() if x.element is ust.element and x.children), None)
-    if not onceki or ozellik(sekil, "id") != kimlik or ozellik(onceki.children[-1], "class") == "sayfa-sonu":
+    ust = next(x for x in belge.pages[i]._page_box.descendants() if any(map(haritami, getattr(x, "children", ()))))
+    ilk, sekil, sayfa = ust.children[0], next(filter(haritami, ust.children)), belge.pages[i - 1]._page_box
+    son = next((x.children[-1] for x in sayfa.descendants() if x.element is ust.element and x.children), None)
+    if son is None or son.style["break_after"] != "auto":
         return 0, 0
-    son = onceki.children[-1]
     dipnot = sum(x.margin_height() for x in sayfa.children if type(x).__name__ == "FootnoteAreaBox")
-    yer = sayfa.content_box_y() + sayfa.height - dipnot - son.border_box_y() - son.border_height() - max(son.margin_bottom, sekil.margin_top)
-    return i, int(((yer - sekil.height) * PX + b["cizim"]["boy"]) / MM)
+    yer = sayfa.content_box_y() + sayfa.height - dipnot - son.border_box_y() - son.border_height() - max(son.margin_bottom, ilk.margin_top)
+    ustundeki = sekil.border_box_y() - ilk.border_box_y()
+    return i, int(((yer - ustundeki - sekil.height) * PX + b["cizim"]["boy"]) / MM)
 
 
 def notlar(y, belge):
