@@ -7,7 +7,7 @@
 1. Künye alanları
 2. Kısımlar ve başlıklar
 3. Paragraf, Arapça satır, ayraç, sayfa sonu
-4. Kutular (âyet, hadis, söz, kavram, dua, şiir, alıntı, not, uyarı, ortala, arapça)
+4. Kutular (âyet, hadis, söz, kavram, dua, şiir, alıntı, not, uyarı, ortala, arapça, iki dilli metin, izah, harita)
 5. Dipnotlar
 6. Satır içi biçimler
 7. Liste, tablo, resim, alıntı
@@ -186,9 +186,15 @@ Abdestte Niyet Şart mı?                      ← merkez; yazılmazsa bölümü
    - Hanefîler: niyet sünnettir
 :::
 ```
-Merkezin altında iki düzey olur: dal ve madde. Harita yazı alanına kendiliğinden sığar, kitabın yazı tipiyle ve en çok metnin puntosuyla basılır. Boy yazılmazsa harita gerektiği kadar yer tutar; `120mm` yazılırsa aralar o boya doğru açılır (en çok üç katına), `sayfa` yazılırsa harita sayfada tek başına durur. Yazı metnin puntosunun %86'sından küçük kalırsa `yap` bunu `not:` olarak bildirir: maddeler kısaltılır ya da harita ikiye bölünür.
+Merkezin altında iki düzey olur: dal ve madde. Harita yazı alanına kendiliğinden sığar, kitabın yazı tipiyle ve en çok metnin puntosuyla basılır. Boyu üç türlü verilir:
 
-Dipnot, `{lugat:…}`, `{{…}}` ve `{ayet:…}` haritaya yazılmaz, metindeki karşılığında durur. İzahın içinde ve açılış sayfasında harita olmaz. Dalların çoğu bölümün `##` başlıklarıyla aynı adı taşıyorsa `denetle` adı değişen, atlanan ve sırası kayan dalı bildirir. Word'e aynı çizim resim olarak girer (alt metninde listesiyle); EPUB ve web'de kutulu, TXT'de girintili liste olur. Sesli kitap haritayı okumaz.
+- **Yazılmazsa** harita gerektiği kadar yer tutar. Sayfanın kalanına sığmazsa sonraki sayfaya geçer; `yap` bunu ve oraya sığacağı boyu `not:` olarak bildirir.
+- **`120mm`** yazılırsa o boya göre çizilir: yer çoksa aralar açılır (en çok üç katına), yer azsa yazı küçülür.
+- **`sayfa`** yazılırsa harita sayfada tek başına durur.
+
+Yazı metnin puntosunun %86'sından küçük kalırsa `yap` bunu da bildirir: maddeler kısaltılır ya da harita ikiye bölünür.
+
+Dipnot, `{lugat:…}`, `{{…}}` ve `{ayet:…}` haritaya yazılmaz, metindeki karşılığında durur. İzahın içinde ve açılış sayfasında harita olmaz. Dalların en az yarısı bölümün `##` başlıklarıyla aynı adı taşıyorsa `denetle` adı değişen, atlanan ve sırası kayan dalı bildirir. Word'e aynı çizim resim olarak girer (alt metninde listesiyle); EPUB ve web'de kutulu, TXT'de girintili liste olur. Sesli kitap haritayı okumaz.
 
 **Kavram** (terim), **not**, **uyari** (başlık isteğe bağlı) zeminli kutu; **alinti** (kaynak) girintili; **ortala** ortalı metin; **arapca** yalnız Arapça blok.
 
