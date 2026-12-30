@@ -19,6 +19,7 @@ Denetimler:
   - kayıtta link ya da alıntı eksikse, kayıt hiç kullanılmıyorsa: uyarı
   - alıntıda nakil kelimesi (قال، حكى، نقل، سمعت، روى، كتب إلي…) var ama `soyleyen` ya da `nakil: yok` yoksa: uyarı
   - `soyleyen` yazılıysa ama atfın geçtiği paragrafta bu ad yoksa: uyarı (söz yazara nispet edilmiş olabilir)
+  - alıntı linkindeki sayfayla karşılaştırılmamışsa ya da indirilmiş sayfaya uymuyorsa: uyarı (ik/mukabele.py)
 
 Kaynakça: kitapta cilt, sayfa ya da hadis numarasıyla atıf yapılan bir eser "# Kaynakça" bölümünde yoksa uyarı
 (`kaynakca_denetle`; defter olmasa da çalışır).
@@ -109,17 +110,22 @@ def atiflar(k):
 
 
 def defter_oku(k, hatalar):
-    yol = Path(k.klasor) / DEFTER_ADI
+    """Kitabın (ya da yolu verilen dosyanın) kayıtları; defter yoksa None."""
+    yol = k if isinstance(k, Path) else Path(k.klasor) / DEFTER_ADI
     if not yol.exists():
         return None
     try:
         import yaml
         d = yaml.safe_load(yol.read_text(encoding="utf-8")) or {}
     except Exception as e:  # noqa: BLE001
-        hatalar.append(f"{DEFTER_ADI} okunamadı: {e}")
+        hatalar.append(f"{yol.name} okunamadı: {e}")
         return []
-    kayitlar = d.get("kayitlar") if isinstance(d, dict) else d
-    return [x for x in (kayitlar or []) if isinstance(x, dict)]
+    kayitlar = (d.get("kayitlar") if isinstance(d, dict) else d) or []
+    if not isinstance(kayitlar, list):
+        hatalar.append(f"{yol.name} okunamadı: 'kayitlar' liste değil")
+        return []
+    hatalar += [f"{yol.name}: {i}. kayıt okunamadı (eser, yer, link, alinti alanları yok)" for i, x in enumerate(kayitlar, 1) if not isinstance(x, dict)]
+    return [x for x in kayitlar if isinstance(x, dict)]
 
 
 def _nakil_kelimesi(alinti):
@@ -187,6 +193,8 @@ def denetle(k):
     hatalar, uyarilar = [], []
     at = atiflar(k)
     kayitlar = defter_oku(k, hatalar)
+    from .mukabele import hatirlat
+    uyarilar += hatirlat(k.klasor)
     if kayitlar is None:
         if at:
             uyarilar.append(f"izahlarda {len(at)} atıf var ama kaynak defteri ({DEFTER_ADI}) yok: her atfın dayandığı "
