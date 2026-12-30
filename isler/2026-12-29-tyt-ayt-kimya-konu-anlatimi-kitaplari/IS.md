@@ -46,6 +46,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - Model adı bu işin dosyalarına ve kayıt mesajlarına yazılmaz (kullanıcının kitap dalındaki kuralı).
 - Kitap dalındaki otomatik özetleme sınırı 100 binde kalır (kullanıcı kararı); yeniden sorulmaz.
 - Kısa ve sade yaz; PDF ve önizlemeleri sohbete gönder.
+- **Yazma işi en son** (kullanıcı, 30 Aralık 2026: "şuan sadede taslak oluşturuyorsun yazmaişi en son"). Önce bütün derslerin soru taslağı çıkarılır (`isler/2026-12-30-osym-soru-sablonlari-butun-dersler`); yeni soru, yeni ünite ve iki ünitenin yeni düzene çevrilmesi ondan sonradır.
 - **Sorular ÖSYM mantığıyla yazılır** (kullanıcı, 30 Aralık 2026): 2018–2026 sorularından soru sorma mantığı ve yazım şablonları çıkarılır, TYT ve AYT soruları bu şablonlarla kurulur. Şablon alınır, soru metni alınmaz.
 - **Dizgi ÖSYM ölçüsündedir** (kullanıcı, 30 Aralık 2026): yazı tipi **Arial, 9 punto**; satır aralığı, tablo, renk ve çizgi ÖSYM kitapçıklarından ölçülen değerlere uyar.
 - **Çizimler üç boyutlu görünür ve CMYK'dır** (kullanıcı, 30 Aralık 2026).
