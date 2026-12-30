@@ -36,7 +36,7 @@ Görüşlerin sırası bir ölçüye bağlanır (vefat tarihi gibi) ve kitabın 
 | `###` başlık | İçinde ne var |
 |---|---|
 | Ne aranıyor? | Düğüm üç dört cümlede: nerede birleşip nerede ayrılıyorlar, kimi hangi âlimden dinleyeceğiz |
-| Delil delil | Deliller numaralı ve koyu, altında her taraf bir madde. **Önce delili getiren konuşur, sonra öbür taraf cevap verir** |
+| Delil delil | Deliller numaralı ve koyu, altında her taraf bir madde. **Önce delili getiren konuşur, sonra öbür taraf cevap verir.** Mukayese'de ayrılığın sebebi diye anılan nokta burada da bir delil olarak ele alınır |
 | Bir bakışta | Satırı delil, sütunu görüş olan tablo; her kutuda sözün sahibi ayraç içinde |
 | Kilit kavramlar | Tartışmanın üzerinde döndüğü iki üç terim: tanımı ve bu meselede ne işe yaradığı |
 | Neden önemli? | Ayrılığın neyi değiştirdiği, neyi değiştirmediği; bu da kaynağıyla |
@@ -44,7 +44,7 @@ Görüşlerin sırası bir ölçüye bağlanır (vefat tarihi gibi) ve kitabın 
 - Kaynak burada da dipnotta verilir ve ana metnin defterine yazılır; izah için ayrı defter açılmaz.
 - Kanaat girmez. "Daha güçlü", "daha doğru" gibi hükümler ancak söyleyenin adıyla yazılır.
 - Bir tarafın cevabı bulunamadıysa uydurulmaz, bulunamadığı söylenir.
-- Yeri ve uzunluğu numunede seçilir, bütün konularda aynı kalır. Örnekte Mukayese'den sonra tek izah vardır, yaklaşık 400 kelime. Kullanıcı geniş izahat isterse her görüşün sonuna ayrı izah konur; biri 1.000–1.500 kelimeyi bulur.
+- Yeri ve uzunluğu numunede seçilir, bütün konularda aynı kalır. Örnekte Mukayese'den sonra tek izah vardır, yaklaşık 550 kelime. Kullanıcı geniş izahat isterse her görüşün sonuna ayrı izah konur; biri 1.000–1.500 kelimeyi bulur.
 
 **Yorum** yalnız kullanıcı isterse yazılır.
 
@@ -58,11 +58,13 @@ Görüşlerin sırası bir ölçüye bağlanır (vefat tarihi gibi) ve kitabın 
 ## 4. Nakil ve denge
 
 - **Görüş, sahibinin kendi kitabından alınır.** Başkasının nakli ikinci sırada kalır ve cümlede söylenir: "Şehristânî, Eş'arî'nin … dediğini nakleder."
-- **Bulunamayan görüş için "nakil bulamadık" denir.** Sonraki âlimin sözü mezhep imamına mal edilmez.
+- **Bir âlimin sözü bütün mezhebe yüklenmez.** Delil "Cessâs'a göre" diye verilir, "Hanefîlere göre" diye değil. Sonraki âlimin sözü mezhep imamına mal edilmez.
+- **Hüküm bildiren kelime sahibiyle yazılır.** "Şart", "farz", "sünnet" ayrı hükümlerdir; kaynaklar ayrı kelime kullanıyorsa ikisi de verilir.
+- **Bulunamayan görüş için "nakil bulamadık" denir.** Kitapta söyleyeni yazılı olmayan söz de kimseye nispet edilmez, öyle olduğu söylenir.
 - **İki kaynak çatışırsa ikisi de yazılır.** Olmayan bir ihtilaf da varmış gibi gösterilmez.
 - **Kaynağın kaydı düşmez:** şart, istisna, "umarım", "bir açıklamaya göre". En çok özette, tabloda ve haritada düşer. Kaynakta olmayan "her", "bütün", "hiçbiri" de eklenmez.
 - **Dipnot, kaynağı olduğu sözün hemen ardında durur.** Başka şey söyleyen ikinci kaynak aynı nota sığdırılmaz; okuyucu onu aynı görüşte sanır.
-- **Tasnif ve tablo bizimse sayfada söylenir.** Kuralı koyan âlimin adı metinde geçer; kural kitabın kendi hükmü gibi yazılmaz.
+- **Tasnif ve tablo bizimse sayfada söylenir.** Kuralı koyan âlimin adı metinde geçer; kural kitabın kendi hükmü gibi yazılmaz. Metinde anılan her delil tabloda da durur, yazılmayanı okuyucu "yok" sanır.
 - **Denge korunur:** Örnekler tek taraftan seçilmez, mukayesede tercih yapılmaz. Bir topluluğa muhalifinin verdiği ad, onun kendi adı gibi yazılmaz.
 - **Tercüme bizimdir.** Yayımlanmış Türkçe tercümeden ve muhakkikin notundan metin alınmaz.
 
@@ -72,7 +74,7 @@ Görüşlerin sırası bir ölçüye bağlanır (vefat tarihi gibi) ve kitabın 
 
 1. **Sıra:** konunun kısımları; görüşlerin hangi ölçüyle dizildiği ve sıranın üstünlük bildirmediği.
 2. **Kaynak:** görüşün kendi kitabından alındığı, nakledenin anıldığı, sayfa numaralarının Kaynakça'daki baskılara ait olduğu.
-3. **Tercüme ve işaretler:** tercümenin kime ait olduğu; köşeli ve yuvarlak ayraç, üç nokta; harekeyi kimin koyduğu.
+3. **Tercüme ve işaretler:** tercümenin kime ait olduğu; köşeli ve yuvarlak ayraç; üç noktanın yalnız cümleden atlanan yeri gösterdiği; harekeyi kimin koyduğu, neyin düzeltildiği.
 4. **Tarihler:** hicrî/milâdî yazılış.
 5. **İzah ve yorum:** izahın nakle dayandığı, yorumun kime ait olduğu.
 6. **Sınır:** kitabın görüşleri tanıttığı, fetva vermediği.
@@ -98,13 +100,13 @@ Bölüme başlarken, metinden önce, `notlar/bolumN-plan.md` açılır. İçinde
 Her sayfada sıra aynıdır:
 
 1. **Kaynağı aç.** Arapça cümle, yeri ve linki önce deftere, metin sonra yazılır. Derlemede tek defter vardır: `denetim/kaynak-defteri.yaml`. İzahın kaynakları da oraya yazılır.
-2. **Yaz.** Âlim ilk anışta bir iki kelimeyle tanıtılır, vefat tarihi yanında verilir (`yazim-kilavuzu.md` § Noktalama ve tipografi).
+2. **Yaz.** Âlim ilk anışta bir iki kelimeyle tanıtılır, vefat tarihi yanında verilir (`yazim-kilavuzu.md` § Noktalama ve tipografi). Tarihin dayanağı defterin sonundaki listeye yazılır.
 3. **Diz ve bak.** `yap kitap.md --bicim pdf`, sonra `pdftoppm -r 200 -f N -l N -png cikti/<ad>.pdf sayfa` (N, PDF'teki sıradır). Resmi aç ve okuyucu gibi oku.
 4. **Denetle.** `denetle`, sonra `mukabele`. `✗` ve `–` kalmaz, `?` kaynağından okunur.
 5. **Gönder ve dur.** Yalnız o sayfanın resmi ya da PDF'i gider. Sıradaki sayfayı tek cümleyle söyle. Kullanıcı "durmadan devam et" derse yalnız bu durak kalkar, öbür dört adım her sayfada yapılır.
 
 Bitmiş sayfada en çok bir büyük öge (tablo, harita, uzun alıntı; kısa âyet ve hadis kutusu sayılmaz) bulunur, tablo sayfaya bölünmez, sayfanın sonunda başlık ya da tek satır kalmaz. Karşılıklı iki sayfa birlikte düşünülür.
 
-Ara başlık bitince sayfaları, metni yazmamış bir denetçi kaynaklarıyla karşılaştırır (`agir-metin.md` § Denetim ajanı istemi). İlk derlemenin denetimlerinde en çok şu dördü çıktı, istemde ayrıca sorulur: kaynağın söylemediği ek, düşen kayıt, anılmayan görüş, kaydı kaybolmuş tablo kutusu. Bulgu, kaynağından doğrulanmadan uygulanmaz.
+Ara başlık bitince sayfaları, metni yazmamış bir denetçi kaynaklarıyla karşılaştırır (`agir-metin.md` § Denetim ajanı istemi). Denetimlerde en çok şu beşi çıktı, istemde ayrıca sorulur: kaynağın söylemediği ek, düşen kayıt, anılmayan görüş ya da delil, kaydı kaybolmuş tablo kutusu, bütün mezhebe yüklenen tek âlim sözü. Bulgu, kaynağından doğrulanmadan uygulanmaz. Düzeltme satırları kaydırır: sayfalar yeniden dizilip okunur, `denetle` ve `mukabele` yeniden koşturulur, plandaki sayfa tablosu yenilenir.
 
 **Kayıt.** Kullanıcının düzeltmesi `IS.md`'nin "Bu işe özel kurallar" kısmına, sayfanın durumu plana, nakil deftere aynı gün yazılır. Yeni oturum kitaba bu üç dosyayla devam eder.
