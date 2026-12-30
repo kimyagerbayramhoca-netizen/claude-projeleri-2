@@ -1,6 +1,6 @@
 # Ağır metin tercümesi: akaid, kelâm, fıkıh, usûl, mantık, belâgat
 
-Bu rehber, ıstılahı yoğun ve her kaydı bir görüşe işaret eden metinler içindir. Kırk hadis gibi metinlerde SKILL.md'deki "Klasik eser tercümesi" adımları yeter. Matn, şerh ya da hâşiye tercümesinde onlara ek olarak bu kademeler uygulanır. Örnek: `ornek-cikti/agir-metin/` (Tahâvî, Nûru'l-îzâh, Telhîs; `tercume-notlari.md` ile).
+Bu rehber, ıstılahı yoğun ve her kaydı bir görüşe işaret eden metinler içindir. Kırk hadis gibi metinlerde SKILL.md'deki "Klasik eser tercümesi" adımları yeter. Matn, şerh ya da hâşiye tercümesinde onlara ek olarak bu kademeler uygulanır. Örnek: `ornek-cikti/agir-metin/` (Tahâvî, Nûru'l-îzâh, Telhîs; `tercume-notlari.md` ile). `ornek-cikti/` altındaki kitaplarda eklenen kelimeler yuvarlak ayraçtadır; yeni işte köşeli ayraç kullanılır.
 
 ## Kademeler
 

@@ -26,7 +26,7 @@ etiketler: pcb, skill, kicad
 
 **Doğruluk** (kullanıcının doğruluk belgesinin bu işe uyarlanışı; ayrıntısı `dogruluk` skill'inde, çatışırsa yukarıdaki kurallar geçerlidir):
 - İşaret skill'inkidir: `DOĞRULANMADI`. Raporun doğrulama ve varsayım tabloları Doğruluk Notu'nun yerini tutar.
-- Skill'in K5 kuralı ("onay sorusu sorma, varsayılanı kilitle") sürer. Sipariş ve para harcatan karar kullanıcınındır.
+- Skill'in K5 kuralı (onay sormadan güvenli varsayılanla ilerlemek) sürer. Sipariş ve para harcatan karar kullanıcınındır.
 - Denetimin hangi araçla yapıldığı yazılır. KiCad 7'nin komut satırında ERC yoktur; `pcbkit.erc` netlist ve pin türü denetimidir, "KiCad ERC 0 hata" diye yazılmaz.
 - Çalıştırılmamış denetim "geçti" yazılmaz. Yeni pakete eski bir çalıştırmanın sonucu konacaksa tarihi yazılır.
 

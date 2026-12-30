@@ -678,6 +678,9 @@ def kontrol_genel(r: Rapor, cal: Calisma, is_klasoru: Path, is_md: str | None) -
     acik = [m for m in bolum_maddeleri(is_md, "Açık sorular") if m]
     if acik:
         r.ekle(K, "Açık sorular", UYARI, "yanıtlanmamış olabilir: " + "; ".join(acik[:5]))
+    borc = [m[3:].strip() for m in bolum_maddeleri(is_md, "Doğrulanacaklar") if m.startswith("[ ]") and m[3:].strip()]
+    if borc:
+        r.ekle(K, "Doğrulanacaklar", UYARI, f"{len(borc)} bilgi doğrulanmadı: " + "; ".join(borc[:5]))
 
     cikti = is_klasoru / "ciktilar"
     if not cikti.is_dir() or not any(dosyalar(cikti)):

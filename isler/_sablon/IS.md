@@ -42,5 +42,8 @@ etiketler: {{ETIKETLER}}
 ## Açık sorular
 - 
 
+## Doğrulanacaklar
+<!-- kaynaktan ya da araçla bakılacak bilgiler: - [ ] ne, nereden; bakılınca [x] ve nasıl doğrulandığı -->
+
 ## Elle kontroller
 <!-- teslim-kontrolu raporundaki ELLE satırları buraya eklenir; yalnız gerçekten yapılan kontrol [x] olur. -->

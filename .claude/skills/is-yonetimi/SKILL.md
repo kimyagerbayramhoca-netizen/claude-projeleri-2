@@ -29,7 +29,7 @@ Alt klasörleri boş açma; ilk dosya gelince aç. Büyük ikili dosyaları (onl
 ### Yeni iş
 1. Kullanıcının isteğinden kısa ve açık bir başlık çıkar (örnek: "Ahmet Bey web sitesi SEO denetimi").
 2. `python3 .claude/skills/is-yonetimi/scripts/is.py yeni "<başlık>" --etiket <alan1,alan2>`
-3. Açılan `IS.md`'yi doldur: **Amaç**, **Teslim edilecekler**, **Bu işe özel kurallar**, **Bağlam ve kaynaklar**. Kullanıcının söylemediği bir şeyi kural diye yazma; bilinmeyeni **Açık sorular**'a yaz.
+3. Açılan `IS.md`'yi doldur: **Amaç**, **Teslim edilecekler**, **Bu işe özel kurallar**, **Bağlam ve kaynaklar**. Kullanıcının söylemediği bir şeyi kural diye yazma; kullanıcının yanıtlayacağı bilinmeyeni **Açık sorular**'a, kaynaktan bakılacak bilgiyi **Doğrulanacaklar**'a yaz.
 4. Gerçekten belirsiz ve işi değiştirecek bir nokta varsa kullanıcıya en fazla 1-3 kısa soru sor; yoksa işe başla.
 
 ### İşe devam

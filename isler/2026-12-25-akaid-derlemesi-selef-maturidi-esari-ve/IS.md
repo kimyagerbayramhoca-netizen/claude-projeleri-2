@@ -81,8 +81,8 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 
 **Doğruluk** (kullanıcının doğruluk belgesinin bu işe uyarlanışı; ayrıntısı `dogruluk` skill'inde, çatışırsa yukarıdaki kurallar geçerlidir):
 - Nakil ve tercüme kaynağa kilitlidir (Mod 1). İzah, tablo ve tasnif bizimdir (Mod 2) ve yukarıdaki kuralla kaynaklı yazılır.
-- Belgenin "Claude kendi adına tercih bildirmez" sözü "Claude'un yorumu" kutusunda uygulanmaz: o bölümü kullanıcı istedi. Kutunun dışında tercih yine bulunmaz.
-- `[GENEL BİLGİ]`, `[ÇIKARIM]`, `[DOĞRULANAMADI]` işaretleri kitaba girmez; emin olunmayan yere `{tereddut:…}` konur.
+- Belgenin "Claude kendi adına hüküm ya da tercih bildirmez" kuralının tercih kısmı "Claude'un yorumu" kutusunda uygulanmaz: o bölümü kullanıcı istedi. Hüküm (fetva, tekfir) orada da verilmez, kutunun dışında tercih bulunmaz.
+- `[GENEL BİLGİ]`, `[ÇIKARIM]`, `[DOĞRULANAMADI]`, `[OKUNAMADI]` işaretleri kitaba girmez; emin olunmayan ya da taramada okunamayan yere `{tereddut:…}` konur.
 - `harfkars.py` harekeyi saymaz, yani Claude'un koyduğu hareke makineyle sınanmış değildir. Okunuşu şüpheli kelimeye `{tereddut:…}` konur; ara başlık bitince bu durum notta söylenir.
 - Kaynak yalnız hicrî yılı veriyorsa milâdî karşılığı kodla hesaplanır; çevrimin bizden olduğu kitabın usul yazısında söylenir.
 - Sayfa sayfa gönderirken yalnız emin olunmayan nokta bir cümleyle söylenir. Doğruluk Notu ara başlık bitip bağımsız denetimi yapılınca yazılır ve o başlığın bütün sayfalarını kapsar.
