@@ -67,6 +67,31 @@ terimler:
     tr: [âm, genel, âmmî]
     tanim: 'Usûlde "âm" (umûmî lafız); "el-âmmî" ise âlim olmayan kişi (âmmî).'
     tur: terim
+  - ar: [المبتوتة]
+    tr: [bâin talâkla boşanmış, mebtûte]
+    tanim: Bâin talâkla, kocasının dönme hakkı kalmayacak biçimde boşanmış kadın.
+    kaynak: "Lisânü'l-Arab, II, 7 (1687/811): هي المطلقة طلاقا بائنا; Mutarrizî, el-Muğrib, I, 55 (1406/50); Bâbertî, el-İnâye, IV, 336 (9403/1876)"
+    tur: terim
+  - ar: [سكنى, سكناها]
+    tr: [mesken hakkı, süknâ]
+    tanim: Bir yerde kira ödemeden oturma hakkı; burada boşanmış kadının iddet süresince evde oturma hakkı.
+    kaynak: "Lisânü'l-Arab, XIII, 212 (1687/6773): أن يسكن الرجل موضعا بلا كروة; DİA'da madde başı SÜKNÂ"
+    tur: terim
+  - ar: [سورتي القنوت]
+    tr: [kunut sûresi]
+    tanim: '"Allahümme innâ neste''înüke" ve "Allahümme iyyâke na''büdü" diye başlayan iki kunut duası.'
+    kaynak: "Ebû Yûsuf, İhtilâfü Ebî Hanîfe ve İbn Ebî Leylâ, s. 114 (96606/107); Kūnevî, Enîsü'l-fukahâ, s. 29 (10930/32)"
+    tur: terim
+  - ar: [المعوذتين]
+    tr: [Muavvizeteyn, Felak ve Nâs]
+    tanim: Felak ve Nâs sûreleri.
+    kaynak: "Ebû Ubeyd, Fezâilü'l-Kur'ân, s. 318 (12524/635); Buhârî, no. 4976–4977"
+    tur: terim
+  - ar: [الأئمة, الخلفاء]
+    tr: [halife, eimme]
+    tanim: 'Haber bahsinde "فعل الأئمة" halifelerin uygulamasıdır; müellif dört halifeye hem "الخلفاء الأربعة" hem "الأئمة الأربعة" der.'
+    kaynak: "Cessâs, el-Fusûl, III, 335 (676/900)"
+    tur: terim
 # Mekanik karşılaştırmanın (tahlil) bakılıp doğru bulunan ipuçları (2026-12-24). Kelimeler metinde durdukça yeniden sorulmaz.
 izah_bicimleri:   # aynı kelimenin metinde geçen öteki biçimleri; yalnız izah sınamasında sayılır
   باطل: [بطلان]

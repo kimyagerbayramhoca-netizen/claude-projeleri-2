@@ -3890,11 +3890,47 @@ Muhatap bu kez halifelerin uygulamasına başvurur: Ebû Bekir ile Ömer'in, bir
 
 [^okuma108]: Neşirde "مِنْ اثْنَيْنِ" (iki kişiden) yazılıdır (III, 103); cümle bu hâliyle eksik kalır. *Bize göre* önünden "أَكْثَرَ" (fazla) kelimesi düşmüştür: Bir önceki cümle "أَكْثَرَ مِنْ اثْنَيْنِ" (ikiden fazla) der, delil de ancak bu anlamla kurulur. Köşeli ayraçtaki kelime bunun için eklendi.
 
+::: paralel Halifelerin Uygulamalarına Dayanan İtiraz | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 103–105 (Şâmile neşri, kitap nr. 676)
+وَاسْتَدَلَّ عَلَى اعْتِبَارِ خَبَرِ الِاثْنَيْنِ مِنْ فِعْلِ الْأَئِمَّةِ: بِأَنَّ أَبَا بَكْرٍ الصِّدِّيقَ - رَضِيَ اللَّهُ عَنْهُ - حِينَ سَأَلَ النَّاسَ عَنْ مِيرَاثِ الْجَدَّةِ، أَخْبَرَهُ الْمُغِيرَةُ بْنُ شُعْبَةَ: أَنَّ النَّبِيَّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - أَعْطَاهَا السُّدُسَ. وَقَالَ لَهُ أَبُو بَكْرٍ: ائْتِنِي بِمَنْ يَشْهَدُ مَعَك، فَشَهِدَ مَعَهُ مُحَمَّدُ بْنُ مَسْلَمَةَ، فَحَكَمَ لَهَا بِالسُّدُسِ، وَأَنَّ عُمَرَ - رَضِيَ اللَّهُ عَنْهُ - رَدَّ خَبَرَ أَبِي مُوسَى الْأَشْعَرِيِّ فِي الِاسْتِئْذَانِ، حَتَّى شَهِدَ مَعَهُ أَبُو سَعِيدٍ الْخُدْرِيُّ، وَرَدَّ خَبَرَ الْمُغِيرَةِ بْنِ شُعْبَةَ فِي الْحَبْسِ، حَتَّى شَهِدَ مَعَهُ مُحَمَّدُ بْنُ مَسْلَمَةَ
+
+وَلَمْ يَقْبَلْ خَبَرَ فَاطِمَةَ ابْنَةِ قَيْسٍ فِي إسْقَاطِ نَفَقَةِ الْمَبْتُوتَةِ وَسُكْنَاهَا، وَقَالَ: «لَا نَدَعُ كِتَابَ رَبِّنَا، وَسُنَّةَ نَبِيِّنَا، بِقَوْلِ امْرَأَةٍ، لَا أَدْرِي أَصَدَقَتْ، أَمْ كَذَبَتْ» وَهَذِهِ الْعِلَّةُ مُوجِبَةٌ فِي سَائِرِ أَخْبَارِ الْآحَادِ.
+
+وَلَمْ يَقْبَلْ أَبُو بَكْرٍ وَعُمَرُ - رَضِيَ اللَّهُ عَنْهُمَا - خَبَرَ عُثْمَانَ فِي رَدِّ الْحَكَمِ بْنِ أَبِي الْعَاصِ إلَى الْمَدِينَةِ، وَطَلَبَا مُخْبِرًا آخَرَ مَعَهُ، وَقَدْ كَانَ عُثْمَانُ ذَكَرَ: أَنَّ النَّبِيَّ - عَلَيْهِ السَّلَامُ - وَعَدَهُ أَنْ يَرُدَّهُ إلَى الْمَدِينَةِ. وَلَمْ يَقْبَلْ عَلِيُّ بْنُ أَبِي طَالِبٍ، وَزَيْدُ بْنُ ثَابِتٍ، خَبَرَ أَبِي سِنَانٍ الْأَشْجَعِيِّ، فِي قِصَّةِ بِرْوَعَ بِنْتِ وَاشِقٍ الْأَشْجَعِيَّةِ، (وَ) ذَكَرَ أَخْبَارًا مِنْ نَحْوِهَا، لَمْ يَقْبَلْهَا قَوْمٌ مِنْ الصَّحَابَةِ.
+
+وَاسْتَدَلَّ أَيْضًا: عَلَى أَنَّهُمْ إنَّمَا رَدُّوهَا لِأَنَّهَا كَانَتْ أَخْبَارَ آحَادٍ، وَأَنَّ الْمُخْبِرَ بِهَا لَوْ كَانَ اثْنَيْنِ لَقَبِلُوهَا.
+
+وَذَكَرَ أَيْضًا فِي هَذَا الْمَعْنَى: أَنَّ عُثْمَانَ لَمْ يَقْبَلْ قَوْلَ أُبَيِّ بْنِ كَعْبٍ فِي سُورَتَيْ الْقُنُوتِ، وَلَا قَوْلَ ابْنِ مَسْعُودٍ فِي إسْقَاطِ الْمُعَوِّذَتَيْنِ، وَأَنَّ عُمَرَ بْنِ الْخَطَّابِ: لَمْ يَقْبَلْ قِرَاءَةَ هِشَامِ بْنِ حَكِيمٍ حِينَ سَمِعَهُ يَقْرَأُ خِلَافَ قِرَاءَتِهِ، حَتَّى خَاصَمَهُ إلَى النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ -، فَقَالَ - عَلَيْهِ السَّلَامُ - لِعُمَرَ: «اقْرَأْ، فَقَرَأَ، فَقَالَ: هَكَذَا أُنْزِلَتْ، ثُمَّ أَمَرَ هِشَامًا فَقَرَأَ، فَقَالَ: هَكَذَا أُنْزِلَتْ».
+---
+[Bu kimse], iki kişinin haberinin şart koşulacağına halifelerin (eimme) uygulamalarıyla da istidlâl etmiştir: Ebû Bekir es-Sıddîk {ra} insanlara ninenin mirasını sorduğunda Muğîre b. Şu'be ona, Peygamber'in {sav} nineye altıda bir verdiğini haber vermiştir. Ebû Bekir ona "Bana seninle birlikte şahitlik edecek birini getir" demiş, Muhammed b. Mesleme onunla birlikte şahitlik edince nineye altıda bir verilmesine hükmetmiştir [Ebû Dâvûd, no. 2894; lafız farkıyla]. Ömer {ra} de Ebû Mûsâ el-Eş'arî'nin izin isteme hakkındaki haberini, Ebû Saîd el-Hudrî (ö. 63-65/682-685 arasında ya da 74/693) onunla birlikte şahitlik edinceye kadar reddetmiştir [Buhârî, no. 6245; Müslim, no. 2153]. Muğîre b. Şu'be'nin cenin hakkındaki haberini[^okuma132] de Muhammed b. Mesleme onunla birlikte şahitlik edinceye kadar reddetmiştir [Müslim, no. 1683].
+
+[Ömer], Fâtıma bt. Kays'ın (ö. 50/670 civarı) haberini de kabul etmemiştir; bu haber, bâin talâkla boşanmış kadının (mebtûte) nafakasının ve mesken hakkının (süknâ) düştüğüne dairdir. [Ömer] şöyle demiştir: "Rabbimizin Kitab'ını ve Peygamberimizin sünnetini, doğru mu söyledi yalan mı söyledi bilmediğim bir kadının sözüyle bırakmayız" [Müslim, no. 1480; lafız farkıyla].[^sadakat] [Bu kimseye göre] bu illet, öteki âhâd haberlerde de [reddi] gerektirir.[^okuma134]
+
+Ebû Bekir ile Ömer {rama}, Hakem b. Ebü'l-Âs'ın (ö. 31/651 ya da 32/652) Medine'ye geri getirilmesi hususunda Osman'ın (ö. 35/656) haberini kabul etmemiş, onunla birlikte haber verecek başka birini istemişlerdir. Osman, Peygamber'in {sav} [Hakem'i] Medine'ye geri getireceğini kendisine vadettiğini söylemişti.[^hakem] Ali b. Ebû Tâlib ile Zeyd b. Sâbit de Berva' bt. Vâşık el-Eşcaiyye kıssasında Ebû Sinân el-Eşcaî'nin haberini kabul etmemişlerdir [Ebû Dâvûd, no. 2116; Ali ile Zeyd'in görüşü: Tirmizî, no. 1145].[^sinan] [Bu kimse], sahâbeden bir topluluğun kabul etmediği, bunlara benzer haberler de zikretmiştir.[^okuma133]
+
+[Bu kimse], [sahâbîlerin] bu haberleri ancak âhâd haber olduğu için reddettiklerine, haber veren iki kişi olsaydı kabul edeceklerine de istidlâl etmiştir.
+
+[Bu kimse] bu anlamda şunu da zikretmiştir: Osman, Übey b. Ka'b'ın (ö. 19/640 ya da 32/652) iki kunut sûresi hakkındaki sözünü de İbn Mes'ûd'un (ö. 32/652 ya da 33/653) Felak ve Nâs sûrelerinin (Muavvizeteyn) [mushaftan] çıkarılması hakkındaki sözünü de kabul etmemiştir.[^kunut] Ömer b. el-Hattâb da kendi kıraatine aykırı okuduğunu işittiği Hişâm b. Hakîm'in (ö. 15/636'dan sonra) kıraatini, onunla davalaşıp Peygamber'e {sav} gidinceye kadar kabul etmemiştir. Peygamber {sav} Ömer'e "Oku" buyurmuş, Ömer okuyunca "Böyle indirildi" buyurmuş; sonra Hişâm'a emretmiş, Hişâm okuyunca da "Böyle indirildi" buyurmuştur [Buhârî, no. 2419; Müslim, no. 818; bu rivayetlerde önce Hişâm okur].
+:::
+
+[^okuma132]: Neşirde "فِي الْحَبْسِ" (hapis hakkında) yazılıdır. *Bize göre* kelime "الْجَنِينِ" (cenin) olmalıdır: Ömer'in Muğîre'den şahit istediği olay cenin diyetidir [Müslim, no. 1683]. Cessâs cevabında bu olayı "خَبَرِ حُكْمِ الْجَنِينِ" (ceninin hükmüne dair haber) diye anar; neşirde onun hemen öncesinde "فِي الْجَدِّ" (dede hakkında) yazılıdır (III, 107). Tercüme "cenin" okumasına göre yapıldı.
+
+[^sadakat]: Müslim'in rivayetinde söz "bilmiyoruz, belki bellemiş ya da unutmuştur" diye geçer. "Doğru mu söyledi, yalan mı söyledi" lafzı hadisin Müslim (no. 1480), Ebû Dâvûd (no. 2291) ve Tirmizî'deki (no. 1180) rivayetlerinde yoktur; Ebû Hanîfe'nin *Müsned*'inin talâk bölümünde (no. 10) vardır.
+
+[^okuma134]: Neşirde "مُوجِبَةٌ" (gerektirir) yazılıdır, tercüme buna göredir. *Bize göre* kelime "مَوْجُودَةٌ" (vardır) da olabilir; o zaman anlam "bu illet öteki âhâd haberlerde de vardır" olur, delil değişmez. Haber bahsinin başka her yerinde "مُوجِبَة" kelimesi "فِي" ile değil "لِ" ile geçer; Cessâs, Mâlik'e cevap verirken de "وَهَذِهِ الْعِلَّةُ مَوْجُودَةٌ فِي دِيَتِهِ" (bu illet onun diyetinde de vardır) der (Cessâs, *Ahkâmü'l-Kur'ân*, I, 45).
+
+[^hakem]: Belâzürî'nin aktardığı bir rivayete göre Peygamber {sav}, Hakem ile çocuklarını Tâif'e sürmüştü. Yeğeni Osman, dönmeleri için Ebû Bekir'e, sonra Ömer'e başvurmuş, ikisi de kabul etmemiştir. Osman onları kendi halifeliğinde Medine'ye almış ve Peygamber'in {sav} izin vereceğini kendisine vadettiğini o zaman söylemiştir. Bu rivayette bu vaadin iki halifeye bildirildiği de, ikinci bir haberci istendiği de geçmez. Bk. Belâzürî, *Ensâbü'l-eşrâf*, VI, 135–136.
+
+[^sinan]: Cessâs'ın aktardığına göre Îsâ b. Ebân aynı haberin râvisini Ma'kıl b. Sinân el-Eşcaî (ö. 63/683) diye anar (III, 135); muhakkik de Ebû Sinân'ın o olduğunu söyler (III, 104, dn. 1).
+
+[^okuma133]: "(وَ)" (ve) asıl nüshada yoktur; muhakkik eklemiştir (III, 104, dn. 4).
+
+[^kunut]: Kunut sûreleri, "Allahümme innâ neste'înüke" ve "Allahümme iyyâke na'büdü" diye başlayan iki kunut duasıdır. Muhammed b. Sîrîn'in (ö. 110/729) rivayetine göre Übey, mushafına Fâtiha ve Muavvizeteyn ile birlikte bunları da yazmış, İbn Mes'ûd hiçbirini yazmamış, Osman ise bunlardan Fâtiha ile Muavvizeteyn'i yazmıştır. Rivayet, Osman'ın Übey'in sözünü geri çevirdiğini söylemez; muhakkik de böyle bir haber bulamadığını yazar (III, 104, dn. 6). Bk. Ebû Ubeyd, *Fezâilü'l-Kur'ân*, s. 318.
+
 == SON KISIM ==
 
 # Kaynakça
 
-Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur. Parantez içindeki sayı, eserin Şâmile'deki kitap numarasıdır. İzahlarda verilen cilt ve sayfa numaraları bu nüshalarda gösterildiği gibidir.
+Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parantezdeki sayı oradaki kitap numarasıdır. Cilt ve sayfa numaraları bu nüshalara göredir.
 
 ## Tercüme edilen eser {-}
 
@@ -3918,6 +3954,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 - Debûsî, *Takvîmü'l-edille fî usûli'l-fıkh* (13782).
 - Demîrî, *en-Necmü'l-vehhâc fî şerhi'l-Minhâc* (13783).
 - Ebû Ubeyd Kāsım b. Sellâm, *el-Emvâl* (12999).
+- Ebû Ubeyd Kāsım b. Sellâm, *Fezâilü'l-Kur'ân* (12524).
 - Ebû Ya'lâ el-Ferrâ, *el-Udde fî usûli'l-fıkh* (22793).
 - Ebü'l-Hüseyin el-Basrî, *el-Mu'temed fî usûli'l-fıkh* (6319).
 - Ebyârî, *et-Tahkîk ve'l-beyân fî şerhi'l-Burhân* (13791).
@@ -3967,17 +4004,18 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 
 ## Hadis ve râvi kaynakları {-}
 
-- Abd b. Humeyd, *el-Müntehab min Müsnedi Abd b. Humeyd*, Subhî es-Sâmerrâî neşri (13170).
+- Abd b. Humeyd, *el-Müntehab min Müsnedi Abd b. Humeyd*, Sâmerrâî neşri (13170).
 - Ahmed b. Hanbel, *el-Müsned*, Risâle neşri (25794).
 - Buhârî, *el-Câmiu's-sahîh*; hadis numaraları yaygın numaralandırmaya göredir.
 - Buhârî, *et-Târîhu'l-kebîr*, Mahmûd Halîl hâşiyeli neşir (12823).
 - Ebû Dâvûd, *es-Sünen*, Muhammed Muhyiddîn Abdülhamîd neşri (1726).
+- Ebû Hanîfe, *el-Müsned*, Haskefî rivayeti (29120).
 - Ebû Ya'lâ el-Mevsılî, *el-Müsned* (181).
 - Hâkim en-Nîsâbûrî, *el-Müstedrek ale's-Sahîhayn*, İlmiyye neşri (2266).
 - İbn Abdülber, *et-Temhîd li-mâ fi'l-Muvatta' mine'l-me'ânî ve'l-esânîd*, Mağrib neşri (1719).
 - İbn Adî, *el-Kâmil fî duafâi'r-ricâl* (12579).
 - İbn Hacer el-Askalânî, *Fethu'l-bârî bi-şerhi'l-Buhârî*, Selefiyye neşri (1673).
-- İbn Hacer el-Askalânî, *Nüzhetü'n-nazar fî tavzîhi Nuhbeti'l-fiker*, Nûreddin Itr neşri (1565).
+- İbn Hacer el-Askalânî, *Nüzhetü'n-nazar fî tavzîhi Nuhbeti'l-fiker*, Itr neşri (1565).
 - İbn Hibbân, *es-Sahîh*, *el-İhsân* tertibiyle (1729).
 - İbn Mâce, *es-Sünen*, Muhammed Fuâd Abdülbâkī neşri (1198).
 - Mâlik b. Enes, *el-Muvatta'*, Yahyâ rivayeti, A'zamî neşri (28107).
@@ -3988,6 +4026,7 @@ Aşağıdaki eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmu
 
 ## Tabakat ve tarih kaynakları {-}
 
+- Belâzürî, *Ensâbü'l-eşrâf*, Fikir neşri (9773).
 - Hatîb el-Bağdâdî, *Târîhu Bağdâd*, Beşşâr Avvâd Ma'rûf neşri (736).
 - İbn Abdülber, *el-İstîâb fî ma'rifeti'l-ashâb*, Türkî neşri (1499).
 - İbn Hacer el-Askalânî, *Takrîbü't-Tehzîb* (8609).
