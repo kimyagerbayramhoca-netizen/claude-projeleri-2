@@ -140,7 +140,7 @@ def sayfa_html(y, b):
     if b["boy"] == SAYFA:                                 # sayfayı doldurur, yanına yazı girmez; artan boy üste ve alta dağılır
         yuk = (y.d.icerik_yuk - 1) * MM
         bicim = f' style="box-sizing:border-box;height:{yuk:.1f}pt;margin:0;padding-top:{max(0, yuk - c["boy"] - 8 * MM) * .42:.1f}pt"'
-    return f'<figure class="harita"{bicim}>{c["html"]}{ac}</figure>'
+    return f'<figure class="harita" id="hr{b["satir"]}"{bicim}>{c["html"]}{ac}</figure>'
 
 
 # ---------- ölçme ve yerleştirme ----------
@@ -180,7 +180,7 @@ def _olc(y, istek, f):
     for sayfa in belge.pages:
         for kutu in sayfa._page_box.descendants():
             kimlik = kutu.element.get("id") if kutu.element is not None else None
-            if kimlik and kimlik.startswith("hrt") and kutu.element_tag == "div" and kimlik not in sonuc:
+            if kimlik and kimlik.startswith("hrt") and kimlik not in sonuc:
                 satirlar = [x for x in kutu.children if isinstance(x, LineBox)]
                 sonuc[kimlik] = (len(satirlar), max((x.width for x in satirlar), default=0) * PX, kutu.height * PX)
     return [sonuc[f"hrt{i}"] for i in range(len(istek))]
@@ -202,7 +202,7 @@ def _kaplar(y, dugumler):
             istek.append((s, h, en * f0))
             yer.append((i, en))
     sonuc = [[] for _ in dugumler]
-    for (i, w), (n, uzun, boy) in zip(yer, _olc(y, istek, f0) if istek else []):
+    for (i, w), (n, uzun, boy) in zip(yer, _olc(y, istek, f0)):
         sonuc[i].append((w, n, uzun / f0, boy / f0))
     for i, (n, uzun, boy) in enumerate(tek):
         if uzun / f0 <= dugumler[i][2]:
@@ -362,16 +362,46 @@ def _renk(m):
     return (m.get("vurgu_rengi") or "#1F4E5F") if str(m.get("renk", "siyah")).lower() == "renkli" else "#000"
 
 
-def notlar(k, d):
-    """Çizilen haritalarda yazısı küçük kalanlar: en uzun maddesiyle birlikte bildirilir."""
-    out = []
-    for b in k.bloklar:
-        c = b.get("cizim") if b["tur"] == "harita" else None
-        if c and c["punto"] < d.punto * EN_AZ:
-            uzun = max((duz(x, k) for x in b["ogeler"][1:]), key=len, default="")
-            punto, metin = (f"{x:.1f}".rstrip("0").rstrip(".").replace(".", ",") for x in (c["punto"], d.punto))
-            out.append(f"satır {b['satir']}: haritanın yazısı {punto} puntoya indi (metin {metin} punto). Maddeleri kısaltın ya da "
-                       f"haritayı ikiye bölün; en uzunu {len(uzun)} harf: {uzun}")
+def _sayi(x):
+    return f"{x:.1f}".rstrip("0").rstrip(".").replace(".", ",")
+
+
+def _kalan_yer(belge, b):
+    """Önündeki yazının sayfasına sığmayıp sonraki sayfanın başına geçen harita → (o sayfanın sırası, orada çizime kalan boy, mm).
+    Sayfanın başında değilse ya da sayfa bilerek değişmişse (bölüm başı, [sayfa]) → (0, 0)."""
+    def ozellik(kutu, ad):
+        return kutu.element.get(ad) if kutu.element is not None else None
+
+    kimlik = f"hr{b['satir']}"
+    i = next((i for i, s in enumerate(belge.pages) if kimlik in s.anchors), 0)
+    if not i:
+        return 0, 0
+    ust = next(x for x in belge.pages[i]._page_box.descendants() if any(ozellik(c, "id") == kimlik for c in getattr(x, "children", ())))
+    sekil, sayfa = ust.children[0], belge.pages[i - 1]._page_box
+    onceki = next((x for x in sayfa.descendants() if x.element is ust.element and x.children), None)
+    if not onceki or ozellik(sekil, "id") != kimlik or ozellik(onceki.children[-1], "class") == "sayfa-sonu":
+        return 0, 0
+    son = onceki.children[-1]
+    dipnot = sum(x.margin_height() for x in sayfa.children if type(x).__name__ == "FootnoteAreaBox")
+    yer = sayfa.content_box_y() + sayfa.height - dipnot - son.border_box_y() - son.border_height() - max(son.margin_bottom, sekil.margin_top)
+    return i, int(((yer - sekil.height) * PX + b["cizim"]["boy"]) / MM)
+
+
+def notlar(y, belge):
+    """Yazısı küçük kalan haritalar (en uzun maddesiyle) ve önünde boşluk bırakıp sonraki sayfaya geçenler (o boşluğa sığacağı boyla)."""
+    out, d = [], y.d
+    for b in (x for x in y.k.bloklar if x["tur"] == "harita"):
+        c = ciz(y, b)
+        if c["punto"] < d.punto * EN_AZ:
+            uzun = max((duz(x, y.k) for x in b["ogeler"][1:]), key=len, default="")
+            out.append(f"satır {b['satir']}: haritanın yazısı {_sayi(c['punto'])} puntoya indi (metin {_sayi(d.punto)} punto). Maddeleri "
+                       f"kısaltın ya da haritayı ikiye bölün; en uzunu {len(uzun)} harf: {uzun}")
+        sayfa, kalan = _kalan_yer(belge, b) if b["boy"] != SAYFA else (0, 0)
+        if kalan >= 40:
+            punto = ciz(y, {**b, "boy": kalan, "cizim": {}})["punto"]
+            out.append(f"satır {b['satir']}: harita PDF'in {sayfa}. sayfasının kalanına sığmadı, sonraki sayfaya geçti. " + (
+                f"Boyunu '| {kalan}mm' yazarsanız oraya sığar, yazısı {_sayi(punto)} punto olur" if punto >= d.punto * .75 else
+                f"Oraya sığması için yazısı {_sayi(punto)} puntoya inmeli: maddeleri azaltın ya da haritayı sonraki paragrafın ardına alın"))
     return out
 
 
@@ -390,8 +420,7 @@ def resim(k, yt, d, b, dpi=400):
         pdf, png = Path(td) / "h.pdf", Path(td) / "h"
         weasyprint.HTML(base_url=str(k.klasor), string=(
             f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>{css}</style></head><body>{c["html"]}</body></html>')).write_pdf(str(pdf))
-        r = subprocess.run(["pdftoppm", "-r", str(dpi), "-png", "-singlefile", *(["-gray"] if _renk(k.meta) == "#000" else []), str(pdf), str(png)],
-                           capture_output=True)
+        r = subprocess.run(["pdftoppm", "-r", str(dpi), "-png", "-singlefile", str(pdf), str(png)], capture_output=True)
         dosya = png.with_suffix(".png")
         return (dosya.read_bytes(), c["en"] / MM) if r.returncode == 0 and dosya.exists() else None
 

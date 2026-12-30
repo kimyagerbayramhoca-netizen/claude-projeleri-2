@@ -598,7 +598,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
         toplam = len(belge.pages)
     if toplam > onceki and forma > 2:
         notlar.append(f"{d.cilt['ad']}: sayfa sayısı {forma} ile tam bölünecek şekilde sona {toplam - onceki} boş sayfa eklendi.")
-    notlar.extend(haritamod.notlar(k, d))
+    notlar.extend(haritamod.notlar(y1, belge))
     cikti.parent.mkdir(parents=True, exist_ok=True)
     belge.write_pdf(str(cikti))
     if html_kaydet:

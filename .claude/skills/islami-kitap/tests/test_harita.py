@@ -4,6 +4,7 @@
 
 Çalıştırma (depo kökünden): python3 -m pytest -q .claude/skills/islami-kitap/tests/test_harita.py
 """
+import io
 import re
 import subprocess
 import sys
@@ -14,6 +15,7 @@ from pathlib import Path
 import pytest
 from docx import Document
 from docx.oxml.ns import qn
+from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from ik import denetim, epub, harita, kaynak, metin, onay, pdf, web, word  # noqa: E402
@@ -71,18 +73,23 @@ def bosluksuz(s):
 # ---------- okuma ----------
 
 def test_liste_okunur(tmp_path):
-    _, b = tek(tmp_path, """Merkez yazısı
+    k, b = tek(tmp_path, """Merkez yazısı
 iki satırda
+
 1. Birinci dal
-   - Madde
+\t- Madde
      devamı
    • Nokta imli madde
+    3) Numaralı madde
+
 2) İkinci dal
-- Numarasız dal""", "Açıklama | 7,5 cm")
+- Numarasız dal,
+ iki satırda""", "Açıklama | 7,5 cm")
+    assert not k.hatalar
     assert (b["kok"], b["aciklama"], b["boy"]) == ("Merkez yazısı iki satırda", "Açıklama", 75)
     assert [(d["no"], d["metin"], d["maddeler"]) for d in b["dallar"]] == [
-        ("1", "Birinci dal", ["Madde devamı", "Nokta imli madde"]), ("2", "İkinci dal", []), ("", "Numarasız dal", [])]
-    assert b["ogeler"] == ["Merkez yazısı iki satırda", "Birinci dal", "Madde devamı", "Nokta imli madde", "İkinci dal", "Numarasız dal"]
+        ("1", "Birinci dal", ["Madde devamı", "Nokta imli madde", "3. Numaralı madde"]), ("2", "İkinci dal", []), ("", "Numarasız dal, iki satırda", [])]
+    assert b["ogeler"] == ["Merkez yazısı iki satırda", "Birinci dal", "Madde devamı", "Nokta imli madde", "3. Numaralı madde", "İkinci dal", "Numarasız dal, iki satırda"]
 
 
 def test_merkez_yazilmazsa_bolumun_basligidir(tmp_path):
@@ -122,7 +129,7 @@ AGIR = "\n".join(f"{i}. Dalın adı {i}\n" + "\n".join(f"   - Madde {i}.{j}: bir
 ICERIKLER = {
     "olagan": HARITA.split("\n", 1)[1][:-4],
     "tek": "- Dal\n  - Madde",
-    "maddesiz": "Merkez\n- Birinci\n- İkinci\n- Üçüncü",
+    "maddesiz": "Virgüllü, uzunca bir merkez\n- Birinci\n- İkinci\n- Üçüncü",
     "arapca": "Kelâm mektepleri\n1. Mâtürîdîlik ({ar:الماتريدية})\n   - *Kitâbü't-Tevhîd*, Ebû Mansûr el-Mâtürîdî (ö. 333/944)\n   - {ar:المرجئة}\n2. Eş'arîlik",
     "uzun_kelime": "Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine\n- Afyonkarahisarlılaştıramadıklarımızdan\n  - Kısa",
     "agir": AGIR,
@@ -155,6 +162,31 @@ def test_yazilar_sigar_ve_ust_uste_binmez(tmp_path, ad, boyut):
     assert len(kutular) == 1 + len(b["dallar"])
     for (x, u, w, h), (_, sol, ust, sag, alt) in zip(kutular, [q for q in dortgen if q[0] in "kd"]):
         assert x <= sol and u <= ust + .1 and sag <= x + w and alt <= u + h + .1, "yazı kutusundan taşıyor"
+        assert abs((ust - u) - (u + h - alt)) < .15 * c["punto"], "yazı kutusunun ortasında değil"
+
+
+@pytest.mark.parametrize("ad", ["olagan", "tek", "maddesiz"])
+def test_yerlesim_dengelidir(tmp_path, ad):
+    """Harita ortalanır ve boyunu doldurur; yazılar kutularının ortasındadır; kollar merkezden dalın kenarına incelerek gider."""
+    k, b = tek(tmp_path, ICERIKLER[ad], boyut="orta")
+    c = harita.ciz(yazar(k), b)
+    f = c["punto"]
+    merkez, *dallar = [tuple(map(float, x)) for x in re.findall(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"', c["html"])]
+    cizgiler = [(float(y), float(x)) for y, x in re.findall(r"([\d.]+)H([\d.]+)", c["html"])]
+    ustler = [float(x) for x in re.findall(r"top:([\d.]+)pt", c["html"])]
+    assert merkez[0] == pytest.approx(c["en"] - max([x + w for x, _, w, _ in dallar] + [x for _, x in cizgiler]), abs=.1 * f)
+    assert min(ustler + [merkez[1]] + [d[1] for d in dallar]) < .3 * f
+    assert max([y for y, _ in cizgiler] + [y + h for _, y, _, h in [merkez, *dallar]]) == pytest.approx(c["boy"], abs=.1 * f)
+    assert merkez[1] + merkez[3] / 2 == pytest.approx(c["boy"] / 2, abs=.05 * f)
+    if len(dallar) == 1:
+        assert dallar[0][1] + dallar[0][3] / 2 == pytest.approx(c["boy"] / 2, abs=.05 * f)
+    assert 1 < (dallar[0][0] - merkez[0] - merkez[2]) / (harita.ARA_X[0] * f) < 2              # seyrek haritada kollar uzayıp gitmez
+    for (x, y, _, h), yol in zip(dallar, re.findall(r'<path d="M([^"]*)Z"', c["html"]), strict=True):
+        n = [tuple(map(float, p.split())) for p in yol.split("L")]
+        yari = len(n) // 2
+        assert ((n[yari - 1][0] + n[yari][0]) / 2, (n[yari - 1][1] + n[yari][1]) / 2) == pytest.approx((x, y + h / 2), abs=.06 * f)
+        for (a, z), kalinlik in (((n[0], n[-1]), harita.KOL[0]), ((n[yari - 1], n[yari]), harita.KOL[1])):
+            assert ((a[0] - z[0]) ** 2 + (a[1] - z[1]) ** 2) ** .5 == pytest.approx(kalinlik * f, rel=.05, abs=.02)
 
 
 def test_satirlar_anlamdan_bolunur(tmp_path):
@@ -164,12 +196,22 @@ def test_satirlar_anlamdan_bolunur(tmp_path):
 - Mukayese
   - Ayrılığın sebebi: ibadet mi, temizlik mi?
   - Kaynağı: *el-Üm* ve *el-Müdevvene*
+  - Kolları: Eserî, Eş'arî, Mâtürîdî
 - İzah
   - Âyet: yıkamak mı, namaz için yıkamak mı?
   - Ehl-i sünnetin dört mezhebine göre bu iş sahih midir""", boyut="kucuk")
     c = bosluksuz(harita.ciz(yazar(k), b)["html"])
-    for x in ("Âyet: yıkamayı emreder,<br>niyeti anmaz", "Ayrılığın sebebi:<br>ibadet mi, temizlik mi?", "Âyet: yıkamak mı,<br>namaz için yıkamak mı?"):
+    for x in ("Âyet: yıkamayı emreder,<br>niyeti anmaz", "Ayrılığın sebebi:<br>ibadet mi, temizlik mi?", "Âyet: yıkamak mı,<br>namaz için yıkamak mı?",
+              "Kolları:<br>Eserî, Eş’arî, Mâtürîdî"):
         assert x in c
+    k, b = tek(tmp_path, """Merkez
+- Dal bir
+  - Hadis: niyetsiz iş geçersiz mi, sevapsız mı?
+  - Âyet: yıkamak mı, namaz için yıkamak mı?
+- Dal iki
+- Dal üç
+  - Uzun bir madde: birinci kısmı burada, kısa""")
+    assert "Hadis: niyetsiz iş geçersiz mi, sevapsız mı?" in bosluksuz(harita.ciz(yazar(k), b)["html"])      # sütun bunun için genişlemez
 
 
 def test_bolunmeyen_ibareler(tmp_path):
@@ -179,6 +221,16 @@ def test_bolunmeyen_ibareler(tmp_path):
     for ek in ("mi?", "mu", "midir", "müdür?", "miyiz", "mıydı"):
         assert harita._yazi(y, "Sahih " + ek) == "Sahih\u00a0" + ek
     assert harita._yazi(y, "Üç mum, bir misal") == "Üç mum, bir misal"
+    assert harita._yazi(y, "Kasıt ({ar:نية})") == f"Kasıt ({y.ic('{ar:نية}')})"          # etiketin içine dokunulmaz
+
+
+def test_bos_kisimlar_yazilmaz(tmp_path):
+    """Numarasız dala daire, maddesiz dala boş liste (EPUB kabul etmez), açıklamasız haritaya boş satır konmaz."""
+    k, b = tek(tmp_path, "Merkez\n- Dal\n1. Numaralı\n   - Madde")
+    y = yazar(k)
+    assert harita.liste_html(y, b) == ('<figure class="harita"><p class="hrt-kok">Merkez</p><ul class="hrt-dallar"><li><p class="hrt-dal">Dal</p></li>'
+                                       '<li><p class="hrt-dal"><span class="hrt-no">1</span> Numaralı</p><ul><li>Madde</li></ul></li></ul></figure>')
+    assert "figcaption" not in harita.sayfa_html(y, b)
 
 
 def test_verilen_boya_yayilir(tmp_path):
@@ -188,7 +240,7 @@ def test_verilen_boya_yayilir(tmp_path):
         c = harita.ciz(yazar(k), b)
         boylar[arg] = c["boy"] / harita.MM, c["punto"]
     dogal = boylar[""][0]
-    assert 40 < dogal < 60 and 63 < boylar["| 65mm"][0] <= 65 < boylar["| sayfa"][0]    # aralar açılır
+    assert 40 < dogal < 60 and 63 < boylar["| 65mm"][0] <= 65 < boylar["| sayfa"][0] < 80   # aralar açılır, en çok üç katına
     assert boylar["| 40mm"][0] <= 40                                                    # sığmayan boyda yazı küçülür
     assert boylar[""][1] == boylar["| 65mm"][1] == boylar["| sayfa"][1] > boylar["| 40mm"][1]
 
@@ -219,10 +271,32 @@ def test_pdf(kitap):
 
 def test_kucuk_yazi_bildirilir(tmp_path):
     k, b = tek(tmp_path, AGIR)
-    notlar = [x for x in pdf.uret(k, tmp_path / "k.pdf", html_kaydet=False)["notlar"] if "harita" in x]
+    notlar = [x for x in pdf.uret(k, tmp_path / "k.pdf", html_kaydet=False)["notlar"] if "puntoya indi" in x]
     assert len(notlar) == 1 and re.match(r"satır 12: haritanın yazısı \d,\d puntoya indi \(metin 10 punto\)", notlar[0]), notlar
     assert notlar[0].endswith("Madde 1.1: birkaç kelimelik açıklama, sonra biraz daha")
     assert b["cizim"]["punto"] < 8.6
+
+
+def test_sonraki_sayfaya_gecen_harita_bildirilir(tmp_path):
+    """Önünde boşluk bırakıp sonraki sayfaya geçen haritaya oraya sığacağı boy önerilir; o boy yazılınca harita gerçekten oraya çizilir.
+    Yazı çok küçülecekse başka çare söylenir. Sayfası bilerek değişen harita bildirilmez."""
+    def ciz(aciklama, dal=5):
+        return f"::: harita {aciklama}\n" + "\n".join(f"{i}. Dal {i}\n   - Birinci\n   - İkinci\n   - Üçüncü\n   - Dördüncü" for i in range(1, dal + 1)) + "\n:::\n\n"
+
+    def diz(boy):
+        p = "Bu paragraf iki satır tutar ve sayfayı yavaş yavaş doldurur, sonra yerini kendisinden sonra gelene bırakır.\n\n"
+        k = oku(tmp_path, f"# Bölüm\n\nİlk.\n\n[sayfa]\n\n{p * 4}Sonuncu.[^a]\n\n[^a]: Dipnot.\n\n{ciz('Sığar' + boy)}[sayfa]\n\n{p * 11}{ciz('Sığmaz')}"
+                f"[sayfa]\n\n{p}[sayfa]\n\n{ciz('Ayrı')}# Yeni\n\n{ciz('Başta', 2)}[sayfa]\n\n{p}{ciz('Tek | sayfa')}", "orta")
+        assert not k.hatalar
+        notlar = [x for x in pdf.uret(k, tmp_path / "k.pdf", html_kaydet=False)["notlar"] if "sığ" in x]
+        sayfalar = subprocess.run(["pdftotext", str(tmp_path / "k.pdf"), "-"], capture_output=True, text=True, check=True).stdout.split("\f")
+        return [f"satır {b['satir']}" for b in haritalar(k)], notlar, next(x for x in sayfalar if "Sığar" in x)
+    yer, notlar, sayfa = diz("")
+    assert [x.split(":")[0] for x in notlar] == yer[:2] and "Sonuncu" not in sayfa, notlar
+    assert re.search(r"harita PDF'in 4\. sayfasının kalanına sığmadı, .* Boyunu '\| \d+mm' yazarsanız oraya sığar, yazısı (9|1\d)[,\d]* punto olur$", notlar[0]), notlar
+    assert re.search(r"Oraya sığması için yazısı [1-7][,\d]* puntoya inmeli", notlar[1]), notlar
+    yer, notlar, sayfa = diz(" " + re.search(r"\| \d+mm", notlar[0])[0])
+    assert [x.split(":")[0] for x in notlar] == yer[1:2] and "Sonuncu" in sayfa
 
 
 def test_word(kitap, tmp_path, monkeypatch):
@@ -244,6 +318,28 @@ def test_word(kitap, tmp_path, monkeypatch):
     assert sum("haritanın resmi üretilemedi" in x for x in bilgi["notlar"]) == 2
 
 
+def test_resim_kitabin_rengindedir(tmp_path, monkeypatch):
+    """Harita siyah-beyaz kitapta renksiz, renkli kitapta vurgu rengiyle çizilir; resim çıkmazsa None döner."""
+    k, b = tek(tmp_path, ICERIKLER["tek"])
+    y = yazar(k)
+
+    def renkler():
+        b.pop("cizim", None)
+        with Image.open(io.BytesIO(harita.resim(k, y.yt, y.d, b)[0])) as i:
+            return {r for _, r in i.convert("RGB").getcolors(1 << 24)}
+    assert (0, 0, 0) in renkler() and all(max(r) == min(r) for r in renkler())
+    for calisma, dosya in ((1, b"x"), (0, None)):
+        def kos(komut, **_):
+            if dosya:
+                Path(komut[-1] + ".png").write_bytes(dosya)
+            return subprocess.CompletedProcess(komut, calisma)
+        with monkeypatch.context() as m:
+            m.setattr(harita.subprocess, "run", kos)
+            assert harita.resim(k, y.yt, y.d, b) is None
+    k.meta.update(renk="renkli", vurgu_rengi="#804000")
+    assert (0x80, 0x40, 0) in renkler()
+
+
 def test_epub_web_txt(kitap, tmp_path):
     """E-kitapta ve web'de resim yoktur, harita iç içe listedir; TXT'de girintili satırlardır."""
     k, _, _ = kitap
@@ -263,7 +359,7 @@ def test_epub_web_txt(kitap, tmp_path):
 
 
 # ---------- denetim ve onay ----------
-BOLUM = "# Konu\n\n## Mesele Nedir?\n\nMetin.\n\n## Usul\n\nMetin.\n\n%s\n\n## 1. Deliller\n\nMetin.\n\n## 2. Görüşler\n\nMetin.\n\n## 3. Mukayese\n\nMetin.\n\n::: izah Aynı Âyet\n\nMetin.\n\n:::\n\n## Özet\n\nMetin."
+BOLUM = "# Konu\n\n## Mesele Nedir?\n\nMetin.\n\n## Usul\n\nMetin.\n\n%s\n\n## 1. Deliller\n\nMetin.\n\n## 2. Görüşler\n\n### Alt başlık\n\nMetin.\n\n## 3. Mukayese\n\nMetin.\n\n::: izah Aynı Âyet\n\nMetin.\n\n:::\n\n## Özet\n\nMetin."
 
 
 @pytest.mark.parametrize("dallar, bulgular", [
@@ -274,6 +370,8 @@ BOLUM = "# Konu\n\n## Mesele Nedir?\n\nMetin.\n\n## Usul\n\nMetin.\n\n%s\n\n## 1
     (["- Deliller", "- Mukayese", "- İzah"], ["'2. Görüşler' ara başlığı yok"]),
     (["- Deliller", "- Dört görüş", "- Mukayese"], ["'Dört görüş' dalı var, bölümde bu adla ara başlık yok", "'2. Görüşler' ara başlığı yok"]),
     (["- Görüşler", "- Deliller", "- Mukayese"], ["dalların sırası bölümdeki ara başlıklarınkinden farklı"]),
+    (["- Mukayese", "- Özet"], []),                                                        # aradaki izah da
+    (["- Deliller", "- Dört görüş"], ["'Dört görüş' dalı var, bölümde bu adla ara başlık yok"]),
     (["- Sözlükte", "- Fıkıhta", "- Deliller"], []),                                       # dalları başlıklardan alınmamış harita
 ])
 def test_dallar_ara_basliklari_tutar(tmp_path, dallar, bulgular):
@@ -282,6 +380,11 @@ def test_dallar_ara_basliklari_tutar(tmp_path, dallar, bulgular):
     beklenen = [f"satır {haritalar(k)[0]['satir']}: haritada {b}" for b in bulgular]
     assert harita.denetle(k) == beklenen
     assert [b for b in denetim.denetle(k) if "harita" in b] == beklenen
+
+
+def test_dalsiz_harita_denetimi_durdurmaz(tmp_path):
+    k = oku(tmp_path, BOLUM % "::: harita\nYalnız merkez\n:::")
+    assert k.hatalar and harita.denetle(k) == []
 
 
 def test_haritadaki_degisiklik_onayi_dusurur(tmp_path):
