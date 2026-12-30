@@ -82,6 +82,7 @@ Kısım işareti yoksa her şey ana metindir.
 - Paragraflar boş satırla ayrılır; paragraf içindeki satır sonları birleştirilir.
 - Harflerinin çoğu Arapça olan satır kendiliğinden ortalı, sağdan sola Arapça paragraf olur.
 - Arapça metnin tırnağı `« »` işaretidir. Düz tırnak (`"`) Arapça satırda yanlış yana bakar; `denetle` satırını söyler.
+- Arapçada nokta, virgül, iki nokta ve soru işareti önceki kelimeye bitişik yazılır. Şâmile'den alınan metinde çoğu kez araya boşluk girer (`» .`, `) ،`), işaret satır başına düşebilir; `denetle` satırını söyler.
 - `* * *` ayraç; `[sayfa]` sayfa sonu; `[bos-sayfa]` boş sayfa; `[besmele]` ortada besmele.
 - `<!-- … -->` açıklama: basılmaz.
 
@@ -212,7 +213,7 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 | `{tereddut:not}` | Tercümanın şüphe notu: baskıda, e-kitapta ve seste **görünmez**; `tahlil` raporunda satır numarasıyla listelenir ve `denetle` sayısını söyler. Emin olunmayan her okumaya konur; uzman bakmadan kitap yayımlanmaz |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 
-Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –.
+Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –. Ara söz uzun tireyle, kelimeye bitişik yazılır (`Cevap —başarı Allah'tandır— şudur`). PDF'te tire bitişik olduğu kelimeden, Arapçada da iki çizgi arasındaki dua ya da kısa söz (`- عليه السلام -`) çizgisinden ayrılmaz; çizgi satır sonunda ya da başında yalnız kalmaz.
 
 ## 7. Liste, tablo, resim, alıntı
 

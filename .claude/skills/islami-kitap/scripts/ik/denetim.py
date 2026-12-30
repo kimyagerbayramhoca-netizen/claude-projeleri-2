@@ -34,6 +34,12 @@ def _duz_tirnak(s):
     return bool(re.search('["“”]', s) and re.search("[\u0621-\u064A]", s) and not re.search("[A-Za-zÇĞİÖŞÜçğıöşü]", s))
 
 
+def _bosluklu_nokta(s):
+    """Baştan sona Arapça satırda noktalama işaretinden önceki boşluk ("» ." gibi): işaret satır başına düşebilir."""
+    s = re.sub(r"\{[^{}]*\}", "}", re.sub(r"\[\^[^\]]*\]", "", s))
+    return bool(re.search(r"\s[.،؛:؟!](?=\s|$)", s) and re.search("[\u0621-\u064A]", s) and not re.search("[A-Za-zÇĞİÖŞÜçğıöşü]", s))
+
+
 def _kucuk(s):
     return s.translate(TR_BUYUK).lower()
 
@@ -137,6 +143,8 @@ def denetle(k):
         bozuk = [ad for ad, desen in AR_BOZUK if desen.search(s)]
         if _duz_tirnak(s):
             bozuk.append("düz tırnak (« » yazın)")
+        if _bosluklu_nokta(s):
+            bozuk.append("noktalamadan önce boşluk (bitişik yazın)")
         if bozuk:
             bulgular.append(f"satır {no}: Arapça metinde {', '.join(bozuk)}")
     # Arapça ile Türkçe arasında sayılabilen farklar (ayrıntısı ve ipuçları: tahlil komutu)
