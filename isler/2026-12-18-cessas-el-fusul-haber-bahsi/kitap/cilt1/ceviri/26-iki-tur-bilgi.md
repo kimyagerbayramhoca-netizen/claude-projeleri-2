@@ -7,7 +7,9 @@ ayet: 4:171@7-12
 
 Cevap —başarı Allah'tandır— şudur: Bu âyetlerde haber-i vâhidin kabulünü nefyeden bir şey yoktur. Şöyle ki: Bize göre haber-i vâhidin kabulüne dair hüküm, Allah Teâlâ'nın onu kabul etmeyi ve onunla hükmetmeyi gerektiren delilleri bize ikame etmesi yönünden bilinen bir hükümdür. Dolayısıyla hiç kimsenin "Haber-i vâhidle hükmetmek bilgisiz hükmetmektir; Allah hakkında haksız yere söz söylemektir" demesi câiz değildir. Bu, zanla hükmetmek de değildir; çünkü onunla hükmetmeyi gerektiren deliller bize onu kabul etmenin gerekliliğine dair bilgi hâsıl etmiştir. Öyleyse bu, bilgiyle hükmetmektir. Nitekim şahitlerin şahitliğiyle hükmetme hakkında da "Bu, bilgiyle hükmetmektir" deriz. Şahitlerin doğrusunu yalancısından ayırt edemesek de "Bu bilgisiz hükmetmektir, hakikatsiz bir zanna uymaktır" denmesi câiz değildir; zira Allah Teâlâ bize şahitliği kabul etmeyi ve onunla hükmetmeyi emretmiştir. Haber-i vâhidin kabulü de böyledir: Bu, Allah Teâlâ hakkında bildiğimiz şeyle söz söylemek ve zanla değil hakla hükmetmektir.
 
-Ayrıca bilgi iki türlüdür: Birincisi hakikat üzere olandır.
+Ayrıca bilgi iki türlüdür:
+
+Birincisi hakikat üzere olandır.
 
 Diğeri zâhirin hükmü ve galip zandır.
 

@@ -154,7 +154,7 @@ Tahlil: قلنا ("söyledik") ve أتى ("getirmek", intehâ kısaltması deği
 
 ## III, 81–92 (4. bab: sünnet, icmâ ve nazar delilleri; reddedenlerin delilleri ve cevaplar)
 - Bloklar: `ceviri/21…27`. Okuma dipnotları 37–44 (بالغداء → بالنداء; لم يرفعها → لم يدفعها; فقيها → فقها; أخبر → أخلى; المستفتي/المفتي yer değişmesi; بثبوته → بنبوته; لم يتعدد → لم يبعد; أن نقبل → أن لا نقبل; يفضي → لا يفضي).
-- Âyetler: Tevbe 9/112 (7–14); İsrâ 17/36 (1–7); Bakara 2/169 (5–11); Zuhruf 43/86 (8–13); Nisâ 4/171 (7–12); Yûnus 10/36 (6–12); Mümtehine 60/10 (12–14); Yûsuf 12/81 (6–17).
+- Âyetler: Tevbe 9/112 (7–14); İsrâ 17/36 (1–7); A'râf 7/33 (23–29); Zuhruf 43/86 (8–13); Nisâ 4/171 (7–12); Yûnus 10/36 (6–12); Mümtehine 60/10 (12–14); Yûsuf 12/81 (6–17).
 - Hadis kaynakları ikinci tahrîc tablosundan (`tahric-tablosu-2.md`, sonnet-yardimci); Müslim numaraları Şâmile'deki Türkiye baskısının (kitap 711) parantezli Fuad numaraları. Muâz'ın Yemen'e gönderilmesi hadisinde (III, 90) Buhârî ve Müslim'de bulunduğu görüldü, numarası Şâmile'de görülemedi: "[Buhârî; Müslim; numarası tespit edilemedi]". Hanzala haberi için numara yok.
 - "Eyyâm-ı teşrîk" hadisinde Cessâs'ın "وبعال" ziyadesi Müslim'de yok; atıfta belirtildi.
 - Tarziye: Arapçada Ali için "عليه السلام" var; Türkçede {as} ile verildi (metne sadakat). Ömer ve Abdurrahman b. Avf için "رضي الله عنه" → {ra}; sahâbe topluluğu için {ram}.
@@ -357,7 +357,10 @@ Kural: Şâmile basılı neşirden ayrılıyorsa Arapça baskıya göre düzelti
 | III, 67 | "فَلَا تَكْرَهُ" | "فلا **تنكره**" | "hoşnutsuzluk göstermez" değil "inkâr etmez" (okuma103) |
 | III, 69 | "عَنْ أَنْفُسِهِمْ أَنَّهُمْ" | "إنهم" | Yok |
 | III, 83 | "إنْ أَجَابُو" | "إن أجابوا" | Yok |
+| III, 89, 91, 92 | "وأن تقولوا على الله ما لا تعلمون" [البقرة: ١٦٩] | muhakkik notunda A'râf 33 | Âyetin yeri ve köşeli ayraçları değişti (okuma130) |
+| III, 89, 91 | "وَإِنَّ الظَّنَّ …" [النجم: ٢٨] | "إن الظن …", notta Yûnus 36 | Âyetin yeri değişti; anlam aynı (okuma131) |
 | III, 95 | "وَإِنْ أُمِرَ بِالْأَدَاءِ" | "**وإنما** أمر بالأداء" | "emrolunmuş olsa da" değil "ancak … diye emrolunmuştur" (okuma104) |
+| III, 98 | "بِشَقِّ" | "بسق" | Yok; muhakkik "سق: بمعنى حذف به" der (dn. 3), tercüme rivayetin bilinen lafzına göre "yarılması" kaldı (okuma129) |
 | III, 99 | "ابْنِ عَبَّاسٍ: إنَّ الْحَائِضَ" | "أن الحائض" | Yok |
 | III, 100 | "أَنَّهُمَا أَرَادُوا قَتْلَهُ" | "أنهم أرادوا قتله" | "onlar" (okuma98) |
 | III, 105 | "وَإِنَّمَا كَأَنْ يَكُونَ" | "وإنما كان يكون" | Blok 38'de işlenecek |
@@ -369,6 +372,16 @@ Noktalama ve paragraf (2026-12-29): Şâmile bazı sayfaların sonundaki noktay�
 
 III, 85'te "وإن كان ذلك كذلك." ile "فلولا أن خبر ذلك الواحد" baskıda bitişiktir, Şâmile ayrı paragrafa almıştı. Türkçesi de virgülle biten bir paragraf ile küçük harfle başlayan bir paragraf olmuştu; cümle iki dilde de birleştirildi. Baskıda önceki kısımla aynı paragraftadır; o paragraf bir sayfadan uzun olduğu için bölüm bu cümlenin başından yapıldı. III, 86'da "إلى يومنا هذا" sonundaki nokta kondu.
 
+Paragraf başları (2026-12-30): Arapçanın paragraf başları, baskının makine okumasındaki girintili satırlarla kelime kelime hizalanarak karşılaştırıldı (III, 31–102); çıkan yerlere baskının görüntüsünden bakıldı.
+
+- **Şâmile'nin bitişik yazdığı 30 yer** baskıya göre iki dilde de ayrı paragraf yapıldı: III, 31, 32, 35, 37, 44 (2), 47, 50, 51, 54, 55, 56, 59 (3), 63 (4), 64, 76, 79, 82, 86 (2), 90, 95 (4).
+- III, 95'te "وقوله تعالى: {وأشهدوا ذوي عدل منكم}" baskıda yeni paragraftır; cümle sürdüğü için bitişik bırakıldı.
+- **Şâmile'nin baskıda olmadığı hâlde açtığı paragraflar:** ikisi cümleyi böldüğü için birleştirildi (III, 83 "وبعد تقدمه الدعاء", III, 87 "ولعلمنا باختلاف الصحابة"). On yedisi cümleyi bölmüyor, iki metnin karşı karşıya durmasını kolaylaştırdığı için bırakıldı: III, 39 (وأجرى بذلك), 48 (وقد كان ابن عباس), 64 (وكذلك من اتصل به), 66 (وروي في غير هذه القصة), 69 (وقد قلنا قبل ذلك), 80 (فقال أبو بكر), 81 (فأما قبول أخبار المعاملات), 83 (وقد كان يتقدم إليهم), 85 (وإن كان ذلك كذلك), 91 (فلما اتفق المسلمون), 95 (وإذا كان الفاسق; ونقول أيضا), 97 (وعلى أن ابن عمر), 98 (روى عن النبي), 100 (فالنبي), 101 (ولو كانت الشهادات; ويلزمه أيضا).
+- **Noktalama:** III, 56'da "والخلاعة" ve III, 63'te "على وجوه" sonundaki işaretler baskıdan alındı. Noktalamadan önceki boşluklar silindi (1. ciltin Arapçasında 29, 2. ciltinkinde 62 yer). III, 47 ":." ve III, 58 ". ." baskıya göre düzeltildi; III, 44'teki ".؟؟" ve III, 51'deki "؟." baskıdaki gibi bırakıldı.
+- III, 98'de baskı "روي", Şâmile "رَوَى" yazar; anlam değişmez.
+- **Sıradaki bloklar:** baskı III, 103'te "ولم يقبل خبر فاطمة", III, 106'da "ونحن نبين مع ذلك وجه كل", III, 107'de "وفي بعض الأخبار لو لم نسمع" ve "فإن كان الصحيح خبر حمل" ile yeni paragraf açar. III, 103 "ولم يقبل علي", III, 106 "ويدل على أنها لو تعرت", "فقال بلال", "فقد قضى أبو بكر" ve III, 109 "فإن من أصلنا" baskıda bitişiktir.
+- **2. cilt:** Makine, baskının ayrı açtığı 43 paragraf başı adayı gösteriyor; görüntüden bakılmadı, bloklar kurulurken bakılacak.
+
 Tırnak (2026-12-29): Baskı Arapça metinde « » kullanır, Şâmile bunların bir kısmını düz tırnağa çevirmiştir. III, 84 ve 86'da (blok 21, 22), sıradaki bloklar için de III, 103, 107 ve 108'de baskıdaki işaretler kondu. III, 84'te baskı ikinci sözün ("وأن الملائكة غسلت حنظلة") açılış işaretini düşürmüştür, tamamlandı. 2. ciltin Arapçasında aynı kusur 55 satırdadır; bloklar kurulurken baskıya bakılarak düzeltilir.
 
 **Okuma dipnotları.** "Neşirde …" diye alıntı yapan dipnotların alıntıları baskıda arandı: okuma98 ile okuma6'daki bir hemze dışında hepsi baskıda da var, yani bozuk okumalar Şâmile'nin değil neşrin. Yalnız harekeye dayanan on dipnotta (muhber, okuma26, 36, 68, 70, 76, 78, 79, 88, 99) ifade düzeltildi.
@@ -377,13 +390,33 @@ Tırnak (2026-12-29): Baskı Arapça metinde « » kullanır, Şâmile bunların
 
 ### Muhakkik parantezleri: ek mi, düzeltme mi? (2026-12-29)
 
-Baskı, muhakkikin müdahalesini yuvarlak parantezle gösterir; ama parantez iki ayrı işi görür. Kimi asıl nüshada bulunmayan ektir ("لم ترد هذه الزيادة في الأصل"), kimi asıl nüshadaki yazılışın düzeltilmiş hâlidir ("كتبت في الأصل"). Hangisi olduğu yalnız sayfa altındaki nottan anlaşılır; Şâmile'de bu notlar yoktur. Okuma dipnotları ikisine de "muhakkik eklemesi" diyordu. Hepsi baskının görüntüsünden okunup düzeltildi:
+Baskıda yuvarlak parantez dört iş görür:
+
+1. **Ek:** asıl nüshada bulunmayan kelime ("لم ترد هذه الزيادة في الأصل").
+2. **Düzeltme:** asıl nüshadaki yazılışın düzeltilmiş ya da tahminle okunmuş hâli ("كتبت في الأصل").
+3. **Yineleme:** asıl nüshada iki kez yazılmış ibare.
+4. **Nakil:** muhakkikin kaynağını altta verdiği rivayet.
+
+Hangisi olduğu yalnız sayfa altındaki nottan anlaşılır; Şâmile'de bu notlar yoktur. Okuma dipnotları önce hepsine "muhakkik eklemesi" diyordu. III, 31–100'deki parantezlerin notları baskının görüntüsünden okundu; dipnotlar düzeltildi, eksik olanlar yazıldı:
 
 | Yer | Dipnot | Neşir | Asıl nüsha | Müdahale |
 |---|---|---|---|---|
+| III, 38 | okuma109 | "(قبل)" | yok | Ek (dn. 2) |
+| III, 40 | okuma110 | "(في)" | yok | Ek (dn. 1) |
+| III, 42 | okuma111 | "(إلا من يجوز)" | iki kez yazılı | Yineleme (dn. 6) |
+| III, 44 | okuma112 | "(قيل له)" | yok | Ek (dn. 2) |
+| III, 44–45 | okuma112 | Cebrâil ve İblîs rivayetleri | – | Nakil (III, 44, dn. 4; III, 45, dn. 2). İkincisinin açılış parantezi baskıda yoktur |
+| III, 47 | okuma114 | "(ولا يستدل)", "(لا يعرفه)" | "ولاستدل", "لم يعرف" | Düzeltme (dn. 3–4) |
+| III, 48 | okuma115 | "(في الرد)" | yok | Ek (dn. 2) |
+| III, 49 | okuma117 | "(لأن ظاهر الآية يرده)" | iki kez yazılı | Yineleme (dn. 3) |
+| III, 50 | okuma118 | "(إذا أدلى)" | muhakkik "إذ أدليين" diye okunabilir der | Tahminle okuma (dn. 1) |
+| III, 54 | okuma121 | "(قارنت أخبار)" | "مارننساجار" | Tahminle düzeltme (dn. 3) |
+| III, 56 | okuma123 | "(عن)" | yok | Ek (dn. 1); anlamı bozduğu için tercümede uyulmadı |
+| III, 56 | okuma124 | "(لو)" | yok | Ek (dn. 3) |
 | III, 57 | okuma14 | "وجريان العادة أيضا" | "وجهت" | Düzeltme (dn. 2). Dipnottaki "iki kez kullanır" sözü "de kullanır" oldu; aynı sayfadaki ilk "بجريان العادة" için not yoktur |
 | III, 58 | okuma25 | "(لا)" | yok | Ek (dn. 2) |
 | III, 59 | okuma25 | "(من أخبارهم)" | "بأخبارهم" | Düzeltme (dn. 1) |
+| III, 70 | okuma127 | "(يكون)" | yok | Ek (dn. 2) |
 | III, 75 | okuma58 | "(فلا يوجب خبرهم العلم)" | "لا يوجب خبر العلم" | Düzeltme (dn. 4) |
 | III, 78 | okuma33 | "(أمرنا بإقامتها)" | "أمرنا قامتها" | Düzeltme (dn. 2) |
 | III, 80 | okuma36 | "(مدعو من)" | yok | Ek (dn. 3) |
@@ -393,9 +426,70 @@ Baskı, muhakkikin müdahalesini yuvarlak parantezle gösterir; ama parantez iki
 | III, 93 | okuma45 | "(كل ما)" | "كلما" | Bitişik yazım ayrılmış (dn. 2) |
 | III, 96 | okuma48 | "(وأنه واجب)" | "وإن وجب" | Düzeltme (dn. 2). Asıl nüshadaki söz de anlamlıdır ("vâcip olsa da"); tercümedeki "[bununla birlikte]" bunu karşılar |
 
-Aynı sayfalarda görülen öteki nüsha notları tercümeyi etkilemez (asıl nüsha → neşir): III, 57 "مشاهدته" → "شاهدته", "بخبر" → "بخبره", "الجها" → "الجهاد", "يكون" → "كون"; III, 59 "منا"dan sonra fazladan "لأن"; III, 75 "معنية" → "مغنية"; III, 78 "تظمنه" → "تضمنه"; III, 85 "أحد" → "أخبر", "الخبر" → "بالخبر", "رد" → "أورد"; III, 86 "الخلاف" → "والخلف"; III, 87 "لتصحيح" → "تصحيح", "يتفرد" → "تفرد", "لم" → "ولو"; III, 88 "سأل" → "يسأل", "حكم" → "بحكم", "أخبر" → "أخبرا"; III, 89 "يقتضي" → "يفضي", "برواية" → "براويه", "عليه" → "على"; III, 93 "لتصداقه" → "لتصديقه", "مجردة" → "مجردا"; III, 96 "ادعيا" → "دعيا". Asıl nüshada dört âyet yanlış yazılmıştır, muhakkik düzeltmiştir (III, 75 dn. 2, III, 77 dn. 2, III, 89 dn. 4–5).
+Aynı sayfalarda görülen öteki nüsha notları tercümeyi etkilemez (asıl nüsha → neşir): III, 57 "مشاهدته" → "شاهدته", "بخبر" → "بخبره", "الجها" → "الجهاد", "يكون" → "كون"; III, 59 "منا"dan sonra fazladan "لأن"; III, 75 "معنية" → "مغنية"; III, 78 "تظمنه" → "تضمنه"; III, 85 "الخبر" → "بالخبر", "رد" → "أورد"; III, 86 "الخلاف" → "والخلف"; III, 87 "لتصحيح" → "تصحيح", "يتفرد" → "تفرد", "لم" → "ولو"; III, 88 "سأل" → "يسأل", "حكم" → "بحكم", "أخبر" → "أخبرا"; III, 89 "يقتضي" → "يفضي", "برواية" → "براويه", "عليه" → "على"; III, 93 "لتصداقه" → "لتصديقه", "مجردة" → "مجردا"; III, 96 "ادعيا" → "دعيا". Asıl nüshada dört âyet yanlış yazılmıştır, muhakkik düzeltmiştir (III, 75 dn. 2, III, 77 dn. 2, III, 89 dn. 4–5).
 
-**Yapılacak:** III, 31–100'den on dokuz sayfanın notları okundu (42, 46, 57–59, 75, 77, 78, 80, 82, 84–89, 93, 96, 100); ayrıca 101–103, 107 ve 108. Öteki sayfalar duruyor. Metindeki on üç parantezin de dipnotu henüz yok (III, 38, 40, 42, 44'te iki, 47'de iki, 48, 49, 54, 56'da iki, 70); notları okununca yazılacak. III, 88 ve 96'daki örnekler, asıl nüshadaki yazılışın tercümeye ışık tutabildiğini gösterir.
+**Kapsam (2026-12-30):** III, 31–100'ün not taşıyan bütün sayfalarının notları baskının görüntüsünden okundu (III, 35 ve 37'de not yok; III, 33–34, 60–62, 72–74 bab kapağı ya da boş sayfa). Dipnotu olmayan parantez on üç sanılıyordu, on dört çıktı; ilk listede III, 50 atlanmıştı: yedi ek, dört düzeltme ya da tahminle okuma, iki yineleme, bir nakil. Ayrıca III, 101–103, 107 ve 108'in notları okundu.
+
+### Parantez dışındaki nüsha okumaları (III, 31–100)
+
+| Yer | Dipnot | Neşir | Asıl nüsha | Ne yapıldı |
+|---|---|---|---|---|
+| III, 42 | okuma11 | "ونقلوا عنهم أن العلم" | "أن العلم"den önce fazladan "ألم" (dn. 4) | Dipnotta gösterildi; yeni cümle okuyuşunu destekler |
+| III, 45 | okuma113 | "وأن من سياسة الملك لما اختبره" | "مما سبا"; muhakkik "وليس لها معنى" der (dn. 4) | "وأن كشتاسب الملك لما اختبره" diye okundu, tercüme değişti |
+| III, 49 | okuma116 | – | "ولابن عباس مخالفة الصحابة فلم يخالف الاجماع فيه" (dn. 1) | Muhakkikin metne almadığı cümle, dipnotta anlamıyla verildi. Söz Îsâ b. Ebân'ındır; Cessâs'a mal edilmez, çünkü o III, 300'de İbn Abbâs'ın sarftaki görüşünü câiz görülmeyen muhalefete örnek sayar |
+| III, 50 | okuma118 | "إذا أدلى المخبرون به" | parantez tablosunda | Tercüme neşre göredir; "كثر" ihtimali yalnız dipnottadır |
+| III, 53 | okuma119 | "كافيا لنا" | "واوننا", noktasız (dn. 1) | "واقعا لنا" diye okundu, tercüme değişti |
+| III, 54 | okuma120 | "عند خبر هذا السامع" | "المجلس" (dn. 1) | "المخبر" diye okundu, tercüme değişti |
+| III, 55 | okuma122 | "يتعمدون لمثل هذه الأسباب", "يتعمد" | "يتعلمون هل هذه الأسباب", "يتعمل" (dn. 4–5, 7) | Tercüme neşre göredir; "يتعملون" ihtimali dipnottadır |
+| III, 65 | okuma125 | "لرجل بعينه" | "بدرحان" (dn. 2) | "بدرجات" diye okundu, tercüme değişti |
+| III, 67 | okuma126 | "مشاهدة أمر" | "مشاهدتها" (dn. 5) | Tercüme neşre göredir; asıldaki okuma dipnotta anlamıyla verildi |
+| III, 73 | okuma31 | bab başlığı | baskının kendi kapak sayfası: "الباب التاسع والأربعون في الكلام على قبول أخبار الآحاد في أمور الديانات وفيه فصل في إبطال قول من قبل خبر الاثنين ورد خبر الواحد" | Başlıktaki bab numarası baskınındır |
+| III, 85 | okuma39 | "لما أخبر" | "أحد" (dn. 1) | "أخبر" muhakkikin düzeltmesidir; tercüme "أخلى" okuyuşuyla |
+| III, 94 | okuma67 | "من أدلة ولا شرع" | "لعله" diye okunabilir (dn. 4) | Tercüme önceden de "لغة" okuyuşuylaydı; nüsha notu bunu destekler, dipnota eklendi |
+| III, 97 | okuma128 | – | "وفي الخبر وغيرهما" (dn. 4) | Muhakkikin metne almadığı ibare; "وفي الجنين وغيرهما" olmalı. III, 103 ve 107'de "cenin" yerinde yine bozuk kelime var |
+
+Tercümesi değişen yerlerin dayanakları:
+
+- **III, 45 (كشتاسب):** Serahsî aynı kıssada "أن الملك لما اختبره" der ve hükümdarı adıyla anar (*Usûl* I, 287); Cessâs da *Ahkâmü'l-Kur'ân* I, 53'te anar. Pezdevî'de aynı kıssa: *Keşfü'l-esrâr* II, 365. Tarihlerdeki yazılışlar "بشتاسب" (Taberî, *Târîh*, I, 564–565; İbnü'l-Esîr, I, 238). Türkçe yazılış: TDV İslâm Ansiklopedisi, "İsfendiyâr" maddesinde "Keyânîler hükümdarı Güştâsb" (<https://islamansiklopedisi.org.tr/isfendiyar>; maddenin kendisi açılamadı, arama özetinden).
+- **III, 53 (واقعا):** Aynı paragrafta ve III, 52'de iki yerde bilginin hâsıl olması "وقع" fiiliyle anlatılır.
+- **III, 54 (المخبر):** Cümlenin cevabında "ليس أحد من المخبرين يحدث الله عند خبره للسامع علما", III, 56'da "بإحداث العلم عند خبر هذا الواحد" denir.
+- **III, 65 (بدرجات):** Kelimenin yazılışı ("بدرحان") buna çok yakındır; "دون … بدرجات" kalıbı Halîmî'de (*el-Minhâc* I, 489) ve İbn Teymiyye'de (*Beyânu telbîsi'l-Cehmiyye* I, 435) vardır.
+- **III, 55 (يتعملون; tercüme değişmedi):** "تعمّل لكذا" bir iş için uğraşıp çabalamaktır (Lane, s. 2158; Bâkıllânî, *İ'câzü'l-Kur'ân*, s. 43 ve 107).
+
+Kesinlik ancak yazma nüshayla olur; dipnotlarda bu okumalar "Bize göre … olmalıdır" kaydıyla verildi.
+
+### "Allah hakkında bilmediğinizi söylemek" sözünün yeri
+
+Kur'ân'da "وأن تقولوا على الله ما لا تعلمون" iki yerde geçer. Bakara 2/169'da şeytanın emrettikleri, A'râf 7/33'te Allah'ın haram kıldıkları arasındadır. Şâmile her yerde Bakara'yı gösterir. Baskının muhakkiki ise III, 89, 91 ve 92'de (dn. 4) A'râf 33'ü, III, 375 (dn. 2–3), 379 (dn. 6–7) ve 386'da (dn. 4–5) Bakara 169'u gösterir. Nüshalarda söz hep "ولا تقولوا" diye yazılıdır; muhakkik bunu Kur'ân'daki lafza göre düzeltmiştir, yalnız III, 92'de düzeltme metne geçmemiştir. Cessâs III, 386'da sözü doğrudan bir yasak sayar. Cessâs'ın hangi âyeti kastettiği kesin bilinemez. **Kural: her yerde baskının notu izlenir.** 1. ciltte (III, 89, 91, 92) A'râf 7/33; 2. cilde kalan metin III, 211'de bittiği için III, 374–386 yalnız izahlarda geçer, orada Bakara 2/169 yazılır. IV, 81 için sûre adı yazılmaz; 4. cildin baskısı görülmedi.
+
+### Tercümeyi etkilemeyen notlar (III, 31–100, asıl nüsha → neşir)
+
+- III, 31 "ويكفي"den sonra fazladan "باب" (dn. 2) · III, 38 "قبلنا" → "مثلنا", "بنا" → "بها", "حقيقة" → "حقيقته"; dn. 1'de metin de not da "مبنيا" yazar (baskının dizgi hatası) · III, 39 "توهمتهم" → "توهمتم", "العصام" → "العظام", "مختلفون" → "مختلفو" · III, 40 "بغير" → "فغير", "الأمر" → "الأمور" · III, 41 "الأساعية" → "والإشاعة"
+- III, 42 "نحويق" → "نحكم" ("يوثق" ya da "نثق" da olabilir), "وجودنا" → "وجود", "وصنا" → "وصفنا" · III, 44 "للقاتلون" → "القاتلون" · III, 45 "الفا" → "إلقاء", "حيته" → "حيلته", "التدين" → "للتدين", "مقصور" → "مقصورة" · III, 46 "بالحجة", "مشاعدة", "فحونا" (dn. 1, 2, 4) · III, 47 "أشياء" → "إنشاء", "استوي" → "استواء", "صحتها" → "صحته"
+- III, 49 "نروح" → "نزول" · III, 50 "مختلقون" → "مختلفو" · III, 51 "إذ" → "إذا كانوا فساقا" · III, 52 "أو" → "لو انفرد" · III, 53 "يأمره" → "يأمرنا" · III, 54 "نصها" → "بصحتها" · III, 55 "ري" → "يرى", "إليك" → "إليه", "للسن" → "لليقين" · III, 56 "يوجده" → "يوجد"
+- III, 63 "العلم"den sonra fazladan "و" · III, 64 "ينكره" → "تنكره", "يدل" → "النكير" · III, 65 "يجرون" → "يخبرون" · III, 67 fazladan "أو يذكره" · III, 68 "الجد" → "الجدة" · III, 69 "إلا" → "لا" · III, 70 "شهادة" iki kez
+- III, 85, dn. 2 "لم ترد هذه الزيادة في الأصل" der, ama ek metinde parantezle gösterilmemiştir; işaret "حتى يتواتر الحكم"den sonradır · III, 87 "ان ارئهم" → "آرائهم", "با" → "ما" (dn. 1–2) · III, 92 "يكلف" → "نكلف", "اقتصر بنا" → "اقتصرنا", "لا" → "لم" · III, 94 "فوجب" → "موجب" · III, 97 "وغيرهم" → "وغيرهما", "بتواترهم" → "بتواتر", "عنده" → "عندهم", "روى" → "راوي" · III, 98 "فقط" → "فقد", "بالسنة" → "بالسن" · III, 99 "أن" → "أنه", "رواية" → "راوية"
+
+### Muhakkikin açıklama notlarından işe yarayanlar
+
+- III, 31, dn. 3 Ebü'l-Hüzeyl'i hadis râvisi Gâlib b. el-Hüzeyl el-Evdî sanır; bizde kelâmcı Ebü'l-Hüzeyl el-Allâf'tır (karar değişmedi). III, 32, dn. 1 Nazzâm; dn. 3 mezhepler için *et-Tebsıra* 291, Serahsî II, 105, *el-İbhâc* ve *Nihâyetü's-sûl* II, 185, *İrşâdü'l-fuhûl* 46. III, 36, dn. 1 "متشاعرين" = "عالمين ومدركين". III, 42, dn. 5 "اجتعل" ücret istemek.
+- III, 45, dn. 1 Sürâka ö. 24; dn. 2 İblîs rivayeti iki olayda anılır (hicret sırasında ve Hacerülesved yerine konurken; İbn Hişâm II, 124). III, 48, dn. 1 mesh haberi meşhurdur, Hanefîler mütevâtir yerine koyar. III, 58, dn. 1 Dırâr'a nispet edilen görüş (*İrşâdü'l-fuhûl* 48, *el-İbhâc* II, 190). III, 65, dn. 3 "belirli adam" Ali'dir.
+- III, 66, dn. 2 "صدق سعد" lafzını bulamamış; dn. 3 Übey'in cuma hadisi. III, 70, dn. 4 "hediye elçisi" için "belki Berîre". III, 71, dn. 4–5 Müslim'in Berîre hadisi ve Ebû Dâvûd "رسول الرجل إلى الرجل إذنه". III, 82, dn. 1 "وبعال" lafzını bulamamış. III, 85, dn. 5 Ali'nin yemin ettirmesi (Ebû Dâvûd, *Avnü'l-ma'bûd* IV, 383, no. 1507; İbn Mâce 193; Ahmed I, 2, 9, 10).
+- III, 89, dn. 2 *Keşf* II, 368 ve Serahsî I, 321. III, 94, dn. 2 iki râvi şartını Ebû Ali el-Cübbâî'ye nispet eder; muhatabın adı değildir (karar değişmedi). III, 95, dn. 2 tâifenin sayısı ihtilafı: Mâlik, Leys ve Şâfiî'ye göre dört, İkrime ve Atâ'ya göre iki (Mâlik'in meşhur görüşü de budur), başkalarına göre bir, üç, on.
+
+### Bağımsız denetim (2026-12-30)
+
+opus-danisman 27 yeni ya da değişen dipnotu, baskının görüntüleriyle ve Şâmile sayfalarıyla karşılaştırdı. Sayfa ve not numaralarıyla asıl nüsha yazılarının hepsi doğru çıktı; anlamı ters çeviren hata yoktu, 7 düzeltme ve 9 öneri verdi. Hepsi kaynağında yeniden doğrulanıp işlendi:
+
+- III, 50'de tercüme neşre döndürüldü ("haber verenler … ortaya koyar da"); "كثر" ihtimali yalnız dipnotta kaldı.
+- "ما لا تعلمون" sözünün yeri III, 89, 91 ve 92'de baskının notuna göre A'râf 7/33 oldu; izah 24 ve 26 buna göre düzeltildi.
+- İzah 6'daki paragrafın Serahsî atfı I, 287–288 oldu ve sebep Serahsî'nin sözüyle yazıldı. İzah 24'te Basrî'nin sözü II, 124–125'e göre düzeltildi.
+- Dipnotlarda yazma görülmüş gibi konuşan sözler yumuşatıldı ("vardı", "bozulmuş hâlidir", "açıkça okunmaz" gibi).
+- Tercüme III, 67'de değişmedi: Neşirdeki cümle anlamlıdır; asıldaki "مشاهدتها" okunursa "أمر"ın da düzeltilmesi gerekir. Öteki okuma dipnotta anlamıyla verildi.
+
+**Çıkan ders:** Nüsha notunun ne dediği aynen aktarılır, gerisi "Bize göre … olmalıdır" diye yazılır. Her nüsha notu, aynı cümledeki var olan okuma dipnotuyla karşılaştırılır (III, 85'teki "أحد" önce "etkilemez" diye geçilmişti, okuma39 ile ilgili çıktı). Âyetlerin yeri de baskının notuyla karşılaştırılır.
+
+Denetçinin kesinleştiremediği iki nokta: III, 54, dn. 1 baskıda "كتبت في «المجلس»" diye eksik dizilmiştir ("في المجلس" de olabilir); III, 107, dn. 2'deki "Cessâs bu haberi hasmının ağzından daha önce anmadı" sözü, III, 103'teki "في الحبس" cenin haberiyse isabetli değildir (blok 37 ve 40'ta bakılacak).
 
 ### III, 100–101 (blok 33)
 

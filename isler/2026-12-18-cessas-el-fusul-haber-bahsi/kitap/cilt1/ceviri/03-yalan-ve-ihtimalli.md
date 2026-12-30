@@ -9,7 +9,9 @@
 
 Zâhiren fâsık olan ve yalanla itham edilen kimsenin haberi ise kabul edilmez.
 
-Ebû Bekir dedi ki: Îsâ, haberlerin taksimini ve bunların, haber verilen şey hakkında gerektirdiği hükmü zikretmeyi kastetmiştir; doğruluğunu gösteren bir delil kendisine eşlik eden haberi [bu taksime katmamıştır]. Biz bunları bütün kısımlarını eksiksiz vererek ayrıntılı olarak açıklayacağız. Başarı Allah'tandır, deriz ki: Haberler iki çeşittir: mütevâtir ve mütevâtir olmayan.
+Ebû Bekir dedi ki: Îsâ, haberlerin taksimini ve bunların, haber verilen şey hakkında gerektirdiği hükmü zikretmeyi kastetmiştir; doğruluğunu gösteren bir delil kendisine eşlik eden haberi [bu taksime katmamıştır]. Biz bunları bütün kısımlarını eksiksiz vererek ayrıntılı olarak açıklayacağız. Başarı Allah'tandır, deriz ki:
+
+Haberler iki çeşittir: mütevâtir ve mütevâtir olmayan.
 
 Mütevâtir, sayısının çokluğu sebebiyle, kendileri gibi vasıfta olanların âdet gereği aslı olmayan bir haberi uydurma üzerinde tesadüfen birleşmesi de önceden anlaşması da mümkün olmayan bir topluluğun naklettiği haberdir; bunu ileride açıklayacağız.
 

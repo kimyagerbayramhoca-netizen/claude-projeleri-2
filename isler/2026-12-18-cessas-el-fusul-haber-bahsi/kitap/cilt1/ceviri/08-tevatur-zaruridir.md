@@ -15,7 +15,9 @@ Diğer yön: Eğer bu hususta çokluğun hükmü azlığın hükmü gibi olsayd�
 
 Ebû Bekir dedi ki: İnsanlardan, zikrettiğimiz mütevâtir haberlerin doğruluğuna dair bilginin zarûrî bilgi olmayıp kesbî olduğunu söyleyenler vardır.
 
-Daha önce vasfettiğimiz haberlerle [elde edilen] bilginin zarûrî olduğunun delili, temyiz gücü olanla çocuklar ve benzerleri gibi temyiz gücü olmayanın bu bilgide aynı durumda olmasıdır. Çünkü biz kendimizden biliyoruz ki çocukluk hâlimizde dedelerimizin ve atalarımızın varlığını şimdi bildiğimiz gibi biliyorduk. Ayrıca bu bilgi kesbî olsaydı, bazılarımızın onu kazanmaması ve ona istidlâl etmemesi, dolayısıyla onun doğruluğunu bilmemesi mümkün olurdu. Çünkü bilinme yolu istidlâl olan şeyi istidlâl etmeyen kimse bilmez.
+Daha önce vasfettiğimiz haberlerle [elde edilen] bilginin zarûrî olduğunun delili, temyiz gücü olanla çocuklar ve benzerleri gibi temyiz gücü olmayanın bu bilgide aynı durumda olmasıdır. Çünkü biz kendimizden biliyoruz ki çocukluk hâlimizde dedelerimizin ve atalarımızın varlığını şimdi bildiğimiz gibi biliyorduk.
+
+Ayrıca bu bilgi kesbî olsaydı, bazılarımızın onu kazanmaması ve ona istidlâl etmemesi, dolayısıyla onun doğruluğunu bilmemesi mümkün olurdu. Çünkü bilinme yolu istidlâl olan şeyi istidlâl etmeyen kimse bilmez.
 
 Ayrıca ona dair bilgi kesbî olsaydı, bu haberler işitildiği hâlde diğer kesbî bilgilerde olduğu gibi onda ihtilaf meydana gelmesi ve şüphe bulunması mümkün olurdu. Bu bâtıl olunca ve zikrettiğimiz şeylerin bir kısmını inkâr eden, duyusuyla algıladığı şeylerin bir kısmını inkâr eden gibi olunca, vasfettiğimiz şeylere dair bilginin zarûrî olduğunu anladık.
 

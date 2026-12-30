@@ -9,17 +9,27 @@ Diğeri: Haber verdiği şeyin doğruluğuna dair bilgi gerektirmez. Bu da iki k
 
 Birincisi: Amel gerektirir.[^okuma27]
 
-Diğeri: Onu gerektirmez. Sonra amel gerektiren kısım çeşitli vecihler üzeredir. Bunlardan biri, ileride inşallah zikredeceğimiz şartlar üzere geldiğinde, âdil kişinin haber-i vâhidinin kabul edildiği kısımdır. Bir başkası, belli bir sayının şart koşulduğu kısımdır; bu, iki şahittir ve bunda şahidin adaleti de dikkate alınır.
+Diğeri: Onu gerektirmez. Sonra amel gerektiren kısım çeşitli vecihler üzeredir.
 
-Bir başkası, sayının da adaletin de dikkate alınmadığı kısımdır; muâmelâta dair haberler gibi. Bunlarda bazı vecihlerde fâsığın, kâfirin, kölenin ve çocuğun haberi kabul edilir. Muâmelât haberlerinden, şahitliğin iki vasfından birinin, yani adaletin ya da sayının şart koşulduğu da vardır. Bunun vecihlerini açıklamamıza gerek yoktur; çünkü bunlar usûl-i fıkıhtan değildir.
+Bunlardan biri, ileride inşallah zikredeceğimiz şartlar üzere geldiğinde, âdil kişinin haber-i vâhidinin kabul edildiği kısımdır.
 
-Deriz ki: Kendilerine eşlik eden ve doğruluklarını gerektiren delil sebebiyle bilgi gerektiren âhâd haberler çeşitli vecihler üzeredir. Bunlardan biri, Peygamber'in {sav} kendi nübüvvetinin doğruluğuna ve Allah Teâlâ'nın kendisine vahyettiği şeylere dair haberleridir. Onun doğruluğuna güvenilir deliller (şevâhid) ve beşerin gücü dâhilinde olmayan mûcize alâmetler şahitlik etmiş, böylece bize onun {sav} haberinin doğruluğunun bilgisini gerektirmiştir. Bu bilgi, nazar ve istidlâlden hâsıl olan kesbî bir bilgidir; zarûrî bilgi değildir.
+Bir başkası, belli bir sayının şart koşulduğu kısımdır; bu, iki şahittir ve bunda şahidin adaleti de dikkate alınır.
+
+Bir başkası, sayının da adaletin de dikkate alınmadığı kısımdır; muâmelâta dair haberler gibi. Bunlarda bazı vecihlerde fâsığın, kâfirin, kölenin ve çocuğun haberi kabul edilir.
+
+Muâmelât haberlerinden, şahitliğin iki vasfından birinin, yani adaletin ya da sayının şart koşulduğu da vardır. Bunun vecihlerini açıklamamıza gerek yoktur; çünkü bunlar usûl-i fıkıhtan değildir.
+
+Deriz ki: Kendilerine eşlik eden ve doğruluklarını gerektiren delil sebebiyle bilgi gerektiren âhâd haberler çeşitli vecihler üzeredir.
+
+Bunlardan biri, Peygamber'in {sav} kendi nübüvvetinin doğruluğuna ve Allah Teâlâ'nın kendisine vahyettiği şeylere dair haberleridir. Onun doğruluğuna güvenilir deliller (şevâhid) ve beşerin gücü dâhilinde olmayan mûcize alâmetler şahitlik etmiş, böylece bize onun {sav} haberinin doğruluğunun bilgisini gerektirmiştir. Bu bilgi, nazar ve istidlâlden hâsıl olan kesbî bir bilgidir; zarûrî bilgi değildir.
 
 Görmez misin ki nazar ve istidlâl etmeyen kimse bunun doğruluğunu bilmemiştir. Eğer bu zarûrî bilgi olsaydı, onun haberini işitenler, haber verdiği şeyin bilgisinin hâsıl olmasında eşit olurlardı. Hâlbuki Peygamber'in {sav} zamanında bulunan kâfirlerin, onun haberini işitmelerine, alâmetlerini ve mûcizelerini görmelerine rağmen bunu bilmediklerini biliyoruz.
 
 Bunun haberi onu görmüş olanlardan tevâtür yoluyla kendisine ulaşan kimse de böyledir; üzerinde istidlâl etmeyen, doğruluğunu bilmemiştir.
 
-İstidlâlle doğruluğunu bildiğimiz âhâd haberlerden biri de şudur: Biri Peygamber'in {sav} huzurunda bir şey haber verir, Peygamber {sav} de onu bu hususta tasdik eder. Onun bu kimseyi tasdik etmesi, onu bizzat kendisinin haber vermesi yerine geçer. Peygamber'in {sav} söylediği şeyin hak ve doğru olduğu ise açık delillerle sabit olmuştur. Aynı şekilde Kur'ân'ın onu tasdik ederek indiği ya da Müslümanların doğruluğu üzerinde icmâ ettiği bir haber verenin haberi de böyledir.
+İstidlâlle doğruluğunu bildiğimiz âhâd haberlerden biri de şudur: Biri Peygamber'in {sav} huzurunda bir şey haber verir, Peygamber {sav} de onu bu hususta tasdik eder. Onun bu kimseyi tasdik etmesi, onu bizzat kendisinin haber vermesi yerine geçer. Peygamber'in {sav} söylediği şeyin hak ve doğru olduğu ise açık delillerle sabit olmuştur.
+
+Aynı şekilde Kur'ân'ın onu tasdik ederek indiği ya da Müslümanların doğruluğu üzerinde icmâ ettiği bir haber verenin haberi de böyledir.
 
 Bütün bunların doğruluğunu istidlâlle biliriz. Bu deliller, Peygamber'in {sav} doğruluğuna, Kur'ân'ın Allah katından olduğuna ve ümmetin icmâının hak olduğuna delâlet eden delillerdir.
 

@@ -5,7 +5,7 @@ Muhatap geri çekilmez, yeni bir ayrım getirir: Şahitlik ve muâmelât haberle
 ### Akış
 1. **İtiraz:** Şahitlikte ve ikrarda bizden istenen, bunların yapıldığını bilmek ve onlarla hüküm vermektir. İkrar edilen şeyin aslını, şahitlik edilen hakkın gerçeğini bilmemiz istenmez.
 2. **Mümtehine âyeti de böyledir:** Kadınlarda imanın göründüğünü bilmemiz istenmiştir, içlerinde sakladıklarını değil [Mümtehine 60/10].
-3. **Dinde durum başkadır:** Muhataba göre orada haber verilen şeyin kendisini bilmekle yükümlüyüz. Dayanağı, reddedenlerin okuduğu âyetlerdir [Bakara 2/169; Nisâ 4/171; Yûnus 10/36].
+3. **Dinde durum başkadır:** Muhataba göre orada haber verilen şeyin kendisini bilmekle yükümlüyüz. Dayanağı, reddedenlerin okuduğu âyetlerdir [A'râf 7/33; Nisâ 4/171; Yûnus 10/36].
 4. **Birinci cevap:** İkisi birdir. Din işlerinin bir kısmında galip zanla yetiniriz; âhâd haberle kabul ettiklerimiz de bunlardandır. Okunan âyetler buna engel değildir.
 5. **Hediye ve vekâlet haberleri:** Bunlara da din işi bağlıdır: Mubah olan yasaklanır, yasak olan mubah olur. Bu haberler kabul edildiğine göre, din işlerinin hepsinde kesin bilgi istenmemiştir.
 6. **Fetvâ ve hâkim hükmü:** Muhatabın sözü doğru olsaydı, soru soran müftînin cevabını, aleyhine hükmedilen de hâkimin ihtilaflı meseledeki hükmünü kabul edemezdi.

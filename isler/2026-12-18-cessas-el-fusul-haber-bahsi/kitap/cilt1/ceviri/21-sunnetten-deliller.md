@@ -21,10 +21,10 @@ Nidâ da böyledir: Münâdînin —ki o tek kişidir— sözüyle amel etmek l�
 
 Bunun bir başka türü de Peygamber'in {sav} dört bir yandaki hükümdarlara gönderdiği elçilerdir. O {sav} bu hükümdarlardan her birine bir elçi ve bir mektup göndermiştir. Onlara yazdığı mektuplarda tevhide davet, risâleti tasdik [daveti] ve hükümlerden bazı toplu esaslar vardı. Eğer bunları kabul etmek ve içerdikleri hükümle amel etmek onlara lâzım olmasaydı, elçileri göndermenin ve onlarla birlikte mektuplar yazmanın bir anlamı olmazdı.
 
-Biri şöyle derse: Risâleti tasdik ve tevhid, hükmü haberle ilgili olan şeyler değildir. Ona denir ki: Tevhide gelince, ona inanmak, Peygamber'in {sav} davetinden önce, ancak onu gerektiren delillerle lâzım olur.
+Biri şöyle derse: Risâleti tasdik ve tevhid, hükmü haberle ilgili olan şeyler değildir.
 
-Risâlete gelince, Peygamber'in {sav} insanları kendisini tasdike çağırdığı ve onun elinde nübüvvetinin sıhhatini gerektiren mûcizelerin zuhur ettiği haberi onlara tevâtürle ulaşmıştı. Peygamber {sav} onlara [gönderdiği] mektup ve risâlelerin içerdiği hükümler için elçileri göndermeden önce onun durumunu, neye davet ettiğini, mûcizelerini ve nübüvvetinin delillerini incelemek onlara düşüyordu.
+Ona denir ki: Tevhide gelince, ona inanmak, Peygamber'in {sav} davetinden önce, ancak onu gerektiren delillerle lâzım olur.
 
-[Elçileri,] tevhide ve risâleti tasdike daveti önceden yaptıktan sonra [göndermişti].
+Risâlete gelince, Peygamber'in {sav} insanları kendisini tasdike çağırdığı ve onun elinde nübüvvetinin sıhhatini gerektiren mûcizelerin zuhur ettiği haberi onlara tevâtürle ulaşmıştı. Peygamber {sav} onlara [gönderdiği] mektup ve risâlelerin içerdiği hükümler için elçileri göndermeden önce onun durumunu, neye davet ettiğini, mûcizelerini ve nübüvvetinin delillerini incelemek onlara düşüyordu. [Elçileri de] tevhide ve risâleti tasdike daveti önceden yaptıktan sonra [göndermişti].
 
 Görmez misin ki onlara, icabet ederlerse lehlerine şu olacağını, icabet etmezlerse aleyhlerine şu olacağını açıklamıştır. Bu, onlara şeriatları yüklenmelerine dair bir emri de içermiştir.
