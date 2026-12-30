@@ -153,6 +153,38 @@ kayitlar:
     soyleyen: Takıyyüddîn es-Sübkî
 ```
 
+**Mukabele** (`kitap.py mukabele kitap.md`). `denetle` kaydın tam olup olmadığına bakar; `mukabele` doğru olup olmadığına. Linkteki Şâmile sayfasını indirir, alıntıyı harf harf arar; yazılan cildi, sayfayı ve hadis numarasını sayfanın kendisiyle karşılaştırır. Kitapta basılan Arapça kutular, altlarında yazılan eserin ve yerin defterde kayıtlı sayfasında; satır içindeki ibareler defterin bütün sayfalarında aranır. Noktalama ve boşluk sayılmaz; hareke ancak iki tarafta da yazılıysa ve farklıysa söylenir. Defter kitabın klasöründe ya da `denetim/` altında durabilir.
+
+| İşaret | Ne demek | Ne yapılır |
+|---|---|---|
+| `✗` | Kelime ya da sayı değişmiş, düşmüş ya da eklenmiş; söz muhakkikin dipnotunda ya da bağlanmamış komşu sayfada; cilt ya da sayfa başka; kutunun altında yazılan yer sözün yeri değil; bağlantı ölü | Sayfa açılır; kayıt, gerekiyorsa kitap düzeltilir |
+| `?` | Hüküm insanındır. **Söz:** yalnız yazım, hareke ya da saygı ifadesi farkı; hemen önünde kalmış olumsuzluk, şart ya da «قيل», hemen ardında süren istisna, şart ya da kayıt (komşu sayfada olsa da); yerini göstermeyecek kadar kısa alıntı, öbür parçalardan ayrı cümlede duran iki kelimelik parça. **Yer:** okunamayan ya da alıntısı olmayan kısmı; sözün üstünde görünmeyen hadis numarası; Şâmile'dekine benzemeyen eser adı. **Kitap:** kutuda defterdekinden başka yazılan yazar, eser ya da yer; kaynakta görülmeyen satır içi ibare | Sayfası okunur: eksikse alıntı tamamlanır, bilerek öyleyse `denetim` notu yazılır |
+| `–` | Sayfa açılamadı, kaynak Şâmile'de değil ya da kutunun defterde kaydı yok | Geçti sayılmaz: yeniden denenir ya da kaynağına elle bakılır |
+
+`✗` varken ya da bir kayda bakılamamışken komut hata koduyla biter; `?` hata sayılmaz, ama okunmadan bırakılmaz.
+
+Alıntı yazarken:
+
+- Atlanan yere `…` konur. Sayfa geçişinde araya giren başlık da atlanmış sayılır.
+- Alıntı, anlamı değiştiren kelimeyi (`لا`, `إلا`, `إذا`, `حتى`) dışarıda bırakacak yerden kesilmez. Söz «قيل» ile başlıyorsa `soyleyen` yazılır.
+- Yer şu biçimlerden biriyle yazılır: `I, 12` · `I, 12–13` · `s. 45` · `nr. 4676` · `Îmân, 1 (I, 10–11)`. Başka türlü yazılan kısım sınanmaz, `?` ile sorulur.
+- Söz iki sayfaya yayılıyorsa ikisi de bağlanır, yer de ikisini söyler (`I, 12–13`). Aralığın iki ucunda da alıntının bir parçası olmalı. Başka yerdeki ikinci söz ayrı kayıttır.
+- Kitapta kutunun altına eser, defterdeki adıyla yazılır; orada anılan her yerin defterde kaydı olur.
+
+Kaydın iki alanı bu denetim içindir:
+
+```yaml
+    dizgi_hatasi: "دليل الفبوت = دليل الثبوت"   # Şâmile'deki yanlış = doğrusu; birden çoksa liste
+    denetim: "«دليل الثبوت» aynı eserde s. 663 ve 670'te geçer; basılı nüshaya bakılmadı"
+```
+
+- `dizgi_hatasi` Şâmile'nin dizgi hatası içindir. Doğrusu basılı nüshadan alınır; değişen kelime ve düzeltmenin dayanağı `denetim` notuna yazılır, basılı nüshaya bakılamadıysa bu da söylenir. Notsuz düzeltme `?` olur. Yanlış yazı bağlanan sayfalarda bir kez geçmelidir; birkaç kez geçiyorsa komşu kelimesiyle yazılır. Değişen kelimenin tek açıklaması budur: neyin değiştiği açıkça yazılmadan metin farkı kapanmaz.
+- `denetim` farkın açıklamasıdır. Not, bir `?` bulgusunu ya da cilt ve sayfa farkını ancak onu anıyorsa kapatır: kelimeyi Arapça yazar («إلا»), yer farkında Şâmile'nin gösterdiği yeri söyler (`s. 231` · `II, 45` · `II. cilt` · `nr. 8` · `Şâmile'de 231`). Başına ne olduğu yazılmamış sayı yer sayılmaz; "gözle bakıldı" yetmez. Metindeki kelime ve sayı farkını, dipnottaki sözü ve bağlanmamış sayfayı hiçbir not kapatmaz: kayıt düzeltilir. Kaynak Şâmile'de değilse bu alan zorunludur ve sözün nereden okunduğunu söyler ("Halebî neşrinin taramasından okundu, archive.org …, s. 13"). Böyle kaynağa dayanan kutu raporda ayrı sayılır: yalnız defterdeki alıntıyla karşılaştırılmıştır.
+
+Sınırı: `✓` yalnız sözün gösterilen yerde bulunduğunu söyler. Tercümeye, sözün bağlamına ve kime ait olduğuna bakmaz; defterdeki yazar adını da Şâmile'yle karşılaştırmaz. Onlar § Kaynak doğrulama'daki sorularla elle sınanır. Eser adı yalnız ipucudur: adı benzeyen başka bir eser geçebilir. Bu yüzden raporun sonundaki "Eserler" tablosu bir kez gözle okunur. İki dilli bölümlerin Arapçası bu denetimin dışındadır, `tahlil` onu `arapca-metin.md` ile karşılaştırır.
+
+Sayfalar saniyede en çok iki tane inerek `.onbellek/samile/` klasörüne konur (500 sayfa yaklaşık beş dakika; yarıda kalırsa kaldığı yerden sürer), sonraki çalıştırma ağ istemez. Bu klasör neşrin metnidir, depoya girmez. `denetle` ve `yap` Şâmile'den sayfa indirmez: henüz karşılaştırılmamış ya da uymayan alıntıyı `•` ile hatırlatır.
+
 **2. Nakil uyarısı** (aynı defterden). Alıntıda «قال، حكى، نقل، سمعت، روى، كتب إليّ» gibi bir kelime geçiyorsa söz başkasının olabilir. Bu durumda asıl söyleyen `soyleyen:` ile yazılır. Söz yazarın kendi anlatımıysa `nakil: yok` yazılır. `soyleyen` yazılmışsa o ad, atfın geçtiği paragrafta da geçmelidir; geçmiyorsa uyarı verilir: "söz yanlış kişiye nispet edilmiş olabilir". Sübkî'nin babasının mektubu, İbnü's-Salâh'ın İbn Yûnus'tan duyması ve İbn Bedrân'ın "sikât"tan nakli bu türdendi.
 
 **3. Müellife nispet taraması** (`tahlil` raporunun "İzahta müellife nispet" bölümü). Taranan cümleler:

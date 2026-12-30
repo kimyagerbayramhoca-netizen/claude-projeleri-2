@@ -43,7 +43,7 @@ Bu skill yalnız yazılanın doğru olup olmadığına bakar. Öteki skill'in bi
 
 | Skill | Emin olunmayan yer nasıl gösterilir | Skill'in kendi denetimi | Teslim notu |
 |---|---|---|---|
-| `klasik-tercume`, `islami-kitap` | Kitapta `{tereddut:…}` ya da kaynaklı dipnot, kitap dışı tek metinde "Notlar" bölümü. İzahta kaynaksız okuma "bize göre", kaynağı bulunamayan hadis "tespit edilemedi" | `kitap.py denetle` ve `tahlil`; ağır metinde ayrıca `islami-kitap/references/agir-metin.md` § Denetim ajanı istemi | Tereddüt sayısı ve uzman uyarısıyla aynı mesajda |
+| `klasik-tercume`, `islami-kitap` | Kitapta `{tereddut:…}` ya da kaynaklı dipnot, kitap dışı tek metinde "Notlar" bölümü. İzahta kaynaksız okuma "bize göre", kaynağı bulunamayan hadis "tespit edilemedi" | `kitap.py denetle` ve `tahlil`; kaynak defteri varsa `mukabele` (Arapça alıntı linkindeki sayfada aynen var mı); ağır metinde ayrıca `islami-kitap/references/agir-metin.md` § Denetim ajanı istemi | Tereddüt sayısı ve uzman uyarısıyla aynı mesajda |
 | `genis-ozet-aciklamali-metin` | Yapılan müdahale ve okunamayan yer ✎ notuyla. Emin olunmayan tercüme korunur, sohbette söylenir. Hadiste "yakın lafız" ya da "Arapça lafzı bulunamadı" | `check.py`, sonra "•" bulgularının incelenmesi | Skill'in kendi teslim özetine eklenir |
 | `pcb-tasarim` | `DOĞRULANMADI` | Skill'in kapıları (ERC, DRC, parity, audit). Hangi araçla yapıldığı yazılır: KiCad 7'de ERC `pcbkit.erc`'dir | Ayrı not yazılmaz; raporun doğrulama ve varsayım tabloları notun yerini tutar |
 | `gorsel-studyo` | Görsele işaret basılmaz; eksik bilgi sorulur ya da boş bırakılıp söylenir | Skill'in kendi denetimi ve önizlemeye bakmak | Sohbette |

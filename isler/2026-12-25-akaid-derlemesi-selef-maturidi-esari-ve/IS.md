@@ -54,7 +54,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Üretim: `python3 dizgi.py <islami-kitap>/scripts/kitap.py yap kitap.md --bicim pdf`. Yanında `ek.css`, `izahdn.py` ve `dizgi_yama.py` bulunur (hepsi Drive'daki iş klasöründe). 1. cildin kendi klasörü vardır (Drive'da `Cilt 1 - Mezhepler Tarihi`); orada `./yap.sh <ad>` dizer ve sayfaları resme çevirir. Satır sonları kötü düşen paragraf `satirdene.py` ile denenir: cümlenin birkaç yazılışı verilir, araç en az tireli ve kelime arası en dengeli olanı bulur.
 - Arapça, kaynağıyla `harfkars.py kitap.txt kaynak.txt` ile harf harf karşılaştırılır (hareke ve noktalama sayılmaz).
 - Kısa söz kutuları sayfa sonunda bölünebilir. "(ö. 37/657)", "s. 272", "Hz. Peygamber", "124. âyet", "Ehl-i sünnet"teki "Ehl-i", sayfa aralığı ("194–195"), cilt ile sayfa ("III, 527") ve "(r.anhümâ)" satır sonunda bölünmez; bunu `dizgi_yama.py` yapar. Tarih ve sayfa aralığı e-kitapta da bölünmez. Tablo hücresinde tarih bölünmez boşlukla yazılır, Lügatçe terimi `{lugat:terim\|tanım}` biçimindedir.
-- Kaynak defteri her parçadan sonra `python3 defterde.py kaynak-defteri.yaml` ile sınanır: her Arapça alıntı linkindeki Şâmile sayfasında aranır, basılı sayfa numarası da karşılaştırılır. Tek sayfayı okumak için `smsayfa.py kitap/sayfa` (ikisi de Drive'da).
+- Kaynak defteri her parçadan sonra `python3 <islami-kitap>/scripts/kitap.py mukabele kitap.md` ile sınanır: her Arapça alıntı linkindeki Şâmile sayfasında aranır, basılı sayfa numarası da karşılaştırılır. Kitapta basılan Arapça kutular ve satır içindeki ibareler de defterdeki sayfalarda aranır. `✗` ya da `–` kalmadan parça gönderilmez. `?` kalan yerin sayfası okunur; bilerek bırakılan fark, onu anan bir `denetim` notuyla (kelime Arapça, sayfa ya da cilt sayıyla), Şâmile'nin dizgi hatası `dizgi_hatasi` ile yazılır. Tek sayfayı okumak için `smsayfa.py kitap/sayfa` (Drive'da).
 - Şâmile metni dizgi hatası taşıyabilir. Kitaba giren kısa alıntıda anlamı değiştirebilecek şüpheli kelime basılı nüshanın taramasından görülmeden basılmaz; düzeltme deftere `dizgi_hatasi: "yanlış = doğru"` diye yazılır (örnek: Şehristânî, I, 13).
 - Word dosyası `python3 -I wordpunto.py cikti.docx` ile sınanır: LibreOffice geçersiz yazı boyunu göstermeden geçer, Word'de başlık bozulur.
 - Her dizgiden sonra `python3 -I kayipnot.py cikti.pdf` çalıştırılır. WeasyPrint 70 sayfa sonunda bir dipnotu hiç basmayabiliyor; `dizgi_yama.py` bunu giderir, `kayipnot.py` sınar.
@@ -205,6 +205,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-30 | 8. sayfada üç sayım tek tabloda; Eş'arî'nin on sınıfı kendi sırasıyla, yanında öbür iki kitaptaki yeri. Koyu yazı o müellifin ana fırkasıdır. Eşleştirmenin bizim olduğu, "on" deyip on bir ad saydığı ve Mâtürîdîler'in geçmediği dipnotta söylenir | Claude: sayı farkının nereden geldiği bir bakışta görünsün, kaynağın kaydı düşmesin |
 | 2026-12-30 | Üç müellifin sayım cümlesi Arapçasıyla tablonun başında durur | Claude: 10, 5 ve 4'ün doğrudan delilidir; ayrı kutu sayfaya sığmıyordu |
 | 2026-12-30 | İbn Hazm'ın Eş'arî'yi Mürcie'den sayması, Sübkî'nin itirazıyla birlikte verilir; Ebû Hanîfe'nin Mürcie'de anılması 8. bölüme kalır | Claude: tarafsızlık; ağır bir nispet açıklamasız verilmesin |
+| 2026-12-30 | Kitap bekler, önce ortak `islami-kitap` skill'i geliştirilir. Skill değişikliği kullanıcı görmeden ana dala girmez | Kullanıcı kitaba şimdilik başlanmamasını, skill'in geliştirilmesini istedi; aynı skill'i öbür kitaplar da kullanıyor |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -244,8 +245,14 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | 1. cildin 7. sayfası bitti: "Fırkaları ayıran dört ana konu" (dört satırlık tablo, üç dipnot). Kaynak defterindeki 64 kaydın hepsi kaynağıyla uyuşuyor; Şehristânî'nin iki cümlesindeki Şâmile dizgi hatası basılı neşirden düzeltildi. Denetimde Word tablosunun iki sayfaya bölündüğü görüldü, düzeltildi | ana oturum |
 | 2026-12-29 | Doğruluk kuralları bu işe uyarlandı, "Doğrulanacaklar" listesi açıldı; kitabın metnine dokunulmadı | ana oturum |
 | 2026-12-30 | 1. cildin 8. sayfası bitti: "Üç müellif, üç sayı: 10, 5, 4" (üç sütunlu, on satırlık tablo; başında üç müellifin Arapça cümlesi; üç dipnot). Üç sayım cümlesi basılı nüshaların taramasından gözle okundu, *el-Fasl*'ın IV. cüzü yalnız Şâmile'den. Kaynak defterinde 83 kayıt var, uymayan yok. Denemede art arda beş tireli satır, Word'de boş kalan sayfa ve telefonda ortalanmayan tercüme çıktı; üçü de düzeltildi. İlk yedi sayfa değişmedi | ana oturum |
+| 2026-12-30 | Kitap kullanıcının sözüyle bekletildi, ortak `islami-kitap` skill'ine kaynak denetimi (`mukabele`) eklendi. Bu kitabın defterleri onunla sınandı: 1. ciltte 83, imanda 75 kayıttan uymayan yok; Şâmile'de bulunmayan beşi taramadan okunmuştu, makine onlara bakamadı. Denetim defterde gerçek eksik buldu ve tamamlandı: imanın kutularında anılıp kaydı tutulmamış üç kaynak (Ebû Dâvûd, nr. 4682; Eş'arî, *Makālât*, s. 138; Şehristânî, I, 141), eksik kesilmiş bir Beyhakî ve bir Bağdâdî alıntısı. Kitabın metnine dokunulmadı | ana oturum |
 
 ## Sıradaki adımlar
+**Kitap kullanıcının sözüyle bekliyor:** 9. sayfaya kullanıcı söyleyince geçilir. O zamana kadar ortak `islami-kitap` skill'i geliştirilir, her turda bir parça:
+- [ ] 1 Kaynak denetimi (`kitap.py mukabele`): yazıldı ve denendi; ana dala alınması kullanıcının onayını bekliyor
+- [ ] 2 Derleme kitap usulü: konu sırası, izah biçimi, harita, sayfa sayfa çalışma; izahsız, dipnotlu kitapta da çalışan kaynak defteri
+- [ ] 3 Satır düzeni: satır sonunda bölünmeyen tarih, sayfa ve "Ehl-i"; `satirdene.py` ile `wordpunto.py`
+
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
 
 Numune konu, iman:
