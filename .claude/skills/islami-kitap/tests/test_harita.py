@@ -263,13 +263,14 @@ def test_epub_web_txt(kitap, tmp_path):
 
 
 # ---------- denetim ve onay ----------
-BOLUM = "# Konu\n\n%s\n\n## 1. Deliller\n\nMetin.\n\n## 2. Görüşler\n\nMetin.\n\n## 3. Mukayese\n\nMetin.\n\n::: izah Aynı Âyet\n\nMetin.\n\n:::\n\n## Özet\n\nMetin."
+BOLUM = "# Konu\n\n## Mesele Nedir?\n\nMetin.\n\n## Usul\n\nMetin.\n\n%s\n\n## 1. Deliller\n\nMetin.\n\n## 2. Görüşler\n\nMetin.\n\n## 3. Mukayese\n\nMetin.\n\n::: izah Aynı Âyet\n\nMetin.\n\n:::\n\n## Özet\n\nMetin."
 
 
 @pytest.mark.parametrize("dallar, bulgular", [
     (["1. Deliller", "2. Görüşler", "3. Mukayese", "- İzah"], []),
     (["- DELİLLER", "- *Görüşler*", "- Mukayese", "- Aynı Âyet"], []),
     (["- Deliller", "- Görüşler"], []),                                                    # sondaki başlıklar haritaya girmek zorunda değil
+    (["- Mesele nedir?", "- Deliller", "- Görüşler"], []),                                 # haritadan önceki 'Usul' başlığı da
     (["- Deliller", "- Mukayese", "- İzah"], ["'2. Görüşler' ara başlığı yok"]),
     (["- Deliller", "- Dört görüş", "- Mukayese"], ["'Dört görüş' dalı var, bölümde bu adla ara başlık yok", "'2. Görüşler' ara başlığı yok"]),
     (["- Görüşler", "- Deliller", "- Mukayese"], ["dalların sırası bölümdeki ara başlıklarınkinden farklı"]),

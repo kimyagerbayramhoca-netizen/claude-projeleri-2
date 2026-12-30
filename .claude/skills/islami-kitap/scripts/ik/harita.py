@@ -404,20 +404,16 @@ def _sade(s):
 
 def denetle(k):
     """Dalları bölümün ara başlıklarından alınmış haritada adı değişmiş, atlanmış ya da sırası kaymış başlık var mı? İzah da
-    dal olabilir ('İzah' ya da kendi başlığıyla)."""
+    dal olabilir ('İzah' ya da kendi başlığıyla); haritadan önceki başlık ve izah haritada bulunmak zorunda değildir."""
     from .kaynak import bolumler
     out = []
     for bol in bolumler(k):
+        basliklar = [x for x in bol["bloklar"] if x["tur"] == "izah_bas" or x["tur"] == "baslik" and x["seviye"] == 2]
+        yer = {}
+        for i, x in enumerate(basliklar):
+            for ad in ("İzah", x["baslik"]) if x["tur"] == "izah_bas" else (x["metin"],):
+                yer.setdefault(_sade(duz_baslik(ad, k)), i)
         for b in (x for x in bol["bloklar"] if x["tur"] == "harita"):
-            adlar, yer = [], {}                           # adlar: '##' başlığı, izahın yerinde None
-            for x in bol["bloklar"]:
-                if x["satir"] > b["satir"] and x["tur"] == "izah_bas":
-                    yer.setdefault("izah", len(adlar))
-                    yer.setdefault(_sade(duz_baslik(x["baslik"], k)), len(adlar))
-                    adlar.append(None)
-                elif x["satir"] > b["satir"] and x["tur"] == "baslik" and x["seviye"] == 2:
-                    adlar.append(duz_baslik(x["metin"], k))
-                    yer.setdefault(_sade(adlar[-1]), len(adlar) - 1)
             dallar = [duz(x["metin"], k) for x in b["dallar"]]
             eslesen = [yer[_sade(x)] for x in dallar if _sade(x) in yer]
             if len(eslesen) * 2 < len(dallar) or not eslesen:   # dalları başlıklardan alınmamış harita
@@ -426,5 +422,6 @@ def denetle(k):
             out += [on + f"'{x}' dalı var, bölümde bu adla ara başlık yok" for x in dallar if _sade(x) not in yer]
             if eslesen != sorted(eslesen):
                 out.append(on + "dalların sırası bölümdeki ara başlıklarınkinden farklı")
-            out += [on + f"'{adlar[i]}' ara başlığı yok" for i in range(min(eslesen), max(eslesen)) if adlar[i] and i not in eslesen]
+            out += [on + f"'{duz_baslik(x['metin'], k)}' ara başlığı yok" for i, x in enumerate(basliklar)
+                    if min(eslesen) < i < max(eslesen) and i not in eslesen and x["tur"] == "baslik" and x["satir"] > b["satir"]]
     return out
