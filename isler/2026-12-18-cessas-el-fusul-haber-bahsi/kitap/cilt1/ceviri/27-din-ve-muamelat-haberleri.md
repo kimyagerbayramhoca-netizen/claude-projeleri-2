@@ -3,13 +3,13 @@
 ayet: 60:10@12-14
 ayet: 2:169@5-11
 ayet: 4:171@7-12
-ayet: 53:28@10-16
+ayet: 10:36@6-12
 ayet: 4:171@7-12
 ayet: 2:169@5-11
 
 Biri şöyle derse: Din işlerine dair gelen âhâd haberler; şahitliklerden, ikrarlardan ve muâmelât haberlerinden farklıdır. Şöyle ki: Biz şahitlik ve ikrarda ancak ikrarın ve şahitliğin [vâki olduğunu] bilmekle ve bunlarla hükmetmekle yükümlü tutulduk; ikrarın konusu olan şeyi ve şahitliğin üzerine kâim olduğu şeyi bilmekle yükümlü tutulmadık.
 
-Allah Teâlâ'nın "Eğer onların mü'min kadınlar olduğunu bilirseniz" [Mümtehine 60/10] sözü de böyledir: Onlar hakkında, gizli olanı değil, ancak [imanın] onlarda zâhir olduğunu bilmekle yükümlü tutulduk. Bu ise dindeki haber-i vâhidden farklıdır; çünkü orada Allah Teâlâ'nın "[Şeytan] Allah hakkında bilmediğiniz şeyleri söylemenizi [emreder]" [Bakara 2/169], "Allah hakkında haktan başkasını söylemeyin" [Nisâ 4/171] ve "Zan ise haktan hiçbir şey ifade etmez" [Necm 53/28] sözleri gereğince, haber verilen şeyi bilmekle yükümlü tutulduk.
+Allah Teâlâ'nın "Eğer onların mü'min kadınlar olduğunu bilirseniz" [Mümtehine 60/10] sözü de böyledir: Onlar hakkında, gizli olanı değil, ancak [imanın] onlarda zâhir olduğunu bilmekle yükümlü tutulduk. Bu ise dindeki haber-i vâhidden farklıdır; çünkü orada Allah Teâlâ'nın "[Şeytan] Allah hakkında bilmediğiniz şeyleri söylemenizi [emreder]" [Bakara 2/169], "Allah hakkında haktan başkasını söylemeyin" [Nisâ 4/171] ve "Şüphesiz zan, haktan hiçbir şey ifade etmez" [Yûnus 10/36] sözleri gereğince, haber verilen şeyi bilmekle yükümlü tutulduk.
 
 Denir ki: Buna cevap iki yöndendir:
 

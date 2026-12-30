@@ -6,7 +6,7 @@ Cessâs kendi delillerini tamamladı. Şimdi sözü, haber-i vâhidi kabul etmey
 1. **Dört âyet:** Reddedenler önce, bilgi olmadan söz söylemeyi yasaklayan dört âyeti sıralar [İsrâ 17/36; Bakara 2/169; Zuhruf 43/86; Nisâ 4/171].
 2. **Aradaki halka:** Haber-i vâhid bilgi gerektirmez.
 3. **Sonuç:** Öyleyse bu âyetlerin zâhiri, onu kabul etmeyi yasaklar.
-4. **Zan âyeti:** "Zan ise haktan hiçbir şey ifade etmez" [Necm 53/28]. Haberi kabul edenler de onu râvisi hakkındaki hüsn-i zanna bağlar. Demek ki haberin dayanağı zandır; zanla hüküm vermek ise bu âyetle yasaklanmıştır.
+4. **Zan âyeti:** "Şüphesiz zan, haktan hiçbir şey ifade etmez" [Yûnus 10/36]. Haberi kabul edenler de onu râvisi hakkındaki hüsn-i zanna bağlar. Demek ki haberin dayanağı zandır; zanla hüküm vermek ise bu âyetle yasaklanmıştır.
 5. **Kıyasın birinci biçimi:** Peygamber'in {sav} haberi bile ancak mûcizelerden ve delillerden sonra kabul edilmiştir. Ondan aşağıda olanın haberi, doğruluğunu gösteren bir delil olmadan öncelikle kabul edilmez.
 6. **Kıyasın ikinci biçimi:** Haber-i vâhid delilsiz kabul edilirse, Peygamber'den {sav} haber veren kişi ondan yüksek bir mertebeye çıkarılmış olur. Çünkü Peygamber'den {sav} delil istenmiş, ondan haber verenden istenmemiştir.
 
@@ -31,7 +31,7 @@ Son sütun, sonraki kısımlardaki cevapların özetidir (Cessâs, *el-Fusûl fi
 | Bakara 2/169 | Şeytanın emrettikleri sayılırken | "Bilmediğiniz şeyleri" |
 | Zuhruf 43/86 | Allah'tan başka yalvarılanların şefaat edemeyeceği bildirilirken | "Bilerek" |
 | Nisâ 4/171 | Ehl-i kitaba "Dininizde aşırı gitmeyin" denirken | "Haktan başkasını" |
-| Necm 53/28 | Meleklere dişi adları verenler kınanırken | "Zan" |
+| Yûnus 10/36 | Allah'a ortak koşulanların hakka iletemeyeceği bildirilirken | "Zan" |
 
 Reddedenler âyetlerin bağlamına değil, bu genel sözlere bakar. Cessâs da onlara "Bu âyetler başka konudadır" demeyecek, sözlerin kendisi üzerinden cevap verecektir.
 
@@ -48,7 +48,7 @@ Reddedenler âyetlerin bağlamına değil, bu genel sözlere bakar. Cessâs da o
 
 **Reddetmek de bir hükümdür.** Şîrâzî delili sahibine çevirir: Haber-i vâhidle amel etmek bilgisiz amel ise, onu reddetmek de bilgisiz ameldir; öyleyse reddedilmemesi gerekir (Şîrâzî, *et-Tebsıra*, s. 309). Gazâlî'nin ilk cevabı da budur: Haber-i vâhidi inkâr edenlerin elinde kesin bir delil yoktur, yanılmış olabilirler; demek ki onlar da bilgisiz hüküm vermiştir (Gazâlî, *el-Mustasfâ*, s. 123). Cessâs bu ilkeyi başka bir bahiste genel olarak kurar. "Böyle bir hüküm yoktur" diyen de "vardır" diyen gibi delil getirmek zorundadır. Çünkü İsrâ âyeti, bir şeyi ispat etmekle onu reddetmek arasında ayrım yapmamıştır (Cessâs, *el-Fusûl fi'l-usûl*, III, 387–388).
 
-**Zan âyeti kimi kınıyor?** Metinde âyetin yalnız son cümlesi okunur. Basrî ise ondan önceki cümleye dikkat çeker: "Onlar ancak zanna uyuyorlar." Kınanan, elinde zandan başka hiçbir şey olmayan kimsedir. Zan bulunduğunda bir delile uyan kişi buna girmez (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 125). Haberle amel eden de böyledir: Râvinin doğru söylediğini zanneder, ama uyduğu şey bu zan değil, haber-i vâhide uymayı gerektiren kesin delildir (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 124).
+**Zan âyeti kimi kınıyor?** Metinde âyetin yalnız bir cümlesi okunur. Ondan önce "Onların çoğu ancak zanna uyar" denmiştir [Yûnus 10/36]. Basrî, aynı sözün geçtiği Necm âyetinde bu önceki cümleye dikkat çeker: "Onlar ancak zanna uyuyorlar" [Necm 53/28]. Kınanan, elinde zandan başka hiçbir şey olmayan kimsedir. Zan bulunduğunda bir delile uyan kişi buna girmez (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 125). Haberle amel eden de böyledir: Râvinin doğru söylediğini zanneder, ama uyduğu şey bu zan değil, haber-i vâhide uymayı gerektiren kesin delildir (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 124).
 
 **Peygamber'in haberi de bir kişinin haberiydi.** Kıyasın çıkış noktası da Cessâs'a yabancı değildir. Önceki babın başında, yanındaki delil sebebiyle bilgi gerektiren âhâd haberlerin ilk örneği olarak Peygamber'in {sav} nübüvvetine ve vahye dair haberini saymıştı. Onun doğruluğuna, insan gücünün yetmediği mûcizeler şahitlik etmiştir. Haberi işiten ve mûcizeleri gören kâfirler bile, delil üzerinde düşünmedikleri için bunu bilememişlerdir (Cessâs, *el-Fusûl fi'l-usûl*, III, 63–64). Reddedenler bu noktadan ilerler: Tek kişinin haberine değer kazandıran şey yanındaki delilse, delili olmayan haber neye dayanarak kabul edilecek? *Bize göre* kıyasın hem gücü hem zayıf yanı buradadır. Peygamber {sav} insanlardan, doğru söylediğini bilmelerini istemişti. Râvi ise böyle bir bilgi istemez; ondan beklenen, duyduğunu eksiksiz aktarmasıdır.
 
