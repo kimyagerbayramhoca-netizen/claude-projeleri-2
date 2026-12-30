@@ -183,13 +183,11 @@ def denetle(k):
 
 
 def dipnot_denetle(k, bilgi, neyin="PDF'in"):
-    """Sayfa altı dipnotların kesin hataları: metinde işareti olup kendisi basılmayan not; her bölümde 1'den başlayıp
-    atlamadan gitmeyen numara; sayfanın altından taşan not. Numarası atlamayan kayıp da (bölümün son notu) işaretinden yakalanır."""
-    bolumler = bilgi["dipnotlar"] or []
-    if k.meta.get("dipnot_numara") != "bolum":  # numara yalnız bu ayarda bölüm başında 1'e döner
-        bolumler = [{a: [x for b in bolumler for x in b[a]] for a in ("isaretler", "notlar", "tasanlar")}]
+    """Sayfa altı dipnotların kesin hataları: metinde işareti olup kendisi basılmayan not; her bölümde (ya da sayfada: künyedeki
+    dipnot_numara) 1'den başlayıp atlamadan gitmeyen numara; sayfanın altından taşan not. Numarası atlamayan kayıp da (bölümün
+    son notu) işaretinden yakalanır."""
     out = []
-    for b in bolumler:
+    for b in bilgi["dipnotlar"] or []:
         basilan = {no for no, _ in b["notlar"]}
         kayip = {no for no, _, _ in b["isaretler"]} - basilan
         out += [f"kayıp dipnot: {neyin} {s}. sayfasında {no} numaralı işaret var, notun kendisi hiçbir sayfanın altında yok: {bas}"
@@ -210,8 +208,12 @@ def pdf_denetle(yol, k, bilgi):
         out.append("dipnotlar denetlenemedi (WeasyPrint'in iç yapısı değişmiş): her işaretin notu sayfa altında mı, gözle bakın")
     kayan = [s for b in bilgi["dipnotlar"] or [] for no, s, _ in b["isaretler"] if dict(b["notlar"]).get(no, s) > s]
     if kayan:
-        yerler = ", ".join(str(s) for s in sorted(set(kayan))[:12]) + ("…" if len(set(kayan)) > 12 else "")
-        out.append(f"{len(kayan)} dipnot sayfasına sığmayıp sonraki sayfanın altına kaydı (işaretlerin PDF sayfası: {yerler})"
+        def yerler(sayfalar):
+            s = sorted(set(sayfalar))
+            return ", ".join(map(str, s[:12])) + ("…" if len(s) > 12 else "")
+        ikiz = [s for (_, s), kac in Counter(n for b in bilgi["dipnotlar"] for n in b["notlar"]).items() if kac > 1]
+        out.append(f"{len(kayan)} dipnot sayfasına sığmayıp sonraki sayfanın altına kaydı (işaretlerin PDF sayfası: {yerler(kayan)})"
+                   + (f"; altında aynı numaradan iki not bulunan sayfalar: {yerler(ikiz)}" if ikiz else "")
                    + ("" if k.meta.get("dipnot_ayni_sayfada") else "; istenmiyorsa künyeye 'dipnot_ayni_sayfada: evet'"))
     if shutil.which("pdffonts"):
         p = subprocess.run(["pdffonts", str(yol)], capture_output=True, text=True)

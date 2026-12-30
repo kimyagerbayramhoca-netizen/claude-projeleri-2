@@ -6,11 +6,13 @@ Ayna kenar boşlukları, kesim payı (bleed) ve kesim işaretleri, sağ sayfadan
 gömülü yazı tipleri, Türkçe heceleme.
 """
 import html
+import re
 from pathlib import Path
 
 from . import dipnot as dipnotmod
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
+from . import satir as satirmod
 from .duzen import Duzen
 from .satir import buyuk_harf, cozumle, tipografi, tr_sira
 from .veri import MEALLER, OKUNUS
@@ -141,8 +143,7 @@ class HtmlYazar:
         if t == "ar":
             return f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(b["metin"], self.SON_BAGLI)}</p>'
         if t == "baslik":
-            h = f"h{b['seviye']}"
-            return f'<{h} id="{b["id"]}">{self.ic(b["metin"])}</{h}>'
+            return self.baslik(b)
         if t == "liste":
             tag = "ol" if b["sirali"] else "ul"
             return f"<{tag}>" + "".join(f"<li>{self.ic(o)}</li>" for o in b["ogeler"]) + f"</{tag}>"
@@ -175,6 +176,12 @@ class HtmlYazar:
         if t == "paralel":  # tek başına (EPUB vb.): önce Arapça, altında Türkçe
             return f'<div class="paralel-tek">{paralelmod.yuz_ar(self, b)}{paralelmod.yuz_tr(self, b)}</div>'
         return ""
+
+    def baslik(self, b):
+        """Dipnotlu başlığın dipnotsuz yazısı data-ust'a konur; üst başlık ve yer imi onu basar (kitap.css), yoksa numara oraya da geçer."""
+        h, ic = f"h{b['seviye']}", self.ic(b["metin"])
+        ust = f' data-ust="{E(satirmod.duz_baslik(b["metin"], self.k))}"' if DN_SON in ic else ""
+        return f'<{h} id="{b["id"]}"{ust}>{ic}</{h}>'
 
     def karekod(self, adres, aciklama="", ortali=False):
         from . import karekod
@@ -359,8 +366,8 @@ class HtmlYazar:
         return f'<section class="icindekiler"><h1 class="ozel-baslik" id="icindekiler">İçindekiler</h1><ul>{"".join(sat)}</ul></section>'
 
     def ic_duz(self, metin):
+        metin = satirmod.dizinsiz(metin)
         # içindekilerde dipnot ve dizin işareti olmaz
-        import re
         return self.ic(re.sub(r"\[\^[^\]]+\]", "", metin).replace("{{", "").replace("}}", ""))
 
     def dizin_var(self):
@@ -434,7 +441,7 @@ class HtmlYazar:
             bb = bol["baslik"]
             if bb:
                 et = f'<p class="b-etiket">{E(tipografi(bb["etiket"]))}</p>' if bb["etiket"] else ""
-                ic.append(f'<header class="bolum-bas">{et}<h1 id="{bb["id"]}">{self.ic(bb["metin"])}</h1><p class="b-sus">۞</p></header>')
+                ic.append(f'<header class="bolum-bas">{et}{self.baslik(bb)}<p class="b-sus">۞</p></header>')
             else:
                 sinif.append("basliksiz")
             for tur, x in paralelmod.kosular(bol["bloklar"]):
@@ -466,7 +473,7 @@ class HtmlYazar:
         isaret = "marks: crop;" if (m.get("kesim_isareti") and d.tasma) else ""
         sag = "right" if m.get("bolum_sag_sayfa", True) else "page"
         dn_reset = {"bolum": "section.bolum { counter-reset: footnote; }", "sayfa": "", "surekli": ""}.get(str(m.get("dipnot_numara")), "")
-        dn_sayfa = "counter-reset: footnote;" if str(m.get("dipnot_numara")) == "sayfa" else ""
+        dn_sayfa = " footnote" if str(m.get("dipnot_numara")) == "sayfa" else ""  # dipnot.py çalıştırır
         qpc = f'@font-face {{ font-family: "QPC Hafs"; src: url("{_url(self.yt.qpc)}"); }}' if self.yt.qpc else ""
         kuran_aile = '"QPC Hafs", "Amiri Quran"' if self.yt.qpc else '"Amiri Quran"'
         sablon = (SKILL / "assets" / "kitap.css").read_text(encoding="utf-8")
@@ -474,7 +481,7 @@ class HtmlYazar:
             "GEN": f"{d.gen}mm", "YUK": f"{d.yuk}mm", "UST": f"{d.ust}mm", "ALT": f"{d.alt}mm", "IC": f"{d.ic}mm",
             "DIS": f"{d.dis}mm", "TASMA": tasma, "ISARET": isaret, "PUNTO": f"{d.punto}pt", "SATIR": str(d.satir),
             "METIN_AILE": f'"{self.yt.metin}"', "KURAN_AILE": kuran_aile, "VURGU": vurgu, "ZEMIN": zemin, "CIZGI": cizgi,
-            "UST_SOL": ust_sol, "UST_SAG": ust_sag, "SAG": sag, "DN_RESET": dn_reset, "DN_SAYFA": dn_sayfa,
+            "UST_SOL": ust_sol, "UST_SAG": ust_sag, "SAG": sag, "DN_RESET": dn_reset, "DN_SAYFA": f"counter-reset:{dn_sayfa};" if dn_sayfa else "", "DN_ILK": dn_sayfa,
             "DN_YER": "line" if m.get("dipnot_ayni_sayfada") else "auto",
             "ICERIK_YUK": f"{d.icerik_yuk - 2:.1f}mm", "BOLUM_UST": f"{d.icerik_yuk * 0.16:.1f}mm",
             "AMIRI": _url(self.yt.amiri["Regular"]), "AMIRI_B": _url(self.yt.amiri["Bold"]), "AMIRI_Q": _url(self.yt.amiri_quran),
@@ -507,12 +514,17 @@ def _sayfa_etiketleri(belge):
 def uret(k, cikti: Path, html_kaydet=True):
     uyari = dipnotmod.duzelt()
     asil = k.bloklar  # iki dilli düzen uzun çiftleri yalnız PDF için parçalara böler; öteki biçimler asıl blokları görür
+    numara = k.meta.get("dipnot_numara")
+    if uyari and numara == "sayfa":  # numarayı sayfa başında 1'e döndüren de o düzeltmedir
+        k.meta["dipnot_numara"] = "bolum"
     try:
         bilgi = _uret(k, cikti, html_kaydet)
     finally:
-        k.bloklar = asil
+        k.bloklar, k.meta["dipnot_numara"] = asil, numara
     if uyari:
         bilgi["notlar"].insert(0, uyari)
+        if numara == "sayfa":
+            bilgi["notlar"].insert(1, "künyedeki 'dipnot_numara: sayfa' bu yüzden uygulanamadı: PDF'te dipnot numarası her bölümde 1'den başlıyor")
     return bilgi
 
 
@@ -599,7 +611,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
             "dizin": y1.dizin_listesi() if y1.dizin_sayfalari else [],
             "dizin_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "dizin" in s.anchors), None),
             "lugat_sayfa": next((i + 1 for i, s in enumerate(belge.pages) if "lugatce" in s.anchors), None),
-            "dipnotlar": dipnotmod.dokum(belge)}
+            "dipnotlar": dipnotmod.dokum(belge, str(k.meta.get("dipnot_numara")))}
 
 
 def _roma(n):

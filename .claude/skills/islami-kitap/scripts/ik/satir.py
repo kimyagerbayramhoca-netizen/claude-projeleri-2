@@ -18,6 +18,16 @@ DESEN = re.compile(
     r"|\{teredd[uü]t:(?P<tereddut>[^}]*)\}"
 )
 LUGAT_RE = re.compile(r"\{lugat:([^}|]+)(?:\|([^}]*))?\}")
+DIZIN_RE = re.compile(r"\{\{([^}|]+)(?:\|[^}]+)?\}\}")
+
+
+def boru_bol(metin: str, en_cok: int = 0) -> list:
+    r"""Metni | işaretinden böler: bölüm başlığında etiket, kutuda başlık ve kaynak, tabloda hücre. Satır içi işaretin
+    içindeki | ({lugat:kelime|anlam}, {{görünen|anahtar}}) ile \| ayırıcı değildir; parçalarda \| artık | olur.
+    en_cok: en çok bu kadar yerden böler (0: sınırsız)."""
+    yalin = DESEN.sub(lambda m: " " * len(m[0]), metin)
+    yerler = [m.start() for m in re.finditer(r"\|", yalin)][:en_cok or None]
+    return [metin[a + 1:b].strip().replace("\\|", "|") for a, b in zip([-1, *yerler], [*yerler, len(metin)])]
 
 
 _TR_SIRA = str.maketrans({"ç": "c\x7f", "ğ": "g\x7f", "ı": "h\x7e", "ö": "o\x7f", "ş": "s\x7f", "ü": "u\x7f",
@@ -163,3 +173,13 @@ def duz(metin: str, kitap=None, dipnot_isareti=None) -> str:
         elif t == "dn" and dipnot_isareti:
             out.append(dipnot_isareti(p["id"]))
     return "".join(out)
+
+
+def duz_baslik(metin: str, kitap=None) -> str:
+    """Başlığın üst başlıktaki ve yer imindeki yazısı: işaretsiz ve dipnotsuz; dipnotun iki yanındaki boşluk tek kalır."""
+    return " ".join(s for s in duz(metin, kitap).split(" ") if s)
+
+
+def dizinsiz(metin: str) -> str:
+    """{{görünen}} ve {{görünen|anahtar}} → görünen; öteki işaretler durur. İçindekiler'de dizin işareti olmaz."""
+    return DIZIN_RE.sub(r"\1", metin)
