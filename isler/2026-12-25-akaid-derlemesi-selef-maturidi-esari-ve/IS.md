@@ -2,14 +2,14 @@
 baslik: Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 durum: aktif
 baslangic: 2026-12-25
-guncelleme: 2026-12-29
+guncelleme: 2026-12-30
 etiketler: kitap,akaid,tercume,belge
 ---
 
 # Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 
 ## Amaç
-Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, iki ciltlik bir kitap: birinci cilt mezhepler tarihi, ikinci cilt akaid. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk yedi sayfası hazır.**
+Akaid konularını klasik kaynaklardan Arapça metin ve tercümeyle derleyen, geniş izahlı, iki ciltlik bir kitap: birinci cilt mezhepler tarihi, ikinci cilt akaid. **Numune konu (iman) baştan sona yazıldı, 17 × 24 cm cilt boya geçti, ilk izahı eklendi. Birinci cildin ilk bölümü sayfa sayfa yazılıyor; ilk sekiz sayfası hazır.**
 
 ## Teslim edilecekler
 - [x] Şâmile'deki klasik akaid eserleri listesi (PDF, 252 kitap / 226 eser)
@@ -50,8 +50,8 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Kitap dosyaları depoya konmaz, kullanıcıya doğrudan gönderilir.
 - Bu işin kendi PR'ları (yalnız iş dosyası güncellemesi) çakışma ve hata yoksa sorulmadan birleştirilir.
 - **Bir imamın kitabı elimizdeyse görüşü oradan alınır;** başkasının nakli ikinci sırada kalır. İkisi çatışırsa ikisi de yazılır (örnek: istisnâda Sübkî ile Mâtürîdî).
-- Tabloda Arapça satırlar üst üste biniyor; Arapça ibare tabloya değil, listeye satır içi konur. Tabloda kaynağın sayımı ile bizim düzenlememiz ayrılır, bu sayfada söylenir. Word'de de tablo beş satıra kadarsa bölünmez, uzunsa sütun başlığı her sayfada yinelenir (`dizgi_yama.py`).
-- Üretim: `python3 dizgi.py <islami-kitap>/scripts/kitap.py yap kitap.md --bicim pdf`. Yanında `ek.css`, `izahdn.py` ve `dizgi_yama.py` bulunur (hepsi Drive'daki iş klasöründe). 1. cildin kendi klasörü vardır (Drive'da `Cilt 1 - Mezhepler Tarihi`); orada `./yap.sh <ad>` dizer ve sayfaları resme çevirir.
+- Tabloda Arapça satırlar üst üste biniyor; Arapça ibare tabloya değil, listeye satır içi konur. Tek istisna: müellifin kendi cümlesi, sütunun başında, adının altında durabilir (8. sayfa; ilk satırının hücreleri `{ar:` ile başlayan tabloyu `dizgi_yama.py` buna göre dizer). Tabloda kaynağın sayımı ile bizim düzenlememiz ayrılır, bu sayfada söylenir. Word'de tablo beş satıra kadarsa bölünmez; uzunsa bölünebilir, ama ilk üç ve son iki satırı ayrılmaz, sütun başlığı her sayfada yinelenir.
+- Üretim: `python3 dizgi.py <islami-kitap>/scripts/kitap.py yap kitap.md --bicim pdf`. Yanında `ek.css`, `izahdn.py` ve `dizgi_yama.py` bulunur (hepsi Drive'daki iş klasöründe). 1. cildin kendi klasörü vardır (Drive'da `Cilt 1 - Mezhepler Tarihi`); orada `./yap.sh <ad>` dizer ve sayfaları resme çevirir. Satır sonları kötü düşen paragraf `satirdene.py` ile denenir: cümlenin birkaç yazılışı verilir, araç en az tireli ve kelime arası en dengeli olanı bulur.
 - Arapça, kaynağıyla `harfkars.py kitap.txt kaynak.txt` ile harf harf karşılaştırılır (hareke ve noktalama sayılmaz).
 - Kısa söz kutuları sayfa sonunda bölünebilir. "(ö. 37/657)", "s. 272", "Hz. Peygamber", "124. âyet", "Ehl-i sünnet"teki "Ehl-i", sayfa aralığı ("194–195"), cilt ile sayfa ("III, 527") ve "(r.anhümâ)" satır sonunda bölünmez; bunu `dizgi_yama.py` yapar. Tarih ve sayfa aralığı e-kitapta da bölünmez. Tablo hücresinde tarih bölünmez boşlukla yazılır, Lügatçe terimi `{lugat:terim\|tanım}` biçimindedir.
 - Kaynak defteri her parçadan sonra `python3 defterde.py kaynak-defteri.yaml` ile sınanır: her Arapça alıntı linkindeki Şâmile sayfasında aranır, basılı sayfa numarası da karşılaştırılır. Tek sayfayı okumak için `smsayfa.py kitap/sayfa` (ikisi de Drive'da).
@@ -60,7 +60,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Her dizgiden sonra `python3 -I kayipnot.py cikti.pdf` çalıştırılır. WeasyPrint 70 sayfa sonunda bir dipnotu hiç basmayabiliyor; `dizgi_yama.py` bunu giderir, `kayipnot.py` sınar.
 - Bir söz nakille geliyorsa nakleden metinde de söylenir (örnek: Teftâzânî'nin sözü, Remlî'nin naklinden).
 - Olmayan ihtilaf varmış gibi gösterilmez (bkz. Sübkî satırı).
-- Özet cümlesinde ve tabloda kaynağın kaydı düşürülmez (şart, "umarım", "belki", "yakîn ve tasdik"). İmanın denetiminde en çok çıkan hata buydu.
+- Özet cümlesinde ve tabloda kaynağın kaydı düşürülmez (şart, "umarım", "belki", "yakîn ve tasdik"), kaynakta olmayan genelleme ("her", "bütün") eklenmez. İmanın denetiminde en çok çıkan hata buydu.
 - Her konu (1. ciltte her ara başlık) bitince metni yazmamış bir denetçi kaynaklarla karşılaştırır; bulgular kaynak sayfasından doğrulanıp işlenir, konu ondan sonra gönderilir.
 - Bir müellifin görüşü yazılmadan önce Şâmile'de olmayan ana kitabı da aranır (örnek: *el-Lüma'*).
 - Arapçadaki tazim sözü Türkçede düşmez: `تعالى` "Allah Teâlâ", `سبحانه` "Allah Sübhânehû", `عز وجل` `{cc}`.
@@ -91,7 +91,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
   - Sonda "kim, hangi soruda, nerede durur" haritası
 - **1. cilt, 1. bölümün kaynakları** (Arapça metinler Drive'da `bolum1-kaynaklar.md`, sayfa planı `bolum1-plan.md`):
   - Mezhep: Zebîdî, *Tâcü'l-arûs*, II, 450 (7030/969) · Feyyûmî, *el-Misbâh*, I, 210–211 (12145/1069) · Hattâb, *Mevâhibü'l-celîl*, I, 24 (569/23) · Hamevî, *Gamzü uyûni'l-besâir*, I, 30 (21588/22) · Karâfî, *el-İhkâm*, 192 ve 194–195 (14218/191, 193–194) · Heytemî, *Tuhfetü'l-muhtâc*, I, 38 (9059/39) · Büceyrimî, *Tuhfetü'l-habîb*, I, 51 (21599/47; izah için) · itikadda kullanımı: İbn Sîde, *el-Muhkem*, IV, 295 (9757/1916) · Lâlekâî, I, 197–198, nr. 321 (9200/349) · Sübkî, *Muîdü'n-niam*, 62 (16728/60) · bir âlim iki mezhep: Hatîb, *Târîhu Bağdâd*, XII, 414 (736/6945); tablodaki dokuz âlimin kaynakları kaynak defterinde
-  - Fırka: Râgıb, *el-Müfredât*, 632–634 (23636/614–616) · Cevherî, *es-Sıhâh*, IV, 1541–1542 (23235/3047–3050) · Taberî (Türkî neşri), XII, 83 ve V, 648, 663 (7798/8156, 3765, 3780) · İbn Fâris, *Mekāyîsü'l-luga*, IV, 493–494 (21710/2033–2034) · Zebîdî, XXVI, 290 (7030/13946) · fırkayı ne fırka yapar: Şehristânî, I, 12–13 (11812/10–11; Şâmile'deki "القاعدة" basılıda "القواعد"), Şâtıbî, III, 139–140 (36558/1103–1104), Bağdâdî, 6–7 ve 19 (6520/5–6, 18) · fıkıh ihtilafı tekfir gerektirmez: Şehristânî, II, 11–12 (11812/244–245) · sayım ölçüsü ve dört kaide: Şehristânî, I, 11–14 (11812/9–12) · karşıt ikililer ve Kaderiyye adı: I, 43 (11812/44–45) · ikililerin cevapları: I, 44–45, 85, 92–93, 114, 116, 139, 146 (11812/46–47, 96, 106–107, 130, 133, 162, 173) · İbn Hazm'ın beş fırkası ve umdeleri: *el-Fasl*, II, 88–90 (6521/245–247)
+  - Fırka: Râgıb, *el-Müfredât*, 632–634 (23636/614–616) · Cevherî, *es-Sıhâh*, IV, 1541–1542 (23235/3047–3050) · Taberî (Türkî neşri), XII, 83 ve V, 648, 663 (7798/8156, 3765, 3780) · İbn Fâris, *Mekāyîsü'l-luga*, IV, 493–494 (21710/2033–2034) · Zebîdî, XXVI, 290 (7030/13946) · fırkayı ne fırka yapar: Şehristânî, I, 12–13 (11812/10–11; Şâmile'deki "القاعدة" basılıda "القواعد"), Şâtıbî, III, 139–140 (36558/1103–1104), Bağdâdî, 6–7 ve 19 (6520/5–6, 18) · fıkıh ihtilafı tekfir gerektirmez: Şehristânî, II, 11–12 (11812/244–245) · sayım ölçüsü ve dört kaide: Şehristânî, I, 11–14 (11812/9–12) · karşıt ikililer ve Kaderiyye adı: I, 43 (11812/44–45) · ikililerin cevapları: I, 44–45, 85, 92–93, 114, 116, 139, 146 (11812/46–47, 96, 106–107, 130, 133, 162, 173) · İbn Hazm'ın beş fırkası ve umdeleri: *el-Fasl*, II, 88–90 (6521/245–247); Bekir ve İbn Küllâb: IV, 146, 157 (/593, 604) · Eş'arî'nin on sınıfı ve başlıkları: *Makālât*, 5, 283, 290 (37614) · Sübkî'nin İbn Hazm'a cevabı: *Tabakāt*, I, 90 (6739/86)
   - Ehl-i kıble: Buhârî, Salât, nr. 391 (1681/665; bâb numarası basılıdan doğrulanacak) · Tahâvî, 150 ve 152 (574/136, 138)
   - Kim ümmetten sayılır: Bağdâdî, *el-Fark*, 8–11 (6520/7–10); Ehl-i sünnet'in sekiz sınıfı 302–303 (6520/300–301; ilk üçü bu neşirde düşmüş) · Eş'arî'nin son sözü, *Siyer*, XV, 88 (10906/9359)
   - Bid'at, sünnet, cemâat: Şâtıbî, *el-İ'tisâm*, I, 47 (36558/155) ve III, 209–217 (36558/1173–1181) · İbn Receb, *Câmiu'l-ulûm*, II, 120 (4268/637)
@@ -131,7 +131,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
   - İstisnâ: Cüveynî, *el-İrşâd*, 400; Teftâzânî, *Şerhu'l-Akāid*, 102–103 ve *Şerhu'l-Makāsıd*, V, 214–216 (Şâfiî ve İbn Mes'ûd nakli 215); Kefevî'nin itirazı, *el-Külliyyât*, 216 (7037/202)
   - Deliller: Hucurât 49/14, Nahl 16/106 (Mâtürîdî 373, 375), Tevbe 9/124 (B 393), Bakara 2/143 (T 43); Cibrîl hadisi (*Risâle* 154–155), "yetmiş küsur şube" hadisi (A 301). Hadislerin kaynağı 2. parçada yazılacak
 - **Şâmile'de olmayan dört eser, archive.org taraması** (`https://archive.org/details/…`): Eş'arî, *el-Lüma'* `ar116relig07` (1955 neşri; PDF sayfası = basılı + 1) · Cüveynî, *el-İrşâd* `al-irshad_ila_qawati_al-adilla` (Hâncî 1950, `AIIQAFUI_01.pdf`; PDF = basılı) · Teftâzânî, *Şerhu'l-Akāid* `sharh_nassafia` (PDF = basılı + 1) · Teftâzânî, *Şerhu'l-Makāsıd* `24092023190512` (beş cilt, "Taftazani (5)": PDF = basılı − 2). Öbür konularda da kullanılır.
-- **Şâmile metnini basılıdan sınamak için taramalar:** Şehristânî, *el-Milel*, Halebî neşri `147128-1` (PDF = basılı) ve Bedrân neşri `Melal_Nehal_Badran` · Bağdâdî, *el-Fark*, Dârü'l-Âfâk neşri `1786Pdf` (PDF = basılı + 10)
+- **Şâmile metnini basılıdan sınamak için taramalar:** Şehristânî, *el-Milel*, Halebî neşri `147128-1` (PDF = basılı) ve Bedrân neşri `Melal_Nehal_Badran` · Bağdâdî, *el-Fark*, Dârü'l-Âfâk neşri `1786Pdf` (PDF = basılı + 10) · Eş'arî, *Makālât*, Ritter neşri `3654Pdf` (PDF = basılı) ve Abdülhamîd neşri `31271Pdf` (PDF = basılı + 4) · İbn Hazm, *el-Fasl*, Dârü'l-Cîl neşri `fisalman` ve 1317 baskısı `kitabalfaslfialm01ibnhuoft` (Hâncî neşrindeki II, 88–90 burada II, 111–113; IV. cüz görülemedi)
 - **Konu 12'nin karşı görüşleri:** Berâhime peygamberliği inkâr eder (*el-Milel*, III, 95–96, 11812/590–591; *el-Fasl*, I, 63, 6521/55; *Temhîd*, 126, 6389/104). Mu'tezile velînin kerâmetini inkâr eder (*el-Fark*, 334–335, 6520/332–333). Nazzâm, Kur'ân'ın nazmındaki i'câzı inkâr eder (*el-Fark*, 114, 6520/113).
 - **Mâtürîdî:** *Kitâbü't-Tevhîd* 6365, *Te'vîlât* 95590, Gaznevî 6371, Ömer en-Nesefî *et-Teysîr* 2063
 - **Eş'arî:** *el-İbâne* 8178, *Risâle ilâ ehli's-sagr* 11214, Bâkıllânî 6389, Cüveynî 6398, Gazzâlî 9217 ve 6397, Râzî 6372, Halîmî 18567
@@ -185,6 +185,9 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Hazır "mütercim protokolü" metninden yalnız işe yarayan kısımlar `klasik-tercume`'ye katıldı, ayrı skill yapılmadı | Kullanıcı: "bunlarda işine yarayanı kullan"; aynı işe iki skill çakışırdı |
 | 2026-12-29 | "Örfî hakikat" anlamın değil kelimenin adıdır: 3. sayfadaki "[yerleşik anlam]", "[yerleşik ad]" oldu | Claude: Kefevî, *el-Külliyyât*, 361 (7037/347) |
 | 2026-12-29 | 7. sayfada dört kaide tek tabloda; iki karşıt cevap yan yana, her kaideye bir ana soru. Soruların ve eşleştirmenin bizim olduğu, Eş'ariyye'nin de taraf sayıldığı, Kaderiyye adının tartışmalı olduğu ve Mâtürîdîler'in bu sayımda geçmediği söylenir | Claude: karşıtlık bir bakışta görünsün; taraf sayılmak hüküm bildirmesin |
+| 2026-12-30 | 8. sayfada üç sayım tek tabloda; Eş'arî'nin on sınıfı kendi sırasıyla, yanında öbür iki kitaptaki yeri. Koyu yazı o müellifin ana fırkasıdır. Eşleştirmenin bizim olduğu, "on" deyip on bir ad saydığı ve Mâtürîdîler'in geçmediği dipnotta söylenir | Claude: sayı farkının nereden geldiği bir bakışta görünsün, kaynağın kaydı düşmesin |
+| 2026-12-30 | Üç müellifin sayım cümlesi Arapçasıyla tablonun başında durur | Claude: 10, 5 ve 4'ün doğrudan delilidir; ayrı kutu sayfaya sığmıyordu |
+| 2026-12-30 | İbn Hazm'ın Eş'arî'yi Mürcie'den sayması, Sübkî'nin itirazıyla birlikte verilir; Ebû Hanîfe'nin Mürcie'de anılması 8. bölüme kalır | Claude: tarafsızlık; ağır bir nispet açıklamasız verilmesin |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -222,6 +225,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Sözlük kaynakları kuralı `klasik-tercume` skill'ine eklendi: kaynak listesi, karar sırası, *Kâmûs Tercümesi*'nde arama betiği. Kullanıcının verdiği hazır protokolden ham metin ayıklama, tek metin çıktısı ve bağlaç karşılıkları alındı. Ana dala girdi (PR #26) | ana oturum |
 | 2026-12-29 | İlk yedi sayfanın Lügatçe tanımları bu sözlüklerle sınandı: "örfî hakikat" ve "hareke" düzeltildi, "Vaîdiyye" eklendi, dayanaklar kaynak defterine yazıldı | ana oturum |
 | 2026-12-29 | 1. cildin 7. sayfası bitti: "Fırkaları ayıran dört ana konu" (dört satırlık tablo, üç dipnot). Kaynak defterindeki 64 kaydın hepsi kaynağıyla uyuşuyor; Şehristânî'nin iki cümlesindeki Şâmile dizgi hatası basılı neşirden düzeltildi. Denetimde Word tablosunun iki sayfaya bölündüğü görüldü, düzeltildi | ana oturum |
+| 2026-12-30 | 1. cildin 8. sayfası bitti: "Üç müellif, üç sayı: 10, 5, 4" (üç sütunlu, on satırlık tablo; başında üç müellifin Arapça cümlesi; üç dipnot). Üç sayım cümlesi basılı nüshaların taramasından gözle okundu, *el-Fasl*'ın IV. cüzü yalnız Şâmile'den. Kaynak defterinde 83 kayıt var, uymayan yok. Denemede art arda beş tireli satır, Word'de boş kalan sayfa ve telefonda ortalanmayan tercüme çıktı; üçü de düzeltildi. İlk yedi sayfa değişmedi | ana oturum |
 
 ## Sıradaki adımlar
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:
@@ -278,8 +282,8 @@ Numuneyi yayınevi ölçüsüne getirme:
   - [x] s. 5 Fırka: sözlükte ve Kur'ân'da
   - [x] s. 6 Görüş mezhep, topluluk fırkadır
   - [x] s. 7 Fırkaları ayıran dört ana konu (tablo)
-  - [ ] s. 8 Üç müellif, üç sayı: 10, 5, 4 (tablo: Eş'arî, İbn Hazm, Şehristânî) **(sıradaki parça)**
-  - [ ] s. 9 Milel, nihal, makālât; ardından 2. başlığın (s. 5–9) bağımsız denetimi
+  - [x] s. 8 Üç müellif, üç sayı: 10, 5, 4 (tablo: Eş'arî, İbn Hazm, Şehristânî)
+  - [ ] s. 9 Milel, nihal, makālât **(sıradaki parça)**; ardından 2. başlığın (s. 5–9) bağımsız denetimi
   - [ ] s. 10 Ehl-i kıble: kim bu ümmetten sayılır
   - [ ] s. 11 Bid'at ve bid'at ehli
   - [ ] s. 12 Sünnet ve cemâat (tablo: cemâatin beş anlamı)
