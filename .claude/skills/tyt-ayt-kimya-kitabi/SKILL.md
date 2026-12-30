@@ -26,6 +26,7 @@ Amaç: öğrencinin anlayacağı kadar sade, sınava uygun, matbaanın geri çev
 | Konu listesi, yeni programda ne değişti, 2027 ile 2028 farkı, ÖSYM listesi çıkınca ne yapılır | `references/kapsam.md` |
 | Hangi konudan kaç soru çıktı, yeni yılın kitapçığını ekleme | `references/cikmis-sorular.md` |
 | **9 ya da 10. sınıf ünitesi:** ek sayfa koyma, yeni ünite açma | `references/uniteye-ekleme.md`, `references/bes-yenilik.md` |
+| **ÖSYM ölçüsünde sayfa** (21 × 27 cm, 5 mm pay, Arial 9 punto, üç boyutlu CMYK çizim): dizgi, tablo, grafik ölçüleri | `references/osym-dizgi.md` |
 | Akıl haritası ve öteki görseller | `references/gorsel-ve-akil-haritasi.md` |
 | Fasikül ya da tek yapraklık ders notu (Kimya Rotası tasarımı istenmiyorsa) | `references/sayfa-tarifleri.md` "Sade sayfayı dizmek" |
 | Yalnız baskı: CMYK, taşma, matbaanın geri çevirdiği dosya | `references/baski.md` |
@@ -43,10 +44,10 @@ Aşağıdakileri kullanıcıdan ya da matbaadan öğren. Yanıt yoksa varsayıla
 | Bilgi | Varsayılan | Neden önemli |
 |---|---|---|
 | Sınav ve yıl | 2028 YKS; 9 ve 10. sınıf TYT, 11 ve 12. sınıf AYT | ÖSYM 2028 listesini yayımlamadı; 2027 istenirse konular değişir (`kapsam.md`) |
-| Kitap boyu | 210 × 297 mm | Sonradan değişirse bütün sayfalar yeniden dizilir |
+| Kitap boyu | 210 × 270 mm (kullanıcı, 30 Aralık 2026); hazır iki ünite hâlâ 210 × 297 mm | Sonradan değişirse bütün sayfalar yeniden dizilir (`osym-dizgi.md`) |
 | Kâğıt | Kuşe (`--kagit kuse`) | Renk profili ve mürekkep sınırı kâğıda bağlıdır |
 | Cilt | Tutkal, 16'lık forma | Sırt genişliğini ve boş sayfa sayısını belirler |
-| Matbaanın istediği dosya | PDF/X-4, CMYK, 3 mm taşma | Bazı matbaalar başka standart ister |
+| Matbaanın istediği dosya | PDF/X-4, CMYK, yeni düzende 5 mm taşma (A4 ünitelerde 3 mm) | Bazı matbaalar başka standart ister |
 
 **Onay kapıları.** Kitap büyük iştir; yanlış yönde giden bir ünite günlerce emek kaybıdır. Sıra: örnek ünite → kullanıcı beğenince sıradaki ünite → ünite dalgası ve birleşik kitap için ayrı onay. Kullanıcı yalnız örnek istediyse yalnız örneği yap. Hazır 9 ve 10. sınıf ünitelerine ek koymak da ayrı onay ister.
 
