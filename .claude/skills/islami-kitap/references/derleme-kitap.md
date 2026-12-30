@@ -1,6 +1,6 @@
 # Derleme kitap: bir konu, birçok kaynak
 
-Kitap tek bir eserin tercümesi değil de konu konu birçok eserden toplanıyorsa bu usul uygulanır: mukayeseli fıkıh ya da akaid, mezhepler tarihi, siyer, ahlâk, vaaz kitabı. Tek eser için SKILL.md § Klasik eser tercümesi yeter. Nakiller burada da `klasik-tercume` ile tercüme edilir, `agir-metin.md` § Kontrol noktaları ile sınanır. Yalnız kaynak, metnin içinde köşeli ayraçta değil, kutunun altında ya da dipnotta verilir.
+Kitap tek bir eserin tercümesi değil de konu konu birçok eserden toplanıyorsa bu usul uygulanır: mukayeseli fıkıh ya da akaid, mezhepler tarihi, siyer, ahlâk, vaaz kitabı. Tek eser için SKILL.md § Klasik eser tercümesi yeter. Nakiller burada da `klasik-tercume` ile tercüme edilir, `agir-metin.md` § Kontrol noktaları ile sınanır. Kaynak ise metnin içinde köşeli ayraçta değil, kutunun altında ya da dipnotta verilir.
 
 Usulün iki direği vardır: **fihrist onaylanmadan metin yazılmaz** ve **her sayfa bitmiş verilir**.
 
@@ -9,7 +9,7 @@ Usulün iki direği vardır: **fihrist onaylanmadan metin yazılmaz** ve **her s
 1. **Kapsam.** Okuyucu kim, hangi görüşler hangi sırayla, hangi dönem, Arapça metin konacak mı, yorum isteniyor mu? Söylenmeyen yerde makul olanı seç ve bir cümleyle bildir. Yalnız kitabı baştan değiştirecek noktayı sor.
 2. **Fihrist.** Konular, sırası, her birinin tahmini sayfası ve her görüşün ana kitapları. Kitap olarak görüş sahibinin kendi eseri aranır: önce `shamela_find`, Şâmile'de yoksa archive.org'daki taraması. Bulunan kitap numarasıyla yazılır, bulunamayan listede açıkça işaretlenir.
 3. **Dur.** Fihristi göster ve onay bekle. Örnek diye de metin yazma: sıra değişince yazılan sayfa boşa gider.
-4. **Numune.** Önce konunun açılış sayfası, sonra bütün konu yazılır. Açılış sayfası bölüm başlığıyla, kitapta nasıl duracaksa öyle dizilir ve iskeletin sığan kadarını alır. Boy, yazı tipi, atıf biçimi ve yazım tercihlerini burada sen seçer, söylersin; kullanıcı gördüğünü değiştirir. Sonradan değişirse yazılmış bütün sayfalar yeniden dizilir. Sayfa tahmini de numuneden sonra yenilenir. Numune beğenilmeden ikinci konuya geçilmez.
+4. **Numune.** Önce konunun açılış sayfası, sonra bütün konu yazılır. Açılış sayfası bölüm başlığıyla, kitapta nasıl duracaksa öyle dizilir ve iskeletin sığan kadarını alır. Boyu, yazı tipini, atıf biçimini ve yazım tercihlerini burada sen seç ve söyle; kullanıcı gördüğünü değiştirir. Sonradan değişirse yazılmış bütün sayfalar yeniden dizilir. Sayfa tahmini de numuneden sonra yenilenir. Numune beğenilmeden ikinci konuya geçilmez.
 
 ## 2. Konunun iskeleti
 
@@ -32,7 +32,7 @@ Görüşlerin sırası bir ölçüye bağlanır (vefat tarihi gibi) ve kitabın 
 - **Bulunamayan görüş için "nakil bulamadık" denir.** Sonraki âlimin sözü mezhep imamına mal edilmez.
 - **İki kaynak çatışırsa ikisi de yazılır.** Olmayan bir ihtilaf da varmış gibi gösterilmez.
 - **Kaynağın kaydı düşmez:** şart, istisna, "umarım", "bir açıklamaya göre". En çok özette, tabloda ve haritada düşer. Kaynakta olmayan "her", "bütün", "hiçbiri" de eklenmez.
-- **Dipnot, dayandığı sözün hemen ardında durur.** Başka şey söyleyen ikinci kaynak aynı nota sığdırılmaz; okuyucu onu aynı görüşte sanır.
+- **Dipnot, kaynağı olduğu sözün hemen ardında durur.** Başka şey söyleyen ikinci kaynak aynı nota sığdırılmaz; okuyucu onu aynı görüşte sanır.
 - **Tasnif ve tablo bizimse sayfada söylenir.** Kuralı koyan âlimin adı metinde geçer; kural kitabın kendi hükmü gibi yazılmaz.
 - **Denge korunur:** Örnekler tek taraftan seçilmez, mukayesede tercih yapılmaz. Bir topluluğa muhalifinin verdiği ad, onun kendi adı gibi yazılmaz.
 - **Tercüme bizimdir.** Yayımlanmış Türkçe tercümeden ve muhakkikin notundan metin alınmaz.
