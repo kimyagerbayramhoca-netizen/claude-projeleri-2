@@ -11,6 +11,7 @@ Kullanım:
   python3 -I kitap.py sesli <kitap.md> [--ses dfki] [--kari alafasy]  # sesli kitap (M4B + MP3)
   python3 -I kitap.py web <kitap.md>                # etkileşimli web kitap (cikti/web/index.html)
   python3 -I kitap.py tahlil <kitap.md>             # ağır metin: terim sözlüğü, iktibas, tereddüt raporu
+  python3 -I kitap.py mukabele <kitap.md>           # defterdeki Arapça alıntılar linkindeki sayfada aynen var mı
   python3 -I kitap.py onay <kitap.md> [--kaydet --tur izah --kisim "…" --uzman "…"]  # uzman onay kaydı
 
 Çıktılar kitap.md'nin yanındaki cikti/ klasörüne yazılır.
@@ -408,6 +409,12 @@ def komut_tahlil(a):
     return 0
 
 
+def komut_mukabele(a):
+    """Mukabele: kaynak defterindeki her Arapça alıntı, linkindeki Şâmile sayfasıyla harf harf karşılaştırılır."""
+    from ik import mukabele
+    return mukabele.komut(Path(a.kitap).resolve(), a.defter, a.cevrimdisi)
+
+
 def komut_onay(a):
     """Uzman onayı: kısımların durumunu listeler; --kaydet ile bir kısmın onayını (güncel özetiyle) yazar."""
     from ik import onay
@@ -507,6 +514,11 @@ def main():
     th.add_argument("kitap")
     th.add_argument("--cevrimdisi", action="store_true")
     th.set_defaults(f=komut_tahlil)
+    mk = alt.add_parser("mukabele", help="kaynak defterindeki Arapça alıntıları linkindeki Şâmile sayfasıyla harf harf karşılaştırır")
+    mk.add_argument("kitap", help="kitap.md (kitapta basılan Arapça da sınanır) ya da yalnız defterin kendisi (.yaml)")
+    mk.add_argument("--defter", action="append", help="defter başka yerdeyse yolu (birden çok kez verilebilir)")
+    mk.add_argument("--cevrimdisi", action="store_true", help="yalnız daha önce indirilmiş sayfalarla karşılaştır")
+    mk.set_defaults(f=komut_mukabele)
     on = alt.add_parser("onay", help="uzman onayı: kısımların durumu; --kaydet ile onay yazar")
     on.add_argument("kitap")
     on.add_argument("--kaydet", action="store_true", help="bir kısmın onayını yaz (yalnız uzman onay verdiyse)")
