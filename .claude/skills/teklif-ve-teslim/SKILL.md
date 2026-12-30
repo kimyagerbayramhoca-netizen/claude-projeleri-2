@@ -15,7 +15,7 @@ Bu depo **herkese açık** (public). Satılan işin teslim dosyaları, müşteri
 
 - `belge.py ornek` (ve `teklif`, `teslim`) iş klasörüne otomatik `.gitignore` yazar: `ciktilar/`, `kaynaklar/`, `teklif/`, `teslim/`, `TESLIM_KONTROL.md`. Bu dosyayı silme; `git add -f` kullanma. Kökteki `.gitignore` ayrıca `isler/*/teklif/`, `isler/*/teslim/`, `isler/_saglayici.json`'u dışlar.
 - Commit etmeden önce `git status` ile müşteri dosyası olmadığını gör.
-- Kalıcı kopya: belgeleri ve teslim dosyalarını kullanıcıya dosya olarak gönder (SendUserFile) ve Drive'daki iş klasörüne yükle. Konteyner geçicidir.
+- Kalıcı kopya: belgeleri ve teslim dosyalarını kullanıcıya dosya olarak gönder (SendUserFile) ve cihazına indirip saklamasını söyle. Konteyner geçicidir. Drive'a yükleme kapalıdır (`CLAUDE.md`).
 - IS.md'ye yalnız **teklif no, durum, tarih** yaz; tutarı ve müşterinin adını yazma (ticari sır). Müşteriyi kısa bir takma adla an. Kişisel veri (ad soyad, telefon, adres, TC kimlik no) hiçbir zaman.
 - Müşterinin kişisel verisini Claude'a, Drive'a ya da başka bir yurt dışı hizmete verme (KVKK md. 9); anonim ya da örnek veriyle çalış.
 - En güvenlisi depoyu gizli (private) yapmak; kullanıcıya öner.

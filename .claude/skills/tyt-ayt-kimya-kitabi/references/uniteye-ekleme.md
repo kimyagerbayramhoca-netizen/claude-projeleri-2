@@ -137,7 +137,7 @@ Sıra ve sayfa numaraları planındır: `python3 $S/scripts/plan.py TYT 9` ünit
 
 - **Dört sayfalık durak** (kartında 4 sayfa yazan: sık çıkan ya da yeni konu): üç sayfa anlatım ve örnek, son sağ sayfa Talim. `talim.json`'daki `"anlatim"`, Talim'in karşısındaki sol sayfadır; `"donus"` satırındaki başlık başka bir anlatım sayfasındaysa o satıra `"sayfa": <kimlik>` eklenir.
 - **Ünitede olmayanlar kitabın sonundadır:** mini sınav çözümleri, 3B gözlüğün kalıbı, çark, periyodik tablo, dizin.
-- **Açılışın sağı ve bağlam örneği** TYT 1 ve AYT 1'de çizildi; ne içerdikleri `sayfa-tarifleri.md` içindedir. Yeni ünitenin bu sayfaları o ikisinden biri kopyalanarak yazılır (kaynak dosyası Drive'da, "İlk üniteler" klasöründe).
+- **Açılışın sağı ve bağlam örneği** TYT 1 ve AYT 1'de çizildi; ne içerdikleri `sayfa-tarifleri.md` içindedir. Yeni ünitenin bu sayfaları o ikisinden biri kopyalanarak yazılır (kaynağı kullanıcıya gönderilen `ilk-uniteler-kaynak-paketi.zip` içinde).
 - **AYT'nin mini sınavı dört sayfadır:** 4, 4, 4 ve 1 soru; sonuncu sayfada işaretleme kutuları ve anahtar da durur. Örnek AYT 1'dir (20 sayfa, s. 22–41).
 
 Kurma:

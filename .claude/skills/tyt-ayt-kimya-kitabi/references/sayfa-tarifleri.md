@@ -38,7 +38,7 @@ Metinde bilerek iki üç "süs" ayrıntı durur (kutunun eni, kapağın rengi); 
 
 **Önermeyi veriyle sına** (AYT, dört sayfalık durağın üçüncü sayfası). Programın "veriye dayalı olan ve olmayan önermeleri karşılaştırır" maddesini işler: birkaç önerme, bir veri tablosu; öğrenci her önerme için "doğru", "yanlış" ya da "bu tabloyla **sınanamaz**" der. Sınanamayan önerme doğru da olabilir; öğrenciye asıl bu fark öğretilir. Mini sınavda ve soru bankasında bu türden birer soru olur.
 
-Bu üç sayfa ilk kez TYT 1 ve AYT 1 ünitelerinde çizildi (30 Aralık 2026) ve kullanıcının değerlendirmesine sunuldu. Kaynakları depoda değildir, Drive'daki kaynak dosyasındadır; yeni ünite oradan kopyalanarak başlar.
+Bu üç sayfa ilk kez TYT 1 ve AYT 1 ünitelerinde çizildi (30 Aralık 2026) ve kullanıcının değerlendirmesine sunuldu. Kaynakları depoda değildir, kullanıcıya gönderilen `ilk-uniteler-kaynak-paketi.zip` içindedir; yeni ünite oradan kopyalanarak başlar. Paket elde yoksa kullanıcıdan istenir.
 
 ## 9 ve 10. sınıf ünitesinin sayfaları
 
