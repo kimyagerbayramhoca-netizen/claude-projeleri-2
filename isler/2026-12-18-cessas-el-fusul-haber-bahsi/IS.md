@@ -2,7 +2,7 @@
 baslik: Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 durum: aktif
 baslangic: 2026-12-18
-guncelleme: 2026-12-29
+guncelleme: 2026-12-30
 etiketler: kitap,tercume,usul,kisisel
 ---
 
@@ -30,6 +30,13 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Biçim: yalnız baskıya hazır PDF + dış kapak (Word/EPUB/sesli/web istenmedi).
 - **Kişisel iş, satış yok:** teklif ve teslim tutanağı hazırlanmaz. Kaynak dosyalar (`kitap/*.md`, `tercume-notlari.md`, raporlar) depoda tutulur; derlenen PDF'ler (`kitap/*/cikti/`) ve `.onbellek/` büyük olduğu için depoya girmez, kullanıcıya dosya olarak gönderilir ve Drive'a yüklenir. Arapça metin klasik eser olduğundan kamu malıdır.
 - Künyede: "Türkçe tercüme yapay zekâ yardımıyla hazırlanmıştır; yayımlanmadan önce bir uzman tarafından gözden geçirilmelidir." Bitişte uzman kontrolü gerektiği açıkça söylenir.
+- **Doğruluk kurallarının bu işe uyarlanışı** (`dogruluk` skill'inin `suren-isler.md` dosyasından 2026-12-30'da taşındı):
+  - Tercüme kaynağa kilitlidir (Mod 1), izah ve dipnot bizimdir (Mod 2).
+  - Kitaba `[ÇIKARIM]`, `[DOĞRULANAMADI]`, `[OKUNAMADI]` gibi işaret girmez. Emin olunmayan okuma dipnotla, kaynaksız yorum izahta "bize göre" ile gösterilir.
+  - Dizgi hatasında işin kendi kuralı geçerlidir: Şâmile basılı neşirden ayrılıyorsa basılıya göre düzeltilir, anlamı etkileyen düzeltme dipnotta gösterilir; baskıda da şüpheli olan metinde kalır ve dipnotla gösterilir.
+  - Az örnekten genelleme denetimlerde en sık çıkan hataydı (Kural 19): "usulcüler der ki" yerine adı ve yeri yazılır.
+  - Bağımsız denetim işin süren düzeniyle yapılır (`agir-metin.md`'deki istem); ayrıca D7 çalıştırılmaz.
+  - Doğruluk Notu parça mesajında tek cümledir; cilt bitince tam yazılır ve uzman uyarısıyla birlikte verilir.
 
 ## Bağlam ve kaynaklar
 - Şâmile: *el-Fusûl fi'l-usûl*, kitap no 676 (4 cilt; Kuveyt Evkaf neşri sayfalamasıyla). Haber bahsi: [3/31, sayfa 665](https://shamela.ws/book/676/665) → [3/214, sayfa 811](https://shamela.ws/book/676/811). Sonraki bab: [3/215 Ef'âlü'n-Nebî](https://shamela.ws/book/676/812).
@@ -98,6 +105,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-29 | Blok 35'in geniş izahı yazıldı (`izah/36-…`, PDF 408–413, 26 yeni kaynak kaydı, toplam 452; kaynakçaya iki eser). Bağımsız denetim 23 bulgu verdi (1 hata, 13 düzeltme, 9 öneri); dayanakları asıl sayfalarda doğrulandı, ikisi yer darlığından alınmadı, biri blok 37–39 izahına bırakıldı, ötekiler işlendi. Hata, Ömer–Ammâr paragrafındaki genellemeydi: Cessâs'ın III, 115'teki açık sözüne aykırıydı, kaldırıldı. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (15.935 kelime, 64 âyet). PDF 432 sayfa + sert kapak ve şömiz (sırt 25,9 mm) | opus-danisman (denetim) + Opus (yazım, doğrulama, dizgi) |
 | 2026-12-29 | Blok 36'nın tercümesi yazıldı (III, 102–103, `ceviri/37-…`, PDF 416–417, okuma dipnotu 108). Baskının iki sayfasının bu kısmı görüntüden okundu. Bağımsız denetim anlamı bozan hata bulmadı; 2 düzeltme, 2 öneri verdi, dördü de asıl sayfada doğrulandı ve işlendi (Dahhâk'a yazılan mektubun kaynağı değişti, zekât mektubunun açıklaması tamamlandı). Bu sırada III, 85'te Şâmile'nin iki paragrafa böldüğü bir cümle baskıya göre birleştirildi (blok 21). "Krallar" → "hükümdarlar", "ufuklar" → "dört bir yan" değişikliğiyle 13 cümle düzeltildi. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (16.112 kelime, 64 âyet). Dizgide 98 paragrafın son satırında yalnız bir kelime parçası kalıyordu; araçta düzeltildi, satır aralıkları eski dizgiyle karşılaştırılıp ölçüldü (skill sınamaları 38/38). Arapça metinde Şâmile'nin düz tırnağa çevirdiği işaretler III, 84 ve 86'da baskıdaki « » ile değiştirildi, `denetle` bu kusuru artık bildiriyor. Sayfa sonunda düşen nokta yüzünden önceki paragrafa eklenmiş altı paragraf (III, 76, 79, 81, 83, 86, 92'nin başı) baskıya göre iki dilde ayrıldı; iki noktayla biten giriş cümlesi artık açılımın sonunda tek kalmıyor. Muhakkikin parantezlerini anlatan on dipnot baskının sayfa altı notlarına göre düzeltildi: On bir yerin yalnız üçü ek, sekizi asıl nüshadaki yazılışın düzeltilmiş hâli çıktı. Teslimden önce sayfayı büyütünce sağ kenardan 0,8–1,3 mm taşan 34 Arapça satır görüldü; araçta kökünden düzeltildi. PDF 432 sayfa + sert kapak ve şömiz (sırt 25,9 mm) | opus-danisman (denetim) + Opus (tercüme, doğrulama, araç) |
 | 2026-12-29 | Blok 36'nın geniş izahı yazıldı (`izah/37-…`, PDF 418–423, 31 yeni kaynak kaydı, toplam 483; kaynakçaya üç eser). Bağımsız denetim 23 bulgu verdi (3 hata, 14 düzeltme, 6 öneri); dayanakları asıl sayfalarda doğrulandı, ikisi yer darlığından alınmadı, ötekiler işlendi. Hatalar: Ebû Yûsuf'un hâkim mektubunda şahit aramadığı izlenimi, hüküm bildiren belgelerde hiç şahit bulunmadığı iddiası ve İbn Hacer'in açıklamalarının Cessâs'ın ayrımına bağlanması. `denetle` 0 uyarı; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (16.112 kelime, 64 âyet). PDF 448 sayfa + sert kapak ve şömiz (sırt 26,6 mm) | opus-danisman (denetim) + Opus (yazım, doğrulama, dizgi) |
+| 2026-12-30 | Ana dal bu dala alındı (kullanıcının isteği). Altı dosyada çakışma vardı (`islami-kitap`'ta SKILL.md, kitap.css, denetim.py, paralel.py, pdf.py; `isler/README.md`). Ana dal bu dalın `3e147d3` sürümünü almış olduğu için o sürüm taban alındı, çakışma teke indi; bu dalın yenilikleri korundu. `dogruluk` skill'inin `suren-isler.md` dosyasındaki Cessâs bölümü bu dosyaya taşındı ("Bu işe özel kurallar"ın sonu, "Doğrulanacaklar"). Birleşince görülen bir boşluk kapatıldı: Dipnot kaybolunca `yap` duruyor, `dene` ise diskte kalan PDF'i temiz sayıyordu. Sınamaların hepsi geçti: `islami-kitap` 61, `teslim-kontrolu` 71, `teklif-ve-teslim` 94. Kitap eski ve birleşmiş araçla dizilip karşılaştırıldı: 432 sayfanın ikisi değişti (PDF 151 ve 281), ikisinde de dipnot işareti artık satır başına düşmüyor | Opus (ana oturum) |
 
 ## Sıradaki adımlar
 İş parça parça yürür: Her turda bir parça yapılır, gösterilir ve durulur; kullanıcı "devam" deyince sıradakine geçilir. Bir bloğun tercümesi bir parça, izahı ayrı bir parçadır.
@@ -127,7 +135,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 4. **Muhakkik notları (ayrı parça):** III, 31–100'ün sayfa altındaki nüsha notlarını okuyup okuma dipnotlarıyla karşılaştırmak. Okunan sayfalar ve bulgular `tercume-notlari.md` § "Muhakkik parantezleri"nde; on dokuz sayfa okundu, on dipnot düzeldi. Kalan sayfalar ve dipnotu olmayan on üç parantez duruyor. Şimdi sırada (1. madde).
 5. 1. cilt bitince: PDF ve kapak yeniden, sayfa sayısı ve sırt kesinleşir; `klasik-tercume` § 7 kontrol listesi.
 6. Sonra 2. cilt (`kitap.py yeni kitap/cilt2`, III, 113–211), aynı yöntemle.
-7. Bitişte uzman kontrolü önerilir. Baskıyla karşılaştırma makine okumasına dayanır; makinenin Şâmile ile aynı yanlışı okuduğu bir harf gözden kaçmış olabilir.
+7. Bitişte uzman kontrolü önerilir ve "Doğrulanacaklar"da açık kalan maddeler söylenir.
 8. İsteğe bağlı: az dolu izah sonlarını (6 ve 29; yedişer satır) kaynaklı içerikle doldurmak.
 
 **Gelinen yer:** Tercüme III, 103'ün başı (4. bab, blok 36). 36 bloğun hepsi bağımsız denetimden geçti, hepsinin geniş izahı var. PDF 448 sayfa (2026-12-29, 17 × 24 cm). `dene`nin bıraktığı uyarılar bilinçlidir: iki izahın son sayfası yedişer satır (PDF 81, 353); beş satırdan uzun dört tablo iki sayfaya bölünüyor (PDF 174–175, 187–188, 199–200, 277–278), başlık satırı ikinci sayfada tekrar ediyor.
@@ -136,9 +144,16 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 - Bitiş için hedef tarih var mı?
 - Kullanıcının bilgisayarındaki `yetenekler` klasörü taranacaktı; bu oturumdan o klasöre erişilemiyor. Klasörün zip'i gelirse ya da bağlantı açılırsa taranacak.
 - Baskıda da şüpheli olan okumalar (dipnotlarda gösterildi) ancak yazma nüshaya bakılarak kesinleşir.
-- Bişr el-Merîsî'nin vefat yılı kaynaklarda farklı (218, 219, 228); metinde 218/833 yazılı. Dahhâk b. Süfyân ile Hamel b. Mâlik'in vefat yılı bulunamadı.
 - Matbaa 32'lik forma isterse künyeye `forma: 32` yazılır. Mücellit başka ölçü verirse sırt, oluk, katlama payı ve mukavva `sirt_ek`, `oluk`, `katlama_payi`, `mukavva` ile eşitlenir.
-- Kapağın ve şömizin ölçüsü yaygın formülle hesaplandı, dış kaynakla teyit edilemedi; baskıdan önce mücellidin şablonuyla karşılaştırılır.
+
+## Doğrulanacaklar
+Kapanan satıra nasıl doğrulandığı yazılır.
+- [ ] III, 103 (blok 37) – 109 basılı neşirle baştan sona karşılaştırılmadı; yalnız şüpheli okumalara ve hemzelere bakıldı. III, 101–103'ün çevrilen kısmı tercüme sırasında baskının görüntüsünden okundu
+- [ ] III, 31–100'de dipnotu olmayan on üç yer: "ek" mi, "düzeltme" mi. Baskının sayfa altı notları görüntüden okundu, dipnotları yazıldı (okuma109–131); bağımsız denetim sürüyor
+- [ ] Basılıyla karşılaştırma makine okumasına dayanır; makinenin Şâmile'yle aynı yanlışı okuduğu harf kaçmış olabilir. Bitişte söylenir
+- [ ] Bişr el-Merîsî'nin vefat yılı kaynaklarda 218, 219 ve 228; metinde 218/833 yazılı. İhtilaf dipnotta gösterilir ya da seçimin nedeni notlara yazılır
+- [ ] Dahhâk b. Süfyân ile Hamel b. Mâlik'in vefat yılı bulunamadı; tahminle yazılmaz
+- [ ] Kapak ve şömiz ölçüsü dış kaynakla teyit edilmedi; mücellidin şablonuyla karşılaştırılır
 
 ## Elle kontroller
 <!-- teslim-kontrolu raporundaki ELLE satırları buraya eklenir; yalnız gerçekten yapılan kontrol [x] olur. -->
