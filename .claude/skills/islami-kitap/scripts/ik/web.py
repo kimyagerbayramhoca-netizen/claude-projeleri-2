@@ -31,6 +31,8 @@ def anahtar(s):
 
 
 class WebYazar(EpubYazar):
+    EPUB_TURU = ""
+
     def __init__(self, k, yt, d, isaretler, tilavet):
         super().__init__(k, yt, d)
         self.isaretler = isaretler   # anahtar → saniye
@@ -43,31 +45,8 @@ class WebYazar(EpubYazar):
             return ""
         return f'<button class="dinle" data-t="{t:.2f}" aria-label="Bu bölümü dinle">▶ Dinle</button>'
 
-    def dipnot(self, fid):
-        paralar = self.k.dipnotlar.get(fid)
-        if not paralar or fid in self.kullanilan_dn:
-            return ""
-        self.kullanilan_dn.add(fid)
-        self.dn_no += 1
-        n, kid = self.dn_no, f"{self.on}-{self.dn_no}"
-        ic = []
-        for j, (tur, metin) in enumerate(paralar):
-            no = f'<a class="dn-geri" href="#dnr{kid}">{n}.</a> ' if j == 0 else ""
-            if tur == "ar":
-                ic.append(f'<p class="dn-ar" lang="ar" dir="rtl">{no}{self.ic(metin)}</p>')
-            else:
-                ic.append(f"<p>{no}{self.ic(metin)}</p>")
-        self.bekleyen.append(f'<aside id="dn{kid}" class="dipnot">{"".join(ic)}</aside>')
-        return f'<a href="#dn{kid}" id="dnr{kid}" class="dnref">{n}</a>'
-
-    def dosya_bitir(self, dosya):
-        notlar = ""
-        if self.bekleyen:
-            notlar = '<section class="notlar"><hr>' + "".join(self.bekleyen) + "</section>"
-        self.bekleyen = []
-        if str(self.k.meta.get("dipnot_numara")) != "surekli":
-            self.dn_no = 0
-        return notlar
+    def dn_kimlik(self, n):
+        return f"{self.on}-{n}"
 
     def blok(self, b):
         t = b["tur"]
@@ -118,7 +97,7 @@ def _font_uri(yol: Path, metin: str, td: Path):
 
 
 def uret(k, klasor: Path, tilavet=True, kari="alafasy", sesli_dosya: Path = None):
-    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"))
+    yt = YaziTipleri(str(k.meta.get("yazi_tipi") or "Gentium Book Plus"), k.meta.get("arapca_yazi_tipi"))
     d = Duzen(k.meta)
     m = k.meta
     notlar = []
@@ -165,8 +144,7 @@ def uret(k, klasor: Path, tilavet=True, kari="alafasy", sesli_dosya: Path = None
     bolumler, toc = [], []
 
     def ekle(sid, baslik, govde, sinif=""):
-        notlar_html = y.dosya_bitir(sid)
-        bolumler.append(f'<section id="{sid}" class="bl {sinif}">{govde}{notlar_html}</section>')
+        bolumler.append(f'<section id="{sid}" class="bl {sinif}">{y.dosya_bitir(sid, govde)}</section>')
 
     baslik = tipografi(m["baslik"])
     y.on = 0
@@ -212,8 +190,9 @@ def uret(k, klasor: Path, tilavet=True, kari="alafasy", sesli_dosya: Path = None
                 uri, tur = _font_uri(Path(kay), duz_metin, td)
                 yuzler.append(f'@font-face{{font-family:"Metin";font-weight:{700 if kalin else 400};'
                               f'font-style:{"italic" if italik else "normal"};src:url({uri}) format("{"opentype" if tur == "otf" else "truetype"}")}}')
-        for yol, aile, kalin in ((FONTS / "Amiri-Regular.ttf", "Amiri", 0), (FONTS / "Amiri-Bold.ttf", "Amiri", 1),
-                                 (FONTS / "AmiriQuran.ttf", "Amiri Quran", 0)):
+        secilen = [(Path(yt.arapca_dosyalari[s]), yt.arapca, i) for i, s in enumerate(("Regular", "Bold"))] if yt.arapca != "Amiri" else []
+        for yol, aile, kalin in [(FONTS / "Amiri-Regular.ttf", "Amiri", 0), (FONTS / "Amiri-Bold.ttf", "Amiri", 1),
+                                 (FONTS / "AmiriQuran.ttf", "Amiri Quran", 0)] + secilen:
             if yol.exists():
                 uri, _ = _font_uri(yol, duz_metin, td)
                 yuzler.append(f'@font-face{{font-family:"{aile}";font-weight:{700 if kalin else 400};src:url({uri}) format("truetype")}}')
@@ -239,7 +218,7 @@ def uret(k, klasor: Path, tilavet=True, kari="alafasy", sesli_dosya: Path = None
         css = css.replace("{{" + a + "}}", v)
     web_css = (SKILL / "assets" / "web.css").read_text(encoding="utf-8")
     web_css = (web_css.replace("{{VURGU}}", vurgu if renkli else kapak_rengi).replace("{{KAPAK}}", kapak_rengi)
-               .replace("{{KAPAK_YAZI}}", kapak_yazi))
+               .replace("{{KAPAK_YAZI}}", kapak_yazi)) + yt.arapca_css()
     js = (SKILL / "assets" / "web.js").read_text(encoding="utf-8")
 
     def toc_html():

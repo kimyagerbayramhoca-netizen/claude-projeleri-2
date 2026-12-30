@@ -69,4 +69,4 @@ def uret(k, hedef: Path, kagit="a4", deste=0):
         k.meta.update(eski)
     kat = (n + deste - 1) // deste
     return {"sayfa": n, "kagit": len(yazar.pages) // 2, "olcek": olcek, "deste": kat,
-            "kitap_olcu": (round(w / MM_PT), round(h / MM_PT)), "notlar": bilgi["notlar"]}
+            "kitap_olcu": (round(w / MM_PT), round(h / MM_PT)), "notlar": bilgi["notlar"], "dipnotlar": bilgi["dipnotlar"]}

@@ -34,11 +34,13 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `kenar` | Elle kenar boşluğu, mm: `"18 20 19 14"` (üst alt iç dış). Boşsa boy ve cilde göre hesaplanır |
 | `punto`, `satir_araligi` | Metin puntosu (boşsa boydan) ve satır aralığı (1.42) |
 | `yazi_tipi`, `word_yazi_tipi` | Metin yazı tipi (Gentium Book Plus; yoksa Gentium Plus / Libertine / Noto Serif) |
+| `arapca_yazi_tipi` | Arapça metnin yazı tipi: `Amiri` (varsayılan) ya da `Scheherazade New` (daha açık ve yuvarlak nesih; ikisi de skill'le gelir). Bilgisayarda kurulu başka bir yazı tipinin adı da yazılabilir. Âyetler Mushaf hattıyla, süs ve âyet ayraçları Amiri ile kalır. Scheherazade New biraz daha büyük ve açık aralıklı dizilir, bu yüzden sayfa sayısı değişebilir |
 | `renk`, `vurgu_rengi` | `siyah` (tek renk iç baskı, varsayılan) ya da `renkli` + başlık/çerçeve rengi |
 | `tasma`, `kesim_isareti` | Kesim payı mm (3) ve kesim işaretleri |
 | `forma` | 0 = cilt türüne göre; 16 / 32 yazılırsa sayfa sayısı o katına tamamlanır |
 | `bolum_sag_sayfa` | Bölümler sağ (tek) sayfadan başlasın (evet) |
 | `dipnot_numara` | `bolum` (her bölümde 1'den), `surekli`, `sayfa` |
+| `dipnot_ayni_sayfada` | `evet` → sayfa altına sığmayan not sonraki sayfaya kaymaz, işaretinin bulunduğu satır da notla birlikte sonraki sayfaya iner (PDF). Sayfa altına tek başına sığmayan çok uzun notlar yine kayar. Seyrek dipnotlu kitapta fark etmez; sık dipnotlu kitapta sayfa altı boşluğu biraz artar, kitap yüzde bir kadar uzayabilir (hayır) |
 | `kaynak_yeri` | Kutu kaynakları `dipnot`'a mı (varsayılan) yoksa kutunun altına mı (`kutu`) |
 | `meal` | Meali yazılmayan âyete otomatik meal: `diyanet`, `elmalili`, `vakfi` (Diyanet Vakfı), `ates` (Süleyman Ateş), `yildirim` (Suat Yıldırım), `golpinarli`, `bulac`, `ozturk`, `yuksel`, `yok`. Adla da yazılabilir: `"Süleyman Ateş"` |
 | `okunus` | `evet` → her âyet kutusuna Arapçanın altına Türkçe okunuş (çeviriyazı, Muhammet Abay) eklenir; künyeye kaynağı yazılır |

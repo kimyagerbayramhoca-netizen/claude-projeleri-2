@@ -24,6 +24,20 @@ etiketler: pcb, skill, kicad
 - KiCad kurulumu ancak kullanıcı bu işe dönmeyi onayladığında başlatılır (2026-12-18'de kurulumu durdurdu).
 - Kullanıcının tasarım zip'leri (~24 MB) depoya konmaz; yalnızca küçük açıklama/doğrulama dosyaları `kaynaklar/` altında.
 
+**Doğruluk** (kullanıcının doğruluk belgesinin bu işe uyarlanışı; ayrıntısı `dogruluk` skill'inde, çatışırsa yukarıdaki kurallar geçerlidir):
+- İşaret skill'inkidir: `DOĞRULANMADI`. Raporun doğrulama ve varsayım tabloları Doğruluk Notu'nun yerini tutar.
+- Skill'in K5 kuralı (onay sormadan güvenli varsayılanla ilerlemek) sürer. Sipariş ve para harcatan karar kullanıcınındır.
+- Denetimin hangi araçla yapıldığı yazılır. KiCad 7'nin komut satırında ERC yoktur; `pcbkit.erc` netlist ve pin türü denetimidir, "KiCad ERC 0 hata" diye yazılmaz.
+- Çalıştırılmamış denetim "geçti" yazılmaz. Yeni pakete eski bir çalıştırmanın sonucu konacaksa tarihi yazılır.
+
+## Doğrulanacaklar
+Kapanan satıra nasıl doğrulandığı yazılır.
+- [ ] TX ve RX'in "üretime uygun" sonucu paketlerin kendi raporundan alındı; DRC bu ortamda yeniden çalıştırılmadı (adım 2)
+- [ ] TX açıklamasındaki "Şema ERC 0 hata" satırı aracı söylemiyor; `TX_dogrulama.json`'a göre netlist ve pin türü denetimidir. RX'te 8. bölüm bunu yazıyor, "Doğrulama" satırı yazmıyor
+- [ ] BQ25798, BQ76905 ve BQ24075 ayarlarının veri sayfasındaki yeri açıklama dosyalarında yazılı değil; sayfa numarasıyla bakılır
+- [ ] RX'te sıcaklık eşiklerinin (−1, 9, 44, 60 °C; R35 5,23k, R36 28k) hangi NTC'ye göre hesaplandığı yazmıyor: karttaki B3380, harici B3435. İkisi için ayrı ayrı hesaplanır
+- [ ] BOM'da `?` olan LCSC kodları ve JLC dizgi önizlemesi (adım 5)
+
 ## Bağlam ve kaynaklar
 - Mevcut skill: `kaynaklar/pcb-tasarim_SKILL_mevcut.md` (v3.0, 296 satır). Pakette yalnızca SKILL.md var.
 - Kullanıcının iki gerçek tasarımı (2026-12-18'de yüklendi, oturum alanı geçicidir):
@@ -50,6 +64,7 @@ etiketler: pcb, skill, kicad
 | 2026-12-18 | Eksik kod tespit edildi; TX/RX zip'leri açılıp incelendi; `pcbkit.py`/`build.py` içlerinde de yok | Opus |
 | 2026-12-18 | TX/RX paketleri teslim kapısından geçirildi: tek kesin hata NTC'lerin CPL'de olmaması; LCSC uyarıları OKUBENI ile tutarlı | Opus |
 | 2026-12-18 | NTC düzeltmesi: TX CPL 71 → 72, RX 127 → 129 satır; OKUBENI'lere düzeltme notu. Kapı: ikisi de KALDI'sız, koşullu (elle: JLC dizgi önizlemesi, BOM stok/fiyat). Paketler kullanıcıya dosya olarak gönderildi; Drive bağlayıcısının ~7 MB sınırı nedeniyle zip'ler (10 ve 14 MB) Drive'a yüklenemedi, Drive'da boş `ciktilar/` klasörü açıldı | Opus |
+| 2026-12-29 | Doğruluk kuralları bu işe uyarlandı, "Doğrulanacaklar" listesi açıldı. İş beklemede; tasarım dosyalarına dokunulmadı | ana oturum |
 
 ## Sıradaki adımlar
 1. **Kullanıcıdan:** referans kartın (12 V / 3 A PWM LED sürücü) üretildiği claude.ai sohbetindeki `uretim_paketi.zip`'i (içinde `pcbkit.py` + `build.py`) bulup yüklemesi.

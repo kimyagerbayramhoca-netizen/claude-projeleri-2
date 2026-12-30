@@ -32,6 +32,10 @@ Makine denetimi: terimler `islami-kitap/assets/sozluk/tefsir.yaml`, kalıplar `k
 | أهل العدل والتوحيد | Ehl-i Adl ve't-Tevhid [yani Mu'tezile] | Aynen, ilk geçişte köşeli açıklama |
 | المجبرة / الحشوية / المشبهة | Mücbire, Haşviyye, Müşebbihe (aynen) | Aynen; kimin kastedildiği köşelide ya da dipnotta; hüküm cümlesi yok |
 | تعالى الله عن ذلك | Allah bundan münezzehtir | Aynen |
+| ف / ثم | (sayılmadı) | ف: sebep ve sonuçta "bunun üzerine", "bu yüzden", "öyleyse"; sıralamada "ardından". Şartın cevabındaki ف ayrıca çevrilmez. ثم: "sonra"; zaman değil söz sırasıysa "ayrıca", "üstelik" |
+| بل | (sayılmadı) | Önceki sözü kaldırıyorsa "hayır, …" ya da "aksine …"; onu ileri götürüyorsa "hatta …", "dahası …" |
+| لكن / لكنّ | (sayılmadı) | "fakat", "ne var ki". "Ancak" yazılmaz, hasr sanılır (turkce-sinamasi.md § 1) |
+| إذا / إن | (sayılmadı) | إذا: "-ince", "-dığında"; إن: "eğer … -sa". Müellif birinden ötekine geçtiyse fark Türkçede de görünür |
 
 ## 2. Nahiv ve sarf terimleri
 

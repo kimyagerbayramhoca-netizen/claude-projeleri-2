@@ -60,6 +60,7 @@ p{text-align:start}
 section.notlar{color:var(--soluk)}
 section.notlar hr{border-top-color:var(--cizgi)}
 a.dnref{color:var(--vurgu);font-weight:bold;padding:0 .15em;cursor:pointer}
+.dn-ara{margin-left:-.15em}
 .kutu.hadis,.kutu.dua{border-color:var(--cizgi)}
 .izah{border-left-color:var(--vurgu)}.izah-bas{border-bottom-color:var(--cizgi)}.izah-etiket,.izah h3{color:var(--vurgu)}
 

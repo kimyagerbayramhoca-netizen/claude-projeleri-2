@@ -204,6 +204,24 @@ def test_genel_temiz_is_gecer(tmp_path):
     assert not kaldilar(r), kaldilar(r)
 
 
+def test_genel_dogrulanmamis_bilgi_uyarir(tmp_path):
+    k = is_klasoru(tmp_path, elle="\n## Doğrulanacaklar\nKapanan satıra nasıl doğrulandığı yazılır.\n"
+                                   "- [ ] s. 12'deki tarih, basılıdan\n- [x] s. 3'teki ad: taramadan bakıldı\n- [ ]\n- açıklama satırı")
+    (k / "ciktilar" / "rapor.md").write_text("tamam", encoding="utf-8")
+    r, _, _ = genel(k)
+    satir = [s for s in r.satirlar if s.kontrol == "Doğrulanacaklar"]
+    assert [s.sonuc for s in satir] == [tk.UYARI]
+    assert satir[0].ayrinti.startswith("1 bilgi") and "s. 12" in satir[0].ayrinti
+    assert not kaldilar(r), kaldilar(r)
+
+
+def test_genel_dogrulanacak_kalmadiysa_uyarmaz(tmp_path):
+    k = is_klasoru(tmp_path, elle="\n## Doğrulanacaklar\n- [x] s. 12'deki tarih: basılıdan bakıldı")
+    (k / "ciktilar" / "rapor.md").write_text("tamam", encoding="utf-8")
+    r, _, _ = genel(k)
+    assert sonuc(r, "Doğrulanacaklar") == []
+
+
 def test_genel_isaretsiz_madde_kaldirir(tmp_path):
     k = is_klasoru(tmp_path, teslim="- [x] rapor.md\n- [ ] sunum")
     (k / "ciktilar" / "rapor.md").write_text("tamam", encoding="utf-8")
