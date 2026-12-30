@@ -44,6 +44,7 @@ talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamakl
             "sanki": [yargıların yanılgıyla hesabı …] yazılır ve o hesabın tam bu şıkka vardığı denetlenir
             "sec": "en büyük" (ya da "en küçük"): şıkların hesabı ölçülen niceliktir, doğru şık en büyüğüdür; sözlü şıkta hesap,
             ifadenin doğru olup olmadığını verir. "dizilis": "tek" (şıklar alt alta) ya da "iki" (iki sütun)
+  "test" türünde "sablon": ÖSYM şablonunun numarası, 1–17 (osym-sablonlari.md); dağılımı sablon_say.py sayar.
   Ortak alanlar: et (başlık), soru, resim ({{yer-tutucu}} olabilir), kose (köşedeki kısa cevap; yoksa cevaptan yazılır),
   "alan": "yok" (hesapsız, sözlü soruda çözüm alanı basılmaz) ya da "tek" (tek satırlık işlem: alan 7 mm’ye inebilir; öbürlerinde en az 10 mm),
   yanilgi: {"cevap", "neden"} (açık uçlu soruda sık yapılan yanlış). Metinlerde kur_ortak.zengin kısa yazımı geçer.

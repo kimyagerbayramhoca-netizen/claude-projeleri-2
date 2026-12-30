@@ -24,7 +24,7 @@ KALIP = ["yargılarından hangileri doğrudur", "ifadelerinden hangileri doğrud
          "doğru verilmiştir", "doğru olarak", "olduğuna göre", "buna göre", "tabloya göre", "grafiğe göre", "ile ilgili",
          "hangisi doğrudur", "hangisi yanlıştır", "olarak verilmiştir", "aynı sıcaklık ve basınçta", "standart oluşum entalpisi", "kaç kj mol dür", "kaç kj dir", "kaç g mol dür"]
 ATLA = {"neden", "cozum", "hesap", "dayanak", "resim", "konu", "basamak", "celdirici", "donus", "kume", "tur", "sanki", "kaynak",
-        "dayanir", "alan", "dogru", "islem", "grafik", "sec", "akce", "taslak", "anlatim", "cevap"}
+        "dayanir", "alan", "dogru", "islem", "grafik", "sec", "akce", "taslak", "anlatim", "cevap", "sablon"}
 
 
 def sade(t):

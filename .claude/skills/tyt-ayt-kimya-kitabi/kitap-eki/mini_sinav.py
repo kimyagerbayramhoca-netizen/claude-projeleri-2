@@ -30,7 +30,7 @@ mini_sinav.json: {
   "sayfalar": {"14": [1, 2, 3, 4], "15": [5, 6, 7]},          sayfa kimlikleri, basıldıkları sırayla
   "defter": 4,                                 isteğe bağlı: son sayfada tek soru kalınca (AYT) boşluğu "Yanlış defterim" tablosu doldurur; satır sayısı
   "sorular": [{"durak": 1, "soru", "siklar", "cozum": "0,1 · 6 = 0,6 mol O; 0,6 ÷ 2 = 0,3 mol", …} …]}
-  Soru alanları talim.py'deki "test" türüyle aynıdır (soru, resim, yargilar, siklar, neden, hesap, dayanak, sanki, sec, dizilis).
+  Soru alanları talim.py'deki "test" türüyle aynıdır (sablon, soru, resim, yargilar, siklar, neden, hesap, dayanak, sanki, sec, dizilis).
   Fazladan: durak (yanlış yapan nereye dönecek; numara meta.json'daki durak), cozum (anahtarda yazan tek satırlık çözüm).
   Gereken sabitler sınavdaki gibi sorunun içinde, ayraçta yazar: (H = 1, C = 12, O = 16 g/mol).
 """

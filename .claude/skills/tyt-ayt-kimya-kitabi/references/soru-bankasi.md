@@ -35,9 +35,9 @@ bash $S/scripts/nushalar.sh $U <hedef klasör>      # 7. teslimden önce: dört 
 
 **3. Durak kartını oku.** Kart programın neyi işlediğini, hangi hesabı istemediğini, bu durağa düşen çıkmış soruları ve testin karışımını yazar. Çıkmış sorunun kendisini de aç (adresler `cikmis-sorular.md`): yazacağın soru ona benzemesin. Konu anlatımının o durağı yazıldıysa onu da oku; soru orada öğretileni sorar.
 
-**4. Önce on iki satırlık plan yap, sonra yaz.** Her soru için: seviye · öğrenme çıktısı · düz mü öncüllü mü · işlemli mi · hangi yanılgıyı yakalıyor · doğru harf. Karışım, harf dengesi ve konu çeşitliliği burada kurulur; sonradan düzeltmek soruyu yeniden yazmaktır. ÖRNEK sorular gerçek yapıdadır: birini kopyalayıp doldurmak en kısa yoldur. Test bitince dosyadaki `"taslak": true` satırını sil.
+**4. Önce on iki satırlık plan yap, sonra yaz.** Her soru için: seviye · öğrenme çıktısı · şablon numarası ve düğüm (`osym-sablonlari.md`) · düz mü öncüllü mü · işlemli mi · hangi yanılgıyı yakalıyor · doğru harf. Karışım, harf dengesi ve konu çeşitliliği burada kurulur; sonradan düzeltmek soruyu yeniden yazmaktır. ÖRNEK sorular gerçek yapıdadır: birini kopyalayıp doldurmak en kısa yoldur. Test bitince dosyadaki `"taslak": true` satırını sil.
 
-**5. Denetle.** Çıktının `testler` satırı her testin durumunu yazar: `Test 9.3 ÖRNEK · Test 9.4 temiz · Bağlam 9 2 HATA`. Yazdığın test "temiz" ise o iş tamamdır; yazmadıkların için `sorular hâlâ ÖRNEK` satırı ve "düzeltilecek kusur var" sonucu beklenir. Bütün satırlar `günlükler:` diye verilen klasördeki `dogrula.log` içindedir. `ELLE` satırları hesaplanamayan sözlü bilgilerdir.
+**5. Denetle.** Çıktının `testler` satırı her testin durumunu yazar: `Test 9.3 ÖRNEK · Test 9.4 temiz · Bağlam 9 2 HATA`. Yazdığın test "temiz" ise o iş tamamdır; yazmadıkların için `sorular hâlâ ÖRNEK` satırı ve "düzeltilecek kusur var" sonucu beklenir. Bütün satırlar `günlükler:` diye verilen klasördeki `dogrula.log` içindedir. `ELLE` satırları hesaplanamayan sözlü bilgilerdir. Şablonların dağılımını `python3 $S/scripts/sablon_say.py $U` ayrıca yazar: hangi soru türü sınavdakinden az ya da çok (klasör yerine `$K/kitap` verilirse bütün kitap).
 
 **6. Bağımsız çözüm.** Paketi cevabı görmeyen bir danışman ajana (`opus-danisman`) ver: `1-sorular.txt` ile `sayfa/` baştan, `2-dayanaklar.txt` ancak cevaplarını yazdıktan sonra açılır. Ünite klasörünü açmamasını söyle. Yalnız metin istersen: `python3 $K/kitap/yerel-ortak/soru_bankasi.py $U 9.4`. Ne isteneceği `soru-yazimi.md` "Doğrulama" bölümünde yazar. Cevabı seninkinden farklı çıkan soruda önce soruyu sorgula, ajanı değil.
 
@@ -51,7 +51,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 
 ```json
 {"sorular": [
- {"basamak": "cirak", "konu": "10.1.5", "islem": true,
+ {"basamak": "cirak", "konu": "10.1.5", "sablon": 13, "islem": true,
   "soru": "Bir bardaktaki suyun kütlesi 36 g’dır. Buna göre bardakta kaç mol su vardır?", "sabit": "H = 1, O = 16 g/mol",
   "siklar": {
    "A": {"metin": "0,5", "hesap": "mk('H2O') / 36", "neden": "Ters böldün: 18 ÷ 36 = 0,5."},
@@ -61,7 +61,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
    "E": {"metin": "36", "hesap": "36", "neden": "Kütleyi mol sayısı sandın."}},
   "celdirici": "A", "cozum": "Suyun mol kütlesi 2 · 1 + 16 = 18 g/mol. 36 ÷ 18 = 2 mol."},
 
- {"basamak": "kalfa", "konu": "10.1.5", "soru": "1 mol {CO2} ile ilgili,",
+ {"basamak": "kalfa", "konu": "10.1.5", "sablon": 3, "soru": "1 mol {CO2} ile ilgili,",
   "yargilar": [
    {"metin": "3 mol atom içerir.", "dogru": true, "hesap": "atom('CO2') == 3"},
    {"metin": "Kütlesi 28 g’dır.", "dogru": false, "hesap": "mk('CO2') == 28"},
@@ -81,6 +81,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 |---|---|
 | `basamak` | `cirak`, `kalfa`, `usta`; test bu sırayla dizilir |
 | `konu` | Öğrenme çıktısının kodu (durak kartında) |
+| `sablon` | Kullanılan ÖSYM şablonunun numarası, 1–17 (`osym-sablonlari.md`): öncüllü soruda 1–5, beş yargıda 6–7, seçme, eşleştirme ve sıralamada 8–12, şıkları sayı olanda 13–17 |
 | `islem` | Doğru şık ancak sayıyla işlem yapılarak bulunuyorsa `true` |
 | `metin` | Kısa bağlam; Usta sorusunda metin, tablo, grafik ya da resimden biri zorunlu |
 | `tablo` | `{"bas": ["Tartım", "Kütle (g)"], "satir": [["Boş", "120"], ["Dolu", "210"]], "not": "…"}` |

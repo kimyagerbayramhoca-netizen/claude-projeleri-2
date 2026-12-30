@@ -1,6 +1,6 @@
 # ÖSYM ölçüsünde sayfa: dizgi, tablo, grafik, üç boyutlu çizim, baskı boyu
 
-Kullanıcının isteği (30 Aralık 2026): yazı, punto, satır aralığı, tablo, renk ve çizgi ÖSYM ölçüsünde; Arial ailesi 9 punto; çizimler güncel üç boyutlu ve CMYK; sayfa 21 × 27 cm, kesim payı 5 mm. **Durumu:** örnek karşılıklı sayfa hazır (gizli depo, `kimya-rotasi/ornek-21x27/`), kullanıcının onayı bekleniyor. Onaydan önce hazır iki ünite bu düzene çevrilmez; onaydan sonra yeni sayfalar bu belgeye göre kurulur ve eski A4 varsayılanı kalkar.
+Kullanıcının isteği (30 Aralık 2026): yazı, punto, satır aralığı, tablo, renk ve çizgi ÖSYM ölçüsünde; Arial ailesi 9 punto; çizimler güncel üç boyutlu ve CMYK; sayfa 21 × 27 cm, kesim payı 5 mm. **Durumu:** kullanıcı örnek karşılıklı sayfayı onayladı (30 Aralık 2026; gizli depo, `kimya-rotasi/ornek-21x27/`). Yeni sayfalar bu belgeye göre kurulur. Hazır iki ünite hâlâ A4'tür; soruları ÖSYM şablonlarına göre elden geçirilirken bu düzene çevrilecek.
 
 ## Ölçüler
 
@@ -33,7 +33,9 @@ Kullanıcının isteği (30 Aralık 2026): yazı, punto, satır aralığı, tabl
 
 ## Yazı tipi
 
-Arial Microsoft'undur ve bu ortamda yoktur. `kitap/fontlar/arial/` içinde `arial.ttf`, `arialbd.ttf`, `ariali.ttf`, `arialbi.ttf` varsa kullanılır (kullanıcı kendi bilgisayarından verir); yoksa harf genişlikleri aynı olan Liberation Sans basılır. İkisi arasında geçince satırlar kaymaz.
+Gerçek Arial (2.82) kullanılır. Microsoft'un ücretsiz dağıttığı özgün paket (`arial32.exe`) ve sözleşmesi gizli depoda, `kitap/fontlar/arial/` içindedir. Dört yüzü `araclar/arial_kur.sh` çıkarır ve parmak izini denetler; `bas.sh` bunu kendiliğinden çağırır. Sözleşmenin dedikleri: sınırsız kurulur, PDF'e alt küme olarak gömülür; dosyalar değiştirilmez, yeniden adlandırılmaz ve **parayla dağıtılmaz**. Bu yüzden TTF dosyası kitapla, zip'le ya da açık depoyla verilmez; matbaaya yalnız yazısı gömülü PDF gider. Paket yalnız projeye kurulur, sisteme değil: eski ünitelerin yedek yazı tipi değişmesin.
+
+Arial bulunamazsa harf genişlikleri aynı olan Liberation Sans devreye girer (satırlar en çok 1 pt oynar) ve `bas.sh` hata verir.
 
 ## Üç boyutlu çizim
 

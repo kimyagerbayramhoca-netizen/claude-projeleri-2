@@ -20,6 +20,7 @@ Dosyalar (uretec/): unite.json plandan gelir, elle değiştirilmez.
 Soru: {
   "basamak": "cirak" | "kalfa" | "usta",
   "konu": "10.1.2",               öğrenme çıktısının kodu (plan.py durak kartında yazar)
+  "sablon": 9,                    ÖSYM şablonunun numarası, 1–17 (osym-sablonlari.md); dağılımı sablon_say.py sayar
   "islem": true,                  sayısal işlem gerekiyorsa
   "metin": "…",                   kısa bağlam (Usta sorusunda metin, tablo ya da grafik zorunlu)
   "tablo": {"bas": ["Element", "Kütle (g)"], "satir": [["Fe", "56"], …]},   "grafik": {…cizge.py…},   "resim": "<svg…> ya da {{yer-tutucu}}",

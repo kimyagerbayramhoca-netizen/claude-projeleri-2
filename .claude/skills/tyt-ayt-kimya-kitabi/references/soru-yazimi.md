@@ -1,6 +1,6 @@
 # Soru ve çözüm yazımı (iki kitapta ortak)
 
-Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geçerlidir. ✓ işaretli kuralı betik denetler (birkaçını yalnız soru bankasında); ötekiler sana, bağımsız çözene ve göz kontrolüne kalır.
+Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geçerlidir. **Hangi soruyu** kuracağın `osym-sablonlari.md` içindedir (kullanıcının isteği: TYT ve AYT soruları ÖSYM'nin soru sorma mantığıyla hazırlanır); burası o sorunun **nasıl** yazılacağını söyler. ✓ işaretli kuralı betik denetler (birkaçını yalnız soru bankasında); ötekiler sana, bağımsız çözene ve göz kontrolüne kalır.
 
 İçindekiler: [Önce sınıra bak](#önce-sınıra-bak) · [Biçim](#biçim) · [Seviye ve karışım](#seviye-ve-karışım) · [Çeldirici](#çeldirici) · [Bağlamlı soru](#bağlamlı-soru) · [Çözüm metni](#çözüm-metni) · [Kısa yazım](#kısa-yazım) · [Her bilgi bir şeye bağlanır](#her-bilgi-bir-şeye-bağlanır) · [Sık düşülen yerler](#sık-düşülen-yerler) · [Doğrulama](#doğrulama) · [Telif](#telif)
 
@@ -54,14 +54,16 @@ Bütün kitaplarda bu üç ad kullanılır. Üstad, yalnız 9 ve 10. sınıf kit
 
 Sınavın kendi oranı (2018–2026). Mini sınav ve denemeler buna yakın kurulur:
 
-| | Öncüllü (I, II, III) | İşlemli |
-|---|---|---|
-| TYT | 23/63 (son beş yıl 13/35) | 13/63 (son beş yıl 10/35) |
-| AYT | 32/117 (son beş yıl 20/65) | 58/117 (son beş yıl 34/65) |
+| | Öncüllü (I, II, III) | Beş yargı | Seçme, eşleştirme, sıralama | Şıkları sayı ya da bağıntı | Hesap isteyen |
+|---|---|---|---|---|---|
+| TYT | 23/63 (son beş yıl 13/35) | 12 (7) | 26 (14) | 2 (1) | 13–14 (10) |
+| AYT | 32/117 (son beş yıl 20/65) | 22 (10) | 17 (11) | 46 (24) | 58–62 (34–38) |
+
+İlk dört sütun soruyu biçimine göre böler. "Hesap isteyen" ayrı bakıştır: TYT'de hesap çoğu kez şıkta değil öncülde ya da sıralamada durur. Aralık, iki ayrı okumadan gelir; orbital saymak ya da grafikten değer okumak birinde hesap sayıldı, ötekinde sayılmadı. Bir teste düşen pay `osym-sablonlari.md` "Test reçetesi" tablosundadır.
 
 ## Çeldirici
 
-Her yanlış şık gerçek bir öğrenci hatasından doğar. Nedeni `"neden"` alanına yazılır, öğrenciye "sen" diye seslenir: "Ters böldün", "Atomu değil molekülü saydın". Nedeni yazılamayan şık rastgeledir, değiştir.
+Her yanlış şık gerçek bir öğrenci hatasından doğar; ÖSYM'nin on bir hata türü ve şıkkın o hatadan nasıl çıkarıldığı `osym-sablonlari.md` "Yanlış şık üretme" tablosundadır. Nedeni `"neden"` alanına yazılır, öğrenciye "sen" diye seslenir: "Ters böldün", "Atomu değil molekülü saydın". Nedeni yazılamayan şık rastgeledir, değiştir.
 
 - ✓ Yanlış şıkkın sayısı o hatanın hesabından çıkar (`"hesap"`). Verilen sayılar öyle seçilir ki her yanılgı da düzgün bir sayı versin; doğru cevap yuvarlak, ötekiler küsuratlıysa öğrenci işlem yapmadan bulur.
 - ✓ Öncüllü soruda neden, o şıkta yanlış değerlendirilen **bütün** yargıları anar: "I yanlış, II doğru: …". Hepsi tek yanılgıdan doğuyorsa `"sanki": ["yanılgıyla I'in hesabı", …]` yazılır; betik o hesabın tam bu şıkka vardığını denetler.

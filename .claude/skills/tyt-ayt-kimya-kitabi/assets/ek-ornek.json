@@ -20,13 +20,13 @@
      {"ad": "II", "metin": "4 tane<br>{CO2}", "ara": "12", "hesap": "4 * atom('CO2')"},
      {"ad": "III", "metin": "3 tane<br>{CO}", "ara": "6", "hesap": "3 * atom('CO')"}]}]},
    {"ad": "usta", "sorular": [
-    {"tur": "test", "et": "Sınav sorusu", "soru": "ÖRNEK: 2 {C2H6O} molekülünde toplam kaç atom vardır?", "siklar": {
+    {"tur": "test", "et": "Sınav sorusu", "sablon": 13, "soru": "ÖRNEK: 2 {C2H6O} molekülünde toplam kaç atom vardır?", "siklar": {
      "A": {"metin": "9", "hesap": "atom('C2H6O')", "neden": "Tek molekülü saydın: 2 + 6 + 1 = 9."},
      "B": {"metin": "11", "hesap": "2 + atom('C2H6O')", "neden": "Çarpmak yerine topladın: 2 + 9 = 11."},
      "C": {"metin": "12", "hesap": "2 * formul('C2H6O')['H']", "neden": "Yalnız H atomlarını saydın: 2 · 6 = 12."},
      "D": {"metin": "16", "hesap": "2 * (atom('C2H6O') - 1)", "neden": "O atomunu atladın: 2 · 8 = 16."},
      "E": {"metin": "18", "hesap": "2 * atom('C2H6O')", "dogru": true}}},
-    {"tur": "test", "et": "Sınav sorusu", "soru": "ÖRNEK: {NH3} molekülü ile ilgili,", "yargilar": [
+    {"tur": "test", "et": "Sınav sorusu", "sablon": 3, "soru": "ÖRNEK: {NH3} molekülü ile ilgili,", "yargilar": [
       {"metin": "4 atom içerir.", "dogru": true, "hesap": "atom('NH3') == 4"},
       {"metin": "3 azot atomu içerir.", "dogru": false, "hesap": "formul('NH3')['N'] == 3"},
       {"metin": "H atomu sayısı N atomu sayısının 3 katıdır.", "dogru": true, "hesap": "formul('NH3')['H'] == 3 * formul('NH3')['N']"}], "siklar": {
@@ -54,13 +54,13 @@
  "mini_sinav": {
   "taslak": true, "ust": "ÖRNEK", "baslik": "ÖRNEK <em>mini sınav</em>", "ipucu": "ÖRNEK: Sorunun <b>neresine</b> bakılacağını yaz.",
   "sorular": [
-   {"soru": "ÖRNEK: 3 {H2SO4} molekülünde toplam kaç atom vardır?", "cozum": "2 + 1 + 4 = 7; 3 · 7 = 21", "siklar": {
+   {"sablon": 13, "soru": "ÖRNEK: 3 {H2SO4} molekülünde toplam kaç atom vardır?", "cozum": "2 + 1 + 4 = 7; 3 · 7 = 21", "siklar": {
     "A": {"metin": "7", "hesap": "atom('H2SO4')", "neden": "Tek molekülü saydın: 2 + 1 + 4 = 7."},
     "B": {"metin": "10", "hesap": "3 + atom('H2SO4')", "neden": "Çarpmak yerine topladın: 3 + 7 = 10."},
     "C": {"metin": "12", "hesap": "3 * formul('H2SO4')['O']", "neden": "Yalnız O atomlarını saydın: 3 · 4 = 12."},
     "D": {"metin": "18", "hesap": "3 * (atom('H2SO4') - 1)", "neden": "S atomunu atladın: 3 · 6 = 18."},
     "E": {"metin": "21", "hesap": "3 * atom('H2SO4')", "dogru": true}}},
-   {"soru": "ÖRNEK: {CH4} molekülü ile ilgili,", "cozum": "1 C ve 4 H atomu: toplam 5 atom", "yargilar": [
+   {"sablon": 3, "soru": "ÖRNEK: {CH4} molekülü ile ilgili,", "cozum": "1 C ve 4 H atomu: toplam 5 atom", "yargilar": [
      {"metin": "4 karbon atomu içerir.", "dogru": false, "hesap": "formul('CH4')['C'] == 4"},
      {"metin": "5 atom içerir.", "dogru": true, "hesap": "atom('CH4') == 5"},
      {"metin": "H atomu sayısı C atomu sayısının 4 katıdır.", "dogru": true, "hesap": "formul('CH4')['H'] == 4 * formul('CH4')['C']"}], "siklar": {
@@ -69,25 +69,25 @@
     "C": {"kume": ["I", "II"], "neden": "I yanlış, III doğru: 1 C, 4 H atomu var."},
     "D": {"kume": ["II", "III"]},
     "E": {"kume": ["I", "II", "III"], "neden": "I yanlış: formüldeki 4, H atomlarının sayısıdır."}}},
-   {"soru": "ÖRNEK: 60 g sıvı 40 mL yer tutuyor. Yoğunluğu kaç g/mL’dir?", "cozum": "60 ÷ 40 = 1,5", "siklar": {
+   {"sablon": 13, "soru": "ÖRNEK: 60 g sıvı 40 mL yer tutuyor. Yoğunluğu kaç g/mL’dir?", "cozum": "60 ÷ 40 = 1,5", "siklar": {
     "A": {"metin": "0,5", "hesap": "(60 - 40) / 40", "neden": "Önce çıkardın: 60 − 40 = 20; 20 ÷ 40 = 0,5."},
     "B": {"metin": "1,5", "hesap": "60 / 40", "dogru": true},
     "C": {"metin": "2,5", "hesap": "(60 + 40) / 40", "neden": "Kütleye hacmi ekledin: 100 ÷ 40 = 2,5."},
     "D": {"metin": "20", "hesap": "60 - 40", "neden": "Bölmek yerine çıkardın: 60 − 40 = 20."},
     "E": {"metin": "100", "hesap": "60 + 40", "neden": "Bölmek yerine topladın: 60 + 40 = 100."}}},
-   {"soru": "ÖRNEK: 0,25 L kaç mL’dir?", "cozum": "0,25 · 1000 = 250", "siklar": {
+   {"sablon": 13, "soru": "ÖRNEK: 0,25 L kaç mL’dir?", "cozum": "0,25 · 1000 = 250", "siklar": {
     "A": {"metin": "2,5", "hesap": "0.25 * 10", "neden": "10 ile çarptın: 0,25 · 10 = 2,5."},
     "B": {"metin": "25", "hesap": "0.25 * 100", "neden": "100 ile çarptın: 0,25 · 100 = 25."},
     "C": {"metin": "250", "hesap": "0.25 * 1000", "dogru": true},
     "D": {"metin": "2500", "hesap": "0.25 * 10000", "neden": "10 000 ile çarptın: bir sıfır fazla."},
     "E": {"metin": "4000", "hesap": "1000 / 0.25", "neden": "Çarpmak yerine böldün: 1000 ÷ 0,25 = 4000."}}},
-   {"soru": "ÖRNEK: 5 {CO2} molekülünde kaç oksijen atomu vardır?", "cozum": "5 · 2 = 10", "siklar": {
+   {"sablon": 13, "soru": "ÖRNEK: 5 {CO2} molekülünde kaç oksijen atomu vardır?", "cozum": "5 · 2 = 10", "siklar": {
     "A": {"metin": "2", "hesap": "formul('CO2')['O']", "neden": "Tek moleküldeki O atomlarını yazdın."},
     "B": {"metin": "5", "hesap": "5 * formul('CO2')['C']", "neden": "C atomlarını saydın: 5 · 1 = 5."},
     "C": {"metin": "7", "hesap": "5 + formul('CO2')['O']", "neden": "Çarpmak yerine topladın: 5 + 2 = 7."},
     "D": {"metin": "10", "hesap": "5 * formul('CO2')['O']", "dogru": true},
     "E": {"metin": "15", "hesap": "5 * atom('CO2')", "neden": "C atomlarını da kattın: 5 · 3 = 15."}}},
-   {"soru": "ÖRNEK: {H2O} ve {NH3} molekülleri için,", "cozum": "{H2O} 3 atom, {NH3} 4 atom; H sayıları 2 ve 3", "yargilar": [
+   {"sablon": 3, "soru": "ÖRNEK: {H2O} ve {NH3} molekülleri için,", "cozum": "{H2O} 3 atom, {NH3} 4 atom; H sayıları 2 ve 3", "yargilar": [
      {"metin": "Atom sayıları eşittir.", "dogru": false, "hesap": "atom('H2O') == atom('NH3')"},
      {"metin": "{NH3} daha çok H atomu içerir.", "dogru": true, "hesap": "formul('NH3')['H'] > formul('H2O')['H']"},
      {"metin": "H atomu sayıları eşittir.", "dogru": false, "hesap": "formul('NH3')['H'] == formul('H2O')['H']"}], "siklar": {
@@ -96,7 +96,7 @@
     "C": {"kume": ["III"], "neden": "II doğru, III yanlış: H sayıları 3 ve 2."},
     "D": {"kume": ["I", "II"], "neden": "I yanlış: 3 ve 4 atom."},
     "E": {"kume": ["II", "III"], "neden": "III yanlış: H sayıları 3 ve 2."}}},
-   {"soru": "ÖRNEK: Yoğunluğu 0,8 g/mL olan 50 mL sıvı kaç gramdır?", "cozum": "50 · 0,8 = 40", "siklar": {
+   {"sablon": 13, "soru": "ÖRNEK: Yoğunluğu 0,8 g/mL olan 50 mL sıvı kaç gramdır?", "cozum": "50 · 0,8 = 40", "siklar": {
     "A": {"metin": "40", "hesap": "50 * 0.8", "dogru": true},
     "B": {"metin": "49,2", "hesap": "50 - 0.8", "neden": "Çarpmak yerine çıkardın: 50 − 0,8 = 49,2."},
     "C": {"metin": "50,8", "hesap": "50 + 0.8", "neden": "Çarpmak yerine topladın: 50 + 0,8 = 50,8."},

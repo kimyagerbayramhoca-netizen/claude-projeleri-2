@@ -1,7 +1,7 @@
 ---
 name: tyt-ayt-kimya-kitabi
 description: >-
-  TYT, AYT, 9 ve 10. sınıf için kimya konu anlatımı kitabı ve soru bankası (Kimya Rotası) hazırlar, matbaaya hazır PDF çıkarır. Konu anlatımı: duraklar, Talim, akıl haritası özeti, 3B sayfası, mini sınav, çark. Soru bankası: durak testi, bağlam temelli soru, sarmal test, deneme, cevap anahtarı, çözüm; tek doğru şık ve hesap denetimi. 2028 YKS'nin yeni programı, hesap sınırları, 180 çıkmış sorunun yeri ve dört kitabın sayfa planı içindedir. Öğretmen ve siyah beyaz nüsha, CMYK, ön kontrol, forma, sırt, kapak. Kullanıcı TYT, AYT, YKS, kimya kitabı, konu anlatımı, soru bankası, test, yeni nesil soru, deneme, fasikül, akıl haritası, çıkmış soru, 3B gözlük, çark, matbaa, CMYK, kapak, forma ya da ISBN dediğinde; "bu konudan test yaz", "bu üniteyi bastıracağım", "bu konudan kaç soru çıktı", "yeni programda bu hesap var mı", "matbaa bu dosyayı kabul eder mi" gibi isteklerde skill'in adını anmasa da bunu kullan.
+  TYT, AYT, 9 ve 10. sınıf için kimya konu anlatımı kitabı ve soru bankası (Kimya Rotası) hazırlar, matbaaya hazır PDF çıkarır. Konu anlatımı: duraklar, Talim, akıl haritası özeti, 3B sayfası, mini sınav, çark. Soru bankası: durak testi, bağlam temelli soru, sarmal test, deneme, cevap anahtarı, çözüm; tek doğru şık ve hesap denetimi. 2028 YKS'nin yeni programı, hesap sınırları, 180 çıkmış sorunun yeri, ÖSYM'nin soru mantığı ve 17 soru şablonu, dört kitabın sayfa planı içindedir. Öğretmen ve siyah beyaz nüsha, CMYK, ön kontrol, forma, sırt, kapak. Kullanıcı TYT, AYT, YKS, kimya kitabı, konu anlatımı, soru bankası, test, yeni nesil soru, soru şablonu, ÖSYM tarzı soru, deneme, fasikül, akıl haritası, çıkmış soru, 3B gözlük, çark, matbaa, CMYK, kapak, forma ya da ISBN dediğinde; "bu konudan test yaz", "bu üniteyi bastıracağım", "bu konudan kaç soru çıktı", "yeni programda bu hesap var mı", "matbaa bu dosyayı kabul eder mi" gibi isteklerde skill'in adını anmasa da bunu kullan.
 ---
 
 # Kimya Rotası: konu anlatımı ve soru bankası
@@ -22,6 +22,7 @@ Amaç: öğrencinin anlayacağı kadar sade, sınava uygun, matbaanın geri çev
 | **TYT ya da AYT konu anlatımı:** ünite açma, sayfa sırası | `references/uniteye-ekleme.md` "TYT ve AYT ünitesi", `references/sayfa-tarifleri.md` |
 | Talim, 3B sayfası, çark, Sınav Radarı, mini sınav, harita sayfası | `references/bes-yenilik.md` |
 | **TYT ya da AYT soru bankası:** test, bağlam testi, sarmal, deneme, çözüm sayfaları | `references/soru-bankasi.md` |
+| **Hangi soru kurulacak:** ÖSYM'nin soru mantığı, 17 şablon ve iskeletleri, yanlış şık yolları, konuya göre şablon, test reçetesi (soru yazılacaksa **hep** okunur) | `references/osym-sablonlari.md` |
 | Soru ve çözüm yazma kuralları (iki kitapta ortak; soru yazılacaksa **hep** okunur) | `references/soru-yazimi.md` |
 | Konu listesi, yeni programda ne değişti, 2027 ile 2028 farkı, ÖSYM listesi çıkınca ne yapılır | `references/kapsam.md` |
 | Hangi konudan kaç soru çıktı, yeni yılın kitapçığını ekleme | `references/cikmis-sorular.md` |
@@ -82,7 +83,7 @@ Tasarım Kimya Rotası'dır: yöresel tur, karakterler, akçe, köşeyi katla. K
 1. Durak kartlarını ve hazır üniteyi yan yana oku: fazlayı, eksiği yaz (`kapsam.md`).
 2. Üniteyi kur (`uniteye-ekleme.md`): hazır ünite kopyalanır, ekleri `ek_kur.py` koyar, sonra sayfalar plan sırasına alınır: açılış → duraklar → 3B → boş ve dolu harita → bağlam örneği → mini sınav.
 3. Durak iki sayfadır: solda anlatım, sağda Talim. Sık çıkan ya da yeni konunun durağı dört sayfadır: üç sayfa anlatım ve örnek, sonra Talim. Hangisinin kaç sayfa olduğu kartta yazar.
-4. Soruları ve eklerin yazılarını yaz (`soru-yazimi.md`, `bes-yenilik.md`).
+4. Soruları ve eklerin yazılarını yaz (`osym-sablonlari.md`, `soru-yazimi.md`, `bes-yenilik.md`).
 5. Denetle, göster (aşağıda "Denetim").
 
 9 ve 10. sınıf ünitelerinde sıra değişmez; ekleri tek komut koyar: `python3 $S/scripts/ek_kur.py <ünite klasörü>`.
@@ -95,7 +96,7 @@ python3 $S/scripts/plan.py TYT 9.4             # yazmadan önce durak kartı
 bash $S/scripts/nushalar.sh $K/kitap/tyt-soru/09-mol-kavrami
 ```
 
-1. Durak kartını oku, on iki satırlık soru planı yap, sonra `uretec/testler/9-4.json` dosyasını yaz. Sayfayı sen dizmezsin: betik soruların boyunu ölçer, sütunlara dağıtır, çözümleri kitabın sonunda toplar.
+1. Durak kartını oku, on iki satırlık soru planı yap (her satırda şablon ve düğüm: `osym-sablonlari.md`), sonra `uretec/testler/9-4.json` dosyasını yaz. Sayfayı sen dizmezsin: betik soruların boyunu ölçer, sütunlara dağıtır, çözümleri kitabın sonunda toplar.
 2. Sıra: durak testleri → bağlam testi → sarmal → açılıştaki hatırlatma haritası (`uretec/harita.json`; ÖRNEK gelir, üstüne yazılır). Denemeler (`TYT deneme`) ve kitabın sonu (`TYT son`) üniteler bitince gelir.
 3. Test sayfası sınav gibi sade durur; oyun ögesi eklenmez.
 
@@ -105,7 +106,7 @@ Dosya biçimi, iletiler ve kitap sonu `soru-bankasi.md` içindedir.
 
 Dördü de gerekir, çünkü her biri ötekinin göremediğini görür:
 
-1. **Betik.** Yazarken `bash $S/scripts/nushalar.sh <ünite>` (birkaç saniye). Soru bankasında `testler` satırı her testin durumunu ayrı yazar; yalnız bir testi yazdıysan ötekilerin ÖRNEK kalması onu kusurlu yapmaz. Teslimden önce hedef klasörle: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap, tek doğru şık ve ön kontrol denetlenir. `HATA` satırı, tutması gerekirken **tutmayan** koşuldur; çıkış kodu 2 ise teslim edilmez. `bak` satırı kusur değildir ama okunur: siyah beyazda renkli kalan öğe, "mavi ok" gibi renge bağlı söz, 5,5 puntodan küçük çizim yazısı (`gri_bak.js`), yarı boş sütun.
+1. **Betik.** Yazarken `bash $S/scripts/nushalar.sh <ünite>` (birkaç saniye). Soru bankasında `testler` satırı her testin durumunu ayrı yazar; yalnız bir testi yazdıysan ötekilerin ÖRNEK kalması onu kusurlu yapmaz. Teslimden önce hedef klasörle: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap, tek doğru şık ve ön kontrol denetlenir. `HATA` satırı, tutması gerekirken **tutmayan** koşuldur; çıkış kodu 2 ise teslim edilmez. Soru türlerinin sınavdakine ne kadar yakın olduğunu `python3 $S/scripts/sablon_say.py <ünite ya da kitap>` yazar (her soruda `"sablon"` numarası ister). `bak` satırı kusur değildir ama okunur: siyah beyazda renkli kalan öğe, "mavi ok" gibi renge bağlı söz, 5,5 puntodan küçük çizim yazısı (`gri_bak.js`), yarı boş sütun.
 2. **Bağımsız çözüm.** Soruları anahtarı görmeyen bir ajana (`opus-danisman`) çözdür; cevapsız metni ve cevapları kapatılmış sayfaları `node $S/scripts/danisman_paketi.js <klasör> <ünite>` hazırlar. Betik iki anlama gelen kökü, eksik kabulü, gerçek dışı sayıyı göremez. İstenecek liste `soru-yazimi.md` "Doğrulama" bölümündedir. Ajan başlatamıyorsan bu adımı yapılmış sayma: kendi çözümün bağımsız değildir, teslimde "bağımsız çözüm yapılmadı" de.
 3. **Göz.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, en çok 15 satır rapor iste. Aralarına siyah beyaz nüshadan 4–6 sayfa kat: soluk piktogram ve kaybolan ok ucu yalnız orada görülür. Bulguyu kendin de doğrula; ajanın her bulgusu kusur değildir. Büyük görseller bağlamı doldurur.
 4. **Özgünlük.** `python3 $S/scripts/ozgunluk.py <ünite> … --kaynak <ÖSYM ve MEB metinleri>`: birebir söz dizisi, yakın anlatım, aynı sayı takımı, kendi sorularımızda yinelenen olay.

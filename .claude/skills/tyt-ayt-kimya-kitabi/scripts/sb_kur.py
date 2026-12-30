@@ -90,7 +90,7 @@ def _sayisal(i, harf, soz=""):
         sik[h] = {"metin": f"{a * b * c:g}", "hesap": f"{a} * {b}" + ("" if c == 1 else f" * {c:g}")}
         sik[h].update({"dogru": True} if c == 1 else {"neden": f"ÖRNEK neden: sonucu {c:g}".replace(".", ",") + " ile çarpar."})
     cel = next(h for h, c in zip(HARF, carp) if c in (2, .5))
-    return {"islem": True, "soru": f"{soz}ÖRNEK soru: Bir kutuda {a} poşet, her poşette {b} misket vardır. Buna göre kutudaki misket sayısı kaçtır?",
+    return {"sablon": 13, "islem": True, "soru": f"{soz}ÖRNEK soru: Bir kutuda {a} poşet, her poşette {b} misket vardır. Buna göre kutudaki misket sayısı kaçtır?",
             "siklar": sik, "celdirici": cel, "cozum": f"ÖRNEK çözüm: {a} · {b} = {a * b}"}
 
 
@@ -116,7 +116,7 @@ def _oncullu(i, harf, islem=False):
         if fark:
             sik[h]["neden"] = "ÖRNEK neden: " + ", ".join(f"{r} {'doğru' if r in dogru else 'yanlış'}" for r in fark) + "."
     cel = next(h for h in HARF if h != harf and len(set(sik[h]["kume"]) ^ set(dogru)) == 1)
-    o = {"soru": "ÖRNEK bilgi: Her poşette 20 misket vardır. Buna göre", "yargilar": yargi, "son": "yargılarından hangileri doğrudur?", "siklar": sik, "celdirici": cel,
+    o = {"sablon": 3, "soru": "ÖRNEK bilgi: Her poşette 20 misket vardır. Buna göre", "yargilar": yargi, "son": "yargılarından hangileri doğrudur?", "siklar": sik, "celdirici": cel,
          "cozum": "ÖRNEK çözüm: poşet sayısı 20 ile çarpılır, yargılar tek tek denetlenir."}
     return dict(o, islem=True) if islem else o
 
@@ -129,7 +129,7 @@ def _sozel(i, harf):
     soz = soz[i % 5:] + soz[:i % 5]
     sik = {h: {"metin": s, "neden": "ÖRNEK neden: öğrenci bu iki kavramı karıştırır."} for h, s in zip(HARF, soz)}
     sik[harf] = {"metin": soz[k], "dogru": True, "dayanak": "konu anlatımında aynen geçen söz"}
-    return {"soru": f"ÖRNEK soru {i + 1}: Bir öğrenci gözlemini defterine yazıyor. Buna göre öğrencinin aşağıdaki sonuçlardan hangisine ulaşması beklenir?", "siklar": sik,
+    return {"sablon": 7, "soru": f"ÖRNEK soru {i + 1}: Bir öğrenci gözlemini defterine yazıyor. Buna göre öğrencinin aşağıdaki sonuçlardan hangisine ulaşması beklenir?", "siklar": sik,
             "celdirici": HARF[(k + 1) % 5], "cozum": "ÖRNEK çözüm: gözlem ile sonuç arasındaki bağ tek cümleyle yazılır."}
 
 

@@ -44,7 +44,7 @@ Kitabı planlarken işe yarayanlar:
 
 - **Sınıf dağılımı:** programdaki 61 TYT sorusunun hepsi 9 ve 10. sınıf konusu; 114 AYT sorusunun 113'ü 11 ve 12. sınıf konusu.
 - **TYT 2021–2026'da neredeyse sabit:** sırayla 9.1, 9.2, 9.3, 9.4, 10.1, 10.2, 10.3'ten birer soru (2026'da 9.1 yerine ikinci bir 9.3).
-- **Biçim:** TYT'de soruların 23/63'ü yargılı, 13/63'ü işlemli; son beş yılda 13/35 ve 10/35. AYT'de 32/117 ve 58/117; son beş yılda 20/65 ve 34/65. Mini sınavın soru biçimi bu orana göre seçilir.
+- **Biçim:** TYT'de soruların 23/63'ü yargılı, 13/63'ü işlemli; son beş yılda 13/35 ve 10/35. AYT'de 32/117 ve 58/117; son beş yılda 20/65 ve 34/65. Mini sınavın soru biçimi bu orana göre seçilir. Aynı 180 sorunun **nasıl kurulduğu** (şık biçimi, adım, düğüm, yanlış şık yolu, şablon) ayrıca okundu: kodlar `$S/kitap-eki/osym_kodlari.json`, sonuç `osym-sablonlari.md`.
 - **Öne çıkan konular:** sıvılar 9.4.3 (7), homojen ve heterojen karışımlar 10.2.1 (8), periyodik sistem 9.2.3 (6), asit ve baz tepkimeleri 10.3.2 (6); sulu çözelti dengeleri 11.6.3 (10), derişim birimleri 11.3.2 (9), elektrot potansiyelleri 12.1.3 (8), hidrokarbonlar 12.3.1 (8), kuantum modeli 11.1.1 (7).
 - **Çok sorulduğu sanılıp az çıkanlar:** atom modelleri 9.2.1 yalnız 1 (2024), kimyanın temel kanunları 10.1.1 yalnız 2 (2018, 2022), mol kavramı 10.1.2 yalnız 2 (2023, 2024). Mol yine de vazgeçilmezdir: 10.1.4'ün ve AYT hesaplarının dilidir.
 

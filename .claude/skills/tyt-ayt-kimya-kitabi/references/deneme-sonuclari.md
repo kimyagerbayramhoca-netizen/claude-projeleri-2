@@ -1,6 +1,6 @@
 # Betiklerin son deneme sonuçları
 
-Hangi betik neyle denendi, ne çıktı, ne denenmedi. En yenisi: [İlk üniteler: TYT 1 ve AYT 1](#ilk-üniteler-tyt-1-ve-ayt-1-30-aralık-2026). Aşağıdaki ilk bölümler baskı betiklerinin denemesidir.
+Hangi betik neyle denendi, ne çıktı, ne denenmedi. En yenisi: [ÖSYM şablonları](#ösym-şablonları-180-sorunun-okunması-30-aralık-2026); ondan önce [İlk üniteler: TYT 1 ve AYT 1](#ilk-üniteler-tyt-1-ve-ayt-1-30-aralık-2026). Aşağıdaki ilk bölümler baskı betiklerinin denemesidir.
 
 29 Aralık 2026 tarihinde, 26 sayfalık gerçek bir ünitenin taşmalı PDF’i, örnek kapak ve örnek akıl haritasıyla denendi. Bu dosya deneme çıktısından üretildi.
 
@@ -267,3 +267,31 @@ Denemede çıkan ve düzeltilen eksikler:
 | Öğretmen nüshasında kırmızı cevaplar tablo satırını 0,9 mm uzatıyor; öğrenci nüshasında sığan Talim orada 0,1 mm bindi | `nushalar.sh` hızlı koşuda öğretmen yerleşimini de ölçer |
 
 **Denenmedi:** kâğıtta baskı, katlama ve gözlük; bağımsız PDF/X-4 doğrulayıcısı; gerçek sorularla deneme sınavı; Köprü ünitesi. Sınıfta, öğrenciyle de denenmedi.
+
+## ÖSYM şablonları: 180 sorunun okunması (30 Aralık 2026)
+
+2018–2026 TYT ve AYT'nin 180 kimya sorusu tek tek okunup kodlandı (şık biçimi, verilen bilgi, istenen iş, adım, zorluk, düğüm, en güçlü yanlış şık, şablon). Kodlar `kitap-eki/osym_kodlari.json`, sonuç `osym-sablonlari.md`. Kataloğu ve özgün örnekleri gizli depo tutar (`kimya-rotasi/osym-katalog/`, 23 sayfa).
+
+| Deneme | Sonuç |
+|---|---|
+| İki bağımsız okuma, aynı kodu verme oranı | Biçim %92, şablon %79, adım %73, zorluk %62 (fark hiçbir soruda birden çok değil), en güçlü yanlış şık %58, düğüm %50. Biçim ve şablonda ayrılanlar yeniden okunup karara bağlandı |
+| Hangi sayıya ne kadar güvenilir | Biçim ve şablon sayısı kesin gibi kullanılır; düğüm ve yanlış şık sayısı ancak aralık olarak |
+| Öncüllü soru sayısı, eski sayımla | Aynı: 23/63 ve 32/117 |
+| Hesap isteyen soru sayısı, eski sayımla | Yakın: 13 ile 14, 58 ile 62; fark orbital sayma ve grafik okuma gibi sınırdaki sorulardan |
+| İlk iki ünitemizin 182 çoktan seçmeli sorusu aynı kodlarla | TYT 1'de kısa seçme sorusu %43 (sınavda %11), beş yargı %10 (%19); AYT 1'de sayı sorusu %54 (%39), beş yargı %6 (%19). Yeni düzene çevrilirken dağılım düzeltilecek |
+| Katalogdaki örnekler: hesap, özgünlük, bağımsız çözüm, göz | Hesaplar kodda. Özgünlük taramasında birebir söz dizisi yok. Dört tur anahtarsız çözümde cevapların hepsi anahtarla aynı çıktı; iki soruda yanlış yol da doğru şıkka vardığı için sayılar değişti |
+| 182 sorunun şablon numarası (`"sablon"`), `sablon_say.py` | Numara yazılınca basılan sayfalar değişmedi (dört `unite.html` bayt bayt aynı). Araç dokuz bozuk örnekle sınandı, dokuzunda da beklenen sonucu verdi. TYT 1'de beş yargı 8 soru eksik, kısa seçme ve eşleştirme 11 fazla; AYT 1'de beş yargı 13 eksik, sayı 13 fazla |
+
+Çıkan dersler:
+
+| Yanlış | Doğrusu |
+|---|---|
+| "Buna göre" sözü önce 81 soruda sayıldı | Sayan desen "sıcaklığına göre" gibi başka sözleri de alıyordu; doğrusu 76. Metinden sayılan her şey birkaç örnekle elle doğrulanır |
+| "Bir gramın ısısını karşılaştırmak" diye yazılan kök, yakıtların birer gram yakıldığını düşündürdü; ikinci bir şık savunulur oldu | "Gram başına verdikleri ısı" ve "her yakıttan bir miktar alıp" |
+| Örneklerin beşinde yanlış yargı hep III'teydi | İskeletteki sıra örnektir, yanlış yargının yeri değiştirilir |
+| Bir şık, bilmeden 2020'nin bir şıkkıyla neredeyse aynı yazılmıştı | Tarama yakaladı. Yeni soru biter bitmez taranır |
+| Sıvı iyot "iletmez" diye verilmişti; gerçekte az da olsa iletir | Moleküler katı örneği naftalin oldu |
+| Seyreltme örneğinde 0,5 · 0,4 ve 100 ÷ 500, çözünürlük örneğinde 40 + 30 da doğru cevabı veriyordu | Kural vardı, denenmemişti: verilen sayılar ikişer ikişer toplanır, çıkarılır, çarpılır, bölünür; doğru cevap çıkıyorsa sayı değişir |
+| Şablon numaraları önce `uretec/` içindeki json'lara yazıldı, bir sonraki kurmada silindi | Kitabın soruları tek yerde yazılıyorsa (`sorular/`) her alan oraya yazılır; json üretilen dosyadır |
+
+**Denenmedi:** ÖSYM'nin resmî cevap anahtarıyla karşılaştırma, bir öğretmenin kodlaması, öteki dersler.
