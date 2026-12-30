@@ -34,6 +34,13 @@ FONT_RT = "http://schemas.openxmlformats.org/officeDocument/2006/relationships/f
 SECT_SIRA = ["headerReference", "footerReference", "footnotePr", "endnotePr", "type", "pgSz", "pgMar", "paperSrc",
              "pgBorders", "lnNumType", "pgNumType", "cols", "formProt", "vAlign", "noEndnote", "titlePg",
              "textDirection", "bidi", "rtlGutter", "docGrid", "printerSettings", "sectPrChange"]
+TBL_SIRA = ["tblStyle", "tblpPr", "tblOverlap", "bidiVisual", "tblStyleRowBandSize", "tblStyleColBandSize", "tblW", "jc",
+            "tblCellSpacing", "tblInd", "tblBorders", "shd", "tblLayout", "tblCellMar", "tblLook", "tblCaption",
+            "tblDescription", "tblPrChange"]
+# settings.xml: yalnız boş belgede bulunan ve son_dokunuslar'ın eklediği ögeler
+AYAR_SIRA = ["zoom", "embedTrueTypeFonts", "mirrorMargins", "proofState", "defaultTabStop", "autoHyphenation",
+             "consecutiveHyphenLimit", "evenAndOddHeaders", "characterSpacingControl", "savePreviewPicture", "updateFields",
+             "footnotePr", "compat", "rsids", "mathPr", "themeFontLang", "clrSchemeMapping", "decimalSymbol", "listSeparator"]
 PPR_SIRA = ["pStyle", "keepNext", "keepLines", "pageBreakBefore", "framePr", "widowControl", "numPr",
             "suppressLineNumbers", "pBdr", "shd", "tabs", "suppressAutoHyphens", "kinsoku", "wordWrap",
             "overflowPunct", "topLinePunct", "autoSpaceDE", "autoSpaceDN", "bidi", "adjustRightInd", "snapToGrid",
@@ -42,6 +49,9 @@ PPR_SIRA = ["pStyle", "keepNext", "keepLines", "pageBreakBefore", "framePr", "wi
 
 
 def _sirali_ekle(ebeveyn, el, sira):
+    """Ögeyi şemadaki (ISO 29500) yerine koyar; aynı adlısı varsa onun yerine geçer."""
+    for c in ebeveyn.findall(el.tag):
+        ebeveyn.remove(c)
     ad = el.tag.split("}")[1]
     i = sira.index(ad) if ad in sira else len(sira)
     for c in ebeveyn:
@@ -467,6 +477,11 @@ class WordYazar:
             sec = self.doc.sections[0]
         else:
             sec = self.doc.add_section(WD_SECTION.ODD_PAGE if tek_sayfa else WD_SECTION.NEW_PAGE)
+            # add_section önceki bölümün bütün ayarlarını kopyalar: dikey hiza o bölümde kalsın, sayfa numarası yeniden başlamasın
+            for c in sec._sectPr.findall(qn("w:vAlign")):
+                sec._sectPr.remove(c)
+            for c in sec._sectPr.findall(qn("w:pgNumType")):
+                c.attrib.pop(qn("w:start"), None)
         d = self.d
         sec.page_width = Mm(d.gen)
         sec.page_height = Mm(d.yuk)
@@ -511,8 +526,6 @@ class WordYazar:
     def sect_ayar(self, sec, numara=None, baslat=None, dikey=None, sutun=None, dn_yeniden=False):
         sp = sec._sectPr
         if numara:
-            for c in sp.findall(qn("w:pgNumType")):
-                sp.remove(c)
             attr = {"w:fmt": numara}
             if baslat:
                 attr["w:start"] = baslat
@@ -520,8 +533,6 @@ class WordYazar:
         if dikey:
             _sirali_ekle(sp, _el("w:vAlign", **{"w:val": dikey}), SECT_SIRA)
         if sutun:
-            for c in sp.findall(qn("w:cols")):
-                sp.remove(c)
             _sirali_ekle(sp, _el("w:cols", **{"w:num": sutun, "w:space": 340}), SECT_SIRA)
         if dn_yeniden:
             fp = _el("w:footnotePr")
@@ -536,7 +547,7 @@ class WordYazar:
         t = tbl._tbl
         tblPr = t.tblPr
         gen = int(self.d.icerik_gen * (0.92 if tur in ("hadis", "dua") else 1.0) / 25.4 * 1440)
-        tblPr.append(_el("w:tblW", **{"w:w": gen, "w:type": "dxa"}))
+        _sirali_ekle(tblPr, _el("w:tblW", **{"w:w": gen, "w:type": "dxa"}), TBL_SIRA)
         kenar = OxmlElement("w:tblBorders")
         if tur == "hadis":
             for yan in ("top", "bottom"):
@@ -546,14 +557,15 @@ class WordYazar:
                 kenar.append(_el(f"w:{yan}", **{"w:val": "single", "w:sz": 4, "w:color": self.cizgi}))
         elif tur in ("kavram", "not", "uyari"):
             kenar.append(_el("w:left", **{"w:val": "single", "w:sz": 18, "w:color": self.cizgi}))
-        for yan in ("top", "left", "bottom", "right", "insideH", "insideV"):
+        yanlar = ("top", "left", "bottom", "right", "insideH", "insideV")
+        for yan in yanlar:
             if kenar.find(qn(f"w:{yan}")) is None:
-                kenar.append(_el(f"w:{yan}", **{"w:val": "nil"}))
-        tblPr.append(kenar)
+                _sirali_ekle(kenar, _el(f"w:{yan}", **{"w:val": "nil"}), yanlar)
+        _sirali_ekle(tblPr, kenar, TBL_SIRA)
         mar = OxmlElement("w:tblCellMar")
         for yan, v in (("top", 90), ("left", 160), ("bottom", 90), ("right", 160)):
             mar.append(_el(f"w:{yan}", **{"w:w": v, "w:type": "dxa"}))
-        tblPr.append(mar)
+        _sirali_ekle(tblPr, mar, TBL_SIRA)
         hucre = tbl.cell(0, 0)
         if tur in ("kavram", "not", "uyari"):
             tcpr = hucre._tc.get_or_add_tcPr()
@@ -690,7 +702,7 @@ class WordYazar:
             kenar.append(_el("w:top", **{"w:val": "single", "w:sz": 8, "w:color": "000000"}))
             kenar.append(_el("w:bottom", **{"w:val": "single", "w:sz": 8, "w:color": "000000"}))
             kenar.append(_el("w:insideH", **{"w:val": "single", "w:sz": 2, "w:color": "999999"}))
-            tblPr.append(kenar)
+            _sirali_ekle(tblPr, kenar, TBL_SIRA)
             # Sayfa sonunda PDF'teki gibi (kitap.css, table.tablo): satır ortasından bölünmez, başlık her sayfada yinelenir;
             # beş satıra kadar tablo hiç bölünmez, uzununda ilk iki ve son iki satır ayrılmaz ki sayfada tek satır kalmasın.
             son = len(b["satirlar"])
@@ -763,7 +775,7 @@ class WordYazar:
         for yan in ("top", "left", "bottom", "right", "insideH"):
             kenar.append(_el(f"w:{yan}", **{"w:val": "nil"}))
         kenar.append(_el("w:insideV", **{"w:val": "single", "w:sz": 2, "w:color": "BBBBBB"}))
-        tblPr.append(kenar)
+        _sirali_ekle(tblPr, kenar, TBL_SIRA)
         bak = tblPr.find(qn("w:tblLook"))
         if bak is not None:  # ilk sütun/satır vurgusu kapalı (yoksa Türkçe sütun kalın görünür)
             for at in ("w:firstColumn", "w:firstRow", "w:lastColumn", "w:lastRow"):
@@ -879,8 +891,6 @@ class WordYazar:
                 ppr = p.get_or_add_pPr()
                 rtl = ppr.find(qn("w:bidi")) is not None or (ppr.find(qn("w:pStyle")) is not None and
                                                             ppr.find(qn("w:pStyle")).get(qn("w:val")) in ("AyetArapca", "Arapca"))
-                for c in ppr.findall(qn("w:spacing")):
-                    ppr.remove(c)
                 ps = ppr.find(qn("w:pStyle"))
                 etiket = ps is not None and ps.get(qn("w:val")) == "KutuBasligi" and p.getparent() is govde
                 _sirali_ekle(ppr, _el("w:spacing", **{"w:before": 200 if etiket else 20, "w:after": 60 if etiket else 20,
@@ -1061,16 +1071,14 @@ class WordYazar:
     def son_dokunuslar(self):
         doc = self.doc
         st = doc.settings.element
-        for ad in ("w:mirrorMargins", "w:evenAndOddHeaders", "w:autoHyphenation", "w:updateFields", "w:embedTrueTypeFonts"):
-            if st.find(qn(ad)) is None:
-                e = _el(ad, **({"w:val": "true"} if ad == "w:updateFields" else {}))
-                st.insert(0, e)
-        st.append(_el("w:consecutiveHyphenLimit", **{"w:val": 2}))
+        for ad, deger in (("zoom", {"w:val": "bestFit", "w:percent": 100}), ("embedTrueTypeFonts", {}), ("mirrorMargins", {}), ("autoHyphenation", {}),
+                          ("consecutiveHyphenLimit", {"w:val": 2}), ("evenAndOddHeaders", {}), ("updateFields", {"w:val": "true"})):
+            _sirali_ekle(st, _el(f"w:{ad}", **deger), AYAR_SIRA)
         # dipnotlar
         fp = _el("w:footnotePr")
         fp.append(_el("w:footnote", **{"w:id": -1}))
         fp.append(_el("w:footnote", **{"w:id": 0}))
-        st.append(fp)
+        _sirali_ekle(st, fp, AYAR_SIRA)
         xml = [f'<w:footnotes {nsdecls("w", "r")}>',
                '<w:footnote w:type="separator" w:id="-1"><w:p><w:pPr><w:spacing w:after="0" w:line="240" w:lineRule="auto"/></w:pPr>'
                '<w:r><w:separator/></w:r></w:p></w:footnote>',
@@ -1106,9 +1114,9 @@ class WordYazar:
             self.notlar.append("yazı tipi tablosu bulunamadı; yazı tipleri gömülmedi")
             return
         kok = parse_xml(ft_part.blob)
-        gomulecek = [(self.govde_font, "Regular", self.yt.metin_dosyalari.get("Regular")),
-                     (self.govde_font, "Italic", self.yt.metin_dosyalari.get("Italic")),
+        gomulecek = [(self.govde_font, "Regular", self.yt.metin_dosyalari.get("Regular")),  # her ailede şemanın sırasıyla
                      (self.govde_font, "Bold", self.yt.metin_dosyalari.get("Bold")),
+                     (self.govde_font, "Italic", self.yt.metin_dosyalari.get("Italic")),
                      (self.govde_font, "BoldItalic", self.yt.metin_dosyalari.get("Bold Italic")),
                      ("Amiri", "Regular", self.yt.amiri["Regular"]), ("Amiri", "Bold", self.yt.amiri["Bold"]),
                      ("Amiri Quran", "Regular", self.yt.amiri_quran)]
