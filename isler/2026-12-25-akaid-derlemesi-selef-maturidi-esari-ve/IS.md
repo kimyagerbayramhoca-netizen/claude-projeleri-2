@@ -252,7 +252,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 ## Sıradaki adımlar
 **Kitap kullanıcının sözüyle bekliyor:** 9. sayfaya kullanıcı söyleyince geçilir. O zamana kadar ortak `islami-kitap` skill'i geliştirilir, her turda bir parça:
 - [x] 1 Kaynak denetimi (`kitap.py mukabele`): yazıldı, denendi, kullanıcının onayıyla ana dala alındı (PR 33)
-- [ ] 2 Derleme kitap usulü (`islami-kitap/references/derleme-kitap.md`). Dört küçük parça, hepsi tek PR'da toplanır; bitince ana dala alınması sorulur:
+- [ ] 2 Derleme kitap usulü (`islami-kitap/references/derleme-kitap.md`). Dört küçük parça, hepsi tek PR'da toplanır (PR 34, taslak); bitince ana dala alınması sorulur:
   - [x] 2a Usulün gövdesi: yazmadan önce, konunun iskeleti, nakil ve denge, sayfa sayfa çalışma
   - [ ] 2b İzahın, yorumun ve özetin biçimi; kitabın başında söylenecekler; yeni derlemenin başlayacağı küçük, kaynaklı bir örnek konu
   - [ ] 2c Akıl haritası: kitabın yazı tipiyle, siyah-beyaz, Görsel Stüdyo ile
