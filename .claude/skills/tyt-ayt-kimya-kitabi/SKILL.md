@@ -1,115 +1,132 @@
 ---
 name: tyt-ayt-kimya-kitabi
 description: >-
-  TYT, AYT, 9 ve 10. sınıf kimya konu anlatımı kitabı (Kimya Rotası), fasikülü ya da tek konu hazırlar ve matbaaya hazır PDF çıkarır: konu anlatımı, akıl haritası özeti (dolu ve boşluklu), Talim (karşı sayfa alıştırması), süreli mini sınav, çıkmış soru sayımı (Sınav Radarı), gözlükle bakılan 3B sayfası, kesilen mol ve element çarkı; öğretmen ve siyah beyaz nüsha, CMYK çevrimi, baskı ön kontrolü, sırt, forma, kapak. Kullanıcı TYT, AYT, YKS, kimya kitabı, Kimya Rotası, konu anlatımı, fasikül, konu özeti, akıl haritası, deneme, mini sınav, çıkmış soru, 3B gözlük, çark, matbaa, CMYK, PDF/X, kapak, sırt, forma, künye ya da ISBN dediğinde; "bu üniteyi bastıracağım", "özetini harita yap", "bu konudan kaç soru çıktı", "matbaa bu dosyayı kabul eder mi" gibi isteklerde skill'in adını anmasa da bunu kullan.
+  TYT, AYT, 9 ve 10. sınıf için kimya konu anlatımı kitabı ve soru bankası (Kimya Rotası) hazırlar, matbaaya hazır PDF çıkarır. Konu anlatımı: duraklar, Talim, akıl haritası özeti, 3B sayfası, mini sınav, çark. Soru bankası: durak testi, bağlam temelli soru, sarmal test, deneme, cevap anahtarı, çözüm; tek doğru şık ve hesap denetimi. 2028 YKS'nin yeni programı, hesap sınırları, 180 çıkmış sorunun yeri ve dört kitabın sayfa planı içindedir. Öğretmen ve siyah beyaz nüsha, CMYK, ön kontrol, forma, sırt, kapak. Kullanıcı TYT, AYT, YKS, kimya kitabı, konu anlatımı, soru bankası, test, yeni nesil soru, deneme, fasikül, akıl haritası, çıkmış soru, 3B gözlük, çark, matbaa, CMYK, kapak, forma ya da ISBN dediğinde; "bu konudan test yaz", "bu üniteyi bastıracağım", "bu konudan kaç soru çıktı", "yeni programda bu hesap var mı", "matbaa bu dosyayı kabul eder mi" gibi isteklerde skill'in adını anmasa da bunu kullan.
 ---
 
-# TYT / AYT kimya kitabı
+# Kimya Rotası: konu anlatımı ve soru bankası
 
-Amaç: öğrencinin anlayacağı kadar sade, matbaanın geri çevirmeyeceği kadar düzgün konu anlatımı kitabı. İki kural her şeyin önündedir: **içerik doğru olur** (her sayı kodla hesaplanır) ve **konu özeti akıl haritasıdır** (düz metin özet yazılmaz).
+Amaç: öğrencinin anlayacağı kadar sade, sınava uygun, matbaanın geri çevirmeyeceği kadar düzgün kitap. Dört kural her işte geçerlidir:
 
-`$S` bu skill'in klasörüdür. `S` tam yolla yazılır ve her yeni kabukta yeniden verilir; o zaman komutun çalıştırıldığı klasör önemli değildir. Sayfa, harita ve kapak yazı tipleri `$S/fontlar` içindedir.
+1. **İçerik doğrudur.** Her sayı ve cevap kodla yeniden hesaplanır; kimyasal gerçek ve günlük değer kaynaktan doğrulanır. Emin olunmayan değer kitaba girmez; "doğrulanamadı" gibi bir işaret de sayfaya yazılmaz, onun yerine değer değiştirilir.
+2. **Programın sınırı aşılmaz.** TYT ve AYT kitapları 2028 YKS'nin yeni programına göredir. Soru ya da sayfa yazmadan önce durağın kartı okunur (`plan.py TYT 9.4`).
+3. **Konu özeti akıl haritasıdır.** Düz metin özet yazılmaz.
+4. **Metin ve soru bizimdir.** ÖSYM, MEB ve yayınevi metninden cümle, soru, şık ya da sayı seti alınmaz.
 
-**Kitabın kendisi başka daldadır:** 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 630 MB, ana dalla ortak geçmişi yok, birleştirilmez). `kitap/` ile başlayan bir yol gerekiyorsa o dalı bu depoya çekme; betik yalnız gereken üniteyi ayrı bir klasöre birkaç saniyede açar:
+`$S` bu skill'in klasörüdür, `$K` kitabın açıldığı çalışma klasörü. İkisi de tam yolla yazılır ve her yeni kabukta yeniden verilir; o zaman komutun nerede çalıştırıldığı önemli değildir.
 
-```bash
-bash $S/scripts/kitap_dali.sh <klasör> 9-sinif-yerel/04-periyodik-tablo
-```
-
-## Hangi dosya ne zaman okunur
+## Hangi iş, hangi belge
 
 | İş | Oku |
 |---|---|
-| Konu seçimi, ünite planı, eksik konular | `references/kapsam.md` |
-| Sayfa düzeni, konu akışı | `references/sayfa-tarifleri.md` |
-| Ek sayfaları üniteye koyma (tek komut), sayfa sırası, akçe, yeni 9/10 ya da TYT/AYT ünitesi açma | `references/uniteye-ekleme.md` |
-| Talim (karşı sayfa alıştırması), 3B sayfası, çark, Sınav Radarı, mini sınav: soruların ve yazıların kuralları | `references/bes-yenilik.md` |
-| Hangi konudan kaç soru çıktı, yeni yılın kitapçığını sayıma ekleme | `references/cikmis-sorular.md` |
-| Akıl haritası, öteki görseller | `references/gorsel-ve-akil-haritasi.md` |
-| Soru ve çözüm yazımı | `references/soru-yazimi.md` |
-| CMYK, taşma, matbaaya teslim | `references/baski.md` |
+| **TYT ya da AYT konu anlatımı:** ünite açma, sayfa sırası | `references/uniteye-ekleme.md` "TYT ve AYT ünitesi", `references/sayfa-tarifleri.md` |
+| Talim, 3B sayfası, çark, Sınav Radarı, mini sınav, harita sayfası | `references/bes-yenilik.md` |
+| **TYT ya da AYT soru bankası:** test, bağlam testi, sarmal, deneme, çözüm sayfaları | `references/soru-bankasi.md` |
+| Soru ve çözüm yazma kuralları (iki kitapta ortak; soru yazılacaksa **hep** okunur) | `references/soru-yazimi.md` |
+| Konu listesi, yeni programda ne değişti, 2027 ile 2028 farkı, ÖSYM listesi çıkınca ne yapılır | `references/kapsam.md` |
+| Hangi konudan kaç soru çıktı, yeni yılın kitapçığını ekleme | `references/cikmis-sorular.md` |
+| **9 ya da 10. sınıf ünitesi:** ek sayfa koyma, yeni ünite açma | `references/uniteye-ekleme.md`, `references/bes-yenilik.md` |
+| Akıl haritası ve öteki görseller | `references/gorsel-ve-akil-haritasi.md` |
+| Fasikül ya da tek yapraklık ders notu (Kimya Rotası tasarımı istenmiyorsa) | `references/sayfa-tarifleri.md` "Sade sayfayı dizmek" |
+| Yalnız baskı: CMYK, taşma, matbaanın geri çevirdiği dosya | `references/baski.md` |
 | Kapak, künye, ISBN | `references/kapak-ve-kunye.md` |
-| Betikler en son nasıl sonuç verdi | `references/deneme-sonuclari.md` |
+| Betikler en son nasıl sonuç verdi, ne denenmedi | `references/deneme-sonuclari.md` |
 
 Yalnız o iş için gereken dosyayı aç; hepsini birden okuma.
 
 ## Başlamadan önce
 
-Depoda `CLAUDE.md` ve `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le çelişirse onlar geçerlidir.
-
-Şunları kullanıcıdan ya da matbaadan öğren. Yanıt yoksa varsayılanla ilerle ve teslimde hangi varsayımı yaptığını söyle; eksik bilgi yüzünden işi durdurma.
+Depoda `CLAUDE.md`, işin `IS.md` dosyası ya da `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le çelişirse onlar geçerlidir. Aşağıdakileri kullanıcıdan ya da matbaadan öğren. Yanıt yoksa varsayılanla ilerle ve teslimde hangi varsayımı yaptığını söyle; eksik bilgi yüzünden işi durdurma.
 
 | Bilgi | Varsayılan | Neden önemli |
 |---|---|---|
-| Sınav (TYT/AYT), yıl, program | TYT, o yılın MEB kazanım belgesi ve ÖSYM kılavuzu (adresler `kapsam.md` içinde) | Konu listesi yıla göre değişir |
-| Kitap boyu | 210×297 mm | Sonradan değişirse bütün sayfalar yeniden dizilir |
+| Sınav ve yıl | 2028 YKS; 9 ve 10. sınıf TYT, 11 ve 12. sınıf AYT | ÖSYM 2028 listesini yayımlamadı; 2027 istenirse konular değişir (`kapsam.md`) |
+| Kitap boyu | 210 × 297 mm | Sonradan değişirse bütün sayfalar yeniden dizilir |
 | Kâğıt | Kuşe (`--kagit kuse`) | Renk profili ve mürekkep sınırı kâğıda bağlıdır |
 | Cilt | Tutkal, 16'lık forma | Sırt genişliğini ve boş sayfa sayısını belirler |
 | Matbaanın istediği dosya | PDF/X-4, CMYK, 3 mm taşma | Bazı matbaalar başka standart ister |
 
-## Onay kapıları
+**Onay kapıları.** Kitap büyük iştir; yanlış yönde giden bir ünite günlerce emek kaybıdır. Sıra: örnek ünite → kullanıcı beğenince sıradaki ünite → ünite dalgası ve birleşik kitap için ayrı onay. Kullanıcı yalnız örnek istediyse yalnız örneği yap. Hazır 9 ve 10. sınıf ünitelerine ek koymak da ayrı onay ister.
 
-Kitap büyük iştir; yanlış yönde giden bir ünite günlerce emek kaybıdır. Bu yüzden:
+## Kitabı açma
 
-1. Önce **tek konu** örneği yap: anlatım, örnek, akıl haritası, kısa test.
-2. Kullanıcı beğenince **bir ünite** yap.
-3. Ünite de onaylanınca ötekilere geç. Ünite dalgası ve birleşik kitap için ayrı onay al.
-
-Kullanıcı yalnız örnek istediyse yalnız örneği yap.
-
-## İş akışı
-
-1. **Kapsam.** Konuyu `kapsam.md` haritasında bul. Depoda işlenmiş ünite varsa ondan başla, sıfırdan yazma.
-2. **Plan.** Kazanımları, sayfa sırasını ve soru dağılımını tek sayfalık listeye yaz.
-3. **Konu anlatımı.** `sayfa-tarifleri.md` sırasını izle. Metni kendin yaz; yayınevi ve ÖSYM metninden cümle, soru ya da sayı seti alma.
-4. **Akıl haritası özeti.** Her konunun sonuna bir harita (aşağıda).
-5. **Sorular.** `soru-yazimi.md` kuralları. Her sorunun çözümünü ve çeldirici nedenini yaz.
-6. **Doğrulama.** Her sayıyı ve cevabı kodla yeniden hesapla. Yeni sayfanın yanına küçük bir `dogrula.py` koy: sayfanın HTML'sini okusun, her sayıyı hesaplasın, çizimdeki adetleri saysın, denetlenmeyen sayı kalırsa hata versin. Depodaki ünitelerde bu iş `uretec/dogrula.py` dosyasındadır.
-7. **PDF ve ön kontrol.** Yazarken `bash $S/scripts/nushalar.sh <ünite klasörü>` birkaç saniyede kurar ve denetler. Teslimden önce `<hedef klasör>` da verilir: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap ve baskı ön kontrolü çalışır. Kusur varsa çıkış kodu 2 olur ve satırını yazar.
-8. **Kapak, sırt, forma** (aşağıda, "Baskı zinciri").
-9. **Gözle kontrol.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, kısa metin raporu iste. Bilim, öğrencinin yanlış anlayacağı ifade, Türkçe ve çizim ayrı ayrı sorulur; betikler bunları göremez. Büyük görseller bağlamı doldurur.
-10. **Teslim.** Dosyaları gönder; ne denendiğini ve ne denenmediğini açıkça söyle.
-
-## Konu anlatımı sayfası
-
-**Varsayılan tasarım Kimya Rotası'dır** (yöresel tur, karakterler, akçe, köşeyi katla). Kullanıcı sade tasarımı geri çevirdi. Yeni TYT ya da AYT sayfası kitap dalının çalışma kopyasında, hazır üniteden başlayarak yapılır: `uretec/sablon.html` + `meta.json` + `kur.py`, ortak kod `kitap/yerel-ortak/`. Yeni yazılan her durak iki sayfadır: solda anlatım, sağda Talim.
-
-**Ek sayfalar** bütün kitaplarda ortaktır, kodu `$S/kitap-eki/` içindedir: Talim (her durak), 3B sayfası (ünitede bir), Sınav Radarı kutusu (gerçek sayım), mini sınav (ünite sonu), çark yaprağı (kitap sonu). Üniteye tek komut koyar, soruları örnek olarak açar; sen soruları yazarsın:
+Kitabın kendisi başka daldadır: 9 ve 10. sınıf üniteleri, ortak kod (`kitap/yerel-ortak`, `render.js`) ve `kitap/PROJE-DURUMU.md` yalnız `claude/max-file-upload-limit-62wc8f` dalında durur (yaklaşık 630 MB, ana dalla ortak geçmişi yok, birleştirilmez). O dalı bu depoya çekme; betik gerekeni ayrı bir klasöre birkaç saniyede açar, ekleri de kopyalar:
 
 ```bash
-python3 $S/scripts/ek_kur.py <ünite klasörü>          # kitabın son ünitesinde --cark, istenmeyen ek için --yok 3b
+bash $S/scripts/kitap_dali.sh $K                                  # yalnız ortak kod (soru bankasına yeter)
+bash $S/scripts/kitap_dali.sh $K 10-sinif-yerel/02-mol-kavrami    # ayrıca hazır ünite
 ```
 
-Kurulum `references/uniteye-ekleme.md`, soru kuralları `references/bes-yenilik.md` içinde. Hazır 11 üniteye eklemek ayrı onay ister.
+Kod kuralı: ortak dosyalara (`stil.css`, `kur_ortak.py`, `render.js`, `uc_boyut.py`) dokunulmaz. Yeni özellik `$S/kitap-eki/` altında ayrı modül olur; onu çağırmayan ünitenin çıktısı değişmez.
 
-**Sade sayfa** yalnız kullanıcı isterse (Kimya Rotası dışındaki fasikül, tek yapraklık ders notu):
+## Dört kitabın planı
+
+Sayfa, test ve soru sayıları, sayfa numaraları ve süreler elle yazılmaz; plan kurallardan hesaplar.
 
 ```bash
-cp $S/assets/sayfa-iskelet.html sayfa-1.html      # köşeli ayraçları doldur, kullanmadığın bloğu sil
-python3 $S/scripts/sayfa_yap.py sayfa-1.html -o sayfa-1.pdf --ekran sayfa-1-a4.pdf --png sayfa-1.png --baslik "Kitap adı"
+python3 $S/scripts/plan.py            # dört kitabın özeti
+python3 $S/scripts/plan.py TYT        # üniteler, duraklar, hangisi hazır
+python3 $S/scripts/plan.py TYT 9      # ünite kartı: iki kitaptaki sayfalar, testler
+python3 $S/scripts/plan.py TYT 9.4    # durak kartı: ne işlenir, hesap sınırı, sınavda ne çıktı, testin karışımı
 ```
 
-Biçim `$S/assets/sayfa.css` dosyasından gelir; renkler akıl haritası ve kapakla aynıdır. Tek numara sağ, çift numara sol sayfadır, cilt payı kendiliğinden sırta geçer. `-o` kesim izli matbaa nüshasıdır, `--ekran` kullanıcıya gösterilecek izsiz nüshadır. Betik sayfayı tarayıcıda ölçer ve kalan boş yeri yazar. İçerik sığmazsa, yazı kutusundan taşar, üst üste biner ya da kesime yaklaşırsa, bir işaret yazı tipinde yoksa çıkış kodu 2 olur. O zaman yazıyı küçültme: metni kısalt ya da konuyu iki sayfaya böl. Dolu bir sayfada blokların arasında 4–5 mm boşluk kalmalı.
+**Numara iki kitapta ortaktır:** konu anlatımının 9.4 durağını bitiren öğrenci soru bankasında Test 9.4'ü açar; test de altında konu anlatımının sayfasını yazar. Bu yüzden durak adını ya da sırasını tek kitapta değiştirme.
 
-## Konu özeti = akıl haritası
+## Konu anlatımı hattı
+
+Tasarım Kimya Rotası'dır: yöresel tur, karakterler, akçe, köşeyi katla. Kullanıcı sade tasarımı geri çevirdi. En yakın **hazır üniteden** başlanır; sıfırdan sayfa çizmeye girişme, önce hazır parçaya bak.
+
+1. Durak kartlarını ve hazır üniteyi yan yana oku: fazlayı, eksiği yaz (`kapsam.md`).
+2. Üniteyi plandaki sırayla kur (`uniteye-ekleme.md`): açılış → duraklar → 3B → boş ve dolu harita → bağlam örneği → mini sınav.
+3. Durak iki sayfadır: solda anlatım, sağda Talim. Sık çıkan ya da yeni konunun durağı dört sayfadır: üç sayfa anlatım ve örnek, sonra Talim. Hangisinin kaç sayfa olduğu kartta yazar.
+4. Soruları ve eklerin yazılarını yaz (`soru-yazimi.md`, `bes-yenilik.md`).
+5. Denetle, göster (aşağıda "Denetim").
+
+9 ve 10. sınıf ünitelerinin düzeni başkadır; onlara ekleri tek komut koyar: `python3 $S/scripts/ek_kur.py <ünite klasörü>`.
+
+## Soru bankası hattı
+
+```bash
+python3 $S/scripts/sb_kur.py $K TYT 9          # ünite açılır: açılış, testler, bağlam, sarmal; sorular ÖRNEK gelir
+python3 $S/scripts/plan.py TYT 9.4             # yazmadan önce durak kartı
+bash $S/scripts/nushalar.sh $K/kitap/tyt-soru/09-mol-kavrami
+```
+
+1. Durak kartını oku, on iki satırlık soru planı yap, sonra `uretec/testler/9-4.json` dosyasını yaz. Sayfayı sen dizmezsin: betik soruların boyunu ölçer, sütunlara dağıtır, çözümleri kitabın sonunda toplar.
+2. Sıra: durak testleri → bağlam testi → sarmal → harita. Denemeler (`TYT deneme`) ve kitabın sonu (`TYT son`) üniteler bitince gelir.
+3. Test sayfası sınav gibi sade durur; oyun ögesi eklenmez.
+
+Dosya biçimi, iletiler ve kitap sonu `soru-bankasi.md` içindedir.
+
+## Denetim
+
+Üçü de gerekir, çünkü her biri ötekinin göremediğini görür:
+
+1. **Betik.** Yazarken `bash $S/scripts/nushalar.sh <ünite>` (birkaç saniye). Teslimden önce hedef klasörle: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap, tek doğru şık ve ön kontrol denetlenir. `HATA` satırı, tutması gerekirken **tutmayan** koşuldur; çıkış kodu 2 ise teslim edilmez.
+2. **Bağımsız çözüm.** Soruları anahtarı görmeyen bir ajana (`opus-danisman`) çözdür. Betik iki anlama gelen kökü, eksik kabulü, gerçek dışı sayıyı göremez.
+3. **Göz.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, en çok 15 satır rapor iste. Büyük görseller bağlamı doldurur.
+
+Cevabı değişen ya da yeniden yazılan soru üçünden de yeniden geçer.
+
+## Akıl haritası
 
 ```bash
 python3 $S/scripts/akil_haritasi.py harita.json -o harita.pdf                # dolu
 python3 $S/scripts/akil_haritasi.py harita.json -o harita-bos.pdf --bosluklu # öğrenci dolduracak
 ```
 
-`$S/assets/akil-haritasi-ornek.json` dosyasını kopyalayıp içeriğini değiştir. Dolu ve boşluklu nüsha aynı yerleşimdedir; dolu harita cevap anahtarı olur. Betik gerçek tarayıcıyla ölçer: yazı taşarsa, çakışırsa ya da font bozulursa çıkış kodu 2 olur. Bu durumda yazıyı küçültmeye çalışma, ifadeleri kısalt ya da konuyu iki haritaya böl.
-
-İyi harita: 5–7 dal, dal başına 2–5 düğüm, düğüm başına tek düşünce. Cümle değil anahtar ifade yaz. Öğrencinin hatırlaması gereken yeri `[[...]]` içine al.
+`$S/assets/akil-haritasi-ornek.json` dosyasını kopyalayıp içeriğini değiştir. Ünitede dosya `uretec/harita.json` adını alır; konu anlatımı da soru bankası da onu kullanır. İyi harita: 5–7 dal, dal başına 2–5 düğüm, düğüm başına tek düşünce; cümle değil anahtar ifade. Öğrencinin hatırlaması gereken yer `[[...]]` içine alınır. Yazı taşarsa, çakışırsa ya da font bozulursa çıkış kodu 2 olur: yazıyı küçültme, ifadeyi kısalt ya da konuyu ikiye böl.
 
 ## Baskı zinciri
+
+`nushalar.sh` bir ünitenin CMYK nüshasını ve ön kontrolünü kendisi yapar. Aşağıdaki komutlar birleşik kitap, kapak ve dışarıdan gelen dosya içindir.
 
 ```bash
 bash $S/scripts/araclari_kur.sh                                     # oturum başına bir kez
 python3 $S/scripts/baskiya_hazirla.py ic-baski.pdf -o ic-cmyk.pdf --baslik "Kitap adı" --kagit kuse
 python3 $S/scripts/on_kontrol.py ic-cmyk.pdf --boy 210x297 --kat 16
-python3 $S/scripts/sirt_forma.py 186 --gramaj 80 --hacim 1.25        # sırt ve forma
-python3 $S/scripts/kapak_yap.py kapak.json -o kapak.pdf --sirt 10.2 --png kapak.png
+python3 $S/scripts/sirt_forma.py 272 --gramaj 80 --hacim 1.25        # sırt ve forma
+python3 $S/scripts/kapak_yap.py kapak.json -o kapak.pdf --sirt 14.2 --png kapak.png     # sırt: bir önceki komutun sonucu
 python3 $S/scripts/baskiya_hazirla.py kapak.pdf -o kapak-cmyk.pdf --baslik "Kitap adı, kapak"
 ```
 
@@ -118,21 +135,24 @@ python3 $S/scripts/baskiya_hazirla.py kapak.pdf -o kapak-cmyk.pdf --baslik "Kita
 - PDF/X-4 etiketi eklenir ama bağımsız bir doğrulayıcıyla sınanmaz. Matbaadan kendi ön kontrolünü yapmasını iste ve bunu teslimde söyle.
 - Baskıdan önce matbaadan renkli prova istemeyi öner; ekrandaki renk kâğıttaki renk değildir.
 
-## Görsel stüdyo skill'i
+**Baskıda sorun çıkaran şeyler:**
 
-Skill listesinde `gorsel-studyo` varsa poster, infografik, kapak çizimi ve tanıtım görseli için onu yükle. Akıl haritasını ise bu skill'in betiğiyle yap, çünkü boşluklu nüsha, font ve baskı denetimi buradadır. Görsel stüdyo yoksa iş durmaz. Dışarıdaki tasarım hizmetlerine içerik gönderme; kullanıcı açıkça isterse gönder.
-
-## Baskıda sorun çıkaran şeyler
-
-- Değişken font, emoji ve CSS `filter` PDF'te Type 3 font ya da düşük çözünürlüklü resim üretir. Statik TTF kullan.
+- Değişken font, emoji ve CSS `filter` PDF'te Type 3 font ya da düşük çözünürlüklü resim üretir. Statik TTF kullan (`$S/fontlar`).
 - SVG'de konturlu yazı kullanma; yazıyı açık zemine koy.
 - Gövde yazısı saf siyah (#000) olsun. Üç dört mürekkeple basılan küçük yazı, kalıplar kayınca bulanıklaşır.
 - → ↓ ↑ δ α Δ Σ ↔ ✓ ★ işaretlerini kalın yazıda kullanma; şekille çiz. Fontta yoksa başka font araya girer.
 - Zemin rengi ve resim kesim çizgisinin 3 mm dışına uzansın; yazı kesimden en az 5 mm içeride dursun.
 
-## Teslim listesi
+## Dışarıya giden içerik
 
-- İç sayfalar CMYK PDF ve ön kontrol sonucu
-- Kapak CMYK PDF (sırt genişliği matbaanın kâğıdına göre)
-- Öğretmen nüshası ya da cevap anahtarı
-- Yapılan varsayımlar ve matbaaya sorulacaklar (`references/baski.md` sonunda)
+- Çalışma deposu herkese açıktır: sorular, cevaplar, sayfa metni ve PDF depoya konmaz, kullanıcıya dosya olarak gönderilir. Depoya yalnız araç ve plan girer.
+- Dışarıdaki tasarım hizmetlerine içerik gönderme; kullanıcı açıkça isterse gönder.
+- Poster, infografik ya da kapak çizimi gerekiyorsa ve skill listesinde `gorsel-studyo` varsa onu yükle. Akıl haritası yine bu skill'in betiğiyle yapılır: boş nüsha, font ve baskı denetimi buradadır.
+
+## Teslim
+
+- İç sayfalar: öğrenci nüshası ve matbaa için CMYK PDF, ön kontrol sonucu
+- Öğretmen nüshası; soru bankasında cevap anahtarı ve çözümler
+- Kitap bitiyorsa kapak CMYK PDF (sırt genişliği matbaanın kâğıdına göre)
+- Mesajda kısaca: yapılan varsayımlar, neyin nasıl denendiği, neyin denenmediği, matbaaya sorulacaklar (`references/baski.md` sonunda)
+- Depoda `teslim-kontrolu` skill'i varsa satışa giden dosya önce o kapıdan geçer

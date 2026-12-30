@@ -1,19 +1,31 @@
-# Sayfa tarifleri
+# Sayfa tarifleri (konu anlatımı)
 
-Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
+Hangi sayfanın kitabın kaçıncı sayfasında durduğunu `plan.py TYT 9` yazar; ünitenin kuruluşu `uniteye-ekleme.md` içindedir. Burada her sayfada **ne olduğu** yazar. Soru bankasının sayfaları `soru-bankasi.md` içindedir.
+
+## TYT ve AYT ünitesinin sayfaları
 
 | Sıra | Sayfa | İçinde ne var | Sınır |
 |---|---|---|---|
-| 1 | Ünite açılışı | Konunun sorusu, gündelik bir olay, kazanımlar | 1 sayfa, en fazla 5 kazanım |
-| 2 | Konu anlatımı | Tek fikir, bir şekil, bir tablo ya da örnek | Sayfa başına tek ana fikir |
-| 3 | Çözümlü örnek | Soru, düşünme yolu, işlem, sağlama | Konu başına 2–4 |
-| 4 | Sıra sende | Örneğin benzeri, boş çözüm alanı | Örneğin hemen altında |
-| 5 | Kutular | **Dikkat** (sık hata), **Tuzak** (sınavda şaşırtan), **Püf** (kısa yol) | Sayfada en fazla 2 kutu |
-| 6 | **Akıl haritası özeti** | Konunun tamamı tek sayfada | Her konunun sonunda, dolu nüsha |
-| 7 | Boşluklu harita | Aynı harita, cevap yerleri boş | Dolu haritadan en az bir yaprak sonra |
-| 8 | Testler | Kalfa → Usta → Üstad | 10–12 soru / test |
-| 9 | Ünite denemesi | Karışık sorular, süre bilgisi | Ünite sonunda |
-| 10 | Cevap anahtarı ve çözümler | Kısa gerekçe, çeldiricinin neden yanlış olduğu | Kitabın ya da ünitenin sonunda |
+| 1 | Açılış, sol | Turun yolu ve haritası, ünitenin sorusu: gündelik bir olay | Uzun metin yok |
+| 2 | Açılış, sağ | **"Hazır mısın?"** (aşağıda), Sınav Radarı, her durağın soru bankasındaki testi ve sayfası | Tek sayfa |
+| 3 | Anlatım (durağın sol sayfası) | Tek fikir, bir çizim, bir çözümlü örnek, radar kutusu | En çok 3–4 hap kutusu; **Dikkat** (sık hata), **Tuzak!** (sınavda şaşırtan), **Püf** (kısa yol) |
+| 4 | Talim (durağın sağ sayfası) | Soldaki bilgiyle çözülen 8 kısa soru, cevabı katlanan köşede | `bes-yenilik.md` |
+| 5 | 3B sayfası | Gözlükle bakılan, ölçtüren ya da saydıran sayfa | Ünitede bir |
+| 6 | **Boş harita**, arkasında **dolu harita** | Ünitenin tamamı tek sayfada | Boşu sağda, dolusu hemen arkasında |
+| 7 | **Bağlam örneği** (aşağıda) | Bir bağlam ve ona bağlı soruların çözüm yolu | Tek sayfa |
+| 8 | Mini sınav | TYT 7 soru 10 dakika, AYT 13 soru 30 dakika | Sol sayfada başlar |
+
+Dört sayfalık durakta (sık çıkan ya da yeni konu) 3. sıra üç sayfa sürer: anlatım, örnekler, ikinci anlatım; Talim yine son sağ sayfadadır. Bir durakta 2–4 çözümlü örnek bulunur.
+
+**Hazır mısın?** Ünitenin istediği ön bilgiyi yoklar: durak kartlarındaki "Ön bilgi sayılan" maddelerinden 4–6 kısa soru. Cevapları ters yazılıdır; her cevabın yanında, bilmeyenin döneceği ünite ya da durak yazar. Bu sayfa not vermez, akçe de vermez.
+
+**Bağlam örneği.** MEB'in 2028 için yayımladığı soru biçimine hazırlar: önce ortak metin, sonra iki ya da üç soru ve her birinin çözüm yolu. Çözümde öğrenciye şu sıra gösterilir: soruyu oku, metinde dayandığı sözün altını çiz, kimya bilgisini ekle, hesapla. Metnin kuralları `soru-yazimi.md` "Bağlamlı soru" bölümündedir. Soru bankasındaki bağlam testinin metni burada kullanılmaz.
+
+Bu iki sayfanın hazır tasarımı yoktur. İlk örnek ünitede çizilip onaya sunulur.
+
+## 9 ve 10. sınıf ünitesinin sayfaları
+
+Hazır ünitelerin düzeni geçerlidir: yola çıkış, duraklar, Hülasa (özet), yan yollar, iki sayfalık Büyük İmtihan, Üstad soruları, cevaplar, final. Eklerin yeri `uniteye-ekleme.md` "Sayfa sırası" bölümündedir. Sınıf kitabının soruları kendi içindedir; Talim'in basamakları Çırak, Kalfa, Usta'dır, Üstad adı yalnız Üstad soruları sayfasındadır.
 
 ## Anlatım kuralları
 
@@ -27,7 +39,14 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 
 ## Sade sayfayı dizmek (yalnız istenirse)
 
-`assets/sayfa-iskelet.html` yukarıdaki sırayı hazır bloklarla verir, `scripts/sayfa_yap.py` dizer ve denetler.
+Kimya Rotası dışındaki fasikül ya da tek yapraklık ders notu içindir. İskelet; olay, anlatım, örnek ve "sıra sende" bloklarını hazır verir, betik dizer ve denetler:
+
+```bash
+cp $S/assets/sayfa-iskelet.html sayfa-1.html      # köşeli ayraçları doldur, kullanmadığın bloğu sil
+python3 $S/scripts/sayfa_yap.py sayfa-1.html -o sayfa-1.pdf --ekran sayfa-1-a4.pdf --png sayfa-1.png --baslik "Kitap adı"
+```
+
+Biçim `$S/assets/sayfa.css` dosyasından gelir; renkler akıl haritası ve kapakla aynıdır. Tek numara sağ, çift numara sol sayfadır, cilt payı kendiliğinden sırta geçer. `-o` kesim izli matbaa nüshasıdır, `--ekran` kullanıcıya gösterilecek izsiz nüshadır. Betik sayfayı tarayıcıda ölçer ve kalan boş yeri yazar. İçerik sığmazsa, yazı kutusundan taşar, üst üste biner ya da kesime yaklaşırsa, bir işaret yazı tipinde yoksa çıkış kodu 2 olur. O zaman yazıyı küçültme: metni kısalt ya da konuyu iki sayfaya böl. Dolu bir sayfada blokların arasında 4–5 mm boşluk kalmalı.
 
 | Blok | Ne için |
 |---|---|
@@ -46,11 +65,11 @@ Bir konu şu sırayla akar. Sayfa sayıları A4 içindir; küçük boyda artar.
 - 0,3 mm'den ince çizgiyi siyah ya da gri çiz; çok mürekkepli ince çizgi baskıda titrer.
 - Baş aşağı cevap (`.ters`) öğrencinin hemen denetlemesi içindir; tam çözüm cevap anahtarında olur.
 
-## Neden boşluklu harita ayrı yaprakta
+## Neden boş harita ile dolusu arka arkaya
 
-Öğrenci dolu haritaya bakmadan hatırlamaya çalışınca öğrenir. İki nüsha karşı karşıya durursa bakarak doldurur.
+Öğrenci dolu haritaya bakmadan hatırlamaya çalışınca öğrenir. İki nüsha karşı karşıya durursa bakarak doldurur. Boş harita sağ sayfada durur, yaprak çevrilince arkasında dolusu çıkar.
 
 ## Tasarım dili
 
-Bütün kitaplar Kimya Rotası tasarımıyla yapılır: yöresel tur, Elif, Yusuf, Pamuk ve Zeynep Hoca, akçe, nişan, Çırak, Kalfa, Usta ve Üstad basamakları, köşeyi katla, 3B gözlük. Kullanıcı 29 Aralık 2026'da sade tasarımı geri çevirdi.
+Konu anlatımı kitapları Kimya Rotası tasarımıyla yapılır: yöresel tur, Elif, Yusuf, Pamuk ve Zeynep Hoca, akçe, nişan, Çırak, Kalfa ve Usta basamakları, köşeyi katla, 3B gözlük. Kullanıcı 29 Aralık 2026'da sade tasarımı geri çevirdi. Soru bankasında oyun ögeleri yalnız ünite açılışındadır; test sayfası sınav kitapçığı gibi sade durur (onaylı taslak).
 Ortak bileşenler `kitap/yerel-ortak/` klasöründe, kuralları `TASARIM-SISTEMI.md` dosyasındadır. Dosya uzundur; başlıklarını `grep -n '^## '` ile bul, yalnız gereken bölümü oku.

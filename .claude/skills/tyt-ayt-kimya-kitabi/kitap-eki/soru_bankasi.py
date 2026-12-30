@@ -289,7 +289,7 @@ def dagit(boylar, agirlik, kaplar, pay=PAY):
 
 
 NASIL = ('<div class="cz-nasil"><b>Nasıl okunur?</b> Dairedeki harf doğru şıktır. Altındaki çizgili satır, en çok seçilen yanlış şıkkın hangi yanılgıdan doğduğunu söyler: '
-         'sen de onu işaretlediysen testin altında yazan konu anlatımı sayfasını aç.</div>')
+         'sen de onu işaretlediysen konu anlatımı kitabını aç; sayfası testin altında yazar.</div>')
 
 
 # ================================================================== sayfalar
@@ -335,7 +335,7 @@ class _Kitap:
 
     def don(self, t):
         d = next((x for x in self.v["duraklar"] if x["kod"] == t["durak"]), None) if t.get("durak") else None
-        s = f'konu anlatımı s. {d["ka"]}' if d else "konu anlatımı s. " + " · ".join(f'<i>{x["ka"]} <small>({x["kod"]})</small></i>' for x in self.v["duraklar"])
+        s = f'konu anlatımı kitabı s. {d["ka"]}' if d else "konu anlatımı kitabı s. " + " ".join(f'<i>{x["ka"]} <small>({x["kod"]})</small>{"" if x is self.v["duraklar"][-1] else " ·"}</i>' for x in self.v["duraklar"])
         return f'<div class="sb-don{"" if d else " cok"}"><span>Yanlışın varsa aç:</span><b>{s}</b></div>'
 
     def pusula(self, t):
@@ -344,7 +344,7 @@ class _Kitap:
         for s in t["sorular"]:
             ad, ka = self.v["kaynak"].get(s.get("kaynak"), ("?", "?"))
             o += f'<span data-pusula="{s["no"]}"><b>{s["no"]}</b>{s.get("kaynak", "?")} <i>s. {ka}</i></span>'
-        return f'<div class="sb-pusula"><em>Yanlışın varsa aç: durak ve konu anlatımı sayfası</em><div style="--k:{math.ceil(len(t["sorular"]) / 2)}">{o}</div></div>'
+        return f'<div class="sb-pusula"><em>Yanlışın varsa konu anlatımı kitabını aç</em><div style="--k:{math.ceil(len(t["sorular"]) / 2)}">{o}</div></div>'
 
     def serit(self, *ic):
         return f'<div class="sb-serit">{"".join(ic)}</div>'
@@ -460,7 +460,7 @@ class _Kitap:
                   '<p class="sb-formul"><b>Net</b> = doğru − yanlış ÷ 4</p></div>'
                   f'<div class="sb-ikili"><div class="kart"><span class="et">Sınavda bu ünite</span>{self.yil_cizgesi()}{ac}</div>'
                   f'<div class="kart"><span class="et">Nasıl çalışılır?</span><ol class="sb-yol"><li><b>Durağı bitir</b>, aynı numaralı testi aç. Süre tut.</li>'
-                  f'<li><b>Yanlışını bul.</b> Çözüm kitabın sonunda; testin altında konu anlatımının sayfası yazar.</li>'
+                  f'<li><b>Yanlışını bul.</b> Çözüm bu kitabın sonunda; testin altında konu anlatımı kitabının sayfası yazar.</li>'
                   f'<li><b>Aralıklı tekrar et:</b> yanlış soruyu 1 gün, 1 hafta, 1 ay sonra yeniden çöz.</li></ol></div></div>'
                   f'<div class="kart sb-mk"><div class="sb-mb"><span class="et">Net merdiveni</span><span>Netin kadar kutuyu boya. {n} soruda <b>{hazir} ve üstü</b>: sıradaki durağa geç. <b>{don}’{sayi_eki(don, "den")} az</b>: anlatımı yeniden oku.</span></div>{self.merdiven()}</div></main>', "sb-acilis")
 
@@ -619,7 +619,11 @@ def _soru_denetle(k, s, t, v, h, kontrol, yakin):
     if esit and d.get("metin") and TL.sayi(d["metin"]) is not None:
         son = [TL.sayi(re.sub(r"\s*(mol|g|L|mL|tane)\s*$", "", e.split("=")[-1])) for e in esit]
         kontrol(f"{k}: çözümdeki işlem doğru şıkka varıyor ({d['metin']})", any(x is not None and yakin(x, TL.sayi(d["metin"])) for x in son))
+    if s.get("islem") and s["basamak"] == "usta" and not s.get("yargilar") and len(esit) < 2:
+        print(f"     BİLGİ: {k}: Usta sorunun çözümünde tek işlem var; Kalfa say ya da bir adım daha iste")
     metin, kok = soru_metni(s), kok_cumlesi(s)
+    if "atom kütle" in duz(kok):
+        kontrol(f"{k}: atom kütlesi g/mol ile sorulmuyor (g/mol, mol kütlesinin birimidir)", not re.search(r"atom kütle\w*(?:(?!mol kütle)[^.?!])*g/mol", duz(kok)))
     kontrol(f"{k}: şıklarda “hepsi, hiçbiri” yok", not any(HEPSI.search(x.get("metin", "")) for x in s["siklar"].values()))
     m = OLUMSUZ.search(duz(kok))
     if m:
@@ -654,6 +658,16 @@ def benzerleri_yaz(kokler, esik=.8):
     if bulunan:
         print(f"     BİLGİ: {len(bulunan)} soru çifti neredeyse aynı (belki yalnız sayısı farklı), birini değiştir: " + "; ".join(f"{a} ile {b}" for a, b in bulunan[:5]) + (" …" if len(bulunan) > 5 else ""))
     return bulunan
+
+
+def _ele_verme(t, kontrol):
+    """Bir sorunun cevabı aynı testte başka bir sorunun metninde yazıyorsa öğrenci onu görüp işaretler. Yalnız ayırt edici sayılara bakar: üç ve üstü anlamlı rakam."""
+    veren = []
+    for a in t["sorular"]:
+        d = a["siklar"].get((TL.dogru_harf(a) + ["A"])[0], {}).get("metin", "")
+        if TL.sayi(d) is not None and len(re.sub(r"\D", "", d.split("·10")[0]).strip("0")) >= 3:
+            veren += [(a["no"], s["no"], d) for s in t["sorular"] if s is not a and re.search(rf"(?<![\d,]){re.escape(duz(d))}(?![\d,])", duz(soru_metni(s, False)))]
+    kontrol(f"{t['etiket']}: hiçbir sorunun cevabı başka bir sorunun metninde yazmıyor " + "; ".join(f"{a}. sorunun cevabı ({d}) {b}. soruda" for a, b, d in veren), not veren)
 
 
 def _karisim(t, v, kontrol):
@@ -723,6 +737,7 @@ def denetle(dogrula_dosyasi, html=None):
             k = f"{ad} · {s['no']}"
             anahtar[s["kimlik"]] = _soru_denetle(k, s, t, v, h, kontrol, yakin)
             kokler.append((k, duz(soru_metni(s, False))))
+        _ele_verme(t, kontrol)
         c = cevaplar(t)
         olur, ust = cevap_dengesi(c)
         kontrol(f"{ad}: cevap harfleri dengeli ({c}; bir harf en çok {ust} kez, üst üste en çok iki)", olur)

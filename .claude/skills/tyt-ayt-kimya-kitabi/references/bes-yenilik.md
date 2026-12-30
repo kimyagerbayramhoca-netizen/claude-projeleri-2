@@ -1,6 +1,8 @@
-# Beş yenilik: dört kitapta ortak ek sayfalar (9, 10, TYT, AYT)
+# Konu anlatımının ekleri: Talim, 3B, çark, Sınav Radarı, mini sınav (9, 10, TYT, AYT)
 
 Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** için seçti, sonra "skille bunları ekle" dedi. Karekodlu video istenmedi; yeniden önerme.
+
+İçindekiler: [Talim](#1-talim) · [3B sayfası](#2-3b-sayfası) · [Çark](#3-çark) · [Sınav Radarı](#4-sınav-radarı-çıkmış-soru-sayımı) · [Mini sınav](#5-mini-sınav) · [Harita sayfaları](#6-harita-sayfaları) · [Hazır ünitelerde ne eklenir](#hazır-ünitelerde-ne-eklenir)
 
 | # | Ek | Nerede | Sayfa | Modül | Soruların ve yazıların dosyası | Yer tutucu |
 |---|---|---|---|---|---|---|
@@ -9,6 +11,7 @@ Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** 
 | 3 | **Çark** (kes, çevir) | kitapta bir yaprak | 2 | `cark.py` | yok, veri modülde | `cark-on`, `cark-arka`, `cark-hud` |
 | 4 | **Sınav Radarı** (çıkmış soru sayımı) | konu sayfalarındaki kutu | – | `radar.py`, `cikmis_sorular.json` | yok, sayım hazır | `radar`, `radar-sayi` |
 | 5 | **Mini sınav** | ünite sonu | 2 (AYT 4) | `mini_sinav.py` | `uretec/mini_sinav.json` | `mini-sinav` |
+| 6 | **Boş ve dolu harita** | ünite sonu, arka arkaya iki sayfa | 2 | `harita.py` | `uretec/harita.json` | `harita` |
 | | Notlar sayfası | mini sınavı sola, çarkı sağa düşürmek için | 1 | `sayfa_duzeni.py` | yok | `notlar` |
 
 Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavramı; sayfaları ve soruları Drive'dadır, depoda değildir. Modüller `kitap-eki/` içindedir. Json alanlarının tam listesi her modülün başındaki açıklamada yazar; json yazmadan önce ilk 60 satırını oku.
@@ -19,29 +22,13 @@ Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavram�
 
 **Depo kuralı.** Depo herkese açıktır. Soruların, cevapların ve sayfa metninin durduğu dosyalar (`talim.json`, `mini_sinav.json`, `uc_sayfa.json`, `sablon.html`) buraya konmaz; yalnız araç konur.
 
-**Üniteye koymak tek komuttur** (`scripts/ek_kur.py`): sayfaları yerleştirir, soruları ÖRNEK olarak açar. Sayfa sırası, numaralar, akçe, denetim ve nüshalar: `uniteye-ekleme.md`. Bu dosya soruların ve yazıların **kurallarıdır**.
+**Üniteye koymak tek komuttur** (`scripts/ek_kur.py`): sayfaları yerleştirir, soruları ÖRNEK olarak açar. Sayfa sırası, numaralar, akçe, denetim ve nüshalar: `uniteye-ekleme.md`. Bu dosya eklerin **kendi kurallarıdır**.
 
-## Bütün eklerde ortak
-
-### Kısa yazım (json dosyalarındaki bütün metinlerde)
-
-| Yaz | Sayfada | Yaz | Sayfada |
-|---|---|---|---|
-| `{H2O}`, `{Ca(OH)2}` | H₂O, Ca(OH)₂ | `^63Cu` | ⁶³Cu |
-| `6,02·10^23` | 6,02·10²³ | `Ca^{2+}`, `Cl^{−}` | Ca²⁺, Cl⁻ (yükte süslü ayraç şart) |
-| `N_A`, `n_{gaz}` | alt simge | `<b>…</b>`, `<span class="cizgi-alti">…</span>` | kalın, altı çizili |
-
-- Ondalık virgülle, çarpma `·`, bölme `÷`, eksi `−` ile yazılır. Çözüm satırındaki her "… = …" işlemi yeniden hesaplanır.
-- Şablondaki `{{…}}` içinde `{ }` ve `|` kullanılamaz: formülü `H<sub>2</sub>O` diye yaz.
-
-### Her bilgi bir şeye bağlanır
-
-- **Sayı:** `"hesap"` alanına Python ifadesi yazılır: `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
-- **Söz:** hesaplanamayan bilgide `"dayanak": [2, "Çok olan çözücü"]` yazılır: bu söz, 2 kimlikli sayfada aynen geçmelidir ve bilginin **doğrusunu** söyler (yanlış ifadede doğrusunu gösteren cümle). Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
-- `"1 == 1"`, `"True"`, `"6"` gibi hiçbir şey hesaplamayan ifade hatadır.
-- `"taslak": true` duran dosya örnek sorudur; denetim hata verir. Soruların, başlıkların ve ipucun bitince bu satırı sil. Tek bir ÖRNEK sözü kalsa da hata verir.
+**Soru yazmanın ortak kuralları başka yerdedir.** Kısa yazım (`{H2O}`, `10^23`), hesaba ve söze bağlama (`"hesap"`, `"dayanak"`), çeldirici, çözüm uzunluğu, `"taslak"` satırı: `soru-yazimi.md`. Yazmaya başlamadan önce onu, 2028 kitaplarında ayrıca `plan.py TYT 9.4` durak kartını oku.
 
 ## 1. Talim
+
+Dört sayfalık durakta (sık çıkan ya da yeni konu) üç sayfa anlatım ve örnek vardır, Talim yine son sağ sayfadadır ve yine 8 sorudur.
 
 Üç basamak, 8 soru. Adlar Ahilik sırasından gelir; Üstad adı zor sorular sayfasında kalır. Akçe yalnız TYT ve AYT'de yazılır (toplam 50); 9 ve 10'da sayfa bonustur, `"akce": 0`.
 
@@ -67,7 +54,7 @@ Beşi de hazır ve denendi (`deneme-sonuclari.md`). İlk örnek: TYT Mol Kavram�
 |---|---|---|
 | Yeni yazılanlar (TYT, AYT, 9/06–9/10) | Sol anlatım, sağ tam sayfa (`talim`) | Köşe. Arkadaki sol sayfanın sol alt 64 × 64 mm'si boş bırakılır (`talim-kose`). `ek_kur.py` `"ters"` ile kurar; köşeye çevrilişi `uniteye-ekleme.md` içinde |
 | Tek sayfalık duraklar (9/03 dışındaki 10 hazır ünite) | Durak sol sayfaya geçer, talim karşısına girer; ünite durak sayısı kadar uzar | `"cevap": "ters"` (aynı sayfada ters yazılı kutu). Arkadaki sayfanın sol altındaki kart kaldırılabiliyorsa köşe |
-| 9/03 (sağ sayfaları dolu) | Yarım sayfa (`talim-basamak`): 6 soru, 30 akçe; "Kendini dene" ve "Hızlı görev" yerine | Köşe zaten var: tek cevap yerine liste (`talim-kose`) | 9.2.1+9.2.2 |
+| 9/03 (sağ sayfaları dolu) | Yarım sayfa (`talim-basamak`): 6 soru, 30 akçe; "Kendini dene" ve "Hızlı görev" yerine | Köşe zaten var: tek cevap yerine liste (`talim-kose`) |
 
 Şablonda: soru sayfası `{{talim|3}}` ve `{{alt|3|kose-on}}`; hemen arkasındaki sayfa `{{talim-kose|3}}` ve `{{alt|4|kose-arka}}`; yarım sayfa düzeni `{{talim-basamak|3|cirak|kalfa}}`. Katlamayı kâğıtta dene: `python3 yerel-ortak/talim.py <ünite> 3` tek yapraklık deneme dosyası yapar; arkalı önlü, uzun kenardan çevirerek, %100 ölçekte basılır.
 
@@ -104,9 +91,12 @@ Kırmızı–camgöbeği gözlükle bakılan tam sayfa. Hazır örneği "1 mol n
 
 Kutudaki sayı ÖSYM'nin 2018–2026 kitapçıklarından gelir: "TYT'de **2 soru**" ve dokuz yıl kutucuğu. Tablolar, yöntem, kutuya ne yazılacağı ve yeni yılın eklenmesi: `cikmis-sorular.md`.
 
-- `{{radar|10.1.2|Soruda <b>molekül</b> mü, <b>atom</b> mu isteniyor?}}`: kod ünite (10.1), konu (10.1.2) ya da kazanım (10.1.2.1) olabilir; `10.1.2+10.1.4` birlikte sayar. Üçüncü alan `uzat` olursa kutu kalan yeri doldurur.
+- **TYT ve AYT:** kod planın durağıdır: `{{radar|T9.4|Soruda <b>molekül</b> mü, <b>atom</b> mu isteniyor?}}`. Ünitenin tamamı `T9`, birden çok durak `T9.3+T9.4`, AYT `A6.3`, köprü `A0.3`. İki sınavda çıkanları birlikte sayar, hangisinde çıktığını yazar.
+- **9 ve 10. sınıf:** kod eski programın ünitesi (10.1), konusu (10.1.2) ya da kazanımıdır (10.1.2.1); `10.1.2+10.1.4` birlikte sayar. İki programın kodları karışmasın: `kapsam.md`, "Kod uyarısı".
+- Koyu yıl kutusu: soru bugün de aynı bilgiyle çözülür. Açık kutu: sorduğu bilgi programdan çıktı.
+- Üçüncü alan `uzat` olursa kutu kalan yeri doldurur.
 - Hazır ünitedeki elle yazılmış kutuda yalnız `<span class="siklik">…</span>` yerine `{{radar-sayi|9.2.1}}` koymak yeter.
-- Hangi konudan kaç soru çıktığına planlarken bak: `python3 $S/kitap-eki/radar.py 10.1`.
+- Hangi konudan kaç soru çıktığına planlarken bak: `python3 $S/kitap-eki/radar.py T9.4` ya da `10.1`.
 
 ## 5. Mini sınav
 
@@ -139,14 +129,22 @@ Yazarken (✓ = betik denetler):
 - ✓ Yargılı soru sayısı gerçek orana yakın: TYT'de 7 soruda 2–3 (betik 1–4'e izin verir).
 - ✓ Normal şartlarda gaz hacmi soran soruda "gaz ideal kabul edilecektir" notu var; 22,4 L sorunun içinde verilmez ve başka bir soru onu ele vermez.
 - ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10^23".
-- ✓ `"kod"` kitabın sınavına uyar: TYT'de 9 ve 10, AYT'de 11 ve 12 ile başlar. 9 ve 10. sınıfta ikisi de olur (gaz yasaları 11.2'dir, kutu AYT'yi sayar).
+- ✓ `"kod"` kitabın sınavına uyar: TYT ve AYT kitabında planın ünitesi (`"T9"`, `"A6"`), 9 ve 10. sınıfta eski program kodudur (`"10.1"`; gaz yasaları 11.2'dir, kutu AYT'yi sayar).
 - ✓ Yargılı şıklar hep aynı sırada: önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü.
 - Sabitler sınavdaki gibi sorunun içinde, ayraçta yazar. Konu etiketi yazılmaz: hangi durağın sorusu olduğunu öğrenci sınavdan sonra tablodan görür.
 - Şık işlem yapmadan elenmesin. 22 g'lık karışımda "32 g" şıkkı boştur.
 - Uzun sözlü şıklarda `"dizilis": "tek"` (alt alta) ya da `"iki"`; "hangisinin kütlesi en büyüktür" türünde `"sec": "en büyük"`.
 - 4 kart sığar; kart taşarsa kökü kısalt, resmi küçült. Yazıyı küçültme.
 
-## Hazır ünitelerde ne eklenir
+## 6. Harita sayfaları
+
+Konu özeti akıl haritasıdır. Öğrenci önce boşunu kapalı kitapla doldurur, sonra sayfayı çevirip dolusuyla denetler; bu yüzden boş harita sağ sayfada, dolusu hemen arkasındadır.
+
+- İkisi de `uretec/harita.json` dosyasından çizilir: `{{harita|bos}}`, `{{harita|dolu}}`; en ve boy verilebilir (`{{harita|dolu|186|140}}`, mm). Kutusu `<div class="harita-kutu">…</div>`.
+- Soru bankasındaki aynı ünite bu haritayı açılışında hatırlatma haritası olarak kullanır; `sb_kur.py` dosyayı kendisi kopyalar. Bir haritayı iki kez yazma.
+- Yazım kuralları ve json biçimi: `gorsel-ve-akil-haritasi.md`.
+
+## Hazır ünitelerde ne eklenir (9 ve 10. sınıf)
 
 3B konuları kitap dalındaki `kitap/gelistirme/uc-boyut/README.md` 8. bölümden alındı. Radar kodu mini sınavın ilk sayfasındaki kutudadır; `ek_kur.py` kendisi yazar.
 
@@ -154,7 +152,7 @@ Yazarken (✓ = betik denetler):
 |---|---|---|---|---|
 | 9/01 Günlük Hayatta Kimya | 5 | tam sayfa | seçilmedi | 9.1 |
 | 9/02 Kimyasal Güvenlik | 5 | tam sayfa | seçilmedi | 9.1.4 |
-| 9/03 Atom ve Yapısı | 6 | yarım sayfa | var (s. 8–9: orbitaller, alfa tanecikleri) |
+| 9/03 Atom ve Yapısı | 6 | yarım sayfa | var (s. 8–9: orbitaller, alfa tanecikleri) | 9.2.1+9.2.2 |
 | 9/04 Periyodik Tablo | 5 | tam sayfa | tablonun üstünde yükselen sütunlar: atom yarıçapı | 9.2.3 |
 | 9/05 Periyodik Özellikler | 6 | tam sayfa | aynı tabloda iyonlaşma enerjisi, elektronegatiflik | 9.2.3 |
 | 10/01 Kimyasal Değişimler | 6 | tam sayfa | tepkimeden önce ve sonra moleküller: CH₄ + 2O₂ | 10.1.3+10.3.2 |

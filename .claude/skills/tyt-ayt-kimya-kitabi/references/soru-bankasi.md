@@ -16,7 +16,7 @@ AYT'nin klasörü `ayt-soru/`, düzeni aynıdır.
 
 - **Numara ortaktır:** konu anlatımının 9.4 durağı, soru bankasının Test 9.4'üdür. Çok çıkan durakta test 6.5A, 6.5B, 6.5C diye sürer.
 - **Test sayfası sınav gibi sadedir:** beyaz zemin, siyah yazı, kitabın tek rengi (TYT kehribar, AYT kobalt). Karakterler yalnız ünite açılışındadır.
-- **Altı öge kendiliğinden gelir:** numara · süre · seviye noktaları · üç tekrar kutusu (1 gün, 1 hafta, 1 ay) · "Yanlışın varsa aç: konu anlatımı s. 150" · net kutuları.
+- **Altı öge kendiliğinden gelir:** numara · süre · seviye noktaları · üç tekrar kutusu (1 gün, 1 hafta, 1 ay) · "Yanlışın varsa aç: konu anlatımı kitabı s. 150" · net kutuları.
 
 ## Adımlar
 
@@ -41,7 +41,7 @@ bash $S/scripts/nushalar.sh $U <hedef klasör>      # 7. teslimden önce: dört 
 
 **6. Bağımsız çözüm.** `sorular.txt` dosyasını ve sayfaların görüntüsünü (`$U/onizleme/`) cevabı görmeyen bir danışman ajana (`opus-danisman`) ver. İste: cevap dizisi, her sorunun tek doğrusu var mı, iki anlama gelen söz, işlem yapmadan elenen şık, gerçeğe aykırı sayı, zorlama Türkçe. Json dosyalarını açmamasını söyle. Cevabı seninkinden farklı çıkan soruda önce soruyu sorgula, ajanı değil.
 
-**7. Göz.** Sayfaları 900 piksele küçültüp bir yardımcı ajana baktır (en çok 15 satır rapor). Betik yazının taştığını görür, sayfanın çirkin durduğunu görmez.
+**7. Göz.** `$U/onizleme/s09.png`, ünitenin 9. sayfasıdır (TYT 9'da kitabın 140. sayfası, Test 9.4). Sayfaları 900 piksele küçültüp bir yardımcı ajana baktır (en çok 15 satır rapor). Betik yazının taştığını görür, sayfanın çirkin durduğunu görmez.
 
 Sıra: durak testleri → bağlam testi → sarmal → harita → açılış sayfasına bakış. Harita: konu anlatımının haritası (`uretec/harita.json`) ünite açılırken kendiliğinden kopyalanır; o henüz yoksa burada yaz, konu anlatımı onu kullansın.
 
@@ -84,7 +84,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 | `islem` | Doğru şık ancak sayıyla işlem yapılarak bulunuyorsa `true` |
 | `metin` | Kısa bağlam; Usta sorusunda metin, tablo, grafik ya da resimden biri zorunlu |
 | `tablo` | `{"bas": ["Tartım", "Kütle (g)"], "satir": [["Boş", "120"], ["Dolu", "210"]], "not": "…"}` |
-| `grafik` | Veriden çizilir: `{"tur": "egri" ya da "sutun", …}`; alanlar `kitap-eki/cizge.py` başında |
+| `grafik` | Veriden çizilir: `{"tur": "egri" ya da "sutun", …}`; alanlar `kitap-eki/cizge.py` başında. Eksende sayı varsa başlangıca "0" kendiliğinden yazılır |
 | `resim` | `<svg …>` ya da şablondaki gibi bir çizim çağrısı |
 | `soru` | Bilgi ve soru cümlesi; son soru cümlesi kendiliğinden kalın basılır |
 | `yargilar`, `son` | Öncüllü soru. `son` yazılmazsa "yargılarından hangileri doğrudur?" |
@@ -136,6 +136,9 @@ Sarmalda ve denemede sorunun durağı testin altındaki tabloda yazar, yanında 
 | `yeni programda olmayan söz yok ['molalite']` | Soruyu değiştir; gerekiyorsa testin tek `ek` sorusu yap |
 | `bağlamdaki şu söze dayanıyor “…”` | Sözü bağlamdan aynen al; alınamıyorsa soru bağlama dayanmıyordur |
 | `sorunun cevabı (270) başka bir sorunun metninde yazmıyor [3]` | 3. sorudaki o sayıyı değiştir |
+| `hiçbir sorunun cevabı başka bir sorunun metninde yazmıyor 12. sorunun cevabı (…) 7. soruda` | İki sorudan birinin sayısını değiştir |
+| `atom kütlesi g/mol ile sorulmuyor` | "X'in mol kütlesi kaç g/mol" diye sor |
+| `BİLGİ … Usta sorunun çözümünde tek işlem var` | Seviyeyi düşür ya da bir adım daha iste |
 | `BİLGİ … sütun yarı boş` | Kusur değildir. İstersen bir soruya tablo ya da grafik ekle |
 | `BİLGİ … doğru şık ötekilerden belirgin uzun` | Şıkları eşitle; uzunluk ipucu olur |
 | `BİLGİ … soru çifti neredeyse aynı` | Yalnız sayısı değişmiş; birini yeniden kur |

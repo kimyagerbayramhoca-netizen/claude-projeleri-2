@@ -2,7 +2,9 @@
 
 Veri `kitap-eki/cikmis_sorular.json`, araç `kitap-eki/radar.py`. ÖSYM'nin yayımladığı 18 kitapçıktaki (2018–2026, TYT ve AYT) 180 kimya sorusunun yılı, numarası, konusu ve biçimi yazılıdır. **Soru metni, sayısı ve şıkkı yoktur; eklenmez de** (telif, ayrıca depo herkese açık).
 
-Tablolar: `python3 kitap-eki/radar.py` (ünite ünite) · `python3 kitap-eki/radar.py 10.1` (ünitenin konuları). Aşağıdaki sayılar bu komutun 29 Aralık 2026 çıktısıdır.
+Tablolar: `python3 $S/kitap-eki/radar.py` (ünite ünite) · `radar.py 10.1` (ünitenin konuları) · `radar.py T9.4` (2028 kitaplarının durağı). Aşağıdaki sayılar ilk komutun 29 Aralık 2026 çıktısıdır.
+
+**Bu belgedeki kodlar eski programındır** (2018–2027 sınavları). "Bugünkü program" sözü de onu anlatır. Yeni programda aynı numara başka konudur: `kapsam.md`, "Kod uyarısı". 180 sorunun yeni programdaki yeri `plan/plan_veri.py` içindedir: `YER` sorunun durağını, `KISMEN` konusu duran ama istediği bilgi programdan çıkmış 54 soruyu verir. 2028 kitaplarının planı o tablodan çıkar; bir durakta ne çıktığını `plan.py TYT 9.4` kartı yazar.
 
 ## Ne çıktı
 
@@ -49,6 +51,7 @@ Kitabı planlarken işe yarayanlar:
 ## Kitaba nasıl yazılır
 
 - `{{radar|10.1.2|ipucu}}` kutuyu, `{{radar-sayi|9.2.1}}` yalnız sayım satırını yazar: “TYT'de **2 soru**” ve dokuz yıl kutucuğu; soru çıkan yıllar doludur. Elle sayı yazılmaz.
+- **2028 kitaplarında (TYT, AYT)** kod durağın numarasıdır: `{{radar|T9.4|ipucu}}`, birden çok durak `T9.3+T9.4`, bütün ünite `T9`, AYT `A6.3`. İki sınavın soruları birlikte sayılır ve hangisinde çıktığı yazar, çünkü çok durağın sorusu öbür sınavdan gelir. Açık renkli yıl kutusu, sorduğu bilgi programdan çıkmış soruyu gösterir. Köprü durağı (`A0.3`) hatırlattığı TYT ünitesinin sorularını sayar.
 - İpucuna sıklık sözü yazılmaz ("sık sorulur", "her yıl", "mutlaka"); betik geri çevirir. İpucu, sorunun **neresine bakılacağını** söyler.
 - Hiç soru çıkmayan konuda “henüz soru yok” yazar. Konu kitaptan çıkarılmaz: programda varsa sorulabilir.
 - Sayım tahmin değildir. “Bu yıl çıkar”, “sırası geldi” yazılmaz.
@@ -69,8 +72,9 @@ Karar kuralı: soru, MEB belgesindeki açıklaması onu anan kazanıma yazılır
 1. Kitapçığı ÖSYM'den indir (aşağıdaki sıra), `pdftotext -layout` ile metne çevir. Formül ve şekil metinde kaybolur; o soruları sayfanın görüntüsünden oku.
 2. TYT'de 8–14, AYT'de 15–27. sorulara birer satır yaz: `["TYT", 2027, 8, "kazanım", "ikinci ya da boş", yargılı 0/1, işlemli 0/1]`. Kazanım numarası o yılın MEB belgesinden gelir; belge değiştiyse önce eski yılların numaraları yeni belgeye taşınır.
 3. Satırları bağımsız ikinci bir okuyucuya da yazdır, farkları karar kuralıyla kapat.
-4. `python3 kitap-eki/radar.py` çalıştır: eksik ya da yinelenen soruyu, yanlış kodu “VERİ HATASI” diye yazar. Yarım okunan yıl sayıma girmez.
-5. Kitabın radar kutuları kendiliğinden yenilenir (yıl sayısı on olunca kutucuk satırını gözle denetle). Yukarıdaki tabloları ve `kaynak` satırını güncelle.
+4. `python3 $S/kitap-eki/radar.py` çalıştır: eksik ya da yinelenen soruyu, yanlış kodu “VERİ HATASI” diye yazar. Yarım okunan yıl sayıma girmez.
+5. Aynı sorulara `plan/plan_veri.py` `YER` tablosunda da yer ver (`T27-8 T3.2`), istediği bilgi yeni programda yoksa `KISMEN`'e ekle. `plan.py --denetle` çalıştır. Sayfa ve test sayısı değişirse bunu kullanıcıya söyle: basılmış ya da onaylanmış kitabın planı kendiliğinden değiştirilmez.
+6. Kitabın radar kutuları kendiliğinden yenilenir (yıl sayısı on olunca kutucuk satırını gözle denetle). Yukarıdaki tabloları ve `kaynak` satırını güncelle.
 
 ## Resmî adresler
 

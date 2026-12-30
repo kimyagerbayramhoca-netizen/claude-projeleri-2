@@ -33,7 +33,8 @@ Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geç
 - ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10²³". Normal şartlarda gaz hacmi soruluyorsa "gaz ideal kabul edilecektir" notu konur.
 - Bilinmeyen madde X, Y, Z olur; K potasyumla, C karbonla, L litreyle karışır.
 - Bir testte tek yazım kullanılır: grup adı ya hep 7A ya hep 17. grup.
-- Soruların biri ötekinin cevabını ele vermez: bir sayı ezberden isteniyorsa başka sorunun metninde ya da şıkkında geçmez.
+- ✓ Soruların biri ötekinin cevabını ele vermez: bir sorunun cevabı aynı testte başka bir sorunun metninde yazmaz (betik üç ve üstü rakamlı sayılara bakar). Ezberden istenen sayı başka sorunun şıkkında da geçmez.
+- ✓ Terim ile birim uyar: mol kütlesi g/mol, atom kütlesi akb. "Atom kütlesi kaç g/mol" yazılmaz.
 
 ## Seviye ve karışım
 
@@ -46,6 +47,7 @@ Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geç
 Bütün kitaplarda bu üç ad kullanılır. Üstad, yalnız 9 ve 10. sınıf kitaplarının zor sorular sayfasındadır.
 
 - ✓ Durak testi: TYT 12 soru (4 Çırak, 5 Kalfa, 3 Usta), AYT 10 soru (3, 4, 3). Öncüllü ve işlemli sayısı konuya göre değişir, hedefi durak kartı yazar (± 1).
+- ✓ Tek işlemle biten soru Usta değildir; en az iki adım ister (betik `BİLGİ` yazar). Üç küçük bölme de tek başına Usta etmez: adımlar birbirine bağlanmalı.
 - Testin soruları birbirine benzemez: aynı işlem iki kez sorulacaksa biri ileri, öteki geri gider. Aynı günlük olay iki soruda geçmez.
 
 Sınavın kendi oranı (2018–2026). Mini sınav ve denemeler buna yakın kurulur:
@@ -61,7 +63,7 @@ Her yanlış şık gerçek bir öğrenci hatasından doğar. Nedeni `"neden"` al
 
 - ✓ Yanlış şıkkın sayısı o hatanın hesabından çıkar (`"hesap"`). Verilen sayılar öyle seçilir ki her yanılgı da düzgün bir sayı versin; doğru cevap yuvarlak, ötekiler küsuratlıysa öğrenci işlem yapmadan bulur.
 - ✓ Öncüllü soruda neden, o şıkta yanlış değerlendirilen **bütün** yargıları anar: "I yanlış, II doğru: …". Hepsi tek yanılgıdan doğuyorsa `"sanki": ["yanılgıyla I'in hesabı", …]` yazılır; betik o hesabın tam bu şıkka vardığını denetler.
-- İşlem yapmadan elenen şık boştur: 22 g'lık karışımda "32 g oksijen" olamaz.
+- İşlem yapmadan elenen şık boştur: 22 g'lık karışımda "32 g oksijen" olamaz. Öncül de öyledir: "1 L kanda 1 molden az glikoz vardır" hesapsız görülür, hiçbir şey ölçmez.
 - `"celdirici"`, en çok seçileceğini düşündüğün yanlış şıktır; soru bankasında nedeni çözümün altına basılır.
 
 ## Bağlamlı soru
@@ -114,6 +116,12 @@ Denemelerde çıkan, betiğin göremediği kusurlar:
 - **İyonik katıda molekül yoktur:** NaCl için "molekül" değil "formül birimi" ya da "iyon" denir.
 - **Zorlama Türkçe:** "10 km'dekinin içinde" gibi sözü ağızdan çıkacak gibi yeniden kur.
 - **Gerçek olmayan miktar:** sayı hayattaki yerine uymalı. Bir bardak su yaklaşık 10 mol, bir yetişkinin kanı yaklaşık 5 L'dir.
+- **Yazılmamış kabul:** çözüm için gereken her varsayım metinde durur. İki bilinmeyenli karışımda "yalnız bakır ve çinko", kandaki glikozda "hiç harcanmadan", "kana eşit dağıldığı" yazmazsa soru çözülemez.
+- **Hangi ortalama:** "ortalaması" sözü tek başına düz ortalamayı söyler. Atom kütlesi doğadaki oranlara göre ortalamadır; şıkta ve çözümde böyle yazılır.
+- **"İçerir" sözü:** 180 g su "10 tane molekül" de içerir, çünkü daha çoğunu içerir. Kesin sayı isteniyorsa "10 molekülden oluşur", "toplam 3 mol … içerir" denir.
+- **Sağlık öğüdü:** "yara temizlemede kullanılır" gibi bir söz öğüt yerine geçer ve bugünkü önerilere uymayabilir. Maddenin ne olduğu söylenir, ne işe yarayacağı öğütlenmez.
+- **Yapay kurgu:** hiçbir usta metali molle yazmaz. Kurgu inandırıcı değilse veri yalın verilir: "Her parça için ayrılan metalin mol sayısı ve kütlesi tabloda verilmiştir."
+- **Yer ve meslek bilgisi:** bir zanaatın nasıl yapıldığını kaynaktan doğrulayamıyorsan zanaatı adıyla anma, nötr bir yer seç.
 
 ## Doğrulama
 

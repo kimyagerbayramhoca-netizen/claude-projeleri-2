@@ -1,13 +1,77 @@
-# Kapsam: TYT ve AYT kimya konuları
+# Kapsam: hangi sınav, hangi program, hangi konu
 
-**Doğrulama durumu (29 Aralık 2026):** Konu listesi ve soru sayıları resmî kaynaktan doğrulandı.
+Dört kitap (TYT ve AYT; konu anlatımı ve soru bankası) **2028 YKS'ye ve yeni programa** göredir. Karar kullanıcınındır (29 Aralık 2026). Konu listesi, sayfa ve soru sayısı bu belgede yazmaz; `plan.py` verir, çünkü elle yazılan liste ilk değişiklikte eskir.
 
-- **Konular:** adaylar MEB'in sınava esas kazanım belgesinden sorumludur: [2027 belgesi](https://ttkb.meb.gov.tr/dosyalar/duyurular/ekler/tytaytveydtsinav.pdf) (17 Aralık 2026, 556 sayfa; kimya s. 177'den başlar) ve [2026 belgesi](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf). İkisinin kimya bölümü karşılaştırıldı, aynı: 2027 sınavı da eski programa (9.1–9.5, 10.1–10.4) göredir.
-- **Soru sayıları:** [2026-YKS Başvuru Kılavuzu](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/basvuru_kilavuz06022026.pdf), Tablo 1A ve 1B. 2027 kılavuzu henüz bulunamadı; çıkınca tabloyu karşılaştır.
-- **Süre ve puan:** aynı kılavuz. TYT 165 dakika, AYT 180 dakika. Ham puan, doğru sayısından yanlış sayısının dörtte biri çıkarılarak bulunur.
-- **Sınıf dağılımı:** belge sınıf yazar, oturum yazmaz; dağılım kitapçıklar sayılarak bulundu (2018–2026). Programdaki 61 TYT sorusunun hepsi 9 ve 10. sınıf, 114 AYT sorusunun 113'ü 11 ve 12. sınıf konusudur. Konu konu tablo: `cikmis-sorular.md`.
+İçindekiler: [Hangi sınav hangi programa göre](#hangi-sınav-hangi-programa-göre) · [Kod uyarısı](#kod-uyarısı) · [Yeni programda ne değişti](#yeni-programda-ne-değişti) · [Hesap sınırı](#hesap-sınırı) · [Hazır üniteyi yeni programa çevirme](#hazır-üniteyi-yeni-programa-çevirme) · [ÖSYM listesi çıkınca](#ösym-listesi-çıkınca) · [2027 istenirse](#2027-istenirse) · [Sınav yapısı](#sınav-yapısı) · [Kaynaklar](#kaynaklar)
 
-Belge büyüktür (29 MB) ve yavaş iner; indirmeyi arka planda başlat, kesilirse `curl -C -` ile sürdür.
+```bash
+python3 $S/scripts/plan.py              # dört kitabın özeti
+python3 $S/scripts/plan.py TYT          # ünite ve durak tablosu, hangi ünite hazır
+python3 $S/scripts/plan.py TYT 9        # ünite kartı: iki kitaptaki sayfalar, testler, süreler
+python3 $S/scripts/plan.py TYT 9.4      # durak kartı: ne işlenir, hesap sınırı, sınavda ne çıktı
+python3 $S/scripts/plan.py --denetle    # plan_veri.py değişince
+```
+
+## Hangi sınav hangi programa göre
+
+| Sınav | Program | Durum |
+|---|---|---|
+| 2027 YKS | Eski program (kazanımlar) | MEB'in sınava esas belgesi yayımlandı; kitap bu sınava göre değil |
+| 2028 YKS | Türkiye Yüzyılı Maarif Modeli, Kimya Dersi Öğretim Programı: 93 öğrenme çıktısı (9. sınıf 23, 10. sınıf 21, 11. sınıf 25, 12. sınıf 24) | MEB, 2028'de yeni programa uyumlu soru modeline geçileceğini duyurdu (15 Aralık 2025) |
+
+**Varsayım:** 9 ve 10. sınıf TYT'ye, 11 ve 12. sınıf AYT'ye konuldu. ÖSYM 2028'in konu listesini yayımlamadı. Dayanak, bugünkü sınavın kendisi: eski programdaki 61 TYT sorusunun hepsi 9 ve 10. sınıf, 114 AYT sorusunun 113'ü 11 ve 12. sınıf konusuydu (2018–2026). Teslimde bu varsayımı söyle.
+
+## Kod uyarısı
+
+İki programın kodları aynı biçimde yazılır, ama başka konuyu gösterir: eski 10.1.2 mol kavramıdır, yeni 10.1.2 tepkimenin oluşumudur; yeni programda mol 10.1.4 ve 10.1.5'tedir.
+
+| Kod | Örnek | Nerede geçer |
+|---|---|---|
+| Eski program | `10.1.2` | `cikmis_sorular.json`, `radar.py 10.1`, 9 ve 10. sınıf kitaplarındaki `{{radar\|10.1.2}}` |
+| Yeni program | `10.1.5` | `plan.py`, `plan/program.json`, sorunun `"konu"` alanı |
+| Bizim durak | `9.4`, sınavıyla `T9.4`, `A6.3` | Test numarası, sorunun `"kaynak"` alanı, 2028 kitaplarındaki `{{radar\|T9.4}}`, mini sınavın `"kod"` alanı |
+
+## Yeni programda ne değişti
+
+| | Konular |
+|---|---|
+| AYT'den TYT'ye indi | Orbitaller, elektron dizilimi, küresel simetri; ardışık iyonlaşma enerjileri; gaz yasaları, ideal gaz, difüzyon; molarite, seyreltme, çözünürlük |
+| TYT'den AYT'ye çıktı | Asit ve baz tanımları, nötralleşme; metallerin asitle tepkimesi ve aktifliği; polimerler. TYT'de asit-baz ve metal-asit yalnız tepkime türlerine örnektir |
+| Programdan çıktı (bilgi) | Kuantum sayıları, molalite, Nernst eşitliği, amfoter ve soy metal, Kp, kısmi basınç, gerçek gaz, Hess yasası, sabit ve katlı oranlar, tampon çözelti, hidroliz |
+| Programdan çıktı (hesap) | Gaz yasaları ve ideal gaz hesabı, elektroliz (Faraday) hesabı |
+| Ön bilgi sayıldı | Atom ve kütle numarası, yaygın adlar, karışımları ayırma |
+| Yeni geldi | Metal nanoparçacıklar, yeşil kimya, atom ekonomisi, kimyasal ayak izi, mikroplastik, yeşil hidrojen, boyaya duyarlı güneş pili, biyobozunur polimer, yapay zekâ |
+
+- **180 çıkmış sorunun yeni yeri:** 121'i yeni programda işlenen bilgiyle çözülür (tam), 54'ünün konusu duruyor ama istediği bilgi ya da hesap işlenmiyor (kısmen, planda yarım sayılır), 5'inin konusu yok. Tek tek yerleri `plan/plan_veri.py` içindeki `YER` ve `KISMEN` tablolarındadır. Yerleştirme bizim okumamızdır.
+- **Yeni gelen konular:** ders saatinin yedide biri bunlarda, ama hiç soru çıkmadı. TYT'nin 14, AYT'nin 11. ünitesinde durak başına 4 sayfa ve 2 test vardır.
+- **Yüzde derişim** programda geçmez; 2022–2026'da yedi soruda kullanıldığı için durağı korundu (TYT 13.1).
+- **Köprü:** AYT kitapları, 9 ve 10. sınıftan AYT'de sorulan dört konuyu hatırlatan bir üniteyle başlar (`plan.py AYT 0`).
+
+## Hesap sınırı
+
+Programın "hesaplamalara girilmez" dediği yerde hesap sorusu yazılmaz. Durak kartının "hesap" satırı beş durumdan birini verir: `var`, `temel` (tek adım), `nitel` (grafik, sıralama), `yasak`, `-` (sözel). Ne sorulacağı `soru-yazimi.md` "Önce sınıra bak" bölümündedir. Konu anlatımı da aynı sınıra uyar: yasak yerde formül kartı ve sayısal örnek yapılmaz, orantı ve grafik yapılır.
+
+## Hazır üniteyi yeni programa çevirme
+
+9 ve 10. sınıf üniteleri kitap dalındadır (`kitap/9-sinif-yerel`, `kitap/10-sinif-yerel`). `plan.py TYT` her ünitenin yanına kaynağını yazar: "tasarımı hazır (10/02)", "metni hazır, tasarlanacak (9/06)", "yazılacak".
+
+1. Ünitenin bütün durak kartlarını aç, "işlenir" satırlarını hazır sayfalarla yan yana oku.
+2. Kartta olmayanı çıkar (örnek: molar hacim, 22,4 L), kartta olup sayfada bulunmayanı ekle. İki listeyi `IS.md`'ye yaz; kullanıcı neyin çıktığını bilsin.
+3. Önce hazır üniteden başla: tasarımı ve denetlenmiş metni vardır, örnek çabuk çıkar. Sıfırdan yazılacaklar sonraya kalır.
+4. Az çıkan konu kitaptan çıkmaz: programda varsa sorulabilir, kısa yazılır.
+
+## ÖSYM listesi çıkınca
+
+Liste, MEB'in örnek soruları ya da yeni bir program metni yayımlanınca:
+
+1. Farkı yaz: hangi durak öbür sınava geçiyor, hangi konu eklendi ya da çıktı.
+2. `plan/plan_veri.py` içinde `TYT`, `AYT`, `KOPRU` listelerini, gerekirse `CIKTI` ve `YER` tablolarını değiştir. Sayfa ve soru sayısını elle yazma.
+3. `plan.py --denetle` temiz olunca `sb_kur.py`'yi yeniden çalıştır: sayfa numaraları yenilenir, yazılmış soruya dokunulmaz.
+4. Değişikliği `IS.md` "Kararlar" bölümüne ve bu belgedeki tablolara işle.
+
+## 2027 istenirse
+
+Plan büyük ölçüde yeniden kurulur; aynı kitap iki sınava birden uymaz. TYT'ye kimyanın temel kanunları, karışımlar, hâl değişimi ve temel asit-baz girer. Elektron dizilimi, gazlar ve molarite AYT'ye döner. Kuantum sayıları, molalite, Hess, Kp, tampon, Nernst ve elektroliz hesapları eklenir. Konu listesi MEB'in 2027 belgesinden alınır (kimya s. 177'den başlar). Belge 29 MB'tır ve yavaş iner: arka planda indir, kesilirse `curl -C -` ile sürdür.
 
 ## Sınav yapısı
 
@@ -17,40 +81,16 @@ Belge büyüktür (29 MB) ve yavaş iner; indirmeyi arka planda başlat, kesilir
 | Şık | 5 (A–E) | 5 (A–E) |
 | Süre | 165 dakika, 120 soru | 180 dakika; sayısal aday iki testten 80 soru çözer |
 | Yanlışın etkisi | 4 yanlış 1 doğruyu götürür | aynı |
-| Konuların sınıfı (sayımla) | 9 ve 10. sınıf | 11 ve 12. sınıf |
 
-Program geçişi: 2027 sınavı eski programa göredir (yukarıdaki belge). Türkiye Yüzyılı Maarif Modeli'nin sınava hangi yıl gireceği o yılın belgesinden öğrenilir; depodaki 9 ve 10. sınıf üniteleri belgeyle birebir örtüşmez (örnek: 9/03'teki orbital ve 10/04'teki gaz yasaları belgede 11. sınıf konusudur). TYT'ye çevirirken belgeyle karşılaştır, fazlasını çıkar, eksiğini ekle.
+Tablo 2026-YKS kılavuzundandır (Tablo 1A ve 1B). Yeni yılın kılavuzu çıkınca karşılaştır; test süreleri plandaki `sure` değerinden hesaplanır.
 
-## TYT konuları ve depodaki karşılıkları
+## Kaynaklar
 
-Numaralar MEB kazanım belgesinin ünite numaralarıdır. Eşleme ünite başlıklarına göredir; içerik yalnız 10/02 (Mol Kavramı) için satır satır karşılaştırıldı. Bir üniteye başlarken belgedeki açıklamaları aç: neye girileceği ve neye girilmeyeceği orada yazar (örnek: redoks denkleştirmesine TYT'de girilmez). Üniteler `kitap/9-sinif*` ve `kitap/10-sinif*` klasörlerindedir.
+Hepsi 29 Aralık 2026'da açıldı ve okundu.
 
-| TYT konusu | Depodaki ünite | Eksik ya da denetlenecek |
-|---|---|---|
-| 9.1 Kimya Bilimi | 9/01, 9/02 | Element ve bileşik adları, güvenlik işaretleri, laboratuvar malzemeleri |
-| 9.2 Atom ve Periyodik Sistem | 9/03, 9/04, 9/05 | – |
-| 9.3 Kimyasal Türler Arası Etkileşimler | 9/06, 9/07, 9/08 | – |
-| 9.4 Maddenin Hâlleri | 9/09, 9/10, 10/04 | Hâl değişim grafikleri, buhar basıncı, plazma |
-| 9.5 Doğa ve Kimya | yok | Yazılacak: su, çevre |
-| 10.1 Temel Kanunlar ve Hesaplamalar | 10/01, 10/02, 10/03 | Kütlenin korunumu, sabit ve katlı oranlar. **10/02'de yok, TYT'ye eklenir:** normal şartlarda gaz hacmi (10.1.4.1), mol kavramının tarih içindeki değişimi ve "bağıl atom kütlesi" terimi (10.1.2.1) |
-| 10.2 Karışımlar | 10/05, 10/06 | Ayırma yöntemleri; ppm tanıtılır, hesabı yapılmaz |
-| 10.3 Asitler, Bazlar, Tuzlar | yok | Yazılacak |
-| 10.4 Kimya Her Yerde | 9/01 kısmen | Temizlik, polimer, ilaç, gıda |
-
-## AYT konuları
-
-| AYT konusu | Depoda | Durum |
-|---|---|---|
-| Modern Atom Teorisi | 9/03 (orbital, dizilim) | Genişletilecek |
-| Gazlar | 10/04 | Genişletilecek |
-| Sıvı Çözeltiler ve Çözünürlük | 10/05, 10/06 | Genişletilecek |
-| Tepkimelerde Enerji · Hız · Denge | yok | Yazılacak |
-| Kimya ve Elektrik | yok | Yazılacak |
-| Karbon Kimyasına Giriş · Organik Bileşikler | yok | Yazılacak |
-| Enerji Kaynakları ve Bilimsel Gelişmeler | yok | Yazılacak |
-
-## Konu seçerken
-
-1. Depoda hazır üniteye dayanan konudan başla (örnek: Atom ve Yapısı). İçerik doğrulanmış olduğu için ilk örnek hızlı çıkar.
-2. TYT'de beş sorunun biri, AYT'de iki sorunun biri işlem ister (13/63 ve 58/117). Anlatımın derinliğini buna göre ayarla.
-3. Konuya ayıracağın yere sayımla karar ver: `python3 $S/kitap-eki/radar.py 10.1`. Az çıkan konu kitaptan çıkmaz, kısa yazılır (9.5'ten hiç, 10.4'ten bir soru çıktı; ikisi de programdadır). Soru metni kopyalanmaz.
+- Yeni program: [Kimya Dersi Öğretim Programı](https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf) (113 sayfa)
+- MEB haberi, 15 Aralık 2025: [yeni müfredata uyumlu soru modeli 2028'de](https://www.meb.gov.tr/yks-ve-lgsde-yeni-mufredata-uyumlu-soru-modeli-2028de-hayata-gececek/haber/39265/tr)
+- MEB [Bağlam Temelli Çoktan Seçmeli Soru Yazım Kılavuzu](https://tymm.meb.gov.tr/upload/kilavuz/coktan-secmeli-soru-yazim-kilavuzu.pdf), Mart 2026
+- Eski program, sınava esas belge: [2027](https://ttkb.meb.gov.tr/dosyalar/duyurular/ekler/tytaytveydtsinav.pdf) ve [2026](https://ttkb.meb.gov.tr/meb_iys_dosyalar/2025_11/26164023_2026_yks.pdf); kimya bölümleri aynıdır
+- [2026-YKS Başvuru Kılavuzu](https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/basvuru_kilavuz06022026.pdf)
+- Kitapçıkların adresleri ve eski programa göre sayım: `cikmis-sorular.md`

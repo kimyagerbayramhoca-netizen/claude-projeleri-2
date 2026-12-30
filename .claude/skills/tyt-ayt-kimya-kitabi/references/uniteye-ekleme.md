@@ -1,16 +1,18 @@
-# Ek sayfaları üniteye koyma
+# Konu anlatımı ünitesini kurma ve ek sayfaları koyma
 
-Talim, 3B sayfası, Sınav Radarı, mini sınav ve çarkın **içerik** kuralları `bes-yenilik.md` içindedir. Burada yalnız nereye ve nasıl konduğu yazar.
+Talim, 3B sayfası, Sınav Radarı, mini sınav, çark ve haritanın **içerik** kuralları `bes-yenilik.md` içindedir. Burada yalnız nereye ve nasıl konduğu yazar. Soru bankası ünitesi başka yolla açılır: `soru-bankasi.md`.
+
+İçindekiler: [Adımlar](#adımlar) · [Numara kimliktir](#numara-kimliktir) · [Sayfa sırası](#sayfa-sırası-9-ve-10-sınıf) · [Akçe](#akçe) · [Yeni 9 ya da 10. sınıf ünitesi](#yeni-9-ya-da-10-sınıf-ünitesi) · [TYT ve AYT ünitesi](#tyt-ve-ayt-ünitesi) · [Elle eklemek](#elle-eklemek) · [Hazır ünitelerde bilinen kusurlar](#hazır-ünitelerde-bilinen-kusurlar)
 
 | Ünite | Yol |
 |---|---|
 | Hazır 9 ve 10. sınıf ünitesi (11 tane) | 1. adımdan başla. Kullanıcıdan **ayrı onay** ister; 9/03 deneme baskısının sonucunu bekler |
 | Yeni 9 ya da 10. sınıf ünitesi | Önce iskeleti üret (aşağıda), sonra 2. adım |
-| TYT, AYT | Konusu en yakın hazır ünitenin kopyasından başlar (aşağıda) |
+| TYT, AYT | Konusu en yakın hazır ünitenin kopyasından başlar, sayfa sırası **başkadır**, `ek_kur.py` çalıştırılmaz: "TYT ve AYT ünitesi" bölümü |
 
 ## Adımlar
 
-Bütün komutlar tam yolla çalışır; hangi klasörde olduğun önemli değildir. Üç değişkeni her yeni kabukta yeniden yaz:
+9 ve 10. sınıf üniteleri içindir. Bütün komutlar tam yolla çalışır; hangi klasörde olduğun önemli değildir. Üç değişkeni her yeni kabukta yeniden yaz:
 
 ```bash
 S=/tam/yol/.claude/skills/tyt-ayt-kimya-kitabi          # bu skill
@@ -33,7 +35,7 @@ python3 $S/scripts/ek_kur.py $U
 | Seçenek | Ne zaman |
 |---|---|
 | (yok) | Talim, 3B sayfası, mini sınav; gerekirse Notlar sayfası |
-| `--cark` | Kitabın **son** ünitesi: 9'da 9/10, 10'da 10/06, TYT ve AYT'de son ünite. Çark yaprağı da girer |
+| `--cark` | Kitabın **son** ünitesi: 9'da 9/10, 10'da 10/06. Çark yaprağı da girer |
 | `--yok 3b` | İstenmeyen ek: `talim`, `3b`, `mini`; birden çoksa `--yok talim,3b` |
 | `--kod 9.3.1` | Mini sınavdaki radar kutusunun konusu. Hazır ünitelerde kendiliğinden yazılır; yenilerde kodu `python3 $S/kitap-eki/radar.py` listesinden bul |
 
@@ -70,7 +72,7 @@ bash $S/scripts/nushalar.sh $U <hedef klasör> [dosya adı]
 - Json dosyalarındaki sayfa numaraları da kimliktir: `"dayanak": [2, "…"]` 2 kimlikli sayfadır, 2. sırada basılan değil.
 - `meta.json > sayfa_sayisi` ünitenin kendi sayfa sayısıdır, değişmez. Kitabı birleştiren betik sayfaları `unite.html`'den sayar.
 
-## Sayfa sırası
+## Sayfa sırası (9 ve 10. sınıf)
 
 `1 · (durak + talim) çiftleri · ünitenin öteki sayfaları · 3B · mini sınav`. Çark yalnız kitabın son ünitesinde, en sonda. Betiğin verdiği sıra:
 
@@ -117,10 +119,39 @@ Talim'in cevapları betikle gelen düzende aynı sayfada ters yazılıdır (`"ce
 
 ## TYT ve AYT ünitesi
 
-- `yeni_unite.py` yalnız 9 ve 10'u bilir. TYT/AYT ünitesi konusu en yakın hazır ünitenin kopyasıdır (`kitap/tyt-yerel/02-mol-kavrami`); `meta.json` içinde `"sinif": "TYT"` ya da `"AYT"`. Hazır ünitede ne eksik, ne fazla: `kapsam.md`.
-- Kopya **bütün sayfalarıyla** duruyorsa `ek_kur.py` çalışır; AYT'de mini sınavı 13 soru, 4 sayfa kurar.
-- Sayfalar tek tek yazılıyorsa (örnek: TYT Mol Kavramı) ekler elle konur ve `sayfa_duzeni.bagla` **çağrılmaz**, çünkü eksik sayfalı üniteyi baştan numaralar. Uzun yer adı varsa yalnız `sayfa_duzeni.serit(u)`.
-- `{{rota-haritasi}}` "TYT" ile hata verir; haritayı `{{sahne|…}}` ile çiz.
+Sıra ve sayfa numaraları planındır: `python3 $S/scripts/plan.py TYT 9` ünitenin kitaptaki sayfalarını yazar. Aşağıdaki örnek TYT 9'dur (18 sayfa, s. 142–159). Ünite hep sol sayfada başlar, çünkü açılışı iki sayfadır.
+
+| Kitapta | Kimlik | Sayfa | Yer tutucu |
+|---|---|---|---|
+| 142 | 1 | Açılış, sol: yol ve harita | `{{sahne\|…}}` |
+| 143 | 2 | Açılış, sağ: "Hazır mısın?", Sınav Radarı, durakların test numaraları | `{{radar\|T9\|…}}` |
+| 144–153 | 3–12 | Duraklar: solda anlatım, sağda Talim | `{{talim\|4}}`, `{{radar\|T9.1\|…}}` |
+| 154 | 13 | 3B sayfası | `{{uc-sayfa\|13}}` |
+| 155 | 14 | Boş harita (sağda) | `{{harita\|bos}}` |
+| 156 | 15 | Dolu harita (hemen arkasında) | `{{harita\|dolu}}` |
+| 157 | 16 | Bağlam örneği: bir bağlam ve sorularının çözümü | yok, elle |
+| 158–159 | 17–18 | Mini sınav (AYT'de 13 soru, 4 sayfa) | `{{mini-sinav\|17}}`, `{{mini-sinav\|18}}` |
+
+- **Dört sayfalık durak** (kartında 4 sayfa yazan: sık çıkan ya da yeni konu): üç sayfa anlatım ve örnek, son sağ sayfa Talim.
+- **Ünitede olmayanlar kitabın sonundadır:** mini sınav çözümleri, 3B gözlüğün kalıbı, çark, periyodik tablo, dizin.
+- **Yeni tasarım isteyen iki sayfa** vardır: açılışın sağı ve bağlam örneği. Hazır karşılıkları yoktur; ilk örnek ünitede (Mol Kavramı) çizilip onaya sunulur, onaydan sonra buraya yazılır.
+
+Kurma:
+
+1. Hazır üniteyi indir, planın adıyla kopyala. Klasör adı `<numara>-<ünite adı>` olmalı, yoksa soru bankası haritayı bulamaz:
+   ```bash
+   bash $S/scripts/kitap_dali.sh $K 10-sinif-yerel/02-mol-kavrami
+   mkdir -p $K/kitap/tyt-yerel && cp -r $K/kitap/10-sinif-yerel/02-mol-kavrami $K/kitap/tyt-yerel/09-mol-kavrami
+   ```
+2. `uretec/meta.json`: `"sinif": "TYT"` (ya da `"AYT"`), `"yol": 9` (ünitenin plandaki numarası), `"klasor": "09-mol-kavrami"`, `"duraklar"` (başlıklar `plan.py TYT 9` kartındaki gibi). `yeni_unite.py` ve `ek_kur.py` bu düzeni bilmez.
+3. `uretec/sablon.html`: yalnız işine yarayan sayfaları bırak, sıraya koy, yukarıdaki kimlikleri ver. Burada kimlik ünitenin içindeki sıradır, bu yüzden `sayfa_duzeni.bagla` **çağrılmaz**; uzun yer adı varsa yalnız `sayfa_duzeni.serit(u)`. Eklerin `kur.py` ve `dogrula.py` satırları "Elle eklemek" bölümündedir; harita için ayrıca `import harita; harita.bagla(u)`.
+4. İçeriği durak kartıyla karşılaştır, fazlayı çıkar, eksiği ekle: `kapsam.md`, "Hazır üniteyi yeni programa çevirme". Ünitenin `uretec/dogrula.py` dosyası sayfadaki her sayıyı yeniden hesaplar, çizimdeki adetleri sayar; değiştirdiğin ya da eklediğin sayfanın satırlarını oraya da yaz.
+5. Kitaptaki sayfa numarasıyla kur (numara `plan.py`'den). Soldaki ve sağdaki sayfalar ancak böyle doğru denetlenir:
+   ```bash
+   YEREL_SAYFA_BASLANGIC=142 bash $S/scripts/nushalar.sh $K/kitap/tyt-yerel/09-mol-kavrami
+   ```
+
+`{{rota-haritasi}}` "TYT" ile hata verir; yolu `{{sahne|…}}` ile çiz. Harita dosyası (`uretec/harita.json`) bitince soru bankasındaki aynı ünite onu kendiliğinden kullanır.
 
 ## Elle eklemek
 
@@ -135,6 +166,7 @@ u = KO.Unite(__file__, SAYFA, SIMDI)
 import sayfa_duzeni, talim, uc_sayfa, radar, mini_sinav, cark  # noqa: E402
 sayfa_duzeni.bagla(u)          # hep ilk
 talim.bagla(u); uc_sayfa.bagla(u); radar.bagla(u); mini_sinav.bagla(u); cark.bagla(u)      # radar, mini sınavdan önce
+# harita sayfası varsa: import harita; harita.bagla(u)   (denetimi yoktur, sığmazsa kurucu UYARI yazar)
 ```
 
 `uretec/sablon.html`: kullanılanların stili `</head>`'den hemen önce, sayfalar yerlerine:

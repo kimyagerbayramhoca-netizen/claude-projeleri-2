@@ -7,7 +7,8 @@ Renkler siyah ve kitabın tek vurgu rengidir (var(--sb-k)); siyah beyaz baskıda
   svg = cizge.cizge({"tur": "egri", …})
 
 Ortak alanlar: en, boy (mm; varsayılan 80 × 48), x_ad, y_ad (birimle: "Zaman (s)"), x_ek ve y_ek (eksendeki sayılar: [10, 20] ya da
-  [[10, "t_1"], …]), x_son, y_son (eksenin bittiği değer), izgara (true: değer okunacaksa ince kılavuz ağı), aciklama (resmi görmeyen için tek cümle)
+  [[10, "t_1"], …]), x_son, y_son (eksenin bittiği değer), izgara (true: değer okunacaksa ince kılavuz ağı), aciklama (resmi görmeyen için tek cümle),
+  sifir (eksenlerin kesiştiği yerde "0"; eksende sayı varsa kendiliğinden yazılır, false kaldırır)
 "tur": "egri"
   egriler: [{"nokta": [[0, 0], [10, 0.4]], "bicim": "yumusak" | "kirik", "stil": "vurgu" | "siyah" | "kesik", "ad": "X", "ad_yer": [12, 0.5]}]
   kilavuz: [[10, 0.4]]        noktadan iki eksene kesik çizgi
@@ -70,11 +71,16 @@ def cizge(v):
     return {"egri": _egri, "sutun": _sutun}[v.get("tur", "egri")](v)
 
 
+def _sifirla(v, x_ek, y_ek):
+    """Eksende sayı varsa başlangıç noktasına "0" yazılır; eğrinin sıfırdan başladığı görülsün."""
+    return [(0, "0")] + y_ek if v.get("sifir", bool(x_ek or y_ek)) and not any(d == 0 for d, _ in x_ek + y_ek) else y_ek
+
+
 def _alan(v, x_ek, y_ek, alt_satir):
     """Çizim alanı (sol, üst, sağ, alt) mm: eksen yazılarına yer bırakır."""
     en, boy = v.get("en", 80), v.get("boy", 48)
     sol = max([_en(t) for _, t in y_ek] + [0]) + 3.2
-    ust = 5.6 if v.get("y_ad") else 2.4
+    ust = 6.5 if v.get("y_ad") else 2.4          # ok ucu ust − 2,6'da: eksen adının altına değmez
     alt = boy - (4.4 if alt_satir else 1.4) - (4.0 if v.get("x_ad") else 0)
     return en, boy, sol, ust, en - 2.6, alt
 
@@ -103,6 +109,7 @@ def _egri(v):
     tum = [p for e in v["egriler"] for p in e["nokta"]]
     x_son = v.get("x_son") or max([p[0] for p in tum] + [x for x, _ in x_ek]) * 1.06
     y_son = v.get("y_son") or max([p[1] for p in tum] + [y for y, _ in y_ek]) * 1.1
+    y_ek = _sifirla(v, x_ek, y_ek)
     en, boy, sol, ust, sag, alt = _alan(v, x_ek, y_ek, bool(x_ek))
     X = lambda x: sol + (sag - sol) * x / x_son
     Y = lambda y: alt - (alt - ust) * y / y_son
@@ -143,7 +150,7 @@ def _egri(v):
 
 
 def _sutun(v):
-    y_ek, s = _ek(v.get("y_ek")), v["sutunlar"]
+    y_ek, s = _sifirla(v, [], _ek(v.get("y_ek"))), v["sutunlar"]
     y_son = v.get("y_son") or max(d for _, d in s) * 1.16
     en, boy, sol, ust, sag, alt = _alan(v, [], y_ek, True)
     Y = lambda y: alt - (alt - ust) * y / y_son
