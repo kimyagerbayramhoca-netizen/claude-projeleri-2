@@ -50,8 +50,16 @@ def cikmis():
     return o
 
 
+def kopru_uniteleri(kod):
+    """Köprü durağının (0.3) hatırlattığı TYT üniteleri: ["T11"]. Öteki duraklarda boş."""
+    u, j = kod.split(".")
+    return KOPRU[int(j) - 1][1] if u == "0" else []
+
+
 def durak_sorulari(sinav, kod):
-    return {k: s for k, s in cikmis().items() if s["yer"] == f"{sinav[0]}{kod}"}
+    """Durağın çıkmış soruları. Köprü durağında, hatırlattığı ünitelerin sorularıdır (planın sayfa ve test hesabına girmez)."""
+    on = tuple(t + "." for t in kopru_uniteleri(kod))
+    return {k: s for k, s in cikmis().items() if (s["yer"].startswith(on) if on else s["yer"] == f"{sinav[0]}{kod}")}
 
 
 def yillar(sinav, kodlar):
@@ -61,6 +69,18 @@ def yillar(sinav, kodlar):
         for s in durak_sorulari(sinav, k).values():
             o[s["yil"]][s["sinif"] == "kismen"] += 1
     return o
+
+
+def sinavlar(sinav, kodlar):
+    """{"TYT": 5, "AYT": 14}: bu durakların soruları hangi sınavda çıktı (konusu öbür sınavdan gelen durak çoktur)."""
+    q = [s["sinav"] for k in kodlar for s in durak_sorulari(sinav, k).values()]
+    return {s: q.count(s) for s in UNITELER}
+
+
+def cikan(sinav, kod):
+    """Çıkmış soru sayısı: "2 + 11" (tam + kısmen)."""
+    q = [s["sinif"] for s in durak_sorulari(sinav, kod).values()]
+    return f"{q.count('tam')} + {q.count('kismen')}"
 
 
 def durak_hesabi(ciktilar):
@@ -130,7 +150,7 @@ def kitap(sinav):
             syf, tst = (4 if ag >= KURAL["cift_kanat"] else 2), 1 + (ag >= a) + (ag >= b)
             if u.get("yeni"):
                 syf, tst = KURAL["yeni"]["sayfa"], KURAL["yeni"]["test"]
-            hesap = durak_hesabi(cs)
+            hesap = durak_hesabi(cs or [c for t in KOPRU[j - 1][1] for _, x in TYT[int(t[1:]) - 1]["duraklar"] for c in x])    # köprü: hatırlattığı ünitelerin sınırı geçerlidir
             testler = [dict(kod=f"{u['no']}.{j}" + (chr(65 + i) if tst > 1 else ""), sayfa=s_sb + sb + i * sk["sayfa_test"]) for i in range(tst)]
             ds.append(dict(kod=f"{u['no']}.{j}", ad=ad, cikti=cs, hesap=hesap, tam=tam[y], kismen=kis[y], agirlik=ag, sayfa=syf, ka_bas=s_ka + ka, testler=testler))
             ka, sb = ka + syf, sb + tst * sk["sayfa_test"]
@@ -184,7 +204,7 @@ def tablo(sinav):
     print(f"{sinav}: KA = konu anlatımı, SB = soru bankası. Çıkmış: tam + kısmen (2018–2026)\n")
     for u in k["uniteler"]:
         print(f"{u['no']:>3}. {u['ad']:<38} KA s. {u['ka_bas']:>3} ({u['ka']:>2}) · SB s. {u['sb_bas']:>3} ({u['sb']:>2}) · {u['test']:>2} test {u['soru']:>3} soru · "
-              f"çıkmış {sum(d['tam'] for d in u['duraklar']):>2} + {sum(d['kismen'] for d in u['duraklar']):>2} · {HAZIR[u['hazir']]}{' (' + u['kaynak'] + ')' if u['kaynak'] else ''}")
+              f"çıkmış {sum(y[0] for y in yillar(sinav, [d['kod'] for d in u['duraklar']]).values()):>2} + {sum(y[1] for y in yillar(sinav, [d['kod'] for d in u['duraklar']]).values()):>2} · {HAZIR[u['hazir']]}{' (' + u['kaynak'] + ')' if u['kaynak'] else ''}")
         print("     " + " · ".join(f"{d['kod']} {d['ad']}" for d in u["duraklar"]))
     s = k["sb"]
     print(f"\nSB sonu: {s['deneme']} deneme s. {s['deneme_bas']}, cevap anahtarı s. {s['anahtar_bas']}, çözümler s. {s['cozum_bas']} ({s['cozum']} sayfa)")
@@ -198,7 +218,7 @@ def unite_karti(sinav, no):
     for d in u["duraklar"]:
         s = d["ka_bas"]
         print(f"  {d['kod']:<5} {d['ad']:<34} KA s. {s}–{s + d['sayfa'] - 1} · " + ", ".join(f"Test {t['kod']} s. {t['sayfa']}–{t['sayfa'] + 1}" for t in d["testler"])
-              + f" · {n} soru {sure(sinav, n)} dk · hesap: {d['hesap']} · çıkmış {d['tam']} + {d['kismen']}")
+              + f" · {n} soru {sure(sinav, n)} dk · hesap: {d['hesap']} · çıkmış {cikan(sinav, d['kod'])}")
     if u["no"]:
         print(f"  Bağlam testi  s. {u['baglam_sayfa']}–{u['baglam_sayfa'] + 1} · {sk['baglam']} soru, sayfa başına 1 bağlam ve 4 soru · {sure(sinav, sk['baglam'])} dk")
         dag = "; ".join(f"{q} soru {'bu üniteden' if us == [u['no']] else f'{us[0]}. üniteden' if len(us) == 1 else f'{us[0]}–{us[-1]}. ünitelerden'}" for us, q in sarmal_dagilimi(sinav, u["no"]))
@@ -218,8 +238,10 @@ def durak_karti(sinav, kod):
     u, d = durak(sinav, kod)
     p, t = program(), test_plani(sinav, d["hesap"])
     print(f"{sinav} {kod} {d['ad']} ({u['no']}. ünite, {u['ad']}) · konu anlatımı s. {d['ka_bas']}–{d['ka_bas'] + d['sayfa'] - 1} · testler: {', '.join(x['kod'] for x in d['testler'])}\n")
-    if not d["cikti"]:
-        print("  Köprü durağı: içeriği TYT kitabının üniteleridir (" + ", ".join(KOPRU[int(kod.split(".")[1]) - 1][1]) + "); sınırlar için oradaki durak kartlarına bak.\n")
+    kopru = kopru_uniteleri(kod)
+    if kopru:
+        print(f"  Köprü durağı: içeriği TYT kitabının {' ve '.join(x[1:] + '.' for x in kopru)} ünitesinden gelir.\n     hesap  : {d['hesap']} ({p['hesap'][d['hesap']]})"
+              "\n     sınır  : oradaki durak kartlarında (" + ", ".join(f"plan.py TYT {x[1:]}" for x in kopru) + ")")
     for c in d["cikti"]:
         x = p["cikti"][c]
         print(f"  {c} {CIKTI[c]}\n     işlenir: {x['islenir']}\n     hesap  : {x['hesap']} ({p['hesap'][x['hesap']]})" + (f"\n     sınır  : {x['sinir']}" if x["sinir"] else ""))
@@ -227,7 +249,9 @@ def durak_karti(sinav, kod):
     if tema:
         print("  Ön bilgi sayılan (soru yalnız bunu ölçmez): " + "; ".join(b for m in tema for b in p["on_bilgi"].get(m, [])))
     q = durak_sorulari(sinav, kod)
-    print(f"\n  Çıkmış (2018–2026): {d['tam']} tam, {d['kismen']} kısmen → ağırlık {d['agirlik']:g}, {d['sayfa']} sayfa, {len(d['testler'])} test")
+    say = Counter(s["sinif"] for s in q.values())
+    print(f"\n  Çıkmış (2018–2026): {say['tam']} tam, {say['kismen']} kısmen"
+          + (" (hatırlattığı ünitelerde)" if kopru else f" → ağırlık {d['agirlik']:g}, {d['sayfa']} sayfa, {len(d['testler'])} test"))
     for s in q.values():
         print(f"     {s['sinav']} {s['yil']} s. {s['no']:<3} {'öncüllü' if s['yargili'] else 'düz':<8} {'işlemli' if s['islemli'] else 'işlemsiz':<9} {s['eski'] or 'eski programda yok'}"
               + (f" · kısmen: {s['neden']}" if s["neden"] else ""))

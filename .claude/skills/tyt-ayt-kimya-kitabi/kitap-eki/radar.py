@@ -16,7 +16,7 @@ Kurulum (ünitenin uretec/kur.py dosyası):
   Kod: ünite (10.1), konu (10.1.2) ya da kazanım (10.1.2.1); sınavın 2027'ye kadarki programına göredir. 9 ve 10 ile başlayan TYT'de,
   11 ve 12 ile başlayan AYT'de sayılır.
     {{radar|T9.4|…}}  {{radar|T9|…}}     2028 kitaplarında (TYT, AYT): planın durağı ya da ünitesi (A = AYT; A0.3 köprü). İki sınavın soruları
-                                         yeni programdaki yerine göre sayılır (plan_veri.py YER); açık kutu: sorunun istediği bilgi programdan çıkmış.
+                                         yeni programdaki yerine göre sayılır (plan_veri.py YER); açık kutu: sorunun sorduğu bilgi programdan çıkmış.
                                          Köprü durağı, hatırlattığı TYT ünitesinin sorularını sayar
   İpucu cümlesine sıklık yazma ("sık sorulur", "her yıl çıkar"): sıklığı veri yazar, denetim bu sözleri geri çevirir.
 
@@ -136,7 +136,7 @@ def _satir(kod):
             metin = f"TYT’de <b>{s['TYT']}</b>, AYT’de <b>{s['AYT']} soru</b>"
         elif s["n"]:
             metin = f"{'TYT' if s['TYT'] else 'AYT'}’de <b>{s['n']} soru</b>"
-        dip = '<span class="rd-dip">Açık kutu: istediği bilgi programdan çıktı.</span>' if s["acik"] else ""
+        dip = '<span class="rd-dip">Açık kutu: sorduğu bilgi programdan çıktı.</span>' if s["acik"] else ""
     sinif = lambda y: ' class="acik"' if y in s["acik"] else ' class="var"' if y in s["yillar"] else ""
     yil = "".join(f"<i{sinif(y)}>{y % 100}</i>" for y in YILLAR)
     return f'<span class="rd-satir" data-radar="{kod}"><span class="rd-say">{metin}</span><span class="rd-yil">{yil}</span>{dip}</span>'

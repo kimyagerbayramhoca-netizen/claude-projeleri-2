@@ -452,7 +452,8 @@ class _Kitap:
         n = v["testler"][0]["soru"]
         tam, kis = (sum(x[i] for x in v["yillar"].values()) for i in (0, 1))
         ilk, son = list(v["yillar"])[0], list(v["yillar"])[-1]
-        cumle = (f"{ilk}–{son} arasında {tam + kis} soru çıktı." if tam + kis else "Bu konu sınava yeni giriyor: bugüne kadar soru çıkmadı.")
+        nerede = ", ".join(f"{s}’de {k}" for s, k in v.get("sinavlar", {}).items() if k) or str(tam + kis)          # konusu öbür sınavdan gelen soru var: hangisinde çıktığı yazar
+        cumle = (f"{ilk}–{son} arasında {'' if v['no'] else 'bu konulardan '}{nerede} soru çıktı." if tam + kis else "Bu konu sınava yeni giriyor: bugüne kadar soru çıkmadı.")
         ac = f'<p>{cumle} {"Koyu kutu, konusu yeni programda aynen süren; açık kutu, bir bölümü süren soru." if kis else ""}</p>'
         self.ekle(f'{y["zemin"]()}{self.hud()}<main class="ic sb-ac"><div class="sb-acb iki"><div><span class="ust">Test planı</span><h1>Netini yaz, <em>yükselişini gör</em></h1></div>{y["av"]("yusuf")}</div>'
                   f'<div class="kart"><table class="sb-plan"><thead><tr><th>Test</th><th>Konu</th><th>Sayfa</th><th>Soru</th><th>Süre (dk)</th><th>Tarih</th><th>Doğru</th><th>Yanlış</th><th>Net</th></tr></thead><tbody>{sat}</tbody></table>'

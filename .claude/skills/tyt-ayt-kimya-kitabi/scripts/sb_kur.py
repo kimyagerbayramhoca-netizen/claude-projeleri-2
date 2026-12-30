@@ -219,7 +219,7 @@ def unite_verisi(sinav, no):
                             sayfa=u["sarmal_sayfa"], sayfalik=2, dagilim=[[list(us), q] for us, q in P.sarmal_dagilimi(sinav, u["no"])]))
     return dict(tur="unite", no=u["no"], ad=u["ad"], **_ortak_alan(sinav), bas=u["sb_bas"], sayfa=u["sb"],
                 duraklar=[dict(kod=d["kod"], ad=d["ad"], ka=d["ka_bas"], hesap=d["hesap"], cikti=d["cikti"]) for d in u["duraklar"]], testler=testler,
-                yillar={str(y): v for y, v in P.yillar(sinav, [d["kod"] for d in u["duraklar"]]).items()})
+                yillar={str(y): v for y, v in P.yillar(sinav, [d["kod"] for d in u["duraklar"]]).items()}, sinavlar=P.sinavlar(sinav, [d["kod"] for d in u["duraklar"]]))
 
 
 def deneme_verisi(sinav):
