@@ -3959,7 +3959,7 @@ Muhatap son iki delilini Peygamber'in {sav} uygulamasından almıştı; şimdi h
 
 **İbn Mes'ûd aynı haberi sevinerek aldı.** Berva' haberi, İbn Mes'ûd'un bir hükmü üzerine ortaya çıkmıştı: Mehir belirlenmeden ve zifaf olmadan kocası ölen bir kadına, kendi görüşüyle, emsali kadınların mehrini (mehr-i misil) ve mirası vermişti. Aralarında Ebû Sinân'ın da bulunduğu Eşca'lılar kalkıp Peygamber'in {sav} Berva' hakkında böyle hükmettiğine şahitlik edince çok sevindi [Ebû Dâvûd, no. 2116]. Başka bir rivayette, haberi ilk söyleyene o da "Yanında biri var mı?" diye sormuştur [Nesâî, *es-Sünenü'l-kübrâ*, no. 5496]; bir başkasında ondan iki şahit istemiştir [Ahmed b. Hanbel, *el-Müsned*, no. 18460]. *Bize göre* bu ayrıntı ilk bakışta muhataba yarar. Ama İbn Mes'ûd hükmünü haberden önce vermişti; şahitleri hüküm vermek için değil, hükmünün sünnete uyduğundan emin olmak için istemiş görünür.
 
-**Cessâs bu haberi kendisi delil getirir.** Hanefî fıkhında da mehri belirlenmeden kocası ölen kadına mehr-i misil gerekir. Cessâs şerhinde buna Eşca'lıların haberini delil getirir. Râvilerin meçhul olduğunu söyleyene, âhâd haberlerin, başka haber rivayet etmemiş kişilerden gelse de kabul edildiğini, aksi sabit oluncaya kadar sahâbîlerde asıl olanın sıhhat ve adalet olduğunu söyler; İbn Mes'ûd'un bu haberi kabul ettiğini de hatırlatır (Cessâs, *Şerhu Muhtasari't-Tahâvî*, IV, 408–409). Fâtıma'nın haberini ise tefsirinde genel hükme delil saymaz; çünkü ona göre Selef'in karşı çıktığı âhâd haber alınmaz (Cessâs, *Ahkâmü'l-Kur'ân*, V, 357). Haberin, Fâtıma'nın kendi durumuna bağlı doğru bir açıklaması olduğunu da söyler (Cessâs, *Ahkâmü'l-Kur'ân*, V, 358). *Bize göre* iki haberi şu yüzden ayırır: Fâtıma'nınkine Selef'ten birçok kimse karşı çıkmış, Berva' haberini ise İbn Mes'ûd kabul etmiştir. Ali'nin reddine cevabı ileride gelecektir.
+**Cessâs bu haberi kendisi delil getirir.** Hanefî fıkhında da mehri belirlenmeden kocası ölen kadına mehr-i misil gerekir. Cessâs şerhinde buna Eşca'lıların haberini delil getirir. Râvilerin meçhul olduğunu söyleyene, âhâd haberlerin, başka haber rivayet etmemiş kişilerden gelse de kabul edildiğini, aksi sabit oluncaya kadar sahâbîlerde asıl olanın sıhhat ve adalet olduğunu söyler; İbn Mes'ûd'un bu haberi kabul ettiğini de hatırlatır (Cessâs, *Şerhu Muhtasari't-Tahâvî*, IV, 408–409). Fâtıma'nın haberini ise tefsirinde genel hükme delil saymaz; çünkü ona göre selefin karşı çıktığı âhâd haber alınmaz (Cessâs, *Ahkâmü'l-Kur'ân*, V, 357). Haberin, Fâtıma'nın kendi durumuna bağlı doğru bir açıklaması olduğunu da söyler (Cessâs, *Ahkâmü'l-Kur'ân*, V, 358). *Bize göre* iki haberi şu yüzden ayırır: Fâtıma'nınkine seleften birçok kimse karşı çıkmış, Berva' haberini ise İbn Mes'ûd kabul etmiştir. Ali'nin reddine cevabı ileride gelecektir.
 
 **Hakem'in dönüşü haber mi, şahitlik mi?** Cübbâî'nin naklinde iki halife Osman'a "Sen tek bir şahitsin" der (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139). Basrî bu sözü ona karşı çevirir: Bu bir şahitliktir, çünkü verilecek hüküm belirli bir kişiyle sınırlıdır, başkasına geçmez; iki halifenin ona şahitlik demesi de böyle gördüklerini gösterir (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 139). Gazâlî de bir kişinin hakkını ispat eden haberi şahitliğe benzetir (Gazâlî, *el-Mustasfâ*, s. 122). *Bize göre* şahitlik cevabı, Cessâs'ın önceki kısımda ahidnâmeler için yaptığı ayrımın benzerine dayanır: Belirli kişilerin hakkı şahit ister, din işine dair hüküm haberle sabit olur. Cessâs ise ileride başka bir yoldan cevap verir.
 
@@ -3991,6 +3991,108 @@ Cevap başlıyor: Muhatabın, tek kişinin haberine karşı dayandığı bu habe
 [^okuma133]: "(وَ)" (ve) asıl nüshada yoktur; muhakkik eklemiştir (III, 104, dn. 4).
 
 [^kunut]: Kunut sûreleri, "Allahümme innâ neste'înüke" ve "Allahümme iyyâke na'büdü" diye başlayan iki kunut duasıdır. Muhammed b. Sîrîn'in (ö. 110/729) rivayetine göre Übey, mushafına Fâtiha ve Muavvizeteyn ile birlikte bunları da yazmış, İbn Mes'ûd hiçbirini yazmamış, Osman ise bunlardan Fâtiha ile Muavvizeteyn'i yazmıştır. Rivayet, Osman'ın Übey'in sözünü geri çevirdiğini söylemez; muhakkik de böyle bir haber bulamadığını yazar (III, 104, dn. 6). Bk. Ebû Ubeyd, *Fezâilü'l-Kur'ân*, s. 318.
+
+::: paralel Halifelerin Uygulamalarına Dayanan İtiraza Toplu Cevap | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 105–106 (Şâmile neşri, kitap nr. 676)
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: فَأَوَّلُ مَا يُقَالُ فِي هَذَا: إنَّهُ لَا يُمْكِنُ مَنْ قَالَ بِخَبَرِ الِاثْنَيْنِ إثْبَاتُ شَيْءٍ مِنْ هَذِهِ الْأَخْبَارِ الَّتِي ذَكَرْنَاهَا بِنَقْلِ اثْنَيْنِ، حَتَّى يَبْلُغَ بِهِ أَقْصَاهُ، فَلَا يَصِحُّ لَهُ إذًا الِاحْتِجَاجُ بِهِ فِي دَفْعِ خَبَرِ الْوَاحِدِ، وَاعْتِبَارِ الِاثْنَيْنِ.
+
+فَإِنْ قَالَ: وَإِنْ لَمْ يَكُنْ إثْبَاتُهَا بِنَقْلِ اثْنَيْنِ عَنْ اثْنَيْنِ، فَإِنَّهَا أَخْبَارٌ مَشْهُورَةٌ، فَيَجُوزُ إثْبَاتُهَا مِنْ هَذِهِ الْجِهَةِ.
+
+قِيلَ لَهُ: فَإِذَا كَانَتْ أَخْبَارًا وَارِدَةً مِنْ جِهَةِ الْآحَادِ وَقَدْ قَبِلَتْهَا الْأُمَّةُ وَأَثْبَتَتْهَا، فَهَلَّا اسْتَدْلَلْتَ بِذَلِكَ: عَلَى أَنَّهَا قَدْ قَبِلَتْ أَخْبَارَ الْآحَادِ؟ وَأَنَّهَا لَمْ تَعْتَبِرْ رِوَايَةَ الِاثْنَيْنِ؟ ثُمَّ نَقُولُ مَعَ ذَلِكَ: إنَّهُ لَيْسَ فِي شَيْءٍ مِمَّا ذَكَرَهُ دَلَالَةٌ عَلَى أَنَّهُمْ لَمْ يَكُونُوا يَرَوْنَ قَبُولَ أَخْبَارِ الْآحَادِ، وَإِنَّمَا كَانَ يَكُونُ مَا ذَكَرَهُ دَلَالَةً عَلَى فَسَادِ قَوْلِ مَنْ يَرَى قَبُولَ الْأَخْبَارِ كُلِّهَا، وَلَا يَرَى رَدَّهَا لِعِلَلٍ تُوجِبُ رَدَّهَا.
+
+فَأَمَّا مَنْ اعْتَبَرَ فِي قَبُولِ أَخْبَارِ الْآحَادِ شَرَائِطَ مَتَى خَرَجَتْ عَنْهَا لَمْ تُوجِبْ قَبُولَهَا، فَقَوْلُهُ مُوَافِقٌ لِقَوْلِ السَّلَفِ، وَلَيْسَ فِي رَدِّ السَّلَفِ لِبَعْضِ الْأَخْبَارِ مَا يُوجِبُ خِلَافَ قَوْلِهِ، وَكُلُّ خَبَرٍ مِنْ ذَلِكَ رَدُّوهُ فَهُوَ مِنْ الْقَبِيلِ الَّذِي يَجِبُ رَدُّهُ لِلْعِلَلِ الَّتِي يَجِبُ بِهَا رَدُّ الْآحَادِ، كَمَا تُرَدُّ شَهَادَةُ الشَّاهِدَيْنِ، وَإِنْ كَانَا عَدْلَيْنِ، لِلْعِلَلِ الَّتِي يَجِبُ بِهَا رَدُّ الْأَخْبَارِ، كَمَا تُرَدُّ شَهَادَةُ الشَّاهِدَيْنِ، وَإِنْ كَانَا عَدْلَيْنِ لِلْعِلَلِ الَّتِي تُوجِبُ رَدَّهَا، وَلَا يَدُلُّ ذَلِكَ: عَلَى أَنَّ شَهَادَةَ الشَّاهِدَيْنِ غَيْرُ مَقْبُولَةٍ عِنْدَ تَعْرِيَتِهِمَا مِنْ الْعِلَلِ الْمُوجِبَةِ لِرَدِّهَا، وَلَا يُمْكِنُ هَذَا الْقَائِلَ أَنْ يُثْبِتَ عَنْهُمْ فِي رَدِّهِمْ لِهَذِهِ الْأَخْبَارِ الَّتِي ذَكَرُوهَا: أَنَّهُمْ رَدُّوهَا لِأَنَّهَا أَخْبَارُ آحَادٍ، دُونَ أَنْ يَكُونُوا رَدُّوهَا لِعِلَلٍ أُخَرَ غَيْرِهَا، عَلَى النَّحْوِ الَّذِي نَقُولُهُ.
+
+ثُمَّ لَوْ كَانَ ظَاهِرُ مَا وَرَدَ عَنْهُمْ مِنْ رَدِّهِمْ لِهَذِهِ الْأَخْبَارِ مُحْتَمِلًا أَنْ يَكُونُوا رَدُّوهَا لِعِلَلٍ أَوْجَبَتْ رَدَّهَا، وَاحْتَمَلَ أَنْ يَكُونَ لِأَنَّهَا أَخْبَارُ آحَادٍ سَقَطَ احْتِجَاجُهُ بِهَا، إذْ لَيْسَ هُوَ أَسْعَدَ بِدَعْوَاهُ هَذِهِ مِنَّا فِيمَا ذَكَرْنَاهُ، فَيَحْتَاجُ حِينَئِذٍ أَنْ يَسْتَدِلَّ عَلَى خَصْمِهِ بِغَيْرِهَا، وَعَلَى أَنَّ الدَّلَائِلَ ظَاهِرَةٌ: عَلَى أَنَّهُمْ لَمْ يَرُدُّوهَا لِأَنَّهَا أَخْبَارُ آحَادٍ، لِأَنَّهُمْ قَدْ اسْتَفَاضَ عِنْدَهُمْ قَبُولُ أَخْبَارِ الْآحَادِ فِي غَيْرِ ذَلِكَ مِنْ الْأُمُورِ، فَدَلَّ عَلَى صِحَّةِ مَا وَصَفْنَا.
+
+وَنَحْنُ نُبَيِّنُ مَعَ ذَلِكَ وَجْهَ كُلِّ خَبَرٍ مِنْ هَذِهِ الْأَخْبَارِ الَّتِي ذَكَرَهَا. وَيَدُلُّ عَلَى أَنَّهَا لَوْ تَعَرَّتْ مِمَّا رُوِيَ عَنْهُمْ فِي قَبُولِ أَخْبَارِ الْآحَادِ، لَمَا دَلَّتْ: عَلَى أَنَّهُمْ رَدُّوا مَا رَدُّوا مِنْهَا لِمَا ذَكَرَهُ.
+---
+Ebû Bekir {rh} dedi ki: Bu hususta söylenecek ilk şey şudur: İki kişinin haberini kabul eden kimsenin, zikrettiğimiz bu haberlerden herhangi birini, [isnadın] sonuna varıncaya kadar iki kişinin nakliyle ispat etmesi mümkün değildir. O hâlde haber-i vâhidi reddetmek ve iki kişiyi şart koşmak için bunları delil getirmesi sahih olmaz.
+
+Şöyle derse: Bunların ispatı iki kişinin iki kişiden nakliyle olmasa da bunlar meşhur haberlerdir; bu yönden ispat edilmeleri câizdir.
+
+Ona denir ki: Bunlar âhâd yoluyla gelmiş haberler olduğuna, ümmet de bunları kabul edip sabit gördüğüne göre, ümmetin âhâd haberleri kabul ettiğine ve iki kişinin rivayetini şart koşmadığına bununla niçin istidlâl etmedin? Bununla birlikte şunu da söyleriz: Onun zikrettiklerinin hiçbirinde, [sahâbîlerin] âhâd haberlerin kabulü görüşünde olmadıklarına delâlet yoktur. Zikrettikleri ancak, bütün haberlerin kabul edileceğini savunan ve reddi gerektiren illetler sebebiyle reddedilmelerini doğru görmeyen kimsenin görüşünün bozukluğuna delâlet ederdi.[^okuma136]
+
+Âhâd haberlerin kabulü için birtakım şartlar koşan ve bu şartların dışına çıkan haberlerin kabulünü gerekli görmeyen kimseye gelince, onun görüşü selefin görüşüne uygundur. Selefin bazı haberleri reddetmesinde, onun görüşünün aksini gerektiren bir şey yoktur. Bunlardan reddettikleri her haber, âhâd haberlerin reddini gerektiren illetler sebebiyle reddi vâcip olan türdendir. Nitekim iki şahidin şahitliği de, âdil olsalar bile, reddini gerektiren illetler sebebiyle reddedilir.[^okuma135] Bu, reddi gerektiren illetlerden uzak olduklarında iki şahidin şahitliğinin kabul edilmediğine delâlet etmez. Bu sözü söyleyen [muhatap] da, [kendi görüşündekilerin] zikrettiği bu haberleri [selefin] âhâd haber olduğu için reddettiğini, bizim söylediğimiz türden başka illetler sebebiyle reddetmiş olmadığını ispat edemez.
+
+Sonra, onların bu haberleri reddettiklerine dair gelen rivayetlerin zâhiri, bunları reddi gerektiren illetler sebebiyle reddetmiş olmaları ihtimalini de âhâd haber olduğu için reddetmiş olmaları ihtimalini de taşısa, [muhatabın] bunlarla ihticacı düşer. Çünkü onun bu iddiası, bizim zikrettiğimizden daha haklı değildir; o zaman hasmına karşı bunlardan başkasıyla istidlâl etmesi gerekir. Kaldı ki bunları reddetmelerinin, âhâd haber olmalarından ileri gelmediğine dair deliller açıktır; çünkü bunların dışındaki işlerde âhâd haberlerin kabulü onlar arasında yaygındı. Bu da vasfettiğimiz şeyin doğruluğuna delâlet eder.
+
+Bununla birlikte, onun zikrettiği bu haberlerden her birinin nasıl anlaşılacağını (vech) da açıklayacağız. Bu da şuna delâlet eder: Bu haberler, [sahâbîlerden] âhâd haberlerin kabulü hakkında gelen rivayetlerden soyutlansaydı bile, [sahâbîlerin] bunlardan reddettikleri haberleri onun zikrettiği sebeple reddettiklerine delâlet etmezdi.
+:::
+
+::: izah Reddin Sebebi Sayı mı, İllet mi?
+### Ne yapıyor?
+Muhatap, halifelerin ve öteki sahâbîlerin bazı haberleri kabul etmemesinden iki kişi şartını çıkarmıştı. Cessâs olaylara tek tek girmeden önce delilin bütününe cevap verir. Önce muhatabı kendi şartına bağlar: Bu haberler ona iki kişinin iki kişiden nakliyle ulaşmamıştır. Sonra reddin sebebine bakar: Bunlar tek kişiden geldikleri için değil, reddi gerektiren illetler yüzünden reddedilmiştir; muhatap aksini ispat edemez. Bu örnekler bütün haberleri kabul edene karşı delil olur, kabulü şartlara bağlayana karşı olmaz.
+
+### Akış
+1. **Muhatabın kendi şartı:** İki kişinin haberini kabul eden kimse, bu haberlerden hiçbirini [isnadın] sonuna kadar iki kişinin nakliyle ispat edemez. Öyleyse haber-i vâhidi reddetmek ve iki kişiyi şart koşmak için bunlara dayanamaz.
+2. **Savunma:** Muhatap bunların meşhur haberler olduğunu, bu yönden ispat edilebileceklerini söyler.
+3. **Savunmaya cevap:** Haberler âhâd yoluyla gelmiş, ümmet de onları kabul edip sabit görmüşse, bu, ümmetin âhâd haberleri kabul ettiğini ve iki kişinin rivayetini şart koşmadığını gösterir.
+4. **Kime karşı delil?** Zikredilenlerin hiçbiri, sahâbîlerin âhâd haberlerin kabulü görüşünde olmadığını göstermez. Ancak bütün haberleri kabul eden ve reddi gerektiren illetleri tanımayan görüşün bozukluğunu gösterirdi.
+5. **Selefin yolu:** Âhâd haberlerin kabulünü şartlara bağlayan kimsenin görüşü selefin görüşüne uygundur. Selefin bunlardan reddettiği her haber, illetler sebebiyle reddi vâcip olan türdendir.
+6. **Şahitlik benzetmesi:** Âdil iki şahidin şahitliği de bir illet sebebiyle reddedilebilir. Bu, illet bulunmadığında iki şahidin şahitliğinin kabul edilmediğini göstermez.
+7. **İki ihtimal:** Muhatap, reddin illetten değil haberin âhâd oluşundan ileri geldiğini ispat edemez. İki ihtimal de varsa delili düşer; çünkü iddiası Cessâs'ınkinden daha haklı değildir. Üstelik sahâbîler başka işlerde âhâd haberleri yaygın olarak kabul etmiştir.
+8. **Sıradaki iş:** Cessâs her haberin nasıl anlaşılacağını ayrıca açıklayacaktır. Bu haberler, kabule dair hiçbir rivayet bulunmasaydı bile muhatabın söylediğine delâlet etmezdi.
+
+### Kilit kavramlar
+- **{lugat:İlzâm (cedelde)|muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini gösterme}:** Muhatabın kabul ettiği esasın, onun kabul etmediği bir sonucu da gerektirdiğini göstermektir. *Bize göre* Cessâs'ın ilk cevabı bu türdendir: İki kişiyi şart koşan, kendi delillerinde de bu şartı aramalıdır.
+- **{lugat:Meşhur haber|buradaki anlamıyla, insanlar arasında bilinen ve anılan haber}:** Buradaki anlamıyla, insanlar arasında bilinen ve anılan haberdir. Muhatap, iki kişinin nakliyle ispat edemediği haberleri bu yolla ispat etmek ister (metin). Sonraki Hanefî usûlünde ayrı bir haber türünün adı olduğunu ilk kısımların izahında görmüştük.
+- **{lugat:Reddi gerektiren illet|buradaki anlamıyla, haberin ya da şahitliğin kabulüne engel olan durum}:** Buradaki anlamıyla, haberin ya da şahitliğin kabulüne engel olan durumdur. Şahidin âdil olması bu engeli kaldırmaz (metin).
+- **{lugat:Kabul şartı|bir haberle amel edilebilmesi için râvide ya da haberde aranan nitelik}:** Bir haberle amel edilebilmesi için râvide ya da haberde aranan niteliktir. Cessâs'a göre kabulü böyle şartlara bağlayanın görüşü selefin görüşüne uygundur (metin).
+- **{lugat:Selef|İslâm'ın ilk nesillerinin âlimleri; sahâbe ve tâbiûn}:** İslâm'ın ilk nesillerinin âlimleri, yani sahâbe ve tâbiûndur. Buradaki ret örneklerinin hepsi sahâbedendir (metin).
+
+### Bu olayları bize kim anlatıyor?
+| Haber | Baktığımız rivayette anlatan | Kaynak |
+|---|---|---|
+| Nine | Kabîsa b. Züeyb | [Ebû Dâvûd, no. 2894]; [Tirmizî, no. 2101] |
+| İzin isteme | Ebû Saîd el-Hudrî; başka bir rivayette Ebû Mûsâ'nın kendisi | [Müslim, no. 2153]; [Müslim, no. 2154] |
+| Cenin | Misver b. Mahrame; başka bir rivayette Muğîre'nin kendisi | [Müslim, no. 1683]; [Buhârî, no. 6905] |
+| Ömer'in Fâtıma'nın haberine cevabı | Esved b. Yezîd | [Müslim, no. 1480] |
+| Ali'nin Berva' haberine cevabı | Mezyede b. Câbir | (Beyhakî, *es-Sünenü'l-kübrâ*, XIV, 523) |
+
+### Neden önemli?
+**Tablo ne gösteriyor?** Tablo yalnız ilk halkayı, yani olayı anlatanı gösterir. Nine olayında ve son iki satırda bu kişi tektir. Cenin olayını iki kişi anlatır, ama bu iki rivayette ikisinden de nakleden Urve'dir. Muhatabın şartına en çok yaklaşan, izin isteme olayıdır: Onu iki sahâbî anlatır; Müslim'in rivayetlerinde Ebû Saîd'den nakledenler de birden çoktur [Müslim, no. 2153]. *Bize göre* Cessâs'ın "herhangi birini" sözüne bu haberde itiraz edilebilir; öteki haberler ise aynı cevabın karşısında kalır. Hakem hakkında ikinci bir haberci istendiğini anlatan rivayet bulamadığımız için o olay tabloda yoktur.
+
+**Şart sonuna kadar götürülürse.** Gazâlî, râvide sayı arayan Cübbâî ile bir topluluğun şartını sonuna kadar götürür: Her râvinin rivayeti ancak başka iki kişiyle sabit olacaksa, sayı kendi zamanına gelinceye kadar öyle çoğalır ki hiçbir hadis ispat edilemez (Gazâlî, *el-Mustasfâ*, s. 123). Şîrâzî de iki kişinin iki kişiden rivayetini Peygamber'e {sav} varıncaya kadar aramanın güçlük doğuracağını, bu yüzden böyle bir şarta itibar edilmeyeceğini söyler (Şîrâzî, *et-Tebsıra*, s. 313). Cessâs'ın cevabı da bu yoldadır, ama sorusu daha dardır: Bütün hadisleri değil, muhatabın kendi delillerini sorar (metin). Zülyedeyn kıssasındaki toplu cevap da böyleydi; İbn Hibbân ile İbn Hacer'in bu şart üzerine sözlerini orada görmüştük.
+
+**Ninenin haberi.** Muhatabın ilk örneğini Kabîsa b. Züeyb anlatır. Onun Ebû Bekir'den işitip işitmediği tartışmalıdır. İbn Abdülber iki görüşü de nakleder: Kimi hadis âlimleri haberi mürsel, kimileri muttasıl sayar (İbn Abdülber, *et-Temhîd li-mâ fi'l-Muvatta'*, XI, 91–92). İbn Hacer râvileri güvenilir bulur, ama Kabîsa'nın Ebû Bekir'den işittiğini sabit görmez (İbn Hacer, *et-Telhîsü'l-habîr*, III, 186). *Bize göre* hangisi alınırsa alınsın cevap değişmez: Bu rivayette olayı bir kişi anlatır.
+
+**"Meşhurdur" sözü neyi kurtarır?** Bu savunma, daha önce gördüğümüz bir şarta benzer: Ebû Ali el-Cübbâî, tek kişinin haberiyle, haber yayılmışsa amel edilebileceğini kabul ediyordu (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138). Cessâs muhatabının adını vermez; şöhretin yetip yetmeyeceğini de tartışmaz, sözün sonucunu gösterir. *Bize göre* muhatap iki yoldan birini seçmelidir: Haberler kendi şartıyla sabit değilse ona delil olmaz; ümmetin kabulüyle sabitse iki kişi şartı düşer. "Ümmet kabul etti" sözü muhatabın iddiası üzerine kurulur; Cessâs bu rivayetlerin hepsini sahih saymaz. Nitekim cenin haberinde Muğîre'den ikinci bir kişi istendiğini anlatan rivayeti, ileride göreceğimiz gibi, sahih saymaz (Cessâs, *el-Fusûl fi'l-usûl*, III, 107).
+
+**Şöhret iki taraf için de geçerlidir.** Gazâlî, bu gibi haberlerin, sahâbenin görüşünü nakleden hadislere şöhrette ve sıhhatte denk olmadığını söyler (Gazâlî, *el-Mustasfâ*, s. 123). Sem'ânî de sahâbenin tek kişinin haberiyle amel ettiği olayları sıraladıktan sonra bunların meşhur olduğunu, şöhretin burada yaygın rivayetin yerini tuttuğunu belirtir (Sem'ânî, *Kavâti'u'l-edille*, I, 338). *Bize göre* muhatap şöhreti ölçü alıyorsa kabul örneklerini de aynı ölçüyle almalıdır.
+
+**İki cevap, iki ayrı soru.** Birinci cevap haberlerin nasıl sabit olduğunu sorar, ikincisi neyi gösterdiğini. *Bize göre* muhatap "Ümmet bunları yayıldıkları için kabul etti" diyerek ilkinden kurtulmaya çalışabilirdi; ikincisi buna yer bırakmaz. Haberlerin hepsi sabit sayılsa bile reddin sebebi açık kalır. Son adım daha ileri gider: Sahâbenin âhâd haberleri kabul ettiğine dair hiçbir rivayet bulunmasaydı da bu örnekler muhatabın söylediğini göstermezdi (metin). Kabul örneklerinden kıble ile içki haberlerine daha önce itiraz edilmişti; bu adım onlara bağlı kalmaz.
+
+**Her haberi almak ile hiçbirini almamak arasında.** Şâfiî, haber-i vâhidi kabul eden bir âlimin bazı haberleri niçin bırakabileceğini şu sebeplerle açıklar: yanında ona aykırı bir hadis bulunması; dayandığı haberi verenin, aksini nakledenden daha güvenilir olması; nakledenin iyi belleyen biri olmaması; onu ya da onun üstündeki râviyi töhmet altında görmesi; hadisin iki mânâya gelip kendisinin öteki mânâyı seçmesi. Akıllı bir fakihin böyle bir sebep yokken bir sünneti bıraktığını sanmak doğru olmaz (Şâfiî, *er-Risâle*, s. 458–459). *Bize göre* bu sebepler arasında haberin tek kişiden gelmesi yoktur; Cessâs'ın "şartlar koşan" dediği yol da budur.
+
+**Reddi gerektiren illetler nelerdir?** Metin bunları burada saymaz. Cessâs sonraki babda Îsâ b. Ebân'dan dördünü nakleder: haberin sabit sünnete aykırı düşmesi; başka mânâya gelmeyen bir konuda Kur'ân'ın onun aksini söylemesi; herkesi ilgilendiren bir işte, herkesin bilmediği özel bir haber olarak gelmesi; insanların onu rivayet edip aksiyle amel etmesi, yani şâz kalması. Kitab'a aykırı haberlere örnek olarak da Fâtıma bt. Kays'ın haberini anar (Cessâs, *el-Fusûl fi'l-usûl*, III, 113–114). *Bize göre* üçüncüsü ilk bakışta sayıya dairdir; oysa kusur, haberin tek kişiden gelmesi değil, herkesin bilmesi gereken bir konuda tek kişiden gelmesidir. Bu şartın tartışmalı olduğunu daha önce görmüştük.
+
+**Ret son söz müdür?** Muhatabın saydıklarından nine, izin isteme ve cenin haberleri, ikinci kişi şahitlik edince kabul edilmişti. Cessâs ise sahâbîlerin bunlardan reddettiği her haberin, reddi vâcip olan türden olduğunu söyler (metin). *Bize göre* ikisi çelişmez: İllet, haberin kendisinde kalıcı bir kusur olmayabilir; ortadan kalkınca haber alınır. Sonraki kısımda Îsâ b. Ebân'ın açıklaması da buna bağlanır: Ebû Bekir, Muğîre'nin haberini reddini gerektiren bir illetten ötürü geri çevirmiş olabilir; illet kalksaydı haber onun yanında makbul olurdu (Cessâs, *el-Fusûl fi'l-usûl*, III, 106).
+
+**Şahitlik asıl değildi; burada niçin örnek oldu?** Cessâs az önce şahitliğin haberler için asıl olmadığını söylemişti (Cessâs, *el-Fusûl fi'l-usûl*, III, 101). *Bize göre* burada çelişki yoktur: Şahitlikten habere hüküm taşımaz, bir çıkarımın yanlışlığını gösterir. Bir türün bazı örneklerinin reddedilmesi, o türün bütünüyle reddedildiğini göstermez; sarrafın kimi altını geri çevirmesi, altın almadığını göstermez. Örnek muhatabı ayrıca bağlar; iki kişi şartını şahitliğe dayandıran odur.
+
+**Âdil şahit neden geri çevrilir?** Metin buna örnek vermez. Cessâs'ın tefsirinde iki örnek vardır: Kişi âdil olduğu hâlde saf ve dalgın olabilir, kolayca aldatılır; şahitliğine razı olunmaz (Cessâs, *Ahkâmü'l-Kur'ân*, II, 239). Babanın çocuğu lehine şahitliği de kendisi lehine şahitlik gibidir; bununla kendisine en büyük kazancı sağlar (Cessâs, *Ahkâmü'l-Kur'ân*, II, 242). Şahitliğin kabulü, toplu olarak Kitab'ın nassıyla sabittir; belirli şahitlerinki ise içtihad ve galip zanla olur. Âhâd haberler de böyledir (Cessâs, *el-Fusûl fi'l-usûl*, III, 113). Gazâlî de ret örneklerine benzer bir cevap verir: Bunlar ârızî sebeplerden doğmuştur, aslın bâtıl olduğunu göstermez; benzetmelerinden biri, hâkimin bazı şahitlikleri reddetmesidir (Gazâlî, *el-Mustasfâ*, s. 122).
+
+**Üçüncü şahidi istemek.** Basrî başka bir örnek verir: Hâkim, zannını güçlendirmek için üçüncü bir şahit isteyebilir; o gelmese de iki kişinin şahitliğiyle hükmeder (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 139). Kelvezânî de aynı örneği kullanır (Kelvezânî, *et-Temhîd*, III, 77). *Bize göre* fazladan istemek yetersizliği gösterseydi, üçüncü şahit istenince iki kişi de yetmemiş olurdu; muhatap ise bunu kabul etmez.
+
+**İmam Muhammed aynı olaylara nasıl bakar?** İmam Muhammed eş-Şeybânî, *el-Asl*'ın istihsân bahsinde nine ve izin isteme olaylarını anar. Ona göre ikinci bir kişinin bulunması ihtiyat bakımından daha faziletlidir, tek kişi de yeter. Ömer bunu ancak başkaları için ihtiyat olsun diye istemiştir; ikinci şahit gelmeseydi de kabul ederdi, nitekim Mecûsîler hakkında Abdurrahman b. Avf'ın sözünü tek başına almıştır (Şeybânî, *el-Asl*, II, 246). *Bize göre* bu, metindeki toplu cevaptan farklıdır: Cessâs burada sebebi haberdeki illette, İmam Muhammed isteyenin ihtiyatında arar; ikisi de muhatabın sonucunu düşürür.
+
+**Hanefîler içinde başka bir açıklama.** Serahsî, Îsâ b. Ebân'dan ayrı bir görüş nakleder: İki halife ikinci şahidi şart olarak istemiştir; çünkü gönül iki kişinin sözüyle yatışır, râviler çok olduğu için de o zaman tek kişiyle yetinmeye zaruret yoktu; zaruret sonradan doğmuştur. Serahsî, İmam Muhammed'in açıklamasını daha doğru bulur (Serahsî, *el-Mebsût*, X, 166); din işinde tek kişinin haberi o zaman da bugünkü gibi bağlayıcıydı (Serahsî, *el-Mebsût*, X, 167). *Bize göre* Îsâ'ya nispet edilen görüş muhataba yaklaşır, ama onu doğrulamaz: Sonraki zaman için o da tek kişiyi yeterli sayar. Cessâs'ın Îsâ'dan naklettiği söz ise farklıdır; sonraki kısımda gelecek.
+
+**İhtimal delili ne zaman düşürür?** Cessâs aynı ölçüyü fıkıhta da kullanır: Peygamber'in {sav} bir şahit ve yeminle hükmettiğine dair rivayet, kendi görüşüne uyan bir açıklamaya da elverişlidir; bu yüzden onunla ihticac düşer, çünkü muhalifi rivayeti kendi iddiasına çevirmekte ondan daha haklı değildir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, VIII, 88). Karâfî, şâriin sözleri hakkında buna bir sınır koyar: Zayıf ihtimal delâleti bozmaz; sözü kapalı kılan, eşit ya da yakın ihtimaldir (Karâfî, *el-Furûk*, II, 87).
+
+**İki ihtimalden hangisi ağır basar?** *Bize göre* Cessâs önce iki ihtimali yan yana koyar, bu muhatabın delilini düşürür; sonra kendi ihtimalini ağır bastıran delili gösterir: Sahâbîler başka işlerde âhâd haberleri yaygın olarak kabul etmiştir. Gazâlî de Ebû Bekir'in duraksamasını böyle yorumlar: Tek kişinin haberini kabul ettiği kesin olarak bilindiğine göre, duraksaması, başka bir sebebe yorulmalıdır (Gazâlî, *el-Mustasfâ*, s. 122). Şîrâzî de Ömer'in tek kişinin haberine döndüğünün rivayet edilmesini, duraksamasının ihtiyattan doğduğuna delil sayar (Şîrâzî, *et-Tebsıra*, s. 313).
+
+**Sahâbe o haberleri başka bir destekle mi aldı?** Sahâbîlerin başka işlerde kabul ettiği âhâd haberleri Cessâs icmâ kısmında sıralamıştı. Ebû Ali el-Cübbâî'nin tek kişinin haberinde yeterli gördüğü desteklerden biri içtihaddır; buna dayanıp "O haberler bir içtihadla desteklendiği için alındı" denebilir. Basrî bunu doğru bulmaz: Sahâbîler bu haberlerin bazısı yüzünden kendi içtihadlarını bırakırdı; ortakçılıkta (muhâbere) da, Peygamber'in {sav} onu yasakladığı kendilerine rivayet edilinceye kadar bir sakınca görmüyorlardı (Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138).
+
+**Bu cevabın sınırı.** *Bize göre* toplu cevap, reddin sayıdan doğduğu iddiasını ispatsız bırakır; ama hangi haberde hangi illetin bulunduğunu söylemez. "Reddettikleri her haber" sözü, tek tek açıklanıncaya kadar bir iddia olarak kalır. Cessâs'ın sonda üstlendiği iş, yani her haberin nasıl anlaşılacağını göstermek, bu yüzden cevabın ikinci yarısıdır.
+
+::: not Sıradaki kısım
+Sıra tek tek haberlerde: Ebû Bekir, nine hakkında Muğîre'den niçin ikinci bir kişi istedi, Bilâl'in tek başına verdiği haberle ise niçin kendi hükmünü bozdu?
+:::
+:::
+
+[^okuma136]: Şâmile nüshasındaki "كَأَنْ يَكُونَ" basılı neşre göre "كَانَ يَكُونُ" (olurdu) diye düzeltildi (III, 105).
+
+[^okuma135]: Neşirde "كَمَا تُرَدُّ شَهَادَةُ الشَّاهِدَيْنِ، وَإِنْ كَانَا عَدْلَيْنِ" ibaresi arka arkaya iki kez geçer (III, 105–106). Birincisinin ardından "لِلْعِلَلِ الَّتِي يَجِبُ بِهَا رَدُّ الْأَخْبَارِ" (haberlerin reddini gerektiren illetler sebebiyle), ikincisinin ardından "لِلْعِلَلِ الَّتِي تُوجِبُ رَدَّهَا" (reddini gerektiren illetler sebebiyle) gelir. *Bize göre* bu, yazım sırasında doğmuş bir tekrar olmalıdır: "لِلْعِلَلِ الَّتِي" (… illetler sebebiyle) sözü burada üç kez geçer; ilk ikisinin arasındaki ibare, "الْآحَادِ" yerine "الْأَخْبَارِ" ile, ikincisinden sonra bir kez daha gelir. Tercümede bir kez verildi.
 
 == SON KISIM ==
 
@@ -4042,6 +4144,7 @@ Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parant
 - İbnü's-Sübkî, *el-İbhâc fî şerhi'l-Minhâc*, İlmiyye neşri (11727).
 - İbnü's-Sübkî, *Ref'u'l-hâcib an Muhtasari İbni'l-Hâcib* (6338).
 - İsnevî, *Nihâyetü's-sûl şerhu Minhâci'l-vüsûl* (7332).
+- Karâfî, *el-Furûk* (*Envârü'l-burûk fî envâi'l-furûk*), Âlemü'l-kütüb neşri (2215).
 - Karâfî, *el-İhkâm fî temyîzi'l-fetâvâ ani'l-ahkâm ve tasarrufâti'l-kādî ve'l-imâm* (14218).
 - Kelvezânî, Ebü'l-Hattâb, *et-Temhîd fî usûli'l-fıkh* (14103).
 - Kudûrî, *Şerhu Muhtasari'l-Kerhî* (30052).
@@ -4059,6 +4162,7 @@ Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parant
 - Şâfiî, *er-Risâle*, Ahmed Muhammed Şâkir neşri (8180).
 - Şâfiî, *el-Ümm*, Fikir neşri (1655).
 - Şehristânî, *el-Milel ve'n-nihal* (11812).
+- Şeybânî, Muhammed b. el-Hasan, *el-Asl*, Boynukalın neşri (14285).
 - Şîrâzî, Ebû İshâk, *el-Lüma' fî usûli'l-fıkh* (8536).
 - Şîrâzî, Ebû İshâk, *et-Tebsıra fî usûli'l-fıkh* (25787).
 - Taberî, *Câmi'u'l-beyân*, Türkî neşri (7798).
@@ -4085,6 +4189,7 @@ Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parant
 - İbn Ebî Şeybe, *el-Musannef*, Hût neşri (9944).
 - İbn Hacer el-Askalânî, *Fethu'l-bârî bi-şerhi'l-Buhârî*, Selefiyye neşri (1673).
 - İbn Hacer el-Askalânî, *Nüzhetü'n-nazar fî tavzîhi Nuhbeti'l-fiker*, Itr neşri (1565).
+- İbn Hacer el-Askalânî, *et-Telhîsü'l-habîr*, İlmiyye neşri (1581).
 - İbn Hibbân, *es-Sahîh*, *el-İhsân* tertibiyle (1729).
 - İbn Kayyim el-Cevziyye, *Tehzîbü Süneni Ebî Dâvûd*, Atâ'âtü'l-ilm neşri (201).
 - İbn Mâce, *es-Sünen*, Muhammed Fuâd Abdülbâkī neşri (1198).
