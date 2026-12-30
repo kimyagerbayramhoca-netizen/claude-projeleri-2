@@ -176,6 +176,20 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 
 Şu durumlar kesin hatadır: kapanmamış izah, iç içe izah ve izahın içinde `::: paralel`. İzah açıkken bir `#` bölüm başlığı gelirse izah orada kapatılır ve hata verilir. İzahın hemen ardından paralel gelirse paralel yine sol sayfadan başlar. İzah tek sayıda sayfa tutarsa araya boş bir sayfa girer. `yap` bunu satır numarası ve sayfasıyla `not:` olarak bildirir. İzahı bir sayfa kısaltmak ya da uzatmak boşluğu kapatır.
 
+**Harita** (açıklama | boy): akıl haritası. Kutunun içindeki listeden çizilir, resim dosyası istemez:
+```
+::: harita Konunun haritası | sayfa
+Abdestte Niyet Şart mı?                      ← merkez; yazılmazsa bölümün başlığı
+1. Deliller                                  ← dal; numara istenmezse '- Deliller'
+   - Âyet: yıkamayı emreder, niyeti anmaz    ← madde (girintili)
+2. Görüşler
+   - Hanefîler: niyet sünnettir
+:::
+```
+Merkezin altında iki düzey olur: dal ve madde. Harita yazı alanına kendiliğinden sığar, kitabın yazı tipiyle ve en çok metnin puntosuyla basılır. Boy yazılmazsa harita gerektiği kadar yer tutar; `120mm` yazılırsa aralar o boya doğru açılır (en çok üç katına), `sayfa` yazılırsa harita sayfada tek başına durur. Yazı metnin puntosunun %86'sından küçük kalırsa `yap` bunu `not:` olarak bildirir: maddeler kısaltılır ya da harita ikiye bölünür.
+
+Dipnot, `{lugat:…}`, `{{…}}` ve `{ayet:…}` haritaya yazılmaz, metindeki karşılığında durur. İzahın içinde ve açılış sayfasında harita olmaz. Dalların çoğu bölümün `##` başlıklarıyla aynı adı taşıyorsa `denetle` adı değişen, atlanan ve sırası kayan dalı bildirir. Word'e aynı çizim resim olarak girer (alt metninde listesiyle); EPUB ve web'de kutulu, TXT'de girintili liste olur. Sesli kitap haritayı okumaz.
+
 **Kavram** (terim), **not**, **uyari** (başlık isteğe bağlı) zeminli kutu; **alinti** (kaynak) girintili; **ortala** ortalı metin; **arapca** yalnız Arapça blok.
 
 ## 5. Dipnotlar

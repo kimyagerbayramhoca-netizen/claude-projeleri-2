@@ -18,6 +18,7 @@ Her konu aynı sırayla yürür, okuyucu aradığını hep aynı yerde bulur.
 | Kısım | İçinde ne var |
 |---|---|
 | Mesele nedir? | Önce herkesin birleştiği nokta, sonra ayrılığı doğuran sorular. Kimin ne dediği görüşlere bırakılır |
+| Harita | Konunun yolu tek sayfada, dalları konunun ara başlıkları (aşağıda) |
 | Deliller | Âyet ve hadis kutuları. Altında yalnız hangi soruya baktığı söylenir; nasıl anlaşıldığı görüş sahiplerine bırakılır |
 | Görüşler | Fihristteki sırayla. Her birinde: sahibini tanıtan bir cümle, kendi sözü (Arapçası ve tercümesi), hangi delile nasıl dayandığı. Karşı görüş de kendi kitabından ve yerilmeden verilir |
 | Mukayese | Birleştikleri yer, ayrıldıkları yer (tablo), ayrılığın sebebi |
@@ -26,6 +27,14 @@ Her konu aynı sırayla yürür, okuyucu aradığını hep aynı yerde bulur.
 | Özet | Beş altı cümle; yeni bilgi girmez (§ 3) |
 
 Görüşlerin sırası bir ölçüye bağlanır (vefat tarihi gibi) ve kitabın başında söylenir; sıra üstünlük bildirmez. Ayrılığın sebebi de bir nakildir, kimin söylediği yazılır. İbn Rüşd'ün mukayeseli fıkıh kitabı da bu yoldadır: ittifak ve ihtilaf edilen meseleleri delilleriyle verir, ihtilafın sebeplerini gösterir (*Bidâyetü'l-müctehid*, I, 9). Konuda karşılığı olmayan kısım atlanır, dolgu yazılmaz.
+
+**Harita** okuyucuya konunun yolunu baştan gösterir. `::: harita` kutusundaki listeden kendiliğinden çizilir (`kaynak-bicimi.md` § Kutular).
+
+- Konunun ikinci sayfasında tek başına durur (`| sayfa`). Önündeki sayfa, yolu anlatan iki üç cümleyle biter.
+- Dallar haritadan sonra gelen ara başlıklardır: aynı ad, aynı sıra. İzah da bir daldır; yorum ve özet girmez. Bir başlık değişirse haritada da değiştirilir, `denetle` unutulanı gösterir.
+- Madde beş altı kelimedir ve metinde karşılığı vardır; haritada yeni bilgi verilmez. Kısaltınca kaynağın kaydı düşüyorsa madde soru olarak yazılır: "Teyemmüm: abdestten nasıl ayrılır?"
+- Konuda bir harita yeter. Üç dört sayfalık konuda hiç konmaz.
+- Zaman çizelgesi ve pano gibi çizimler bu kutunun işi değildir; `gorsel-studyo` skill'i varsa onunla yapılır, kitaba resim olarak girer. Hiçbir çizimde canlı figürü bulunmaz.
 
 ## 3. İzah, yorum, özet
 

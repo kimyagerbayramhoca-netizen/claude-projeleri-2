@@ -22,6 +22,7 @@ Ek imkânlar (künyeden açılır, ayrıntı `references/kaynak-bicimi.md`):
 - **Sesli kitap:** `sesli kitap.md` → `<ad>.m4b` (bölüm ve alt başlık/hadis işaretli, kapak resimli; Apple Books, Android sesli kitap uygulamaları) ve `<ad>_mp3/` bölüm bölüm MP3. Türkçe metni yerel yapay ses (Piper `tr_TR-dfki`, ilk kullanımda ~63 MB indirilir) okur; âyet kutularında önce kârînin tilâveti (`--kari alafasy | husari | minsavi | abdulbasit | sudeys`, everyayah.com), sonra meal. Hadis/dua Arapçası okunmaz (Türkçe ses Arapçayı telaffuz edemez); salavat açık okunur ("sallallâhu aleyhi ve sellem"), dipnotlar atlanır.
 - **Web kitap:** `web kitap.md` → `cikti/web/index.html` (+ `ses/`): yazı tipleri gömülü tek sayfa; içindekiler, kitap içi arama, dokununca açılan dipnot, yazı boyu, açık/koyu tema; âyetlerde ▶ Tilâvet; önce `sesli` çalıştırıldıysa her bölüm ve hadiste ▶ Dinle ve alt çalar. Claude'da sayfa olarak göstermek için `publish_files` ile `index.html` ve `ses/*.mp3` dosyalarını birlikte yayımla (yeni sayfa yalnız kullanıcıya açıktır).
 - **Evde basılan kitapçık:** `yap … --kitapcik` → `<ad>_kitapcik.pdf`: sayfalar A4 yatay yaprağa kitapçık sırasıyla ikişer yerleşir; çift taraflı (kısa kenardan çevir) basılıp ortadan katlanır, zımbalanır.
+- **Akıl haritası:** `::: harita Açıklama` kutusundaki listeden (merkez, dallar, maddeler) çizilir; kitabın yazı tipiyle basılır, EPUB ve web'de kutulu liste olur.
 
 Senin işin içeriği doğru ve kaynaklı yazmak, `kitap.md`'yi doldurmak ve betikleri çalıştırmaktır. Dizgiyi, âyet metnini ve meali betikler yapar.
 
