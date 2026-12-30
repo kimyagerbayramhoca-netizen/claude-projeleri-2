@@ -33,7 +33,7 @@ VARSAYILAN = {
 EVET = {"evet", "e", "true", "yes", "1", "açık", "acik", "var"}
 HAYIR = {"hayır", "hayir", "h", "false", "no", "0", "kapalı", "kapali", "yok"}
 
-KUTULAR = {"ayet", "hadis", "soz", "kavram", "dua", "siir", "alinti", "not", "uyari", "ortala", "arapca", "paralel"}
+KUTULAR = {"ayet", "hadis", "soz", "kavram", "dua", "siir", "alinti", "not", "uyari", "ortala", "arapca", "paralel", "harita"}
 KUTU_ESANLAM = {"âyet": "ayet", "söz": "soz", "şiir": "siir", "alıntı": "alinti", "uyarı": "uyari",
                 "arapça": "arapca", "ortali": "ortala", "ortalı": "ortala", "kuran": "ayet",
                 "iki_dilli": "paralel", "ikidilli": "paralel", "metin_tercume": "paralel", "tercume": "paralel",
@@ -366,8 +366,8 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
                 izah_acik = no
                 i += 1
                 continue
-            if tur == "paralel" and izah_acik:
-                k.hatalar.append(f"satır {no}: '::: paralel' izah içinde olamaz (satır {izah_acik}'deki izahı ':::' ile kapatın)")
+            if tur in ("paralel", "harita") and izah_acik:
+                k.hatalar.append(f"satır {no}: '::: {tur}' izah içinde olamaz (satır {izah_acik}'deki izahı ':::' ile kapatın)")
             icerik = []
             i += 1
             kapandi = False
@@ -543,6 +543,9 @@ def _paralel(k, arg, icerik, no, kisim):
 def _kutu(k, tur, arg, icerik, no, kisim):
     if tur == "paralel":
         return _paralel(k, arg, icerik, no, kisim)
+    if tur == "harita":
+        from . import harita
+        return harita.oku(k, arg, icerik, no, kisim)
     b = {"tur": "kutu", "kutu": tur, "arg": arg, "ogeler": [], "kisim": kisim, "satir": no, "kaynak": ""}
     gruplar, g = [], []
     for t in icerik:

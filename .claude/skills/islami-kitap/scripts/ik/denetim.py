@@ -53,7 +53,7 @@ def _tum_metin(k):
     for b in k.bloklar:
         if b["tur"] in ("p", "baslik"):
             parcalar.append(b["metin"])
-        elif b["tur"] == "liste":
+        elif b["tur"] in ("liste", "harita"):
             parcalar.extend(b["ogeler"])
         elif b["tur"] == "tablo":
             for r in [b["baslik"]] + b["satirlar"]:
@@ -168,6 +168,8 @@ def denetle(k):
             onceki = izah_oncesi
     if not any(b["tur"] == "baslik" and b["seviye"] == 1 for b in k.bloklar):
         bulgular.append("kitapta hiç '#' bölüm başlığı yok: içindekiler ve üst başlıklar boş kalır")
+    from . import harita
+    bulgular.extend(harita.denetle(k))  # dalları ara başlıklardan alınan harita: adlar ve sıra tutuyor mu?
     # 5) kilit kavramlar: lugat işareti sayfada yalnız kelimeyi gösterir, tanım satır içinde de yazılmalıdır
     bulgular.extend(_tanimsiz_kavramlar(k))
     # 6) izahlar: kaynak defteri ve nakil uyarısı
