@@ -79,6 +79,23 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Skill sürümü: kitap, depodaki `islami-kitap` ve `klasik-tercume` skill'leriyle dizilir (29 Aralık 2026'dan beri ana dalda; dipnot işareti, Arapçanın son satırı ve Arapça yazı tipi seçimi artık skill'in içinde).
 - Yazı tipleri künyede seçilir: `yazi_tipi: "Kitap Serif"`, `arapca_yazi_tipi: "Scheherazade New"`. `ek.css` yalnız bu kitaba özel ayarları taşır: bölünebilen söz kutuları, Arapçanın tam satır genişliği, bölünmeyen tablolar, âyet boyu. `dizgi.py` bu dosyayı skill'e ekler; dizgi hep onunla yapılır.
 
+**Doğruluk** (kullanıcının doğruluk belgesinin bu işe uyarlanışı; ayrıntısı `dogruluk` skill'inde, çatışırsa yukarıdaki kurallar geçerlidir):
+- Nakil ve tercüme kaynağa kilitlidir (Mod 1). İzah, tablo ve tasnif bizimdir (Mod 2) ve yukarıdaki kuralla kaynaklı yazılır.
+- Belgenin "Claude kendi adına hüküm ya da tercih bildirmez" kuralının tercih kısmı "Claude'un yorumu" kutusunda uygulanmaz: o bölümü kullanıcı istedi. Hüküm (fetva, tekfir) orada da verilmez, kutunun dışında tercih bulunmaz.
+- `[GENEL BİLGİ]`, `[ÇIKARIM]`, `[DOĞRULANAMADI]`, `[OKUNAMADI]` işaretleri kitaba girmez; emin olunmayan ya da taramada okunamayan yere `{tereddut:…}` konur.
+- `harfkars.py` harekeyi saymaz, yani Claude'un koyduğu hareke makineyle sınanmış değildir. Okunuşu şüpheli kelimeye `{tereddut:…}` konur; ara başlık bitince bu durum notta söylenir.
+- Kaynak yalnız hicrî yılı veriyorsa milâdî karşılığı kodla hesaplanır; çevrimin bizden olduğu kitabın usul yazısında söylenir.
+- Sayfa sayfa gönderirken yalnız emin olunmayan nokta bir cümleyle söylenir. Doğruluk Notu ara başlık bitip bağımsız denetimi yapılınca yazılır ve o başlığın bütün sayfalarını kapsar.
+
+## Doğrulanacaklar
+Kapanan satıra nasıl doğrulandığı yazılır.
+- [x] s. 8: üç sayım asıl sayfasından alındı ve basılı nüshaların taramasından gözle okundu. Eş'arî, *Makālât*, 5 (Ritter ve Abdülhamîd neşirleri); İbn Hazm, *el-Fasl*, II, 88–90 (Dârü'l-Cîl neşri, ayrıca 1317 baskısı); Şehristânî, *el-Milel*, I, 12–13 (Halebî ve Bedrân neşirleri). Cümleler Şâmile'dekiyle aynı çıktı
+- [ ] s. 8: *el-Fasl*'ın IV. cüzü (146, 157) yalnız Şâmile metninden; basılı taraması bulununca bakılır. Tabloda "Hâricîler bahsinde" ve "Mürcie bahsinde" bu iki sayfaya dayanır
+- [ ] s. 10: Buhârî nr. 391'in bâb numarası basılıdan
+- [ ] s. 13: *er-Risâle* nr. 1316–1320'deki iki dizgi hatası basılıdan; Mâlik İ 35'in senedinde adı verilmeyen râvi var, metinde söylenir; Bettî'ye mektup asıl neşri görülmeden kullanılmaz
+- [ ] s. 15: Bağdâdî'nin sekiz sınıfından ilk üçü Şâmile neşrinde düşmüş; taramadan (`1786Pdf`) okunur
+- Bu dosyadaki Şâmile atıflarından rastgele beşi 29 Aralık 2026'da açıldı, beşi de tuttu: İbn Receb II, 120 · *el-Fıkhü'l-ekber* 55 · *el-Keşşâf*, Mukaddime 3 · *Keşfü'l-esrâr* IV, 234 · Ebû Dâvûd 4596. Ötekiler sırası gelince yazmadan önce açılır
+
 ## Bağlam ve kaynaklar
 Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 
@@ -225,6 +242,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Sözlük kaynakları kuralı `klasik-tercume` skill'ine eklendi: kaynak listesi, karar sırası, *Kâmûs Tercümesi*'nde arama betiği. Kullanıcının verdiği hazır protokolden ham metin ayıklama, tek metin çıktısı ve bağlaç karşılıkları alındı. Ana dala girdi (PR #26) | ana oturum |
 | 2026-12-29 | İlk yedi sayfanın Lügatçe tanımları bu sözlüklerle sınandı: "örfî hakikat" ve "hareke" düzeltildi, "Vaîdiyye" eklendi, dayanaklar kaynak defterine yazıldı | ana oturum |
 | 2026-12-29 | 1. cildin 7. sayfası bitti: "Fırkaları ayıran dört ana konu" (dört satırlık tablo, üç dipnot). Kaynak defterindeki 64 kaydın hepsi kaynağıyla uyuşuyor; Şehristânî'nin iki cümlesindeki Şâmile dizgi hatası basılı neşirden düzeltildi. Denetimde Word tablosunun iki sayfaya bölündüğü görüldü, düzeltildi | ana oturum |
+| 2026-12-29 | Doğruluk kuralları bu işe uyarlandı, "Doğrulanacaklar" listesi açıldı; kitabın metnine dokunulmadı | ana oturum |
 | 2026-12-30 | 1. cildin 8. sayfası bitti: "Üç müellif, üç sayı: 10, 5, 4" (üç sütunlu, on satırlık tablo; başında üç müellifin Arapça cümlesi; üç dipnot). Üç sayım cümlesi basılı nüshaların taramasından gözle okundu, *el-Fasl*'ın IV. cüzü yalnız Şâmile'den. Kaynak defterinde 83 kayıt var, uymayan yok. Denemede art arda beş tireli satır, Word'de boş kalan sayfa ve telefonda ortalanmayan tercüme çıktı; üçü de düzeltildi. İlk yedi sayfa değişmedi | ana oturum |
 
 ## Sıradaki adımlar
