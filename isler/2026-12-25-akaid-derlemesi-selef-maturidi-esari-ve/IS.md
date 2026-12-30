@@ -179,6 +179,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Kitap, `islami-kitap` skill'inin yeni sürümüyle yürür | Kullanıcı: "yeni kitap skill ile birleşebiliyormusun" |
 | 2026-12-29 | Skill'in yeni sürümü ve bu kitabın üç dizgi düzeltmesi ana dala alınır | Kullanıcı: "olur"; yeni oturumlar eski sürümü kullanıyordu |
 | 2026-12-29 | Dipnot sırası ve okunuş kutusu düzeltmesi ana dala alınır (PR #16) | Kullanıcı: "birleştir" |
+| 2026-12-29 | Bu kitabın `dizgi_yama.py` dosyasında giderilen dört hata ortak `islami-kitap` skill'inde de giderilir: sayfa sonunda kaybolan dipnot (PR #28), tablo hücresindeki `{lugat:…\|…}` ters bölüsü, Lügatçede "va'd" gibi kelimelerin baş harfi, Word'de tablonun bölünmesi ve başlığı (son üçü PR #29). Yamadaki karşılıkları artık gerekmez; kalırsa çıktı değişmez | Kullanıcı: "Ana dala al", "Üç hatayı gider" |
 | 2026-12-29 | Kitabın boyu 16 × 24 cm, yazı 10,5 punto | Claude ölçerek seçti, kullanıcıya eski boyla yan yana gösterildi: iman 36 yerine 30 sayfa, bölünen kutu 7 yerine 2, sonraki sayfaya kayan dipnot 9 yerine 2. Bedeli yaklaşık %13 daha çok kâğıt |
 | 2026-12-29 | Cilt boy: 17 × 24 cm, sert kapak, 11 punto (16 × 24'ün yerine) | Kullanıcı "cilt boy olsa nasıl olur" diye sordu, örneği görüp "güzel olmuş" dedi; ölçüyü Claude seçti |
 | 2026-12-29 | Kitaba geniş izahat eklenir | Kullanıcı: "geniş izahatta ekle" |
@@ -345,6 +346,5 @@ Ardından:
 - 2. cilt 630–840 sayfayı bulabilir. Tek kitap mı olsun, iki kitaba mı bölünsün? Yazı ilerleyince sorulur
 - İzahların uzunluğu: ilk örnek (yaklaşık 1.450 kelime, beş buçuk sayfa) gönderildi, itiraz gelmedi; aynı ölçüyle sürüyor
 - 1. bölüm bitip üslup oturunca parça bir sayfadan bir başlığa (3–5 sayfa) büyüsün mü? Önerildi; bölüm sonunda sorulur
-- Bu kitabın `dizgi_yama.py` dosyasında giderilen dört hata ortak `islami-kitap` skill'inde duruyor: sayfa sonunda kaybolan dipnot, tablo hücresindeki `{lugat:…\|…}` ters bölüsü, Lügatçede "va'd" gibi kelimelerin küçük harfle başlaması (`ik/kaynak.py:263`), Word'de tablonun bölünmesi ve başlığının yinelenmemesi (`ik/word.py:687`). Öbür kitapları da ilgilendirir; ortak skill'e alınsın mı? Karar kullanıcının
 
 ## Elle kontroller
