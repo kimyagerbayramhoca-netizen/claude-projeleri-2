@@ -141,8 +141,7 @@ class HtmlYazar:
         if t == "ar":
             return f'<p class="ar-p" lang="ar" dir="rtl">{self.ic(b["metin"], self.SON_BAGLI)}</p>'
         if t == "baslik":
-            h = f"h{b['seviye']}"
-            return f'<{h} id="{b["id"]}">{self.ic(b["metin"])}</{h}>'
+            return self.baslik(b)
         if t == "liste":
             tag = "ol" if b["sirali"] else "ul"
             return f"<{tag}>" + "".join(f"<li>{self.ic(o)}</li>" for o in b["ogeler"]) + f"</{tag}>"
@@ -175,6 +174,15 @@ class HtmlYazar:
         if t == "paralel":  # tek başına (EPUB vb.): önce Arapça, altında Türkçe
             return f'<div class="paralel-tek">{paralelmod.yuz_ar(self, b)}{paralelmod.yuz_tr(self, b)}</div>'
         return ""
+
+    def baslik(self, b):
+        """Dipnotlu başlığın dipnotsuz yazısı data-ust'a konur; üst başlık ve yer imi onu basar (kitap.css), yoksa numara oraya da geçer."""
+        from .satir import duz
+        h, ic, ust = f"h{b['seviye']}", self.ic(b["metin"]), ""
+        if DN_SON in ic:
+            yazi = " ".join(s for s in duz(b["metin"], self.k).split(" ") if s)  # dipnotun iki yanındaki boşluk tek kalsın
+            ust = f' data-ust="{E(yazi)}"'
+        return f'<{h} id="{b["id"]}"{ust}>{ic}</{h}>'
 
     def karekod(self, adres, aciklama="", ortali=False):
         from . import karekod
@@ -434,7 +442,7 @@ class HtmlYazar:
             bb = bol["baslik"]
             if bb:
                 et = f'<p class="b-etiket">{E(tipografi(bb["etiket"]))}</p>' if bb["etiket"] else ""
-                ic.append(f'<header class="bolum-bas">{et}<h1 id="{bb["id"]}">{self.ic(bb["metin"])}</h1><p class="b-sus">۞</p></header>')
+                ic.append(f'<header class="bolum-bas">{et}{self.baslik(bb)}<p class="b-sus">۞</p></header>')
             else:
                 sinif.append("basliksiz")
             for tur, x in paralelmod.kosular(bol["bloklar"]):

@@ -60,6 +60,9 @@ h2 { font-size: 1.18em; font-weight: bold; text-align: left; margin: 1.6em 0 0.6
   break-after: avoid; hyphens: none; }
 h3 { font-size: 1em; font-weight: bold; font-style: italic; margin: 1.2em 0 0.4em; break-after: avoid; hyphens: none; }
 h1 .dn, h2 .dn, h3 .dn { font-size: 1rem; font-weight: normal; font-style: normal; color: #000; text-align: left; }
+/* Dipnotlu başlık: content() dipnotun numarasını da okur, bu yüzden pdf.py başlığın dipnotsuz yazısını data-ust'a koyar */
+h1[data-ust] { string-set: bolum attr(data-ust); }
+[data-ust] { bookmark-label: attr(data-ust); }
 
 /* Dipnotlar */
 .dn { float: footnote; font-size: 8.4pt; line-height: 1.32; text-align: justify; text-indent: 0; hyphens: auto;

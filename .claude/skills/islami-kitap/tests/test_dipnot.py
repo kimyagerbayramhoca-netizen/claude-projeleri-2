@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Sayfa altı dipnotlar: WeasyPrint 70'in kaybettiği not düzeltmeyle yerine geliyor mu, kaybolan not denetimden kaçıyor mu,
-künyedeki `dipnot_numara: sayfa` numarayı her sayfada 1'den başlatıyor mu?
+künyedeki `dipnot_numara: sayfa` numarayı her sayfada 1'den başlatıyor mu, başlıktaki dipnotun numarası üst başlığa geçiyor mu?
 
 Çalıştırma (depo kökünden): python3 -m pytest -q .claude/skills/islami-kitap/tests
 Küçük kitaplar iki kez dizilir: önce hatayı göstermek için düzeltmesiz, sonra skill'in kendi hâliyle.
@@ -14,6 +14,7 @@ from types import SimpleNamespace
 
 import pytest
 import weasyprint
+from pypdf import PdfReader
 from weasyprint import layout
 from weasyprint.layout import block, page
 
@@ -241,6 +242,29 @@ def test_sayfa_ayari_duzeltmesiz_sessiz_kalmaz(tmp_path, monkeypatch):
 def test_surekli_numara_butun_kitapta_tek_dizi(tmp_path):
     bilgi, hatalar, eksik = diz(tmp_path, IKI_BOLUM, dipnot_numara="surekli")
     assert (hatalar, eksik) == ([], []) and [[no for no, _ in b["notlar"]] for b in bilgi["dipnotlar"]] == [list(range(1, 25))]
+
+
+BASLIKLAR = ["Kaçıncı bölüm{3}", "\"Tırnaklı\" ve *eğik*{3}{3}'in \"sonu{3}\"", "Resûlullah {sav} {3} ile **kalın** & <düz>{3}",
+             "{{İhlâs}} ve {ar:الحمد}{3}"]
+
+
+@pytest.mark.parametrize("numara", ["bolum", "sayfa"])
+def test_basliktaki_dipnot_ust_basliga_ve_yer_imine_gecmez(numara, tmp_path):
+    """WeasyPrint başlığın yazısını okurken dipnotun numarasını da alır. Üst başlık ve yer imi, başlıkta dipnot hiç yokken neyse odur."""
+    def ust_ve_yer_imi(ad, basliklar):
+        metin = "\n\n".join(f"# {b}\n\n{PARAGRAF * 8}\n\n## {b}\n\n{PARAGRAF * 8}{{lugat:söz|anlamı}}" for b in basliklar)
+        _, hatalar, eksik = diz(tmp_path / ad, metin, dipnot_numara=numara)
+        assert (hatalar, eksik) == ([], [])
+
+        def adlar(ogeler):
+            return [a for o in ogeler for a in (adlar(o) if isinstance(o, list) else [o.title])]
+        # üst başlığın harfleri aralıklıdır: pdftotext'in kelime boşluğuna güvenilmez
+        ilk_satirlar = [s.strip().split("\n")[0].replace(" ", "") for s in yaziya(tmp_path / ad / "kitap.pdf").split("\f")]
+        return list(dict.fromkeys(s for s in ilk_satirlar if s.isupper())), adlar(PdfReader(tmp_path / ad / "kitap.pdf").outline)
+    ust, yer_imleri = ust_ve_yer_imi("dipnotlu", BASLIKLAR)
+    assert (ust, yer_imleri) == ust_ve_yer_imi("dipnotsuz", [re.sub(r"\{\d+\}", "", b) for b in BASLIKLAR])
+    assert "KAÇINCIBÖLÜM" in ust and len(ust) == 1 + len(BASLIKLAR)  # solda kitabın adı, sağda bölümün adı
+    assert yer_imleri[1:4] == ["Kaçıncı bölüm"] * 2 + ["“Tırnaklı” ve eğik’in “sonu”"] and yer_imleri[-2:] == ["Lügatçe", "Dizin"]
 
 
 def denetle(isaretler, notlar):
