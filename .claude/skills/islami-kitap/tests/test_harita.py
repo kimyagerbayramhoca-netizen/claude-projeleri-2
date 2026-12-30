@@ -204,14 +204,15 @@ def test_satirlar_anlamdan_bolunur(tmp_path):
     for x in ("Âyet: yıkamayı emreder,<br>niyeti anmaz", "Ayrılığın sebebi:<br>ibadet mi, temizlik mi?", "Âyet: yıkamak mı,<br>namaz için yıkamak mı?",
               "Kolları:<br>Eserî, Eş’arî, Mâtürîdî"):
         assert x in c
-    k, b = tek(tmp_path, """Abdestte Niyet, Şart mı?
+    k, b = tek(tmp_path, """Abdest, Niyet
 - Dal bir
   - Hadis: niyetsiz iş geçersiz mi, sevapsız mı?
   - Âyet: yıkamak mı, namaz için yıkamak mı?
 - Dal iki
 - Dal üç
   - Uzun bir madde: birinci kısmı burada, kısa""")
-    assert "Hadis: niyetsiz iş geçersiz mi, sevapsız mı?" in bosluksuz(harita.ciz(yazar(k), b)["html"])      # sütun bunun için genişlemez
+    c = bosluksuz(harita.ciz(yazar(k), b)["html"])
+    assert "Hadis: niyetsiz iş geçersiz mi, sevapsız mı?" in c and "Abdest, Niyet" in c      # sütun bunun için genişlemez; merkeze dokunulmaz
     k, b = tek(tmp_path, "Merkez\n- Deliller: âyet, hadis ve kıyas\n   - Birinci madde uzunca bir yazıdır\n- Kısa\n   - Öbürü", boyut="orta")
     assert "Deliller: âyet,<br>hadis ve kıyas" in harita.ciz(yazar(k), b)["html"]                              # dalların sütunu da
     assert harita._anlamdan_bol('<i style="a: b">Bir, iki</i>') == [(True, '<i style="a: b">Bir,<br>iki</i>')]     # etiketin içinden bölünmez
