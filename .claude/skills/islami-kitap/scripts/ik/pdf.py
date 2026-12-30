@@ -6,13 +6,14 @@ Ayna kenar boşlukları, kesim payı (bleed) ve kesim işaretleri, sağ sayfadan
 gömülü yazı tipleri, Türkçe heceleme.
 """
 import html
+import re
 from pathlib import Path
 
 from . import dipnot as dipnotmod
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
 from .duzen import Duzen
-from .satir import buyuk_harf, cozumle, tipografi, tr_sira
+from .satir import buyuk_harf, cozumle, dizinsiz, duz_baslik, tipografi, tr_sira
 from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri, hecelemeyi_kaydet
 
@@ -177,11 +178,8 @@ class HtmlYazar:
 
     def baslik(self, b):
         """Dipnotlu başlığın dipnotsuz yazısı data-ust'a konur; üst başlık ve yer imi onu basar (kitap.css), yoksa numara oraya da geçer."""
-        from .satir import duz
-        h, ic, ust = f"h{b['seviye']}", self.ic(b["metin"]), ""
-        if DN_SON in ic:
-            yazi = " ".join(s for s in duz(b["metin"], self.k).split(" ") if s)  # dipnotun iki yanındaki boşluk tek kalsın
-            ust = f' data-ust="{E(yazi)}"'
+        h, ic = f"h{b['seviye']}", self.ic(b["metin"])
+        ust = f' data-ust="{E(duz_baslik(b["metin"], self.k))}"' if DN_SON in ic else ""
         return f'<{h} id="{b["id"]}"{ust}>{ic}</{h}>'
 
     def karekod(self, adres, aciklama="", ortali=False):
@@ -367,8 +365,8 @@ class HtmlYazar:
         return f'<section class="icindekiler"><h1 class="ozel-baslik" id="icindekiler">İçindekiler</h1><ul>{"".join(sat)}</ul></section>'
 
     def ic_duz(self, metin):
+        metin = dizinsiz(metin)
         # içindekilerde dipnot ve dizin işareti olmaz
-        import re
         return self.ic(re.sub(r"\[\^[^\]]+\]", "", metin).replace("{{", "").replace("}}", ""))
 
     def dizin_var(self):

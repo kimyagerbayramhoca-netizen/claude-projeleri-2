@@ -23,7 +23,7 @@ from docx.shared import Mm, Pt, RGBColor
 
 from . import kaynak as kaynakmod
 from .duzen import Duzen
-from .satir import cozumle, tipografi
+from .satir import cozumle, dizinsiz, duz_baslik, tipografi
 from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri
 
@@ -951,7 +951,7 @@ class WordYazar:
         son.getparent().remove(son)
         for b in self.k.bloklar:
             if b["tur"] == "baslik" and b["seviye"] <= 2 and b["toc"]:
-                metin = (b["etiket"] + ": " if b.get("etiket") else "") + re.sub(r"\[\^[^\]]+\]", "", b["metin"])
+                metin = (b["etiket"] + ": " if b.get("etiket") else "") + dizinsiz(re.sub(r"\[\^[^\]]+\]", "", b["metin"]))
                 q = self.p(f"toc {b['seviye']}", kosular=self.ic(metin, dipnotlu=False) +
                            [self.run("\t" + self.sayfa_etiketi.get(b["id"], ""))])
         if self.k.lugat:
@@ -983,7 +983,7 @@ class WordYazar:
             if kisim == "on":
                 self.baslik_altlik(sec, "on")
             else:
-                self.baslik_altlik(sec, "metin", tipografi(re.sub(r"\[\^[^\]]+\]", "", bb["metin"])) if bb else tipografi(m["baslik"]))
+                self.baslik_altlik(sec, "metin", duz_baslik(bb["metin"], self.k) if bb else tipografi(m["baslik"]))
                 if ilk_metin:
                     self.sect_ayar(sec, numara="decimal", baslat=1)
                     ilk_metin = False

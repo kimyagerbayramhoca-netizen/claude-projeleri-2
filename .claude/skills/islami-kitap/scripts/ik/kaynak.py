@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 
 from . import ayet as ayetmod
+from .satir import boru_bol
 from .veri import MEAL_ESANLAM, MEALLER, OKUNUS
 
 VARSAYILAN = {
@@ -364,8 +365,7 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
             p_bitir()
             tur = m.group(1).lower()
             tur = KUTU_ESANLAM.get(tur, tur)
-            arg = [a.strip() for a in re.split(r"(?<!\\)\|", m.group(2))] if m.group(2).strip() else []
-            arg = [a.replace("\\|", "|") for a in arg]
+            arg = boru_bol(m.group(2)) if m.group(2).strip() else []
             if tur == "izah":
                 # Bölge: içi olağan biçimde ayrıştırılır (alt başlık, liste, tablo, resim, kutu); tek ':::' kapatır.
                 if izah_acik:
@@ -410,8 +410,11 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
                 icindekiler = False
                 metin = metin[:-3].strip()
             etiket = ""
-            if "|" in metin and sev == 1:
-                etiket, metin = [x.strip() for x in metin.split("|", 1)]
+            if sev == 1:
+                *once, metin = boru_bol(metin, 1)
+                etiket = "".join(once)
+                if re.search(r"[{}*\\]|\[\^", etiket):
+                    k.hatalar.append(f"satır {no}: bölüm etiketinde dipnot ve biçim işareti basılmaz: '{etiket}' (| işaretinden sonraki başlığa yazın)")
             sayac["b"] += 1
             k.bloklar.append({"tur": "baslik", "seviye": sev, "etiket": etiket, "metin": metin,
                               "id": f"{onek}{sayac['b']}", "toc": icindekiler and kisim != "acilis", "kisim": kisim, "satir": no})
@@ -493,8 +496,7 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
             for t in satirlar_t:
                 if re.fullmatch(r"\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?", t):
                     continue
-                # Hücrenin içindeki \| ayırıcı değildir; burada | olur ki {lugat:terim\|tanım} gibi işaretler de okunsun.
-                hucreler.append([c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", t.strip().strip("|"))])
+                hucreler.append(boru_bol(t.strip().strip("|")))
             if hucreler:
                 genislik = len(hucreler[0])
                 for j, r in enumerate(hucreler[1:], 1):

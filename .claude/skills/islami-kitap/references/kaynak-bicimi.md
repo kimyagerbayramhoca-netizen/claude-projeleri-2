@@ -76,6 +76,8 @@ Kısım işareti yoksa her şey ana metindir.
 ## Kısaltmalar {-}                       {-} ile biten başlık içindekilere girmez
 ```
 
+Etiket düz yazıdır: dipnotu ve satır içi işaretleri `|` işaretinden sonraki başlığa yaz, etikete yazılırsa denetim kesin hata verir. `{{…|…}}` ve `{lugat:…|…}` gibi bir işaretin içindeki `|` başlığı bölmez; yazının kendisinde `|` gerekiyorsa `\|` yaz. Kutu başlığında ve tabloda da böyledir.
+
 ## 3. Paragraf, Arapça satır, ayraç, sayfa sonu
 
 - Paragraflar boş satırla ayrılır; paragraf içindeki satır sonları birleştirilir.

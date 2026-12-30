@@ -70,7 +70,7 @@ def diz(klasor, metin, **kunye):
     bilgi = pdf.uret(k, klasor / "kitap.pdf", html_kaydet=False)
     basilan = re.findall(r"NOT(\d+)X", yaziya(klasor / "kitap.pdf"))
     hepsi = re.findall(r"\]: NOT(\d+)X", yol.read_text(encoding="utf-8"))
-    return bilgi, denetim.dipnot_denetle(bilgi), [n for n in hepsi if basilan.count(n) != 1]
+    return bilgi, denetim.dipnot_denetle(k, bilgi), [n for n in hepsi if basilan.count(n) != 1]
 
 
 def yaziya(yol):
@@ -245,7 +245,7 @@ def test_surekli_numara_butun_kitapta_tek_dizi(tmp_path):
 
 
 BASLIKLAR = ["Kaçıncı bölüm{3}", "\"Tırnaklı\" ve *eğik*{3}{3}'in \"sonu{3}\"", "Resûlullah {sav} {3} ile **kalın** & <düz>{3}",
-             "{{İhlâs}} ve {ar:الحمد}{3}"]
+             "{{İhlâsın|İhlâs}} ve {lugat:söz|anlamı} {ar:الحمد}{3}"]
 
 
 @pytest.mark.parametrize("numara", ["bolum", "sayfa"])
@@ -269,7 +269,7 @@ def test_basliktaki_dipnot_ust_basliga_ve_yer_imine_gecmez(numara, tmp_path):
 
 def denetle(isaretler, notlar):
     kumeler = [{"isaretler": [(no, s, f"not {no}") for no, s in i], "notlar": n, "tasanlar": []} for i, n in zip(isaretler, notlar)]
-    return denetim.dipnot_denetle({"dipnotlar": kumeler})
+    return denetim.dipnot_denetle(None, {"dipnotlar": kumeler})
 
 
 def test_denetim_numaralar():

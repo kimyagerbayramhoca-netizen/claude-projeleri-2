@@ -182,7 +182,7 @@ def denetle(k):
     return bulgular
 
 
-def dipnot_denetle(bilgi, neyin="PDF'in"):
+def dipnot_denetle(k, bilgi, neyin="PDF'in"):
     """Sayfa altı dipnotların kesin hataları: metinde işareti olup kendisi basılmayan not; her bölümde (ya da sayfada: künyedeki
     dipnot_numara) 1'den başlayıp atlamadan gitmeyen numara; sayfanın altından taşan not. Numarası atlamayan kayıp da (bölümün
     son notu) işaretinden yakalanır."""
@@ -203,7 +203,7 @@ def dipnot_denetle(bilgi, neyin="PDF'in"):
 
 def pdf_denetle(yol, k, bilgi):
     out = []
-    k.hatalar.extend(dipnot_denetle(bilgi))
+    k.hatalar.extend(dipnot_denetle(k, bilgi))
     if bilgi["dipnotlar"] is None:
         out.append("dipnotlar denetlenemedi (WeasyPrint'in iç yapısı değişmiş): her işaretin notu sayfa altında mı, gözle bakın")
     kayan = [s for b in bilgi["dipnotlar"] or [] for no, s, _ in b["isaretler"] if dict(b["notlar"]).get(no, s) > s]
