@@ -39,6 +39,7 @@ hesap, neden, sanki, sec ve yargı kuralları talim.py'deki "test" türüyle ayn
 uretec/kur.py:      u = KO.Unite(__file__, {}); SB.bagla(u); u.calistir()
 uretec/dogrula.py:  SB.denetle(__file__, sayfa_oku(__file__)); D.sonuc()
 Yerleşim denetimi:  node yerel-ortak/sb_olc.js unite.html [ogretmen]
+Cevapsız metin:     python3 yerel-ortak/soru_bankasi.py <ünite klasörü> [9.4 B9 …]     soruları anahtarı görmeden çözecek kişiye ya da ajana verilir
 """
 import hashlib
 import html as _html
@@ -785,6 +786,41 @@ def _son_denetle(uretec, v, html, kontrol):
     return an
 
 
+# ================================================================== cevapsız metin
+def _kor_gorsel(x):
+    """Tablo, grafik ve resmin düz yazısı; grafik, çizildiği sayılarla yazılır."""
+    o, g = [], x.get("grafik")
+    if x.get("tablo"):
+        o += ["   | " + " | ".join(str(h) for h in r) for r in [x["tablo"]["bas"], *x["tablo"]["satir"]]] + ([f'   {x["tablo"]["not"]}'] if x["tablo"].get("not") else [])
+    if g:
+        yaz = lambda *n: "(" + "; ".join(f"{x:g}".replace(".", ",") if isinstance(x, (int, float)) else str(x) for x in n) + ")"
+        veri = [f'{e.get("ad", "eğri")}: ' + " ".join(yaz(*n) for n in e["nokta"]) for e in g.get("egriler", [])]
+        veri += [f"{ad}: " + " ".join(yaz(*n) for n in g[k]) for k, ad in (("kilavuz", "eksenlere inen çizgi"), ("noktalar", "işaretli nokta"), ("bolgeler", "bölge"), ("sutunlar", "sütun")) if g.get(k)]
+        o.append(f'   [grafik: {" – ".join(a for a in (g.get("x_ad"), g.get("y_ad")) if a)}] {"; ".join(veri)}')
+    if x.get("resim"):
+        o.append("   [resim: sayfanın görüntüsüne bak]")
+    return o
+
+
+def kor_metin(t):
+    """Testin cevapsız düz metni: şıkların nedeni, çözüm ve anahtar yoktur; soruyu anahtarı görmeden çözecek kişiye ya da ajana verilir."""
+    temiz = lambda x: re.sub(r"<[^>]+>", "", re.sub(r"</?u>", "_", re.sub(r"<sub>(.*?)</sub>", r"_\1", re.sub(r"<sup>(.*?)</sup>", r"^\1", x))))
+    o = [f'{t["etiket"].upper()} · {t["ad"]} ({t["soru"]} soru, {t["sure"]} dk)']
+    baglam = {b["ilk"]: b for b in t["baglamlar"]}
+    for s in t["sorular"]:
+        b = baglam.get(s["no"])
+        if b:
+            o += ["", f'--- {b["ilk"]}–{b["son"]}. soruların metni: {b.get("baslik", "")}'.rstrip(": "), b["metin"], *_kor_gorsel(b)] + ([f'({b["sabit"]})'] if b.get("sabit") else [])
+        o += ["", f'{s["no"]}) [{SEVIYE[s["basamak"]][1]}]']
+        o += [f"   {x}" for x in s.get("metin", "").split("\n") if x] + _kor_gorsel(s) + ([f'   {s["soru"]}'] if s.get("soru") else [])
+        o += [f'      {r}. {y["metin"]}' for r, y in zip(TL.ROMA, s.get("yargilar", []))]
+        o += [f'   {s.get("son") or "yargılarından hangileri doğrudur?"}'] if s.get("yargilar") or s.get("son") else []
+        o += [f'   ({s["sabit"]})'] if s.get("sabit") else []
+        o += [f'      sütunlar: {" | ".join(s["sutunlar"])}'] if s.get("sutunlar") else []
+        o.append("      " + "   ".join(f"{h}) {TL.sik_metni(s, h)}" for h in s["siklar"]))
+    return temiz("\n".join(o)) + "\n"
+
+
 # ================================================================== stil (ortak stil.css'e dokunmadan)
 STIL = """
 .sb { --ko: #2E2E2E; --gr: #5C5C5C; --sb: #F0A21A; --sb-k: #8C5500; --sb-a: #FFF0CF; --sb-y: #1B1D26; --sl: 12mm; --sg: 15mm; }
@@ -868,3 +904,10 @@ html.ogretmen .sayfa.sb:not(.sb-acilis)::after { top: 3mm; }
 html.ogretmen .sb .sik[data-dogru] { background: none; box-shadow: none; color: var(--ogr); font-weight: 900; } html.ogretmen .sb .sik[data-dogru] > b { background: var(--ogr); border-color: var(--ogr); color: #fff; }
 html.fotokopi .sb { --sb: #DADADA; --sb-k: #000; --sb-a: #F1F1F1; --sb-y: #000; } html.fotokopi .sb-nokta i { border-color: #000; }
 """
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2 or not os.path.exists(os.path.join(sys.argv[1], "uretec", "unite.json")):
+        sys.exit("python3 soru_bankasi.py <soru bankası ünitesinin klasörü> [9.4 B9 …]   yazılmış testlerin cevapsız metnini basar")
+    secili = [t for t in oku(os.path.join(sys.argv[1], "uretec"))["testler"] if yazilmis(t) and (len(sys.argv) < 3 or t["kod"] in sys.argv[2:])]
+    print("\n\n".join(kor_metin(t) for t in secili) or "Yazılmış test yok (ÖRNEK sorular basılmaz).")

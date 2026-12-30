@@ -1,47 +1,129 @@
-# Soru ve çözüm yazımı
+# Soru ve çözüm yazımı (iki kitapta ortak)
+
+Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geçerlidir. ✓ işaretli kuralı betik denetler (birkaçını yalnız soru bankasında); ötekiler sana, bağımsız çözene ve göz kontrolüne kalır.
+
+İçindekiler: [Önce sınıra bak](#önce-sınıra-bak) · [Biçim](#biçim) · [Seviye ve karışım](#seviye-ve-karışım) · [Çeldirici](#çeldirici) · [Bağlamlı soru](#bağlamlı-soru) · [Çözüm metni](#çözüm-metni) · [Kısa yazım](#kısa-yazım) · [Her bilgi bir şeye bağlanır](#her-bilgi-bir-şeye-bağlanır) · [Sık düşülen yerler](#sık-düşülen-yerler) · [Doğrulama](#doğrulama) · [Telif](#telif)
+
+## Önce sınıra bak
+
+`python3 $S/scripts/plan.py TYT 9.4` durak kartını verir. Kartın "hesap" satırı programın ne istediğini söyler. Programın istemediği hesabı soran soru zor değil, haksızdır.
+
+| Kartta | Ne sorulur |
+|---|---|
+| `var`, `temel` | İşlemli soru sorulur; `temel` ise tek adım, küçük sayı |
+| `nitel` | Grafik, sıralama, orantı. Formülle sayı buldurulmaz |
+| `yasak` | Program "hesaplamaya girilmez" diyor (gaz yasaları, ideal gaz, Faraday). Tablo ve grafikten orantı kurulur |
+| `-` | Sözel konu |
+
+- Kartta "ön bilgi sayılan" yazan bilgi soruda kullanılır, ama soru **yalnız** onu ölçmez.
+- ✓ Programdan çıkmış bilgi (kuantum sayıları, molalite, Nernst, Hess, tampon, amfoter …) ancak testin tek `"ek"` sorusunda geçer. Bu soru, bugünkü sınavda çıkmış olduğu için konur.
+- Molar hacim (22,4 L) yeni programda geçmez; "normal şartlar" yalnız anahtar kavram olarak anılır. Gaz hesabına da girilmez.
 
 ## Biçim
 
-- Beş şık (A–E), yalnız bir doğru. Sayısal şıklar küçükten büyüğe sıralanır.
-- Olumsuz kök ("yanlıştır", "söylenemez") altı çizili yazılır.
-- Öncüllü soruda (I, II, III) her öncül tek başına doğru ya da yanlış olmalı; şıklar bütün olasılıkları değil anlamlı olanları içerir. Şıklar hep aynı sırada: önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü.
-- Gerekli atom kütleleri ve sabitler soruda verilir; Talim sayfasında bir kez, sayfanın başında yazılır (`"sabit"` alanı).
-- Doğru cevap harfleri testte dengeli dağılır; aynı harf üst üste ikiden fazla gelmez.
-- Günlük dilde başka anlama da gelen sözcükte kök "kimya diliyle" der. TDK'de "erimek" suda çözünmeyi de karşılar: "Şeker çayda erir" ifadesi ancak "Kimya diliyle doğru mu?" diye sorulursa yanlıştır.
-- Bilinmeyen madde X, Y, Z ile adlandırılır; K potasyumla, C karbonla, L litreyle karışır.
+- ✓ Beş şık (A–E), yalnız bir doğru. Sayısal şıklar küçükten büyüğe.
+- ✓ Olumsuz kök altı çizilir: `<u>yanlıştır</u>`. Çift olumsuz yazılmaz ("olmadığı söylenemez").
+- ✓ "Hepsi", "hiçbiri", "A ve B" şıkkı yoktur.
+- ✓ Öncüllü soruda şıklar önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü. Her öncül tek başına doğru ya da yanlıştır.
+- Öncüller birbirini dışlamaz ve biri ötekinin başka söylenişi olmaz; öğrenci birini bilince ikisini elememeli.
+- Eş anlamlı iki şık olmaz: biri doğruysa öteki de doğrudur.
+- Sözlü şıklar yaklaşık aynı uzunluktadır; doğru şıkkın uzunluğu ipucu olur.
+- Gerekli atom kütleleri ve sabitler soruda (`"sabit"`), Talim'de sayfanın başında yazar.
+- ✓ Doğru harfler dengeli dağılır; aynı harf üst üste ikiden çok gelmez.
+- ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10²³". Normal şartlarda gaz hacmi soruluyorsa "gaz ideal kabul edilecektir" notu konur.
+- Bilinmeyen madde X, Y, Z olur; K potasyumla, C karbonla, L litreyle karışır.
 - Bir testte tek yazım kullanılır: grup adı ya hep 7A ya hep 17. grup.
-- Kısaltma açılır: "Avogadro sayısı = 6,02·10²³". Normal şartlarda gaz hacmi soruluyorsa "gaz ideal kabul edilecektir" notu konur.
+- Soruların biri ötekinin cevabını ele vermez: bir sayı ezberden isteniyorsa başka sorunun metninde ya da şıkkında geçmez.
 
-## Sınava benzeyen test
+## Seviye ve karışım
 
-| 2018–2026 sayımı | Yargılı (I, II, III) | İşlemli |
+| Seviye | Ölçtüğü | Örnek yapı |
+|---|---|---|
+| Çırak (●) | Tanıma, tek adım | Tanım, sembol, doğrudan bağıntı |
+| Kalfa (●●) | İki adım, geriye gitme | Tablo okuma, karşılaştırma, bilinmeyeni bulma |
+| Usta (●●●) | Yorum | Kısa bir olay, tablo ya da grafikten sonuç çıkarma |
+
+Bütün kitaplarda bu üç ad kullanılır. Üstad, yalnız 9 ve 10. sınıf kitaplarının zor sorular sayfasındadır.
+
+- ✓ Durak testi: TYT 12 soru (4 Çırak, 5 Kalfa, 3 Usta), AYT 10 soru (3, 4, 3). Öncüllü ve işlemli sayısı konuya göre değişir, hedefi durak kartı yazar (± 1).
+- Testin soruları birbirine benzemez: aynı işlem iki kez sorulacaksa biri ileri, öteki geri gider. Aynı günlük olay iki soruda geçmez.
+
+Sınavın kendi oranı (2018–2026). Mini sınav ve denemeler buna yakın kurulur:
+
+| | Öncüllü (I, II, III) | İşlemli |
 |---|---|---|
 | TYT | 23/63 (son beş yıl 13/35) | 13/63 (son beş yıl 10/35) |
 | AYT | 32/117 (son beş yıl 20/65) | 58/117 (son beş yıl 34/65) |
 
-- Ünite sonu denemesi bu orana yakın kurulur; hazır düzen `bes-yenilik.md` içindeki mini sınavdır (TYT 7 soru 10 dakika, AYT 13 soru 30 dakika).
-- Soruların biri ötekinin cevabını ele vermez: 22,4 L ezberden isteniyorsa başka bir sorunun metninde ya da şıkkında da geçmez.
-
-## Üç kademe
-
-| Kademe | Ölçtüğü | Örnek yapı |
-|---|---|---|
-| Kalfa | Tanıma, tek adım | Tanım, sembol, doğrudan bağıntı |
-| Usta | İki üç adım | Tablo okuma, karşılaştırma, hesap |
-| Üstad | Yorum | Deney, grafik ya da günlük olaydan sonuç çıkarma |
-
 ## Çeldirici
 
-Her yanlış şık gerçek bir öğrenci hatasından doğar. Yazarken yanına nedenini not et: "nötronu proton sandı", "katsayıyı unuttu". Nedeni yazılamayan şık rastgeledir, değiştir. Bu notlar çözümde "neden yanlış" satırı olur. İşlem yapmadan elenen şık da boştur: 22 g'lık karışımda "32 g oksijen" olamaz.
+Her yanlış şık gerçek bir öğrenci hatasından doğar. Nedeni `"neden"` alanına yazılır, öğrenciye "sen" diye seslenir: "Ters böldün", "Atomu değil molekülü saydın". Nedeni yazılamayan şık rastgeledir, değiştir.
+
+- ✓ Yanlış şıkkın sayısı o hatanın hesabından çıkar (`"hesap"`). Verilen sayılar öyle seçilir ki her yanılgı da düzgün bir sayı versin; doğru cevap yuvarlak, ötekiler küsuratlıysa öğrenci işlem yapmadan bulur.
+- ✓ Öncüllü soruda neden, o şıkta yanlış değerlendirilen **bütün** yargıları anar: "I yanlış, II doğru: …". Hepsi tek yanılgıdan doğuyorsa `"sanki": ["yanılgıyla I'in hesabı", …]` yazılır; betik o hesabın tam bu şıkka vardığını denetler.
+- İşlem yapmadan elenen şık boştur: 22 g'lık karışımda "32 g oksijen" olamaz.
+- `"celdirici"`, en çok seçileceğini düşündüğün yanlış şıktır; soru bankasında nedeni çözümün altına basılır.
+
+## Bağlamlı soru
+
+MEB'in 2028 için yayımladığı soru yazım kılavuzunun (Mart 2026) istediği, kendi cümlemizle:
+
+- Bağlam okunmadan çözülen soru yeniden kurulur. ✓ Sorunun `"dayanir"` sözü bağlamda aynen geçer. Bunun tersi de kusurdur: cevap metinde hazır duruyorsa kimya değil okuma ölçülür.
+- Bir bağlama iki ile beş soru bağlanır, bizde dört. Sorular birbirinden bağımsızdır: "önceki soruda bulduğunuz" denmez.
+- Bağlam üç beş cümledir; çözüme yaramayan ayrıntı ve süs resim konmaz. Tablo ya da grafik, metnin söylemediği bir veriyi verir.
+- Bilgi bağlama yazılır, soru cümlesi yalnız sorar. "Sizce", "hangisi daha önemlidir" gibi kişiye göre değişen söz yoktur.
+- Olay öğrencinin görebileceği, herkese tanıdık bir olaydır; bir kesimin bildiği özel alan (borsa, pahalı spor) seçilmez. Kimseyi küçük düşürmez, marka anmaz.
+- Metindeki söz şıkta aynen geçmez; öğrenci eşleştirerek bulur.
+- Sayılar gerçeğe uyar: kan şekeri, maden suyu etiketi, egzoz salımı kaynaktan doğrulanır. Doğrulanamayan değer kullanılmaz.
+- Bağlam ve bütün soruları aynı sayfadadır (yerleşim kendiliğinden yapar).
+
+## Çözüm metni
+
+- Yol gösterir, yalnız sonucu yazmaz: ne bulunur, hangi işlemle, sonuç. ✓ Yazılan her "… = …" yeniden hesaplanır, sonuncusu doğru şıkka varır.
+- Öncüllü soruda her yargı tek tek söylenir: "… (I doğru). … (II yanlış). …" Soru bankasında bu yüzden ayrıca çeldirici satırı basılmaz.
+- **Uzunluk:** tek adımlı soruda en çok 160, öncüllü soruda en çok 230 harf; nedende en çok 90 harf. Soru bankasının çözüm sayfaları sayfaya 30 çözüm sığacak diye planlandı; uzun çözüm kitaba sayfa ekler.
+- Talim'deki ters yazılı nedenlerin ölçüsü ayrıdır: `bes-yenilik.md`.
+
+## Kısa yazım
+
+Json dosyalarındaki bütün metinlerde geçer:
+
+| Yaz | Sayfada | Yaz | Sayfada |
+|---|---|---|---|
+| `{H2O}`, `{Ca(OH)2}` | H₂O, Ca(OH)₂ | `^63Cu` | ⁶³Cu |
+| `6,02·10^23` | 6,02·10²³ | `Ca^{2+}`, `Cl^{−}` | Ca²⁺, Cl⁻ (yükte süslü ayraç şart) |
+| `N_A`, `n_{gaz}` | alt simge | `<b>…</b>`, `<u>…</u>` | kalın, altı çizili |
+
+- Ondalık virgülle, çarpma `·`, bölme `÷`, eksi `−` ile yazılır.
+- Şablondaki `{{…}}` içinde `{ }` ve `|` kullanılamaz: formülü `H<sub>2</sub>O` diye yaz. Soru bankasında sorunun `"sabit"` alanı da kısa yazımdan geçmez: `10<sup>23</sup>`.
+- Talim, 3B sayfası ve mini sınavda altı çizili söz `<span class="cizgi-alti">…</span>` ile yazılır.
+
+## Her bilgi bir şeye bağlanır
+
+- **Sayı → `"hesap"`:** Python ifadesi. `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
+- **Söz → `"dayanak"`:** hesaplanamayan bilgide, konu anlatımında aynen geçen ve bilginin **doğrusunu** söyleyen bir söz. Konu anlatımında `[2, "Çok olan çözücü"]` (2, sayfanın kimliği), soru bankasında yalnız söz: `"Çok olan çözücü"` (sayfası plandan bulunur). Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
+- ✓ `"1 == 1"`, `"True"` gibi hiçbir şey hesaplamayan ifade hatadır.
+- ✓ `"taslak": true` duran dosya örnek sorudur. Soruların bitince bu satırı sil; tek bir ÖRNEK sözü kalsa da hata verir.
+
+## Sık düşülen yerler
+
+Denemelerde çıkan, betiğin göremediği kusurlar:
+
+- **Günlük dil:** TDK'de "erimek" suda çözünmeyi de karşılar; "Şeker çayda erir" ancak "Kimya diliyle doğru mu?" diye sorulursa yanlıştır.
+- **Molekül mü, atom mu:** "tane" ve "mol" sözünün neyi saydığı soruda yazar: "tane su molekülü", "mol oksijen atomu".
+- **İyonik katıda molekül yoktur:** NaCl için "molekül" değil "formül birimi" ya da "iyon" denir.
+- **Zorlama Türkçe:** "10 km'dekinin içinde" gibi sözü ağızdan çıkacak gibi yeniden kur.
+- **Gerçek olmayan miktar:** sayı hayattaki yerine uymalı. Bir bardak su yaklaşık 10 mol, bir yetişkinin kanı yaklaşık 5 L'dir.
 
 ## Doğrulama
 
-1. Cevabı kodla hesapla; elle yazılan cevapla karşılaştır.
-2. Öteki dört şıkkın yanlış olduğunu da denetle. İki doğru şık en sık görülen hatadır.
-3. Kimyasal gerçekleri (yük, değerlik, kaynama noktası) kaynaktan doğrula; emin olunmayan değer kullanılmaz.
-4. Öğretmen nüshasındaki işaretli şık ile cevap anahtarı aynı veriden üretilir, elle iki kez yazılmaz.
-5. Soruları cevap anahtarını görmeyen bir danışman ajana çözdür: cevap dizisini ve yalnız sorunlu maddeleri iste. İki anlama gelen kökü, işlem yapmadan elenen şıkkı ve eksik notu betik göremez.
+1. **Betik:** `nushalar.sh`. Cevabı hesaplar, öteki dört şıkkın yanlışlığını, nedenleri, sırayı ve işlemleri denetler. İki doğru şık en sık görülen hatadır.
+2. **Bağımsız çözüm:** soruları anahtarı görmeyen bir danışman ajana (`opus-danisman`) çözdür; cevap dizisini ve yalnız sorunlu maddeleri iste. İki anlama gelen kökü, işlem yapmadan elenen şıkkı ve eksik notu betik göremez. Soru bankasında cevapsız metni `python3 …/yerel-ortak/soru_bankasi.py <ünite> 9.4` verir.
+3. **Kaynak:** kimyasal gerçekleri (yük, değerlik, kaynama noktası, günlük değerler) kaynaktan doğrula. Emin olunmayan değer kullanılmaz.
+4. **Tek veri:** öğretmen nüshasındaki işaret, anahtar ve çözüm aynı json'dan çıkar; elle ikinci kez yazılmaz.
 
 ## Telif
 
-ÖSYM ve yayınevi soruları telif hakkıyla korunur. Metin, sayı seti, şekil ve şık dizisi kopyalanmaz; sayıları değiştirip aynı soruyu yazmak da kopyadır. Kazanımdan yola çıkıp kendi olayını kur.
+ÖSYM, MEB ve yayınevi soruları telif hakkıyla korunur. Metin, sayı seti, şekil ve şık dizisi kopyalanmaz; sayıları değiştirip aynı soruyu yazmak da kopyadır. Öğrenme çıktısından yola çıkıp kendi olayını kur.
+
+Depo herkese açıktır: yazdığın sorular da (json dosyaları, PDF) depoya konmaz, dosya olarak gönderilir ve Drive'a yüklenir.

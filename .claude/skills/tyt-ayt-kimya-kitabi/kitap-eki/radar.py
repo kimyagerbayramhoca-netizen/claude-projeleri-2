@@ -13,7 +13,11 @@ Kurulum (ünitenin uretec/kur.py dosyası):
     {{radar|10.1.2+10.1.4|…}}            konular birlikte sayılır
     {{radar|10.1.2|…|uzat}}              dikey dizilimde kalan yeri doldurur (flex: 1)
     {{radar-sayi|9.2.1}}                 yalnız sayım satırı: elle kurulmuş kutudaki <span class="siklik">…</span> yerine
-  Kod: ünite (10.1), konu (10.1.2) ya da kazanım (10.1.2.1). 9 ve 10 ile başlayan TYT'de, 11 ve 12 ile başlayan AYT'de sayılır.
+  Kod: ünite (10.1), konu (10.1.2) ya da kazanım (10.1.2.1); sınavın 2027'ye kadarki programına göredir. 9 ve 10 ile başlayan TYT'de,
+  11 ve 12 ile başlayan AYT'de sayılır.
+    {{radar|T9.4|…}}  {{radar|T9|…}}     2028 kitaplarında (TYT, AYT): planın durağı ya da ünitesi (A = AYT; A0.3 köprü). İki sınavın soruları
+                                         yeni programdaki yerine göre sayılır (plan_veri.py YER); açık kutu: sorunun istediği bilgi programdan çıkmış.
+                                         Köprü durağı, hatırlattığı TYT ünitesinin sorularını sayar
   İpucu cümlesine sıklık yazma ("sık sorulur", "her yıl çıkar"): sıklığı veri yazar, denetim bu sözleri geri çevirir.
 
 Denetim (uretec/dogrula.py):
@@ -26,6 +30,7 @@ Planlama:
 import json
 import os
 import re
+import sys
 
 DOSYA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cikmis_sorular.json")
 SORU = {"TYT": range(8, 15), "AYT": range(15, 28)}         # kimya sorularının kitapçıktaki numaraları
@@ -43,12 +48,50 @@ def _oku():
 
 VERI = _oku()
 YILLAR = sorted({r["yil"] for r in VERI["sorular"]})
+DURAK = re.compile(r"[TA]\d+(\.\d+)?")                    # planın durağı ya da ünitesi: T9.4, A6
+
+
+def _plan():
+    """plan_veri.py: skill'de plan/ içinde, kitap dalında yerel-ortak/ içinde (kitap_dali.sh kopyalar)."""
+    d = os.path.dirname(os.path.abspath(__file__))
+    for yol in (d, os.path.join(d, "..", "plan")):
+        if os.path.exists(os.path.join(yol, "plan_veri.py")):
+            if yol not in sys.path:
+                sys.path.append(yol)
+            import plan_veri
+            return plan_veri
+    raise RuntimeError("radar: plan_veri.py bulunamadı; ekleri tazele: bash $S/scripts/kitap_dali.sh <klasör>")
+
+
+def _yeni_yer():
+    """{("TYT", 2023, 12): ("T9.4", kısmen mi)}: çıkmış sorunun yeni programdaki durağı (bizim okumamız)."""
+    p = _plan()
+    kismen = {x for ks in p.KISMEN.values() for x in ks.split()}
+    return {("TYT" if a[0] == "T" else "AYT", 2000 + int(a[1:3]), int(a[4:])): (b, a in kismen) for a, b in re.findall(r"([TA]\d\d-\d+)\s+(yok|[TA]\d+\.\d+)", p.YER)}
+
+
+def _ac(kod):
+    """Köprü durağı (A0.3), hatırlattığı TYT ünitelerinin sorularını sayar: ["T11"]. Ötekiler kendisidir."""
+    if not re.match(r"A0\b", kod):
+        return [kod]
+    k = _plan().KOPRU
+    return [t for _, ts in (k[int(kod[3:]) - 1:int(kod[3:])] if "." in kod else k) for t in ts]
+
+
+def _durak_var(kod):
+    p, (u, *no) = _plan(), kod[1:].split(".")
+    uniteler = [{"duraklar": p.KOPRU if kod[0] == "A" else []}] + (p.TYT if kod[0] == "T" else p.AYT)
+    return int(u) < len(uniteler) and (0 < int(no[0]) <= len(uniteler[int(u)]["duraklar"]) if no else bool(uniteler[int(u)]["duraklar"]))
 
 
 def kodlar(kod):
-    """"10.1.2+10.1.4" → ["10.1.2", "10.1.4"]; bilinmeyen kod hata verir."""
+    """"10.1.2+10.1.4" → ["10.1.2", "10.1.4"]; "T9.3+T9.4" → ["T9.3", "T9.4"]; bilinmeyen kod hata verir."""
     out = [k.strip().rstrip(".") for k in str(kod).split("+")]
-    for k in out:
+    if any(DURAK.fullmatch(k) for k in out):
+        yok = [k for k in out if not (DURAK.fullmatch(k) and _durak_var(k))]
+        if yok:
+            raise KeyError(f"radar: planda böyle bir durak yok: {yok} (örnek: T9.4 · T9 · A6.3; liste: plan.py TYT)")
+    for k in out if not DURAK.fullmatch(out[0]) else ():
         p = k.split(".")
         ust = ".".join(p[:3])
         if not (2 <= len(p) <= 4 and all(x.isdigit() for x in p)) or (ust not in VERI["konular"] if len(p) > 2 else k not in VERI["uniteler"]):
@@ -61,20 +104,25 @@ def kodlar(kod):
 
 
 def sinav(kod):
-    return "TYT" if kod.split(".")[0] in ("9", "10") else "AYT"
+    return "TYT" if kod[0] == "T" or kod.split(".")[0] in ("9", "10") else "AYT"
 
 
 def sorular(kod, asil=True):
     """Kodun altındaki sorular (asıl kazanımına göre; asil=False: yalnız ikinci bilgi olarak geçenler)."""
     ks = kodlar(kod)
+    if DURAK.fullmatch(ks[0]):
+        yer, ks = _yeni_yer(), [x for k in ks for x in _ac(k)]
+        return [dict(r, kismen=k) for r in VERI["sorular"] for y, k in [yer.get((r["sinav"], r["yil"], r["no"]), ("", False))] if any((y + ".").startswith(x + ".") for x in ks)]
     alan = "kazanim" if asil else "ikinci"
     return [r for r in VERI["sorular"] if r["sinav"] == sinav(ks[0]) and any((r[alan] + ".").startswith(k + ".") for k in ks)]
 
 
 def say(kod):
-    """{"n": soru sayısı, "yillar": [soru çıkan yıllar], "yargi": yargılı, "islem": işlemli}"""
+    """{"n": soru sayısı, "yillar": [soru çıkan yıllar], "acik": [yalnız programdan çıkmış bilgi isteyen yıllar], "yargi": yargılı, "islem": işlemli, "TYT", "AYT"}"""
     r = sorular(kod)
-    return {"n": len(r), "yillar": sorted({x["yil"] for x in r}), "yargi": sum(x["yargi"] for x in r), "islem": sum(x["islem"] for x in r)}
+    yillar = sorted({x["yil"] for x in r})
+    return {"n": len(r), "yillar": yillar, "acik": [y for y in yillar if all(x.get("kismen") for x in r if x["yil"] == y)],
+            "yargi": sum(x["yargi"] for x in r), "islem": sum(x["islem"] for x in r), **{s: sum(x["sinav"] == s for x in r) for s in SORU}}
 
 
 def _satir(kod):
@@ -82,8 +130,16 @@ def _satir(kod):
     ks, s = kodlar(kod), say(kod)
     nere = "bu üniteden " if all(k.count(".") == 1 for k in ks) else "bu konulardan " if len(ks) > 1 else ""
     metin = f"{sinav(ks[0])}’de {nere}<b>{s['n']} soru</b>" if s["n"] else f"{sinav(ks[0])}’de henüz <b>soru yok</b>"
-    yil = "".join(f'<i{" class=" + chr(34) + "var" + chr(34) if y in s["yillar"] else ""}>{y % 100}</i>' for y in YILLAR)
-    return f'<span class="rd-satir" data-radar="{kod}"><span class="rd-say">{metin}</span><span class="rd-yil">{yil}</span></span>'
+    dip = ""
+    if DURAK.fullmatch(ks[0]):                             # 2028 kitabı: soru öbür sınavda çıkmış olabilir, hangisinde çıktığı yazar
+        if s["TYT"] and s["AYT"]:
+            metin = f"TYT’de <b>{s['TYT']}</b>, AYT’de <b>{s['AYT']} soru</b>"
+        elif s["n"]:
+            metin = f"{'TYT' if s['TYT'] else 'AYT'}’de <b>{s['n']} soru</b>"
+        dip = '<span class="rd-dip">Açık kutu: istediği bilgi programdan çıktı.</span>' if s["acik"] else ""
+    sinif = lambda y: ' class="acik"' if y in s["acik"] else ' class="var"' if y in s["yillar"] else ""
+    yil = "".join(f"<i{sinif(y)}>{y % 100}</i>" for y in YILLAR)
+    return f'<span class="rd-satir" data-radar="{kod}"><span class="rd-say">{metin}</span><span class="rd-yil">{yil}</span>{dip}</span>'
 
 
 def bagla(u):
@@ -149,7 +205,16 @@ def denetle(html):
     h = veri_hatasi()
     kontrol(f"radar: veri tam ({len(VERI['sorular'])} soru, {YILLAR[0]}–{YILLAR[-1]}) {h or ''}", not h)
     ham = [tuple(r.values()) for r in VERI["sorular"]]
-    for kod, metin, yil in re.findall(r'<span class="rd-satir" data-radar="([^"]+)"><span class="rd-say">(.*?)</span><span class="rd-yil">(.*?)</span></span>', html, re.S):
+    for kod, metin, yil in re.findall(r'<span class="rd-satir" data-radar="([^"]+)"><span class="rd-say">(.*?)</span><span class="rd-yil">(.*?)</span>', html, re.S):
+        if DURAK.match(kod):                                                            # yeni programdaki yer: plandaki satırlardan yeniden sayılır
+            p = _plan()
+            bul = [(a, a in " ".join(p.KISMEN.values()).split()) for a, b in (x.split() for x in re.findall(r"[TA]\d\d-\d+ +\S+", p.YER)) if any(b == k or b.startswith(k + ".") for x in kod.split("+") for k in _ac(x))]
+            yillar = {y: [k for a, k in bul if a[1:3] == str(y % 100)] for y in YILLAR}
+            olmali = [(str(y % 100), "" if not k else "acik" if all(k) else "var") for y, k in yillar.items()]
+            basilan = [(y, c) for c, y in re.findall(r'<i(?: class="(\w+)")?>(\d\d)</i>', yil)]
+            yazan = {s: int(n) for s, n in re.findall(r"(TYT|AYT)’de <b>(\d+)", metin)}
+            kontrol(f"radar {kod}: {len(bul)} soru, yeni programdaki yerine göre", basilan == olmali and yazan == {s: n for s in SORU for n in [sum(a[0] == s[0] for a, _ in bul)] if n})
+            continue
         s = "AYT" if re.match(r"1[12]\.", kod) else "TYT"                               # say() kullanılmadan, ham satırlardan
         bul = [r[1] for r in ham if r[0] == s and any(r[3] == k or r[3].startswith(k + ".") for k in kod.split("+"))]
         yazan = re.search(r"<b>(\d+) soru</b>", metin)
@@ -193,14 +258,21 @@ STIL = """
 .hb-radar .rd-yil i { width: 4.4mm; height: 4mm; border-radius: 1mm; border: .25mm solid var(--gum-k); background: var(--beyaz); color: var(--gum-k);
   display: grid; place-items: center; font-style: normal; font-size: 7pt; line-height: 1; font-weight: 900; padding-top: .2mm; }
 .hb-radar .rd-yil i.var { background: var(--kob); border-color: var(--kob-k); color: #fff; }
+.hb-radar .rd-yil i.acik { background: var(--kob-a); border-color: var(--kob-k); color: var(--kob-k); }
+.hb-radar .rd-dip { flex-basis: 100%; font-size: 8pt; line-height: 1.15; font-weight: 700; color: var(--gum-k); }
 html.fotokopi .hb-radar .rd-say b { color: #000; }
 html.fotokopi .hb-radar .rd-yil i { border-color: #000; color: #000; background: #fff; }
 html.fotokopi .hb-radar .rd-yil i.var { background: #000; color: #fff; }
+html.fotokopi .hb-radar .rd-yil i.acik { background: #DADADA; }
 """
 
 
 if __name__ == "__main__":
-    import sys
-    print(tablo(sys.argv[1] if len(sys.argv) > 1 else None))
+    _k = sys.argv[1] if len(sys.argv) > 1 else None
+    if _k and DURAK.match(_k):
+        _s = say(_k)
+        print(f"{_k}: {_s['n']} soru (TYT {_s['TYT']}, AYT {_s['AYT']}) · yıllar {_s['yillar'] or 'yok'} · yalnız programdan çıkmış bilgi isteyen yıllar {_s['acik'] or 'yok'}. Ayrıntı: plan.py")
+    else:
+        print(tablo(_k))
     for _h in veri_hatasi():
         print("VERİ HATASI:", _h)
