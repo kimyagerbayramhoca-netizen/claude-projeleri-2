@@ -227,17 +227,18 @@ O gün denenmeyenlerden sarmal test, AYT içeriği, konu anlatımının iki yeni
 
 | Kitapçık | Sayfa | Soru | Betikteki denetim |
 |---|---|---|---|
-| TYT 1 konu anlatımı | 16 | 39 (32 Talim, 7 mini sınav) | 372 |
-| TYT 1 soru bankası | 14, çözümü 4 | 68 | 803 |
+| TYT 1 konu anlatımı | 16 | 39 (32 Talim, 7 mini sınav) | 380 |
+| TYT 1 soru bankası | 14, çözümü 4 | 68 | 804 |
 | AYT 1 konu anlatımı | 20 | 45 (32 Talim, 13 mini sınav) | 596 |
-| AYT 1 soru bankası | 18, çözümü 4 | 78 | 1439 |
+| AYT 1 soru bankası | 18, çözümü 4 | 78 | 1441 |
 
 | Deneme | Sonuç |
 |---|---|
 | Öğrenci, öğretmen, siyah beyaz ve matbaa nüshaları | Dördü de temiz: taşma ve üst üste binme yok, Type 3 yok, CMYK ön kontrol 0 hata |
 | Bağımsız çözüm (danışman ajan, anahtarı görmeden) | Soru bankalarının 146 sorusu ilk turda, düzeltilen 67 soru ikinci turda aynı çıktı. AYT konu anlatımının 45 sorusu da aynı. TYT konu anlatımında danışman 24 sorunun cevap satırını gördü, o tur sayılmadı |
-| Son kör çözüm: düzeltilen ve körlüğü bozulan sorular, `danisman_paketi.js` ile | Sürüyor: 68 soru ve 138 sözlü bilgi danışmanda |
-| Özgünlük taraması (`ozgunluk.py`) | 304 soru ve metin, 470 kaynak parçasıyla karşılaştırıldı: birebir söz dizisi yok, bakılacak üç satır rastlantı |
+| Son kör çözüm: düzeltilen ve körlüğü bozulan sorular, `danisman_paketi.js` ile | 68 sorunun 68'i anahtarla aynı, ağır kusur yok. Ders kitabına ya da birbirine benzeyen sekiz soru bundan sonra yenilendi |
+| İkinci kör çözüm: değişen 55 soru, yeni bir danışmanla | 54'ü anahtarla aynı. Biri çözülemedi: dayandığı tablo, pakete konmayan karşı sayfadaydı; o soru değişmemişti, ilk turda aynı çıkmıştı |
+| Özgünlük taraması (`ozgunluk.py`) | 308 soru ve metin, 1981 kaynak parçasıyla karşılaştırıldı: birebir söz dizisi yok; bakılacak dört satırın üçü rastlantı, biri kendi iki sıralama sorumuzun ortak kökü |
 | Taramanın kaynakları | TYT ve AYT 2018–2026, MSÜ 2018–2026 (yayımlanan bölümü), MEB 9 ve 11. sınıf ders kitapları, MEB soru yazım kılavuzu, program metni. YGS ve LYS'ye kullanıcının kuralı gereği bakılmaz |
 | Göz kontrolü (yardımcı ajan, 86 sayfa görüntüsü; bulgular tek tek doğrulandı) | Renkli nüshalarda taşma ve üst üste binme görülmedi. 26 bulgunun 22'si düzeltildi: çoğu siyah beyazda soluk işaret ve çizimde küçük yazıydı. Kalan 4'ü kusur sayılmadı |
 | Gerileme: 25 soru bankası ünitesi (TYT 1–14, AYT 1–11) örnek sorularla, üç hazır konu anlatımı eksiz ve ekli | Bir gerçek kusur: TYT 6'nın uzun adı ikinci satıra iniyor, harita kutusundan 8,5 mm taşıyordu. Ötekiler temiz |
@@ -248,6 +249,8 @@ Denemede çıkan ve düzeltilen eksikler:
 |---|---|
 | Cevap danışmana iki kez sızdı (sayfa kaynağındaki cevap satırı, ters yazılı "Çeldirici röntgeni") | `danisman_paketi.js`: cevapsız metin, cevap yerleri kapatılmış sayfalar; cevaba benzeyen yazı kalırsa çıkış kodu 2 |
 | Bilmeden yazılan bir soru, 2019 MSÜ'de çıkmış bir soruya çok benziyordu; betik göremedi, danışman gördü | Soru atıldı, yerine bambaşkası yazıldı. Betik söze bakar, fikre bakmaz: çözene "tanıdık soru var mı?" diye sorulur |
+| Bağlam testinde dört şık aynı kalıptaydı, doğru şık başka kalıpta; Talim'de doğru şık tek uzun şıktı. Danışman cevabı biçimden sezdi | İki çeldiricinin kalıbı değişti, doğru şık ötekilerin boyuna indi; kural `soru-yazimi.md`'de |
+| Soru bankası açılışındaki hatırlatma haritası, konu anlatımındaki harita düzeltilince eski kaldı (silinen bir bilgi orada duruyordu) | Betik iki haritayı karşılaştırır, fark varsa `bak` satırı yazar |
 | Öncüllü soruların çoğunda I doğru, tam iki öncül doğruydu; öğrenci kalıbı sezip bilmeden bulabiliyordu | `desen_dengeli`: soru bankasında dengesiz desen hata, konu anlatımında bilgi |
 | Bağlam sorusunun doğru şıkkı metinde değil, konu anlatımındaydı; metin okunmadan çözülüyordu | `"dayanak": ["metin", "söz"]`: söz, bağlam metninde aranır |
 | "Buna göre," ile I. öncülün arasına çizim giriyordu | Çizim "Buna göre," sözünün üstüne basılır |

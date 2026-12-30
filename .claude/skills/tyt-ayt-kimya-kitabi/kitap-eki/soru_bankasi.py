@@ -900,6 +900,10 @@ def denetle(dogrula_dosyasi, html=None):
             kontrol(f"öncüller cevabı kalıpla ele vermiyor: {n} öncüllü soruda I {d[0]}, II {d[1]}, III {d[2]} kez doğru (her biri {math.ceil(n / 4)}–{int(n * .75)} olmalı; birkaç soruda öncüllerin yerini değiştir)", TL.desen_dengeli(n, d))
         kontrol("açılıştaki hatırlatma haritası yazılmış (uretec/harita.json)", os.path.exists(os.path.join(uretec, "harita.json"))
                 and "ÖRNEK" not in json.dumps(_json(os.path.join(uretec, "harita.json")), ensure_ascii=False))
+        kitap = os.path.dirname(os.path.dirname(os.path.dirname(uretec)))
+        for yol in glob.glob(os.path.join(kitap, v["sinav"].lower() + "-yerel", f"{v['no']:02d}-*", "uretec", "harita.json")):
+            if os.path.exists(os.path.join(uretec, "harita.json")) and _json(yol) != _json(os.path.join(uretec, "harita.json")):
+                print("     BİLGİ: hatırlatma haritası konu anlatımındakinden farklı; oradaki uretec/harita.json değiştiyse buraya yeniden kopyala")
         if html:
             plan = {k: int(s) for k, s in re.findall(r'<tr data-plan="([^"]+)"><td>.*?</td><td>.*?</td><td>(\d+)</td>', html)}
             yer = {t["kod"]: next((bas[n] for n, x in SD.sayfalar(html).items() if f'data-soru="{t["kod"]}-1"' in x), None) for t in v["testler"]}

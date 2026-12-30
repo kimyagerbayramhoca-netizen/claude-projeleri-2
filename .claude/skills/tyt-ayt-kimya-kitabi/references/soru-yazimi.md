@@ -29,7 +29,7 @@ Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geç
 - Öncüller birbirini dışlamaz ve biri ötekinin başka söylenişi olmaz; öğrenci birini bilince ikisini elememeli. Üçü de okunur okunmaz doğru görünen soru bir şey ölçmez.
 - ✓ Öncüllerin doğruluğu kalıba girmez: ünitedeki öncüllü soruların en az dörtte birinde, en çok dörtte üçünde I doğrudur; II ve III için de öyle. Yazarken "I doğru, III yanlış" kendiliğinden birikir, öğrenci de okumadan şık eler. Çaresi kolaydır: birkaç soruda öncüllerin yerini değiştir.
 - Eş anlamlı iki şık olmaz: biri doğruysa öteki de doğrudur.
-- Sözlü şıklar yaklaşık aynı uzunluktadır; doğru şıkkın uzunluğu ipucu olur.
+- Sözlü şıklar yaklaşık aynı uzunluktadır; doğru şıkkın uzunluğu ipucu olur. Kalıbı da ipucudur: dört şık "… etkisi poşetinkinden azdır" diye biter, doğru şık başka türlü biterse cevap okunmadan sezilir. Şıkların en az ikisi doğru şıkkın kalıbına yakın olsun.
 - Gerekli atom kütleleri ve sabitler soruda (`"sabit"`), Talim'de sayfanın başında yazar.
 - ✓ Doğru harfler dengeli dağılır; aynı harf üst üste ikiden çok gelmez.
 - ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10²³". Normal şartlarda gaz hacmi soruluyorsa "gaz ideal kabul edilecektir" notu konur.
@@ -121,6 +121,7 @@ Denemelerde çıkan, betiğin göremediği kusurlar:
 - **Zorlama Türkçe:** "10 km'dekinin içinde" gibi sözü ağızdan çıkacak gibi yeniden kur.
 - **Gerçek olmayan miktar:** sayı hayattaki yerine uymalı. Bir bardak su yaklaşık 10 mol, bir yetişkinin kanı yaklaşık 5 L'dir.
 - **Yazılmamış kabul:** çözüm için gereken her varsayım metinde durur. İki bilinmeyenli karışımda "yalnız bakır ve çinko", kandaki glikozda "hiç harcanmadan", "kana eşit dağıldığı" yazmazsa soru çözülemez.
+- **Verilenden çıkmayan ayrıntı:** etiket "çocukların erişemeyeceği yer" derken yargı "kilitli dolaba konmalıdır" derse yüksek raf da olacağından yargı tartışılır. Yargıdaki her söz verilenden kesin çıkmalı ya da kesin çürümeli: "lavabonun altındaki kilitsiz dolapta durmamalıdır".
 - **Hangi ortalama:** "ortalaması" sözü tek başına düz ortalamayı söyler. Atom kütlesi doğadaki oranlara göre ortalamadır; şıkta ve çözümde böyle yazılır.
 - **"İçerir" sözü:** 180 g su "10 tane molekül" de içerir, çünkü daha çoğunu içerir. Kesin sayı isteniyorsa "10 molekülden oluşur", "toplam 3 mol … içerir" denir.
 - **Sağlık öğüdü:** "yara temizlemede kullanılır" gibi bir söz öğüt yerine geçer ve bugünkü önerilere uymayabilir. Maddenin ne olduğu söylenir, ne işe yarayacağı öğütlenmez.
@@ -144,13 +145,14 @@ Denemelerde çıkan, betiğin göremediği kusurlar:
 - 0 °C'deki su 0 °C'deki havaya ısı vermez: ısı, sıcaklık farkı varsa akar. Donma olayında havanın sıcaklığını sıfırın altında ver.
 - "Isı maddede saklı kalır" denmez: ısı aktarılan enerjidir. "Ürünlerin entalpisi daha yüksektir" yazılır.
 - İki bileşik için "aynı atomlardan oluşan" değil "formülü aynı olan" denir (metan ile etan da aynı atomlardan oluşur).
+- "En kararlı hâl" ya da oluşum denklemi soruluyorsa bütün maddelerin hâli yazılır: H<sub>2</sub>(g), Zn(k).
 - Hess adı programda yoktur. Döngü sorusunda "başlangıca dönülür" diye yazılır, öğrenci toplamın sıfır olduğunu buradan bulur.
 - Sınavın gösterimi kitaptakinden farklıysa (ΔH°<sub>ol</sub>) konu anlatımında bir kez anılır.
 
 ## Doğrulama
 
 1. **Betik:** `nushalar.sh`. Cevabı hesaplar, öteki dört şıkkın yanlışlığını, nedenleri, sırayı ve işlemleri denetler. İki doğru şık en sık görülen hatadır.
-2. **Bağımsız çözüm:** soruları anahtarı görmeyen bir danışman ajana (`opus-danisman`) çözdür. Cevapsız metni ve cevapları kapatılmış sayfaları `node $S/scripts/danisman_paketi.js <klasör> <ünite>[:13,15]` hazırlar; yalnız bunları ver. Ham `unite.html` verilmez: cevap köşesi ve ters yazılı neden kutusu dosyanın içinde yazar. Çözen bir cevabı gördüyse o sorular başka bir ajana yeniden çözdürülür. Seviye tablosunu da ver ve şunları iste, yalnız sorunlu maddeleri yazsın:
+2. **Bağımsız çözüm:** soruları anahtarı görmeyen bir danışman ajana (`opus-danisman`) çözdür. Cevapsız metni ve cevapları kapatılmış sayfaları `node $S/scripts/danisman_paketi.js <klasör> <ünite>[:13,15]` hazırlar; yalnız bunları ver. Talim sayfası karşısındaki anlatım sayfasıyla birlikte verilir: sorular oradaki tabloya dayanabilir. Ham `unite.html` verilmez: cevap köşesi ve ters yazılı neden kutusu dosyanın içinde yazar. Çözen bir cevabı gördüyse o sorular başka bir ajana yeniden çözdürülür. Seviye tablosunu da ver ve şunları iste, yalnız sorunlu maddeleri yazsın:
    - cevap dizisi, her soruda tek doğru şık;
    - iki anlama gelen söz, yazılmamış kabul, bağlamla çelişen soru;
    - işlem yapmadan elenen şık;
@@ -166,7 +168,7 @@ Denemelerde çıkan, betiğin göremediği kusurlar:
 
 ÖSYM, MEB ve yayınevi soruları telif hakkıyla korunur. Metin, sayı seti, şekil ve şık dizisi kopyalanmaz; sayıları değiştirip aynı soruyu yazmak da kopyadır. Öğrenme çıktısından yola çıkıp kendi olayını kur. Kullanıcının isteği de budur: "örnekler ve sorular özgün olmalı, sakın iktibas yapma, kendin türet".
 
-**Özgün soru nasıl çıkar?** Önce olayı seç, sonra bilgiyi: "1 mol X'in ısısı" yerine "leblebiyle ısınan su", "kuru buzlu aşı kutusu", "iki kombi". Olayın verisi kaynaktan doğrulanır, sayısı sadeleştirilir. Aynı olay iki kitapta ve iki testte yinelenmez; kullanılan olayların listesini `IS.md`'de tut. Arada biçimi de değiştir: hata avı, tepkime kartları, "bu tabloyla sınanamaz", kulüp kapısı, dedektif.
+**Özgün soru nasıl çıkar?** Önce olayı seç, sonra bilgiyi: "1 mol X'in ısısı" yerine "leblebiyle ısınan su", "kuru buzlu aşı kutusu", "iki kombi". Olayın verisi kaynaktan doğrulanır, sayısı sadeleştirilir. Aynı olay iki kitapta ve iki testte yinelenmez; kullanılan olayların listesi soruların yanında (Drive'da) tutulur. **Olayı yazmadan önce** MEB'in o sınıftaki kitabında ve ÖSYM metinlerinde ara: ilk ünitelerde özgün sanılan iki fikir (arı kovanında yanan glikoz, uzay aracında CO₂ tutan lityum hidroksit) ders kitabında çıktı, yazılmadan elendi. Sonradan görülen benzerlikte sayıyı değiştirmek yetmez, olay da değişir. Arada biçimi de değiştir: hata avı, tepkime kartları, "bu tabloyla sınanamaz", kulüp kapısı, dedektif.
 
 **Tara.** Ünite bitince cümleler kitapçıklarla karşılaştırılır (birkaç saniye):
 

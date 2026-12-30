@@ -43,7 +43,7 @@ bash $S/scripts/nushalar.sh $U <hedef klasör>      # 7. teslimden önce: dört 
 
 **7. Göz.** Resimler `$U/onizleme/sNN.png`. NN = kitaptaki sayfa − ünitenin ilk sayfası + 1: TYT 9 kitapta 132'de başlar, Test 9.4 140. sayfadadır, resmi `s09.png` (140 − 132 + 1). Sayfaları 900 piksele küçültüp bir yardımcı ajana baktır (en çok 15 satır rapor). Betik yazının taştığını görür, sayfanın çirkin durduğunu görmez.
 
-Sıra: durak testleri → bağlam testi → sarmal → harita → açılış sayfasına bakış. Açılıştaki **hatırlatma haritası** ünitenin akıl haritasıdır ve dolu basılır; `akil_haritasi.py` ayrıca çalıştırılmaz. Konu anlatımının `uretec/harita.json` dosyası varsa ünite açılırken kendiliğinden kopyalanır. Yoksa dosya ÖRNEK gelir: üstüne yaz (5–7 dal, kurallar `gorsel-ve-akil-haritasi.md`), sonra konu anlatımı da onu kullansın.
+Sıra: durak testleri → bağlam testi → sarmal → harita → açılış sayfasına bakış. Açılıştaki **hatırlatma haritası** ünitenin akıl haritasıdır ve dolu basılır; `akil_haritasi.py` ayrıca çalıştırılmaz. Konu anlatımının `uretec/harita.json` dosyası varsa ünite açılırken kendiliğinden kopyalanır; o dosya sonradan değişirse yeniden kopyala (betik farkı `bak` satırında söyler). Yoksa dosya ÖRNEK gelir: üstüne yaz (5–7 dal, kurallar `gorsel-ve-akil-haritasi.md`), sonra konu anlatımı da onu kullansın.
 
 ## Soru dosyası
 
