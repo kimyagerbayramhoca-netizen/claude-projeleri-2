@@ -46,7 +46,7 @@ talim.json: {"3": {"ust", "baslik", "rozet", "anlatim": 2, "akce": 50, "basamakl
   Ortak alanlar: et (başlık), soru, resim ({{yer-tutucu}} olabilir), kose (köşedeki kısa cevap; yoksa cevaptan yazılır),
   yanilgi: {"cevap", "neden"} (açık uçlu soruda sık yapılan yanlış). Metinlerde kur_ortak.zengin kısa yazımı geçer.
   hesap: Python ifadesi; NA, M, mk("CO2"), atom("CO2"), formul("CO2"), yakin(a, b), Z("Fe"), periyot("Fe"), grup("Fe") (1–18),
-  grupAB("Fe") ("8B"), sinif("Si") ("yarı metal") kullanılabilir. Sonuç, sayfadaki sayıyla karşılaştırılır; yanlış şıkların hesabı
+  grupAB("Fe") ("8B"), sinif("Si") ("yarı metal"), all, any, range kullanılabilir. Sonuç, sayfadaki sayıyla karşılaştırılır; yanlış şıkların hesabı
   da yazılır, böylece her çeldiricinin gerçek bir hatadan doğduğu denetlenir.
   dayanak: hesaplanamayan (sözlü) bilgide hesap yerine yazılır: "dayanak": [2, "su moleküllerinin kutupları"] → bu söz kitabın o
   sayfasında (kimliği 2) geçmelidir; söz, bilginin DOĞRUSUNU söyler. "1 == 1" gibi hiçbir şey hesaplamayan hesap hatadır.
@@ -145,7 +145,8 @@ def kose_yazimi(metin):
     return re.sub(r"\^([-−+]?\d+)", lambda m: "^{" + m.group(1).replace("-", "−") + "}", metin)
 
 
-_SAY = r"\d+(?:,\d+)?(?:·10\^[-−]?\d+)?"
+_BINLIK = re.compile(r"(?<=\d)[ \u00a0](?=\d{3}(?!\d))")                 # 10 800: binlik boşluğu
+_SAY = r"\d+(?: \d{3}(?!\d))*(?:,\d+)?(?:·10\^[-−]?\d+)?"
 _ISLEM = re.compile(rf"{_SAY}(?: [·+−÷=] {_SAY})+(?: (?:mol|g|L|mL|tane)\b)?")
 
 
@@ -156,8 +157,8 @@ _SABIT = re.compile(r"\b([A-Z][a-z]?|N<sub>A</sub>|sayısı) = (?=\d)")
 
 
 def bagla_birim(metin):
-    """Sayı ile birimi ve verilen sabitler satır sonunda ayrılmasın: 2 mol → 2&nbsp;mol · S = 32 → S&nbsp;=&nbsp;32."""
-    return _SABIT.sub(r"\1&nbsp;=&nbsp;", _BIRIM.sub(r"\1&nbsp;", metin))
+    """Sayı ile birimi, verilen sabitler ve binlikler satır sonunda ayrılmasın: 2 mol → 2&nbsp;mol · S = 32 → S&nbsp;=&nbsp;32 · 10 800."""
+    return _SABIT.sub(r"\1&nbsp;=&nbsp;", _BIRIM.sub(r"\1&nbsp;", _BINLIK.sub("&nbsp;", metin)))
 
 
 def bolunmez(metin):
@@ -375,8 +376,8 @@ _SAYI = re.compile(r"^\s*([−-]?\d+(?:,\d+)?)(?:\s*·\s*10\^([−-]?\d+))?\s*$"
 
 
 def sayi(metin):
-    """'2,709·10^23' → 2.709e23 · '0,1' → .1 · sayı değilse None."""
-    m = _SAYI.match(metin)
+    """'2,709·10^23' → 2.709e23 · '0,1' → .1 · '10 800' → 10800.0 · sayı değilse None."""
+    m = _SAYI.match(_BINLIK.sub("", metin))
     if not m:
         return None
     return float(m.group(1).replace("−", "-").replace(",", ".")) * 10.0 ** int((m.group(2) or "0").replace("−", "-"))
@@ -397,8 +398,8 @@ def _nedenler(v):
 
 
 def _esitlikler(metin):
-    """Metindeki "a · b + c = d" biçimli işlemler."""
-    return [m.group(0) for m in _ISLEM.finditer(metin) if "=" in m.group(0)]
+    """Metindeki "a · b + c = d" biçimli işlemler (binlik boşluğu atılmış)."""
+    return [m.group(0) for m in _ISLEM.finditer(_BINLIK.sub("", metin)) if "=" in m.group(0)]
 
 
 def _esit_mi(islem):
@@ -466,19 +467,30 @@ def hesap_alani():
     """"hesap" ifadelerinde kullanılabilen adlar (talim, mini sınav, 3B sayfası)."""
     from dogrula_ortak import NA, M, mk, atom_sayisi, formul, yakin
     return dict(NA=NA, M=M, mk=mk, atom=atom_sayisi, formul=formul, yakin=yakin, Z=Z, periyot=periyot, grup=grup, grupAB=grupAB, sinif=sinif,
-                __builtins__={"abs": abs, "sum": sum, "round": round, "min": min, "max": max})
+                __builtins__={"abs": abs, "sum": sum, "round": round, "min": min, "max": max, "all": all, "any": any, "range": range})
 
 
 def hesap_makinesi():
     alan = hesap_alani()
-    return lambda ifade: eval(ifade, dict(alan))
+
+    def hesapla(ifade):
+        try:
+            return eval(ifade, dict(alan))
+        except Exception as e:                # yazım yanlışı: ham Python iletisi yerine hangi ifade olduğu yazılır
+            raise SystemExit(f"HATA  “{ifade}” hesaplanamadı ({type(e).__name__}: {e}); kullanılabilen adlar: soru-yazimi.md, \"Her bilgi bir şeye bağlanır\"") from None
+    return hesapla
 
 
 def bos_hesap(ifade):
     """Hiçbir işlem yapmayan ve hiçbir veriye bakmayan ifade: "1 == 1", "True", "6 not in (6,)", "18 < 19". Her zaman aynı sonucu
     verir, yani yazdığı bilgiyi denetlemez."""
-    arac = {"yakin", "abs", "sum", "round", "min", "max", "True", "False"}
-    return not any(isinstance(x, ast.BinOp) or isinstance(x, ast.Name) and x.id not in arac for x in ast.walk(ast.parse(ifade.strip(), mode="eval")))
+    arac = {"yakin", "abs", "sum", "round", "min", "max", "all", "any", "range", "True", "False"}
+    try:
+        dugum = list(ast.walk(ast.parse(ifade.strip(), mode="eval")))
+    except SyntaxError:
+        return False                          # hesap_makinesi ifadeyi iletiyle geri çevirir
+    arac |= {n.id for c in dugum if isinstance(c, ast.comprehension) for n in ast.walk(c.target) if isinstance(n, ast.Name)}      # döngünün kendi değişkeni veri değildir
+    return not any(isinstance(x, ast.BinOp) or isinstance(x, ast.Name) and x.id not in arac for x in dugum)
 
 
 def bilgi_denetle(ad, x, olur, h, kontrol, html=None):
@@ -489,6 +501,8 @@ def bilgi_denetle(ad, x, olur, h, kontrol, html=None):
             return kontrol(f"{ad}: “{x['hesap']}” hiçbir şey hesaplamıyor; veriden hesapla ya da \"dayanak\": [sayfa, \"söz\"] yaz", False)
         return kontrol(f"{ad} · {x['hesap']}", bool(olur(h(x["hesap"]))))
     if x.get("dayanak"):
+        if callable(html):                    # soru bankası: sözü konu anlatımı kitabında arayan işlev
+            return html(ad, x["dayanak"], kontrol)
         no, soz = x["dayanak"]
         s, var = SD.ad(html, no), html is None or len(soz) >= 8 and SD.geciyor(html, no, soz)
         print(f"ELLE  {ad} ← {s} “{soz}”")

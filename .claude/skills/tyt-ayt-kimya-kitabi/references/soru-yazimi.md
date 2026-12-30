@@ -15,6 +15,7 @@ Talim, mini sınav, durak testi, bağlam testi, sarmal test ve deneme için geç
 | `yasak` | Program "hesaplamaya girilmez" diyor (gaz yasaları, ideal gaz, Faraday). Tablo ve grafikten orantı kurulur |
 | `-` | Sözel konu |
 
+- `nitel` ve `yasak` durakta da kart birkaç "işlemli" soru ister. Orada işlem oran kurmaktır, bağıntıda sayı yerine koyma değildir: "Sıcaklığı değişmeyen gazın hacmi 3 L'den 1 L'ye iniyor. Basınç kaç katına çıkar?", "Tabloya göre iki sıvının kaynama noktaları arasında kaç derece fark vardır?"
 - Kartta "ön bilgi sayılan" yazan bilgi soruda kullanılır, ama soru **yalnız** onu ölçmez.
 - ✓ Programdan çıkmış bilgi (kuantum sayıları, molalite, Nernst, Hess, tampon, amfoter …) ancak testin tek `"ek"` sorusunda geçer. Bu soru, bugünkü sınavda çıkmış olduğu için konur.
 - Molar hacim (22,4 L) yeni programda geçmez; "normal şartlar" yalnız anahtar kavram olarak anılır. Gaz hesabına da girilmez.
@@ -63,7 +64,8 @@ Her yanlış şık gerçek bir öğrenci hatasından doğar. Nedeni `"neden"` al
 
 - ✓ Yanlış şıkkın sayısı o hatanın hesabından çıkar (`"hesap"`). Verilen sayılar öyle seçilir ki her yanılgı da düzgün bir sayı versin; doğru cevap yuvarlak, ötekiler küsuratlıysa öğrenci işlem yapmadan bulur.
 - ✓ Öncüllü soruda neden, o şıkta yanlış değerlendirilen **bütün** yargıları anar: "I yanlış, II doğru: …". Hepsi tek yanılgıdan doğuyorsa `"sanki": ["yanılgıyla I'in hesabı", …]` yazılır; betik o hesabın tam bu şıkka vardığını denetler.
-- İşlem yapmadan elenen şık boştur: 22 g'lık karışımda "32 g oksijen" olamaz. Öncül de öyledir: "1 L kanda 1 molden az glikoz vardır" hesapsız görülür, hiçbir şey ölçmez.
+- İşlem yapmadan elenen şık boştur: 22 g'lık karışımda "32 g oksijen" olamaz. Cevabın yeri kabaca belliyse uzaktaki şıklar da boştur: karışımın ortalama mol kütlesi iki maddeninkinin arasındadır, dışında kalan sayı hesapsız elenir. Öncül de öyledir: "1 L kanda 1 molden az glikoz vardır" hesapsız görülür, hiçbir şey ölçmez.
+- **Yanlış yol doğru şıkka varmasın.** Soruyu bir de yanlış çöz: verilenleri topla, birbirine böl, düz ortalama al, tablodaki başka satırla orantı kur. Biri doğru şıkkı ya da ona çok yakın bir sayıyı veriyorsa sayıları değiştir. Yirmi soruluk denemede dört kez çıktı: birinde 90 + 180 tam cevaptı, birinde kütleyi ortalama bir mol kütlesine bölmek (630 ÷ 64,3) cevabın kendisini, 9,8'i verdi. Sonucu bir **aralık** olan soruda (oranı belli olmayan karışım) "hangisi olabilir?" diye sor: bir şık aralığın içinde, ötekiler tam uçlarında ve dışında olsun, içerideki sayıyı hiçbir kestirme vermesin. "Hangisi kesinlikle doğrudur?" diye sorma; tek değer yazan şıklar hesapsız elenir. Betik bunu aramaz; bağımsız çözen dener.
 - `"celdirici"`, en çok seçileceğini düşündüğün yanlış şıktır; soru bankasında nedeni çözümün altına basılır.
 
 ## Bağlamlı soru
@@ -76,7 +78,8 @@ MEB'in 2028 için yayımladığı soru yazım kılavuzunun (Mart 2026) istediği
 - Bilgi bağlama yazılır, soru cümlesi yalnız sorar. "Sizce", "hangisi daha önemlidir" gibi kişiye göre değişen söz yoktur.
 - Olay öğrencinin görebileceği, herkese tanıdık bir olaydır; bir kesimin bildiği özel alan (borsa, pahalı spor) seçilmez. Kimseyi küçük düşürmez, marka anmaz.
 - Metindeki söz şıkta aynen geçmez; öğrenci eşleştirerek bulur.
-- Sayılar gerçeğe uyar: kan şekeri, maden suyu etiketi, egzoz salımı kaynaktan doğrulanır. Doğrulanamayan değer kullanılmaz.
+- Sayılar gerçeğe uyar: kan şekeri, maden suyu etiketi, egzoz salımı kaynaktan doğrulanır. Birim de öyle: kan şekeri mg/dL ya da mmol/L ile verilir. Doğrulanamayan değer kullanılmaz.
+- Soru, bağlamda anlatılanla çelişmez. Bağlamda kişi kahvaltı ettiyse "kahvaltı etmeden ölçülürse" denmez; olmamış bir durum sorulacaksa açıkça "… içtiği varsayılıyor" diye kurulur.
 - Bağlam ve bütün soruları aynı sayfadadır (yerleşim kendiliğinden yapar).
 
 ## Çözüm metni
@@ -102,8 +105,8 @@ Json dosyalarındaki bütün metinlerde geçer:
 
 ## Her bilgi bir şeye bağlanır
 
-- **Sayı → `"hesap"`:** Python ifadesi. `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
-- **Söz → `"dayanak"`:** hesaplanamayan bilgide, konu anlatımında aynen geçen ve bilginin **doğrusunu** söyleyen bir söz. Konu anlatımında `[2, "Çok olan çözücü"]` (2, sayfanın kimliği), soru bankasında yalnız söz: `"Çok olan çözücü"` (sayfası plandan bulunur). Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
+- **Sayı → `"hesap"`:** Python ifadesi. `NA`, `M["Fe"]`, `mk("CO2")` (mol kütlesi), `atom("CO2")` (atom sayısı), `formul("CO2")["O"]`, `yakin(a, b)`; periyodik tablo için `Z("Fe")`, `periyot("Fe")`, `grup("Fe")` (1–18), `grupAB("Fe")` ("8B"), `sinif("Si")` ("yarı metal"); "hangisi olabilir?" sorusunda her şık aralıkta mı diye sınanır: `0 < 320.5 - 5*64 < 5`; "her zaman doğru" denen yargıda bütün olasılıklar denenir: `all(320 < 64*b + 65*(5-b) < 325 for b in (0.1, 1, 2, 3, 4, 4.9))`; 3B sayfasında `say("hid-na", "O")` resimdeki atomları sayar.
+- **Söz → `"dayanak"`:** hesaplanamayan bilgide, konu anlatımında aynen geçen ve bilginin **doğrusunu** söyleyen bir söz. Konu anlatımında `[2, "Çok olan çözücü"]` (2, sayfanın kimliği), soru bankasında yalnız söz: `"Çok olan çözücü"` (betik o ünitede arar, sayfasını kendisi yazar). Konu anlatımının ünitesi daha yazılmadıysa söz oraya girecek cümledir: doğru, tam ve tek başına anlaşılır yaz. Denetim bunları `ELLE` diye listeler; sözün bilgiyi gerçekten kanıtladığını danışman ajan denetler.
 - ✓ `"1 == 1"`, `"True"` gibi hiçbir şey hesaplamayan ifade hatadır.
 - ✓ `"taslak": true` duran dosya örnek sorudur. Soruların bitince bu satırı sil; tek bir ÖRNEK sözü kalsa da hata verir.
 
@@ -126,7 +129,13 @@ Denemelerde çıkan, betiğin göremediği kusurlar:
 ## Doğrulama
 
 1. **Betik:** `nushalar.sh`. Cevabı hesaplar, öteki dört şıkkın yanlışlığını, nedenleri, sırayı ve işlemleri denetler. İki doğru şık en sık görülen hatadır.
-2. **Bağımsız çözüm:** soruları anahtarı görmeyen bir danışman ajana (`opus-danisman`) çözdür; cevap dizisini ve yalnız sorunlu maddeleri iste. İki anlama gelen kökü, işlem yapmadan elenen şıkkı ve eksik notu betik göremez. Soru bankasında cevapsız metni `python3 …/yerel-ortak/soru_bankasi.py <ünite> 9.4` verir.
+2. **Bağımsız çözüm:** soruları anahtarı görmeyen bir danışman ajana (`opus-danisman`) çözdür. Soru bankasında cevapsız metni `python3 …/yerel-ortak/soru_bankasi.py <ünite> 9.4` verir. Seviye tablosunu da ver ve şunları iste, yalnız sorunlu maddeleri yazsın:
+   - cevap dizisi, her soruda tek doğru şık;
+   - iki anlama gelen söz, yazılmamış kabul, bağlamla çelişen soru;
+   - işlem yapmadan elenen şık;
+   - yanlış yolla doğru sayıya varma (sayıları kodla denesin: toplam, oran, düz ortalama);
+   - seviye: Usta denen soru gerçekten birbirine bağlı iki adım istiyor mu;
+   - günlük değerlerin ve birimlerin gerçeğe uyması, zorlama Türkçe.
 3. **Kaynak:** kimyasal gerçekleri (yük, değerlik, kaynama noktası, günlük değerler) kaynaktan doğrula. Emin olunmayan değer kullanılmaz.
 4. **Tek veri:** öğretmen nüshasındaki işaret, anahtar ve çözüm aynı json'dan çıkar; elle ikinci kez yazılmaz.
 

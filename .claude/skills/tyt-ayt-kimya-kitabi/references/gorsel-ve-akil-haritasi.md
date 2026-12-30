@@ -5,7 +5,7 @@
 1. Konunun ana başlıklarını dal yap (5–7 dal).
 2. Her dala öğrencinin sınavda kullanacağı 2–5 bilgi koy: tanım, bağıntı, karşılaştırma, örnek.
 3. "Sınavda dikkat" kutusuna en çok karıştırılan 2–3 noktayı yaz.
-4. Boşlukları seç: hatırlanması gereken sözcük ya da sayı `[[...]]` içine girer. Düğüm başına en fazla bir boşluk; her şey boş olursa harita ipucu vermez. Bir boşluğun cevabı aynı haritada başka yerde açıkça yazılı olmasın.
+4. Boşlukları seç: hatırlanması gereken sözcük ya da sayı `[[...]]` içine girer. Düğüm başına en fazla bir boşluk; her şey boş olursa harita ipucu vermez. Boş bıraktığın sayı ya da bağıntı (`6,02·10^{23}`, `m / M`) haritanın başka yerinde açık yazmasın; betik yazanı bildirir. Genel sözcük (proton, mol) başka düğümde geçebilir.
 5. Doğrula: sayıları kodla hesapla, terimlerin konu anlatımında geçtiğini `grep` ile denetle. Özet, anlatılmayan bilgi içermez.
 
 ## JSON alanları

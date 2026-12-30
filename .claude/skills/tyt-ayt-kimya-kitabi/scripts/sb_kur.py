@@ -236,10 +236,10 @@ def son_verisi(sinav):
 
 
 def harita(v):
-    """Başlangıç haritası: her durak bir dal. En az dört dal gerekir (akil_haritasi.py)."""
+    """Başlangıç haritası: her durak bir dal, en az beş dal (iyi haritada 5–7 dal bulunur; betik 4–8 dalı çizer)."""
     dal = [{"ad": d["ad"], "dugumler": [{"ad": "ÖRNEK anahtar söz", "not": "tek düşünce, [[boş kalacak]] söz"}, {"ad": "ÖRNEK bağıntı", "not": "formül ya da kısa kural"}]} for d in v["duraklar"]][:8]
     for ek in ("Formüller", "Birimler", "Sık yapılan yanlış"):
-        if len(dal) < 4:
+        if len(dal) < 5:
             dal.append({"ad": ek, "dugumler": [{"ad": "ÖRNEK anahtar söz", "not": "tek düşünce"}]})
     return {"ust": f"{v['sinav']} Kimya · Konu özeti", "baslik": v["ad"], "merkez": {"ad": v["ad"].split(":")[0].replace("i", "İ").upper(), "alt": "ÖRNEK kısa tanım"}, "dallar": dal}
 

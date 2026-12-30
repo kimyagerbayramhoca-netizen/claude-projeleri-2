@@ -22,6 +22,7 @@ from cizim import katla as KC
 from cizim.temel import f
 
 SIYAH, GRI, AG = "#1B1D26", "#586874", "#D5DEE2"
+DOLU = "var(--obs)"              # ok ucu ve nokta: siyah beyaz nüsha #rrggbb yazılmış dolguları açık griye çevirir, bunlar koyu kalmalı
 VURGU, ACIK = "var(--sb-k)", "var(--sb-a)"
 YAZI = 2.95                      # eksen yazısı (mm): 8,4 punto
 
@@ -59,7 +60,7 @@ def _yumusak(p):
 def _ok(x, y, yon):
     """Eksen ucundaki ok başı."""
     d = f"M{f(x, 2)} {f(y, 2)} l-2.4 -1 v2 Z" if yon == "x" else f"M{f(x, 2)} {f(y, 2)} l-1 2.4 h2 Z"
-    return f'<path d="{d}" fill="{SIYAH}"/>'
+    return f'<path d="{d}" fill="{DOLU}"/>'
 
 
 def _svg(en, boy, ic, v):
@@ -142,7 +143,7 @@ def _egri(v):
             o.append(_yaz(e["ad"], x, y, "sol" if e.get("ad_yer") else "sag", 3.3, renk, "nunito9"))
     for n in v.get("noktalar", []):
         x, y = X(n[0]), Y(n[1])
-        o.append(f'<circle cx="{f(x, 2)}" cy="{f(y, 2)}" r="1.05" fill="{SIYAH}"/>')
+        o.append(f'<circle cx="{f(x, 2)}" cy="{f(y, 2)}" r="1.05" fill="{DOLU}"/>')
         if len(n) > 2:
             sol_yan = _egim(v["egriler"], n[0], n[1]) > 0
             o.append(_yaz(n[2], x - 1.3 if sol_yan else x + 1.3, y - 1.3, "sag" if sol_yan else "sol", font="nunito9"))

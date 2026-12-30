@@ -1,5 +1,7 @@
 # Betiklerin son deneme sonuçları
 
+Hangi betik neyle denendi, ne çıktı, ne denenmedi. En yenisi: [Soru bankası hattı ve plan](#soru-bankası-hattı-ve-plan-30-aralık-2026). Aşağıdaki ilk bölümler baskı betiklerinin denemesidir.
+
 29 Aralık 2026 tarihinde, 26 sayfalık gerçek bir ünitenin taşmalı PDF’i, örnek kapak ve örnek akıl haritasıyla denendi. Bu dosya deneme çıktısından üretildi.
 
 | Sonuç | Deneme |
@@ -180,3 +182,41 @@ Denemede çıkan ve düzeltilen eksikler:
 | 11 ünitenin bütün balonlarında ok ucu uçlu ve uçsuz görüntüyle karşılaştırıldı | Harfe değen balon kalmadı |
 
 **Denenmedi:** kâğıtta gözlük, kesme ve katlama; çarkın çatal çiviyle birleşmesi; AYT'de gerçek içerik.
+
+## Soru bankası hattı ve plan (30 Aralık 2026)
+
+Gerçek sorularla TYT 9 (Mol Kavramı) denendi: Test 9.4'ün on iki sorusu, bağlam testinin sekiz sorusu, hatırlatma haritası. Bütün kitabın hacmi örnek sorularla denendi. Sorular ve sayfalar depoda değil.
+
+| Deneme | Sonuç |
+|---|---|
+| Plan denetimi (`plan.py --denetle`): 93 öğrenme çıktısı, 101 durak, 180 çıkmış soru, dört kitabın sayfaları | Temiz: 121 soru tam, 54 kısmen karşılık buldu, 5'inin konusu programda yok |
+| Bütün soru bankaları örnek sorularla: TYT 14, AYT 12 ünite, iki sınavın denemeleri ve kitap sonu | Hepsi temiz; ünitelerde TYT 14 246, AYT 11 935 denetim. 26 ünite dört koldan 15 saniyede kuruldu |
+| TYT 9, gerçek sorular | 378 denetim; yalnız örnek duran beş test beklenen hatayı veriyor. Taşma yok, yerleşim temiz |
+| Dört nüsha (`nushalar.sh`), ünite ve kitap sonu | Temiz: Type 3 yok, CMYK ön kontrol 0 hata |
+| Çözüm sayfasının hacmi | Çözüm başına ortalama 23,4 mm; bir sayfaya 33 çözüm sığıyor, plan 30 sayıyor |
+| Radar kutusu yeni kodlarla (durak, ünite, birden çok durak, köprü, AYT), renkli ve siyah beyaz | Dokuz kutu doğru |
+| Danışman ajan yirmi soruyu anahtarı görmeden çözdü | Yirmi cevap da aynı. On yedi maddelik eleştirisi işlendi; değişen sorular dört turda yeniden çözdürüldü (4, 3, 1 ve 1 soru), hepsi aynı. Yanlış yoldan doğru şıkka varan dört soru ve şıkları hesapsız elenen "kesinlikle" sorusu böyle bulundu |
+| Göz kontrolü (yardımcı ajan, 16 sayfa: öğrenci, öğretmen, siyah beyaz, anahtar, çözüm) | Anahtar, işaretler ve çözümler aynı 20 harf. Üç küçük kusur bulundu, düzeltildi (aşağıdaki tablo) |
+| Skill'i ilk kez gören yardımcı ajan yalnız belgeyi izleyerek TYT 11'i açtı, bir durak testi (on iki soru) yazdı | Test ilk denetimden hatasız geçti; on üç yerde takıldı, on üçü de kodda ya da belgede giderildi. O sorular danışmana gösterilmedi, kullanılmaz |
+| Dayanak araması: konu anlatımı yokken ve yapay bir sayfayla varken | Yokken kaç sözün aranamadığını yazar; varken sayfada duran söz geçer, olmayan söz hata verir |
+| Yön sözü denetimi ("yukarıdaki tablo", "aşağıdaki grafik") | 16 örnekte doğru; gerçek ve örnek sorularda yanlış alarm yok |
+| Konu anlatımı iskeleti plan sırasında: TYT 9 (hazır ünitenin kopyası) ve TYT 7 (boş iskelet) | TYT 9 iki kez, ikincisi yalnız belge izlenerek kuruldu: 18 sayfa, 142–159, Talim'ler sağda; taşma yok, yerleşim temiz. TYT 7: 23 sayfa, temiz |
+| Değişen modüllerle 9/03, 10/02 ve TYT Mol Kavramı yeniden kuruldu | Denetimleri doğru, sayfalar eskisiyle aynı; tek fark TYT'de "22 400" sayısının artık satır sonunda bölünmemesi |
+
+Denemede çıkan ve düzeltilen eksikler:
+
+| Eksik | Çözüm |
+|---|---|
+| "10 800 ÷ 50 = 216" gibi binlik boşluklu sayı "800 ÷ 50" okunuyor, doğru işlem hata veriyordu | Boşluk hesaptan önce silinir, sayfada bölünmez boşluk olarak basılır |
+| Soru bankasındaki sözlü bilginin dayanağı hiç aranmıyordu | Konu anlatımının o ünitesinde aranır; ünite yoksa bu açıkça yazılır |
+| Yüzlerce satırlık günlükte hangi testin bittiği belli değildi | Sonda `TESTLER` satırı: her test için temiz, ÖRNEK ya da hata sayısı |
+| Kök "yukarıdaki tablo" derken tablo aşağıda basılabiliyordu | Yön sözü görselin yerine uymazsa hata |
+| Örnek hatırlatma haritası dört dalla geliyordu, kural en az beş | Örnek harita beş dallı |
+| Boş haritada silinen cevap başka kutuda açıkça yazabiliyordu | Sayı ve bağıntılar aranır, kurucu `UYARI` yazar |
+| Programın hesap istemediği durakta "işlemli soru" ne demek, belli değildi | Durak kartı ve `soru-yazimi.md` yazar: orantı, iki değerin farkı ya da katı, birim çevirme |
+| Dört soruda yanlış yol doğru şıkka varıyordu | Sorular değişti, kural yazıldı. Betikle arama denendi, bırakıldı: çok adımlı on sorunun dördünde yanlış alarm verdi. Bağımsız çözen dener |
+| "Her zaman doğru" denen yargıda bütün olasılıklar hesaplanamıyor, `"hesap"` içindeki yazım yanlışı ham Python iletisiyle duruyordu | `all`, `any`, `range` eklendi; ileti hangi ifadenin hesaplanamadığını yazar |
+| Siyah beyaz nüshada grafiğin ok uçları solgundu | Ok ucu ve nokta koyu kalır |
+| Açılışta sıra numaraları birbirine değiyor, "1 ay" satır sonunda bölünüyordu | Satır arası açıldı, sayı birimiyle birlikte |
+
+**Denenmedi:** kâğıtta baskı; bağımsız PDF/X-4 doğrulayıcısı; gerçek sorularla sarmal test ve deneme; AYT'de gerçek içerik; konu anlatımının iki yeni sayfası (açılışın sağı, bağlam örneği) ve gerçek konu anlatımı sayfasında dayanak araması. Son üçü örnek ünitede (Mol Kavramı) denenecek.

@@ -37,13 +37,13 @@ bash $S/scripts/nushalar.sh $U <hedef klasör>      # 7. teslimden önce: dört 
 
 **4. Önce on iki satırlık plan yap, sonra yaz.** Her soru için: seviye · öğrenme çıktısı · düz mü öncüllü mü · işlemli mi · hangi yanılgıyı yakalıyor · doğru harf. Karışım, harf dengesi ve konu çeşitliliği burada kurulur; sonradan düzeltmek soruyu yeniden yazmaktır. ÖRNEK sorular gerçek yapıdadır: birini kopyalayıp doldurmak en kısa yoldur. Test bitince dosyadaki `"taslak": true` satırını sil.
 
-**5. Denetle.** Yazılmamış testler için `sorular hâlâ ÖRNEK` satırı beklenir; başka `HATA` kalmaz. `ELLE` satırları hesaplanamayan sözlü bilgilerdir.
+**5. Denetle.** Çıktının `testler` satırı her testin durumunu yazar: `Test 9.3 ÖRNEK · Test 9.4 temiz · Bağlam 9 2 HATA`. Yazdığın test "temiz" ise o iş tamamdır; yazmadıkların için `sorular hâlâ ÖRNEK` satırı ve "düzeltilecek kusur var" sonucu beklenir. Bütün satırlar `günlükler:` diye verilen klasördeki `dogrula.log` içindedir. `ELLE` satırları hesaplanamayan sözlü bilgilerdir.
 
-**6. Bağımsız çözüm.** `sorular.txt` dosyasını ve sayfaların görüntüsünü (`$U/onizleme/`) cevabı görmeyen bir danışman ajana (`opus-danisman`) ver. İste: cevap dizisi, her sorunun tek doğrusu var mı, iki anlama gelen söz, işlem yapmadan elenen şık, gerçeğe aykırı sayı, zorlama Türkçe. Json dosyalarını açmamasını söyle. Cevabı seninkinden farklı çıkan soruda önce soruyu sorgula, ajanı değil.
+**6. Bağımsız çözüm.** `sorular.txt` dosyasını ve sayfaların görüntüsünü (`$U/onizleme/`) cevabı görmeyen bir danışman ajana (`opus-danisman`) ver; json dosyalarını açmamasını söyle. Ne isteneceği `soru-yazimi.md` "Doğrulama" bölümünde yazar. Cevabı seninkinden farklı çıkan soruda önce soruyu sorgula, ajanı değil.
 
-**7. Göz.** `$U/onizleme/s09.png`, ünitenin 9. sayfasıdır (TYT 9'da kitabın 140. sayfası, Test 9.4). Sayfaları 900 piksele küçültüp bir yardımcı ajana baktır (en çok 15 satır rapor). Betik yazının taştığını görür, sayfanın çirkin durduğunu görmez.
+**7. Göz.** Resimler `$U/onizleme/sNN.png`. NN = kitaptaki sayfa − ünitenin ilk sayfası + 1: TYT 9 kitapta 132'de başlar, Test 9.4 140. sayfadadır, resmi `s09.png` (140 − 132 + 1). Sayfaları 900 piksele küçültüp bir yardımcı ajana baktır (en çok 15 satır rapor). Betik yazının taştığını görür, sayfanın çirkin durduğunu görmez.
 
-Sıra: durak testleri → bağlam testi → sarmal → harita → açılış sayfasına bakış. Harita: konu anlatımının haritası (`uretec/harita.json`) ünite açılırken kendiliğinden kopyalanır; o henüz yoksa burada yaz, konu anlatımı onu kullansın.
+Sıra: durak testleri → bağlam testi → sarmal → harita → açılış sayfasına bakış. Açılıştaki **hatırlatma haritası** ünitenin akıl haritasıdır ve dolu basılır; `akil_haritasi.py` ayrıca çalıştırılmaz. Konu anlatımının `uretec/harita.json` dosyası varsa ünite açılırken kendiliğinden kopyalanır. Yoksa dosya ÖRNEK gelir: üstüne yaz (5–7 dal, kurallar `gorsel-ve-akil-haritasi.md`), sonra konu anlatımı da onu kullansın.
 
 ## Soru dosyası
 
@@ -86,6 +86,7 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 | `tablo` | `{"bas": ["Tartım", "Kütle (g)"], "satir": [["Boş", "120"], ["Dolu", "210"]], "not": "…"}` |
 | `grafik` | Veriden çizilir: `{"tur": "egri" ya da "sutun", …}`; alanlar `kitap-eki/cizge.py` başında. Eksende sayı varsa başlangıca "0" kendiliğinden yazılır |
 | `resim` | `<svg …>` ya da şablondaki gibi bir çizim çağrısı |
+| `dayanak` | Yargıda ya da sözlü şıkta, hesaplanamayan bilgi için: konu anlatımından **düz söz** (`"dayanak": "buharlaşma her sıcaklıkta olur"`). Sayfa yazılmaz, betik bulur |
 | `soru` | Bilgi ve soru cümlesi; son soru cümlesi kendiliğinden kalın basılır |
 | `yargilar`, `son` | Öncüllü soru. `son` yazılmazsa "yargılarından hangileri doğrudur?" |
 | `sabit` | Sorunun sonunda ayraçta yazar. Üs burada `10<sup>23</sup>` diye yazılır |
@@ -96,7 +97,9 @@ Sıra: durak testleri → bağlam testi → sarmal → harita → açılış say
 | `cozum` | Çözüm sayfasındaki metin; yargılıda her yargı "(I doğru)" diye söylenir |
 | `ek` | Programdan çıkmış bilgi soruluyorsa adı; testte en çok bir soru, yanında "ek" yazar |
 
-`hesap`, `sanki`, `dayanak` ve kısa yazım: `soru-yazimi.md`. Alanların tam listesi modülün başında: `sed -n 1,43p $S/kitap-eki/soru_bankasi.py`.
+**Görselin yeri.** Tablo, grafik ve resim metnin altına basılır; soru cümlesi görselden sonra gelir. `metin` yoksa ya da soru yargılıysa görsel `soru`nun altında durur. Bu yüzden soruda "tabloda", "grafikte", "tabloya göre" yaz; "yukarıdaki", "aşağıdaki" deme. Yanlış yön sözünü betik yakalar.
+
+`hesap`, `sanki`, `dayanak` ve kısa yazım: `soru-yazimi.md`. Alanların tam listesi modülün başında: `sed -n 1,45p $S/kitap-eki/soru_bankasi.py`.
 
 ## Bağlam, sarmal, deneme
 
@@ -138,6 +141,9 @@ Sarmalda ve denemede sorunun durağı testin altındaki tabloda yazar, yanında 
 | `sorunun cevabı (270) başka bir sorunun metninde yazmıyor [3]` | 3. sorudaki o sayıyı değiştir |
 | `hiçbir sorunun cevabı başka bir sorunun metninde yazmıyor 12. sorunun cevabı (…) 7. soruda` | İki sorudan birinin sayısını değiştir |
 | `atom kütlesi g/mol ile sorulmuyor` | "X'in mol kütlesi kaç g/mol" diye sor |
+| `“yukarıdaki tabloda” diyor ama görsel aşağıda basılıyor` | Yön sözünü sil, "tabloda" yaz |
+| `dayanak sözü konu anlatımının 9. ünitesinde YOK` | Sözü o ünitenin sayfasından aynen al; orada yoksa soru anlatılmayan bir bilgiyi soruyordur |
+| `BİLGİ … ünitesi daha yazılmadı, 20 dayanak sözü aranamadı` | Kusur değildir. Bu sözler konu anlatımına girecek cümlelerdir; doğruluğunu danışmana kaynakla denetlet. Ünite yazılınca `nushalar.sh`'yi yinele, betik sözleri gerçekten arar |
 | `BİLGİ … Usta sorunun çözümünde tek işlem var` | Seviyeyi düşür ya da bir adım daha iste |
 | `BİLGİ … sütun yarı boş` | Kusur değildir. İstersen bir soruya tablo ya da grafik ekle |
 | `BİLGİ … doğru şık ötekilerden belirgin uzun` | Şıkları eşitle; uzunluk ipucu olur |

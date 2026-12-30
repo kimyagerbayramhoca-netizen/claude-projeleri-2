@@ -435,6 +435,24 @@ def haritala(o, v, W, H, basliksiz, bosluklu, klasor):
     return svg, f'{n} dal · {sum(len(d["dugumler"]) for d in dallar)} düğüm · yazı {10.4 * s:.1f} pt (en küçük {min(9.3 * s, 8.2):.1f})'
 
 
+def acik_cevaplar(v):
+    """Boş haritada cevabı başka yerde açık yazan boşluklar. Yalnız sayı ve bağıntıya bakar (6,02·10^{23}, m / M);
+    genel sözcükler (proton, mol) haritada zaten geçer, onlar sayılmaz."""
+    yazi = []
+
+    def gez(x):
+        if isinstance(x, str):
+            yazi.append(x)
+        for a in x.values() if isinstance(x, dict) else x if isinstance(x, list) else ():
+            gez(a)
+    gez(v)
+    duz = lambda t: re.sub(r'\s*([/·=×+−])\s*', r'\1', re.sub(r'[{}]', '', t.replace('~', ' ')))
+    acik = [duz(re.sub(r'\[\[.+?\]\]', '\u25a1', t)) for t in yazi]
+    cevap = dict.fromkeys(m for t in yazi for m in re.findall(r'\[\[(.+?)\]\]', t))
+    return [m for m in cevap if len(duz(m)) > 2 and re.search(r'[\d/·=×]', m)
+            and any(re.search(rf'(?<![\w,.]){re.escape(duz(m))}(?![\w])', t) for t in acik)]
+
+
 # ---------------------------------------------------------------- tarayıcı: gerçek ölçüyle denetim, PDF, önizleme
 JS = r'''
 const {chromium}=require('playwright');const [,,html,pdf,png,en,boy]=process.argv;
@@ -523,6 +541,8 @@ def main():
     print(('KALDI' if hatalar else 'GEÇTİ') + f' · {bilgi} · sorun: {len(hatalar)}')
     for h in hatalar[:15]:
         print('  -', h)
+    if a.bosluklu and acik_cevaplar(v):
+        print('BİLGİ · cevabı haritanın başka yerinde açık yazan boşluk: ' + ', '.join(acik_cevaplar(v)) + ' (o yazıyı kaldır ya da başka sözü boş bırak)')
     return 2 if hatalar else 0
 
 

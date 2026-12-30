@@ -2,7 +2,7 @@
 
 Kullanıcı 29 Aralık 2026'da altı öneriden ilk beşini **bütün kitaplar** için seçti, sonra "skille bunları ekle" dedi. Karekodlu video istenmedi; yeniden önerme.
 
-İçindekiler: [Talim](#1-talim) · [3B sayfası](#2-3b-sayfası) · [Çark](#3-çark) · [Sınav Radarı](#4-sınav-radarı-çıkmış-soru-sayımı) · [Mini sınav](#5-mini-sınav) · [Harita sayfaları](#6-harita-sayfaları) · [Hazır ünitelerde ne eklenir](#hazır-ünitelerde-ne-eklenir)
+İçindekiler: [Talim](#1-talim) · [3B sayfası](#2-3b-sayfası) · [Çark](#3-çark) · [Sınav Radarı](#4-sınav-radarı-çıkmış-soru-sayımı) · [Mini sınav](#5-mini-sınav) · [Harita sayfaları](#6-harita-sayfaları) · [Hazır ünitelerde ne eklenir](#hazır-ünitelerde-ne-eklenir-9-ve-10-sınıf)
 
 | # | Ek | Nerede | Sayfa | Modül | Soruların ve yazıların dosyası | Yer tutucu |
 |---|---|---|---|---|---|---|
@@ -52,7 +52,8 @@ Dört sayfalık durakta (sık çıkan ya da yeni konu) üç sayfa anlatım ve ö
 
 | Ünite | Düzen | Cevaplar |
 |---|---|---|
-| Yeni yazılanlar (TYT, AYT, 9/06–9/10) | Sol anlatım, sağ tam sayfa (`talim`) | Köşe. Arkadaki sol sayfanın sol alt 64 × 64 mm'si boş bırakılır (`talim-kose`). `ek_kur.py` `"ters"` ile kurar; köşeye çevrilişi `uniteye-ekleme.md` içinde |
+| TYT, AYT | Son sağ sayfa tam sayfa (`talim`); öncesi anlatım | Köşe. Arkadaki sol sayfanın sol alt 64 × 64 mm'si boş bırakılır (`talim-kose`). `ek_kur.py` önce `"ters"` ile kurar; köşeye çevrilişi `uniteye-ekleme.md` içinde |
+| Yeni yazılacak 9/06–9/10 | Sol anlatım, sağ tam sayfa (`talim`) | Köşe. `ek_kur.py` önce `"ters"` ile kurar; köşeye çevrilişi `uniteye-ekleme.md` içinde |
 | Tek sayfalık duraklar (9/03 dışındaki 10 hazır ünite) | Durak sol sayfaya geçer, talim karşısına girer; ünite durak sayısı kadar uzar | `"cevap": "ters"` (aynı sayfada ters yazılı kutu). Arkadaki sayfanın sol altındaki kart kaldırılabiliyorsa köşe |
 | 9/03 (sağ sayfaları dolu) | Yarım sayfa (`talim-basamak`): 6 soru, 30 akçe; "Kendini dene" ve "Hızlı görev" yerine | Köşe zaten var: tek cevap yerine liste (`talim-kose`) |
 
@@ -127,7 +128,7 @@ Yazarken (✓ = betik denetler):
 - ✓ Beş şık, tek doğru. Her yanlış şıkkın hesabı ve nedeni var, sayılar küçükten büyüğe.
 - ✓ Cevap harfleri dengeli: bir harf TYT'de en çok 3, üst üste en çok 2 kez.
 - ✓ Yargılı soru sayısı gerçek orana yakın: TYT'de 7 soruda 2–3 (betik 1–4'e izin verir).
-- ✓ Normal şartlarda gaz hacmi soran soruda "gaz ideal kabul edilecektir" notu var; 22,4 L sorunun içinde verilmez ve başka bir soru onu ele vermez.
+- ✓ Normal şartlarda gaz hacmi yalnız 9 ve 10. sınıfta sorulur (molar hacim yeni programda yok, TYT ve AYT'de sorulmaz). O soruda "gaz ideal kabul edilecektir" notu var; 22,4 L sorunun içinde verilmez ve başka bir soru onu ele vermez.
 - ✓ Kısaltma açılır: "Avogadro sayısı = 6,02·10^23".
 - ✓ `"kod"` kitabın sınavına uyar: TYT ve AYT kitabında planın ünitesi (`"T9"`, `"A6"`), 9 ve 10. sınıfta eski program kodudur (`"10.1"`; gaz yasaları 11.2'dir, kutu AYT'yi sayar).
 - ✓ Yargılı şıklar hep aynı sırada: önce tekler, sonra ikililer (I ve II, I ve III, II ve III), sonra üçü.
@@ -142,6 +143,7 @@ Konu özeti akıl haritasıdır. Öğrenci önce boşunu kapalı kitapla dolduru
 
 - İkisi de `uretec/harita.json` dosyasından çizilir: `{{harita|bos}}`, `{{harita|dolu}}`; en ve boy verilebilir (`{{harita|dolu|186|140}}`, mm). Kutusu `<div class="harita-kutu">…</div>`.
 - Soru bankasındaki aynı ünite bu haritayı açılışında hatırlatma haritası olarak kullanır; `sb_kur.py` dosyayı kendisi kopyalar. Bir haritayı iki kez yazma.
+- Boş haritada bir boşluğun cevabı başka yerde açık yazıyorsa kurucu `UYARI` verir (yalnız sayı ve bağıntılarda).
 - Yazım kuralları ve json biçimi: `gorsel-ve-akil-haritasi.md`.
 
 ## Hazır ünitelerde ne eklenir (9 ve 10. sınıf)

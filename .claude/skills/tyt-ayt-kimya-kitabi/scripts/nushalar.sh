@@ -40,9 +40,11 @@ if [ -n "$HEDEF" ]; then
 fi
 bak "hesaplar: $(grep -c '^OK' "$G/dogrula.log") denetim doğru" dogrula "SONUÇ: hepsi doğru"
 grep -q "kutu taşması \[kose-ic" "$G/ogrenci.log" && echo "         (kose-ic: ters yazılı neden kutusu dolu; nedenleri kısalt, iki sütunda 7'şer satır var, satır yaklaşık 45 karakter)"
-ELLE=$(grep -c '^ELLE' "$G/dogrula.log"); [ "$ELLE" = 0 ] || echo "bak    $ELLE sözlü bilgi hesapla değil sayfadaki sözle bağlandı; doğruluğunu danışmana sor ($G/dogrula.log, ELLE satırları)"
+ELLE=$(grep -c '^ELLE' "$G/dogrula.log"); [ "$ELLE" = 0 ] || echo "bak    $ELLE sözlü bilgi hesapla değil \"dayanak\" sözüyle bağlandı; doğruluğunu danışmana sor (dogrula.log, ELLE satırları)"
 grep "BİLGİ:" "$G/dogrula.log" | cut -c1-300 | sed 's/^ *BİLGİ:/bak   /'
 [ $SB = 0 ] || grep "^BİLGİ" "$G/ogrenci.log" | sed 's/^BİLGİ */bak    /' | head -6
+grep "^TESTLER" "$G/dogrula.log" | sed 's/^TESTLER */testler  /'      # soru bankasında test test durum: biri bitince ötekilerin ÖRNEK kalması onu kusurlu yapmaz
+echo "günlükler: $G/  (dogrula.log, ogrenci.log …)"
 [ $KUSUR = 0 ] || echo "         HATA satırı, tutması gerekirken TUTMAYAN koşulu yazar. \"kimlik\", json'daki ve şablondaki sayfa numarasıdır."
 if [ -z "$HEDEF" ]; then
   [ $KUSUR = 0 ] && echo "SONUÇ: temiz (yalnız öğrenci nüshası; teslimden önce hedef klasörle çalıştır)" || echo "SONUÇ: düzeltilecek kusur var"

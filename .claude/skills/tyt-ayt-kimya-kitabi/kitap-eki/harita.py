@@ -32,6 +32,8 @@ def ciz(u, bosluklu=False, en=186.0, boy=236.0):
     except AH.Hata as e:
         u._uyar(f"akıl haritası {en:g} × {boy:g} mm alana sığmıyor (uretec/harita.json): {e}")
         return not_("Harita sığmıyor: uretec/harita.json ifadelerini kısalt")
+    if bosluklu and AH.acik_cevaplar(v):
+        u._uyar(f"boş haritada cevabı başka yerde açık yazan boşluk var: {', '.join(AH.acik_cevaplar(v))}; o yazıyı kaldır ya da başka sözü boş bırak (uretec/harita.json)")
     return svg.replace("<svg ", f'<svg style="width:{en:g}mm;height:{boy:g}mm" ', 1)
 
 

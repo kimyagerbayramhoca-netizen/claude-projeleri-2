@@ -257,6 +257,9 @@ def durak_karti(sinav, kod):
               + (f" · kısmen: {s['neden']}" if s["neden"] else ""))
     a, b, c = t["seviye"]
     print(f"\n  Test karışımı ({t['soru']} soru, {sure(sinav, t['soru'])} dk): {a} Çırak, {b} Kalfa, {c} Usta (Usta soruları kısa bağlamlı) · öncüllü {t['oncullu']} · işlemli {t['islemli']} (±{t['sapma']}) · programdan çıkmış bilgi en çok 1 “ek” soru")
+    if d["hesap"] in ("nitel", "yasak"):
+        print("     Bu durakta “işlemli” soru şudur: orantı (kaç katına çıkar), tablodan ya da grafikten okunan iki değerin farkı ya da katı, birim çevirme."
+              "\n     Bağıntıda sayı yerine koyma sorulmaz.")
 
 
 # ------------------------------------------------------------------ denetim

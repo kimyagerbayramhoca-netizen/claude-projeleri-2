@@ -19,8 +19,8 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - [x] Hazır 11 ünitedeki üç eski kusurun düzeltilmesi (üst şerit; 9/03; 10/05 s. 2), kitap dalına kaydedildi (e700844)
 - [x] Sonradan bulunan iki küçük kusur (9/05 ve 10/05 mühür adı; 9/03'te harf kapatan balon uçları), kitap dalına kaydedildi (86fdf98)
 - [x] Dört kitabın genel taslağı (2028 YKS, yeni program): 8 sayfalık PDF, kullanıcı onayladı
-- [ ] Skill'in iki hatlı olması: konu anlatımı ve soru bankası (sürüyor)
-- [ ] Örnek ünite: Mol Kavramı, iki kitapta birden (skill'den sonra)
+- [x] Skill'in iki hatlı olması: konu anlatımı ve soru bankası. Yeni programın 93 çıktısı, hesap sınırları, 180 çıkmış sorunun yeri ve dört kitabın sayfa planı içinde; tek komutla ünite açar, sayfayı dizer, denetler. Gerçek sorularla denendi (Test 9.4 ve bağlam testi, 20 soru)
+- [ ] Örnek ünite: Mol Kavramı, iki kitapta birden (18 + 16 sayfa; ayrı onay ister)
 - [ ] Aynı beş yeniliğin hazır 11 üniteye uygulanması (ayrı onay ister)
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
 - [ ] TYT ve AYT kitapları (ayrı onay ister)
@@ -39,7 +39,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - Kitap dalındaki otomatik özetleme sınırı 100 binde kalır (kullanıcı kararı); yeniden sorulmaz.
 - Kısa ve sade yaz; PDF ve önizlemeleri sohbete gönder.
 - **Beş yenilik bütün kitaplarda kullanılır** (9, 10, TYT, AYT): Talim sayfası, 3B sayfası, çark, çıkmış soru sayımı, mini sınav. Karekodlu video istenmedi. Soru kuralları ve ünite tablosu: skill içinde `references/bes-yenilik.md`; üniteye koyma: `references/uniteye-ekleme.md`.
-- Yeni yazılan her durak iki sayfadır: solda anlatım, sağda Talim. Cevaplar sağ alt köşe katlanınca görünür, yanlış cevapların nedeni ters yazılıdır. Hazır ünitede Talim araya girer, cevaplar aynı sayfada ters yazılır.
+- Yeni yazılan durak iki sayfadır: solda anlatım, sağda Talim. Sık çıkan ya da yeni konunun durağı dört sayfadır: üç sayfa anlatım ve örnek, sonra Talim (hangisi olduğu `plan.py` kartında yazar). Cevaplar sağ alt köşe katlanınca görünür, yanlış cevapların nedeni ters yazılıdır. Hazır ünitede Talim araya girer, cevaplar aynı sayfada ters yazılır.
 - Yeni özelliğin kodu skill'deki `kitap-eki/` klasöründe ayrı modül olarak durur; ünite sayfalarının ortak dosyaları değişmez. Soru içeriği depoya konmaz.
 - **Doğruluk kurallarının bu işe uyarlanışı** (`dogruluk` skill'inden taşındı, 30 Aralık 2026):
   - "Emin olunmayan değer kullanılmaz" (`tyt-ayt-kimya-kitabi`, soru yazımı) `[GENEL BİLGİ]` işaretinden sıkıdır ve geçerlidir. Kitap sayfasına işaret girmez.
@@ -54,8 +54,8 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - Kitap dalını açmak için skill'deki `scripts/kitap_dali.sh <klasör> <ünite>` (birkaç saniye, yalnız gereken dosyalar). Yazarken hızlı denetim: `scripts/nushalar.sh <ünite klasörü>`; bütün nüshalar ve denetimler: sonuna `<hedef>` eklenir.
 - Ünite durumu (yeni tasarım): tamam 10/01–10/06, 9/03, 9/04, 9/05; göz kontrolü eksik 9/01, 9/02; başlanmadı 9/06–9/10. AYT (11 ve 12. sınıf) ünitesi yok.
 - **Yeni program (2028 için):** [Kimya Dersi Öğretim Programı](https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf), 113 sayfa, 93 öğrenme çıktısı. MEB'in 2028 açıklaması: [15 Aralık 2025 haberi](https://www.meb.gov.tr/yks-ve-lgsde-yeni-mufredata-uyumlu-soru-modeli-2028de-hayata-gececek/haber/39265/tr).
-- **Yeni soru biçimi:** [Bağlam Temelli Çoktan Seçmeli Soru Yazım Kılavuzu](https://tymm.meb.gov.tr/upload/kilavuz/coktan-secmeli-soru-yazim-kilavuzu.pdf) (MEB, Mart 2026, 123 sayfa). Bir bağlama (metin, tablo, grafik, deney) 2–5 soru bağlanır; kimya örneği (s. 112–113) dört soru, konusu atom teorileri. Bağlam okunmadan çözülen soru yeniden kurulur; sorular birbirine ipucu vermez; bağlam ile soruları aynı görüş alanında durur; "hepsi/hiçbiri" şıkkı yazılmaz; şıklar benzer uzunluktadır; olumsuz kökte olumsuz söz belirgin yazılır. Örneklerinde öncüllü (I, II, III) soru yok. Kontrol listesi s. 18–19, sık hatalar s. 21–23. Skill yazılırken buradan yararlanılacak; cümle alınmaz.
-- **Genel taslağın dosyaları** Drive'daki iş klasöründe, `Genel taslak (2028 YKS)` içinde: `YKS kimya seti - genel taslak.pdf` ve `YKS genel taslak - kaynak dosyalar.zip`. Zip'te plan verisi (`veri.py`: üniteler, duraklar, 93 öğrenme çıktısı, 180 sorunun yeri ve sınıfı, kurallar), hesap (`hesap.py`, `plan.json`) ve sayfa kaynağı var; kurma komutu `OKU.txt` içinde. Kural değişince `python3 hesap.py` bütün sayfa ve test sayılarını yeniler.
+- **Yeni soru biçimi:** [Bağlam Temelli Çoktan Seçmeli Soru Yazım Kılavuzu](https://tymm.meb.gov.tr/upload/kilavuz/coktan-secmeli-soru-yazim-kilavuzu.pdf) (MEB, Mart 2026, 123 sayfa). Bir bağlama (metin, tablo, grafik, deney) 2–5 soru bağlanır; kimya örneği (s. 112–113) dört soru, konusu atom teorileri. Bağlam okunmadan çözülen soru yeniden kurulur; sorular birbirine ipucu vermez; bağlam ile soruları aynı görüş alanında durur; "hepsi/hiçbiri" şıkkı yazılmaz; şıklar benzer uzunluktadır; olumsuz kökte olumsuz söz belirgin yazılır. Örneklerinde öncüllü (I, II, III) soru yok. Kontrol listesi s. 18–19, sık hatalar s. 21–23. Kuralları skill'in `references/soru-yazimi.md` belgesine işlendi; cümle alınmaz.
+- **Genel taslağın dosyaları** Drive'daki iş klasöründe, `Genel taslak (2028 YKS)` içinde: `YKS kimya seti - genel taslak.pdf` ve `YKS genel taslak - kaynak dosyalar.zip`. Zip'te plan verisi (`veri.py`: üniteler, duraklar, 93 öğrenme çıktısı, 180 sorunun yeri ve sınıfı, kurallar), hesap (`hesap.py`, `plan.json`) ve sayfa kaynağı var; kurma komutu `OKU.txt` içinde. **Planın yaşayan hâli artık skill'dedir** (`plan/plan_veri.py`, `scripts/plan.py`); zip taslağın basıldığı gündür. Kural ya da konu listesi değişince skill'deki veri değiştirilir, `plan.py` sayfa ve test sayılarını yeniden hesaplar.
 - **Planın toplamı:** 25 ünite, 101 durak (ve AYT'de 4 köprü durağı), 1088 sayfa, 3179 soru.
 
   | Kitap | Sayfa | İçerik |
@@ -66,7 +66,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
   | AYT soru bankası | 272 | 85 test ve 8 deneme, 932 soru |
 
 - Deneme sonuçları: skill içinde `references/deneme-sonuclari.md`.
-- Sınav kapsamı resmî belgeden doğrulandı (2027 kazanım belgesi, 2026 kılavuzu): adresler ve ünite karşılaştırması skill içinde `references/kapsam.md`.
+- Sınav kapsamı resmî belgelerden: 2028 için yeni program, 2027 için kazanım belgesi, sınav ölçüleri için 2026 kılavuzu. Adresler, neyin değiştiği ve iki yılın farkı skill içinde `references/kapsam.md`.
 - TYT sayfalarının PDF'i ve kaynağı (metin, çizim, doğrulama kodu) depoya konmaz; Drive'da "Claude İşler" altındaki iş klasöründe, `TYT Mol Kavramı (Van Gölü Turu)` içindedir. Kaynak `tyt-02-mol-kavrami-kaynak.zip`: kitap dalının çalışma kopyasında `kitap/tyt-yerel/02-mol-kavrami/` içine açılır; `python3 uretec/kur.py` sayfayı kurar, `bash uretec/olc.sh` taşmayı ölçer, `python3 uretec/dogrula.py` sayıları denetler (sınandı, aynı sayfa çıkıyor). Geri çevrilen sade sayfa `Mol Kavramı denemesi` klasöründe duruyor.
 
 ## Kararlar
@@ -116,6 +116,13 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-29 | Çözümler, en çok seçilecek yanlış şıkkın nedenini de yazar; sayfaya TYT'de 30, AYT'de 24 çözüm sayılır | Deneme dizgisinde ölçüldü (36 ve 34); pay bırakıldı |
 | 2026-12-29 | Ek sayfaları tek komut koyar (`ek_kur.py`), sorular "taslak" işaretli örnek olarak açılır | Elle altı adım hataya açıktı; örnek soru yanlışlıkla basılmasın |
 | 2026-12-29 | Genel taslak (2028 YKS) onaylandı, skill yazımına geçildi | Kullanıcı: "Skill yazımına geç" |
+| 2026-12-30 | Soru bankasının sayfasını betik dizer: soruların boyu ölçülür, sütunlara dağıtılır, anahtar ve çözümler kitabın sonunda aynı dosyadan toplanır | 181 testi elle dizmek hem yavaş hem hataya açık |
+| 2026-12-30 | Plan verisi (konu, sayfa, soru sayısı, çıkmış sorunun yeri) skill'e girdi; soru metni, sayfa ve PDF girmez | Depo herkese açık |
+| 2026-12-30 | Köprü durağı, hatırlattığı TYT ünitelerinin çıkmış soru sayısını ve hesap sınırını taşır; sayfa ve test hesabına girmez | Kartı boş görünüyordu |
+| 2026-12-30 | TYT ve AYT konu anlatımı da hazır ünitenin kopyasından ve `ek_kur.py` ile kurulur, sonra sayfalar plan sırasına alınır; ayrı kurma betiği yazılmadı | Denendi, 142–159. sayfalar doğru çıktı. İki yeni sayfanın tasarımı örnek ünitede belli olacak |
+| 2026-12-30 | Soru bankasındaki sözlü bilginin dayanağı konu anlatımı kitabında aranır; o ünite yazılmadıysa söz oraya girecek cümledir ve danışman denetler | Söz havada kalmasın, iki kitap birbirini tutsun |
+| 2026-12-30 | Sayfa sırası ve akıl haritası sayısı onaylı taslaktaki gibidir: ünite başına bir boş ve bir dolu harita, 3B sayfası duraklardan sonra, mini sınav ünitenin sonunda, çark kitabın sonunda | Genel taslağı kullanıcı onayladı; "Açık sorular"daki iki madde böylece kapandı |
+| 2026-12-30 | "Yanlış yolla doğru şıkka varma" betikle aranmaz, soruları anahtarsız çözen ajana verilir | Betik on sorunun dördünde yanlış alarm verdi |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -133,16 +140,23 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-29 | Hazır 11 ünitedeki üç eski kusur giderildi ve kitap dalına kaydedildi. Üst şerit: 99 sayfada rota adı düştü, yer adı kaldı. 9/03: s. 12'deki kartlar ayrıldı, dört radar kutusu gerçek sayıma bağlandı (331 denetim). 10/05 s. 2: kristalde 4 + 4 iyon, ayrılınca aynı sekiz iyon (173 denetim). 11 ünitenin ve 9/03 deneme baskısının PDF'leri yenilendi. `ek_kur.py` düzeltilmiş ünitelere uyarlandı ve 11'inde yeniden denendi, hepsi temiz | ana oturum; 99 şerit ve altı sayfanın göz kontrolü yardımcı ajandan |
 | 2026-12-29 | 9/05 ve 10/05'te 16 mührün altına doğru yol adı yazıldı ("MADEN YOLU II", "PAMUKKALE–AFYON"); 9/03 s. 2 ve s. 4'te üç balonun ok ucu harf kapatmıyor. Fark yalnız bu yerlerde, denetimler doğru (254, 174, 331). Üç ünitenin ve 9/03 deneme baskısının PDF'leri yenilendi. `ek_kur.py` mühür adı yazılmamış üniteyi uyarıyor | ana oturum |
 | 2026-12-29 | Dört kitabın genel taslağı yapıldı (8 sayfa): 25 ünite, 101 durak, 1088 sayfa, 3179 soru. Resmî yeni programın 93 öğrenme çıktısı duraklara, son dokuz yılın 180 sorusu yeni programa yerleştirildi; piyasadaki dokuz kitabın sayfa sayısı satış sayfalarından okundu. İçerik denetiminin 15 bulgusu işlendi: sorular üç sınıfa ayrılıp yeniden yerleştirildi, yeni konulara ders saati payı verildi. Hesap ve PDF'teki sayılar betikte denetleniyor; kaynak paketi temiz klasörde yeniden kuruldu, aynı metin çıktı. PDF sohbete ve Drive'a kondu | ana oturum; içerik denetimi danışman ajandan, görünüş ve dil denetimi yardımcı ajandan |
+| 2026-12-30 | Ana dal bu dala alındı, çakışma çıkmadı. `dogruluk` skill'indeki `suren-isler.md` dosyasından bu işin bölümü buraya taşındı (kurallar ve "Doğrulanacaklar"). 185 test geçti, plan denetimi ve hazır TYT ünitesi temiz | ana oturum |
+| 2026-12-30 | Skill iki hatlı oldu: konu anlatımı ve soru bankası. Yeni programın 93 öğrenme çıktısı, hesap sınırları, dört kitabın planı ve soru kuralları içinde. Soru bankasının ünitesini, denemelerini ve kitap sonunu tek komut açıyor, sayfayı diziyor, denetliyor. Denemeler: TYT 9'dan 20 gerçek soru (danışman anahtarı görmeden aynı çözdü, eleştirdiği sorular düzeltilip yeniden çözdürüldü), iki soru bankasının 26 ünitesi örnek sorularla, skill'i ilk kez gören bir yardımcı ajanın yalnız belgeyle açtığı ünite, konu anlatımı iskeletinin plan sırasında kurulması. Yedi örnek sayfa ve soru dosyaları Drive'a kondu | ana oturum; bağımsız çözüm danışman ajandan, taze göz denemesi ve göz kontrolü yardımcı ajandan |
 
 ## Sıradaki adımlar
-1. **Skill (sürüyor):** bugünkü skill iki hatlı olur (konu anlatımı + soru bankası). İçine yeni programın 93 öğrenme çıktısı ve sınırları (nerede hesap istenmiyor, ne ön bilgi sayılıyor), 180 çıkmış sorunun yeni yeri ve sınıfı, taslağın hesabı ve soru bankası sayfa kuralları girer. Soru kuralları MEB'in soru yazım kılavuzuyla karşılaştırılır ("Bağlam ve kaynaklar"). `references/kapsam.md` eski programa göredir, yenilenir.
-2. **Örnek ünite: Mol Kavramı**, iki kitapta birden (18 + 16 sayfa). Skill bitince sorulur, ayrı onay ister.
+1. **Örnek ünite: Mol Kavramı**, iki kitapta birden: konu anlatımı s. 142–159 (18 sayfa), soru bankası s. 132–147 (16 sayfa). Kullanıcının onayını bekliyor. Başlarken: `python3 $S/scripts/plan.py TYT 9`, sonra skill'in `references/uniteye-ekleme.md` "TYT ve AYT ünitesi" ve `references/soru-bankasi.md` belgeleri.
+2. Örnek onaylanınca sıradaki ünite; ünite dalgası ve birleşik kitap ayrı onay ister.
 
-Bekleyen TYT Mol Kavramı sayfaları (2. adımın içinde yapılır):
-- 2. durak "Atomun kütlesi" (mol kavramının tarihi ve "bağıl atom kütlesi" terimi eklenir) ve karşısına Talim.
-- 3. durak "Mol ile tanecik", 4. durak "Mol ile kütle", 5. durak "Karışımlar"; her birinin Talim'i. 4. durağın Talim'inde **çarkı kullandıran bir soru** olur. 5. durağın Talim'i yazılınca (s. 11) 3B sayfası köşeli düzene geçer (`"kose": "arka"`).
-- Akıl haritası özeti (dolu ve boşluklu).
-- Açılış sayfası: `meta.json`'da `"sinif": "TYT"` iken `{{rota-haritasi}}` ortak kodda hata verir; panorama kullan ya da `kur.py` içinde çöz.
+Örnek üniteye notlar:
+- İlk kez çizilecek iki sayfa var: açılışın sağı ("Hazır mısın?", Sınav Radarı, durakların test numaraları) ve bağlam örneği. Beğenilince tarifleri skill'e yazılır.
+- Hazır sorular: Test 9.4 (12 soru), Bağlam 9 (8 soru) ve hatırlatma haritası Drive'da, `Soru bankası denemesi (TYT 9)` klasöründe. Kalan: Test 9.1, 9.2, 9.3, 9.5, sarmal, konu anlatımının Talim'leri ve mini sınavı.
+- İki bilinmeyenli karışım (Bağlam 9, 5 ve 6. soru) konu anlatımının 5. durağında çözümlü örnek ister.
+- Hazır sayfalar eski programa göre yazılmıştı, yeni sınıra göre elden geçecek: mini sınavın 6. sorusu 22,4 L ister (molar hacim yeni programda yok, değişecek), 3. sorusu izotop ortalaması sorar (9.2 kartıyla karşılaştırılacak). 3B sayfasındaki "1 mol gaz 22,4 L" küpü yalnız büyüklüğü göstermek için mi kalsın, çıksın mı, örnekte karara bağlanır.
+
+Bekleyen TYT Mol Kavramı sayfaları (1. adımın içinde yapılır; 1. durak ile Talim'i, 3B sayfası, mini sınav ve çark hazır):
+- 9.2 "Atomun kütlesi" (mol kavramının tarihi ve "bağıl atom kütlesi" terimi eklenir), 9.3 "Mol ile tanecik", 9.4 "Mol ile kütle", 9.5 "Karışım problemleri"; her birinin karşısına Talim. 9.4'ün Talim'inde **çarkı kullandıran bir soru** olur. 9.5'in Talim'i yazılınca 3B sayfası köşeli düzene geçer (`"kose": "arka"`).
+- Boş ve dolu harita, bağlam örneği.
+- Açılış sayfası: `meta.json`'da `"sinif": "TYT"` iken `{{rota-haritasi}}` hata verir; yol `{{sahne|…}}` ile çizilir.
 
 Ayrı onay ister:
 - Hazır 11 üniteye uygulama (tablo: `references/bes-yenilik.md`; her ünite `ek_kur.py` ile başlar, 468 yeni soru yazılır). Önce 9/03 deneme baskısının kâğıt sonucu.
@@ -153,16 +167,14 @@ Ayrı onay ister:
 - Soru bankasında çözümler kitabın sonunda mı, ayrı kitapçıkta mı? (Taslakta kitabın sonunda.)
 - Akçe puanları TYT/AYT kitabında da kalacak mı? Üst şeritteki "Kimya Rotası TYT" adı uygun mu?
 - TYT sayfalarının kaynağı kitap dalına mı konacak (kayıt izni gerekir), Drive'da mı kalacak?
-- Akıl haritası konu başına mı, ünite başına mı?
 - Kitap adı ve yazar.
-- Mini sınavın, 3B sayfasının ve çark yaprağının ünitedeki kesin sayfa numaraları (şimdilik 14–15, 12, 17–18).
 - **Mühürde uzun ad (9/01, 9/03, 10/01; dokunulmadı):** alttaki yol adının uçları ortadaki "YANLIŞ" ya da "DOĞRU" yazısına hafifçe değiyor, büyütünce belli oluyor. 10/05'teki gibi dar harf aralığıyla düzelir; o üniteler ekler için yeniden kurulurken yapılabilir.
 - Ünite sayfalarında bilinen kusurlar (ortak kod, onay ister): 9/03 s. 17'de üst bant deseni sağda taşma payına uzanmıyor ve "HÜLASA · KATLA" yazısı yukarıda; s. 8'de "HAP BİLGİ" kapsülünün ilk satırı üst kenara yapışık; s. 3'te 1,5 puntoluk yazı var. Katlanan köşelerin rengi kesim payına uzanmıyor (Talim sayfalarında düzeltildi). "Tuzak!" şeridindeki üçgenin ünlemi beyaz üstüne beyaz, görünmüyor (`stil.css` içinde `.tuzak-ust b svg`; TYT sayfasında düzeltildi, öteki ünitelerde duruyor). Sayfa numarası sol sayfalarda da sağda, yani sırta yakın kalıyor; dış kenara alınması sorulacak.
 
 ## Doğrulanacaklar
 <!-- kaynaktan ya da araçla bakılacak bilgiler: - [ ] ne, nereden; bakılınca [x] ve nasıl doğrulandığı -->
 - [ ] ÖSYM'nin 2028 TYT ve AYT konu listesi 29 Aralık 2026'da yoktu. 9–10 → TYT, 11–12 → AYT eşlemesi varsayımdır; liste çıkınca plan yeniden hesaplanır
-- [ ] `references/kapsam.md` 2027 sınavının kazanım belgesine, yani eski programa göredir; 2028 seti için dayanak sayılmaz
+- [x] `references/kapsam.md` 2027 sınavının kazanım belgesine, yani eski programa göreydi. 30 Aralık 2026'da MEB'in yeni program metninden yeniden yazıldı; 93 öğrenme çıktısı `plan/program.json` içinde, planla eşleşmesini `plan.py --denetle` denetliyor
 - [ ] 10/05: "sulu çözeltide çözücü sudur" ile "çok olan çözücüdür" 80 derece kolonyada çatışıyor; hangisinin önce geldiği kaynakla yazılır. Hidratasyonun dar anlamı (yalnız 3. adım) da bir kez belirtilir
 - [ ] Katlama ve 3B gözlük kâğıtta denenmedi (9/03 deneme baskısı bekleniyor); denenmeden "çalışıyor" denmez
 - [ ] PDF/X-4 dosyası bağımsız bir doğrulayıcıyla sınanmıyor; matbaanın ön kontrolü istenir

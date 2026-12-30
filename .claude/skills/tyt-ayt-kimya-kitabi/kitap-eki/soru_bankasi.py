@@ -35,14 +35,16 @@ Soru: {
   "dayanir": "bağlamdan aynen söz"  bağlam sorusunda: cevabın bağlamda dayandığı yer
 }
 hesap, neden, sanki, sec ve yargı kuralları talim.py'deki "test" türüyle aynıdır. Metinlerde kısa yazım geçer: {H2O}, 10^23, N_A.
+Görsel (tablo, grafik, resim) metnin altına, metni olmayan ya da yargılı soruda "soru"nun altına basılır. "Tabloda", "grafikte" yaz, "yukarıdaki" deme.
+Dayanak burada düz sözdür; betik onu <kitap>/<tyt|ayt>-yerel/<ünite>/unite.html içinde arar. Ünite daha yazılmadıysa kaç sözün aranamadığını bildirir.
 
 uretec/kur.py:      u = KO.Unite(__file__, {}); SB.bagla(u); u.calistir()
 uretec/dogrula.py:  SB.denetle(__file__, sayfa_oku(__file__)); D.sonuc()
 Yerleşim denetimi:  node yerel-ortak/sb_olc.js unite.html [ogretmen]
 Cevapsız metin:     python3 yerel-ortak/soru_bankasi.py <ünite klasörü> [9.4 B9 …]     soruları anahtarı görmeden çözecek kişiye ya da ajana verilir
 """
+import glob
 import hashlib
-import html as _html
 import itertools
 import json
 import math
@@ -326,7 +328,7 @@ class _Kitap:
 
     def lejant(self, kisa=False):
         """Seviye noktalarının ve tekrar kutularının açıklaması. kisa: yanında net kutuları da varsa."""
-        soz = "yanlışını 1 gün, 1 hafta, 1 ay sonra yeniden çöz." if kisa else "yanlış yaptığın soruyu 1 gün, 1 hafta ve 1 ay sonra yeniden çöz, kutusunu işaretle."
+        soz = "yanlışını 1&nbsp;gün, 1&nbsp;hafta, 1&nbsp;ay sonra yeniden çöz." if kisa else "yanlış yaptığın soruyu 1&nbsp;gün, 1&nbsp;hafta ve 1&nbsp;ay sonra yeniden çöz, kutusunu işaretle."
         seviye = "".join(f"<span>{_nokta(n)} {ad}</span>" for n, ad in SEVIYE.values())
         return f'<div class="sb-lejant">{seviye}<p><b>1g, 1h, 1a:</b> {soz}</p>{"" if kisa else self.TARIH}</div>'
 
@@ -461,7 +463,7 @@ class _Kitap:
                   f'<div class="sb-ikili"><div class="kart"><span class="et">Sınavda bu ünite</span>{self.yil_cizgesi()}{ac}</div>'
                   f'<div class="kart"><span class="et">Nasıl çalışılır?</span><ol class="sb-yol"><li><b>Durağı bitir</b>, aynı numaralı testi aç. Süre tut.</li>'
                   f'<li><b>Yanlışını bul.</b> Çözüm bu kitabın sonunda; testin altında konu anlatımı kitabının sayfası yazar.</li>'
-                  f'<li><b>Aralıklı tekrar et:</b> yanlış soruyu 1 gün, 1 hafta, 1 ay sonra yeniden çöz.</li></ol></div></div>'
+                  f'<li><b>Aralıklı tekrar et:</b> yanlış soruyu 1&nbsp;gün, 1&nbsp;hafta, 1&nbsp;ay sonra yeniden çöz.</li></ol></div></div>'
                   f'<div class="kart sb-mk"><div class="sb-mb"><span class="et">Net merdiveni</span><span>Netin kadar kutuyu boya. {n} soruda <b>{hazir} ve üstü</b>: sıradaki durağa geç. <b>{don}’{sayi_eki(don, "den")} az</b>: anlatımı yeniden oku.</span></div>{self.merdiven()}</div></main>', "sb-acilis")
 
     # ---- kitabın sonu
@@ -599,14 +601,72 @@ def cevap_dengesi(harfler):
     return max(harfler.count(h) for h in HARF) <= ust and not any(harfler[i] == harfler[i + 1] == harfler[i + 2] for i in range(len(harfler) - 2)), ust
 
 
-def _soru_denetle(k, s, t, v, h, kontrol, yakin):
-    durak = s.get("kaynak") or t.get("durak")                            # bağlam sorusunda: konusu bu olan ilk durak
-    ka = next((d["ka"] for d in v["duraklar"] if d["kod"] == durak or not durak and s.get("konu") in d["cikti"]), None) or v["kaynak"].get(durak, ("", 0))[1]
+_GORSEL = r"(?:tablo|çizelge|grafi[kğ]|şekil|şekl(?!inde)|görsel|resi?m|çizim|diyagram)(?!\w*l[ea]rd[ea]n\b)\w*"        # "aşağıdaki grafiklerden hangisi" şıkları anlatır
+_YON = re.compile(rf"\b(yukarı|aşağı|yan)daki(?: (?!hangi|göre\b|\w+l[ea]rd[ea]n\b|\w+[ıiuü]n\b)[\w’'–-]+){{0,3}}? {_GORSEL}"           # "yukarıdaki tepkimenin grafiği" görseli göstermez
+                  rf"|\b(yukarı|aşağı|yan)da(?: (?!hangi|göre\b)[\w’'–-]+){{0,3}}? {_GORSEL}|\b{_GORSEL}(?: \w+)? (yukarı|aşağı|yan)da\b")
+
+
+def gorselli(x):
+    return bool(x and any(x.get(a) for a in ("tablo", "grafik", "resim")))
+
+
+def _yon_denetle(k, s, kontrol, baglam=None):
+    """"Yukarıdaki tablo", "aşağıdaki grafik" sözü görselin basıldığı yere uyuyor mu? Basım sırası (_Yapi.soru): yargılı soruda ve
+    metni olmayan soruda görsel sorunun altındadır; metinli soruda metinle sorunun arasındadır. Bağlamın görseli hep yukarıda kalır."""
+    ust = {"yukarıda"} if gorselli(baglam) else set()
+    alt = "aşağıda" if s.get("yargilar") or s.get("son") or not s.get("metin") else "yukarıda"
+    for metin, yer in [(s.get("metin"), "aşağıda"), (s.get("soru"), alt), (s.get("son"), "yukarıda")] + [(y["metin"], "yukarıda") for y in s.get("yargilar", [])]:
+        _yon_uyar(k, metin, ust | ({yer} if gorselli(s) else set()), kontrol)
+
+
+def _yon_uyar(k, metin, yerler, kontrol):
+    for m in _YON.finditer(duz(metin)):
+        if next(g for g in m.groups() if g) + "da" not in yerler:
+            kontrol(f"{k}: “{m.group(0)}” diyor ama " + (f"görsel {', '.join(sorted(yerler))} basılıyor" if yerler else "tablo, grafik ya da resim yok")
+                    + "; yön söyleme, “tabloda”, “grafikte” yaz", False)
+
+
+def _ka_arayan(uretec, v):
+    """Sözlü bilginin dayanağını konu anlatımı kitabında arar. Dönen: (ara, özet). ara(ad, [ünite no, söz], kontrol) TL.bilgi_denetle'ye verilir.
+    Konu anlatımının o ünitesi daha yazılmadıysa söz aranamaz; özet() kaç sözün açıkta kaldığını BİLGİ satırıyla yazar."""
+    kitap, metin, acik = os.path.dirname(os.path.dirname(os.path.dirname(uretec))), {}, {}
+
+    def sayfalar(no):
+        if no not in metin:
+            yol = sorted(glob.glob(os.path.join(kitap, v["sinav"].lower() + "-yerel", f"{no:02d}-*", "unite.html")))
+            html = open(yol[0], encoding="utf-8").read() if yol else ""
+            metin[no] = {SD.ad(html, n): SD.sade(s) for n, s in SD.sayfalar(html).items()}
+        return metin[no]
+
+    def ara(ad, dayanak, kontrol):
+        no, soz = dayanak
+        if not sayfalar(no):
+            acik.setdefault(no, []).append(ad)
+            print(f"ELLE  {ad} ← konu anlatımına girecek “{soz}”")
+            return True
+        yer = next((s for s, x in sayfalar(no).items() if SD.sade(soz) in x), None) if len(soz) >= 8 else None
+        if not yer:
+            return kontrol(f"{ad}: dayanak sözü konu anlatımının {no}. ünitesinde YOK ya da 8 harften kısa: “{soz}”; sözü sayfadan aynen al", False)
+        print(f"ELLE  {ad} ← konu anlatımı {yer} “{soz}”")
+        return kontrol(f"{ad}: dayanağı konu anlatımının {yer} sayfasında yazıyor “{soz}”", True)
+
+    def ozet():
+        if acik:
+            no = [f"{n}." for n in sorted(acik)]
+            print(f"     BİLGİ: konu anlatımının {', '.join(no[:-1]) + ' ve ' * (len(no) > 1) + no[-1]} ünitesi daha yazılmadı, {sum(map(len, acik.values()))} dayanak sözü aranamadı: "
+                  "bunlar o üniteye girecek cümlelerdir; doğruluğunu danışmana kaynakla denetlet, ünite yazılınca denetimi yinele")
+    return ara, ozet
+
+
+def _soru_denetle(k, s, t, v, h, kontrol, yakin, ara):
+    durak = s.get("kaynak") or t.get("durak")                            # bağlam sorusunda konusu bu olan ilk durak; ünite numarası aynıdır
+    unite = int(durak.split(".")[0]) if durak else v["no"]
+    _yon_denetle(k, s, kontrol, s.get("baglam") or next((b for b in t["baglamlar"] if b["ilk"] <= s["no"] <= b["son"]), None))
     s = json.loads(json.dumps({a: x for a, x in s.items() if a != "baglam"}))
-    for x in s.get("yargilar", []) + list(s["siklar"].values()):        # "dayanak": "söz" → [konu anlatımının sayfası, söz]
+    for x in s.get("yargilar", []) + list(s["siklar"].values()):        # "dayanak": "söz" → [konu anlatımının ünitesi, söz]
         if isinstance(x.get("dayanak"), str):
-            x["dayanak"] = [ka, x["dayanak"]]
-    harf = TL.test_denetle(k, s, h, kontrol, yakin, None)
+            x["dayanak"] = [unite, x["dayanak"]]
+    harf = TL.test_denetle(k, s, h, kontrol, yakin, ara)
     kontrol(f"{k}: çözümü yazılmış", len(duz(s.get("cozum"))) >= 12)
     cel = s.get("celdirici")
     kontrol(f"{k}: en çok seçilecek yanlış şık yazılmış ({cel})", cel in s["siklar"] and cel != harf and bool(s["siklar"][cel].get("neden")))
@@ -619,7 +679,7 @@ def _soru_denetle(k, s, t, v, h, kontrol, yakin):
     if esit and d.get("metin") and TL.sayi(d["metin"]) is not None:
         son = [TL.sayi(re.sub(r"\s*(mol|g|L|mL|tane)\s*$", "", e.split("=")[-1])) for e in esit]
         kontrol(f"{k}: çözümdeki işlem doğru şıkka varıyor ({d['metin']})", any(x is not None and yakin(x, TL.sayi(d["metin"])) for x in son))
-    if s.get("islem") and s["basamak"] == "usta" and not s.get("yargilar") and len(esit) < 2:
+    if s.get("islem") and s["basamak"] == "usta" and t["tur"] != "deneme" and not s.get("yargilar") and len(esit) < 2:      # denemede seviye basılmaz
         print(f"     BİLGİ: {k}: Usta sorunun çözümünde tek işlem var; Kalfa say ya da bir adım daha iste")
     metin, kok = soru_metni(s), kok_cumlesi(s)
     if "atom kütle" in duz(kok):
@@ -694,6 +754,10 @@ def _baglam_denetle(t, kontrol):
     kontrol(f"{ad}: {len(t['baglamlar'])} bağlam, her birinde 2–5 soru", len(t["baglamlar"]) >= 1 and all(2 <= len(b["sorular"]) <= 5 for b in t["baglamlar"]))
     for i, b in enumerate(t["baglamlar"], 1):
         kutu = duz(" ".join([b.get("baslik", ""), b["metin"]] + [str(h) for r in [b.get("tablo", {}).get("bas", [])] + b.get("tablo", {}).get("satir", []) for h in r]))
+        if t["tur"] != "deneme":                                 # denemede bağlam sütundadır, görseli metnin altına iner
+            _yon_uyar(f"{ad} {i}. bağlam", b["metin"], {"yanda" if b.get("yer", "yan") == "yan" else "aşağıda"} if gorselli(b) else set(), kontrol)
+        else:
+            _yon_uyar(f"{ad} {b['ilk']}–{b['son']}. soruların metni", b["metin"], {"aşağıda"} if gorselli(b) else set(), kontrol)
         if b.get("grafik") or b.get("resim"):
             kutu += " " + duz(re.sub(r"[\[\]\",]", " ", json.dumps([b.get("grafik"), b.get("resim")], ensure_ascii=False)))
         for s in b["sorular"]:
@@ -707,9 +771,46 @@ def _baglam_denetle(t, kontrol):
             kontrol(f"{ad} {a['no']}. sorunun cevabı ({d}) başka bir sorunun metninde yazmıyor {veren or ''}", not veren)
 
 
+def _test_denetle(t, v, html, isaret, anahtar, kokler, kontrol, yakin, h, ara):
+    """Tek testin bütün denetimleri; doğru harfleri anahtar'a, soru metinlerini kokler'e yazar."""
+    ad = t["etiket"]
+    if t.get("yok"):
+        return kontrol(f"{ad}: uretec/{t['dosya']} yazılmış", False)
+    if t.get("taslak"):
+        return kontrol(f"{ad}: sorular hâlâ ÖRNEK; kendi sorularını yaz, sonra uretec/{t['dosya']} içindeki \"taslak\" satırını sil", False)
+    SD.taslak_mi(ad, {"s": [{k: x for k, x in s.items() if k != "baglam"} for s in t["sorular"]], "b": [{k: x for k, x in b.items() if k != "sorular"} for b in t["baglamlar"]]}, kontrol)
+    kontrol(f"{ad}: {len(t['sorular'])} soru (plan {t['soru']})", len(t["sorular"]) == t["soru"])
+    for s in t["sorular"]:
+        k = f"{ad} · {s['no']}"
+        anahtar[s["kimlik"]] = _soru_denetle(k, s, t, v, h, kontrol, yakin, ara)
+        kokler.append((k, duz(soru_metni(s, False))))
+    _ele_verme(t, kontrol)
+    c = cevaplar(t)
+    olur, ust = cevap_dengesi(c)
+    kontrol(f"{ad}: cevap harfleri dengeli ({c}; bir harf en çok {ust} kez, üst üste en çok iki)", olur)
+    if t["tur"] == "durak":
+        _karisim(t, v, kontrol)
+    if t["tur"] == "baglam" or t["baglamlar"]:
+        _baglam_denetle(t, kontrol)
+    if t["tur"] in ("sarmal", "deneme"):
+        yok = [(s["no"], s.get("kaynak")) for s in t["sorular"] if s.get("kaynak") not in v["kaynak"]]
+        kontrol(f"{ad}: her sorunun durağı planda var {yok or ''}", not yok)
+    if t["tur"] == "deneme" and sorted(str(s.get("kaynak")) for s in t["sorular"]) != sorted(t["dagilim"]):
+        print(f"     BİLGİ: {ad}: durakları plandakinden farklı (plan: {', '.join(t['dagilim'])}); on deneme birlikte bütün kitabı tarar, değiştirdiğini öteki denemede dengele")
+    if t["tur"] == "sarmal" and not yok:
+        say = [sum(int(s["kaynak"].split(".")[0]) in us for s in t["sorular"]) for us, _ in t["dagilim"]]
+        kontrol(f"{ad}: dağılım {say} (plan {[n for _, n in t['dagilim']]}: bu ünite, önceki, eskiler)", say == [n for _, n in t["dagilim"]])
+    if html:
+        farkli = [s["no"] for s in t["sorular"] if isaret.get(s["kimlik"]) != [anahtar[s["kimlik"]]]]
+        kontrol(f"{ad}: sayfadaki işaretler cevaplarla aynı {farkli or ''}", not farkli)
+        if t["tur"] in ("sarmal", "deneme"):
+            pus = {int(a): (b, int(c)) for a, b, c in re.findall(r'<span data-pusula="(\d+)"><b>\d+</b>([\d.]+) <i>s\. (\d+)</i>', _test_metni(html, t))}
+            kontrol(f"{ad}: durak tablosu sorularla aynı", pus == {s["no"]: (s["kaynak"], v["kaynak"][s["kaynak"]][1]) for s in t["sorular"]})
+
+
 def denetle(dogrula_dosyasi, html=None):
-    """Bütün testleri denetler; dogrula_ortak.kontrol satırları yazar."""
-    from dogrula_ortak import isaretli_dogrular, kontrol, yakin
+    """Bütün testleri denetler; dogrula_ortak.kontrol satırları, sonda test test sonuç (TESTLER) yazar."""
+    from dogrula_ortak import D, isaretli_dogrular, kontrol, yakin
     h = TL.hesap_makinesi()
     uretec = os.path.dirname(os.path.abspath(dogrula_dosyasi))
     v = oku(uretec)
@@ -722,43 +823,12 @@ def denetle(dogrula_dosyasi, html=None):
     isaret, anahtar = isaretli_dogrular(html) if html else {}, {}
     if html:
         kontrol(f"{len(bas)} sayfa (plan {v['sayfa']})", len(bas) == v["sayfa"])
-    kokler = []
+    kokler, durum, (ara, aranamayan) = [], [], _ka_arayan(uretec, v)
     for t in v["testler"]:
-        ad = t["etiket"]
-        if t.get("yok"):
-            kontrol(f"{ad}: uretec/{t['dosya']} yazılmış", False)
-            continue
-        if t.get("taslak"):
-            kontrol(f"{ad}: sorular hâlâ ÖRNEK; kendi sorularını yaz, sonra uretec/{t['dosya']} içindeki \"taslak\" satırını sil", False)
-            continue
-        SD.taslak_mi(ad, {"s": [{k: x for k, x in s.items() if k != "baglam"} for s in t["sorular"]], "b": [{k: x for k, x in b.items() if k != "sorular"} for b in t["baglamlar"]]}, kontrol)
-        kontrol(f"{ad}: {len(t['sorular'])} soru (plan {t['soru']})", len(t["sorular"]) == t["soru"])
-        for s in t["sorular"]:
-            k = f"{ad} · {s['no']}"
-            anahtar[s["kimlik"]] = _soru_denetle(k, s, t, v, h, kontrol, yakin)
-            kokler.append((k, duz(soru_metni(s, False))))
-        _ele_verme(t, kontrol)
-        c = cevaplar(t)
-        olur, ust = cevap_dengesi(c)
-        kontrol(f"{ad}: cevap harfleri dengeli ({c}; bir harf en çok {ust} kez, üst üste en çok iki)", olur)
-        if t["tur"] == "durak":
-            _karisim(t, v, kontrol)
-        if t["tur"] == "baglam" or t["baglamlar"]:
-            _baglam_denetle(t, kontrol)
-        if t["tur"] in ("sarmal", "deneme"):
-            yok = [(s["no"], s.get("kaynak")) for s in t["sorular"] if s.get("kaynak") not in v["kaynak"]]
-            kontrol(f"{ad}: her sorunun durağı planda var {yok or ''}", not yok)
-        if t["tur"] == "deneme" and sorted(str(s.get("kaynak")) for s in t["sorular"]) != sorted(t["dagilim"]):
-            print(f"     BİLGİ: {ad}: durakları plandakinden farklı (plan: {', '.join(t['dagilim'])}); on deneme birlikte bütün kitabı tarar, değiştirdiğini öteki denemede dengele")
-        if t["tur"] == "sarmal" and not yok:
-            say = [sum(int(s["kaynak"].split(".")[0]) in us for s in t["sorular"]) for us, _ in t["dagilim"]]
-            kontrol(f"{ad}: dağılım {say} (plan {[n for _, n in t['dagilim']]}: bu ünite, önceki, eskiler)", say == [n for _, n in t["dagilim"]])
-        if html:
-            farkli = [s["no"] for s in t["sorular"] if isaret.get(s["kimlik"]) != [anahtar[s["kimlik"]]]]
-            kontrol(f"{ad}: sayfadaki işaretler cevaplarla aynı {farkli or ''}", not farkli)
-            if t["tur"] in ("sarmal", "deneme"):
-                pus = {int(a): (b, int(c)) for a, b, c in re.findall(r'<span data-pusula="(\d+)"><b>\d+</b>([\d.]+) <i>s\. (\d+)</i>', _test_metni(html, t))}
-                kontrol(f"{ad}: durak tablosu sorularla aynı", pus == {s["no"]: (s["kaynak"], v["kaynak"][s["kaynak"]][1]) for s in t["sorular"]})
+        n = len(D.hata)
+        _test_denetle(t, v, html, isaret, anahtar, kokler, kontrol, yakin, h, ara)
+        n = len(D.hata) - n
+        durum.append(f"{t['etiket']} " + ("YAZILMADI" if t.get("yok") else "ÖRNEK" if t.get("taslak") else f"{n} HATA" if n else "temiz"))
     if v["tur"] == "unite":
         eksik = sorted({c for d in v["duraklar"] for c in d["cikti"]} - {s.get("konu") for t in v["testler"] if yazilmis(t) for s in t["sorular"]})
         yazili = all(yazilmis(t) for t in v["testler"] if t["tur"] == "durak")
@@ -771,6 +841,8 @@ def denetle(dogrula_dosyasi, html=None):
             yer = {t["kod"]: next((bas[n] for n, x in SD.sayfalar(html).items() if f'data-soru="{t["kod"]}-1"' in x), None) for t in v["testler"]}
             kontrol("test planındaki sayfa numaraları testlerin yeriyle aynı", all(yer[k] in (None, s) for k, s in plan.items()) and len(plan) == len(v["testler"]))
     benzerleri_yaz(kokler)
+    aranamayan()
+    print("TESTLER  " + " · ".join(durum))
     return anahtar
 
 
@@ -904,7 +976,7 @@ STIL = """
 .sb-plan { width: 100%; border-collapse: collapse; font-size: 9.6pt; line-height: 1.2; } .sb-plan th { font-size: 8.2pt; font-weight: 900; color: var(--sb-k); text-align: center; padding: 0 1mm 1.2mm; border-bottom: .4mm solid var(--sb-k); } .sb-plan td { text-align: center; font-weight: 700; padding: 1.75mm 1mm 1.4mm; border-bottom: .2mm solid #B9C6CC; white-space: nowrap; }
 .sb-plan th:nth-child(-n+2), .sb-plan td:nth-child(-n+2) { text-align: left; } .sb-plan td b { font-weight: 900; } .sb-plan td.yaz { border-left: .2mm solid #B9C6CC; width: 16mm; } .sb-plan td.son { background: var(--sb-a); } p.sb-formul { font-size: 8.8pt; font-weight: 700; text-align: right; margin-top: 1.4mm; } .sb-formul b { font-weight: 900; color: var(--sb-k); }
 .sb-ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm; } .sb.sb-acilis .et { color: var(--sb-k); } .sb-yil { width: 100%; height: auto; display: block; margin-top: 1mm; } .sb-ikili .kart > p { font-size: 9.2pt; line-height: 1.3; font-weight: 700; margin-top: 1mm; }
-.sb-yol { list-style: none; counter-reset: a; display: grid; gap: 1.7mm; margin-top: 1.6mm; } .sb-yol li { counter-increment: a; position: relative; padding-left: 8mm; font-size: 9.6pt; line-height: 1.3; font-weight: 600; } .sb-yol li b { font-weight: 900; } .sb-yol li::before { content: counter(a); position: absolute; left: 0; top: .1mm; width: 5.6mm; height: 5.6mm; border-radius: 50%; background: var(--sb); color: var(--sb-y); display: grid; place-items: center; padding-top: .5mm; font-family: var(--baslik); font-weight: 800; font-size: 10pt; line-height: 1; }
+.sb-yol { list-style: none; counter-reset: a; display: grid; gap: 1.7mm; margin-top: 1.6mm; } .sb-yol li { counter-increment: a; position: relative; min-height: 5.8mm; padding-left: 8mm; font-size: 9.6pt; line-height: 1.3; font-weight: 600; } .sb-yol li b { font-weight: 900; } .sb-yol li::before { content: counter(a); position: absolute; left: 0; top: .1mm; width: 5.6mm; height: 5.6mm; border-radius: 50%; background: var(--sb); color: var(--sb-y); display: grid; place-items: center; padding-top: .5mm; font-family: var(--baslik); font-weight: 800; font-size: 10pt; line-height: 1; }
 .sb-mk { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; } .sb-mb { display: flex; align-items: baseline; gap: 3mm; font-size: 9.2pt; font-weight: 700; line-height: 1.25; } .sb-mb .et { flex: none; } .sb-mb b { font-weight: 900; }
 .sb-merdiven { flex: 1; min-height: 40mm; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2.4mm; margin-top: 2mm; } .sb-merdiven > div { display: flex; flex-direction: column; gap: .7mm; max-width: 26mm; width: 100%; justify-self: center; } .sb-merdiven i { flex: 1; min-height: 2.6mm; border: .3mm solid var(--sb-k); border-radius: .8mm; background: #fff; font-style: normal; font-size: 7pt; font-weight: 800; line-height: 1; color: var(--gr); display: grid; place-items: center; } .sb-merdiven i.yok { border-color: transparent; background: none; } .sb-merdiven b { font-size: 8.8pt; font-weight: 900; text-align: center; line-height: 1.2; margin-top: .6mm; }
 .cz-bas { position: absolute; left: var(--sl); right: var(--sg); top: 12.2mm; height: 6.8mm; display: flex; align-items: baseline; justify-content: space-between; border-bottom: .5mm solid var(--obs); } .cz-bas h2 { font-family: var(--baslik); font-weight: 800; font-size: 13.5pt; line-height: 1; color: var(--sb-k); } .cz-bas span { font-size: 8.6pt; font-weight: 800; color: var(--ko); }

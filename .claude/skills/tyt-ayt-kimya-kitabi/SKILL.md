@@ -36,7 +36,9 @@ Yalnız o iş için gereken dosyayı aç; hepsini birden okuma.
 
 ## Başlamadan önce
 
-Depoda `CLAUDE.md`, işin `IS.md` dosyası ya da `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le çelişirse onlar geçerlidir. Aşağıdakileri kullanıcıdan ya da matbaadan öğren. Yanıt yoksa varsayılanla ilerle ve teslimde hangi varsayımı yaptığını söyle; eksik bilgi yüzünden işi durdurma.
+Depoda `CLAUDE.md`, işin `IS.md` dosyası ya da `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le çelişirse onlar geçerlidir. Bir ayrık vardır: kitap dalından `$K` içine inen `CLAUDE.md` 9 ve 10. sınıf ders kitabı için yazıldı. "Yalnızca ders kitabı kapsamında kal" satırı TYT ve AYT işini bağlamaz; onay, telif, uydurma bilgi, ajan sayısı ve gizlilik kuralları bağlar.
+
+Aşağıdakileri kullanıcıdan ya da matbaadan öğren. Yanıt yoksa varsayılanla ilerle ve teslimde hangi varsayımı yaptığını söyle; eksik bilgi yüzünden işi durdurma.
 
 | Bilgi | Varsayılan | Neden önemli |
 |---|---|---|
@@ -77,12 +79,12 @@ python3 $S/scripts/plan.py TYT 9.4    # durak kartı: ne işlenir, hesap sınır
 Tasarım Kimya Rotası'dır: yöresel tur, karakterler, akçe, köşeyi katla. Kullanıcı sade tasarımı geri çevirdi. En yakın **hazır üniteden** başlanır; sıfırdan sayfa çizmeye girişme, önce hazır parçaya bak.
 
 1. Durak kartlarını ve hazır üniteyi yan yana oku: fazlayı, eksiği yaz (`kapsam.md`).
-2. Üniteyi plandaki sırayla kur (`uniteye-ekleme.md`): açılış → duraklar → 3B → boş ve dolu harita → bağlam örneği → mini sınav.
+2. Üniteyi kur (`uniteye-ekleme.md`): hazır ünite kopyalanır, ekleri `ek_kur.py` koyar, sonra sayfalar plan sırasına alınır: açılış → duraklar → 3B → boş ve dolu harita → bağlam örneği → mini sınav.
 3. Durak iki sayfadır: solda anlatım, sağda Talim. Sık çıkan ya da yeni konunun durağı dört sayfadır: üç sayfa anlatım ve örnek, sonra Talim. Hangisinin kaç sayfa olduğu kartta yazar.
 4. Soruları ve eklerin yazılarını yaz (`soru-yazimi.md`, `bes-yenilik.md`).
 5. Denetle, göster (aşağıda "Denetim").
 
-9 ve 10. sınıf ünitelerinin düzeni başkadır; onlara ekleri tek komut koyar: `python3 $S/scripts/ek_kur.py <ünite klasörü>`.
+9 ve 10. sınıf ünitelerinde sıra değişmez; ekleri tek komut koyar: `python3 $S/scripts/ek_kur.py <ünite klasörü>`.
 
 ## Soru bankası hattı
 
@@ -93,7 +95,7 @@ bash $S/scripts/nushalar.sh $K/kitap/tyt-soru/09-mol-kavrami
 ```
 
 1. Durak kartını oku, on iki satırlık soru planı yap, sonra `uretec/testler/9-4.json` dosyasını yaz. Sayfayı sen dizmezsin: betik soruların boyunu ölçer, sütunlara dağıtır, çözümleri kitabın sonunda toplar.
-2. Sıra: durak testleri → bağlam testi → sarmal → harita. Denemeler (`TYT deneme`) ve kitabın sonu (`TYT son`) üniteler bitince gelir.
+2. Sıra: durak testleri → bağlam testi → sarmal → açılıştaki hatırlatma haritası (`uretec/harita.json`; ÖRNEK gelir, üstüne yazılır). Denemeler (`TYT deneme`) ve kitabın sonu (`TYT son`) üniteler bitince gelir.
 3. Test sayfası sınav gibi sade durur; oyun ögesi eklenmez.
 
 Dosya biçimi, iletiler ve kitap sonu `soru-bankasi.md` içindedir.
@@ -102,8 +104,8 @@ Dosya biçimi, iletiler ve kitap sonu `soru-bankasi.md` içindedir.
 
 Üçü de gerekir, çünkü her biri ötekinin göremediğini görür:
 
-1. **Betik.** Yazarken `bash $S/scripts/nushalar.sh <ünite>` (birkaç saniye). Teslimden önce hedef klasörle: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap, tek doğru şık ve ön kontrol denetlenir. `HATA` satırı, tutması gerekirken **tutmayan** koşuldur; çıkış kodu 2 ise teslim edilmez.
-2. **Bağımsız çözüm.** Soruları anahtarı görmeyen bir ajana (`opus-danisman`) çözdür. Betik iki anlama gelen kökü, eksik kabulü, gerçek dışı sayıyı göremez.
+1. **Betik.** Yazarken `bash $S/scripts/nushalar.sh <ünite>` (birkaç saniye). Soru bankasında `testler` satırı her testin durumunu ayrı yazar; yalnız bir testi yazdıysan ötekilerin ÖRNEK kalması onu kusurlu yapmaz. Teslimden önce hedef klasörle: öğrenci, öğretmen, siyah beyaz ve matbaa (CMYK) nüshaları çıkar; taşma, üst üste binme, hesap, tek doğru şık ve ön kontrol denetlenir. `HATA` satırı, tutması gerekirken **tutmayan** koşuldur; çıkış kodu 2 ise teslim edilmez.
+2. **Bağımsız çözüm.** Soruları anahtarı görmeyen bir ajana (`opus-danisman`) çözdür. Betik iki anlama gelen kökü, eksik kabulü, gerçek dışı sayıyı göremez. İstenecek liste `soru-yazimi.md` "Doğrulama" bölümündedir. Ajan başlatamıyorsan bu adımı yapılmış sayma: kendi çözümün bağımsız değildir, teslimde "bağımsız çözüm yapılmadı" de.
 3. **Göz.** Sayfaları 900 piksellik JPEG'e küçült, 4–5 sayfalık parçalarla bir ajana baktır, en çok 15 satır rapor iste. Büyük görseller bağlamı doldurur.
 
 Cevabı değişen ya da yeniden yazılan soru üçünden de yeniden geçer.
@@ -115,7 +117,7 @@ python3 $S/scripts/akil_haritasi.py harita.json -o harita.pdf                # d
 python3 $S/scripts/akil_haritasi.py harita.json -o harita-bos.pdf --bosluklu # öğrenci dolduracak
 ```
 
-`$S/assets/akil-haritasi-ornek.json` dosyasını kopyalayıp içeriğini değiştir. Ünitede dosya `uretec/harita.json` adını alır; konu anlatımı da soru bankası da onu kullanır. İyi harita: 5–7 dal, dal başına 2–5 düğüm, düğüm başına tek düşünce; cümle değil anahtar ifade. Öğrencinin hatırlaması gereken yer `[[...]]` içine alınır. Yazı taşarsa, çakışırsa ya da font bozulursa çıkış kodu 2 olur: yazıyı küçültme, ifadeyi kısalt ya da konuyu ikiye böl.
+Komutlar tek başına harita içindir: `$S/assets/akil-haritasi-ornek.json` dosyasını kopyalayıp içeriğini değiştir. **Ünitede** bunlar gerekmez; harita `uretec/harita.json` dosyasından üniteyle birlikte çizilir (konu anlatımında önce boş, sonra dolu; soru bankasının açılışında dolu). İyi harita: 5–7 dal, dal başına 2–5 düğüm, düğüm başına tek düşünce; cümle değil anahtar ifade. Öğrencinin hatırlaması gereken yer `[[...]]` içine alınır. Yazı taşarsa, çakışırsa ya da font bozulursa çıkış kodu 2 olur: yazıyı küçültme, ifadeyi kısalt ya da konuyu ikiye böl.
 
 ## Baskı zinciri
 
