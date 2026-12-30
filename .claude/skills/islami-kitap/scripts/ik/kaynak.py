@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 
 from . import ayet as ayetmod
+from .satir import boru_bol
 from .veri import MEAL_ESANLAM, MEALLER, OKUNUS
 
 VARSAYILAN = {
@@ -19,7 +20,7 @@ VARSAYILAN = {
     "yazi_tipi": "Gentium Book Plus", "word_yazi_tipi": None, "arapca_yazi_tipi": "Amiri",
     "renk": "siyah", "vurgu_rengi": "#1F4E5F",
     "tasma": 3, "kesim_isareti": True, "bolum_sag_sayfa": True,
-    "dipnot_numara": "bolum", "dipnot_ayni_sayfada": False, "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet", "okunus": False, "ayet_karekod": False,
+    "dipnot_numara": "bolum", "dipnot_ayni_sayfada": None, "kaynak_yeri": "dipnot", "meal": "diyanet", "yazim": "diyanet", "okunus": False, "ayet_karekod": False,
     "saygi_bicimi": "kisaltma", "forma": 0, "dizin": None, "ust_baslik": True,
     "arka_kapak": "", "barkod_yeri": True, "kapak_rengi": "#1F3A33", "kapak_yazi_rengi": "#F3E9D2", "kapak_resmi": "",
     "kapak_desen": "yok", "kapak_desen_boyu": 16, "kapak_desen_koyuluk": 0.16, "kapak_desen_alani": "kenar",
@@ -193,6 +194,8 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
                     v = 'evet' if v else 'hayır'
                 k.meta[a2] = v
             i = son + 1
+    if k.meta["dipnot_ayni_sayfada"] not in (True, False):  # yazılmamış: numara sayfa sayfaysa kayan not, sayfanın aynı numaralı notuyla karışır
+        k.meta["dipnot_ayni_sayfada"] = k.meta["dipnot_numara"] == "sayfa"
     _acilis(k)
     _govde(k, satirlar, i)
     _kaynaklari_bagla(k)
@@ -284,9 +287,9 @@ def lugat_listesi(k: Kitap):
         ilk = buyuk_harf(kelime[:1]).replace("Â", "A").replace("Î", "İ").replace("Û", "U")
         if not out or out[-1][0] != ilk:
             out.append((ilk, []))
-        # Madde başları tek biçimde: metinde cümle ortasında geçtiği için küçük yazılan kelime de sözlükte
-        # büyük harfle başlar ("kesbî" → "Kesbî"); "el-Fusûl" gibi harf-i tarifli adlar olduğu gibi kalır.
-        bas = kelime if re.match(r"\w{1,3}[-'’]\w", kelime) else buyuk_harf(kelime[:1]) + kelime[1:]
+        # Madde başları tek biçimde: metinde cümle ortasında geçtiği için küçük yazılan kelime de sözlükte büyük harfle başlar
+        # ("kesbî" → "Kesbî", "va'd" → "Va'd"); yalnız harf-i tarifli ad ("el-Fusûl", "er-Risâle") olduğu gibi kalır.
+        bas = kelime if re.match(r"[ea]\w-", kelime) else buyuk_harf(kelime[:1]) + kelime[1:]
         out[-1][1].append((bas, k.lugat[kelime]))
     return out
 
@@ -379,8 +382,7 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
             p_bitir()
             tur = m.group(1).lower()
             tur = KUTU_ESANLAM.get(tur, tur)
-            arg = [a.strip() for a in re.split(r"(?<!\\)\|", m.group(2))] if m.group(2).strip() else []
-            arg = [a.replace("\\|", "|") for a in arg]
+            arg = boru_bol(m.group(2)) if m.group(2).strip() else []
             if tur == "izah":
                 # Bölge: içi olağan biçimde ayrıştırılır (alt başlık, liste, tablo, resim, kutu); tek ':::' kapatır.
                 if izah_acik:
@@ -425,8 +427,11 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
                 icindekiler = False
                 metin = metin[:-3].strip()
             etiket = ""
-            if "|" in metin and sev == 1:
-                etiket, metin = [x.strip() for x in metin.split("|", 1)]
+            if sev == 1:
+                *once, metin = boru_bol(metin, 1)
+                etiket = "".join(once)
+                if re.search(r"[{}*\\]|\[\^", etiket):
+                    k.hatalar.append(f"satır {no}: bölüm etiketinde dipnot ve biçim işareti basılmaz: '{etiket}' (| işaretinden sonraki başlığa yazın)")
             sayac["b"] += 1
             k.bloklar.append({"tur": "baslik", "seviye": sev, "etiket": etiket, "metin": metin,
                               "id": f"{onek}{sayac['b']}", "toc": icindekiler and kisim != "acilis", "kisim": kisim, "satir": no})
@@ -508,7 +513,7 @@ def _govde(k: Kitap, satirlar, i, kisim="metin", onek="b"):
             for t in satirlar_t:
                 if re.fullmatch(r"\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?", t):
                     continue
-                hucreler.append([c.strip() for c in re.split(r"(?<!\\)\|", t.strip().strip("|"))])
+                hucreler.append(boru_bol(t.strip().strip("|")))
             if hucreler:
                 genislik = len(hucreler[0])
                 for j, r in enumerate(hucreler[1:], 1):

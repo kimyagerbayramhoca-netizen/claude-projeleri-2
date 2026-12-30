@@ -39,8 +39,8 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `tasma`, `kesim_isareti` | Kesim payı mm (3) ve kesim işaretleri |
 | `forma` | 0 = cilt türüne göre; 16 / 32 yazılırsa sayfa sayısı o katına tamamlanır |
 | `bolum_sag_sayfa` | Bölümler sağ (tek) sayfadan başlasın (evet) |
-| `dipnot_numara` | `bolum` (her bölümde 1'den), `surekli`, `sayfa` |
-| `dipnot_ayni_sayfada` | `evet` → sayfa altına sığmayan not sonraki sayfaya kaymaz, işaretinin bulunduğu satır da notla birlikte sonraki sayfaya iner (PDF). Sayfa altına tek başına sığmayan çok uzun notlar yine kayar. Seyrek dipnotlu kitapta fark etmez; sık dipnotlu kitapta sayfa altı boşluğu biraz artar, kitap yüzde bir kadar uzayabilir (hayır) |
+| `dipnot_numara` | `bolum` (her bölümde 1'den), `surekli` (bütün kitapta tek dizi), `sayfa` (her sayfada 1'den; EPUB ve TXT'de sayfa olmadığı için her bölümde 1'den) |
+| `dipnot_ayni_sayfada` | `evet` → sayfa altına sığmayan not sonraki sayfaya kaymaz, işaretinin bulunduğu satır da notla birlikte sonraki sayfaya iner (PDF). Tek başına sayfanın %60'ından uzun olan not yine kayar. Seyrek dipnotlu kitapta fark etmez; sık dipnotlu kitapta sayfa altı boşluğu biraz artar, kitap yüzde bir kadar uzayabilir (uzun notu çok olan küçük boy kitap daha fazla). Yazılmazsa yalnız `dipnot_numara: sayfa` olan kitapta açıktır: orada kayan not, kaydığı sayfadaki aynı numaralı notla karışırdı |
 | `kaynak_yeri` | Kutu kaynakları `dipnot`'a mı (varsayılan) yoksa kutunun altına mı (`kutu`) |
 | `meal` | Meali yazılmayan âyete otomatik meal: `diyanet`, `elmalili`, `vakfi` (Diyanet Vakfı), `ates` (Süleyman Ateş), `yildirim` (Suat Yıldırım), `golpinarli`, `bulac`, `ozturk`, `yuksel`, `yok`. Adla da yazılabilir: `"Süleyman Ateş"` |
 | `okunus` | `evet` → her âyet kutusuna Arapçanın altına Türkçe okunuş (çeviriyazı, Muhammet Abay) eklenir; künyeye kaynağı yazılır |
@@ -76,6 +76,8 @@ Kısım işareti yoksa her şey ana metindir.
 ### Fıkıhçılara göre                     ara başlık (içindekilerde yok)
 ## Kısaltmalar {-}                       {-} ile biten başlık içindekilere girmez
 ```
+
+Etiket düz yazıdır: dipnotu ve satır içi işaretleri `|` işaretinden sonraki başlığa yaz, etikete yazılırsa denetim kesin hata verir. `{{…|…}}` ve `{lugat:…|…}` gibi bir işaretin içindeki `|` başlığı bölmez; yazının kendisinde `|` gerekiyorsa `\|` yaz. Kutu başlığında ve tabloda da böyledir.
 
 ## 3. Paragraf, Arapça satır, ayraç, sayfa sonu
 
@@ -209,7 +211,7 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 | `{kuran:…}` | Atıfsız Kur'ân ibaresi (denetlenmez; mümkünse `{ayet:…}` kullan) |
 | `{{İhlâs}}`, `{{ihlâsı\|İhlâs}}` | Dizine girer (görünen \| dizin anahtarı) |
 | `{sav}` `{as}` `{ra}` `{rha}` `{ram}` `{rama}` `{rh}` `{cc}` | (s.a.v.) (a.s.) (r.a.) (r.anhâ) (r.anhüm) (r.anhümâ) (rh.a.) (c.c.) — biçimi künyeden |
-| `{lugat:ubûdiyet\|kulluk, Allah'a kul olma}` | Metinde yalnız "ubûdiyet" görünür; kelime ve anlamı kitap sonundaki **Lügatçe**'ye alfabetik girer. Aynı kelime sonra `{lugat:ubûdiyet}` diye anlamsız da işaretlenebilir |
+| `{lugat:ubûdiyet\|kulluk, Allah'a kul olma}` | Metinde yalnız "ubûdiyet" görünür; kelime ve anlamı kitap sonundaki **Lügatçe**'ye alfabetik girer. Aynı kelime sonra `{lugat:ubûdiyet}` diye anlamsız da işaretlenebilir. Madde başı büyük harfle basılır; "el-Fusûl" gibi harf-i tarifli ad olduğu gibi kalır |
 | `{tereddut:not}` | Tercümanın şüphe notu: baskıda, e-kitapta ve seste **görünmez**; `tahlil` raporunda satır numarasıyla listelenir ve `denetle` sayısını söyler. Emin olunmayan her okumaya konur; uzman bakmadan kitap yayımlanmaz |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 
@@ -224,6 +226,7 @@ Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik 
 | İş | Niyetsiz | Niyetle |      ilk satır başlık; ikinci satır --- ayırıcı
 |---|---|---|
 | Yemek | Âdet | İbâdete güç |
+| Uyku | Dinlenme | {lugat:ubûdiyet\|kulluk, Allah'a kul olma} |      hücrenin içindeki | işareti \| yazılır
 
 ![Süleymaniye Camii, avlu](resim/avlu.jpg){70%}      genişlik sayfa eninin yüzdesi
 
