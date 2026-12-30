@@ -38,6 +38,7 @@ Renkler: cini, nar, gece, safran, mor, zeytin, gul, toprak.
 - Çizimdeki en küçük yazı basılınca 5,5 puntonun altına inmez. Öğrencinin birbirinden ayıracağı piktogram (alev ile çember üstü alev) en az 8 mm basılır.
 - Harfle ya da sayıyla anılan parça (K, L, 1, 2) beyaz daire içinde yazılır ve hiçbir çizgiye değmez.
 - Ölçü kabında hacim su yüzeyinin en alt noktasından okunur; çizimde o nokta çizgiye gelir.
+- **Çizim de bilgidir:** doğa olayı ve aygıt gerçek biçimiyle çizilir, biçimi kaynaktan bakılır. Tropikal kasırgayı altından hortum inen bir bulut gibi çizmiştik; doğrusu, ortasında göz olan sarmal buluttur.
 - Fotoğraf ya da resim: basılacağı boyda en az 300 ppi. Kaynağını ve kullanım iznini kaydet.
 - Skill listesinde `gorsel-studyo` varsa poster, infografik ve kapak çizimi için yükle; çıktısını yine `baskiya_hazirla.py` ve `on_kontrol.py`'den geçir. Bu depoda henüz birlikte denenmedi.
 - Gerçek kişi, cami, kilise ve manastır sahnesi oyun ögesi yapılmaz; logo kullanılmaz.

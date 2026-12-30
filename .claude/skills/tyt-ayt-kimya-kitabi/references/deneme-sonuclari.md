@@ -229,7 +229,7 @@ O gün denenmeyenlerden sarmal test, AYT içeriği, konu anlatımının iki yeni
 |---|---|---|---|
 | TYT 1 konu anlatımı | 16 | 39 (32 Talim, 7 mini sınav) | 380 |
 | TYT 1 soru bankası | 14, çözümü 4 | 68 | 804 |
-| AYT 1 konu anlatımı | 20 | 45 (32 Talim, 13 mini sınav) | 596 |
+| AYT 1 konu anlatımı | 20 | 45 (32 Talim, 13 mini sınav) | 602 |
 | AYT 1 soru bankası | 18, çözümü 4 | 78 | 1441 |
 
 | Deneme | Sonuç |
@@ -237,7 +237,8 @@ O gün denenmeyenlerden sarmal test, AYT içeriği, konu anlatımının iki yeni
 | Öğrenci, öğretmen, siyah beyaz ve matbaa nüshaları | Dördü de temiz: taşma ve üst üste binme yok, Type 3 yok, CMYK ön kontrol 0 hata |
 | Bağımsız çözüm (danışman ajan, anahtarı görmeden) | Soru bankalarının 146 sorusu ilk turda, düzeltilen 67 soru ikinci turda aynı çıktı. AYT konu anlatımının 45 sorusu da aynı. TYT konu anlatımında danışman 24 sorunun cevap satırını gördü, o tur sayılmadı |
 | Son kör çözüm: düzeltilen ve körlüğü bozulan sorular, `danisman_paketi.js` ile | 68 sorunun 68'i anahtarla aynı, ağır kusur yok. Ders kitabına ya da birbirine benzeyen sekiz soru bundan sonra yenilendi |
-| İkinci kör çözüm: değişen 55 soru, yeni bir danışmanla | 54'ü anahtarla aynı. Biri çözülemedi: dayandığı tablo, pakete konmayan karşı sayfadaydı; o soru değişmemişti, ilk turda aynı çıkmıştı |
+| İkinci kör çözüm: değişen 55 soru, yeni bir danışmanla | 54'ü anahtarla aynı. Biri çözülemedi: dayandığı tablo, pakete konmayan karşı sayfadaydı; o soru değişmemişti, ilk turda aynı çıkmıştı. Değişen 12 söz grubunun 11'i kaynaklarla doğrulandı, birinin anlatımı düzeltildi (sayının neye göre olduğu yazmıyordu) |
+| Üçüncü kör çözüm: sözü en son değişen 12 madde, yeni bir danışmanla | 12'si de anahtarla aynı. Dört küçük kusur düzeltildi: iki belirsiz söz, birden çok cevabı olan bir "hangisi", yanlış biçimde çizilmiş bir kasırga |
 | Özgünlük taraması (`ozgunluk.py`) | 308 soru ve metin, 1981 kaynak parçasıyla karşılaştırıldı: birebir söz dizisi yok; bakılacak dört satırın üçü rastlantı, biri kendi iki sıralama sorumuzun ortak kökü |
 | Taramanın kaynakları | TYT ve AYT 2018–2026, MSÜ 2018–2026 (yayımlanan bölümü), MEB 9 ve 11. sınıf ders kitapları, MEB soru yazım kılavuzu, program metni. YGS ve LYS'ye kullanıcının kuralı gereği bakılmaz |
 | Göz kontrolü (yardımcı ajan, 86 sayfa görüntüsü; bulgular tek tek doğrulandı) | Renkli nüshalarda taşma ve üst üste binme görülmedi. 26 bulgunun 22'si düzeltildi: çoğu siyah beyazda soluk işaret ve çizimde küçük yazıydı. Kalan 4'ü kusur sayılmadı |

@@ -122,6 +122,9 @@ Denemelerde çıkan, betiğin göremediği kusurlar:
 - **Gerçek olmayan miktar:** sayı hayattaki yerine uymalı. Bir bardak su yaklaşık 10 mol, bir yetişkinin kanı yaklaşık 5 L'dir.
 - **Yazılmamış kabul:** çözüm için gereken her varsayım metinde durur. İki bilinmeyenli karışımda "yalnız bakır ve çinko", kandaki glikozda "hiç harcanmadan", "kana eşit dağıldığı" yazmazsa soru çözülemez.
 - **Verilenden çıkmayan ayrıntı:** etiket "çocukların erişemeyeceği yer" derken yargı "kilitli dolaba konmalıdır" derse yüksek raf da olacağından yargı tartışılır. Yargıdaki her söz verilenden kesin çıkmalı ya da kesin çürümeli: "lavabonun altındaki kilitsiz dolapta durmamalıdır".
+- **Sayının ölçüsü:** bir rapordan sayı alınırken neye göre karşılaştırıldığı da alınır. "Pamuklu torba en az 131 kez kullanılmalı" sayısı *aynı alışverişi taşımaya* göreydi; metinde yalnız "torba başına" yazınca bilgi yanlış oluyordu.
+- **"Hangisi" tek cevap aratır:** birden çok madde geçiyorsa kök "hangileri" der. "Bu kapıdan hangisi geçer?" sorusunda iki denklem geçiyordu; ilkini bulan durur.
+- **Açık uçlu "neden?":** neye dayanılacağı yazılmazsa günlük bilgiyle verilen cevap da savunulur. "Kutu neden ılıktır?" sorusuna "hastanın soluğu zaten ılık" diyen de haklıydı; "… denklemle açıkla" denince tek yol kaldı.
 - **Hangi ortalama:** "ortalaması" sözü tek başına düz ortalamayı söyler. Atom kütlesi doğadaki oranlara göre ortalamadır; şıkta ve çözümde böyle yazılır.
 - **"İçerir" sözü:** 180 g su "10 tane molekül" de içerir, çünkü daha çoğunu içerir. Kesin sayı isteniyorsa "10 molekülden oluşur", "toplam 3 mol … içerir" denir.
 - **Sağlık öğüdü:** "yara temizlemede kullanılır" gibi bir söz öğüt yerine geçer ve bugünkü önerilere uymayabilir. Maddenin ne olduğu söylenir, ne işe yarayacağı öğütlenmez.
