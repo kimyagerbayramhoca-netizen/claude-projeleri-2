@@ -206,6 +206,7 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-30 | Üç müellifin sayım cümlesi Arapçasıyla tablonun başında durur | Claude: 10, 5 ve 4'ün doğrudan delilidir; ayrı kutu sayfaya sığmıyordu |
 | 2026-12-30 | İbn Hazm'ın Eş'arî'yi Mürcie'den sayması, Sübkî'nin itirazıyla birlikte verilir; Ebû Hanîfe'nin Mürcie'de anılması 8. bölüme kalır | Claude: tarafsızlık; ağır bir nispet açıklamasız verilmesin |
 | 2026-12-30 | Kitap bekler, önce ortak `islami-kitap` skill'i geliştirilir. Skill değişikliği kullanıcı görmeden ana dala girmez | Kullanıcı kitaba şimdilik başlanmamasını, skill'in geliştirilmesini istedi; aynı skill'i öbür kitaplar da kullanıyor |
+| 2026-12-30 | Derleme usulü ayrı dosyada durur; dört küçük parçası tek PR'da toplanır. Bu kitaba özel tercihler (yazı tipi, 17 × 24 cm, konu adları, yorumun sahibi) genel kural yapılmadı | Claude: usul başka konularda da işe yarasın; kullanıcıya dört kez değil bir kez onay sorulsun |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -246,11 +247,16 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-29 | Doğruluk kuralları bu işe uyarlandı, "Doğrulanacaklar" listesi açıldı; kitabın metnine dokunulmadı | ana oturum |
 | 2026-12-30 | 1. cildin 8. sayfası bitti: "Üç müellif, üç sayı: 10, 5, 4" (üç sütunlu, on satırlık tablo; başında üç müellifin Arapça cümlesi; üç dipnot). Üç sayım cümlesi basılı nüshaların taramasından gözle okundu, *el-Fasl*'ın IV. cüzü yalnız Şâmile'den. Kaynak defterinde 83 kayıt var, uymayan yok. Denemede art arda beş tireli satır, Word'de boş kalan sayfa ve telefonda ortalanmayan tercüme çıktı; üçü de düzeltildi. İlk yedi sayfa değişmedi | ana oturum |
 | 2026-12-30 | Kitap kullanıcının sözüyle bekletildi, ortak `islami-kitap` skill'ine kaynak denetimi (`mukabele`) eklendi. Bu kitabın defterleri onunla sınandı: 1. ciltte 83, imanda 75 kayıttan uymayan yok; Şâmile'de bulunmayan beşi taramadan okunmuştu, makine onlara bakamadı. Denetim defterde gerçek eksik buldu ve tamamlandı: imanın kutularında anılıp kaydı tutulmamış üç kaynak (Ebû Dâvûd, nr. 4682; Eş'arî, *Makālât*, s. 138; Şehristânî, I, 141), eksik kesilmiş bir Beyhakî ve bir Bağdâdî alıntısı. Kitabın metnine dokunulmadı | ana oturum |
+| 2026-12-30 | Skill'in 2. parçasının ilki (2a) yazıldı: derleme kitabın usulü (`derleme-kitap.md`). Usulü bilmeyen iki ajana aynı kitap isteği verilip eski ve yeni skill karşılaştırıldı; usulü okuyan ajan sayfa tahminli fihristi verip durdu, onaydan sonra tek sayfa yazıp durdu. Takıldığı sekiz yer tek tek sınandı, belge ona göre düzeltildi. Deneme bir kod açığı da gösterdi: `#` bölümü olmayan kitapta TASLAK işareti basılmıyordu; kapatıldı, 14 sınama eklendi. Kitabın metnine dokunulmadı | ana oturum; denemeler iki Sonnet ajanı |
 
 ## Sıradaki adımlar
 **Kitap kullanıcının sözüyle bekliyor:** 9. sayfaya kullanıcı söyleyince geçilir. O zamana kadar ortak `islami-kitap` skill'i geliştirilir, her turda bir parça:
-- [ ] 1 Kaynak denetimi (`kitap.py mukabele`): yazıldı ve denendi; ana dala alınması kullanıcının onayını bekliyor
-- [ ] 2 Derleme kitap usulü: konu sırası, izah biçimi, harita, sayfa sayfa çalışma; izahsız, dipnotlu kitapta da çalışan kaynak defteri
+- [x] 1 Kaynak denetimi (`kitap.py mukabele`): yazıldı, denendi, kullanıcının onayıyla ana dala alındı (PR 33)
+- [ ] 2 Derleme kitap usulü (`islami-kitap/references/derleme-kitap.md`). Dört küçük parça, hepsi tek PR'da toplanır; bitince ana dala alınması sorulur:
+  - [x] 2a Usulün gövdesi: yazmadan önce, konunun iskeleti, nakil ve denge, sayfa sayfa çalışma
+  - [ ] 2b İzahın, yorumun ve özetin biçimi; kitabın başında söylenecekler; yeni derlemenin başlayacağı küçük, kaynaklı bir örnek konu
+  - [ ] 2c Akıl haritası: kitabın yazı tipiyle, siyah-beyaz, Görsel Stüdyo ile
+  - [ ] 2d Kaynak defteri izahsız, dipnotlu kitapta da `denetle` ile sınanır (kod ve sınama)
 - [ ] 3 Satır düzeni: satır sonunda bölünmeyen tarih, sayfa ve "Ehl-i"; `satirdene.py` ile `wordpunto.py`
 
 İman konusu, kullanıcının "Herşeyi görmek istiyorum" sözü üzerine durmadan tamamlandı. Kalan işler yine her turda bir parça yürür:

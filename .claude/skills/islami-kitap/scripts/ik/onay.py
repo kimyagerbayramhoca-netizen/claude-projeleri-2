@@ -4,7 +4,8 @@
 Künyede `uzman_onayi: gerekli` yazan kitapta her kısım bir uzmanın onayını bekler. Kısımlar:
   - her iki dilli kutu (tür: tercume; dipnotlarıyla birlikte),
   - her izah (tür: izah),
-  - kitapta ikisi de yoksa her '#' bölüm (tür: bolum).
+  - kitapta ikisi de yoksa her '#' bölüm (tür: bolum),
+  - o da yoksa (risale, numune sayfa) metnin tamamı (tür: bolum, kısım: Ana metin).
 Onaylar kitap klasöründeki `onay.yaml` dosyasında tutulur:
 
     kayitlar:
@@ -94,6 +95,9 @@ def birimler(k):
     if out:
         return out
     basliklar = [b for b in k.bloklar if b["tur"] == "baslik" and b["seviye"] == 1 and b["kisim"] == "metin"]
+    if not basliklar:  # bölümsüz kitap da onay bekler; yoksa TASLAK işareti hiç basılmazdı
+        ilk = next((b for b in k.bloklar if b["kisim"] == "metin" and b["tur"] != "kisim"), None)
+        basliklar = [{"satir": ilk["satir"], "metin": "Ana metin"}] if ilk else []
     for i, b in enumerate(basliklar):
         son = basliklar[i + 1]["satir"] - 1 if i + 1 < len(basliklar) else len(ham)
         parca = "\n".join(ham[b["satir"] - 1:son])

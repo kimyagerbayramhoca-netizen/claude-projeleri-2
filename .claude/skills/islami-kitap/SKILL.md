@@ -62,7 +62,7 @@ Her kitabın ilk sayfasına, iç kapaktan önce, `assets/acilis.md` kendiliğind
 
 ## İş akışı
 
-1. **İsteği anla.** Konu verip kitap yazdırmak mı, elindeki metni (docx, pdf, txt, yapıştırılmış metin) kitaplaştırmak mı? Boy ve cilt söylenmediyse **roman boy + amerikan cilt** varsayılanıyla ilerle ve sonunda bunu belirt; söylendiyse aşağıdaki "Boy ve cilt" tablosuyla künyeye yaz. Künye bilgileri (yazar, yayınevi, ISBN, sertifika) verilmediyse boş bırak: boş alan basılmaz.
+1. **İsteği anla.** Konu verip kitap yazdırmak mı, elindeki metni (docx, pdf, txt, yapıştırılmış metin) kitaplaştırmak mı? Birçok kaynaktan konu konu derlenecek kitapta (mukayeseli fıkıh ya da akaid, mezhepler, siyer, ahlâk, vaaz) önce `references/derleme-kitap.md`'yi oku: fihrist onaylanmadan metin yazılmaz, sonra sayfa sayfa ilerlenir. Boy ve cilt söylenmediyse **roman boy + amerikan cilt** varsayılanıyla ilerle ve sonunda bunu belirt; söylendiyse aşağıdaki "Boy ve cilt" tablosuyla künyeye yaz. Künye bilgileri (yazar, yayınevi, ISBN, sertifika) verilmediyse boş bırak: boş alan basılmaz.
 2. `kontrol`, sonra `yeni <klasör>`. Klasörü kullanıcının görebileceği çalışma dizininde aç.
 3. **Künyeyi doldur** (`kitap.md` başındaki `---` arası). Alanların hepsi şablonda açıklamalıdır.
 4. **İçeriği yaz ya da aktar.** Söz dizimi için `references/kaynak-bicimi.md`'yi oku (kutular, dipnotlar, satır içi âyet, dizin işareti, salavat kısaltmaları). Yazım ve kaynak gösterme için `references/yazim-kilavuzu.md`.

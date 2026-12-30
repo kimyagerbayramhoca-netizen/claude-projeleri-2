@@ -60,4 +60,4 @@ Cilt, sayfa ya da hadis numarasıyla atıf yapılan her eser burada da bulunur; 
 - Düz tırnak yaz; betik “ ” ’ işaretlerine çevirir. Alıntı içinde alıntı: ‘…’.
 - Üç nokta `...` → …; aralık için `-` (sayılar arası) → –; ara söz için boşluklu ` - ` → –.
 - Sayı ve birimler: "3 gün", "40 hadis", yüzyıl "IV. (X.) yüzyıl" ya da "4./10. yüzyıl" (birini seç).
-- Hicrî/milâdî tarih: "ö. 795/1393".
+- Hicrî/milâdî tarih: "ö. 795/1393". Hicrî yıl iki milâdî yıla yayılıyor, vefat ayı da bilinmiyorsa ikisi yazılır: "ö. 324/935-36". Tarih kaynaktan alınır (Ziriklî, *el-A'lâm*, Şâmile 12286); çevrim ezberden yapılmaz.
