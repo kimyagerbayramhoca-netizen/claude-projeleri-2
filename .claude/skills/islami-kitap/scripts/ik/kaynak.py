@@ -254,25 +254,16 @@ def _lugat_topla(k: Kitap):
 
 
 def lugat_listesi(k: Kitap):
-    """Lügatçe: [(harf, [(madde başı, anlam), …]), …]. Metinde küçük yazılan kelime de madde başında büyük harfle başlar
-    ("va'd" → "Va'd", "ehl-i sünnet" → "Ehl-i sünnet"); yalnız harf-i tarifli ad ("el-Fusûl", "er-Risâle") olduğu gibi kalır."""
-    from .satir import buyuk_harf
-    return [(harf, [(x if re.match(r"[ea]\w-", x) else buyuk_harf(x[:1]) + x[1:], anlam) for x, anlam in ogeler])
-            for harf, ogeler in _lugat_sirali(k)]
-
-
-def _lugat_sirali(k: Kitap):
-    """[(harf, [(kelime, anlam), …]), …] Türkçe alfabe sırasıyla. Aşağıdaki baş harf kuralı "va'd"i ve "ehl-i sünnet"i de harf-i tarif
-    sanır; doğrusunu lugat_listesi uygular. Kural, aynı satırı taşıyan PR #6 ile çakışmasın diye burada bırakıldı."""
+    """[(harf, [(kelime, anlam), …]), …] Türkçe alfabe sırasıyla."""
     from .satir import buyuk_harf, tr_sira
     out = []
     for kelime in sorted(k.lugat, key=tr_sira):
         ilk = buyuk_harf(kelime[:1]).replace("Â", "A").replace("Î", "İ").replace("Û", "U")
         if not out or out[-1][0] != ilk:
             out.append((ilk, []))
-        # Madde başları tek biçimde: metinde cümle ortasında geçtiği için küçük yazılan kelime de sözlükte
-        # büyük harfle başlar ("kesbî" → "Kesbî"); "el-Fusûl" gibi harf-i tarifli adlar olduğu gibi kalır.
-        bas = kelime if re.match(r"\w{1,3}[-'’]\w", kelime) else buyuk_harf(kelime[:1]) + kelime[1:]
+        # Madde başları tek biçimde: metinde cümle ortasında geçtiği için küçük yazılan kelime de sözlükte büyük harfle başlar
+        # ("kesbî" → "Kesbî", "va'd" → "Va'd"); yalnız harf-i tarifli ad ("el-Fusûl", "er-Risâle") olduğu gibi kalır.
+        bas = kelime if re.match(r"[ea]\w-", kelime) else buyuk_harf(kelime[:1]) + kelime[1:]
         out[-1][1].append((bas, k.lugat[kelime]))
     return out
 
