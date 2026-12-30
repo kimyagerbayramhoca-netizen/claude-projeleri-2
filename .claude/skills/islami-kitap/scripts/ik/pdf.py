@@ -12,8 +12,9 @@ from pathlib import Path
 from . import dipnot as dipnotmod
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
+from . import satir as satirmod
 from .duzen import Duzen
-from .satir import buyuk_harf, cozumle, dizinsiz, duz_baslik, tipografi, tr_sira
+from .satir import buyuk_harf, cozumle, tipografi, tr_sira
 from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri, hecelemeyi_kaydet
 
@@ -179,7 +180,7 @@ class HtmlYazar:
     def baslik(self, b):
         """Dipnotlu başlığın dipnotsuz yazısı data-ust'a konur; üst başlık ve yer imi onu basar (kitap.css), yoksa numara oraya da geçer."""
         h, ic = f"h{b['seviye']}", self.ic(b["metin"])
-        ust = f' data-ust="{E(duz_baslik(b["metin"], self.k))}"' if DN_SON in ic else ""
+        ust = f' data-ust="{E(satirmod.duz_baslik(b["metin"], self.k))}"' if DN_SON in ic else ""
         return f'<{h} id="{b["id"]}"{ust}>{ic}</{h}>'
 
     def karekod(self, adres, aciklama="", ortali=False):
@@ -365,7 +366,7 @@ class HtmlYazar:
         return f'<section class="icindekiler"><h1 class="ozel-baslik" id="icindekiler">İçindekiler</h1><ul>{"".join(sat)}</ul></section>'
 
     def ic_duz(self, metin):
-        metin = dizinsiz(metin)
+        metin = satirmod.dizinsiz(metin)
         # içindekilerde dipnot ve dizin işareti olmaz
         return self.ic(re.sub(r"\[\^[^\]]+\]", "", metin).replace("{{", "").replace("}}", ""))
 
