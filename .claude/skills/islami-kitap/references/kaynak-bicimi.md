@@ -172,7 +172,7 @@ Gazâlî bu ilmin öteki ilimler arasındaki yerini anlatacak.
 ```
 Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZAH" etiketi bulunur. Eser metninden böylece ayrılır. Eşanlamları `serh` ve `aciklama`. Word'de çizgili başlık satırıyla, TXT'de `~` çizgileriyle gösterilir. Sesli kitapta "Açıklama: …" ve "Açıklamanın sonu" diye anons edilir.
 
-İzahtaki kaynak atıfları `(*Eser*, cilt, sayfa)` ya da `(Yazar, *Eser*, cilt, sayfa)` biçiminde yazılır. Kitap klasöründe `kaynak-defteri.yaml` varsa her atıf orada kayıtlı olmalıdır (bk. `references/agir-metin.md` § Kontrol noktaları). Birçok eserden derlenen kitapta izahın kaynağı dipnotla verilir, şablonu da başkadır (`references/derleme-kitap.md` § 3).
+İzahtaki kaynak atıfları `(*Eser*, cilt, sayfa)` ya da `(Yazar, *Eser*, cilt, sayfa)` biçiminde yazılır. Kitap klasöründe `kaynak-defteri.yaml` varsa her atıf orada kayıtlı olmalıdır (bk. `references/agir-metin.md` § Kontrol noktaları). Birçok eserden derlenen kitapta izahın kaynağı dipnotla verilir ve `denetim/kaynak-defteri.yaml`'a yazılır, şablonu da başkadır (`references/derleme-kitap.md` § 3).
 
 Şu durumlar kesin hatadır: kapanmamış izah, iç içe izah ve izahın içinde `::: paralel`. İzah açıkken bir `#` bölüm başlığı gelirse izah orada kapatılır ve hata verilir. İzahın hemen ardından paralel gelirse paralel yine sol sayfadan başlar. İzah tek sayıda sayfa tutarsa araya boş bir sayfa girer. `yap` bunu satır numarası ve sayfasıyla `not:` olarak bildirir. İzahı bir sayfa kısaltmak ya da uzatmak boşluğu kapatır.
 
@@ -207,11 +207,11 @@ Dipnot, `{lugat:…}`, `{{…}}` ve `{ayet:…}` haritaya yazılmaz, metindeki k
     Devam satırı (4 boşluk girinti).
 
     إِنَّ الْعَمَلَ إِذَا كَانَ خَالِصًا …      ← Arapça dipnot paragrafı (sağdan sola)
-    "Amel hâlis olur da…" Bk. İbn Receb, Câmiu'l-ulûm, I, 72.
+    "Amel hâlis olur da…" Bk. İbn Receb, *Câmiu'l-ulûm*, I, 72.
 ```
 
 - Kimlik (`omer`) serbesttir; numarayı betik verir.
-- Tanım belgede herhangi bir yerde olabilir; bir dipnot bir kez çağrılır (aynı kaynağa ikinci kez atıf için yeni dipnot aç: `[^omer2]: a.g.e., I, 73.`).
+- Tanım belgede herhangi bir yerde olabilir; bir dipnot bir kez çağrılır (aynı kaynağa ikinci kez atıf için yeni dipnot aç: `[^omer2]: İbn Receb, *Câmiu'l-ulûm*, I, 73.`).
 - Kutu kaynakları (`kaynak_yeri: dipnot`) kendiliğinden dipnot olur; ayrıca yazma.
 
 ## 6. Satır içi biçimler

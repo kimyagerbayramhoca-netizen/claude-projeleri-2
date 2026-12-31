@@ -108,10 +108,10 @@ Bölüme başlarken, metinden önce, `notlar/bolumN-plan.md` açılır. İçinde
 
 Her sayfada sıra aynıdır:
 
-1. **Kaynağı aç.** Arapça cümle, yeri ve linki önce deftere, metin sonra yazılır. Derlemede tek defter vardır: `denetim/kaynak-defteri.yaml`. İzahın kaynakları da oraya yazılır.
+1. **Kaynağı aç.** Arapça cümle, yeri ve linki önce deftere, metin sonra yazılır. Derlemede tek defter vardır: `denetim/kaynak-defteri.yaml`. İzahın kaynakları da oraya yazılır. Dipnotta ve kutunun altında yazılan her yerin orada kaydı olur, sayfa aralığının ("s. 12–14") iki ucunun da. Dipnotta eserin adı kısaltılabilir (*Tabakāt*), kutunun altına defterdeki adıyla yazılır.
 2. **Yaz.** Âlim ilk anışta bir iki kelimeyle tanıtılır, vefat tarihi yanında verilir (`yazim-kilavuzu.md` § Noktalama ve tipografi). Tarihin dayanağı defterin sonundaki listeye yazılır.
 3. **Diz ve bak.** `yap kitap.md --bicim pdf`, sonra `pdftoppm -r 200 -f N -l N -png cikti/<ad>.pdf sayfa` (N, PDF'teki sıradır). Resmi aç ve okuyucu gibi oku.
-4. **Denetle.** `denetle`, sonra `mukabele`. `✗` ve `–` kalmaz, `?` kaynağından okunur.
+4. **Denetle.** `denetle`, sonra `mukabele`. `✗` ve `–` kalmaz, `?` kaynağından okunur. `denetle` şunları `•` ile bildirir, kayıt ya da metin düzeltilir: yazılıp da defterde kaydı olmayan yer, söyleyeni yazılmamış nakil, söyleyeni anıldığı yerde geçmeyen söz. Sınırı: kaydın o söz için tutulup tutulmadığına bakmaz, aynı sayfanın başka bir kaydı varsa susar; hadisin bab numarasını da sormaz. Onları ara başlık bitince denetçi okur.
 5. **Gönder ve dur.** Yalnız o sayfanın resmi ya da PDF'i gider. Sıradaki sayfayı tek cümleyle söyle. Kullanıcı "durmadan devam et" derse yalnız bu durak kalkar, öbür dört adım her sayfada yapılır.
 
 Bitmiş sayfada en çok bir büyük öge (tablo, harita, uzun alıntı; kısa âyet ve hadis kutusu sayılmaz) bulunur, tablo sayfaya bölünmez, sayfanın sonunda başlık ya da tek satır kalmaz. Karşılıklı iki sayfa birlikte düşünülür.

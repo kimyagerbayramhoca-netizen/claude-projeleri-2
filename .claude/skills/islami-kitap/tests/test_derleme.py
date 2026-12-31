@@ -14,7 +14,7 @@ import pytest
 
 SKILL = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SKILL / "scripts"))
-from ik import atif, defter, denetim, harita, kaynak, mukabele, pdf, samile  # noqa: E402
+from ik import defter, denetim, harita, kaynak, mukabele, pdf, samile  # noqa: E402
 
 DOSYALAR = ["denetim/kaynak-defteri.yaml", "kitap.md", "notlar/bolum1-plan.md"]
 IZAH = ["Ne aranıyor?", "Delil delil", "Bir bakışta", "Kilit kavramlar", "Neden önemli?"]
@@ -90,12 +90,12 @@ def test_ornekte_basilan_arapca_defterde(ornek, kayitlar, tmp_path):
         assert [b.metin for b in s.bulgular] == ["sayfa açılamadı: yalnız defterdeki alıntıyla karşılaştırıldı"], s.ad
 
 
-def test_ornekteki_dipnotlar_defterde(ornek, kayitlar):
-    """Metindeki ve izahtaki her dipnotun eseri ve yeri defterde kayıtlıdır (kutuların kaynağına yukarıda bakıldı)."""
-    notlar = {ad: atif.atif_coz(" ".join(m for _, m in notu)) for ad, notu in ornek.dipnotlar.items() if not ad.startswith("__")}
-    assert len(notlar) > 20 and all(notlar.values())
-    assert not [(ad, a.yazi) for ad, atiflar in notlar.items() for a in atiflar
-                if not any(mukabele._ayni_eser(a, r) and mukabele._yeri_tutar(a, r["yer"]) for r in kayitlar)]
+def test_ornekteki_kaynaklar_defterde(ornek, kayitlar):
+    """Dipnotta ve kutunun altında yazılan her yerin kaydı vardır, söz söyleyenine nispet edilmiştir. Kaydı silinen eser bildirilir."""
+    assert defter.denetle(ornek) == ([], ["kaynak-defteri.yaml: 27 alıntı linkindeki sayfayla karşılaştırılmadı: kitap.py mukabele <kitap.md>"])
+    for eser in {r["eser"] for r in kayitlar}:
+        bulgular = defter.anilanlari_denetle(ornek, [r for r in kayitlar if r["eser"] != eser], [], [])
+        assert len(bulgular) == 1 and "kaynağın kaydı yok" in bulgular[0], (eser, bulgular)
 
 
 def test_izah_basligi_bolunmez(tmp_path):

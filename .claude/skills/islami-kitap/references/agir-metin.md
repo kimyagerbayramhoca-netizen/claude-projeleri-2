@@ -141,7 +141,7 @@ Yalnız atfı görülmüş, asıl sayfası açılmamış kaynak `tercume-notlari
 
 Bunlar Mustasfâ izahlarının bağımsız denetiminde bulunan hata türlerinden çıkarıldı: yanlış nispet, nakledenle söyleyenin karışması, müellife metninde olmayan kelimenin yüklenmesi. İlk üçünü makine yakalar. Onay kaydı ise yayın kapısıdır.
 
-**1. Kaynak defteri** (`kaynak-defteri.yaml`, kitap klasöründe; `denetle` ve `yap` okur). İzahtaki her atıf için bir kayıt tutulur: eser (yalnız adı; yazar kendi alanına), yer (izahta yazıldığı gibi), yazar, Şâmile linki ve dayanılan Arapça cümle (`alinti`, Şâmile'den aynen). Defter varken kaydı olmayan atıf **kesin hata** verir. Bir sayfa aralığı değişirse de atıf düşer; Semerkandî'nin s. 201'i böyle yakalanırdı. İzahta atıf var da defter yoksa uyarı verilir. Örnek: `ornek-cikti/mustasfa/kaynak-defteri.yaml`.
+**1. Kaynak defteri** (`kaynak-defteri.yaml`, kitap klasöründe; `denetle` ve `yap` okur). İzahtaki her atıf için bir kayıt tutulur: eser (yalnız adı; yazar kendi alanına), yer (izahta yazıldığı gibi), yazar, Şâmile linki ve dayanılan Arapça cümle (`alinti`, Şâmile'den aynen). Defter varken kaydı olmayan atıf **kesin hata** verir. Bir sayfa aralığı değişirse de atıf düşer; Semerkandî'nin s. 201'i böyle yakalanırdı. İzahta atıf var da defter yoksa uyarı verilir. Örnek: `ornek-cikti/mustasfa/kaynak-defteri.yaml`. Birçok eserden derlenen kitapta defter `denetim/` altındadır ve dipnotlarla kutuların kaynağını tutar; orada eksik kayıt hata değil `•` uyarısıdır (`derleme-kitap.md` § 6).
 
 ```yaml
 kayitlar:
@@ -185,7 +185,7 @@ Sınırı: `✓` yalnız sözün gösterilen yerde bulunduğunu söyler. Tercüm
 
 Sayfalar saniyede en çok iki tane inerek `.onbellek/samile/` klasörüne konur (500 sayfa yaklaşık beş dakika; yarıda kalırsa kaldığı yerden sürer), sonraki çalıştırma ağ istemez. Bu klasör neşrin metnidir, depoya girmez. `denetle` ve `yap` Şâmile'den sayfa indirmez: henüz karşılaştırılmamış ya da uymayan alıntıyı `•` ile hatırlatır.
 
-**2. Nakil uyarısı** (aynı defterden). Alıntıda «قال، حكى، نقل، سمعت، روى، كتب إليّ» gibi bir kelime geçiyorsa söz başkasının olabilir. Bu durumda asıl söyleyen `soyleyen:` ile yazılır. Söz yazarın kendi anlatımıysa `nakil: yok` yazılır. `soyleyen` yazılmışsa o ad, atfın geçtiği paragrafta da geçmelidir; geçmiyorsa uyarı verilir: "söz yanlış kişiye nispet edilmiş olabilir". Sübkî'nin babasının mektubu, İbnü's-Salâh'ın İbn Yûnus'tan duyması ve İbn Bedrân'ın "sikât"tan nakli bu türdendi.
+**2. Nakil uyarısı** (aynı defterden). Alıntıda «قال، حكى، نقل، سمعت، روى، كتب إليّ» gibi bir kelime geçiyorsa söz başkasının olabilir. Bu durumda asıl söyleyen `soyleyen:` ile yazılır. Söz yazarın kendi anlatımıysa `nakil: yok` yazılır. `soyleyen` yazılmışsa o ad, atfın geçtiği paragrafta da geçmelidir; geçmiyorsa uyarı verilir: "söz yanlış kişiye nispet edilmiş olabilir". Birkaç söyleyen `;` ile ayrılır; metinde topluca anılıyorlarsa adları ayraca yazılır: `soyleyen: "üç imam (Ebû Hanîfe, Ebû Yûsuf ve Muhammed)"`. Sübkî'nin babasının mektubu, İbnü's-Salâh'ın İbn Yûnus'tan duyması ve İbn Bedrân'ın "sikât"tan nakli bu türdendi.
 
 **3. Müellife nispet taraması** (`tahlil` raporunun "İzahta müellife nispet" bölümü). Taranan cümleler:
 - "Ne yapıyor?" ve "Akış" altındaki her cümle;
