@@ -92,6 +92,31 @@ terimler:
     tanim: 'Haber bahsinde "فعل الأئمة" halifelerin uygulamasıdır; müellif dört halifeye hem "الخلفاء الأربعة" hem "الأئمة الأربعة" der.'
     kaynak: "Cessâs, el-Fusûl, III, 335 (676/900)"
     tur: terim
+  - ar: [البلوى]
+    tr: [belvâ, herkesin karşılaştığı]
+    tanim: '"عموم البلوى" (umûmü''l-belvâ): Bir hükmün belirli bir kimseye mahsus kalmayıp herkesin karşılaştığı, bu yüzden herkesin bilmeye ihtiyaç duyduğu bir iş hakkında olması.'
+    kaynak: "Cessâs, el-Fusûl, III, 107 (676/733); Isfahânî, Beyânü'l-Muhtasar, I, 746 (8156/730): ما يحتاج إليه عموم الناس من غير أن يكون مخصوصا بواحد دون آخر; DİA'da madde başı UMÛMÜ'l-BELVÂ"
+    tur: terim
+  - ar: [مضطرب, اضطرابه]
+    tr: [tutarsız, muztarib]
+    tanim: 'Râvilerin birbirine aykırı biçimlerde naklettiği, bu yüzden güven vermeyen haber.'
+    kaynak: "İbnü's-Salâh, Ulûmü'l-hadîs, s. 93–94 (22870/90–91): هو الذي تختلف الرواية فيه فيرويه بعضهم على وجه وبعضهم على وجه آخر مخالف له; Cessâs, Ahkâmü'l-Kur'ân, III, 201 (23579/971); DİA'da madde başı MUZTARİB"
+    tur: terim
+  - ar: [بغرة]
+    tr: [gurre]
+    tanim: 'Bir köle ya da bir câriye; düşürülen ölü ceninin diyeti olarak verilir.'
+    kaynak: "Kâmûs Tercümesi, III, 2224: köleye ve câriyeye denir; Müslim, no. 1683 (1727/4337)"
+    tur: terim
+  - ar: [جارتين]
+    tr: [hanım, kuma, câre]
+    tanim: Aynı erkeğin iki hanımından her biri; "yakın, bitişik" anlamındaki kökten gelir.
+    kaynak: "Tâcü'l-arûs, X, 488 (7030/5408), bu hadis için: أي امرأتين ضرتين; Cessâs, Şerhu Muhtasari't-Tahâvî, III, 347 (16546/1464): فسميت جارة، لقربها منه ببدنها"
+    tur: terim
+  - ar: [بمسطح]
+    tr: [çadır direği, mistah]
+    tanim: Çadırı ayakta tutan direk.
+    kaynak: "Ebû Dâvûd, no. 4572 (1726/6277), Ebû Ubeyd'den: عود من أعواد الخباء; Kâmûs Tercümesi, II, 1148; Cessâs, Şerhu Muhtasari't-Tahâvî, III, 347: بعمود فسطاط"
+    tur: terim
 # Mekanik karşılaştırmanın (tahlil) bakılıp doğru bulunan ipuçları (2026-12-24). Kelimeler metinde durdukça yeniden sorulmaz.
 izah_bicimleri:   # aynı kelimenin metinde geçen öteki biçimleri; yalnız izah sınamasında sayılır
   باطل: [بطلان]

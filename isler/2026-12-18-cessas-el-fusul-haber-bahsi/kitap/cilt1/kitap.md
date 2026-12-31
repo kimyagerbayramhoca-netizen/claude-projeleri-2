@@ -4184,6 +4184,38 @@ Sıra Ömer'in haberlerinde: İzin isteme haberinde Ebû Mûsâ'dan niçin ikinc
 
 [^okuma140]: Neşirdeki "يَبْعُدْ" (… olması uzak değildir) muhakkikin düzeltmesidir; asıl nüshada "يجد" yazılıdır (III, 106, dn. 2). *Bize göre* "يَخْلُ" olmalıdır, tercüme buna göredir (krş. III, 259: "فَلَمْ تَخْلُ الْأُمَّةُ مِنْ أَنْ يَكُونَ").
 
+::: paralel Ömer'in Şahit İstemesi ve Hamel b. Mâlik'in Haberi | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 107 (Şâmile neşri, kitap nr. 676)
+وَأَمَّا رَدُّ عُمَرَ لِخَبَرِ أَبِي مُوسَى الْأَشْعَرِيِّ فِي الِاسْتِئْذَانِ - فَإِنَّ وَجْهَهُ: أَنَّ ذَلِكَ مِمَّا بِالنَّاسِ إلَى مَعْرِفَتِهِ حَاجَةٌ عَامَّةٌ، لِعُمُومِ الْبَلْوَى بِهِ فَاسْتَنْكَرَ وُرُودَهُ مِنْ طَرِيقِ الْآحَادِ، وَهَذَا عِنْدَنَا إحْدَى الْعِلَلِ الَّتِي يُرَدُّ بِهَا أَخْبَارُ الْآحَادِ عَلَى نَحْوِ مَا ذَكَرْنَا فِي رِوَايَةِ الْهِلَالِ، وَخَبَرُ مَنْ أَخْبَرَ عَنْ فِتْنَةٍ وَقَعَتْ فِي الْجَامِعِ، أَوْ فِي عَرَفَاتٍ، قُتِلَ فِيهَا خَلْقٌ، فَلَا يُخْبِرُ أَحَدٌ بِمِثْلِ خَبَرِهِ فَنَسْتَدِلُّ بِذَلِكَ عَلَى بُطْلَانِهِ.
+
+وَأَمَّا رَدُّ عُمَرَ لِخَبَرِ الْمُغِيرَةِ فِي الْجَدِّ حَتَّى شَهِدَ مَعَهُ مُحَمَّدُ (بْنُ) مَسْلَمَةَ، فَإِنَّهُ إنْ ثَبَتَ الْخَبَرُ عَلَى هَذَا الْوَجْهِ - كَانَ وَجْهُهُ بَعْضَ مَا ذُكِرَ فِي تَثَبُّتِ أَبِي بَكْرٍ فِي خَبَرِ الْمُغِيرَةِ، فِي مِيرَاثِ الْجَدَّةِ.
+
+عَلَى (أَنَّ) مَا رُوِيَ عَنْ مُحَمَّدِ بْنِ مَسْلَمَةَ وَالْمُغِيرَةِ: أَنْ يَأْتِيَ بِمَنْ يَشْهَدُ مَعَهُ فِي خَبَرِ حُكْمِ الْجَنِينِ مُضْطَرِبٌ، وَإِنَّمَا يَرْوِيهِ عُرْوَةُ بْنُ الزُّبَيْرِ وَهُوَ لَمْ يَشْهَدْ هَذِهِ الْقِصَّةَ، وَلَا كَانَ مَوْجُودًا فِي ذَلِكَ الْوَقْتِ، وَاَلَّذِي يَدُلُّ عَلَى اضْطِرَابِهِ أَنَّهُ مَشْهُورٌ عَنْ عُمَرَ أَنَّهُ قَالَ «ذكر اللَّهَ امْرَأً سَمِعَ مِنْ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - فِي الْجَنِينِ شَيْئًا، فَقَامَ إلَيْهِ حَمَلُ بْنُ مَالِكٍ فَقَالَ: كُنْت بَيْنَ جَارَتَيْنِ لِي فَضَرَبَتْ إحْدَاهُمَا بَطْنَ الْأُخْرَى بِمِسْطَحٍ، فَأَلْقَتْ جَنِينًا مَيِّتًا، فَقَضَى فِيهِ رَسُولُ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - بِغُرَّةٍ». فَقَالَ عُمَرُ: «كِدْنَا أَنْ نَقْضِيَ فِي مِثْلِ هَذَا بِرَأْيِنَا».
+
+وَفِي بَعْضِ الْأَخْبَارِ لَوْ لَمْ نَسْمَعْ هَذَا - لَقَضَيْنَا فِيهِ بِغَيْرِ هَذَا.
+
+فَإِنْ كَانَ الصَّحِيحُ خَبَرَ حَمَلِ بْنِ مَالِكٍ وَقَدْ قَبِلَهُ عُمَرُ وَعَمِلَ بِهِ - فَالْخَبَرُ الَّذِي فِيهِ: أَنَّهُ سَأَلَ الْمُغِيرَةَ، مَنْ يَشْهَدُ مَعَهُ فِي ذَلِكَ غَيْرُ صَحِيحٍ، وَإِنْ كَانَ خَبَرُ الْمُغِيرَةِ وَمُحَمَّدِ بْنِ مَسْلَمَةَ مُقَدَّمًا لِخَبَرِ حَمَلِ بْنِ مَالِكٍ، وَقَدْ ثَبَتَ ذَلِكَ عِنْدَهُ، فَكَيْفَ سَأَلَ النَّاسَ بَعْدَ ذَلِكَ عَنْ قَضِيَّةِ النَّبِيِّ - عَلَيْهِ السَّلَامُ - فِي الْخَبَرِ، مَعَ تَقَدُّمِ سَمَاعِهِ لِحُكْمِهِ، وَثُبُوتِهِ عِنْدَهُ بِخَبَرِ اثْنَيْنِ؟ فَهَذَا يَدُلُّ عَلَى فَسَادِ الْخَبَرِ الَّذِي ذُكِرَ فِيهِ سُؤَالٌ عَنْ الْمُغِيرَةِ مَنْ يَشْهَدُ مَعَهُ.
+---
+Ömer'in, Ebû Mûsâ el-Eş'arî'nin izin isteme hakkındaki haberini reddetmesine gelince, bunun açıklaması (vech) şudur: [İzin isteme], herkesin karşılaştığı bir iş olduğu için (umûmü'l-belvâ) insanların bilmeye genel ihtiyaç duyduğu şeylerdendir. [Ömer] de bu yüzden böyle bir haberin âhâd yoluyla gelmesini yadırgamıştır. Bu, bize göre âhâd haberlerin reddedilmesine sebep olan illetlerden biridir. Hilâlin görülmesi[^okuma141] hakkında ve camide yahut Arafat'ta pek çok kimsenin öldürüldüğü bir kargaşa (fitne) çıktığını haber veren kimsenin haberi hakkında zikrettiğimiz de böyledir: Başka hiç kimse onunkine benzer bir haber vermeyince, bununla o haberin bâtıl olduğuna istidlâl ederiz.
+
+Ömer'in, Muğîre'nin cenin hakkındaki haberini[^okuma142] Muhammed b. Mesleme onunla birlikte şahitlik edinceye kadar reddetmesine gelince: Haber bu şekliyle sabitse, bunun açıklaması (vech), Ebû Bekir'in, Muğîre'nin ninenin mirası hakkındaki haberini araştırmasına (tesebbüt) dair zikredilenlerden biridir.
+
+Kaldı ki[^okuma143] Muhammed b. Mesleme ile Muğîre'den, ceninin hükmüne dair haberde [Muğîre'nin] kendisiyle birlikte şahitlik edecek birini getirmesi [istendiği] yolunda rivayet edilen şey tutarsızdır (muztarib). Bunu ancak Urve b. ez-Zübeyr (ö. 94/713) rivayet eder [Buhârî, no. 6905–6908; Müslim, no. 1683]; o ise bu olayda bulunmamıştır, o vakit dünyada da yoktu. Tutarsız olduğuna delâlet eden şey, Ömer'in şöyle dediğinin meşhur olmasıdır: "Peygamber'den {sav} cenin hakkında bir şey işitmiş olan kimseye Allah'ı hatırlatırım[^okuma144]; [bildiğini söylesin]." Bunun üzerine Hamel b. Mâlik kalkıp yanına varmış ve şöyle demiştir: "İki hanımım (câre) vardı. Biri ötekinin karnına çadır direğiyle (mistah) vurdu, öteki de ölü bir cenin düşürdü. Resûlullah {sav} onun hakkında gurre [bir köle ya da bir câriye] verilmesine hükmetti." Ömer de "Az kalsın böyle bir meselede kendi görüşümüzle (re'y) hükmedecektik" demiştir [Şâfiî, *er-Risâle*, s. 426–427; lafız farkıyla].
+
+Bazı rivayetlerde ise [Ömer'in sözü şöyledir]: "Bunu işitmeseydik bu konuda başka türlü hükmederdik" [Beyhakî, *es-Sünenü'l-kübrâ*, no. 16490].
+
+Sahih olan, Ömer'in kabul edip amel ettiği Hamel b. Mâlik haberi ise, [Ömer'in] Muğîre'ye bu hususta kendisiyle birlikte kimin şahitlik edeceğini sorduğunu bildiren haber sahih değildir. Muğîre ile Muhammed b. Mesleme'nin haberi Hamel b. Mâlik'in haberinden önce ise ve [Ömer'in] nezdinde sabit olmuşsa, [Ömer] bundan sonra insanlara Peygamber'in {sav} cenin hakkındaki hükmünü[^okuma145] nasıl sormuş olabilir? Hâlbuki bu hükmü daha önce işitmiş, hüküm onun nezdinde iki kişinin haberiyle sabit olmuştu. Bu da, Muğîre'ye kendisiyle birlikte kimin şahitlik edeceğinin sorulduğunu zikreden haberin bozuk olduğuna delâlet eder.
+:::
+
+[^okuma141]: Neşirde "رِوَايَةِ" (rivayet) yazılıdır (III, 107). *Bize göre* "رُؤْيَةِ" (görülme) olmalıdır: Cessâs'ın gönderdiği yerde "وَكَمَا نَقُولُ فِي رُؤْيَةِ الْهِلَالِ" (hilâlin görülmesi hakkında da böyle deriz) denir (III, 102).
+
+[^okuma142]: Neşirde "فِي الْجَدِّ" (dede hakkında) yazılıdır (III, 107). *Bize göre* "الْجَنِينِ" (cenin) olmalıdır: Ömer'in Muğîre'den şahit istediği olay cenin diyetidir [Müslim, no. 1683]; Cessâs da hemen ardından onu "خَبَرِ حُكْمِ الْجَنِينِ" (ceninin hükmüne dair haber) diye anar. Muhakkike göre bu haber daha önce muhatabın ağzından aktarılmamıştır (III, 107, dn. 2); *bize göre* III, 103'te "الْحَبْسِ" diye yazılan haber budur.
+
+[^okuma143]: "(بْنُ)" ile "(أَنَّ)" asıl nüshada yoktur, muhakkik eklemiştir. İkincisinin, cümlede düşmüş olabilecek yeri bağladığını söyler (III, 107, dn. 1–2).
+
+[^okuma144]: Neşirde "ذكر" yazılıdır (III, 107). *Bize göre* "أُذَكِّرُ" (hatırlatırım) olmalıdır: Şâmile nüshasında ve rivayetin kaynaklarında böyledir [Şâfiî, *er-Risâle*, s. 426–427; Beyhakî, *es-Sünenü'l-kübrâ*, no. 16490].
+
+[^okuma145]: Neşirde "فِي الْخَبَرِ" (haberde) yazılıdır (III, 107). *Bize göre* kelime "الْجَنِينِ" (cenin) olmalıdır: Ömer'in insanlara sorduğu şey ceninin hükmüdür. Cessâs aynı soruyu "قَضَاءَ رَسُولِ اللَّهِ … فِي الْجَنِينِ" (Resûlullah'ın {sav} cenin hakkındaki hükmü) diye aktarır (Cessâs, *Ahkâmü'l-Kur'ân*, III, 201). Asıl nüshada III, 97'de de cenin kelimesi beklenen yerde "الخبر" yazılıdır (III, 97, dn. 4).
+
 == SON KISIM ==
 
 # Kaynakça
