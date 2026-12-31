@@ -2,7 +2,7 @@
 baslik: Akaid derlemesi: selef, Mâtürîdî, Eş'arî ve mukayese
 durum: aktif
 baslangic: 2026-12-25
-guncelleme: 2026-12-30
+guncelleme: 2026-12-31
 etiketler: kitap,akaid,tercume,belge
 ---
 
@@ -47,7 +47,7 @@ Satılıp satılmayacağı belli değil. Satılacaksa önce teklif hazırlanır.
 - Mezhep ya da fırka örnekleri tek taraftan seçilmez; bir sayfa bir mezhepten örnekle bitiyorsa yanına öbüründen de örnek konur.
 - **Fırka adını kimin koyduğu söylenir.** Muhalifin verdiği ad, o topluluğun kendi adıymış gibi yazılmaz. "Ehl-i sünnet" sözünün geniş, dar ya da hadisçilere mahsus anlamından hangisinin kastedildiği her yerde belli olur.
 - Yazım: ق ve غ harfinden sonraki uzun a `ā` ile yazılır (*Makālât*, *Tabakāt*, *el-İntikā*, Kādî); ك harfinden sonraki `â` kalır (zekât, inkâr, kâfir).
-- Kitap dosyaları depoya konmaz, kullanıcıya doğrudan gönderilir.
+- Kitap dosyaları bu depoya konmaz (depo herkese açık), kullanıcıya doğrudan gönderilir. Bugünkü kaynakların kalıcı kopyası Drive'daki iş klasöründedir; 31 Aralık 2026'da boyları yereldekilerle karşılaştırıldı, eksik yok. Drive'a yeni yükleme yapılmaz (`CLAUDE.md`), oradaki `IS.md` de artık yenilenmez. Kitaba dönülünce kaynaklar gizli depoya (`kitap-kaynaklari`) alınır, yeni sayfalar oraya kaydedilir. Drive'daki eski dosyalar kullanıcı onaylamadan silinmez.
 - Bu işin kendi PR'ları (yalnız iş dosyası güncellemesi) çakışma ve hata yoksa sorulmadan birleştirilir.
 - **Bir imamın kitabı elimizdeyse görüşü oradan alınır;** başkasının nakli ikinci sırada kalır. İkisi çatışırsa ikisi de yazılır (örnek: istisnâda Sübkî ile Mâtürîdî).
 - Tabloda Arapça satırlar üst üste biniyor; Arapça ibare tabloya değil, listeye satır içi konur. Tek istisna: müellifin kendi cümlesi, sütunun başında, adının altında durabilir (8. sayfa; ilk satırının hücreleri `{ar:` ile başlayan tabloyu `dizgi_yama.py` buna göre dizer). Tabloda kaynağın sayımı ile bizim düzenlememiz ayrılır, bu sayfada söylenir. Word'de tablo beş satıra kadarsa bölünmez; uzunsa bölünebilir, ama ilk üç ve son iki satırı ayrılmaz, sütun başlığı her sayfada yinelenir.
@@ -212,6 +212,8 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-30 | Genel usulde izahın atıfları da dipnottadır ve tek defter tutulur; izahta her delilde önce onu getiren konuşur, sonra öbür taraf cevap verir. Bu kitabın izah düzeni (ayraçta atıf, iki defter) değişmez | Claude: yeni kitap bu kitabın özel ayarlarını taşımasın; son söz hep aynı tarafa düşmesin |
 | 2026-12-30 | İki dilli kutusu olmayan bölüm, izahıyla birlikte tek onay birimidir; bu kitap da böyledir | Claude: yalnız izah onaylanınca TASLAK kalkıyordu; uzman ana metni okumadan kitap onaylı görünmesin |
 | 2026-12-30 | Akıl haritası resim olarak eklenmez, kitabın içindeki listeden çizilir (`::: harita`); görünüşü bu kitabın haritasından alındı | Claude: eski yol ayrı program ve tarayıcı istiyordu, puntosu denemeyle bulunuyordu; şimdi yazı tipi ve boy künyeye uyuyor, haritanın dalı başlıktan ayrılırsa `denetle` söylüyor |
+| 2026-12-31 | 2d ayrı PR ile gelir | PR 34, dördüncü parça yazılmadan ana dala alındı |
+| 2026-12-31 | Kitabın kaynakları kitaba dönülünce gizli depoya alınır | Kullanıcı Drive'a yüklemeyi durdurdu. Claude: kitabın satılıp satılmayacağı belli değil, ama yeni sayfalara kalıcı bir yer gerekiyor |
 | 2026-12-26 | "Şube" hadisi Ebû Dâvûd nr. 4676 lafzıyla | Şâmile'deki Müslim metninde ibare düşük görünüyor |
 | 2026-12-25 | Tahâvî (ö. 321) selef kısmında, Ebû Hanîfe ve iki talebesinden nakleden olarak | Metninin girişi böyle diyor |
 
@@ -255,11 +257,12 @@ Numaralar Şâmile kitap/sayfa kimliğidir (`https://shamela.ws/book/K/S`).
 | 2026-12-30 | Skill'in 2. parçasının ilki (2a) yazıldı: derleme kitabın usulü (`derleme-kitap.md`). Usulü bilmeyen iki ajana aynı kitap isteği verilip eski ve yeni skill karşılaştırıldı; usulü okuyan ajan sayfa tahminli fihristi verip durdu, onaydan sonra tek sayfa yazıp durdu. Takıldığı sekiz yer tek tek sınandı, belge ona göre düzeltildi. Deneme bir kod açığı da gösterdi: `#` bölümü olmayan kitapta TASLAK işareti basılmıyordu; kapatıldı, 14 sınama eklendi. Kitabın metnine dokunulmadı | ana oturum; denemeler iki Sonnet ajanı |
 | 2026-12-30 | Skill'in 2b parçası bitti: izahın, yorumun ve özetin biçimi, kitabın başında söylenecekler ve dolu örnek konu (dokuz sayfa, on beş kaynak). `kitap.py yeni <klasör> --tur derleme` yeni kitabı bu örnekle kurar. Örnek yazılırken onayda iki hata bulundu, giderildi: yalnız izah onaylanınca TASLAK kalkıyordu, onaylı konunun ardına yeni konu eklenince onay düşüyordu. Bağımsız denetimde ciddi bulgu çıkmadı; 8 orta, 17 küçük bulgu kaynağından sınanıp işlendi. Mukabelede 27 kayıt ve 6 kutu Şâmile'deki sayfasıyla aynı; basılı nüshalara bakılmadı. Bu kitabın metnine dokunulmadı | ana oturum; denetim ayrı ajan (`opus-danisman`) |
 | 2026-12-30 | Skill'in 2c parçası bitti: akıl haritası kitabın içindeki listeden, kitabın yazı tipiyle çiziliyor (`::: harita`). PDF'e vektör, Word'e resim, e-kitaba ve web'e kutulu liste girer. Sayfaya sığmayan haritaya `yap` sığacağı boyu önerir, başlıklardan ayrılan dalı `denetle` söyler. Örnek konu haritayla on sayfa oldu. Bu kitabın 2. sayfası bir kopyada yeni yolla dizildi, düzeni aynı çıktı. Son denetimde iki dilli kutunun ardındaki haritaya yanlış öneri çıktığı görüldü, giderildi. 612 sınama geçiyor, 50'si haritanın; 6 numaralı PR ile birleşik hâlde 672. Bu kitabın metnine dokunulmadı | ana oturum |
+| 2026-12-31 | Skill'in 2a, 2b ve 2c parçaları ana dala girdi (PR 34; kullanıcının hesabından birleştirildi). Birleşmiş ana dalda 612 sınamanın hepsi geçiyor. Drive'a yükleme durdurulduğu için kitabın oradaki kopyaları yereldekilerle karşılaştırıldı, eksik çıkmadı. Kitabın metnine dokunulmadı | ana oturum |
 
 ## Sıradaki adımlar
 **Kitap kullanıcının sözüyle bekliyor:** 9. sayfaya kullanıcı söyleyince geçilir. O zamana kadar ortak `islami-kitap` skill'i geliştirilir, her turda bir parça:
 - [x] 1 Kaynak denetimi (`kitap.py mukabele`): yazıldı, denendi, kullanıcının onayıyla ana dala alındı (PR 33)
-- [ ] 2 Derleme kitap usulü (`islami-kitap/references/derleme-kitap.md`). Dört küçük parça, hepsi tek PR'da toplanır (PR 34, taslak); bitince ana dala alınması sorulur:
+- [ ] 2 Derleme kitap usulü (`islami-kitap/references/derleme-kitap.md`). Dört küçük parça; ilk üçü 31 Aralık'ta ana dala girdi (PR 34). Dördüncüsü kendi PR'ıyla gelir, ana dala alınması sorulur:
   - [x] 2a Usulün gövdesi: yazmadan önce, konunun iskeleti, nakil ve denge, sayfa sayfa çalışma
   - [x] 2b İzahın, yorumun ve özetin biçimi; kitabın başında söylenecekler; yeni derlemenin başlayacağı küçük, kaynaklı bir örnek konu
   - [x] 2c Akıl haritası: kitabın içindeki listeden (`::: harita`) kitabın yazı tipiyle, siyah-beyaz çizilir; ayrı program istemez
