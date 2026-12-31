@@ -25,7 +25,8 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - [x] ÖSYM soru mantığı ve soru yazım şablonları, **kimya**: 23 sayfalık PDF (180 soru, on kural, on iki düğüm, on bir yanlış şık yolu, 17 şablon, konuya göre şablon, test reçetesi) ve skill belgesi `references/osym-sablonlari.md`
 - [x] Sorularda `sablon` alanı (hazır 182 çoktan seçmeli soruda da yazılı) ve kitap dağılımının betikle denetlenmesi: `scripts/sablon_say.py`; gizli depoda `kur.sh` kendiliğinden çalıştırır
 - Öteki derslerin şablonları ayrı iştir: `isler/2026-12-30-osym-soru-sablonlari-butun-dersler`
-- [ ] İki hazır ünitenin yeni düzene çevrilmesi (şablonlardan sonra; sorular aynı anda şablona göre elden geçer)
+- [ ] İki ünitenin uzman nüshası (21 × 27 cm, InDesign): TYT 1 konu anlatımı ve soru bankası, AYT 1 konu anlatımı yazıldı; AYT 1 soru bankası, yeni şablona geçiş, denetim ve uzman dosyası kaldı
+- [ ] Şablon seçenekleri: 1. bölüm (20 sayfa) hazır; kapaklar, akıl haritası ve matematik yazımı kaldı
 - [ ] Mol Kavramı ünitesi, iki kitapta birden (18 + 16 sayfa): ilk ünitelerin değerlendirmesinden sonraya kaldı
 - [ ] Aynı beş yeniliğin hazır 11 üniteye uygulanması (ayrı onay ister)
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
@@ -53,8 +54,20 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - **Baskı boyu 21 × 27 cm, kesim payı 5 mm** (kullanıcı, 30 Aralık 2026). Bundan önceki sayfalar A4 ve 3 mm paylıdır; yenileri bu ölçüyle kurulur, eskileri örnek onaylanınca çevrilir.
 - **Drive'a yükleme yapılmaz** (kullanıcı, 30 Aralık 2026: depolama sorunu). Dosyalar sohbete gönderilir; Drive'daki `IS.md` kopyası o günde kaldı, günceli depodakidir.
 - **Beş yenilik bütün kitaplarda kullanılır** (9, 10, TYT, AYT): Talim sayfası, 3B sayfası, çark, çıkmış soru sayımı, mini sınav. Karekodlu video istenmedi. Soru kuralları ve ünite tablosu: skill içinde `references/bes-yenilik.md`; üniteye koyma: `references/uniteye-ekleme.md`.
-- Yeni yazılan durak iki sayfadır: solda anlatım, sağda Talim. Sık çıkan ya da yeni konunun durağı dört sayfadır: üç sayfa anlatım ve örnek, sonra Talim (hangisi olduğu `plan.py` kartında yazar). Cevaplar sağ alt köşe katlanınca görünür, yanlış cevapların nedeni ters yazılıdır. Hazır ünitede Talim araya girer, cevaplar aynı sayfada ters yazılır.
+- Yeni yazılan durak iki sayfadır: solda anlatım, sağda Talim. Sık çıkan ya da yeni konunun durağı dört sayfadır: üç sayfa anlatım ve örnek, sonra Talim (hangisi olduğu `plan.py` kartında yazar). Cevaplar sağ alt köşe katlanınca görünür (yalnız 9 ve 10. sınıfın hazır üniteleri; TYT ve AYT kitaplarında katlama 31 Aralık 2026'da kalktı), yanlış cevapların nedeni ters yazılıdır. Hazır ünitede Talim araya girer, cevaplar aynı sayfada ters yazılır.
 - Yeni özelliğin kodu skill'deki `kitap-eki/` klasöründe ayrı modül olarak durur; ünite sayfalarının ortak dosyaları değişmez. Soru içeriği depoya konmaz.
+- **Kullanıcının on maddesi (31 Aralık 2026), TYT ve AYT kitaplarının hepsinde geçerli:**
+  1. Sütunlu soruda I, II, III altındaki çizgi uzun ve hep aynı boydadır (ÖSYM'den ölçüldü: üç sütunda 53 pt ortalı, iki sütunda 66 pt sola dayalı).
+  2. Dizgi, çizim ve sayfa şablonları InDesign, Illustrator ve Photoshop dosyası olarak teslim edilir.
+  3. Konu anlatımı, soru bankası, genel deneme, branş denemesi, bölüm ve ünite kapaklarının şablonları birbirinden ayrıdır; her biri için seçenek sunulur, kullanıcı seçmeden bütün sayfalara uygulanmaz.
+  4. Kesir, kök, türev ve integral MathMagic ile yazılır.
+  5. Güvenlik işaretleri resmî biçimiyle konur (GHS ve ISO 7010 vektörleri; elde çizilmez).
+  6. Aynı nesne kitabın her yerinde aynı görünür: aynı şişe ailesi, aynı ışık, aynı renk.
+  7. Konu anlatımı sayfası sıkışık olmaz; içerik azaltılmaz, sayfa artırılır.
+  8. Cevap için sayfa katlanmaz; yanıtlar o sayfadaki soruların altında durur.
+  9. Konu anlatımının görselleri üç boyutlu ve gerçek görünüşlüdür.
+  10. Akıl haritası ve infografik için de seçenek sunulur.
+- **Uzman nüshası (31 Aralık 2026):** şimdilik yalnız TYT 1 ve AYT 1, konu anlatımı ve soru bankası. Kitap ileride lisanslanacak; uzman onayından sonra öteki ünite ve derslere geçilir.
 - **Doğruluk kurallarının bu işe uyarlanışı** (`dogruluk` skill'inden taşındı, 30 Aralık 2026):
   - "Emin olunmayan değer kullanılmaz" (`tyt-ayt-kimya-kitabi`, soru yazımı) `[GENEL BİLGİ]` işaretinden sıkıdır ve geçerlidir. Kitap sayfasına işaret girmez.
   - Yük, değerlik, kaynama noktası gibi değerler kaynaktan doğrulanır; hesap kodla yapılır (Kural 13).
@@ -164,6 +177,9 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-30 | Katalogdaki örnek sorular satılacak kitaba olduğu gibi girmez; iskeletteki yargı sırası da örnektir | Aynı soru iki yerde görünmesin; yanlış yargı hep III'e düşmesin |
 | 2026-12-30 | Illustrator ve InDesign'a geçilmedi; sayfa kodla dizilir, çizim Blender'la çekilir | Kullanıcı sordu. Bu ortamda ikisi de yok (bağlı Adobe hesabında Express, Acrobat ve fotoğraf araçları var); ölçüler koddan aynen çıkıyor. Matbaa açık dosya isterse yeniden bakılır |
 | 2026-12-30 | Bant ve sütun çizgisi kitabın renginin açık tonunda, kalınlığı ÖSYM'ninki; soru alanında Kimya Rotası süsü yok, kimlik bantta, altlıkta ve kenar sekmesinde | ÖSYM bu rengi her yıl değiştiriyor, kalınlığı değiştirmiyor |
+| 2026-12-31 | InDesign'a geçildi (30 Aralık kararı değişti): sayfa HTML'de dizilir, ölçüleri InDesign dosyasına (IDML) yazılır, baskı PDF'i InDesign'dan alınır | Kullanıcı istedi. HTML ön izlemesi hızlı, IDML düzenlenebilir |
+| 2026-12-31 | Fotoğraf gibi görseller yapay zekâyla değil Blender'da gerçek malzeme ve tek stüdyo ışığıyla çekilir | Aynı nesne her sayfada aynı kalır, telif sorunu çıkmaz |
+| 2026-12-31 | Genel denemede yanıtlar sayfa altında (A) ya da son sayfada (B): ikisi seçenek olarak sunuldu | Kullanıcının 8. maddesi sayfa altını istiyor; sınav gibi çözmek isteyene B |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -187,8 +203,20 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-30 | Gizli depo kuruldu: 326 dosya yerleştirildi, eksik iki yazı tipi ailesi (Amiri, Reem Kufi) eklendi. Boş klasöre yeniden indirilip denendi, dört kitapçık aynen çıktı | ana oturum |
 | 2026-12-30 | ÖSYM dizgisi 18 kitapçıktan ölçüldü (2018–2026 TYT ve AYT): yazı Arial 9 punto, satır aralığı 10,35 punto; şık, öncül, tablo, grafik ve çizgi ölçüleri skill'de `references/osym-dizgi.md`. Örnek karşılıklı sayfa yapıldı: sekiz yeni soru, üç Blender çizimi, iki grafik, üç tablo. Her cevap ve çeldirici koddan hesaplandı; özgünlük taramasında birebir söz dizisi çıkmadı; matbaa dosyasında 0 hata. Sekiz soru iki kez, ayrı danışmanlara anahtarsız çözdürüldü: cevaplar iki kez de aynı. Düzeltilenler: 5. sorunun verisi (yanlış yol da doğru şıkka varıyordu), 6. sorunun şıkları, beş ifade, kalorimetrenin gölgesi ve etiketleri, satır aralığındaki dalgalanma. En son değişen iki soru bir kez daha çözdürüldü, aynı çıktı. Gizli depo boş klasörden kuruldu, sayfalar aynen çıktı. Kâğıt baskı ve renkli prova yapılmadı | ana oturum; iki bağımsız çözüm danışman ajandan, son iki soru yardımcı ajandan |
 | 2026-12-30 | **ÖSYM soru mantığı, kimya bitti.** 180 soru (TYT 63, AYT 117) iki kez, birbirinden habersiz kodlandı; 17 şablon, on kural, on iki düğüm, on bir yanlış şık yolu, konuya göre şablon ve test reçetesi çıktı: 23 sayfalık PDF ve `references/osym-sablonlari.md`. On bir yeni örnek ve altı kısa soru dört tur anahtarsız çözdürüldü, cevapların hepsi aynı; iki sorunun sayıları, yanlış yol da doğru şıkka vardığı için değişti. Özgünlük taramasında birebir söz dizisi yok. Hazır 182 çoktan seçmeli soruya şablon numarası yazıldı, dağılımı `sablon_say.py` denetliyor (bilerek bozulan dokuz örnekle sınandı); dört kitapçık yeniden kuruldu, sayfalar değişmedi. Resmî cevap anahtarından doğru cevabın yeri sayıldı. Gerçek Arial kuruldu (Microsoft'un paketi, gizli depoda). Yapılmadı: kodlarken bulunan cevapların anahtarla karşılaştırılması, öğretmen okuması | ana oturum; ikinci kodlama, göz kontrolü ve son çözüm yardımcı ajandan, ilk üç çözüm danışman ajandan |
+| 2026-12-31 | **Uzman nüshası:** TYT 1 konu anlatımı (24 sayfa ve çözümler) ve soru bankası (58 soru) 21 × 27 cm düzende bitti; AYT 1 konu anlatımı (29 sayfa) yazıldı. Bağımsız soru çözümü ve özgünlük taraması bunlarda daha yapılmadı | ana oturum |
+| 2026-12-31 | **Şablon seçenekleri, 1. bölüm:** 20 sayfa (konu anlatımı A, B, C; soru bankası A, B, C; genel deneme A, B; branş denemesi A, B) ve seçim sayfası. Resmî işaretler sorulara da girdi, sekiz fotoğraf gibi 3B sahne çekildi. InDesign dosyaları (IDML) yazıldı; iç bağları denetlendi ama **InDesign'da açılıp sınanmadı**: Adobe'nin bulut hizmeti istek sınırında. Kullanıcı programları kendi bilgisayarına kuracak | ana oturum |
 
 ## Sıradaki adımlar
+**Şu an (31 Aralık 2026): kullanıcı InDesign, Illustrator, Photoshop ve MathMagic'i kuruyor** ("Tamam onları kurduktan sonra devam edelim"). Kurulum bitince:
+- (1) Bilgisayardaki klasör bağlanabiliyorsa InDesign dosyası orada açılıp PDF'i ön izlemeyle karşılaştırılır; bağlanamazsa kullanıcı dosyayı açar, ekran görüntüsü gönderir.
+- (2) Şablon seçenekleri, 2. bölüm: kapaklar (3 aile; konu anlatımı, soru bankası, genel deneme, branş denemesi, bölüm, ünite), akıl haritası ve infografik (4 seçenek), matematik yazımı.
+- (3) Kullanıcı seçer; TYT 1 ve AYT 1 seçilen şablona geçirilir, sonra AYT 1 soru bankası (66 soru) yazılır.
+- (4) Denetim (hesap, özgünlük, iki bağımsız anahtarsız çözüm, dil, ölçü, baskı ön kontrolü) ve uzman dosyası.
+
+Kaynaklar gizli depoda: `kimya-rotasi/uzman-nushasi/` (içerik), `kimya-rotasi/sablonlar/` (yeni dizgi, seçenekler, çizimler), `kimya-rotasi/denetim/geri-bildirim-1.md` (plan).
+
+Aşağıdaki maddeler 31 Aralık'tan öncedir; 0 (b) ve 1, uzman nüshasıyla yeniden kuruluyor.
+
 0. **Yeni düzen (kullanıcı, 30 Aralık 2026):** örnek sayfa onaylandı, kimyanın şablon kataloğu bitti. Kalan parçalar, sırasını kullanıcı seçer:
    - (a) ~~Öteki derslerin taslağı~~ bitti (31 Aralık 2026): `isler/2026-12-30-osym-soru-sablonlari-butun-dersler`, kullanımı `osym-soru-sablonlari` skill'inde. Yazım sırası kimyada: (b) kullanıcının onayını bekliyor.
    - (b) Konu anlatımı sayfasının 21 × 27 cm örneği (onay), `stil.css`, `render.js`, `nushalar.sh`, `baskiya_hazirla.py`, `on_kontrol.py` ve `plan.py`'nin yeni boya uyarlanması, sonra iki ünitenin çevrilmesi. Sorular aynı anda şablona göre elden geçer: TYT 1'de kısa seçme sorusu çok (%43, sınavda %11), beş yargı az (%10, sınavda %19); AYT 1'de sayı sorusu çok (%54, sınavda %39), beş yargı az (%6, sınavda %19). Öncüllü sorularımızda tek doğru öncül de az (53 sorunun 12'si, sınavda 55'in 22'si). Dağılımı `sablon_say.py` gösterir.
@@ -224,6 +252,8 @@ Ayrı onay ister:
 
 ## Doğrulanacaklar
 <!-- kaynaktan ya da araçla bakılacak bilgiler: - [ ] ne, nereden; bakılınca [x] ve nasıl doğrulandığı -->
+- [ ] InDesign dosyaları (IDML) InDesign'da açılıp PDF'i ön izlemeyle karşılaştırılacak; açılmadan "çalışıyor" denmez
+- [ ] ISO 7010 işaretlerinin tek tek lisansı: paket MIT, çizimlerin kaynağı Wikimedia Commons; her işaretin Commons sayfasına bakılıp lisans dökümüne yazılacak
 - [ ] ÖSYM'nin 2028 TYT ve AYT konu listesi 29 Aralık 2026'da yoktu. 9–10 → TYT, 11–12 → AYT eşlemesi varsayımdır; liste çıkınca plan yeniden hesaplanır
 - [x] `references/kapsam.md` 2027 sınavının kazanım belgesine, yani eski programa göreydi. 30 Aralık 2026'da MEB'in yeni program metninden yeniden yazıldı; 93 öğrenme çıktısı `plan/program.json` içinde, planla eşleşmesini `plan.py --denetle` denetliyor
 - [x] 114 (zehir danışma hattı; TYT 1'de iki yerde geçiyor) 7 gün 24 saat açık: Bursa İl Sağlık Müdürü'nün 31 Ekim 2026 tarihli mantar uyarısı (https://www.bursahakimiyet.com.tr/bursa/bursa-da-mantar-tuketenlere-hayati-uyari-ilk-2-ve-6-saate-dikkat-1741568). Haberden okundu; baskı sırasında Sağlık Bakanlığı sayfasından bir kez daha bakılır
