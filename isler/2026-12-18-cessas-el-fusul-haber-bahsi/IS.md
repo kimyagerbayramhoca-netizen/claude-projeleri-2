@@ -2,7 +2,7 @@
 baslik: Cessâs, el-Fusûl fi’l-usûl: haber bahsi tercümesi ve baskısı
 durum: aktif
 baslangic: 2026-12-18
-guncelleme: 2026-12-30
+guncelleme: 2026-12-31
 etiketler: kitap,tercume,usul,kisisel
 ---
 
@@ -87,6 +87,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-30 | Kısaltma ile sayısı ("s. 122", "no. 2154", "ö. 43/663") PDF'te satır sonunda ayrılmaz; kural araçta (`satir.py`, `kisaltma_bagla`) | Kitapta 33 yerde "no." ya da "s." satır sonunda, sayısı alt satırda kalıyordu. Tek tek düzeltmek yerine araca yazıldı: sayfa sayısı değişmedi, 20 sayfanın satırları yenilendi |
 | 2026-12-30 | Kelime arası fazla açılan satırı `dene` söyler (`dene.py`, `seyrek_satirlar`; eşik satır yüksekliğinin 0,55 katı) | Yukarıdaki kural uzun parçayı topluca alta geçirince üstteki satır açılıyordu. Kitapta üç satır daha bulundu (PDF 219, 239, 307), söz anlam değişmeden uzatıldı ya da cümle yeniden kuruldu |
 | 2026-12-30 | "Müellif bu sözü hep şöyle kullanır" gibi bir dil hükmü, ancak onun üç eserinde de (*el-Fusûl*, *Ahkâm*, *Şerh*) arandıktan sonra verilir | 39. blokta "لا يخلو من أن" hakkında yalnız iki cilde bakılarak yanlış hüküm verilmişti; öteki ciltler aranınca karşı örnekler çıktı (III, 259, 262; IV, 284) ve "فلم يبعد" cümlesinin tercümesi değişti |
+| 2026-12-31 | *Bize göre* diye yazılan yorum, müellifin aynı itiraza başka yerde verdiği cevapla ve izahın öteki paragraflarıyla karşılaştırılmadan yazılmaz; denetçinin önerdiği yorum da böyle sınanır | 39. izahta "delili ters çevirme" itirazına, ilk denetimin önerisiyle yazılan yorum, Cessâs'ın kendi cevabıyla (III, 97 ve 106) çelişiyordu; ikinci bakışta bulundu |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -122,6 +123,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | 2026-12-30 | Blok 38'in tercümesi yazıldı (III, 105–106, `ceviri/39-…`, PDF 428–431, okuma dipnotları 135–136). Baskının iki sayfası görüntüden okundu; bir paragraf başı, bir bitişik cümle ve bir noktalama yeri baskıya göre düzeltildi. Bağımsız denetim hata bulmadı; 6 düzeltme ve 2 öneri verdi, Arapçasıyla karşılaştırılıp hepsi işlendi (sözün kime ait olduğu, "görüş" karşılığı, son cümlenin kipi, iki dipnot). Önce ana dalın on bir yeni commit'i alındı (`islami-kitap` aracı; çakışma yok, sınamalar 121 + 471 geçti) | opus-danisman (denetim) + Opus (tercüme, doğrulama) |
 | 2026-12-30 | Blok 38'in geniş izahı yazıldı (`izah/39-…`, PDF 432–437, 19 yeni kaynak kaydı, toplam 530; kaynakçaya üç eser). Bağımsız denetim 30 bulgu verdi (3 hata, 13 düzeltme, 14 öneri); dayanakları asıl sayfalarda doğrulandı, dört öneri alınmadı, ötekiler işlendi. En önemli hata, tabloda iki olayı tek kişinin anlattığının söylenmesiydi. `denetle` 0 uyarı; `mukabele`de uymayan alıntı yok; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (16.711 kelime, 64 âyet). PDF 464 sayfa + sert kapak ve şömiz (sırt 27,3 mm) | opus-danisman (denetim) + Opus (yazım, doğrulama, dizgi) |
 | 2026-12-30 | Blok 39'un tercümesi yazıldı (III, 106–107, `ceviri/40-…`, PDF 438–439, okuma dipnotları 137–140). Baskının 106. sayfası ile 107'nin başı ve sayfa altı notları görüntüden okundu; Şâmile'nin açtığı iki paragraf baskıya göre birleştirildi. Bağımsız denetim 9 bulgu verdi (1 hata, 4 düzeltme, 4 öneri): Atlanan ya da eklenen söz çıkmadı; hata, dipnotla gösterilmemiş bir okuma düzeltmesiydi. Sekizi işlendi, biri 39. izaha bırakıldı. Değişen cümleler iki kez daha gösterildi; ikinci bakış 2 düzeltme ve 5 öneri verdi, üçüncüsünde "فلم يبعد" (asılda "يجد") için "يَخْلُ" okuyuşu benimsendi. Bu okuyuşu önce yanlış bir gerekçeyle dışarıda bırakmıştım; düzeltildi, ayrıntısı notlarda. Kaynak defterine iki kayıt eklendi, biri büyütüldü (toplam 532). `denetle` 0 uyarı; `mukabele`de uymayan alıntı yok; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (16.913 kelime, 64 âyet). PDF 464 sayfa + sert kapak ve şömiz (sırt 27,3 mm) | opus-danisman (denetim) + Opus (tercüme, doğrulama, dizgi) |
+| 2026-12-31 | Blok 39'un geniş izahı yazıldı (`izah/40-…`, PDF 440–445, 14 yeni kaynak kaydı, toplam 546; sekiz kayıt büyütüldü; kaynakçaya üç eser). Bağımsız denetim 28 bulgu verdi (6 hata, 13 düzeltme, 9 öneri); dayanakları asıl sayfalarda doğrulandı. Biri yer olmadığı için alınmadı, ikisi yanlış çıktığı için değiştirildi, ötekiler işlendi. En önemli hatalar, Îsâ b. Ebân'dan nakledilen bir sözün Cessâs'a yazılması ile bir hadis rivayetinin (Tirmizî, no. 2100) gözden kaçmasıydı. İkinci bakış 2 hata, 14 düzeltme ve 7 öneri daha verdi (cümle düzeyinde); dayanakları doğrulandı, iki öneri dışında hepsi işlendi. III, 68'in tercümesinde bir terim (tesebbüt) ve beş yerde "Übey b. Kâ'b" yazımı düzeltildi. `denetle` 0 uyarı; `mukabele`de uymayan alıntı yok; `tahlil` ✗ 0, ? 0; Arapça kaynakla fark yok (16.913 kelime, 64 âyet). PDF 464 sayfa + sert kapak ve şömiz (sırt 27,3 mm) | opus-danisman (denetim) + Opus (yazım, doğrulama, dizgi) |
 
 ## Sıradaki adımlar
 İş parça parça yürür: Her turda bir parça yapılır, gösterilir ve durulur; kullanıcı "devam" deyince sıradakine geçilir. Bir bloğun tercümesi bir parça, izahı ayrı bir parçadır.
@@ -131,7 +133,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 
 - **Her yeni blokta önce basılı neşrin sayfası ve altındaki muhakkik notları görüntüden okunur** (tarama bağlantısı "Bağlam ve kaynaklar"da).
 
-1. **Sıradaki parça: blok 39'un geniş izahı** (III, 106–107, `izah/40-…`): Ebû Bekir Muğîre'den ikinci kişiyi niçin istedi (ihtiyat mı, şart mı, haberdeki bir illet mi); Bilâl'in tek başına haberi niçin yetti? Îsâ b. Ebân'a nispet edilen iki ayrı söz burada ele alınır. Kaynakların yerleri `tercume-notlari.md` § "III, 106–107 (blok 39)", "İzah için kayıt"ta. İzahta söylenecekler: Müellif Bilâl olayındaki davanın konusunu vermez, eşleştirme bizimdir; rivayetin isnadı tartışmalıdır. 22. ve 38. izahlarda işlenenler tekrarlanmaz.
+1. **Sıradaki parça: blok 40'ın tercümesi** (III, 107, `ceviri/41-…`): Ömer'in Ebû Mûsâ'nın izin isteme haberini reddi (herkesi ilgilendiren iş, umûm-ı belvâ) ve Muğîre'nin haberini reddettiğine dair rivayet; cenin haberinin isnadı, Hamel b. Mâlik. Önce baskının III, 107. sayfası, sayfa altı notlarıyla birlikte görüntüden okunur. "في الجد", "في الخبر" ve "رواية الهلال" okumaları dipnotla gösterilir; okuma128 ve okuma132'ye gönderme yapılır. "تثبت أبي بكر" sözü "araştırma (tesebbüt)" diye çevrilir, 39. izah buna dayanır. 294 kelimedir, uzun gelirse ikiye bölünür.
 2. **1. ciltte kalan metin: III, 107–109.** Sıradaki tercüme dosyası `ceviri/41-…`, sıradaki okuma dipnotu `okuma141`. Bir blok aslın aşağı yukarı bir sayfasıdır; 40 uzun gelirse ikiye bölünür.
 
 | Blok | Yer | Konu | Kelime | Şüpheli okuma (→ düşünülen); **B:** basılı neşirde |
@@ -142,7 +144,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 | **36** | III, 102–103 | Ahidnâme ve iktâlarda iki şahit; Peygamber'in hüküm mektupları | 189 | **Tercümesi ve izahı bitti.** "مِنْ اثْنَيْنِ" önünde düşen "أَكْثَرَ" okuma 108'de. **B:** aynı |
 | **37** | III, 103–105 | Halifelerin uygulamalarıyla delil: nine, izin isteme, cenin, Fâtıma bt. Kays, Hakem, Berva', kunut sûreleri, Hişâm b. Hakîm | 272 | **Tercümesi ve izahı bitti.** "فِي الْحَبْسِ" cenin diye okundu (okuma 132); "(و)" muhakkikin eki (okuma 133); "الْعِلَّةُ مُوجِبَةٌ" neşirdeki gibi çevrildi, öteki ihtimal dipnotta (okuma 134) |
 | **38** | III, 105–106 | Toplu cevap: Bu haberleri âhâd olduğu için değil, illetleri sebebiyle reddettiler | 346 | **Tercümesi ve izahı bitti.** Yinelenen "كَمَا تُرَدُّ شَهَادَةُ الشَّاهِدَيْنِ" ibaresi tercümede bir kez verildi (okuma 135); "كَأَنْ يَكُونَ" baskıya göre "كَانَ يَكُونُ" yapıldı (okuma 136). **B:** yineleme baskıda da var |
-| **39** | III, 106–107 | Ebû Bekir ve Muğîre'nin nine haberi (Îsâ b. Ebân'ın açıklaması); Bilâl'in haberiyle hükmün bozulması | 205 | **Tercümesi bitti, izahı sırada.** "وَإِلَّا قَدْ ضَعُفَ" okuma 137'de, "لَمْ يَعْرِفْهَا" 138'de, "أن تأتني" 139'da, asıldaki "يجد" 140'ta ("يَخْلُ" okundu). **B:** hepsi aynı |
+| **39** | III, 106–107 | Ebû Bekir ve Muğîre'nin nine haberi (Îsâ b. Ebân'ın açıklaması); Bilâl'in haberiyle hükmün bozulması | 205 | **Tercümesi ve izahı bitti.** "وَإِلَّا قَدْ ضَعُفَ" okuma 137'de, "لَمْ يَعْرِفْهَا" 138'de, "أن تأتني" 139'da, asıldaki "يجد" 140'ta ("يَخْلُ" okundu). **B:** hepsi aynı |
 | 40 | III, 107 | Ömer'in izin isteme haberini reddi (umûm-ı belvâ); cenin haberi ve Hamel b. Mâlik | 294 | "رِوَايَةِ الْهِلَالِ" (→ رُؤْيَةِ); "فِي الْجَدِّ" ve "فِي الْخَبَرِ" (→ الْجَنِينِ). **B:** üçü de aynı; "أُذَكِّرْ اللَّهَ" baskıda "ذكر الله". "(ابن)" ve "(أن)" muhakkikin ekidir (III, 107, dn. 1–2). **Paragraf:** baskı "وفي بعض الأخبار" ve "فإن كان الصحيح"den açar |
 | 41 | III, 108 | Fâtıma bt. Kays haberi ve Kitap'a aykırılık [Talâk 65/6] | 209 | "بَعَثَ النَّبِيُّ … يَقُولُ" (→ سَمِعْتُ); "مَنْصُوصٌ عَلَيْنَا". **B:** ikisi de aynı |
 | 42 | III, 108–109 | Hakem b. Ebi'l-Âs, Berva' bt. Vâşık, kıraatler; 1. cildin sonu | 191 | "الْحَكَمِ بْنِ الْعَاصِ" (III, 108) / "أَبِي الْعَاصِ" (III, 103). **B:** aynı |
@@ -155,7 +157,7 @@ Ebû Bekir er-Râzî el-Cessâs'ın (ö. 370/981) *el-Fusûl fi'l-usûl* adlı e
 8. 2. ciltin Arapçasında makine 43 paragraf başı adayı gösteriyor (baskıda ayrı, Şâmile'de bitişik); bloklar kurulurken baskının görüntüsünden bakılır.
 9. İsteğe bağlı: az dolu izah sonunu (29; yedi satır, PDF 347) kaynaklı içerikle doldurmak.
 
-**Gelinen yer:** Tercüme III, 107'nin başı (4. bab, blok 39). 39 bloğun hepsi bağımsız denetimden geçti; ilk 38'inin geniş izahı var. PDF 464 sayfa (2026-12-30, 17 × 24 cm). `dene`nin bıraktığı uyarılar bilinçlidir: bir izahın son sayfası yedi satır (PDF 347); beş satırdan uzun dört tablo iki sayfaya bölünüyor (PDF 172–173, 185–186, 197–198, 271–272), başlık satırı ikinci sayfada tekrar ediyor.
+**Gelinen yer:** Tercüme III, 107'nin başı (4. bab, blok 39). 39 bloğun hepsi bağımsız denetimden geçti, hepsinin geniş izahı var. PDF 464 sayfa (2026-12-31, 17 × 24 cm). `dene`nin bıraktığı uyarılar bilinçlidir: bir izahın son sayfası yedi satır (PDF 347); beş satırdan uzun dört tablo iki sayfaya bölünüyor (PDF 172–173, 185–186, 197–198, 271–272), başlık satırı ikinci sayfada tekrar ediyor.
 
 ## Açık sorular
 - Bitiş için hedef tarih var mı?
@@ -172,6 +174,7 @@ Kapanan satıra nasıl doğrulandığı yazılır.
 - [ ] Bişr el-Merîsî'nin vefat yılı kaynaklarda 218, 219 ve 228; metinde 218/833 yazılı. İhtilaf dipnotta gösterilir ya da seçimin nedeni notlara yazılır
 - [ ] Dahhâk b. Süfyân ile Hamel b. Mâlik'in vefat yılı bulunamadı; tahminle yazılmaz
 - [ ] 37. izahta kullanılan üç rivayetin sıhhati araştırılmadı: Nesâî, *es-Sünenü'l-kübrâ*, no. 5712; Beyhakî, *es-Sünenü'l-kübrâ*, no. 14536; Taberânî, *el-Mu'cemü'l-kebîr*, no. 3168. İzahta sıhhat hükmü verilmedi; bitişte uzmana söylenir
+- [ ] 39. izahtaki Bilâl olayının İbn Ebî Şeybe'deki dava (no. 19125) olduğu bizim eşleştirmemizdir; rivayet mürseldir, İbn Hacer aynı yoldan gelen bir isnadı zayıf ve kopuk sayar (izahta söylendi). Bakılan kaynaklarda Bilâl'in adını veren başka bir yol bulunamadı; bitişte uzmana söylenir
 - [ ] Kapak ve şömiz ölçüsü dış kaynakla teyit edilmedi; mücellidin şablonuyla karşılaştırılır
 
 ## Elle kontroller
