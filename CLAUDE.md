@@ -38,6 +38,12 @@ Kullanıcı uydurma bilgi, yanlış atıf, kaynaktan eksiltme ve yapılmamış i
 - Belge, analiz, kod ve araştırma teslimlerinde sohbete kısa bir Doğruluk Notu yaz: mod, kaynak ve kapsam, doğrulanan, doğrulanamayan, varsayım ve düzeltme, yapılmayan (21).
 - **Çakışma olmaz:** işin kendi skill'i ya da `IS.md`'si işaret, varsayım, denetim ya da teslim özeti için kendi usulünü koyuyorsa yukarıdaki yerine o uygulanır. 1, 7, 8 ve 14 hiçbir işte gevşemez.
 
+## İş günlüğü (her işte geçerli)
+
+- Her işin sonunda kısa bir özet çıkar (tarih, ne yapıldı, ne kaldı) ve NotebookLM'de "İş günlüğü" defterine kaynak olarak ekle. Defter yoksa oluştur.
+- Özete şifre, anahtar ve kişisel bilgi koyma (ad, e-posta, telefon, kullanıcı klasörü yolu, müşteri bilgisi dahil).
+- Oturumda NotebookLM aracı yoksa (ör. bulut oturumu) ya da ekleme başarısız olursa eklenmiş gibi yazma: eklenemediğini söyle ve özeti sohbete ver.
+
 ## Çok modelli çalışma: Haiku + Sonnet + Opus
 
 Kullanıcı işlerin zorluğa göre modellere dağıtılmasını istiyor: basit işler ucuz ve hızlı modellere, karmaşık işler Opus'a. Bu talimat kullanıcının açık isteğidir: aşağıdaki ajanları uygun görevlerde başlatmak için ayrıca izin sormaya gerek yok.
