@@ -184,6 +184,7 @@ def uret(k, hedef: Path):
     if m["ithaf"]:
         ekle("ithaf.xhtml", "İthaf", y.ithaf(), "ozel")
     ilk_metin = None
+    konular = kaynakmod.konu_basliklari(k)
     for i, bol in enumerate(kaynakmod.bolumler(k), 1):
         bb = bol["baslik"]
         if bb is None and not bol["bloklar"]:
@@ -199,6 +200,8 @@ def uret(k, hedef: Path):
             ic.append(y.blok(b))
             if b["tur"] == "baslik" and b["seviye"] == 2 and b["toc"]:
                 toc.append((2, kaynakmod_duz(k, b["metin"]), f"{ad}#{b['id']}"))
+            if b["tur"] == "paralel" and (b["kisim"], b["satir"]) in konular:
+                toc.append((2, kaynakmod_duz(k, b["tr_baslik"]), f"{ad}#{konular[(b['kisim'], b['satir'])]}"))
         if bol["kisim"] == "metin" and ilk_metin is None:
             ilk_metin = ad
         ekle(ad, kaynakmod_duz(k, bb["metin"]) if bb else baslik, f'<section class="bolum {bol["kisim"]}">{"".join(ic)}</section>')

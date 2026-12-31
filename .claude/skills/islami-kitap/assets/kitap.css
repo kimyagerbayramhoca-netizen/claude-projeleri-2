@@ -71,6 +71,9 @@ h1[data-ust] { string-set: bolum attr(data-ust); }
 .dn::footnote-call { content: "\2060" counter(footnote); font-size: 0.68em; vertical-align: super; line-height: 0; padding-left: 0.05em; font-weight: normal; font-style: normal; }
 .dn::footnote-marker { content: counter(footnote) ". "; }
 .dn-ara { font-size: 0.68em; vertical-align: super; line-height: 0; font-weight: normal; font-style: normal; } /* yan yana iki dipnot: 5,6 */
+/* paragrafın son iki kelimesi: son satırda tek hece kalmasın, ama önceki satır da seyrekleşmesin */
+.sk { hyphenate-limit-chars: 8 3 5; hyphenate-limit-zone: 2.5em; }
+.lg-satir .sk, .dz-satir .sk { hyphens: none; } /* sağı serbest satır: seyrekleşme olmaz */
 .dnp { display: block; }
 .dnp:first-child { display: inline; }
 .dnp.dn-ar:first-child { display: block; }
@@ -179,6 +182,15 @@ figcaption { font-size: 0.85em; font-style: italic; margin-top: 0.4em; }
 .icindekiler a { color: inherit; text-decoration: none; }
 .icindekiler a::after { content: leader(". ") " " target-counter(attr(href), page); font-weight: normal; }
 .icindekiler li.roma a::after { content: leader(". ") " " target-counter(attr(href), page, lower-roman); }
+/* icindekiler_konular: ikinci satıra geçen başlık içeriden başlar (text-indent verilirse noktalı çizgi sağ kenara ulaşmıyor),
+   noktalı çizgi son kelimeye bağlıdır (tek başına alt satıra düşmez), bölüm adı sayfa dibinde konularından ayrılmaz */
+.icindekiler li.konu { padding-left: 2.4em; break-inside: avoid; }
+.icindekiler li.konu a { margin-left: -1.1em; }
+.icindekiler li.konu a::after { content: none; }
+.icindekiler .t-son { white-space: nowrap; }
+.icindekiler .t-son::after { content: leader(". ") " " target-counter(attr(data-href), page); }
+.icindekiler li.roma .t-son::after { content: leader(". ") " " target-counter(attr(data-href), page, lower-roman); }
+.icindekiler li.t1:has(+ li.konu) { break-after: avoid; break-inside: avoid; }
 .t-etiket { font-weight: normal; font-size: 0.82em; letter-spacing: 0.08em; text-transform: uppercase; }
 .icindekiler .dn { display: none; }
 
@@ -225,6 +237,7 @@ section.acilis .kaynak { font-size: 0.82em; }
 .pseg.surer { margin-bottom: 0; }
 .pseg.tr.devam p:first-child { text-indent: 1.2em; }
 .pseg .p-baslik { text-align: center; text-indent: 0; font-weight: bold; color: {{VURGU}}; margin: 0 0 0.6em; hyphens: none; }
+.pseg .p-baslik.konu { bookmark-level: 2; bookmark-label: content(text); } /* icindekiler_konular: evet */
 .pseg.ar p { font-family: "Amiri"; font-size: 1.36em; line-height: 1.82; text-align: justify; text-align-last: right; hyphens: none; }
 .pseg.ar .p-baslik { font-size: 1.5em; text-align: center; text-align-last: center; font-weight: bold; }
 .pseg.ar .ar-i { font-size: 1em; }

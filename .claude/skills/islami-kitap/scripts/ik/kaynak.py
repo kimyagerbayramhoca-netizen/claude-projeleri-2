@@ -15,7 +15,7 @@ VARSAYILAN = {
     "editor": "", "tashih": "", "kapak_tasarim": "", "sayfa_duzeni": "",
     "yayinevi": "", "dizi": "", "yayin_no": "", "sertifika": "", "matbaa": "", "matbaa_sertifika": "",
     "isbn": "", "baski": "1. Baskı", "yil": "", "sehir": "", "adres": "", "iletisim": "", "telif": "",
-    "kunye_ek": [], "ithaf": "", "besmele_sayfasi": True, "icindekiler": True,
+    "kunye_ek": [], "ithaf": "", "besmele_sayfasi": True, "icindekiler": True, "icindekiler_konular": False,
     "boyut": "roman", "cilt": "amerikan", "kenar": None, "punto": None, "satir_araligi": 1.42,
     "yazi_tipi": "Gentium Book Plus", "word_yazi_tipi": None, "arapca_yazi_tipi": "Amiri",
     "renk": "siyah", "vurgu_rengi": "#1F4E5F",
@@ -27,7 +27,7 @@ VARSAYILAN = {
     "acilis_sayfasi": True, "acilis_yeri": "ilk", "acilis_dosyasi": "",
     "lugatce": True, "lugatce_baslik": "Lügatçe", "paralel_sira": "tr-ar", "muellif_kisa": "", "uzman_onayi": "", "sozluk": "", "kitapcik_kagit": "a4", "kitapcik_deste": 0,
     "kagit_gramaj": 70, "kagit_hacim": 1.25, "sirt_ek": 0.0,
-    "mukavva": 2.5, "katlama_payi": 15, "oluk": 7, "somiz": False, "somiz_kulak": 80,
+    "mukavva": 2.5, "katlama_payi": 15, "oluk": 7, "somiz": False, "somiz_kulak": 80, "somiz_on_kulak": "", "somiz_arka_kulak": "", "sirt_yonu": "",
 }
 
 EVET = {"evet", "e", "true", "yes", "1", "açık", "acik", "var"}
@@ -47,6 +47,17 @@ KISIM_RE = re.compile(r"^==\s*(ÖN|ON|ANA|ANA METİN|ANA METIN|METİN|METIN|SON)
 DIPNOT_TANIM = re.compile(r"^\[\^([^\]\s]+)\]:\s*(.*)$")
 DIPNOT_CAGRI = re.compile(r"\[\^([^\]\s]+)\]")
 INLINE_AYET = re.compile(r"\{ayet:([^}|]+)(?:\|([^}]*))?\}")
+
+
+def telif_metni(m):
+    """Künyenin telif satırı: yazılmışsa o, yoksa standart metin. Boş bırakılan yılın virgülü basılmaz."""
+    if m["telif"]:
+        return m["telif"]
+    if not (m["yayinevi"] or m["yazar"]):
+        return ""
+    kim = ", ".join(str(x) for x in (m["yayinevi"] or m["hazirlayan"] or m["cevirmen"] or m["yazar"], m["yil"]) if x)
+    return (f"© {kim}{'' if kim.endswith('.') else '.'} Bu kitabın bütün yayın hakları saklıdır. Kaynak gösterilerek "
+            "yapılacak kısa alıntılar dışında yayıncının izni olmaksızın hiçbir yolla çoğaltılamaz.")
 
 
 def arapca_mi(metin: str) -> bool:
@@ -203,6 +214,21 @@ def oku(yol, depo=None, cevrimdisi=False) -> Kitap:
         k.uyarilar.append(f"{n} tereddüt işareti ({{tereddut:…}}) var: baskıda görünmez; 'tahlil' raporunda listelenir. "
                           + son)
     return k
+
+
+def konu_basliklari(k):
+    """Künyede `icindekiler_konular: evet` ise İçindekiler'e giren iki dilli kutular: {(kısım, satır): kimlik}.
+    Bölümünün adını aynen tekrar eden başlık listeye ikinci kez girmez."""
+    if k.meta.get("icindekiler_konular") is not True:
+        return {}
+    out, bolum = {}, ""
+    for b in k.bloklar:
+        if b["tur"] == "baslik" and b["seviye"] == 1:
+            bolum = DIPNOT_CAGRI.sub("", b["metin"]).strip()
+        elif b["tur"] == "paralel" and b.get("tr_baslik") and b["kisim"] != "acilis":
+            if DIPNOT_CAGRI.sub("", b["tr_baslik"]).strip() != bolum:
+                out[(b["kisim"], b["satir"])] = f"konu-{b['kisim']}{b['satir']}"
+    return out
 
 
 def tum_metinler(k: Kitap):

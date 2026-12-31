@@ -7,6 +7,7 @@
 yerleştirilir. Basılan PDF denetlenir: bir yüz taşıp eşleşme kaydıysa o koşu daha sıkı yerleştirilip yeniden dizilir.
 """
 import html
+import re
 
 E = html.escape
 PX_MM = 25.4 / 96
@@ -67,9 +68,12 @@ def bol(k, d, olcum):
 
 def yuz_tr(y, b):
     """Türkçe yüz (varsayılan sol sayfa)."""
+    from .kaynak import konu_basliklari
     p = []
     if b.get("tr_baslik"):
-        p.append(f'<p class="p-baslik">{y.ic(b["tr_baslik"])}</p>')
+        kid = konu_basliklari(y.k).get((b["kisim"], b["satir"]))  # İçindekiler'e giren konu başlığının kimliği
+        ek = f' konu" id="{kid}' if kid else ""
+        p.append(f'<p class="p-baslik{ek}">{y.ic(b["tr_baslik"])}</p>')
     son = len(b["tr"]) - 1
     for j, metin in enumerate(b["tr"]):
         dn = y.dipnot(b["dipnot"]) if (j == son and b.get("dipnot")) else ""
@@ -111,7 +115,9 @@ def kosu_html(y, kosu, plan):
 
 
 def olc(k, yt, d):
-    """Her paralel kutunun iki yüzünün yüksekliği (mm) ve dipnot taşıyıp taşımadığı: {anahtar: (tr, ar, dn_tr, dn_ar)}."""
+    """Her paralel kutunun iki yüzünün yüksekliği (mm) ve dipnot taşıyıp taşımadığı: {anahtar: (tr, ar, dn_tr, dn_ar)}.
+    Dipnotlar basılan sayfadaki gibi metnin altında ölçülür. Paragrafın ortasına konursa her biri satırı böler, yükseklik
+    olduğundan fazla çıkar ve sığan bir çift boş yere iki açılıma bölünür."""
     import weasyprint
 
     from .pdf import HtmlYazar
@@ -122,8 +128,8 @@ def olc(k, yt, d):
             if not paralar or fid in self.kullanilan_dn:
                 return ""
             self.kullanilan_dn.add(fid)
-            ic = " ".join(self.ic(m) for _, m in paralar)
-            return f'<span class="dn-olc">0. {ic}</span>'
+            self.altta.append(" ".join(self.ic(m) for _, m in paralar))
+            return '<span class="dn-ara">00</span>'
 
     bloklar = [b for b in k.bloklar if b["tur"] == "paralel" and b["kisim"] != "acilis"]
     if not bloklar:
@@ -132,13 +138,15 @@ def olc(k, yt, d):
     govde = []
     for n, b in enumerate(bloklar):
         for yon, f in (("t", yuz_tr), ("a", yuz_ar)):
-            govde.append(f'<section class="olc"><div class="o-isaret" id="o{n}{yon}0"></div>{f(y, b)}'
+            y.altta = []
+            yuz = f(y, b)
+            dipnotlar = "".join(f'<div class="dn-olc">00. {x}</div>' for x in y.altta)
+            govde.append(f'<section class="olc"><div class="o-isaret" id="o{n}{yon}0"></div>{yuz}{dipnotlar}'
                          f'<div class="o-isaret" id="o{n}{yon}1"></div></section>')
     css = y.css() + (f"@page olcum {{ size: {d.gen}mm 3000mm; margin: 0 {d.dis}mm 0 {d.ic}mm; bleed: 0; marks: none;"
                      " @top-center { content: none; } @bottom-center { content: none; } }"
                      ".olc { page: olcum; break-before: page; } "
-                     ".dn-olc { display: block; font-size: 8.4pt; line-height: 1.32; text-align: justify; text-indent: 0;"
-                     " font-weight: normal; font-style: normal; margin-top: 2mm; }")
+                     ".dn-olc { font-size: 8.4pt; line-height: 1.32; text-align: justify; text-indent: 0; hyphens: auto; }")
     sayfa = f'<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(govde)}</body></html>'
     belge = weasyprint.HTML(string=sayfa, base_url=str(k.klasor)).render()
     konum = {}
@@ -158,30 +166,40 @@ def olc(k, yt, d):
     return sonuc
 
 
+def _giris(b):
+    """Parça iki noktayla mı bitiyor ("Buna cevap iki yöndendir:")? Ardından gelecek şeyi haber verir, ondan ayrılmaz."""
+    return any(re.sub(r"\[\^[^\]]*\]", "", b[dil][-1]).rstrip().endswith(":") for dil in ("tr", "ar"))
+
+
 def planla(k, d, olcum, carpan):
     """Koşuları açılımlara böler. carpan: {koşu anahtarı: sayfa yüksekliğinin kullanılacak oranı}."""
     plan, notlar = {}, []
     for b0, kosu in _tum_kosular(k):
         key = anahtar(b0)
         cap = d.icerik_yuk * carpan.get(key, 0.97)
-        acilimlar, cur, t, a, dt, da = [], [], 0.0, 0.0, False, False
+
+        def yuk(parcalar):
+            """Aynı açılıma konan parçaların Türkçe ve Arapça yüksekliği (dipnot alanı bir kez sayılır)."""
+            olculer = [olcum.get(anahtar(kosu[i]), (cap, cap, False, False)) for i in parcalar]
+            return tuple(sum(o[n] for o in olculer) + (DN_PAYI if any(o[n + 2] for o in olculer) else 0) for n in (0, 1))
+
+        acilimlar, cur = [], []
         for i, b in enumerate(kosu):
-            ht, ha, nt, na = olcum.get(anahtar(b), (cap, cap, False, False))
-            yt_ = t + ht + (DN_PAYI if nt and not dt else 0)
-            ya_ = a + ha + (DN_PAYI if na and not da else 0)
-            if cur and (yt_ > cap or ya_ > cap):
-                acilimlar.append(cur)
-                cur, t, a, dt, da = [], 0.0, 0.0, False, False
-                yt_ = ht + (DN_PAYI if nt else 0)
-                ya_ = ha + (DN_PAYI if na else 0)
+            if cur and max(yuk(cur + [i])) > cap:
+                n = len(cur)
+                while n > 1 and _giris(kosu[cur[n - 1]]):  # giriş cümlesi açılımın sonunda tek kalmasın
+                    n -= 1
+                if max(yuk(cur[n:] + [i])) > cap:
+                    n = len(cur)
+                acilimlar.append(cur[:n])
+                cur = cur[n:]
+            yt_, ya_ = yuk(cur + [i])
             if not cur and (yt_ > d.icerik_yuk or ya_ > d.icerik_yuk):
                 taraf = "Türkçe" if yt_ > d.icerik_yuk else "Arapça"
                 notlar.append(f"satır {b['satir']}: paralel kutunun {taraf} yüzü bir sayfadan uzun "
                               f"({max(yt_, ya_):.0f} mm > {d.icerik_yuk:.0f} mm); bu açılımda karşılıklı hiza bozulur. "
                               "Uzun paragrafı bölün; iki dilde paragraf sayısı eşitse kutu paragraf paragraf otomatik bölünür.")
             cur.append(i)
-            t, a = yt_, ya_
-            dt, da = dt or nt, da or na
         if cur:
             acilimlar.append(cur)
         plan[key] = acilimlar

@@ -318,6 +318,20 @@ def test_kayip_varsa_derleme_durur(tmp_path, monkeypatch, capsys):
     assert kod == 1 and "✗ kayıp dipnot: kitapçığın" in cikti
 
 
+def test_kayip_dipnotu_dene_de_soyler(tmp_path, monkeypatch, capsys):
+    """yap durur ama PDF diskte kalır. Kaybolan not bitmiş PDF'ten okunamaz: dene bunu yap'ın kaydından öğrenmeli, yoksa dosyayı temiz sayar."""
+    yol = kur(tmp_path, ORNEKLER["önceki bölümden not kaymış"][0])
+    yap = ("yap", yol, "--cevrimdisi", "--bicim", "pdf")
+    with monkeypatch.context() as m:
+        duzeltmesiz(m)
+        for zorla in ((), ("--zorla",)):
+            calistir(m, capsys, *yap, *zorla)
+            kod, cikti = calistir(m, capsys, "dene", yol)
+            assert kod == 1 and "✗ kayıp dipnot: PDF'in 4. sayfasında 1 numaralı işaret" in cikti and "ESKİ" not in cikti
+    assert calistir(monkeypatch, capsys, *yap)[0] == 0
+    assert "kayıp dipnot" not in calistir(monkeypatch, capsys, "dene", yol)[1]  # düzelince satır kalkar
+
+
 def test_dokum_okunamazsa_derleme_cokmez_uyarir(tmp_path, monkeypatch, capsys):
     assert dipnot.dokum(SimpleNamespace(pages=[SimpleNamespace()])) is None
     monkeypatch.setattr(dipnot, "dokum", lambda *_: None)

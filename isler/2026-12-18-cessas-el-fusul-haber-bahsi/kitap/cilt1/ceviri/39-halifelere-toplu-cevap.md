@@ -1,0 +1,14 @@
+قَالَ أَبُو بَكْرٍ - رَحِمَهُ اللَّهُ -: فَأَوَّلُ مَا يُقَالُ فِي هَذَا
+رَدُّوا مَا رَدُّوا مِنْهَا لِمَا ذَكَرَهُ
+
+Ebû Bekir {rh} dedi ki: Bu hususta söylenecek ilk şey şudur: İki kişinin haberini kabul eden kimsenin, zikrettiğimiz bu haberlerden herhangi birini, [isnadın] sonuna varıncaya kadar iki kişinin nakliyle ispat etmesi mümkün değildir. O hâlde haber-i vâhidi reddetmek ve iki kişiyi şart koşmak için bunları delil getirmesi sahih olmaz.
+
+Şöyle derse: Bunların ispatı iki kişinin iki kişiden nakliyle olmasa da bunlar meşhur haberlerdir; bu yönden ispat edilmeleri câizdir.
+
+Ona denir ki: Bunlar âhâd yoluyla gelmiş haberler olduğuna, ümmet de bunları kabul edip sabit gördüğüne göre, ümmetin âhâd haberleri kabul ettiğine ve iki kişinin rivayetini şart koşmadığına bununla niçin istidlâl etmedin? Bununla birlikte şunu da söyleriz: Onun zikrettiklerinin hiçbirinde, [sahâbîlerin] âhâd haberlerin kabulü görüşünde olmadıklarına delâlet yoktur. Zikrettikleri ancak, bütün haberlerin kabul edileceğini savunan ve reddi gerektiren illetler sebebiyle reddedilmelerini doğru görmeyen kimsenin görüşünün bozukluğuna delâlet ederdi.[^okuma136]
+
+Âhâd haberlerin kabulü için birtakım şartlar koşan ve bu şartların dışına çıkan haberlerin kabulünü gerekli görmeyen kimseye gelince, onun görüşü selefin görüşüne uygundur. Selefin bazı haberleri reddetmesinde, onun görüşünün aksini gerektiren bir şey yoktur. Bunlardan reddettikleri her haber, âhâd haberlerin reddini gerektiren illetler sebebiyle reddi vâcip olan türdendir. Nitekim iki şahidin şahitliği de, âdil olsalar bile, reddini gerektiren illetler sebebiyle reddedilir.[^okuma135] Bu, reddi gerektiren illetlerden uzak olduklarında iki şahidin şahitliğinin kabul edilmediğine delâlet etmez. Bu sözü söyleyen [muhatap] da, [kendi görüşündekilerin] zikrettiği bu haberleri [selefin] âhâd haber olduğu için reddettiğini, bizim söylediğimiz türden başka illetler sebebiyle reddetmiş olmadığını ispat edemez.
+
+Sonra, onların bu haberleri reddettiklerine dair gelen rivayetlerin zâhiri, bunları reddi gerektiren illetler sebebiyle reddetmiş olmaları ihtimalini de âhâd haber olduğu için reddetmiş olmaları ihtimalini de taşısa, [muhatabın] bunlarla ihticacı düşer. Çünkü onun bu iddiası, bizim zikrettiğimizden daha haklı değildir; o zaman hasmına karşı bunlardan başkasıyla istidlâl etmesi gerekir. Kaldı ki bunları reddetmelerinin, âhâd haber olmalarından ileri gelmediğine dair deliller açıktır; çünkü bunların dışındaki işlerde âhâd haberlerin kabulü onlar arasında yaygındı. Bu da vasfettiğimiz şeyin doğruluğuna delâlet eder.
+
+Bununla birlikte, onun zikrettiği bu haberlerden her birinin nasıl anlaşılacağını (vech) da açıklayacağız. Bu da şuna delâlet eder: Bu haberler, [sahâbîlerden] âhâd haberlerin kabulü hakkında gelen rivayetlerden soyutlansaydı bile, [sahâbîlerin] bunlardan reddettikleri haberleri onun zikrettiği sebeple reddettiklerine delâlet etmezdi.

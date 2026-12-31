@@ -40,7 +40,7 @@ def tr_sira(s: str) -> str:
     return s.replace("İ", "i").replace("I", "ı").lower().translate(_TR_SIRA)
 
 AR = "\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF"
-_AR_ARA = rf"{AR}\s\u200c\u200f،؛؟.!:«»\-"
+_AR_ARA = rf"{AR}\s\u200c\u200f\u2060،؛؟.!:«»\-"
 AR_KOSU = re.compile(rf"[{AR}](?:[{_AR_ARA}]*[{AR}])?")
 AR_IBARE = re.compile(rf"(?:(?<![^\s\"“])…\s*)?[(\[]?[{AR}](?:[{_AR_ARA}()\[\]…]*[{AR}])?[)\]]?(?:\s*…(?=[\"”]))?")
 _ES = {")": "(", "]": "["}
@@ -80,10 +80,53 @@ def tipografi(s: str) -> str:
     s = re.sub(r"(?<=\d)-(?=\d)", "–", s)
     s = re.sub(r"(^|[\s(\[{—–-])\"", r"\1“", s)
     s = s.replace('"', "”")
-    s = re.sub(r"([\s(\[{—–])'", r"\1‘", s)
+    s = re.sub(r"([\s(\[{—–“])'", r"\1‘", s)  # dış tırnağın hemen ardından gelen iç tırnak da açılıştır
     s = re.sub(r"^'(?![a-zçğıöşüâîû])", "‘", s)  # biçim işaretinden sonra gelen ek (*Sahîh*'ine) kesme işaretidir
     s = s.replace("'", "’")
     return s
+
+
+_HK = "[\u064b-\u065f\u0670]*"
+_DUA = "(?:" + "|".join(_HK.join(w) + _HK for w in (
+    "عليه عليها عليهم عليهما صلى صلوات رحمه رحمها رحمهم رحمهما رحمة رضي عز جل سبحانه تبارك تعالى كرم").split()) + r")(?=\s)"
+_AR_SOZ = "[\u0621-\u065f\u0670-\u06d3]+"
+_AR_ARASOZ = re.compile(
+    rf"(?<=\s)-\u2060?\s+(?:(?P<dua>{_DUA}(?:\s+{_AR_SOZ}){{0,6}})\s+-|(?P<soz>{_AR_SOZ}(?:\s+{_AR_SOZ}){{0,2}})\s+-(?!\s+{_DUA}))"
+    r"(?=[\s.،؛:؟!)»]|$)")
+
+
+def arasoz_bagla(s: str) -> str:
+    """Arapçada iki çizgi arasındaki dua ve kısa ara söz ("- عليه السلام -") satıra bölünürken çizgisinden ayrılmasın:
+    çizgiler içteki kelimeye bölünmez boşlukla bağlanır. Tek başına kullanılan çizgiye dokunulmaz. Kısa çizgiden sonra
+    bölünmez boşluğun önünde satır yine bölünebildiği için (UAX 14, LB12a) araya birleştirici (U+2060) konur."""
+    return _AR_ARASOZ.sub(lambda m: f"-\u2060\u00a0{m['dua'] or m['soz']}\u00a0-", s)
+
+
+def tire_bagla(parcalar: list) -> list:
+    """Bitişik yazılan ara sözün uzun tiresi ("—Allah daha iyi bilir—") satır sonunda ya da başında yalnız kalmasın:
+    tire, bitişik olduğu kelimeye görünmez birleştiriciyle (U+2060) bağlanır. İki yanı boşluklu tireye dokunulmaz."""
+    for j, p in enumerate(parcalar):
+        if p["t"] != "yazi" or "—" not in p["s"]:
+            continue
+        s = re.sub(r"(?<=[^\s—\u2060])—(?=[\s,.;:!?)\]”’]|$)", "\u2060—", p["s"])
+        s = re.sub(r"(?:^|(?<=[\s(\[]))—(?=[^\s—\u2060,.;:!?)\]])", "—\u2060", s)
+        if j and re.match(r"—(?:[\s,.;:!?)\]]|$)", s) and len(s) > 1:  # önündeki *italik*, {sav} … parçasına bitişik
+            s = "\u2060" + s
+        if j < len(parcalar) - 1 and re.search(r"[\s(\[]—$", s):  # ardından gelen parçaya bitişik
+            s += "\u2060"
+        p["s"] = s
+    return parcalar
+
+
+_KISALTMA = re.compile(r"(?<![^\s(\[])([Nn]o|[Nn]r|dn|vr|[Ss]|[Cc]|ö|d|h|m)\. (?=\d)")
+
+
+def kisaltma_bagla(parcalar: list) -> list:
+    """Kısaltma ile sayısı satır sonunda ayrılmasın: "s. 122", "no. 2154", "(ö. 43/663)" bölünmez boşlukla bağlanır."""
+    for p in parcalar:
+        if p["t"] == "yazi":
+            p["s"] = _KISALTMA.sub("\\1.\u00a0", p["s"])
+    return parcalar
 
 
 def buyuk_harf(s: str) -> str:

@@ -66,7 +66,7 @@ Yaygın formül (mücellit farklı ölçü verirse alanlarla eşitle):
 - Katlama payı: `katlama_payi` 15 mm, dört kenarda (mukavvanın arkasına kıvrılır)
 - Kaplama açık ölçüsü = 2 × katlama + 2 × mukavva eni + 2 × oluk + sırt mukavvası
 
-Şömiz (`somiz: evet`): kulak + arka + sırt + ön + kulak, 3 mm kesim payıyla; kulak eni `somiz_kulak` (80 mm). Ön kulağa `somiz_on_kulak` (yoksa arka kapak yazısı), arka kulağa `somiz_arka_kulak` (yoksa yazar adı) basılır.
+Şömiz (`somiz: evet`): kulak + arka + sırt + ön + kulak, 3 mm kesim payıyla; kulak eni `somiz_kulak` (80 mm). Yüz eni = mukavva + oluğun kapalı kitapta görünen kısmı (`oluk` − `mukavva`) + ön kenarı saran 2 mm; sırt = sırt mukavvası + 2 mm. Basımevlerinin payları birbirinden farklıdır: baskıdan önce mücellidin şablonuyla karşılaştır. Ön kulağa `somiz_on_kulak` (yoksa arka kapak yazısı), arka kulağa `somiz_arka_kulak` (yoksa yazar adı) basılır. Arka kapak ve kulak yazılarında boş satır paragrafı ayırır; `**kalın**` ve `*italik*` kullanılabilir (künyede `alan: |` ile çok satırlı yazılır). Ön kulağa kitabı, arka kulağa müellifi tanıtan kısa bir yazı koy; arka kapak yazısını kulakta tekrarlama.
 
 ## Forma
 

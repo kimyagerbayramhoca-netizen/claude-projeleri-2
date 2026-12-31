@@ -11,6 +11,7 @@
   ~/.cache/islami-kitap içinde saklanır; indirilemezse Amiri Quran (assets/fonts) kullanılır.
 """
 import os
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -19,6 +20,7 @@ SKILL = Path(__file__).resolve().parents[2]
 FONTS = SKILL / "assets" / "fonts"
 CACHE = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "islami-kitap"
 QPC_URL = "https://quranhub.b-cdn.net/quran/fonts/qpc-hafs/regular/qpc-hafs.ttf"
+AR_HARF = re.compile("[\u0621-\u064a]")
 QPC_AILE = "KFGQPC HAFS Uthmanic Script"
 ARAPCA = {"amiri": "Amiri", "scheherazade": "Scheherazade New", "scheherazadenew": "Scheherazade New"}  # skill'le gelenler
 YEDEK_METIN = ["Gentium Book Plus", "Gentium Plus", "Linux Libertine O", "Noto Serif", "DejaVu Serif"]
@@ -172,4 +174,37 @@ def hecelemeyi_kaydet():
             return asil(self, word.replace("İ", "i"))
         positions._tr = True
         pyphen.HyphDict.positions = positions
+    return True
+
+
+def yaslamayi_duzelt():
+    """Yaslanan Arapça satır kenardan taşmasın. WeasyPrint satırı doğru ölçer, sonra yaslamak için boşluklara ayrı nitelik
+    koyar; Amiri'nin boşluğun iki yanındaki harfleri birbirine yaklaştıran ayarı ("أنه كان", "جماعة كثيرة") o yerde düşer
+    ve satır 1,3 mm uzar. Yaslanmış satır yeniden ölçülür, fark kelime aralarından alınır; satır bölünmesi değişmez."""
+    try:
+        from weasyprint.formatting_structure.boxes import TextBox
+        from weasyprint.layout import inline
+        from weasyprint.text.line_break import Layout, line_size
+        asil, bosluk_say = inline.add_word_spacing, inline.count_expandable_spaces
+    except (ImportError, AttributeError):  # WeasyPrint'in iç adları değişmiş: düzeltmesiz diz
+        return False
+    if getattr(asil, "_duzeltilmis", False):
+        return True
+
+    def add_word_spacing(context, box, aralik, x):
+        x = asil(context, box, aralik, x)
+        n = bosluk_say(box) if isinstance(box, TextBox) and AR_HARF.search(box.text) else 0
+        for _ in range(2 if n else 0):
+            duzen = Layout(box.style, aralik)
+            duzen.set_text(box.text, justify=True)
+            fark = line_size(duzen.get_first_line()[0], box.style)[0] - box.width
+            duzen.deactivate()
+            box.pango_layout = duzen
+            if abs(fark) < 0.05:
+                break
+            aralik -= fark / n
+        return x
+    add_word_spacing._duzeltilmis = True
+    add_word_spacing._asil = asil
+    inline.add_word_spacing = add_word_spacing
     return True
