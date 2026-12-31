@@ -141,7 +141,7 @@ Yalnız atfı görülmüş, asıl sayfası açılmamış kaynak `tercume-notlari
 
 Bunlar Mustasfâ izahlarının bağımsız denetiminde bulunan hata türlerinden çıkarıldı: yanlış nispet, nakledenle söyleyenin karışması, müellife metninde olmayan kelimenin yüklenmesi. İlk üçünü makine yakalar. Onay kaydı ise yayın kapısıdır.
 
-**1. Kaynak defteri** (`kaynak-defteri.yaml`, kitap klasöründe; `denetle` ve `yap` okur). İzahtaki her atıf için bir kayıt tutulur: eser, yer (izahta yazıldığı gibi), yazar, Şâmile linki ve dayanılan Arapça cümle (`alinti`, Şâmile'den aynen). Defter varken kaydı olmayan atıf **kesin hata** verir. Bir sayfa aralığı değişirse de atıf düşer; Semerkandî'nin s. 201'i böyle yakalanırdı. İzahta atıf var da defter yoksa uyarı verilir. Örnek: `ornek-cikti/mustasfa/kaynak-defteri.yaml`.
+**1. Kaynak defteri** (`kaynak-defteri.yaml`, kitap klasöründe; `denetle` ve `yap` okur). İzahtaki her atıf için bir kayıt tutulur: eser (yalnız adı; yazar kendi alanına), yer (izahta yazıldığı gibi), yazar, Şâmile linki ve dayanılan Arapça cümle (`alinti`, Şâmile'den aynen). Defter varken kaydı olmayan atıf **kesin hata** verir. Bir sayfa aralığı değişirse de atıf düşer; Semerkandî'nin s. 201'i böyle yakalanırdı. İzahta atıf var da defter yoksa uyarı verilir. Örnek: `ornek-cikti/mustasfa/kaynak-defteri.yaml`.
 
 ```yaml
 kayitlar:
@@ -193,7 +193,7 @@ Sayfalar saniyede en çok iki tane inerek `.onbellek/samile/` klasörüne konur 
 
 Bu cümlelerdeki terimlerin Arapça karşılığı, izahın açıkladığı iki dilli metinde aranır. "Sıradaki kısım" notu ve "sonraki kısım" diyen cümle sonraki iki dilli kısımla karşılaştırılır. Karşılık yoksa satır raporlanır. Sayılmayanlar: "Bize göre" içeren birim, parantezli sayfa atfı ya da "(bk. …)" taşıyan cümle. Terimler bütün sözlüklerden ve `assets/sozluk/genel.yaml`'dan gelir. Bu sözlükte izahçının sık kullandığı benzetme kelimeleri bulunur (ağaç, mantık, felsefe, sultan…); tercüme taramasına katılmaz. Terimin yalnız teknik yazılışı aranır, "gerekçe" gibi gündelik eş anlamlılar aranmaz. Şapkalı yazılış şapkasıyla aranır (hâdis ≠ hadis). Bilinçli kullanılan tasvir kelimeleri kitabın `sozluk.yaml`'ına `izah_serbest: [teşbih]` diye yazılır. Mustasfâ'nın denetim öncesi metninde bu tarama "ağaç" (×2), "mantık" (×2) ve "sıfat" (metinde أوصاف) satırlarını buldu. Rapor kesin hüküm değildir; satır satır bakılır.
 
-**4. Uzman onay kaydı** (`kitap.py onay`). Künyede `uzman_onayi: gerekli` yazan kitapta onaya tabi kısımlar şunlardır: her iki dilli kutu (dipnotlarıyla), her izah; ikisi de yoksa her `#` bölüm. `kitap.py onay kitap.md` kısımları durumlarıyla listeler: onaylı, değişti, düzeltme, bekliyor. Onay, kısmın metninden hesaplanan bir özetle `onay.yaml`'a yazılır:
+**4. Uzman onay kaydı** (`kitap.py onay`). Künyede `uzman_onayi: gerekli` yazan kitapta onaya tabi kısımlar şunlardır: iki dilli kutusu olan bölümde her iki dilli kutu (dipnotlarıyla) ve her izah; öbür bölümlerde `#` bölümün tamamı, izahı da içinde; bölüm yoksa ana metnin tamamı. `kitap.py onay kitap.md` kısımları durumlarıyla listeler: onaylı, değişti, düzeltme, bekliyor. Onay, kısmın metninden hesaplanan bir özetle `onay.yaml`'a yazılır:
 
 ```
 kitap.py onay kitap.md --kaydet --tur izah --kisim "Usûlün Dört Kutbu" --uzman "Ad Soyad" [--duzeltme] [--not "…"]

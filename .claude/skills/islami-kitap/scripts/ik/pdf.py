@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 
 from . import dipnot as dipnotmod
+from . import harita as haritamod
 from . import kaynak as kaynakmod
 from . import paralel as paralelmod
 from . import satir as satirmod
@@ -163,6 +164,8 @@ class HtmlYazar:
         if t == "resim":
             ac = f'<figcaption>{self.ic(b["aciklama"])}</figcaption>' if b["aciklama"] else ""
             return f'<figure class="resim"><img src="{_url(b["yol"])}" style="width:{b["genislik"]}%" alt="">{ac}</figure>'
+        if t == "harita":
+            return self.harita(b)
         if t == "kutu":
             return self.kutu(b)
         if t == "izah_bas":  # tercümeden ayrı açıklama katmanı; izah_son'a kadar tek sütun, ayrı görünüm
@@ -182,6 +185,9 @@ class HtmlYazar:
         h, ic = f"h{b['seviye']}", self.ic(b["metin"])
         ust = f' data-ust="{E(satirmod.duz_baslik(b["metin"], self.k))}"' if DN_SON in ic else ""
         return f'<{h} id="{b["id"]}"{ust}>{ic}</{h}>'
+
+    def harita(self, b):
+        return haritamod.sayfa_html(self, b)
 
     def karekod(self, adres, aciklama="", ortali=False):
         from . import karekod
@@ -592,6 +598,7 @@ def _uret(k, cikti: Path, html_kaydet=True):
         toplam = len(belge.pages)
     if toplam > onceki and forma > 2:
         notlar.append(f"{d.cilt['ad']}: sayfa sayısı {forma} ile tam bölünecek şekilde sona {toplam - onceki} boş sayfa eklendi.")
+    notlar.extend(haritamod.notlar(y1, belge))
     cikti.parent.mkdir(parents=True, exist_ok=True)
     belge.write_pdf(str(cikti))
     if html_kaydet:

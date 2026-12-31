@@ -22,6 +22,7 @@ Ek imkânlar (künyeden açılır, ayrıntı `references/kaynak-bicimi.md`):
 - **Sesli kitap:** `sesli kitap.md` → `<ad>.m4b` (bölüm ve alt başlık/hadis işaretli, kapak resimli; Apple Books, Android sesli kitap uygulamaları) ve `<ad>_mp3/` bölüm bölüm MP3. Türkçe metni yerel yapay ses (Piper `tr_TR-dfki`, ilk kullanımda ~63 MB indirilir) okur; âyet kutularında önce kârînin tilâveti (`--kari alafasy | husari | minsavi | abdulbasit | sudeys`, everyayah.com), sonra meal. Hadis/dua Arapçası okunmaz (Türkçe ses Arapçayı telaffuz edemez); salavat açık okunur ("sallallâhu aleyhi ve sellem"), dipnotlar atlanır.
 - **Web kitap:** `web kitap.md` → `cikti/web/index.html` (+ `ses/`): yazı tipleri gömülü tek sayfa; içindekiler, kitap içi arama, dokununca açılan dipnot, yazı boyu, açık/koyu tema; âyetlerde ▶ Tilâvet; önce `sesli` çalıştırıldıysa her bölüm ve hadiste ▶ Dinle ve alt çalar. Claude'da sayfa olarak göstermek için `publish_files` ile `index.html` ve `ses/*.mp3` dosyalarını birlikte yayımla (yeni sayfa yalnız kullanıcıya açıktır).
 - **Evde basılan kitapçık:** `yap … --kitapcik` → `<ad>_kitapcik.pdf`: sayfalar A4 yatay yaprağa kitapçık sırasıyla ikişer yerleşir; çift taraflı (kısa kenardan çevir) basılıp ortadan katlanır, zımbalanır.
+- **Akıl haritası:** `::: harita Açıklama` kutusundaki listeden (merkez, dallar, maddeler) çizilir; kitabın yazı tipiyle basılır, EPUB ve web'de kutulu liste olur.
 
 Senin işin içeriği doğru ve kaynaklı yazmak, `kitap.md`'yi doldurmak ve betikleri çalıştırmaktır. Dizgiyi, âyet metnini ve meali betikler yapar.
 
@@ -38,7 +39,7 @@ Her zaman `python3 -I "$K" …` biçiminde çağır.
 | Komut | Ne yapar |
 |---|---|
 | `kontrol` | İlk iş: eksik Python paketlerini kurar (weasyprint, python-docx, pyphen, pyyaml, segno), yazı tiplerini (Gentium Book Plus skill içinde gelir) ve Kur'ân hattını (KFGQPC Hafs) hazırlar. Projede oturum açılışında kendiliğinden çalışır. |
-| `yeni <klasör>` | Klasöre örnek `kitap.md` koyar: künye alanları açıklamalı, bütün kutu türlerinden örnek içerir. Yeni kitaba bu dosyadan başla. |
+| `yeni <klasör> [--tur derleme]` | Klasöre örnek `kitap.md` koyar: künye alanları açıklamalı, bütün kutu türlerinden örnek içerir. Yeni kitaba bu dosyadan başla. `--tur derleme` birçok kaynaktan derlenen kitap içindir: baştan sona dolu bir örnek konu, kaynak defteri ve bölüm planı koyar. |
 | `boylar` | Kitap boylarını ve cilt türlerini açıklamalarıyla listeler. |
 | `denetle <kitap.md>` | Söz dizimi, âyet atıfları, dipnotlar, kaynaksız hadis, yazım birliği, elle yazılmış salavat, başlık sırası, bozuk Arapça harf; iki dilli kutularda düşen salât, sayı ve âyet yeri. `✗` kesin hatadır, derleme durur; `•` tek tek incelenir. |
 | `yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--kitapcik] [--onizleme]` | Denetler, sonra `cikti/` klasörüne üretir (varsayılan dört biçim). `--kitapcik` ayrıca A4'e (künyede `kitapcik_kagit: a4 \| letter \| a3`) evde basılacak kitapçık PDF'i yapar ve yazdırma ayarını söyler. `--onizleme` seçili sayfaların küçük resimlerini `onizleme/` klasörüne koyar. |
@@ -62,8 +63,8 @@ Her kitabın ilk sayfasına, iç kapaktan önce, `assets/acilis.md` kendiliğind
 
 ## İş akışı
 
-1. **İsteği anla.** Konu verip kitap yazdırmak mı, elindeki metni (docx, pdf, txt, yapıştırılmış metin) kitaplaştırmak mı? Boy ve cilt söylenmediyse **roman boy + amerikan cilt** varsayılanıyla ilerle ve sonunda bunu belirt; söylendiyse aşağıdaki "Boy ve cilt" tablosuyla künyeye yaz. Künye bilgileri (yazar, yayınevi, ISBN, sertifika) verilmediyse boş bırak: boş alan basılmaz.
-2. `kontrol`, sonra `yeni <klasör>`. Klasörü kullanıcının görebileceği çalışma dizininde aç.
+1. **İsteği anla.** Konu verip kitap yazdırmak mı, elindeki metni (docx, pdf, txt, yapıştırılmış metin) kitaplaştırmak mı? Birçok kaynaktan konu konu derlenecek kitapta (mukayeseli fıkıh ya da akaid, mezhepler, siyer, ahlâk, vaaz) önce `references/derleme-kitap.md`'yi oku: fihrist onaylanmadan metin yazılmaz, sonra sayfa sayfa ilerlenir. Boy ve cilt söylenmediyse **roman boy + amerikan cilt** varsayılanıyla ilerle ve sonunda bunu belirt; söylendiyse aşağıdaki "Boy ve cilt" tablosuyla künyeye yaz. Künye bilgileri (yazar, yayınevi, ISBN, sertifika) verilmediyse boş bırak: boş alan basılmaz.
+2. `kontrol`, sonra `yeni <klasör>` (derlemede `--tur derleme`). Klasörü kullanıcının görebileceği çalışma dizininde aç.
 3. **Künyeyi doldur** (`kitap.md` başındaki `---` arası). Alanların hepsi şablonda açıklamalıdır.
 4. **İçeriği yaz ya da aktar.** Söz dizimi için `references/kaynak-bicimi.md`'yi oku (kutular, dipnotlar, satır içi âyet, dizin işareti, salavat kısaltmaları). Yazım ve kaynak gösterme için `references/yazim-kilavuzu.md`.
    - Elindeki metni aktarırken metni değiştirme; yalnız yapıyı işaretle (başlık, âyet/hadis kutusu, dipnot). Word/PDF'ten metin çıkarmak için `pandoc`, `pdftotext -layout` ya da python-docx kullan.
@@ -141,5 +142,6 @@ Cilt türü iç kenar boşluğunu (cilt payı) kendiliğinden ayarlar; `kenar:` 
 - `✗ kayıp dipnot` ya da `✗ dipnot sırası bozuk`: metindeki işaretin notu sayfa altında yok ya da yeri karışık. Yazımdan değil, PDF'i dizen WeasyPrint'in hatasındandır; bilinen hatalarını `scripts/ik/dipnot.py` giderir, yalnız 70 sürümünde. Özette `dipnot düzeltmesi uygulanmadı` notu varsa `pip install weasyprint==70.0` ile o sürümü kur. Yoksa künyeye `dipnot_ayni_sayfada: evet` yazıp yeniden derle.
 - `✗ taşan dipnot`: not tek başına sayfa altına (sayfanın %60'ı) sığmıyor. WeasyPrint notu sayfalara bölmez: notu kısalt ya da bir kısmını metne al.
 - Âyet indirilemiyorsa (ağ yok): `.onbellek/ayetler.json` başka bir kitaptan kopyalanabilir; yoksa kullanıcıya bildir, Arapçayı elle yazma.
+- Word dosyası LibreOffice'te açılınca ilk dipnottan sonrakiler `0` görünüyorsa: bölüm başında 1'den başlayan numarayı LibreOffice (24.2'de görüldü) yanlış gösteriyor. Dosya LibreOffice'te kullanılacaksa künyeye `dipnot_numara: surekli` yaz.
 - Word'de içindekiler/dizin boş görünürse: Word'de Ctrl+A, F9 (LibreOffice: Araçlar › Güncelle › Tümünü Güncelle).
 - Görünüşe bakmak için kesin hatalara rağmen derlemek: `yap … --zorla` (bu çıktı teslim edilmez).

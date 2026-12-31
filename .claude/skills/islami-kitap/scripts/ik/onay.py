@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """Uzman onay kaydı ve TASLAK işareti.
 
-Künyede `uzman_onayi: gerekli` yazan kitapta her kısım bir uzmanın onayını bekler. Kısımlar:
-  - her iki dilli kutu (tür: tercume; dipnotlarıyla birlikte),
-  - her izah (tür: izah),
-  - kitapta ikisi de yoksa her '#' bölüm (tür: bolum).
+Künyede `uzman_onayi: gerekli` yazan kitapta şu kısımlar uzman onayı bekler:
+  - iki dilli kutusu olan bölümde her iki dilli kutu (tür: tercume) ve her izah (tür: izah); aradaki düz metin girmez,
+  - iki dilli kutusu olmayan bölümde '#' başlığın altındaki her şey, izahı da içinde (tür: bolum),
+  - bölüme ayrılmamış metin (risale, numune sayfa) tek kısımdır (tür: bolum, kısım: Ana metin).
+Onay, kısmın kendi metnine ve dipnotlarına bakar: ardına yeni bölüm ya da kaynakça eklenince düşmez.
 Onaylar kitap klasöründeki `onay.yaml` dosyasında tutulur:
 
     kayitlar:
@@ -72,34 +73,41 @@ def _dipnot_idleri(metin):
     return re.findall(r"\[\^([^\]]+)\]", metin)
 
 
+def _bolumler(k, ham):
+    """Ana metnin parçaları: [(ad, ilk satır, son satır)]. Her '#' bölüm bir parçadır, ondan önceki metin de öyle."""
+    from .satir import duz
+    ana = [b for b in k.bloklar if b["kisim"] == "metin" and b["satir"]
+           and b["tur"] not in ("kisim", "besmele", "sayfa", "bos", "ayrac")]
+    baslar = [(b["satir"], duz(b["metin"], k)) for b in ana if b["tur"] == "baslik" and b["seviye"] == 1]
+    if ana and (not baslar or ana[0]["satir"] < baslar[0][0]):
+        baslar.insert(0, (ana[0]["satir"], "Ana metnin başı" if baslar else "Ana metin"))
+    sinir = sorted([ilk for ilk, _ in baslar] + [b["satir"] for b in k.bloklar if b["tur"] == "kisim"] + [len(ham) + 1])
+    return [(ad, ilk, next(x for x in sinir if x > ilk) - 1) for ilk, ad in baslar]
+
+
 def birimler(k):
     """[{tur, kisim, satir, ozet}] onaya tabi kısımlar, kitaptaki sırayla."""
     from .satir import duz
     ham = _ham_satirlar(k)
     out = []
-    for b in k.bloklar:
-        if b["tur"] == "paralel":
-            bas = b["satir"]
-            son = next((i for i in range(bas, len(ham)) if ham[i].strip() == ":::"), len(ham))
-            parca = "\n".join(ham[bas - 1:son + 1])
-            dipnot = {f: k.dipnotlar.get(f) for f in _dipnot_idleri(parca)}
-            ad = duz(b.get("tr_baslik") or "", k) or f"satır {bas}"
-            out.append({"tur": "tercume", "kisim": ad, "satir": bas, "ozet": _ozet(parca, dipnot)})
-        elif b["tur"] == "izah_bas":
-            son = next((x["satir"] for x in k.bloklar if x["tur"] == "izah_son" and x.get("bas") == b["satir"]),
-                       len(ham))
-            parca = "\n".join(ham[b["satir"] - 1:son])
-            dipnot = {f: k.dipnotlar.get(f) for f in _dipnot_idleri(parca)}
-            out.append({"tur": "izah", "kisim": b["baslik"], "satir": b["satir"], "ozet": _ozet(parca, dipnot)})
-    if out:
-        return out
-    basliklar = [b for b in k.bloklar if b["tur"] == "baslik" and b["seviye"] == 1 and b["kisim"] == "metin"]
-    for i, b in enumerate(basliklar):
-        son = basliklar[i + 1]["satir"] - 1 if i + 1 < len(basliklar) else len(ham)
-        parca = "\n".join(ham[b["satir"] - 1:son])
+
+    def ekle(tur, kisim, ilk, parca):
         dipnot = {f: k.dipnotlar.get(f) for f in _dipnot_idleri(parca)}
-        out.append({"tur": "bolum", "kisim": duz(b["metin"], k), "satir": b["satir"], "ozet": _ozet(parca, dipnot)})
-    return out
+        out.append({"tur": tur, "kisim": kisim, "satir": ilk, "ozet": _ozet(parca, dipnot)})
+
+    iki_dilli = [b["satir"] for b in k.bloklar if b["tur"] == "paralel" and b["kisim"] != "acilis"]
+    butun = [x for x in _bolumler(k, ham) if not any(x[1] <= s <= x[2] for s in iki_dilli)]
+    for ad, ilk, son in butun:
+        ekle("bolum", ad, ilk, "\n".join(ham[ilk - 1:son]).strip())
+    for b in k.bloklar:
+        ilk = b["satir"]
+        if b["tur"] == "paralel":
+            son = next((i for i in range(ilk, len(ham)) if ham[i].strip() == ":::"), len(ham))
+            ekle("tercume", duz(b.get("tr_baslik") or "", k) or f"satır {ilk}", ilk, "\n".join(ham[ilk - 1:son + 1]))
+        elif b["tur"] == "izah_bas" and not any(x[1] <= ilk <= x[2] for x in butun):
+            son = next((x["satir"] for x in k.bloklar if x["tur"] == "izah_son" and x.get("bas") == ilk), len(ham))
+            ekle("izah", b["baslik"], ilk, "\n".join(ham[ilk - 1:son]))
+    return sorted(out, key=lambda x: x["satir"])
 
 
 def kayitlari_oku(klasor):

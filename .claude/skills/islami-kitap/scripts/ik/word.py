@@ -6,6 +6,7 @@ Word dosyası düzenlemek ve matbaanın Word isteyen işleri içindir; baskı ka
 Açılışta Word "alanlar güncellensin mi?" diye sorar: Evet denince içindekiler ve dizin sayfa numaralarıyla dolar.
 """
 import copy
+import io
 import re
 import uuid
 from pathlib import Path
@@ -741,6 +742,8 @@ class WordYazar:
                     pp.paragraph_format.space_after = Pt(6)
             except Exception as e:  # noqa: BLE001
                 self.notlar.append(f"resim eklenemedi ({b['yol']}): {e}")
+        elif t == "harita":
+            self.harita(b)
         elif t == "kutu":
             self.kutu(b)
         elif t in ("izah_bas", "izah_son"):
@@ -749,6 +752,26 @@ class WordYazar:
             self.karekod(b["adres"], b["aciklama"], WD_ALIGN_PARAGRAPH.CENTER)
         elif t == "paralel":
             self.paralel(b)
+
+    def harita(self, b):
+        """PDF'teki çizimin resmi; açıklamasında (alt metin) haritanın dökümü durur. Çizilemezse iç içe liste."""
+        from . import harita
+        r = harita.resim(self.k, self.yt, self.d, b)
+        if r:
+            sekil = self.doc.add_picture(io.BytesIO(r[0]), width=Mm(r[1]))
+            sekil._inline.docPr.set("descr", "\n".join(harita.dokum(self.k, b)))
+            pp = self.doc.paragraphs[-1]
+            pp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            pp.paragraph_format.first_line_indent = Mm(0)
+            pp.paragraph_format.keep_with_next = bool(b["aciklama"])
+        else:
+            self.notlar.append(f"satır {b['satir']}: haritanın resmi üretilemedi (pdftoppm yok), Word'e liste olarak kondu")
+            for duzey, no, metin in harita.duzeyler(b):
+                pp = self.p("Gövde İlk", kosular=([self.run(f"{no}. ", b=True)] if no else []) + self.ic(metin, b=duzey < 2))
+                pp.paragraph_format.left_indent = Mm(6 * duzey)
+        if b["aciklama"]:
+            pp = self.p("Gövde İlk", hiza=WD_ALIGN_PARAGRAPH.CENTER, kosular=self.ic(b["aciklama"], i=True, boyut=self.d.punto * 0.85))
+            pp.paragraph_format.space_after = Pt(6)
 
     def izah_cizgi(self, b):
         """İzah bölgesinin başı (etiketli başlık, üst çizgi) ya da sonu (alt çizgi)."""
@@ -1015,7 +1038,7 @@ class WordYazar:
                 self.p("Süsleme", kosular=[self.run("۞")])
             for b in bol["bloklar"]:
                 self.blok(b, ilk_par)
-                ilk_par = b["tur"] in ("baslik", "kutu", "tablo", "liste", "ar", "resim", "ayrac", "sayfa", "bos")
+                ilk_par = b["tur"] in ("baslik", "kutu", "tablo", "liste", "ar", "resim", "harita", "ayrac", "sayfa", "bos")
         if self.k.lugat:
             baslik = tipografi(m["lugatce_baslik"])
             sec = self.yeni_bolum("son")

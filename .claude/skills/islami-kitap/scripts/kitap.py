@@ -3,7 +3,7 @@
 """İslâmî kitap: kitap.md → baskıya hazır PDF + Word (.docx) + düz metin (.txt) + e-kitap (.epub) [+ kapak PDF].
 
 Kullanım:
-  python3 -I kitap.py yeni <klasör>                 # örnek kitap.md ile yeni çalışma klasörü
+  python3 -I kitap.py yeni <klasör> [--tur derleme]  # örnek kitap.md ile yeni çalışma klasörü (derleme: dolu örnek konu, defter, plan)
   python3 -I kitap.py denetle <kitap.md>            # yalnızca denetim (âyetleri de çözer)
   python3 -I kitap.py yap <kitap.md> [--bicim pdf,docx,txt,epub] [--kapak] [--kitapcik] [--onizleme] [--zorla]
   python3 -I kitap.py kapak <kitap.md> [--sayfa N]  # dış kapak (ön + sırt + arka, kesim paylı)
@@ -51,13 +51,19 @@ def yaz_bulgular(k, ek=None):
 
 def komut_yeni(a):
     hedef = Path(a.klasor)
-    hedef.mkdir(parents=True, exist_ok=True)
-    km = hedef / "kitap.md"
-    if km.exists():
-        print(f"{km} zaten var; dokunulmadı.")
+    sablon = SKILL / "assets" / "sablon" / (a.tur or "")
+    dosyalar = ["kitap.md"] + (["denetim/kaynak-defteri.yaml", "notlar/bolum1-plan.md"] if a.tur == "derleme" else [])
+    var = [hedef / d for d in dosyalar if (hedef / d).exists()]
+    if var:
+        print("\n".join(f"{d} zaten var; dokunulmadı." for d in var))
         return 1
-    shutil.copy(SKILL / "assets" / "sablon" / "kitap.md", km)
-    print(f"Oluşturuldu: {km}")
+    for d in dosyalar:
+        (hedef / d).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(sablon / d, hedef / d)
+        print(f"Oluşturuldu: {hedef / d}")
+    if a.tur == "derleme":
+        print("Örnek konu doludur. Yazılışına bakın, sonra metnini, Kaynakça'sını, defterini ve planını silip kendi konunuzu "
+              "yazın (usulü: references/derleme-kitap.md).")
     return 0
 
 
@@ -422,6 +428,7 @@ def main():
     alt = p.add_subparsers(dest="komut", required=True)
     y = alt.add_parser("yeni")
     y.add_argument("klasor")
+    y.add_argument("--tur", choices=["derleme"], help="derleme: birçok kaynaktan derlenen kitap; dolu örnek konu, kaynak defteri, bölüm planı")
     y.set_defaults(f=komut_yeni)
     d = alt.add_parser("denetle")
     d.add_argument("kitap")

@@ -142,6 +142,9 @@ class MetinYazar:
         elif t == "resim":
             if b.get("aciklama"):
                 self.yaz(f"[Resim: {self.d(b['aciklama'])}]", "")
+        elif t == "harita":
+            from . import harita
+            self.yaz(f"[Harita: {self.d(b['aciklama'])}]" if b["aciklama"] else "[Harita]", *harita.dokum(self.k, b), "")
         elif t == "kutu":
             self.kutu(b)
         elif t == "izah_bas":

@@ -77,6 +77,10 @@ class EpubYazar(HtmlYazar):
             return ""
         return super().blok(b)
 
+    def harita(self, b):
+        from . import harita
+        return harita.liste_html(self, b)
+
     def karekod(self, adres, aciklama="", ortali=False):
         yazi = self.ic(aciklama) if aciklama and aciklama != "Tilâvet" else "Tilâveti dinle"
         return f'<p class="baglanti"><a href="{E(adres)}">{yazi} ↗</a></p>'

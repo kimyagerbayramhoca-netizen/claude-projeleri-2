@@ -7,7 +7,7 @@
 1. Künye alanları
 2. Kısımlar ve başlıklar
 3. Paragraf, Arapça satır, ayraç, sayfa sonu
-4. Kutular (âyet, hadis, söz, kavram, dua, şiir, alıntı, not, uyarı, ortala, arapça)
+4. Kutular (âyet, hadis, söz, kavram, dua, şiir, alıntı, not, uyarı, ortala, arapça, iki dilli metin, izah, harita)
 5. Dipnotlar
 6. Satır içi biçimler
 7. Liste, tablo, resim, alıntı
@@ -46,7 +46,7 @@ Boş bırakılan alan basılmaz. Metin içeren değerleri tırnak içine al.
 | `ayet_karekod` | `evet` → her âyet kutusunun altına tilâvet kare kodu (quran.com, o âyetler); EPUB'da bağlantı, TXT'de adres |
 | `lugatce`, `lugatce_baslik` | `{lugat:…}` işaretlerinden kitap sonuna Lügatçe (evet; başlık "Lügatçe") |
 | `sozluk` | Ağır metin tercümesinde `tahlil` komutunun yükleyeceği terim sözlükleri: `[kelam, fikih, usul, mantik, belagat]` içinden seçilir (`kaliplar` her zaman yüklenir). Boşsa hepsi. Kitap klasöründeki `sozluk.yaml` ortak sözlüğün önüne geçer; biçimi `references/agir-metin.md`'de |
-| `uzman_onayi` | `gerekli` yazılırsa her iki dilli kısım ve her izah (ikisi yoksa her `#` bölüm) uzman onayı bekler; onaysız kısım varken bütün çıktılara TASLAK işareti basılır (`kitap.py onay`; ayrıntı `references/agir-metin.md` § Kontrol noktaları). Uzman yoksa `yok` yazılır: TASLAK işareti basılmaz, künyede uzmanın gözden geçirmediğini söyleyen cümle yoksa standart beyan otomatik eklenir |
+| `uzman_onayi` | `gerekli` yazılırsa ana metin uzman onayı bekler: iki dilli kutusu olan bölümde her iki dilli kutu ve her izah, öbür bölümlerde `#` bölümün tamamı (izahı da içinde), bölüm yoksa bütün metin. Onaysız kısım varken bütün çıktılara TASLAK işareti basılır (`kitap.py onay`; ayrıntı `references/agir-metin.md` § Kontrol noktaları). Uzman yoksa `yok` yazılır: TASLAK işareti basılmaz, künyede uzmanın gözden geçirmediğini söyleyen cümle yoksa standart beyan otomatik eklenir |
 | `muellif_kisa` | İzahta müellifi anan kısa ad (ör. `Gazâlî`); boşsa yazarın son kelimesi. `tahlil`'in müellife nispet taraması kullanır |
 | `yazim` | Sûre adları: `diyanet` (Âl-i İmrân 3/7) ya da `sade` (Al-i Imran 3/7) |
 | `saygi_bicimi` | `{sav}` vb.: `kisaltma` (s.a.v.), `acik` (sallallâhu aleyhi ve sellem), `arapca` (ﷺ) |
@@ -172,9 +172,29 @@ Gazâlî bu ilmin öteki ilimler arasındaki yerini anlatacak.
 ```
 Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZAH" etiketi bulunur. Eser metninden böylece ayrılır. Eşanlamları `serh` ve `aciklama`. Word'de çizgili başlık satırıyla, TXT'de `~` çizgileriyle gösterilir. Sesli kitapta "Açıklama: …" ve "Açıklamanın sonu" diye anons edilir.
 
-İzahtaki kaynak atıfları `(*Eser*, cilt, sayfa)` ya da `(Yazar, *Eser*, cilt, sayfa)` biçiminde yazılır. Kitap klasöründe `kaynak-defteri.yaml` varsa her atıf orada kayıtlı olmalıdır (bk. `references/agir-metin.md` § Kontrol noktaları).
+İzahtaki kaynak atıfları `(*Eser*, cilt, sayfa)` ya da `(Yazar, *Eser*, cilt, sayfa)` biçiminde yazılır. Kitap klasöründe `kaynak-defteri.yaml` varsa her atıf orada kayıtlı olmalıdır (bk. `references/agir-metin.md` § Kontrol noktaları). Birçok eserden derlenen kitapta izahın kaynağı dipnotla verilir, şablonu da başkadır (`references/derleme-kitap.md` § 3).
 
 Şu durumlar kesin hatadır: kapanmamış izah, iç içe izah ve izahın içinde `::: paralel`. İzah açıkken bir `#` bölüm başlığı gelirse izah orada kapatılır ve hata verilir. İzahın hemen ardından paralel gelirse paralel yine sol sayfadan başlar. İzah tek sayıda sayfa tutarsa araya boş bir sayfa girer. `yap` bunu satır numarası ve sayfasıyla `not:` olarak bildirir. İzahı bir sayfa kısaltmak ya da uzatmak boşluğu kapatır.
+
+**Harita** (açıklama | boy): akıl haritası. Kutunun içindeki listeden çizilir, resim dosyası istemez:
+```
+::: harita Konunun haritası | sayfa
+Abdestte Niyet Şart mı?                      ← merkez; yazılmazsa bölümün başlığı
+1. Deliller                                  ← dal; numara istenmezse '- Deliller'
+   - Âyet: yıkamayı emreder, niyeti anmaz    ← madde (girintili)
+2. Görüşler
+   - Hanefîler: niyet sünnettir
+:::
+```
+Merkezin altında iki düzey olur: dal ve madde. Harita yazı alanına kendiliğinden sığar, kitabın yazı tipiyle ve en çok metnin puntosuyla basılır. Boyu üç türlü verilir:
+
+- **Yazılmazsa** harita gerektiği kadar yer tutar. Sayfanın kalanına sığmazsa sonraki sayfaya geçer; `yap` bunu ve oraya sığacağı boyu `not:` olarak bildirir.
+- **`120mm`** yazılırsa o boya göre çizilir: yer çoksa aralar açılır (en çok üç katına), yer azsa yazı küçülür.
+- **`sayfa`** yazılırsa harita sayfada tek başına durur.
+
+Yazı metnin puntosunun %86'sından küçük kalırsa `yap` bunu da bildirir: maddeler kısaltılır ya da harita ikiye bölünür.
+
+Dipnot, `{lugat:…}`, `{{…}}` ve `{ayet:…}` haritaya yazılmaz, metindeki karşılığında durur. İzahın içinde ve açılış sayfasında harita olmaz. Dalların en az yarısı bölümün `##` başlıklarıyla aynı adı taşıyorsa `denetle` adı değişen, atlanan ve sırası kayan dalı bildirir. Word'e aynı çizim resim olarak girer (alt metninde listesiyle); EPUB ve web'de kutulu, TXT'de girintili liste olur. Sesli kitap haritayı okumaz.
 
 **Kavram** (terim), **not**, **uyari** (başlık isteğe bağlı) zeminli kutu; **alinti** (kaynak) girintili; **ortala** ortalı metin; **arapca** yalnız Arapça blok.
 
