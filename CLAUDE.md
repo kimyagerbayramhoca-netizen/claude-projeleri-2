@@ -10,7 +10,8 @@ Kullanıcının her işi `isler/<YYYY-AA-GG>-<kisa-ad>/` klasöründe, kendi `IS
 - Kullanıcı bir işten söz ediyorsa ya da "devam" diyorsa önce o işin `IS.md`'sini oku. Oradaki "Bu işe özel kurallar" bu dosyadaki genel kurallardan önce gelir.
 - **Müşteriye ya da satışa giden hiçbir çıktı `teslim-kontrolu` kapısından geçmeden teslim edilmez.** Yazılım işleri `yazilim-isi` akışıyla yürür.
 - Arapçadan (ya da Osmanlıcadan) tercüme işleri `klasik-tercume` skill'inin üslup kurallarıyla yapılır; kitap olarak basılacaksa `islami-kitap` ile birlikte.
-- Müşteriye satılan işte işe başlamadan **teklif**, teslimde **teslim tutanağı** `teklif-ve-teslim` skill'iyle hazırlanır. Satılan işin teslim dosyaları, kaynakları, teklif ve tutanağı depoya girmez (depo herkese açık); kullanıcıya dosya olarak gönderilir ve Drive'a yüklenir.
+- Müşteriye satılan işte işe başlamadan **teklif**, teslimde **teslim tutanağı** `teklif-ve-teslim` skill'iyle hazırlanır. Satılan işin teslim dosyaları, kaynakları, teklif ve tutanağı bu depoya girmez (depo herkese açık); kullanıcıya dosya olarak gönderilir. **Satılacak kitapların kaynakları gizli depodadır:** `kimyagerbayramhoca-netizen/kitap-kaynaklari`. Oturumda yoksa `add_repo` ile (push yetkisiyle) eklenir; kayıt doğrudan `main` dalına yapılır, PR açılmaz. Kendi kuralları oradaki `CLAUDE.md`'dedir.
+- **Drive'a yükleme yapılmaz** (kullanıcı, 30 Aralık 2026: depolama sorunu). Skill'lerdeki ve iş dosyalarındaki "Drive'a yükle" adımları kullanıcı yeniden isteyene kadar atlanır, dosyalar sohbete gönderilir. Drive'da duran eski dosyalar okunabilir; kullanıcı onaylamadan silinmez. Kalıcı yeri olmayan kaynak dosya kullanıcıya açıkça söylenir; bulut kabı geçicidir.
 - Bir işte çalıştığın her oturumun sonunda `IS.md`'yi güncelle (ilerleme günlüğü, kararlar, sıradaki adımlar) ve dizini yenile. Bütün işlerin listesi: `isler/README.md`.
 
 ## Parça parça çalışma (her işte geçerli)

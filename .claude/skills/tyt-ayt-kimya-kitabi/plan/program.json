@@ -1,0 +1,653 @@
+{
+ "kaynak": "Kimya Dersi Öğretim Programı, MEB; https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf (113 sayfa, 93 öğrenme çıktısı); okundu: 29 Aralık 2026",
+ "hesap": {
+  "var": "sayısal hesap isteniyor",
+  "temel": "yalnız basit düzeyde ya da sınırlı hesap",
+  "nitel": "nitel işleniyor: grafik, sıralama ve orantı sorulur, sayısal hesap sorulmaz",
+  "yasak": "program “hesaplamaya girilmez” diyor: grafik ve orantı sorulur",
+  "-": "sözel konu"
+ },
+ "cikti": {
+  "9.1.1": {
+   "islenir": "Kimyanın tanımı, günlük hayata, sağlık, çevre ve ekonomiye katkısı; ürünlerin özellik-kullanım ilişkisi; alt disiplinler; kariyer; Türk-İslam âlimleri, Sancar, Sinanoğlu.",
+   "hesap": "-",
+   "sinir": "Alt disiplinler yalnız kısaca, örneklerle ilişkilendirilerek tanıtılır",
+   "alinti": "ele alınan örneklerle ilişkilendirilerek kısaca tanıtılır"
+  },
+  "9.1.2": {
+   "islenir": "Kimyasalların güvenli kullanımı: laboratuvar kuralları, güvenlik piktogramları ve adları, hatalı kullanımdan doğan kaza örnek olayları, sağlık ve çevreye zarar, önlemler.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.1.3": {
+   "islenir": "Dalton, Thomson, Rutherford, Bohr, modern atom teorisi; Bohr'un eksikleri; Heisenberg belirsizliği, orbital; e, p, n'nin keşfi, yükü, kütlesi (veri olarak); bilimin değişebilirliği.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.1.4": {
+   "islenir": "Orbital türleri ve atom orbitallerinin bağıl enerji diyagramı; orbitalleri bağıl enerjilerine göre sıralama; veriye dayalı olan/olmayan önerme ayrımı.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.1.5": {
+   "islenir": "Orbitallere elektron dizilimi ve orbital şeması; Aufbau, Pauli, Hund; valans elektronu; küresel simetri ve kararlılık.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.1.6": {
+   "islenir": "Elektron diziliminden periyot, grup, blok bulma (A ve B grubu); 1A/2B ve IUPAC grup numaraları; d, f blokları (lantanit, aktinit); 1A, 2A, 3A, 7A, 8A özel adları ve genel özellikleri.",
+   "hesap": "-",
+   "sinir": "Katman dağılımıyla yer bulma ilk 36 elementte sorgulanır",
+   "alinti": "ilk 36 element için uygulanabilirliğine dair sorular"
+  },
+  "9.1.7": {
+   "islenir": "Valans elektronlarına göre katyon-anyon oluşumu; iyonların elektron dizilimi; elektronun hangi orbitalden verileceği/alınacağı; izoelektronik tanecik kavramı.",
+   "hesap": "-",
+   "sinir": "İyon oluşumu veri setinde yalnız ilk 20 element",
+   "alinti": "Elementlere (ilk 20 element) ait atomların elektron dizilimi"
+  },
+  "9.1.8": {
+   "islenir": "Atom yarıçapı, 1. ve ardışık iyonlaşma enerjisi, elektronegatiflik: periyot/grupta eğilim, nedenleri, sıralama; küresel simetriden İE sapması; izoelektroniklerde yarıçap.",
+   "hesap": "nitel",
+   "sinir": "A grubu; yarıçap ve 1. İE eğilimi 2. veya 3. periyot örneğinde; elektronegatiflik (Pauling) ilk 20 element",
+   "alinti": "elementlerin (ilk 20 element) Pauling ölçeğinde elektronegatiflik değerleri"
+  },
+  "9.2.1": {
+   "islenir": "Metalik bağ: pozitif iyonlar ile serbest valans elektronları; bağ kuvvetinin serbest elektron sayısı ve iyon yüküyle ilişkisi; iki atom yaklaşırken itme-çekme (bağda net kuvvet sıfır).",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.2": {
+   "islenir": "Metal-ametal tepkimesiyle iyonik bağ; katyon-anyon elektrostatik etkileşimi; tek ve çok atomlu iyonların (NH4+, CO3 2-, NO3-, PO4 3-, HCO3-, CH3COO-, SO4 2-, OH-) ad ve formülü.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.3": {
+   "islenir": "Ametal atomları arasında kovalent bağ oluşumu: çekirdekler ile ortak elektronlar arasındaki elektrostatik etkileşim; tanecik modeli çizimi.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.4": {
+   "islenir": "Element ve bileşiklerin Lewis nokta yapısını çizme; oktet ve dublet; merkez atomda ortaklanmamış çiftli moleküller, uzay-dolgu modeli, elektron itmesinin yapıya etkisi.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.5": {
+   "islenir": "Kovalent element ve bileşikleri polar/apolar sınıflandırma: elektronegatiflik farkı, merkez atomda ortaklanmamış elektron çifti, dipol moment; Lewis ve uzay-dolgu gösterimi.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.6": {
+   "islenir": "İyonik (tek ve çok katyonlu metaller) ve kovalent bileşiklerin sistematik adı ve formülü; Latince ön ekler; tarsia eşleştirme.",
+   "hesap": "-",
+   "sinir": "Birden fazla katyonlu metallerden yalnız bazıları anılıyor: Cr, Mn, Cu, Pb, Sn, Fe, Co",
+   "alinti": "Birden fazla katyonu olan bazı geçiş metallerinin (Cr, Mn, Cu,"
+  },
+  "9.2.7": {
+   "islenir": "Dipol-dipol, dipol-indüklenmiş dipol, iyon-dipol, iyon-indüklenmiş dipol, London; hidrojen bağı (F-H, O-H, N-H); molekül, iyon, soy gaz çiftleri; gecko, DNA, biyomimikri.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.8": {
+   "islenir": "Kristal ve amorf katılar; kristal katıda etkileşim türünün sertlik, erime noktası, iletkenliğe etkisi; katı türlerinin genel özellikleri; veri yorumlama.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.9": {
+   "islenir": "Buharlaşma hızı, buhar basıncı ve denge buhar basıncı; etki eden faktörler, moleküller arası etkileşimle açıklama; 25 °C, 1 atm verileri; bağımlı, bağımsız, kontrol değişkeni.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.10": {
+   "islenir": "Kaynama: buhar basıncı dış basınca eşit; dış basınç ve etkileşim türünün etkisi; H bağı sayısı ve F, O, N elektronegatifliğiyle fark; buhar basıncı-sıcaklık grafiği, tanecik modeli.",
+   "hesap": "nitel",
+   "sinir": "Kaynama sıcaklığını etkileyen ölçüt olarak saf sıvıda dış basınç ve moleküller arası etkileşim türü ele alınır",
+   "alinti": "sıvı yüzeyine etki eden açık hava basıncı ve moleküller arası etkileşimin türü"
+  },
+  "9.2.11": {
+   "islenir": "Viskozite (akmaya karşı direnç); su, etil alkol, propanol, glikol, gliserin akışkanlığı; moleküller arası etkileşim ve sıcaklığın etkisi; deney.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.12": {
+   "islenir": "Adezyon, kohezyon, yüzey gerilimi, kılcallık, içbükey-dışbükey görünüm, ıslatma/ıslatmama; yüzey gerilimi verisi ve alt mikro gösterim; suyun canlılardaki rolü.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.2.13": {
+   "islenir": "Yüzey gerilimini etkileyen faktörler: sıcaklık, çözünen madde cinsi, moleküller arası etkileşim büyüklüğü; dolaylı ölçüm deneyi; günlük hayat problemleri.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.3.1": {
+   "islenir": "Nanoteknoloji, nano boyut, kullanım alanları; gümüş nitrat, sodyum sitrat, bakır sülfat, askorbik asitle Ag/Cu nanoparçacık; evsel atıktan eldesi; yeşil kimya, atık önleme.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "9.3.2": {
+   "islenir": "Metal, alaşım, metal nanoparçacıkların ekosisteme etkisi: su ve toprakta ağır metal birikimi, sudan uzaklaştırılamama; kimyasal ayak izi, atık yönetimi, 14. ve 15. hedef.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.1.1": {
+   "islenir": "Kimyasal değişim göstergeleri: enerji değişimi, gaz çıkışı, renk değişimi, yeni katı oluşumu; alt mikro düzeyde taneciklerin yeniden düzenlenmesi.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.1.2": {
+   "islenir": "Tepkimenin oluşumunu alt mikro düzeyde aşamalı modelleme: taneciklerin yeniden düzenlenmesi; modeli farklı tepkimelerle sınama ve geliştirme.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.1.3": {
+   "islenir": "Çökelme (çift yer değiştirme), redoks (bazıları tekli yer değiştirme), asit-baz; göstergeler; sembolik ve alt mikro açıklama; metal + seyreltik HCl/tuz çözeltisi, Mg ve Fe yanması.",
+   "hesap": "-",
+   "sinir": "Asit-baz örnekleri kuvvetli asit ve kuvvetli bazın sulu çözeltileri arasındaki tepkimeler",
+   "alinti": "kuvvetli asit ve kuvvetli bazların sulu çözeltileri arasında gerçekleşen tepkime örnekleri"
+  },
+  "10.1.4": {
+   "islenir": "Mol kavramının tanımı: aynı sayıda tanecik içeren örneklerin kütlesi, kütle oranı, tanecik sayısı benzetmesi; izotop, ortalama atom kütlesi, akb.",
+   "hesap": "temel",
+   "sinir": "İzotop atom, ortalama atom kütlesi ve atomik kütle biriminin yalnız tanımı",
+   "alinti": "ortalama atom kütlesi ve atomik kütle biriminin sadece tanımları yapılır"
+  },
+  "10.1.5": {
+   "islenir": "Mol ile atom sayısı, molekül sayısı ve kütle arasındaki ilişkiler (metal, su, CO2 örnekleri); kısa cevaplı mol hesapları.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "molekül sayısı ve kütlesi arasındaki ilişkiyi hesaplamaları"
+  },
+  "10.1.6": {
+   "islenir": "Denklem denkleştirme: kütlenin korunumu, atom sayılarını eşitleme, katsayı belirleme, deneme-yanılma ve denkleştirme sırası.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "kimyasal tepkime denklemlerinin denkleştirilmesi ile ilgili hesaplamaları yapar"
+  },
+  "10.1.7": {
+   "islenir": "Stokiyometri: tepken-tepken ve tepken-ürün mol, kütle, tanecik sayısı ilişkileri; sınırlayıcı bileşen; yüzde verim.",
+   "hesap": "var",
+   "sinir": "Sınırlayıcı bileşen ve yüzde verim hesapları temel düzeyde",
+   "alinti": "sınırlayıcı bileşen ve yüzde verim hesaplamaları temel düzeyde yapılır"
+  },
+  "10.1.8": {
+   "islenir": "Gazların hacim, basınç, genleşme, sıkıştırılabilirlik, karışabilirlik, yoğunluk, kütle özellikleri; katı-sıvıyla karşılaştırma; tanecik modeli; kinetik moleküler teori.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.1.9": {
+   "islenir": "Boyle, Charles, Gay Lussac, Avogadro: P, V, T, n ikili ilişkileri, grafikleri, matematiksel modeli; gaz basıncı; kinetik teoriyle açıklama; tanecik modeli.",
+   "hesap": "yasak",
+   "sinir": "Gaz yasalarıyla ilgili hesaplamalara girilmez",
+   "alinti": "Gaz yasaları ile ilgili hesaplamalara girilmez."
+  },
+  "10.1.10": {
+   "islenir": "Boyle, Charles, Avogadro ilişkilerinden ideal gaz denklemine ulaşma; R ideal gaz sabiti; değişkenler arası ilişkiler.",
+   "hesap": "yasak",
+   "sinir": "İdeal gaz denklemiyle hesaba girilmez; program yalnız çalışma yaprağında denklemle birkaç problem çözdürülebileceğini söyler",
+   "alinti": "ideal gaz denklemi ile ilgili hesaplamalara girilmez"
+  },
+  "10.1.11": {
+   "islenir": "Difüzyon ve efüzyon; günlük örnekler (lastik, parfüm, feromon); kinetik teoriyle açıklama; yayılma hızının sıcaklık ve mol kütlesiyle ilişkisi; deney.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "difüzyon hızlarının sıcaklık ve mol kütlesi ile ilişkilerini"
+  },
+  "10.2.1": {
+   "islenir": "Çözünme sürecinin tanecik modeli; çözücü-çözücü, çözünen-çözünen, çözücü-çözünen etkileşimleri; vitaminler, kuru temizleme örnekleri.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.2.2": {
+   "islenir": "Çözünüp çözünmeme: polar/apolar, iyonik/moleküler yapı ve tanecikler arası etkileşimler; alt mikro ve sembolik kanıtlar.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.2.3": {
+   "islenir": "Çözünmeyi iyonik/moleküler ve fiziksel/kimyasal olarak sınıflandırma; taneciklerin yeniden düzenlenip düzenlenmediği; polar ya da apolar çözücülerde çözünme türü.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.2.4": {
+   "islenir": "Çözünürlük tanımı: belirli sıcaklık ve basınçta 100 g saf suda çözünen en çok katı (gram); madde cinsi ve sıcaklık; deney ve veri.",
+   "hesap": "temel",
+   "sinir": "Ölçütler katıların saf sudaki çözünürlüğü için madde cinsi ve sıcaklık",
+   "alinti": "100 g saf çözücüdeki (su) maksimum çözünme miktarını"
+  },
+  "10.2.5": {
+   "islenir": "Katı ve gaz çözünürlüğüne madde cinsi, sıcaklık, basınç etkisi; sıcaklık-çözünürlük ve basınç-çözünürlük grafikleri; vurgun, soğuk gazoz, soğuk denizde balıkçılık.",
+   "hesap": "nitel",
+   "sinir": "Faktörler katı ve gazların saf sudaki çözünürlüğü üzerinden ele alınır",
+   "alinti": "Katıların ve gazların saf sudaki çözünürlüğüne etki eden faktörlere"
+  },
+  "10.2.6": {
+   "islenir": "Doymuş, doymamış, aşırı doymuş çözelti; elektrolit ve elektrolit olmayan çözelti; dipte katı bulunan çözelti.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "10.2.7": {
+   "islenir": "Molarite, mol, hacim ilişkisi; derişik/seyreltik (bağıl); seyreltme ve derişim artırmada M1V1=M2V2; hipertonik, izotonik; ppm; etiket verileri.",
+   "hesap": "var",
+   "sinir": "ppm yalnız kısaca, kavram olarak; derişim mol ve hacimle (molarite); seyreltme M1V1 = M2V2. Kütlece yüzde programda geçmez (sınavda 2022–2026’da yedi soruda kullanıldı)",
+   "alinti": "(ppm) kavramı kısaca kavramsal düzeyde açıklanır"
+  },
+  "10.2.8": {
+   "islenir": "Koligatif özellik: katı-sıvı çözeltide kaynama noktası yükselmesi, donma noktası düşmesi; birim hacimdeki tanecik sayısıyla ilişki; tuzlama, antifriz; deney, değişkenler.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "çözünen maddenin birim hacimdeki tanecik sayısı ile ilişkilendirerek açıklamaları"
+  },
+  "10.3.1": {
+   "islenir": "Makro ve mikro ölçekli deney (çökelme, redoks, asit-baz) karşılaştırması: kimyasal madde, su ve kirlilik miktarı; atom ekonomisi, su ayak izi.",
+   "hesap": "temel",
+   "sinir": "",
+   "alinti": "ile deney sonucu oluşan kimyasal kirlilik miktarını ölçerek"
+  },
+  "10.3.2": {
+   "islenir": "Atmosferdeki tepkimeler ve sorunlar: hava kirliliği, ozon azalımı, asit yağmurları, sera etkisi, küresel ısınma, emisyon ayak izi; ekosisteme etki ve çözüm.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.1.1": {
+   "islenir": "Fiziksel ve kimyasal olaylarda enerji değişimi; ekzotermik ve endotermik değişimleri ayırt etme (yanma, erime vb.); deney tasarlama, sonuçları günlük olaylara uygulama.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "değişimleri ısıveren (ekzotermik) ve ısıalan (endotermik) değişimler olarak"
+  },
+  "11.1.2": {
+   "islenir": "Yanma tepkimeleri ve açığa çıkan ısıların karşılaştırılması; yakıt ve besinlerin enerji kaynağı olma potansiyeli; hipotez, değişkenler, deney; yanma denklemi; hidrojen ve sera gazı.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "inceleyerek tepkimeler sonucu açığa çıkan enerjileri karşılaştırır"
+  },
+  "11.1.3": {
+   "islenir": "Ortalama bağ enerjisi tablosu (tekli, çoklu bağ); kırılan-oluşan bağlardan ΔH hesabı; endotermik/ekzotermik sınıflama; potansiyel enerji-tepkime koordinatı grafiği; N2'nin zor tepkime vermesi.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "tepkimelerin entalpi değişimlerini bağ enerjilerini kullanarak hesaplaması"
+  },
+  "11.1.4": {
+   "islenir": "Standart oluşum entalpileri tablosundan standart tepkime entalpisi hesaplama; hesaplamaya ilişkin matematiksel model; sonuçları sorgulama.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "farklı tepkime örneklerinin standart tepkime entalpilerini hesaplamaları sağlanır"
+  },
+  "11.1.5": {
+   "islenir": "Çarpışma teorisi; tepkime şartları (yeterli enerji, uygun doğrultu); etkin çarpışma, eşik enerjisi, aktivasyon enerjisi ve ilişkileri; alt mikro görseller; bozulma, paslanma örnekleri.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.1.6": {
+   "islenir": "Derişim-zaman verisinden grafik çizme; hız tanımı ve eşitliği; farklı zaman aralıklarında ortalama hız; maddelerin harcanma ve oluşum hızları; hızın zamanla değişimi ve çarpışma teorisi.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "farklı zaman aralıklarına ilişkin ortalama hızlarını hesaplar"
+  },
+  "11.1.7": {
+   "islenir": "Tepken cinsi, fiziksel hâl, derişim, sıcaklık, katı temas yüzeyi ve katalizörün hıza etkisi; deney ve değişkenler; alt mikro açıklama; çarpışma teorisiyle ilişki.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "her bir değişkenin tepkime hızına etkisini alt mikro seviyede açıklar"
+  },
+  "11.1.8": {
+   "islenir": "Başlangıç derişimi-başlangıç hızı deney verilerinden hız denklemi, hız sabiti k ve tepkime derecesi belirleme; derişim değişince hızın tahmini.",
+   "hesap": "var",
+   "sinir": "İçerik başlığı tek basamaklı tepkime der, işleniş çok basamaklıdan da söz eder: hız denklemi hep deney verisinden çıkarılır, denklemden doğrudan yazdırılmaz",
+   "alinti": "Tek Basamaklı Kimyasal Tepkimelerin Hız Denkleminin Deneysel Veriler Yardımıyla Belirlenmesi"
+  },
+  "11.2.1": {
+   "islenir": "Tersinir tepkimeler; tersinirliğe kanıt olan gözlemlenebilir nitelikler (renk değişimi, katı oluşumu); ileri ve geri yön; makro, alt mikro, sembolik örnekler.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.2.2": {
+   "islenir": "Tersinir tepkimede denge süreci; alt mikro değişimler; ileri ve geri tepkime hızlarının eşitlenmesi; hız-zaman grafikleri; gözleme dayalı olan ve olmayan önermeler.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.2.3": {
+   "islenir": "Homojen ve heterojen dengelerde denge sabiti ifadesi; derişimlerden K hesabı veya K'den bir bileşenin derişimi; ileri-geri hız sabitleri; derişim-zaman grafikleri.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "denge sabitini kullanarak dengedeki bileşenlerden birinin derişimini hesaplamaları"
+  },
+  "11.2.4": {
+   "islenir": "Tepkime oranı Q'nun hesaplanması; Q ile K karşılaştırılarak sistemin dengede olup olmadığı ve tepkimenin yönü.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "öğrencilerden verilen tepkimenin Q değerini hesaplamaları istenir"
+  },
+  "11.2.5": {
+   "islenir": "Derişim, hacim, basınç, sıcaklık ve katalizörün dengeye etkisi; deney veya deney videosu; çarpışma kuramıyla açıklama; Le Chatelier ilkesi.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "değişkenlerinin dengeye etkisini çarpışma kuramını kullanarak açıklar"
+  },
+  "11.2.6": {
+   "islenir": "Saf suyun otoiyonizasyonu ve denklemi; pH-H3O+ bağıntısı; Ksu (25 °C) ile H3O+ ve OH- derişimleri; pOH; alt mikro gösterim; pH ve iletkenlik verisi.",
+   "hesap": "temel",
+   "sinir": "Saf su ve 25 °C koşulunda işlenir",
+   "alinti": "Ksu) kullanarak sudaki H3O+ ve OH- iyonlarının derişimini hesaplamaları"
+  },
+  "11.2.7": {
+   "islenir": "Arrhenius ve Brønsted-Lowry teorilerinin benzerlik ve farkları; eşlenik asit-baz çiftleri; mono ve polifonksiyonel asit-baz; ametal oksitlerin asidik özelliği.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.2.8": {
+   "islenir": "Asit-baz kuvveti; saf suda iyonlaşma yüzdesi ve iyonlaşma denklemleri; aynı sıcaklık ve derişimde pH ve iletkenlik karşılaştırması; alt mikro ve sembolik modeller.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "aynı sıcaklık ve derişimde asit ve baz çözeltilerinin pH ve iletkenlik değerlerini"
+  },
+  "11.2.9": {
+   "islenir": "Aynı derişimli kuvvetli/zayıf asit ve baz çözeltilerinde H3O+ derişimi ve pH hesabı; Ka, Kb; hesapların benzerlik ve farkları; kuvvet karşılaştırması.",
+   "hesap": "var",
+   "sinir": "Monofonksiyonel asit ve bazlar; zayıflarda ihmal için Ca/Ka ve Cb/Kb > 10^2 olmasına dikkat edilir",
+   "alinti": "monofonksiyonel kuvvetli asit ve zayıf asit çözeltilerinin pH hesaplamalarına"
+  },
+  "11.2.10": {
+   "islenir": "Kuvvetli asit-kuvvetli baz nötralleşmesi; iletkenlik, pH değişimi, indikatör renk değişimi ölçütleri; alt mikro ve sembolik gösterim; matematiksel ilişki.",
+   "hesap": "temel",
+   "sinir": "Kuvvetli asit ve kuvvetli baz sulu çözeltileri",
+   "alinti": "Nötralleşme olayı ile ilgili matematiksel ilişkilendirmeyi yapar"
+  },
+  "11.2.11": {
+   "islenir": "Titrasyonla derişimi bilinmeyen kuvvetli asit veya bazın derişimini belirleme; deney planlama, veri kaydı, deney raporu.",
+   "hesap": "temel",
+   "sinir": "Kuvvetli asit ve kuvvetli baz titrasyonu",
+   "alinti": "derişimi bilinmeyen kuvvetli bir baz ya da kuvvetli asit çözeltisinin derişimini"
+  },
+  "11.2.12": {
+   "islenir": "Asidik ve bazik ürünlerin mide, ağız, diş, cilt sağlığına etkisi (diş macunu, gargara, mide ilaçları, cilt ürünleri); deney, mantıksal denetleme, uygun ürün seçimi.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.2.13": {
+   "islenir": "Suda az çözünen tuzların çözünme denklemi ve alt mikro modeli; Kçç'den molar çözünürlük; Kçç ile çözünürlük ilişkisi problemleri; diş çürümesi.",
+   "hesap": "var",
+   "sinir": "Suda az çözünen tuzlar",
+   "alinti": "Çözünürlük çarpımı sabitlerini kullanarak suda az çözünen tuzların molar çözünürlüklerine"
+  },
+  "11.2.14": {
+   "islenir": "Ortak iyon ve sıcaklığın az çözünen tuzun çözünürlüğüne etkisi; molar çözünürlük ve Kçç veri seti yorumu; Le Chatelier ilkesiyle açıklama; deney.",
+   "hesap": "temel",
+   "sinir": "İncelenen etkenler ortak iyon ve sıcaklıktır",
+   "alinti": "ortak iyonun ve sıcaklığın bir tuzun çözünürlüğüne etkisini belirlemeleri"
+  },
+  "11.3.1": {
+   "islenir": "Evsel atıklardan fermantasyonla yeşil hidrojen; atık türü, miktarı, sıcaklık gibi etkenler; bağımlı, bağımsız, kontrol değişkenleri; hidrojenin temiz yakıt oluşu.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.3.2": {
+   "islenir": "Sağlık, teknoloji, tekstil, gıdada nanoteknolojik ürünler; yararları ve olası zararları; sağlık, etik, güvenlik, sürdürülebilirlik açısından değerlendirme.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "11.3.3": {
+   "islenir": "Mikro ve nanoplastikler (polipropilen maske örneği); çevre, sağlık, gıda, enerji, malzeme bilimi, kozmetik ve kişisel bakıma etkileri; bilgi doğruluğunu değerlendirme.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.1.1": {
+   "islenir": "Metallerin (Mg, Zn, Cu, Fe, Pb, Sn) O2, seyreltik HCl ve metal tuzu çözeltileriyle redoks tepkimeleri; kanıtlar, tanecik modeli, yarı tepkimeler, yük denkliği.",
+   "hesap": "-",
+   "sinir": "Asidik ve bazik sulu çözeltilerde gerçekleşen redoks tepkime örnekleri seçilmez",
+   "alinti": "Asidik ve bazik sulu çözeltilerde gerçekleşen indirgenme-yükseltgenme tepkime örnekleri seçilmez"
+  },
+  "12.1.2": {
+   "islenir": "Metallerin aktiflik sıralaması deneyi (Cu, Zn, Fe, Pb ve tuz çözeltileri); elektron verme eğilimi, iyonlaşma enerjisi; yarı tepkimeler, yük dengesi.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.1.3": {
+   "islenir": "Galvanik hücre: anot ve katot yarı hücreleri, elektrot, elektrolit, tuz köprüsü; elektron akış ve iyon göç yönü; Zn-Cu2+ tepkimesinde doğrudan elektron aktarımı.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.1.4": {
+   "islenir": "Hücre potansiyeli ve birimi volt; standart hidrojen elektrodu; standart indirgenme potansiyellerinden E°hücre = E°katot - E°anot; işaretten istemlilik; pil türleri.",
+   "hesap": "var",
+   "sinir": "",
+   "alinti": "elektrokimyasal hücrelerin standart potansiyellerinin hesaplanması ve net tepkimenin istemli"
+  },
+  "12.1.5": {
+   "islenir": "Galvanik hücre potansiyeline elektrot aktifliği, elektrolit derişimi ve sıcaklığın etkisi; değişkenler, deney veya simülasyon; Le Chatelier ilkesiyle alt mikro açıklama.",
+   "hesap": "nitel",
+   "sinir": "Etkiler nitel ve Le Chatelier ilkesiyle açıklanır; Nernst eşitliği programda geçmez",
+   "alinti": "potansiyeline etkisine ilişkin Le Chatelier ilkesi temelinde önermeler oluşturarak"
+  },
+  "12.1.6": {
+   "islenir": "Elektrolitik hücre: anot, katot, elektrolit, güç kaynağı; ergimiş tuz ve suyun elektrolizi; elektron, akım, iyon yönü; galvanik hücreyle karşılaştırma; kullanım örnekleri.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.1.7": {
+   "islenir": "Elektrotta değişen madde miktarının akım miktarı ve süreyle ilişkisi; eriyik tuz elektrolizi; nicel veri seti ve değişkenler; Faraday yasası; günlük ve endüstriyel uygulamalar.",
+   "hesap": "yasak",
+   "sinir": "Faraday elektroliz yasası matematiksel hesaplama yapılmadan, açıklamayı desteklemek için kullanılır",
+   "alinti": "matematiksel hesaplamalar yapmadan verilen bu bilimsel bilgileri"
+  },
+  "12.1.8": {
+   "islenir": "Elektrolizle (bakırla) kaplama deneyi; anot, katot, elektrolit seçimi; gereken minimum potansiyel; yarı ve net tepkimeler; kaplama kalınlığının etkenleri; galvaniz, nikel, krom.",
+   "hesap": "temel",
+   "sinir": "",
+   "alinti": "uygulanması gereken minimum potansiyel değerini belirlemeleri sağlanır"
+  },
+  "12.1.9": {
+   "islenir": "Metal ve alaşımlarda korozyon (kültürel varlıklar, araç gereç); yaygın korozyon tepkimeleri, etkileyen etkenler; model, deney; korozyonu önleme yöntemleri.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.1": {
+   "islenir": "Sigma ve pi bağları (H2, HF, F2, O2, N2); tek, çift, üçlü bağda bağ sayısı, uzunluğu, enerjisi ve orbital örtüşmesi; karbon bileşiklerinde sigma ve pi belirleme.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.2": {
+   "islenir": "Metan, etilen, asetilende hibrit orbitaller, enerji diyagramları, uzay yönelimi, sigma ve pi oluşumu; NH3, H2O, BeH2, BH3 merkez atomunun hibritleşmesi.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.3": {
+   "islenir": "BeH2, H2O, BH3, NH3, CH4 geometrileri (doğrusal, açısal, düzlem üçgen, üçgen piramit, düzgün dörtyüzlü); VSEPR; uzay-dolgu modeli; karbon allotropları, grafen.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.4": {
+   "islenir": "Organik bileşiklerde açık, yarı açık, çizgi bağ, molekül ve basit formül; uzay-dolgu modeli; formüller arasında dönüştürme.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.5": {
+   "islenir": "Hidrokarbonların alifatik ve aromatik (benzen ve türevleri) sınıflandırılması; alifatiklerde alkan, alken, alkin, halkalı; bağ türü ve halka ölçütleri; etilen, parafin, naftalin.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.6": {
+   "islenir": "Alifatik hidrokarbonların IUPAC adlandırması; ön ve son ekler; primer, sekonder, tersiyer alkil; benzen, toluen, fenol, anilin, benzoik asit, benzaldehit, fenil eten; aril grupları.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.7": {
+   "islenir": "Alifatik hidrokarbonlarda izomerlik: zincir-halka, zincir-dallanma, cis-trans, konum; sikloalkan-alken ve sikloalken-alkin; kapalı ve yarı açık formül.",
+   "hesap": "-",
+   "sinir": "Sikloalkanlarda cis-trans izomerliği işlenmez",
+   "alinti": "Sikloalkanlarda cis-trans izomerleri işlenmez"
+  },
+  "12.2.8": {
+   "islenir": "Alifatik hidrokarbonlarda yanma, katılma (H2, X2, HX, H2O), polimerleşme; kaynama noktası, buhar basıncı; karbon sayısı, dallanma ve pi bağının etkisi; kullanım alanları.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.9": {
+   "islenir": "Alkol, eter, aldehit, keton, karboksilik asit, esteri fonksiyonel gruba (-OH, -OR, -COR, -COOH, -COOR) göre sınıflandırma; molekül ve yarı açık formüller.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.10": {
+   "islenir": "Alkol, eter, aldehit, keton, asit, esterin IUPAC adlandırması; mono/polialkol; 1°, 2°, 3° alkol; alkol sayılmayan yapılar; esterlerin özel adları; fonksiyonel grup önceliği.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.11": {
+   "islenir": "Fonksiyonel grup izomerliği (alkol-eter, aldehit-keton, asit-ester); modeller; hibrit türü, polarlık, hidrojen bağı, suda çözünme, kaynama noktası, koku; kullanım alanları.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.2.12": {
+   "islenir": "Kömür, petrol, doğal gaz, alkol: bileşim, yanma denklemleri, enerji ve emisyon karşılaştırması; kömür türleri; sera etkisi, asit yağmuru; yanma ısısı-yapı ilişkisi; oktan sayısı.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "hidrokarbonların yanma ısısı ile karbon içeriği, düz zincir veya dallanmış zincir"
+  },
+  "12.3.1": {
+   "islenir": "Geleneksel güneş pilleri ile boyaya duyarlı güneş pilleri: nitelik, maliyet, düşük ışıkta çalışma; verimlilik veri seti yorumu; fotosentezle benzerlik; meyve boyalı hücre.",
+   "hesap": "nitel",
+   "sinir": "",
+   "alinti": "güneş pillerinin verimliliklerine ilişkin topladığı verileri değerlendirir"
+  },
+  "12.3.2": {
+   "islenir": "Biyopolimer ve biyobozunur polimer (pektin, selüloz, jelatin, kolajen, glüten); nişastadan polimer deneyi; bileşen seçimi; sertlik, suda şişme; biyomalzeme örnekleri.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  },
+  "12.3.3": {
+   "islenir": "Yapay zekâ ve makine öğrenmesi uygulamaları; yeşil kimya ve sürdürülebilir kalkınmaya katkıları; enerji verimliliği, atık azaltma; etik ve çevresel riskler.",
+   "hesap": "-",
+   "sinir": "",
+   "alinti": ""
+  }
+ },
+ "on_bilgi": {
+  "9.1": [
+   "Maddeyle ilgili konuların günlük hayat ilişkisi; temel laboratuvar güvenlik işaretleri",
+   "Modern atom teorisi dışındaki atom teorileri",
+   "Atom ve kütle numarası, proton, elektron, nötron, çekirdek",
+   "Kinetik ve potansiyel enerji",
+   "Katman elektron dağılımıyla periyodik tabloda yer bulma",
+   "Metal, ametal, yarı metal, soy gazların konumu ve özellikleri",
+   "İyon kavramı; elektrik yükleri arasında itme-çekme"
+  ],
+  "9.2": [
+   "Maddenin tanecikli modeli",
+   "Taneciklerin itme-çekme kuvvetleriyle bir arada durduğu",
+   "Bazı bileşiklerin yaygın adları",
+   "Katı ve sıvıların temel özellikleri",
+   "Kaynama ve buharlaşma (kavramsal)"
+  ],
+  "9.3": [
+   "Sürdürülebilirlik teması",
+   "Geri dönüşüm, tasarruf, su ayak izi, karbon ayak izi",
+   "Metallerin özellikleri (çeşitlilik temasından)"
+  ],
+  "10.1": [
+   "Fiziksel ve kimyasal olaylar, bazılarının sembolik gösterimi",
+   "Asit-baz kavramları",
+   "Kütlenin korunumu kanunu",
+   "Maddenin tanecikli yapısı; atom ve molekül",
+   "Gazların temel özellikleri"
+  ],
+  "10.2": [
+   "Çözünme, çözelti, çözücü, çözünen",
+   "Sıcaklığın çözünürlüğe etkisi",
+   "Çözünme hızına etki eden faktörler",
+   "Homojen ve heterojen karışımlar",
+   "Karışımları ayırma teknikleri"
+  ],
+  "10.3": [
+   "Sürdürülebilirlik, su tasarrufu",
+   "Su ayak izi, karbon ayak izi",
+   "Sera etkisi, asit yağmuru"
+  ],
+  "11.1": [
+   "Kimyasal tepkimenin oluştuğunu gösteren ısı değişimi",
+   "Kovalent bağ",
+   "Gazların kinetik moleküler teorisi"
+  ],
+  "11.2": [
+   "Tepken, ürün ve tepkime denklemleri",
+   "Denge buhar basıncı",
+   "Homojen ve heterojen kavramları",
+   "Asit-baz tepkimeleri",
+   "Ayıraç (belirteç) kavramı",
+   "Çözünürlüğe etki eden faktörler"
+  ],
+  "11.3": [
+   "Yenilenebilir enerji kaynakları",
+   "Nanoparçacıkların çevresel etkileri",
+   "Su, karbon ve emisyon ayak izi",
+   "Kimyasal tepkimelerde enerji ve hız",
+   "Asit-baz ve çözünürlük kavramları"
+  ],
+  "12.1": [
+   "Periyodik özellikler",
+   "Tepkime denklemleri ve denkleştirme",
+   "Stokiyometrik ilişkiler",
+   "Metal ve ametallerin iyon yükü",
+   "Elektrik iletkenliği",
+   "Dengeyi etkileyen faktörler"
+  ],
+  "12.2": [
+   "Kovalent bağ",
+   "Moleküller arası etkileşimler",
+   "Bağ enerjisi",
+   "Atomların temel hâl elektron dizilimleri"
+  ],
+  "12.3": [
+   "Organik bileşikler ve polimerler",
+   "Kimyasal tepkimelerde enerji",
+   "Enerji kaynakları ve yenilenebilir enerji",
+   "Enerji taşıyan sistem olarak piller",
+   "Hidrojen gazı"
+  ]
+ }
+}

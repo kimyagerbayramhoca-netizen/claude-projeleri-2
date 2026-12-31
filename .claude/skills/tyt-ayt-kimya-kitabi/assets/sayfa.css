@@ -1,0 +1,101 @@
+/* Konu anlatımı sayfasının ortak biçimi (TYT/AYT kimya). sayfa_yap.py bunu her sayfaya ekler.
+   Ölçü mm, yazı punto. Renkler akıl haritasıyla aynıdır: ana, koyu (-k), açık (-a).
+   Kural: 12 puntodan küçük yazı siyahtır; renkli küçük yazı üç dört mürekkeple basılır ve bulanıklaşır. */
+:root{
+  --cini:#14808F;--cini-k:#0B4F59;--cini-a:#E6F4F6;
+  --nar:#C0392B;--nar-k:#7E1F16;--nar-a:#FCEDEA;
+  --gece:#2F5DA8;--gece-k:#1B3766;--gece-a:#E9F0FA;
+  --safran:#D08700;--safran-k:#6E4700;--safran-a:#FDF4DF;
+  --mor:#7B4FA3;--mor-k:#4C2D6B;--mor-a:#F3EDF8;
+  --ic:16mm;--dis:14mm;--ust:9mm;--alt:11mm;          /* kenar boşluğu: sırt, dış, üst, alt */
+  --bas:'Baloo Bhaijaan 2'}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+/* kâğıt: kesim izleri ve künye satırı taşmanın dışındadır */
+.kagit{position:relative;width:calc(var(--en) + 2*(var(--t) + var(--pay)));height:calc(var(--boy) + 2*(var(--t) + var(--pay)));overflow:hidden;break-after:page}
+.kagit:last-child{break-after:auto}
+.izler{position:absolute;inset:0;width:100%;height:100%;stroke:#000;stroke-width:.15}
+.kagit-kunye{position:absolute;left:0;right:0;bottom:2.6mm;text-align:center;font:600 7pt/1 'Nunito';color:#000}
+
+/* sayfa: taşma kutusu kadardır; bloklar alt alta dizilir, kalan boşluk aralara eşit dağılır */
+.sayfa{position:absolute;left:var(--pay);top:var(--pay);width:calc(var(--en) + 2*var(--t));height:calc(var(--boy) + 2*var(--t));
+  padding:calc(var(--t) + var(--ust)) var(--sagk) calc(var(--t) + var(--alt)) var(--solk);
+  display:flex;flex-direction:column;justify-content:space-between;row-gap:3mm;overflow:hidden;background:#fff;
+  font:400 10.5pt/1.45 'Nunito';color:#000}
+.sayfa>*{flex:none}
+.sag{--solk:calc(var(--t) + var(--ic));--sagk:calc(var(--t) + var(--dis))}
+.sol{--solk:calc(var(--t) + var(--dis));--sagk:calc(var(--t) + var(--ic))}
+.tam{margin-left:calc(-1*var(--solk));margin-right:calc(-1*var(--sagk));padding-left:var(--solk);padding-right:var(--sagk)}  /* kenardan kenara, taşmalı */
+
+/* yazı */
+b,dfn{font-weight:800;font-style:normal}
+dfn{text-decoration:underline .45mm var(--cini);text-underline-offset:.9mm}   /* ilk geçtiği yerde tanımlanan terim */
+sup,sub{font-size:.68em;line-height:0;position:relative;vertical-align:baseline}
+sup{top:-.45em}
+sub{top:.22em}
+.n{white-space:nowrap}                                 /* bölünmeyecek sayı, birim ya da formül */
+p{text-wrap:pretty}
+p+p{margin-top:2mm}
+.iki>p+p,.dort>p+p{margin-top:0}
+.giris{font-size:11.5pt;line-height:1.42}               /* konuyu açan olay; öteki metinden biraz büyük */
+h1{font:800 25pt/1.12 var(--bas);color:var(--cini-k);text-wrap:balance}
+h2{font:800 15pt/1.15 var(--bas);color:var(--cini-k)}
+.kesir{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.2}
+.kesir>:first-child{border-bottom:.3mm solid currentColor;padding:0 1mm .2mm}
+.kesir>:last-child{padding:.6mm 1mm 0}
+svg{display:block;overflow:visible}
+
+/* ızgara: bütün bloklar aynı dört sütuna oturur */
+.iki,.dort{display:grid;column-gap:6mm}
+.iki{grid-template-columns:1fr 1fr}
+.dort{grid-template-columns:repeat(4,1fr)}
+
+/* sayfa başı ve ünite sekmesi (kitap kapalıyken kenardan ünite bulunur) */
+.ust{position:relative;display:flex;align-items:baseline;gap:4mm;padding-bottom:2mm;font:700 9.5pt/1 'Nunito'}
+.ust>:first-child{margin-right:auto}
+.ust .no{font:800 15pt/1 var(--bas);color:var(--cini-k)}
+.ust::after{content:'';position:absolute;bottom:0;left:0;right:calc(-1*var(--sagk));height:.3mm;background:var(--cini)}
+.sol .ust{flex-direction:row-reverse}
+.sol .ust>:first-child{margin:0 0 0 auto}
+.sol .ust::after{left:calc(-1*var(--solk));right:0}
+.sekme{position:absolute;right:0;top:calc(var(--t) + var(--yer,38mm));width:calc(var(--t) + 5mm);height:24mm;background:var(--cini);border-radius:2mm 0 0 2mm}
+.sol .sekme{right:auto;left:0;border-radius:0 2mm 2mm 0}
+
+/* formül kartı: bağıntı, harflerin anlamı ve birimi */
+.formul{background:var(--cini-a);border-radius:3mm;padding:3.5mm 5mm;display:flex;flex-direction:column;justify-content:space-between;row-gap:2.5mm}
+.formul .bag{display:flex;align-items:center;gap:6mm}
+.formul .buyuk{font:800 20pt/1 var(--bas);color:var(--cini-k);white-space:nowrap}
+.formul .kesir>:first-child{border-bottom-width:.55mm}
+.formul dl{display:grid;grid-template-columns:auto 1fr;column-gap:2.5mm;row-gap:.6mm;font-size:10pt;line-height:1.35}
+.formul dt{font-weight:800}
+.yol{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:2mm}   /* iki yönlü geçiş: böl, çarp */
+.yol .uc{background:#fff;border-radius:2mm;padding:1.4mm 3mm;text-align:center;font:800 10pt/1.25 'Nunito'}
+.yol .ara{display:grid;justify-items:center;row-gap:.5mm;font-size:9.5pt;line-height:1.2}
+.ok{display:block;position:relative;width:100%;height:3mm;color:var(--cini-k)}             /* aralığı dolduran ok; sola dönen: class="ok geri" */
+.ok::before{content:'';position:absolute;left:0;right:2.2mm;top:1.2mm;height:.6mm;background:currentColor}
+.ok::after{content:'';position:absolute;right:0;top:0;border:1.5mm solid transparent;border-left:3mm solid currentColor;border-right:0}
+.ok.geri{transform:scaleX(-1)}
+
+/* kenardan kenara koyu bant: sayfanın akılda kalacak tek sayısı ya da bağıntısı; class="serit tam" */
+.serit{background:var(--cini-k);color:#fff;padding-top:3mm;padding-bottom:2.6mm;font:800 23pt/1 var(--bas)}
+
+/* kutular: sayfada en çok iki tane */
+.kutu{border-radius:3mm;padding:3.5mm 5mm;background:var(--a)}
+.kutu h3{font:800 15pt/1.15 var(--bas);color:var(--k)}
+.dikkat{--a:var(--nar-a);--k:var(--nar)}
+.tuzak{--a:var(--mor-a);--k:var(--mor)}
+.puf{--a:var(--safran-a);--k:var(--safran-k)}
+
+/* çözümlü örnek ve hemen altında öğrencinin sırası */
+.ornek,.sira{border-radius:3mm;padding:3.5mm 5mm}
+.ornek{border:.4mm solid var(--gece)}
+.sira{background:var(--gece-a)}
+.ornek h3,.sira h3{font:800 15pt/1.15 var(--bas);color:var(--gece);margin-bottom:1mm}
+.ornek h4{font:700 12pt/1.3 var(--bas);color:var(--gece)}
+.ornek *+h4{margin-top:1.6mm}
+.soru{font-weight:700}
+.alan{display:flex;flex-direction:column;border-radius:2mm;background:#fff}
+.alan>i{flex:1;min-height:8mm;border-bottom:.2mm solid #A0A0A0}          /* her <i></i> elle yazılacak bir satır */
+.alan>i:last-child{border:0}
+.ters{transform:rotate(180deg);width:fit-content;font-size:8.5pt;line-height:1.2}  /* baş aşağı cevap */

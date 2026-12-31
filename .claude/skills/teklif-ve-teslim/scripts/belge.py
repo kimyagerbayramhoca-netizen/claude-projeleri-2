@@ -830,7 +830,7 @@ def is_klasorunu_gizle(is_klasoru: Path) -> Path:
     mevcut = yol.read_text(encoding="utf-8").splitlines() if yol.exists() else []
     eksik = [y for y in GIZLI_YOLLAR if y not in mevcut]
     if eksik:
-        bas = [] if mevcut else ["# Satılan iş: müşteri dosyaları depoya girmez (teklif-ve-teslim). Kopyalar Drive'da."]
+        bas = [] if mevcut else ["# Satılan iş: müşteri dosyaları depoya girmez (teklif-ve-teslim). Kopyalar kullanıcıdadır."]
         yol.write_text("\n".join(mevcut + bas + eksik) + "\n", encoding="utf-8")
     return yol
 
