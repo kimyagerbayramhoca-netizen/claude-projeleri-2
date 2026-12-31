@@ -40,7 +40,7 @@ from typing import NamedTuple
 
 from .atif import anilanlar, atif_coz, roma_yaz, yer_anahtari, yer_coz, yer_yaz
 from .ayet import AR_RAKAM
-from .defter import DEFTER_ADI, HARFITARIF, _tr, anahtar, defter_oku
+from .defter import DEFTER_ADI, _ayni_kisi, _kisi, _tr, anahtar, defter_oku
 from .esle import (GECIS_F, SAYGILI, SINIR, YINELEME_F, Metin, ayri_cumle, bul, cevre, esler, fark_yaz, gevsek, hizala,
                    ince_farklar, kelimeler, kirp, ortasindan, parcalar, sade, sayi_farki, ust_numara)
 from .kaynak import arapca_mi
@@ -469,22 +469,12 @@ def kutulari(k):
                        bool(notlar) or b["kutu"] not in ALINTI_OLMAYABILIR)
 
 
-def _kisi(ad):
-    return [HARFITARIF.sub("", x) for x in _tr(ad).split()]
-
-
-def _ayni_kisi(x, z):
-    """Biri öbürünün kısa yazılışı mı: Serahsî / Şemsüleimme es-Serahsî, İbn Hacer / İbn Hacer el-Askalânî"""
-    a, b = _kisi(x), _kisi(z)
-    return bool(a and b) and (a[-1] in b or b[-1] in a)
-
-
 def _ayni_eser(a, r):
     """Kutuda yazılan kaynak kaydın eseri mi? Eser adı defterdekiyle aynı yazılmış olmalı: metin ile şerhi karışmasın. Eseri
     yazılmamış kaynak ("Müslim, …") yazarının ya da eserin adıyla bulunur."""
     ad = lambda x: anahtar(x, "")[0]  # noqa: E731
     return ad(a.eser) == ad(r.get("eser")) if a.eser else (
-        ad(a.yazar) == ad(r.get("eser")) or _ayni_kisi(a.yazar, r.get("yazar") or r.get("eser")))
+        ad(a.yazar) == ad(r.get("eser")) or _ayni_kisi(a.yazar, str(r.get("yazar") or r.get("eser") or "")))
 
 
 def _yeri_tutar(a, yer):

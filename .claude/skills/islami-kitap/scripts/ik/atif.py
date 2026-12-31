@@ -1,15 +1,20 @@
 # -*- coding: utf-8 -*-
-"""Kaynağın yazılışını okur: yazar, eser, cilt, sayfa, hadis numarası (ik/mukabele.py kullanır).
+"""Kaynağın yazılışını okur: yazar, eser, cilt, sayfa, hadis numarası (ik/mukabele.py ve ik/defter.py kullanır).
 
     yer_coz      defterdeki yer: "I, 12–13" · "c. 2, s. 45" · "Îmân, 1 (I, 10–11)" · "nr. 4676"
     atif_coz     kitapta sözün altına yazılan kaynak: 'Şehristânî, *el-Milel*, I, 12' · 'Müslim, "Îmân", 1 (nr. 8)'
+    dipnot_coz   dipnotta cümle içinde geçen kaynaklar: 'Gazzâlî: Sübkî, *Tabakāt*, VI, 191; Hatîb, II, 217.'
     anilanlar    denetim notunun andığı cilt, sayfa, numara ve sayılar
 
 Okunamayan kısım atlanmaz, `kalan` diye söylenir: "IX s. 12" yazısının yalnız sayfası sınanıp geçti sayılmasın. Bab ve madde
 numarası ("Îmân, 1", "md. 60") yer sayılmaz.
 """
 import re
+from functools import lru_cache
 from typing import NamedTuple
+
+from .denetim import SURE_SADE, _sade
+from .satir import DESEN
 
 _ARALIK = r"\d{1,6}(?:\s*[–-]\s*\d{1,6})?"
 _LISTE = rf"{_ARALIK}(?:\s*(?:,|\bve\b)\s*{_ARALIK})*"
@@ -77,7 +82,12 @@ def _kalan(s):
 def yer_coz(yer):
     """Defterdeki yer → (cilt, sayfa aralıkları, numara aralıkları, okunmayan kısım): "I, 12–13" → (1, [(12, 13)], [], ""). Bir kayıt
     bir yeri tutar: ikinci yer ("I, 13; öncesi için I, 12") okunmayan kısımda kalır."""
-    s, _, ek = str(yer or "").partition(";")
+    return _yer_coz(str(yer or ""))
+
+
+@lru_cache(None)  # bir eserin kayıtları o eser her anıldığında yeniden sorulur
+def _yer_coz(yer):
+    s, _, ek = yer.partition(";")
     nolar = list(NUMARA.finditer(s))
     s = _ort(s, nolar)
     ayrac = list(AYRAC.finditer(s))
@@ -128,6 +138,53 @@ def atif_coz(kaynak):
         out.append(Atif(yazar.strip(), eser.strip(), [_cilt_sayfa(m) for m in yerler], [n for x in nolar for n in _araliklar(x[1])],
                         _kalan(_ort(t, yerler)), re.sub(r"\s+", " ", s[a:sonraki]).strip(" ;.").replace("*", "")))
     return [a for a in out if re.search(r"\d", a.yazi)] or out
+
+
+_YERI = r"(?:[IVXLC]+\s*[,/]|\b(?:s|c|nr|no)\.)\s*\d"
+_YERLI = re.compile(rf"\*|\b{_YERI}")
+_ITALIK = re.compile(rf"\*([^*\n]+)\*((?:['’]\w+)?\s*(?:[,:(]|{_YERI}|\d+\s*/\s*\d))?")   # ardından yer gelmeyen *italik* eser adı değildir
+_AYET = re.compile(r"((?:[^\W\d_][\w'’-]*\s+)?[^\W\d_][\w'’-]*)\s+\d{1,3}\s*/\s*\d{1,3}(?:\s*[–-]\s*\d{1,3})?")   # Âl-i İmrân 3/103–105
+_YIL = re.compile(r"(?<![\w/])(\d{1,3})\s*/\s*(\d{3,4})(?!\d)")   # 37/657
+_PARCA = re.compile(r";|(?<=[\d)\"”])\.(?=\s+[\"“]?[A-ZÇĞİÖŞÜÂÎÛĀĪŪ])")   # "391. hadis" cümle sonu değildir
+_DEVAM = re.compile(rf"\s*(?:{_YERI}|{_LISTE}[\s.]*$|[\"“][^\"“”]*[\"”],\s*\d)")   # adsız yer: "X, 317" · "193" · "“Zekât”, 5"
+
+
+def _ayet_mi(m):
+    return any(SURE_SADE.get(_sade(x)) for x in (m[1], m[1].split()[-1]))
+
+
+def _yil_mi(m):
+    """Hicrî ve milâdî yıl birbirini tutuyor mu? 37/657 tarihtir, 19/174 cilt ve sayfadır."""
+    return abs(int(m[1]) * .970224 + 621.57 - int(m[2])) < 2
+
+
+def kaynak_adi(a):
+    """Atfın yerinden önce yazılan ad: "Sübkî, *Tabakāt*" · "Müslim" · eseri italik yazılmamışsa yazısının başı ("Hatîb")"""
+    return ", ".join(filter(None, (a.yazar, a.eser and f"*{a.eser}*"))) or re.split(rf"\b{_YERI}", a.yazi)[0].strip(" ,:(")
+
+
+def dipnot_coz(yazi):
+    """Dipnotta anılan kaynaklar → [Atif]. Kitabın işaretleri, âyet yerleri, tarihler ve yer söylemeyen ayraçlar ("(İbn Vehb rivayeti)") düşer;
+    "vd." yazılmışsa ilk sayfa sorulur. Noktalı virgülün ardından adsız yazılan yer ("V, 154; X, 317") önceki kaynağındır. Eseri *italik*
+    yazılmamış yerde ("Hatîb, II, 217", "öncesi için I, 12", "a.g.e., I, 73") yazar ve eser boştur: kimin olduğunu yazısı ve notun öbür
+    kaynakları gösterir."""
+    s = DESEN.sub(lambda m: m["dizin"] or "*" * bool(m["italik"]), yazi)
+    s = AYRAC.sub(lambda m: m[0] if _YERLI.search(m[0]) else "", re.sub(r"(?<=\d)\s*vd\b\.?", "", VEFAT.sub("", s)))
+    s = _ITALIK.sub(lambda m: m[0] if m[2] else m[1], re.sub(r"\s+(?=[,;.])", "", s))
+    s = _AYET.sub(lambda m: "" if _ayet_mi(m) else m[0], _YIL.sub(lambda m: "" if _yil_mi(m) else m[0], s))
+    out = []
+    for p in _PARCA.split(s):
+        if out and _DEVAM.match(p):
+            p = f"{kaynak_adi(out[-1])}, {p.strip()}"
+        adi = re.sub(r"^[^\"“]*:\s*", "", p)   # "Ebû Ca'fer es-Simnânî: Hatîb, II, 217": iki noktadan önceki, kaynağın adı değildir
+        if "*" in p or HADIS.match(adi):
+            out += atif_coz(p if "*" in p else adi)
+            continue
+        nolar = list(NUMARA.finditer(adi))
+        yerler = [_cilt_sayfa(m) for m in YER.finditer(_ort(adi, nolar)) if any(m.group(1, 2, 3, 4))]
+        if yerler or nolar:
+            out.append(Atif("", "", yerler, [n for x in nolar for n in _araliklar(x[1])], "", re.sub(r"\s+", " ", adi).strip(" ,.")))
+    return out
 
 
 # ---------------------------------------------------------------- denetim notu
