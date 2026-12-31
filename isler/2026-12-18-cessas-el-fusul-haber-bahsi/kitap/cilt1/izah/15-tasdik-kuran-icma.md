@@ -1,6 +1,6 @@
 ::: izah Tasdik, Kur'ân ve İcmâ: Haberi Kesinliğe Taşıyan Deliller
 ### Ne yapıyor?
-Cessâs bir önceki kısımda saydığı, delille bilgi veren âhâd haber türlerini burada örneklerle açar. Peygamber'in {sav} tasdikine Sa'd b. Ebû Vakkâs ile Übey b. Ka'b'ın "cuma" haberlerini, Kur'ân'ın tasdikine Zeyd b. Erkam'ın münafık sözünü haber vermesini, topluluğun inkâr etmemesine sahâbenin gazvelere dayandırdığı rivayetleri, icmâın desteğine de "Vârise vasiyet yoktur" başta olmak üzere dört hadisi örnek verir. Ardından son türün neden bilgi verdiğini açıklar: Haberleri kabulde ihtiyatlı davranan selef, bu haberleri hiçbir araştırma ve karşılaştırma yapmadan kabul etmiştir; bu, onların doğruluğunun selefin nezdinde sabit olduğunu gösterir. Son olarak "Belki selef bu hükümde haberden değil başka bir yoldan icmâ etmiştir" itirazını cevaplar.
+Cessâs bir önceki kısımda saydığı, delille bilgi veren âhâd haber türlerini burada örneklerle açar. Peygamber'in {sav} tasdikine Sa'd b. Ebû Vakkâs ile Übey b. Kâ'b'ın "cuma" haberlerini, Kur'ân'ın tasdikine Zeyd b. Erkam'ın münafık sözünü haber vermesini, topluluğun inkâr etmemesine sahâbenin gazvelere dayandırdığı rivayetleri, icmâın desteğine de "Vârise vasiyet yoktur" başta olmak üzere dört hadisi örnek verir. Ardından son türün neden bilgi verdiğini açıklar: Haberleri kabulde ihtiyatlı davranan selef, bu haberleri hiçbir araştırma ve karşılaştırma yapmadan kabul etmiştir; bu, onların doğruluğunun selefin nezdinde sabit olduğunu gösterir. Son olarak "Belki selef bu hükümde haberden değil başka bir yoldan icmâ etmiştir" itirazını cevaplar.
 
 ### Akış
 1. **Peygamber'in tasdiki:** Sa'd, hutbe sırasında konuşmuş bir adama namazdan sonra "Senin cuman yoktur" der; Peygamber {sav} "Sa'd doğru söyledi" buyurur. Übey de aynı durumda bir adama benzer şeyi söyler; Peygamber {sav} "Übey doğru söyledi" buyurur. Tasdik olmasaydı bu haberler yalnız amel gerektirirdi; tasdikle işitene kesin bilgi hâsıl olur.
@@ -19,7 +19,7 @@ Cessâs bir önceki kısımda saydığı, delille bilgi veren âhâd haber türl
 ### Örnekler ve dayandıkları delil
 | Haber | Kaynağı | Kesinliği sağlayan |
 |---|---|---|
-| "Senin cuman yoktur" | Sa'd b. Ebû Vakkâs; Übey b. Ka'b | Peygamber'in {sav} "doğru söyledi" demesi |
+| "Senin cuman yoktur" | Sa'd b. Ebû Vakkâs; Übey b. Kâ'b | Peygamber'in {sav} "doğru söyledi" demesi |
 | Abdullah b. Übey'in sözü | Zeyd b. Erkam | Münâfikûn 63/8'in inmesi |
 | Gazvelere dair rivayetler | Sahâbe | Topluluğun inkâr etmemesi |
 | "Vârise vasiyet yoktur" | Âhâd yolla gelen hadis | Fakihlerin amelde ittifakı |

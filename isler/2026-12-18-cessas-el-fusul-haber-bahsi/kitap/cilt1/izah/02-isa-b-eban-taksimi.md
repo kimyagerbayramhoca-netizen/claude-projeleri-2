@@ -14,7 +14,7 @@ Cessâs haberin türlerini anlatmaya kendi taksimiyle değil, Îsâ b. Ebân'ın
 
 ### Kilit kavramlar
 - **Tevâtür:** Yalan üzerinde birleşmeleri imkânsız sayıda kişinin aynı şeyi haber vermesidir. Şîrâzî üç şart sayar: Haber verenler yalan üzerinde anlaşamayacak sayıda olmalı, bu sayı baştan sona korunmalı ve haber aslında görmeye ya da işitmeye dayanmalıdır (Şîrâzî, *el-Lüma'*, s. 71–72).
-- **Tevâtu':** Birden çok kişinin bir şey üzerinde, özellikle yalan üzerinde önceden anlaşmasıdır. Kalabalık olmak bu ihtimali tek başına kaldırmaz: Toplu gelen on ya da yirmi kişi önceden anlaşmış olabilir (metin).
+- **Tevâtu':** Birden çok kişinin bir şey, özellikle bir yalan üzerinde önceden anlaşmasıdır. Kalabalık olmak bu ihtimali tek başına kaldırmaz: Toplu gelen on ya da yirmi kişi önceden anlaşmış olabilir (metin).
 - **{lugat:Zarûrî bilgi}:** Kişinin şüphe ve tereddütle kendinden uzaklaştıramadığı bilgidir. Îsâ onu duyularla algılanan şeylerin bilgisine ve bizden önce de insanların yaşadığını bilmemize benzetir (metin).
 
 ### Kur'ân'ın üç haberi
