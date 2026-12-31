@@ -36,6 +36,8 @@ Amaç: öğrencinin anlayacağı kadar sade, sınava uygun, matbaanın geri çev
 
 Yalnız o iş için gereken dosyayı aç; hepsini birden okuma.
 
+Kimya dışındaki derslerin (fizik, biyoloji, matematik, Türkçe …) konu planı ve soru şablonları burada değil, `osym-soru-sablonlari` skill'indedir.
+
 ## Başlamadan önce
 
 Depoda `CLAUDE.md`, işin `IS.md` dosyası ya da `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le çelişirse onlar geçerlidir. Bir ayrık vardır: kitap dalından `$K` içine inen `CLAUDE.md` 9 ve 10. sınıf ders kitabı için yazıldı. "Yalnızca ders kitabı kapsamında kal" satırı TYT ve AYT işini bağlamaz; onay, telif, uydurma bilgi, ajan sayısı ve gizlilik kuralları bağlar.

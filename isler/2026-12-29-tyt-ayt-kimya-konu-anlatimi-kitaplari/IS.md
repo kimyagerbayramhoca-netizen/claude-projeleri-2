@@ -2,7 +2,7 @@
 baslik: YKS kimya seti (TYT ve AYT konu anlatımı ve soru bankaları)
 durum: aktif
 baslangic: 2026-12-29
-guncelleme: 2026-12-30
+guncelleme: 2026-12-31
 etiketler: kitap,kimya,skill
 ---
 
@@ -190,7 +190,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 
 ## Sıradaki adımlar
 0. **Yeni düzen (kullanıcı, 30 Aralık 2026):** örnek sayfa onaylandı, kimyanın şablon kataloğu bitti. Kalan parçalar, sırasını kullanıcı seçer:
-   - (a) Öteki derslerin şablonları: kendi iş klasöründe yürür (`isler/2026-12-30-osym-soru-sablonlari-butun-dersler`; kullanıcı 30 Aralık 2026'da bütün dersleri istedi). Kimyaya taşınabilecek kalıp çıkarsa kataloğa eklenir.
+   - (a) ~~Öteki derslerin taslağı~~ bitti (31 Aralık 2026): `isler/2026-12-30-osym-soru-sablonlari-butun-dersler`, kullanımı `osym-soru-sablonlari` skill'inde. Yazım sırası kimyada: (b) kullanıcının onayını bekliyor.
    - (b) Konu anlatımı sayfasının 21 × 27 cm örneği (onay), `stil.css`, `render.js`, `nushalar.sh`, `baskiya_hazirla.py`, `on_kontrol.py` ve `plan.py`'nin yeni boya uyarlanması, sonra iki ünitenin çevrilmesi. Sorular aynı anda şablona göre elden geçer: TYT 1'de kısa seçme sorusu çok (%43, sınavda %11), beş yargı az (%10, sınavda %19); AYT 1'de sayı sorusu çok (%54, sınavda %39), beş yargı az (%6, sınavda %19). Öncüllü sorularımızda tek doğru öncül de az (53 sorunun 12'si, sınavda 55'in 22'si). Dağılımı `sablon_say.py` gösterir.
 1. **Değerlendirme (kullanıcıda):** dört kitapçığa birlikte bakılır. Kullanıcının düzeltmeleri önce bu iki üniteye, kural olanlar "Bu işe özel kurallar"a ve skill'e işlenir.
 2. Değerlendirmeden sonra sıradaki ünite (Mol Kavramı: konu anlatımı s. 142–159, soru bankası s. 132–147; ya da 2. üniteler). Ünite dalgası ve birleşik kitap ayrı onay ister.
