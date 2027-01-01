@@ -2,7 +2,7 @@
 baslik: YKS kimya seti (TYT ve AYT konu anlatımı ve soru bankaları)
 durum: aktif
 baslangic: 2026-12-29
-guncelleme: 2026-12-31
+guncelleme: 2027-01-01
 etiketler: kitap,kimya,skill
 ---
 
@@ -60,7 +60,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
   1. Sütunlu soruda I, II, III altındaki çizgi uzun ve hep aynı boydadır (ÖSYM'den ölçüldü: üç sütunda 53 pt ortalı, iki sütunda 66 pt sola dayalı).
   2. Dizgi, çizim ve sayfa şablonları InDesign, Illustrator ve Photoshop dosyası olarak teslim edilir.
   3. Konu anlatımı, soru bankası, genel deneme, branş denemesi, bölüm ve ünite kapaklarının şablonları birbirinden ayrıdır; her biri için seçenek sunulur, kullanıcı seçmeden bütün sayfalara uygulanmaz.
-  4. Kesir, kök, türev ve integral MathMagic ile yazılır.
+  4. Kesir, kök, türev ve integral DizgiMath ile yazılır (1 Ocak 2027'ye kadar MathMagic'ti).
   5. Güvenlik işaretleri resmî biçimiyle konur (GHS ve ISO 7010 vektörleri; elde çizilmez).
   6. Aynı nesne kitabın her yerinde aynı görünür: aynı şişe ailesi, aynı ışık, aynı renk.
   7. Konu anlatımı sayfası sıkışık olmaz; içerik azaltılmaz, sayfa artırılır.
@@ -180,6 +180,8 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-31 | InDesign'a geçildi (30 Aralık kararı değişti): sayfa HTML'de dizilir, ölçüleri InDesign dosyasına (IDML) yazılır, baskı PDF'i InDesign'dan alınır | Kullanıcı istedi. HTML ön izlemesi hızlı, IDML düzenlenebilir |
 | 2026-12-31 | Fotoğraf gibi görseller yapay zekâyla değil Blender'da gerçek malzeme ve tek stüdyo ışığıyla çekilir | Aynı nesne her sayfada aynı kalır, telif sorunu çıkmaz |
 | 2026-12-31 | Genel denemede yanıtlar sayfa altında (A) ya da son sayfada (B): ikisi seçenek olarak sunuldu | Kullanıcının 8. maddesi sayfa altını istiyor; sınav gibi çözmek isteyene B |
+| 2027-01-01 | Matematik yazımı MathMagic yerine DizgiMath ile yapılır (kullanıcı: "matematik için dizgimat rogrmını indiriyorum onu kullanacaksın"). Kurulu sürüm 2.0.13, Dizgi Atölyesi. Formüller kaynakta LaTeX olarak tutulur | Program dosyalarında okunan: InDesign CS6–2027 bağlantısı, satır içine taban çizgisine hizalı koyma, .tex / .mmf / .eps açma, EPS / AI / PDF / SVG kaydetme, siyah K100. InDesign'la daha denenmedi |
+| 2027-01-01 | Bütün kitap işleri kurulu Adobe programlarıyla yapılır (kullanıcı: "bütün kitap işlerini artım bu programlarla çalış"): sayfa InDesign 2027, çizim ve kapak Illustrator 2027, fotoğraf Photoshop 2027, formül DizgiMath. Bakılan ve teslim edilen dosya InDesign çıktısıdır; tarayıcı yalnız ölçüm aracıdır. CorelDRAW kullanılmaz | Dosyalar düzenlenebilir kalır, baskı PDF'i (X-4, FOGRA39, 5 mm pay) doğrudan InDesign'dan çıkar |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -205,10 +207,12 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-30 | **ÖSYM soru mantığı, kimya bitti.** 180 soru (TYT 63, AYT 117) iki kez, birbirinden habersiz kodlandı; 17 şablon, on kural, on iki düğüm, on bir yanlış şık yolu, konuya göre şablon ve test reçetesi çıktı: 23 sayfalık PDF ve `references/osym-sablonlari.md`. On bir yeni örnek ve altı kısa soru dört tur anahtarsız çözdürüldü, cevapların hepsi aynı; iki sorunun sayıları, yanlış yol da doğru şıkka vardığı için değişti. Özgünlük taramasında birebir söz dizisi yok. Hazır 182 çoktan seçmeli soruya şablon numarası yazıldı, dağılımı `sablon_say.py` denetliyor (bilerek bozulan dokuz örnekle sınandı); dört kitapçık yeniden kuruldu, sayfalar değişmedi. Resmî cevap anahtarından doğru cevabın yeri sayıldı. Gerçek Arial kuruldu (Microsoft'un paketi, gizli depoda). Yapılmadı: kodlarken bulunan cevapların anahtarla karşılaştırılması, öğretmen okuması | ana oturum; ikinci kodlama, göz kontrolü ve son çözüm yardımcı ajandan, ilk üç çözüm danışman ajandan |
 | 2026-12-31 | **Uzman nüshası:** TYT 1 konu anlatımı (24 sayfa ve çözümler) ve soru bankası (58 soru) 21 × 27 cm düzende bitti; AYT 1 konu anlatımı (29 sayfa) yazıldı. Bağımsız soru çözümü ve özgünlük taraması bunlarda daha yapılmadı | ana oturum |
 | 2026-12-31 | **Şablon seçenekleri, 1. bölüm:** 20 sayfa (konu anlatımı A, B, C; soru bankası A, B, C; genel deneme A, B; branş denemesi A, B) ve seçim sayfası. Resmî işaretler sorulara da girdi, sekiz fotoğraf gibi 3B sahne çekildi. InDesign dosyaları (IDML) yazıldı; iç bağları denetlendi ama **InDesign'da açılıp sınanmadı**: Adobe'nin bulut hizmeti istek sınırında. Kullanıcı programları kendi bilgisayarına kuracak | ana oturum |
+| 2027-01-01 | **İş kullanıcının bilgisayarına taşındı** ("vs kode devam edemiyormuyuz"). İki depo oraya indirildi; şablon betikleri Windows'ta da çalışıyor, 21 sayfa ve üç InDesign dosyası orada üretildi, sayfalar gözle denetlendi. InDesign daha kurulmadı. Betik denetiminde 7 bulgu: 6'sı düzeltildi, 1'i elendi; kapanış turu ve Linux denemesi yapılmadı | ana oturum; kod denetimi dış denetçiden |
+| 2027-01-01 | **Adobe hattı kuruldu.** Üç programın imzası geçerli, üçü de betikle çalışıyor. 1. bölümün 20 sayfası InDesign'da açıldı; yalnız orada görünen kusurlar düzeltildi: I, II, III altındaki ve tablolardaki kayıp çizgiler, baştaki boş sayfalar, kayan şıklar, yabancı yazı tipi, taşmasız PDF. 46 çizim Illustrator'dan, 13 fotoğraf Photoshop'tan geçti. Ön kontrolde hata yok | ana oturum; kod denetimi dış denetçiden |
 
 ## Sıradaki adımlar
-**Şu an (31 Aralık 2026): kullanıcı InDesign, Illustrator, Photoshop ve MathMagic'i kuruyor** ("Tamam onları kurduktan sonra devam edelim"). Kurulum bitince:
-- (1) Bilgisayardaki klasör bağlanabiliyorsa InDesign dosyası orada açılıp PDF'i ön izlemeyle karşılaştırılır; bağlanamazsa kullanıcı dosyayı açar, ekran görüntüsü gönderir.
+**Şu an (1 Ocak 2027): Adobe hattı çalışıyor, 1. bölümün sayfaları InDesign'dan çıktı; kullanıcının harf seçimi bekleniyor** (konu anlatımı A, B, C; soru bankası A, B, C; genel deneme A, B; branş denemesi A, B). Sıradaki parçalar:
+- (1) DizgiMath'ın InDesign'la denenmesi: kullanıcı programda hesabına bağlanınca (7 günlük deneme o an başlar).
 - (2) Şablon seçenekleri, 2. bölüm: kapaklar (3 aile; konu anlatımı, soru bankası, genel deneme, branş denemesi, bölüm, ünite), akıl haritası ve infografik (4 seçenek), matematik yazımı.
 - (3) Kullanıcı seçer; TYT 1 ve AYT 1 seçilen şablona geçirilir, sonra AYT 1 soru bankası (66 soru) yazılır.
 - (4) Denetim (hesap, özgünlük, iki bağımsız anahtarsız çözüm, dil, ölçü, baskı ön kontrolü) ve uzman dosyası.
@@ -239,6 +243,7 @@ Ayrı onay ister:
 - `kitap-eki/` dosyalarının kitap dalına da kaydedilmesi (dokuzdan üçü orada: `sayfa_duzeni.py`, `radar.py`, `cikmis_sorular.json`).
 
 ## Açık sorular
+- **Soruları anahtarsız kim çözecek?** Skill iki bağımsız çözüm ister. Claude modelleri denetçi olmuyor (genel kural), gizli depodaki sorular dış hizmete gitmiyor. Yol kullanıcı kararıdır: ChatGPT'ye soru metni gönderme izni, bu iş için Claude izni ya da bir öğretmen.
 - **İlk ünitelerin değerlendirmesinde sorulacaklar:** soruların zorluğu ve çözümlerin uzunluğu uygun mu; açılışın sağ sayfası ("Hazır mısın?") ve bağlam örneği böyle kalsın mı; Talim'deki ters yazılı "Çeldirici röntgeni" cevabı eleyerek buldurabiliyor, kalsın mı; TYT 1'in sahneleri 9. sınıf kitabıyla ortak, değişsin mi; AYT'nin kobalt rengi uygun mu; AYT mini sınavının sonundaki "Yanlış defterim" tablosu işe yarar mı?
 - **Hazır 11 ünitede de duran iki kusur** (ortak kod, onay ister): sarı vurgulu sözlerde bazı PDF okuyucularda ince koyu çizgi; siyah beyaz nüshada piktogramların içi ve ok uçları soluk. Düzeltmeleri skill'deki `kitap-eki/talim.py` içinde `DUZELTME` adıyla hazır.
 - Kâğıt, cilt; matbaanın istediği dosya. (Kitap boyu belli oldu: 21 × 27 cm, 5 mm pay.)
@@ -252,7 +257,9 @@ Ayrı onay ister:
 
 ## Doğrulanacaklar
 <!-- kaynaktan ya da araçla bakılacak bilgiler: - [ ] ne, nereden; bakılınca [x] ve nasıl doğrulandığı -->
-- [ ] InDesign dosyaları (IDML) InDesign'da açılıp PDF'i ön izlemeyle karşılaştırılacak; açılmadan "çalışıyor" denmez
+- [x] InDesign dosyaları (IDML) InDesign 2027'de açıldı, PDF'i ön izlemeyle yan yana karşılaştırıldı (1 Ocak 2027): 20 sayfada taşan, kayan, kopuk bağ ve RGB renk 0
+- [ ] Küçük turuncu yazı 3 mürekkeple basılıyor (`on_kontrol.py` uyarısı; kartela 0-60-100-22): siyahsız iki mürekkepli karşılığı kâğıtta denenip kartelaya yazılacak
+- [ ] Tam sayfa dolap fotoğrafında toplam mürekkep %323 (konu anlatımı B, s. 22): matbaanın sınırı sorulacak. Aynı fotoğraf 190, genel deneme kapağı 150 dpi; seçilen şablonun fotoğrafı 2600 pikselle yeniden çekilir
 - [ ] ISO 7010 işaretlerinin tek tek lisansı: paket MIT, çizimlerin kaynağı Wikimedia Commons; her işaretin Commons sayfasına bakılıp lisans dökümüne yazılacak
 - [ ] ÖSYM'nin 2028 TYT ve AYT konu listesi 29 Aralık 2026'da yoktu. 9–10 → TYT, 11–12 → AYT eşlemesi varsayımdır; liste çıkınca plan yeniden hesaplanır
 - [x] `references/kapsam.md` 2027 sınavının kazanım belgesine, yani eski programa göreydi. 30 Aralık 2026'da MEB'in yeni program metninden yeniden yazıldı; 93 öğrenme çıktısı `plan/program.json` içinde, planla eşleşmesini `plan.py --denetle` denetliyor

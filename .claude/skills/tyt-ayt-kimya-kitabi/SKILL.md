@@ -80,7 +80,7 @@ python3 $S/scripts/plan.py TYT 9.4    # durak kartı: ne işlenir, hesap sınır
 
 ## Konu anlatımı hattı
 
-Tasarım Kimya Rotası'dır: yöresel tur, karakterler, akçe, köşeyi katla. Kullanıcı sade tasarımı geri çevirdi. En yakın **hazır üniteden** başlanır; sıfırdan sayfa çizmeye girişme, önce hazır parçaya bak.
+Tasarım Kimya Rotası'dır: yöresel tur, karakterler, akçe; köşeyi katlama yalnız 9 ve 10. sınıftadır (TYT ve AYT'de 31 Aralık 2026'da kalktı, yanıtlar sayfadaki soruların altında). Kullanıcı sade tasarımı geri çevirdi. En yakın **hazır üniteden** başlanır; sıfırdan sayfa çizmeye girişme, önce hazır parçaya bak.
 
 1. Durak kartlarını ve hazır üniteyi yan yana oku: fazlayı, eksiği yaz (`kapsam.md`).
 2. Üniteyi kur (`uniteye-ekleme.md`): hazır ünite kopyalanır, ekleri `ek_kur.py` koyar, sonra sayfalar plan sırasına alınır: açılış → duraklar → 3B → boş ve dolu harita → bağlam örneği → mini sınav.
@@ -125,6 +125,8 @@ python3 $S/scripts/akil_haritasi.py harita.json -o harita-bos.pdf --bosluklu # �
 Komutlar tek başına harita içindir: `$S/assets/akil-haritasi-ornek.json` dosyasını kopyalayıp içeriğini değiştir. **Ünitede** bunlar gerekmez; harita `uretec/harita.json` dosyasından üniteyle birlikte çizilir (konu anlatımında önce boş, sonra dolu; soru bankasının açılışında dolu). İyi harita: 5–7 dal, dal başına 2–5 düğüm, düğüm başına tek düşünce; cümle değil anahtar ifade. Öğrencinin hatırlaması gereken yer `[[...]]` içine alınır. Yazı taşarsa, çakışırsa ya da font bozulursa çıkış kodu 2 olur: yazıyı küçültme, ifadeyi kısalt ya da konuyu ikiye böl.
 
 ## Baskı zinciri
+
+**TYT ve AYT kitapları InDesign, Illustrator ve Photoshop'tan geçer** (kullanıcı, 1 Ocak 2027). Hat gizli depodadır: `kimya-rotasi/sablonlar/adobe/kitap.sh`; baskı PDF'i InDesign'dan alınır, aşağıdaki CMYK çevirisi onlara uygulanmaz. Aşağısı 9 ve 10. sınıf üniteleri ve A4 nüshalar içindir; `on_kontrol.py` ve sırt hesabı ikisinde de kullanılır.
 
 `nushalar.sh` bir ünitenin CMYK nüshasını ve ön kontrolünü kendisi yapar. Aşağıdaki komutlar birleşik kitap, kapak ve dışarıdan gelen dosya içindir.
 
