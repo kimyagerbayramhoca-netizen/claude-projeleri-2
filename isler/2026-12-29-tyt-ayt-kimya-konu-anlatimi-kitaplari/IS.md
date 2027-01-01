@@ -205,10 +205,11 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-30 | **ÖSYM soru mantığı, kimya bitti.** 180 soru (TYT 63, AYT 117) iki kez, birbirinden habersiz kodlandı; 17 şablon, on kural, on iki düğüm, on bir yanlış şık yolu, konuya göre şablon ve test reçetesi çıktı: 23 sayfalık PDF ve `references/osym-sablonlari.md`. On bir yeni örnek ve altı kısa soru dört tur anahtarsız çözdürüldü, cevapların hepsi aynı; iki sorunun sayıları, yanlış yol da doğru şıkka vardığı için değişti. Özgünlük taramasında birebir söz dizisi yok. Hazır 182 çoktan seçmeli soruya şablon numarası yazıldı, dağılımı `sablon_say.py` denetliyor (bilerek bozulan dokuz örnekle sınandı); dört kitapçık yeniden kuruldu, sayfalar değişmedi. Resmî cevap anahtarından doğru cevabın yeri sayıldı. Gerçek Arial kuruldu (Microsoft'un paketi, gizli depoda). Yapılmadı: kodlarken bulunan cevapların anahtarla karşılaştırılması, öğretmen okuması | ana oturum; ikinci kodlama, göz kontrolü ve son çözüm yardımcı ajandan, ilk üç çözüm danışman ajandan |
 | 2026-12-31 | **Uzman nüshası:** TYT 1 konu anlatımı (24 sayfa ve çözümler) ve soru bankası (58 soru) 21 × 27 cm düzende bitti; AYT 1 konu anlatımı (29 sayfa) yazıldı. Bağımsız soru çözümü ve özgünlük taraması bunlarda daha yapılmadı | ana oturum |
 | 2026-12-31 | **Şablon seçenekleri, 1. bölüm:** 20 sayfa (konu anlatımı A, B, C; soru bankası A, B, C; genel deneme A, B; branş denemesi A, B) ve seçim sayfası. Resmî işaretler sorulara da girdi, sekiz fotoğraf gibi 3B sahne çekildi. InDesign dosyaları (IDML) yazıldı; iç bağları denetlendi ama **InDesign'da açılıp sınanmadı**: Adobe'nin bulut hizmeti istek sınırında. Kullanıcı programları kendi bilgisayarına kuracak | ana oturum |
+| 2027-01-01 | **Dosyalar InDesign'da sınandı.** Adobe'nin bulut hizmeti (InDesign 22.0) üç dosyayı açtı ve 20 sayfanın PDF'ini verdi. İlk basımda çıkan kusurlar düzeltildi: başa eklenen boş sayfalar, köke yapışan ya da üst üste binen şıklar, kaybolan tablo çizgileri, 1–2 punto aşağı kayan tablo yazıları, grafikte yanlış yazı tipi, kayan işlem alanı. Son basımda sayfa sayısı ve bütün kelimeler ön izlemeyle aynı, 20 sayfaya gözle bakıldı; bir cümle başka yerden bölünüyor (branş denemesi B, 3. soru). Karşılaştırma betiği gizli depoda: `kimya-rotasi/sablonlar/karsilastir.py`. Yeni sayfa üretilmedi |
 
 ## Sıradaki adımlar
 **Şu an (31 Aralık 2026): kullanıcı InDesign, Illustrator, Photoshop ve MathMagic'i kuruyor** ("Tamam onları kurduktan sonra devam edelim"). Kurulum bitince:
-- (1) Bilgisayardaki klasör bağlanabiliyorsa InDesign dosyası orada açılıp PDF'i ön izlemeyle karşılaştırılır; bağlanamazsa kullanıcı dosyayı açar, ekran görüntüsü gönderir.
+- (1) Bilgisayardaki klasör bağlanabiliyorsa InDesign dosyası orada açılır; bağlanamazsa iş bulut hizmetiyle sürer (dosyalar 1 Ocak'ta InDesign 22.0'da açıldı, ön izlemeyle aynı). Kullanıcının InDesign sürümü sorulur.
 - (2) Şablon seçenekleri, 2. bölüm: kapaklar (3 aile; konu anlatımı, soru bankası, genel deneme, branş denemesi, bölüm, ünite), akıl haritası ve infografik (4 seçenek), matematik yazımı.
 - (3) Kullanıcı seçer; TYT 1 ve AYT 1 seçilen şablona geçirilir, sonra AYT 1 soru bankası (66 soru) yazılır.
 - (4) Denetim (hesap, özgünlük, iki bağımsız anahtarsız çözüm, dil, ölçü, baskı ön kontrolü) ve uzman dosyası.
@@ -252,7 +253,8 @@ Ayrı onay ister:
 
 ## Doğrulanacaklar
 <!-- kaynaktan ya da araçla bakılacak bilgiler: - [ ] ne, nereden; bakılınca [x] ve nasıl doğrulandığı -->
-- [ ] InDesign dosyaları (IDML) InDesign'da açılıp PDF'i ön izlemeyle karşılaştırılacak; açılmadan "çalışıyor" denmez
+- [x] InDesign dosyaları (IDML) InDesign'da açıldı, PDF'i ön izlemeyle karşılaştırıldı (1 Ocak 2027, bulut hizmeti, InDesign 22.0)
+- [ ] InDesign'dan PDF/X-4 ve taşmalı çıktı alınmadı (bulut hizmeti hazır ayar adını kabul etmedi); çizimler dosyada hâlâ RGB vektör, CMYK'ya çevirici yazılacak (halka grafikteki turuncu bu yüzden zemin turuncusundan biraz farklı)
 - [ ] ISO 7010 işaretlerinin tek tek lisansı: paket MIT, çizimlerin kaynağı Wikimedia Commons; her işaretin Commons sayfasına bakılıp lisans dökümüne yazılacak
 - [ ] ÖSYM'nin 2028 TYT ve AYT konu listesi 29 Aralık 2026'da yoktu. 9–10 → TYT, 11–12 → AYT eşlemesi varsayımdır; liste çıkınca plan yeniden hesaplanır
 - [x] `references/kapsam.md` 2027 sınavının kazanım belgesine, yani eski programa göreydi. 30 Aralık 2026'da MEB'in yeni program metninden yeniden yazıldı; 93 öğrenme çıktısı `plan/program.json` içinde, planla eşleşmesini `plan.py --denetle` denetliyor
