@@ -26,7 +26,7 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 - [x] Sorularda `sablon` alanı (hazır 182 çoktan seçmeli soruda da yazılı) ve kitap dağılımının betikle denetlenmesi: `scripts/sablon_say.py`; gizli depoda `kur.sh` kendiliğinden çalıştırır
 - Öteki derslerin şablonları ayrı iştir: `isler/2026-12-30-osym-soru-sablonlari-butun-dersler`
 - [ ] İki ünitenin uzman nüshası (21 × 27 cm, InDesign): TYT 1 konu anlatımı ve soru bankası, AYT 1 konu anlatımı yazıldı; AYT 1 soru bankası, yeni şablona geçiş, denetim ve uzman dosyası kaldı
-- [ ] Şablon seçenekleri: 1. bölüm (20 sayfa) hazır; kapaklar, akıl haritası ve matematik yazımı kaldı
+- [ ] Şablon seçenekleri: 1. bölüm (20 sayfa) ve 2. bölüm (18 kapak, 8 harita sayfası) hazır; kullanıcının seçimi ve matematik yazımı kaldı
 - [ ] Mol Kavramı ünitesi, iki kitapta birden (18 + 16 sayfa): ilk ünitelerin değerlendirmesinden sonraya kaldı
 - [ ] Aynı beş yeniliğin hazır 11 üniteye uygulanması (ayrı onay ister)
 - [ ] Tek konuluk gerçek örnek (kullanıcı onayından sonra)
@@ -182,6 +182,8 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2026-12-31 | Genel denemede yanıtlar sayfa altında (A) ya da son sayfada (B): ikisi seçenek olarak sunuldu | Kullanıcının 8. maddesi sayfa altını istiyor; sınav gibi çözmek isteyene B |
 | 2027-01-01 | Matematik yazımı MathMagic yerine DizgiMath ile yapılır (kullanıcı: "matematik için dizgimat rogrmını indiriyorum onu kullanacaksın"). Kurulu sürüm 2.0.13, Dizgi Atölyesi. Formüller kaynakta LaTeX olarak tutulur | Program dosyalarında okunan: InDesign CS6–2027 bağlantısı, satır içine taban çizgisine hizalı koyma, .tex / .mmf / .eps açma, EPS / AI / PDF / SVG kaydetme, siyah K100. InDesign'la daha denenmedi |
 | 2027-01-01 | Bütün kitap işleri kurulu Adobe programlarıyla yapılır (kullanıcı: "bütün kitap işlerini artım bu programlarla çalış"): sayfa InDesign 2027, çizim ve kapak Illustrator 2027, fotoğraf Photoshop 2027, formül DizgiMath. Bakılan ve teslim edilen dosya InDesign çıktısıdır; tarayıcı yalnız ölçüm aracıdır. CorelDRAW kullanılmaz | Dosyalar düzenlenebilir kalır, baskı PDF'i (X-4, FOGRA39, 5 mm pay) doğrudan InDesign'dan çıkar |
+| 2027-01-01 | Soruları yanıt anahtarını görmeden ChatGPT ve Claude birlikte çözer (kullanıcı: "Soruları yanıt anahtarını ChatGPT ve Claude birlikte  çözsün"). ChatGPT'ye yalnız soru metni gider; anahtar, çözüm, sayfa ve PDF gitmez. Ücretsiz modellere soru gitmez | Anahtardaki yanlış ve iki türlü anlaşılan ifade, sayfa dizilmeden bulunur. Claude'un denetçi olmaması kuralının bu işe özgü istisnasıdır |
+| 2027-01-01 | DizgiMath hesabına bağlanma kullanıcı isteğiyle bırakıldı (kullanıcı: "digimat bağlamakalsın"). Matematik yazımı, kullanıcı açınca denenecek | Deneme süresi bağlanınca başlıyor; kimya sayfalarında kesir ve kök şimdilik gerekmiyor |
 
 ## İlerleme günlüğü
 | Tarih | Ne yapıldı | Model |
@@ -210,13 +212,15 @@ TYT ve AYT için baskıya hazır, profesyonel dört kimya kitabı: iki konu anla
 | 2027-01-01 | **İş kullanıcının bilgisayarına taşındı** ("vs kode devam edemiyormuyuz"). İki depo oraya indirildi; şablon betikleri Windows'ta da çalışıyor, 21 sayfa ve üç InDesign dosyası orada üretildi, sayfalar gözle denetlendi. InDesign daha kurulmadı. Betik denetiminde 7 bulgu: 6'sı düzeltildi, 1'i elendi; kapanış turu ve Linux denemesi yapılmadı | ana oturum; kod denetimi dış denetçiden |
 | 2027-01-01 | **Dosyalar InDesign'da sınandı.** Adobe'nin bulut hizmeti (InDesign 22.0) üç dosyayı açtı ve 20 sayfanın PDF'ini verdi. İlk basımda çıkan kusurlar düzeltildi: başa eklenen boş sayfalar, köke yapışan ya da üst üste binen şıklar, kaybolan tablo çizgileri, 1–2 punto aşağı kayan tablo yazıları, grafikte yanlış yazı tipi, kayan işlem alanı. Son basımda sayfa sayısı ve bütün kelimeler ön izlemeyle aynı, 20 sayfaya gözle bakıldı; bir cümle başka yerden bölünüyor (branş denemesi B, 3. soru). Karşılaştırma betiği gizli depoda: `kimya-rotasi/sablonlar/karsilastir.py`. Yeni sayfa üretilmedi | ana oturum (bulut) |
 | 2027-01-01 | **Adobe hattı kuruldu.** Üç programın imzası geçerli, üçü de betikle çalışıyor. 1. bölümün 20 sayfası InDesign'da açıldı; yalnız orada görünen kusurlar düzeltildi: I, II, III altındaki ve tablolardaki kayıp çizgiler, baştaki boş sayfalar, kayan şıklar, yabancı yazı tipi, taşmasız PDF, kenar yazısının 30 punto kayması, başka kelimeden bölünen iki satır. Bulutta aynı gün yapılan düzeltmelerle birleştirildi; `karsilastir.py` artık her basışta çalışıyor. 46 çizim Illustrator'dan, 13 fotoğraf Photoshop'tan geçti. Ön kontrolde hata yok | ana oturum; kod denetimi dış denetçiden |
+| 2027-01-01 | **Anahtarsız çözüm bitti:** 123 çoktan seçmeli soru (TYT 1 konu anlatımı ve soru bankası, AYT 1 konu anlatımı). Claude 123, ChatGPT 122 soruda anahtarla aynı; ayrılan tek sorunun kökü iki türlü anlaşılıyordu. On dört sorunun ifadesi düzeltildi, ikisi de yeniden çözdü: hepsi aynı. Yanlış anahtar çıkmadı. Kayıt gizli depoda: `kimya-rotasi/denetim/bagimsiz-cozum-3.md` | ana oturum; çözenler ChatGPT ve Claude |
+| 2027-01-01 | **Şablon seçenekleri, 2. bölüm:** üç kapak ailesi (fotoğraf, element karosu, petek; her birinde konu anlatımı, soru bankası, genel deneme, branş denemesi, bölüm, ünite) ve dört akıl haritası (ışınsal, yol, karo, sahne; dolu ve boş). Hepsi InDesign, Illustrator ve Photoshop'tan geçti. Denemede çıkan kusurlar düzeltildi: satır sonunda kısalan boşluk çizgileri, üst üste binen altıgen uçları, yanlış yerden kırpılan çekim, soru bankasında eksik çizilen yakıcı işareti. Birinci bölüm değişen sorularla yeniden basıldı | ana oturum; kod denetimi dış denetçilerden |
 
 ## Sıradaki adımlar
-**Şu an (1 Ocak 2027): Adobe hattı çalışıyor, 1. bölümün sayfaları InDesign'dan çıktı; kullanıcının harf seçimi bekleniyor** (konu anlatımı A, B, C; soru bankası A, B, C; genel deneme A, B; branş denemesi A, B). Sıradaki parçalar:
-- (1) DizgiMath'ın InDesign'la denenmesi: kullanıcı programda hesabına bağlanınca (7 günlük deneme o an başlar).
-- (2) Şablon seçenekleri, 2. bölüm: kapaklar (3 aile; konu anlatımı, soru bankası, genel deneme, branş denemesi, bölüm, ünite), akıl haritası ve infografik (4 seçenek), matematik yazımı.
-- (3) Kullanıcı seçer; TYT 1 ve AYT 1 seçilen şablona geçirilir, sonra AYT 1 soru bankası (66 soru) yazılır.
-- (4) Denetim (hesap, özgünlük, iki bağımsız anahtarsız çözüm, dil, ölçü, baskı ön kontrolü) ve uzman dosyası.
+**Şu an (1 Ocak 2027): şablon seçeneklerinin iki bölümü de hazır; kullanıcının seçimi bekleniyor** (konu anlatımı A, B, C; soru bankası A, B, C; genel deneme A, B; branş denemesi A, B; kapak A, B, C; akıl haritası 1, 2, 3, 4). Sıradaki parçalar:
+- (1) Kullanıcı seçer; TYT 1 ve AYT 1 seçilen şablona geçirilir, sonra AYT 1 soru bankası (66 soru) yazılır. Kitaptaki haritaların boşluk çizgisi alt çizgi karakteriyle yazılır (`infografik.py`, `cizgi`): InDesign bölünmez boşluğu satır sonunda kısaltıyor.
+- (2) AYT 1 soru bankasının anahtarsız çözümü (`anahtarsiz.py`, `karsilastir_yanit.py`).
+- (3) Kapak çekimleri kesin baskıda 2600 piksel yeniden çekilir (şimdi 150 dpi); branş denemesi kapağında kronometrenin kolu 20 sayısını örtüyor, o da düzelir. Matematik yazımı, kullanıcı DizgiMath'ı açınca.
+- (4) Denetim (hesap, özgünlük, dil, ölçü, baskı ön kontrolü) ve uzman dosyası.
 
 Kaynaklar gizli depoda: `kimya-rotasi/uzman-nushasi/` (içerik), `kimya-rotasi/sablonlar/` (yeni dizgi, seçenekler, çizimler), `kimya-rotasi/denetim/geri-bildirim-1.md` (plan).
 
@@ -244,7 +248,6 @@ Ayrı onay ister:
 - `kitap-eki/` dosyalarının kitap dalına da kaydedilmesi (dokuzdan üçü orada: `sayfa_duzeni.py`, `radar.py`, `cikmis_sorular.json`).
 
 ## Açık sorular
-- **Soruları anahtarsız kim çözecek?** Skill iki bağımsız çözüm ister. Claude modelleri denetçi olmuyor (genel kural), gizli depodaki sorular dış hizmete gitmiyor. Yol kullanıcı kararıdır: ChatGPT'ye soru metni gönderme izni, bu iş için Claude izni ya da bir öğretmen.
 - **İlk ünitelerin değerlendirmesinde sorulacaklar:** soruların zorluğu ve çözümlerin uzunluğu uygun mu; açılışın sağ sayfası ("Hazır mısın?") ve bağlam örneği böyle kalsın mı; Talim'deki ters yazılı "Çeldirici röntgeni" cevabı eleyerek buldurabiliyor, kalsın mı; TYT 1'in sahneleri 9. sınıf kitabıyla ortak, değişsin mi; AYT'nin kobalt rengi uygun mu; AYT mini sınavının sonundaki "Yanlış defterim" tablosu işe yarar mı?
 - **Hazır 11 ünitede de duran iki kusur** (ortak kod, onay ister): sarı vurgulu sözlerde bazı PDF okuyucularda ince koyu çizgi; siyah beyaz nüshada piktogramların içi ve ok uçları soluk. Düzeltmeleri skill'deki `kitap-eki/talim.py` içinde `DUZELTME` adıyla hazır.
 - Kâğıt, cilt; matbaanın istediği dosya. (Kitap boyu belli oldu: 21 × 27 cm, 5 mm pay.)
