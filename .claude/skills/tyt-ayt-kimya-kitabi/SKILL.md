@@ -42,7 +42,7 @@ Kimya dışındaki derslerin (fizik, biyoloji, matematik, Türkçe …) konu pla
 
 Depoda `CLAUDE.md`, işin `IS.md` dosyası ya da `kitap/PROJE-DURUMU.md` varsa önce onlara uy; bu skill'le çelişirse onlar geçerlidir. Bir ayrık vardır: kitap dalından `$K` içine inen `CLAUDE.md` 9 ve 10. sınıf ders kitabı için yazıldı. "Yalnızca ders kitabı kapsamında kal" satırı TYT ve AYT işini bağlamaz; onay, telif, uydurma bilgi, ajan sayısı ve gizlilik kuralları bağlar.
 
-Aşağıdakileri kullanıcıdan ya da matbaadan öğren. Yanıt yoksa varsayılanla ilerle ve teslimde hangi varsayımı yaptığını söyle; eksik bilgi yüzünden işi durdurma.
+Aşağıdakileri kullanıcıdan ya da matbaadan öğren. Cevap yoksa varsayılanla ilerle ve teslimde hangi varsayımı yaptığını söyle; eksik bilgi yüzünden işi durdurma.
 
 | Bilgi | Varsayılan | Neden önemli |
 |---|---|---|
@@ -80,7 +80,7 @@ python3 $S/scripts/plan.py TYT 9.4    # durak kartı: ne işlenir, hesap sınır
 
 ## Konu anlatımı hattı
 
-Tasarım Kimya Rotası'dır: yöresel tur, karakterler, akçe; köşeyi katlama yalnız 9 ve 10. sınıftadır (TYT ve AYT'de 31 Aralık 2026'da kalktı, yanıtlar sayfadaki soruların altında). Kullanıcı sade tasarımı geri çevirdi. En yakın **hazır üniteden** başlanır; sıfırdan sayfa çizmeye girişme, önce hazır parçaya bak.
+Tasarım Kimya Rotası'dır: yöresel tur, karakterler, akçe; köşeyi katlama yalnız 9 ve 10. sınıftadır (TYT ve AYT'de 31 Aralık 2026'da kalktı, cevaplar sayfadaki soruların altında). Kullanıcı sade tasarımı geri çevirdi. En yakın **hazır üniteden** başlanır; sıfırdan sayfa çizmeye girişme, önce hazır parçaya bak.
 
 1. Durak kartlarını ve hazır üniteyi yan yana oku: fazlayı, eksiği yaz (`kapsam.md`).
 2. Üniteyi kur (`uniteye-ekleme.md`): hazır ünite kopyalanır, ekleri `ek_kur.py` koyar, sonra sayfalar plan sırasına alınır: açılış → duraklar → 3B → boş ve dolu harita → bağlam örneği → mini sınav.

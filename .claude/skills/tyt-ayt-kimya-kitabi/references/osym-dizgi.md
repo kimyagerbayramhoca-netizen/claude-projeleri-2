@@ -39,7 +39,9 @@ Arial bulunamazsa harf genişlikleri aynı olan Liberation Sans devreye girer (s
 
 ## Üç boyutlu çizim
 
-"Güncel 3B" gerçek sahne çekimidir (Blender, Cycles), sonra ince koyu dış çizgi eklenir. Gözlükle bakılan kırmızı-camgöbeği sayfa (`uc_sayfa.py`) ayrı bir şeydir. Dosyalar gizli depoda: `kimya-rotasi/cizim3b/`.
+**1 Ocak 2027'den beri yeni görsel Adobe'de üretilir:** ölçüyü Python hesaplar, Illustrator çizer, Photoshop bitirir (gizli depo, `kimya-rotasi/sablonlar/gorsel/`, kullanım gizli deponun `CLAUDE.md` dosyasında). TYT 1 ve AYT 1'in sayfa içi çizimleri de oradan gelir. Aşağıdakiler eski Blender çizimleri içindir, tarihçe olarak durur.
+
+"Güncel 3B" gerçek sahne çekimiydi (Blender, Cycles), sonra ince koyu dış çizgi eklenirdi. Gözlükle bakılan kırmızı-camgöbeği sayfa (`uc_sayfa.py`) ayrı bir şeydir. Dosyalar gizli depoda: `kimya-rotasi/cizim3b/`.
 
 - Yeni sahne: `iki_kap.py`, `kalorimetre.py` ya da `molekul.py` örnek alınır; ortak parçalar `ortak3b.py` içindedir (cam, sıvı, beher, sayısal termometre, küre, çubuk, dönel cisim).
 - Yazı resme girmez. Sahne, etiket yerlerini `png/<ad>.json` dosyasına yazar; yazı ve gösterme çizgisi sayfada üstüne konur.

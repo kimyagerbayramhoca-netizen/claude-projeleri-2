@@ -12,6 +12,7 @@
 
 - Rengi ICC profiliyle çevirir: kuşe için FOGRA39, 1. hamur için FOGRA47 (Ubuntu `colord-data` paketi). Matbaa kendi profilini verirse `--profil`.
 - Gri ve siyahı yalnız siyah kalıba alır. 14 puntodan küçük koyu yazıyı da %100 siyah yapar; böylece kalıp kayması yazıyı bulanıklaştırmaz. Belirgin lacivert küçük yazı siyah + camgöbeği basılır, siyaha dönmez.
+- Görseller sayfadaki boyunda en az 300 dpi olur, hiçbir adımda küçültülmez (kullanıcı, 1 Ocak 2027: "en az 300dpi olsun"); `on_kontrol.py` altındakini HATA sayar.
 - Toplam mürekkebi `--murekkep` sınırına indirir (varsayılan %300). Fazla mürekkep kurumaz, arka sayfaya geçer.
 - `--sabit E30613=0,100,100,0` bir rengi elle belirler. Saf kırmızı ve camgöbeği zaten sabittir (gözlüklü 3B sayfalar için).
 - Görüntü olarak gömülü 3B gözlük çizimi kendiliğinden tanınır (her pikselde G = B, hem kırmızı hem camgöbeği var): camgöbeği yalnız C, kırmızı yalnız M+Y, iki gözde de koyu olan yer K. Çıktıdaki "3B görsel" sayısı 3B sayfalardaki çizim sayısıyla aynı olmalı.
@@ -41,6 +42,6 @@
 
 ## Bilinen sınırlar
 
-- PDF/X-4 uyumu bağımsız bir doğrulayıcıyla sınanmadı; matbaanın ön kontrolü gerekir.
+- PDF/X-4 uyumu, Acrobat Pro kurulu bilgisayarda Acrobat ön denetimiyle sınanır: profil 5 "Convert to PDF/X-4 (Coated FOGRA39)" düzeltmesiz çalıştırılır, ardından "Sheetfed offset (CMYK) (GWG 2015)". Birleştirilen PDF'te belge kimliği, sürüm ve tarih bilgisi yeniden yazılmalıdır; yazılmazsa 8 hata verir (1 Ocak 2027). `baskiya_hazirla.py` çıktısı bununla henüz sınanmadı; matbaanın ön kontrolü yine gerekir.
 - Kâğıt üzerinde renk denemesi yapılmadı.
 - Üst baskı (overprint) ayarı eklenmez; siyah yazı için matbaanın yazılımı çoğunlukla kendisi ekler.

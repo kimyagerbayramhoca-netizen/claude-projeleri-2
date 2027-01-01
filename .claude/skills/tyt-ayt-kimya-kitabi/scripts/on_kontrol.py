@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Matbaa ön kontrolü: PDF'i ölçer; HATA, UYARI ve BİLGİ satırları basar.
 
-  python3 on_kontrol.py kitap.pdf [--boy 210x297] [--hedef cmyk|rgb] [--tasma 3] [--ppi 250]
+  python3 on_kontrol.py kitap.pdf [--boy 210x297] [--hedef cmyk|rgb] [--tasma 3] [--ppi 300]
       [--punto 6] [--kat 4] [--murekkep 300] [--guvenli 4] [--json rapor.json]
 
 Çıkış kodu: 0 hata yok · 1 dosya ya da araç sorunu · 2 en az bir HATA var."""
@@ -63,17 +63,21 @@ def gez(nesne, kaynak, s, f, R, no, derin=0):
             if f is not None and p < 12 and sum(v > .05 for v in f) > 2: R['coklu'] += 1; R['coklu_sayfa'].add(no)
 
 
-def murekkep(yol):
-    """Sayfaları CMYK olarak dizer; noktaların binde 999'unun altında kaldığı toplam mürekkep (%)."""
+def murekkep(yol, sinir=300):
+    """Sayfaları CMYK olarak dizer; (en koyu yerin toplam mürekkebi %, sayfası, sınırı aşan alanı mm²). En koyu on binde bir ayrı tutulur, alan onu da sayar.
+    Boş bir sayfa da basılır: renk kodlamasının yönü (0 = mürekkepsiz mi) ondan okunur, sayfanın koyuluğundan çıkarılmaz."""
     if '-jpegcmyk' not in ''.join(calistir('pdftoppm', '-h')): return None
     with tempfile.TemporaryDirectory() as g:
-        calistir('pdftoppm', '-jpegcmyk', '-r', '40', yol, g + '/s'); enb = (0, 0)
+        b = pikepdf.new(); b.add_blank_page(page_size=(72, 72)); b.save(g + '/bos.pdf'); k = ('-jpegcmyk', '-jpegopt', 'quality=100', '-r', '40')
+        calistir('pdftoppm', *k, g + '/bos.pdf', g + '/b'); calistir('pdftoppm', *k, yol, g + '/s'); enb = (0, 0, 0); bos = next(Path(g).glob('b*.jpg'), None)
+        if bos is None: return None
+        ters = np.asarray(Image.open(bos)).mean() > 128
         for i, p in enumerate(sorted(Path(g).glob('s*.jpg')), 1):
             im = Image.open(p)
             if im.mode != 'CMYK': return None
             a = np.asarray(im).astype(np.float32).sum(axis=2) / 2.55
-            if np.median(a) > 250: a = 400 - a
-            enb = max(enb, (float(np.percentile(a, 99.9)), i))
+            if ters: a = 400 - a
+            enb = max(enb, (float(np.percentile(a, 99.99)), i, float((a > sinir + 3).sum() * (25.4 / 40) ** 2)), key=lambda x: (x[2], x[0]))
     return enb if enb[1] else None
 
 
@@ -91,7 +95,7 @@ def kenar_yazisi(yol, kutu, pay):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument('pdf')
     p.add_argument('--boy', metavar='ENxBOY'); p.add_argument('--hedef', choices=['cmyk', 'rgb']); p.add_argument('--tasma', type=float, default=3)
-    p.add_argument('--ppi', type=int, default=250); p.add_argument('--punto', type=float, default=6); p.add_argument('--kat', type=int, default=4)
+    p.add_argument('--ppi', type=int, default=300); p.add_argument('--punto', type=float, default=6); p.add_argument('--kat', type=int, default=4)
     p.add_argument('--murekkep', type=float, default=300); p.add_argument('--guvenli', type=float, default=4); p.add_argument('--json')
     a = p.parse_args(); yol = Path(a.pdf)
     if not yol.is_file(): sys.exit(f'Dosya yok: {yol}')
@@ -124,8 +128,8 @@ def main():
     for l in calistir('pdfimages', '-list', yol)[0].splitlines()[2:]:
         q = l.split()
         if len(q) > 13 and q[2] == 'image' and q[12].isdigit(): im.append((min(int(q[12]), int(q[13])), int(q[0]), q[5], int(q[6]), int(q[3]) * int(q[4])))
-    dusuk = [x for x in im if x[0] < a.ppi and x[4] > 2500]; rgbg = [x for x in im if x[3] == 3 and x[2] != 'cmyk']; O['gorsel'], O['ppi'] = len(im), min((x[0] for x in im), default=None)
-    if dusuk: de('HATA' if min(dusuk)[0] < 150 else 'UYARI', f'{len(dusuk)} görsel {a.ppi} ppi altında; en düşük {min(dusuk)[0]} ppi (s. {min(dusuk)[1]})')
+    dusuk = [x for x in im if x[0] < a.ppi]; rgbg = [x for x in im if x[3] == 3 and x[2] != 'cmyk']; O['gorsel'], O['ppi'] = len(im), min((x[0] for x in im), default=None)
+    if dusuk: de('HATA', f'{len(dusuk)} görsel {a.ppi} ppi altında; en düşük {min(dusuk)[0]} ppi (s. {min(dusuk)[1]})')
     elif im: de('BİLGİ', f'{len(im)} görsel · en düşük {O["ppi"]} ppi')
     # içerik: renk ve punto
     R = dict(rgb=0, vektor=0., punto=collections.Counter(), punto_sayfa={}, coklu=0, coklu_sayfa=set())
@@ -143,8 +147,8 @@ def main():
         if '/OutputIntents' not in kok: de('HATA', 'Baskı koşulu (OutputIntent) yok')
         x = kok.get('/Metadata'); de(*(('BİLGİ', 'PDF/X-4 etiketi var (bağımsız doğrulayıcıyla sınanmadı)') if x is not None and b'GTS_PDFXVersion' in x.read_bytes() else ('UYARI', 'PDF/X etiketi yok')))
         if bag: de('HATA', f'{bag} sayfada bağlantı/açıklama var')
-        tac = murekkep(yol); O['murekkep'] = round(tac[0]) if tac else None; O['vektor_murekkep'] = round(R['vektor'])
-        if tac: de('UYARI' if tac[0] > a.murekkep + 10 else 'BİLGİ', f'Toplam mürekkep en çok %{tac[0]:.0f} (s. {tac[1]}), sınır %{a.murekkep:g}')
+        tac = murekkep(yol, a.murekkep); O['murekkep'] = round(tac[0]) if tac else None; O['vektor_murekkep'] = round(R['vektor'])
+        if tac: de('HATA' if tac[2] > 2 else 'BİLGİ', f'Toplam mürekkep en çok %{tac[0]:.0f} (s. {tac[1]}), sınır %{a.murekkep:g}, aşan alan {tac[2]:.1f} mm²')
         O['cok_murekkepli_yazi'] = R['coklu']
         if R['coklu']: de('UYARI', f'12 puntodan küçük {R["coklu"]} yazı parçası 3 ya da 4 mürekkeple basılacak (s. {", ".join(map(str, sorted(R["coklu_sayfa"])[:8]))}…): rengi sadeleştir')
     pt = {k: v for k, v in R['punto'].items() if k > .5}; O['en_kucuk_punto'] = min(pt, default=None); kck = sum(v for k, v in pt.items() if k < a.punto)
