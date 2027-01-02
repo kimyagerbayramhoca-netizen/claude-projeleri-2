@@ -42,14 +42,18 @@ def _sinif(b, dil):
     return s
 
 
-def bol(k, d, olcum):
+def bol(k, d, olcum, sinir=1.0, bozuk=None):
     """Bir sayfadan uzun olan ve iki dilde paragraf sayısı eşit olan çiftleri paragraf çiftlerine böler
-    (her parça ayrı ölçülür; planla() sığan parçaları yine aynı açılımda birleştirir). Bölündüyse True."""
+    (her parça ayrı ölçülür; planla() sığan parçaları yine aynı açılımda birleştirir). Bölündüyse True.
+    Sayfaya kıl payı sığan çift önce bölünmeden dizilir (yoksa son paragrafı ikinci açılımda tek kalır); basılan
+    sayfada taştıysa koşusunun anahtarı `bozuk` ile ve %3 payla (sinir=0.97) yeniden çağrılır, o zaman bölünür."""
+    secili = None if bozuk is None else {anahtar(b) for b0, kosu in _tum_kosular(k) if anahtar(b0) in bozuk for b in kosu}
     yeni, degisti = [], False
     for b in k.bloklar:
-        if b["tur"] == "paralel" and not b.get("parca") and len(b["ar"]) == len(b["tr"]) > 1:
+        if (b["tur"] == "paralel" and not b.get("parca") and len(b["ar"]) == len(b["tr"]) > 1
+                and (secili is None or anahtar(b) in secili)):
             ht, ha, nt, na = olcum.get(anahtar(b), (0, 0, False, False))
-            if max(ht + (DN_PAYI if nt else 0), ha + (DN_PAYI if na else 0)) > d.icerik_yuk * 0.97:
+            if max(ht + (DN_PAYI if nt else 0), ha + (DN_PAYI if na else 0)) > d.icerik_yuk * sinir:
                 n = len(b["tr"])
                 for j in range(n):
                     c = dict(b, ar=[b["ar"][j]], tr=[b["tr"][j]], parca=j + 1, son_parca=(j == n - 1))

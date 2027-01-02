@@ -14,7 +14,7 @@ from . import kaynak as kaynakmod
 from . import paralel as paralelmod
 from . import satir as satirmod
 from .duzen import Duzen
-from .satir import arasoz_bagla, buyuk_harf, cozumle, kisaltma_bagla, tipografi, tire_bagla, tr_sira
+from .satir import arasoz_bagla, buyuk_harf, cozumle, izafet_bagla, kisaltma_bagla, tipografi, tire_bagla, tr_sira
 from .veri import MEALLER, OKUNUS
 from .yazitipi import YaziTipleri, hecelemeyi_kaydet, yaslamayi_duzelt
 
@@ -134,7 +134,7 @@ class HtmlYazar:
     def ic(self, metin, son_bagli=False):
         out = []
         if self.SON_BAGLI:
-            parcalar = kisaltma_bagla(tire_bagla(cozumle(arasoz_bagla(metin), self.k)))
+            parcalar = izafet_bagla(kisaltma_bagla(tire_bagla(cozumle(arasoz_bagla(metin), self.k))))
         else:
             parcalar = cozumle(metin, self.k)
         for p in son_kelimeyi_bagla(parcalar) if son_bagli else parcalar:
@@ -606,8 +606,11 @@ def _uret(k, cikti: Path, html_kaydet=True):
             bozuk = paralelmod.denetle(k, belge, k.paralel_plan)
             if not bozuk:
                 break
-            for key in bozuk:
-                carpan[key] = carpan.get(key, 0.97) - 0.08
+            if paralelmod.bol(k, d, olcum, 0.97, bozuk):  # kıl payı sığar görünen çift taştı: paragraf paragraf böl
+                olcum = paralelmod.olc(k, yt, d)
+            else:
+                for key in bozuk:
+                    carpan[key] = carpan.get(key, 0.97) - 0.08
             k.paralel_plan, pnot = paralelmod.planla(k, d, olcum, carpan)
             y1 = HtmlYazar(k, yt, d)
             h, belge = render(y1)

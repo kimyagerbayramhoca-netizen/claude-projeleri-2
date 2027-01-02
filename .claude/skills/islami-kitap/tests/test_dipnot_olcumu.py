@@ -62,3 +62,36 @@ def test_sigan_cift_tek_acilimda_kalir(tmp_path):
     k = _kitap(tmp_path, "orta", cumle=10)
     notlar = " ".join(pdf.uret(k, tmp_path / "k.pdf", html_kaydet=False)["notlar"])
     assert "1 çift, 1 karşılıklı açılım" in notlar and "sağlanamadı" not in notlar
+
+
+def _oran(k):
+    d = pdf.Duzen(k.meta)
+    tr, ar, dn_tr, dn_ar = next(iter(paralel.olc(k, YaziTipleri("Gentium Book Plus"), d).values()))
+    return max(tr + paralel.DN_PAYI * dn_tr, ar + paralel.DN_PAYI * dn_ar) / d.icerik_yuk
+
+
+def _kil_payi(klasor):
+    """Hesapta sayfanın %97'sini aşan ama sayfayı aşmayan bir çift."""
+    for cumle in range(10, 20):
+        for dipnot in range(1, 9):
+            k = _kitap(klasor, "orta", cumle=cumle, dipnot=dipnot)
+            if 0.97 < _oran(k) <= 1:
+                return k
+    raise AssertionError("kıl payı sığan örnek bulunamadı")
+
+
+def test_kil_payi_sigan_cift_bolunmez(tmp_path):
+    notlar = " ".join(pdf.uret(_kil_payi(tmp_path), tmp_path / "k.pdf", html_kaydet=False)["notlar"])
+    assert "1 çift, 1 karşılıklı açılım" in notlar and "sağlanamadı" not in notlar
+
+
+def test_sigar_gorunup_tasan_cift_bolunur(tmp_path, monkeypatch):
+    """Ölçüm yanılıp uzun çifti kıl payı sığar gösterirse, basılan sayfada taştığı görülür ve çift o zaman bölünür."""
+    gercek = paralel.olc
+
+    def yanilan(k, yt, d):
+        return {a: (min(tr, 0.98 * d.icerik_yuk - paralel.DN_PAYI), ar, x, y) for a, (tr, ar, x, y) in gercek(k, yt, d).items()}
+    monkeypatch.setattr(paralel, "olc", yanilan)
+    k = _kitap(tmp_path, "orta", cumle=16)
+    notlar = " ".join(pdf.uret(k, tmp_path / "k.pdf", html_kaydet=False)["notlar"])
+    assert "1 çift, 2 karşılıklı açılım" in notlar and "sağlanamadı" not in notlar

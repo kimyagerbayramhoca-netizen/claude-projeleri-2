@@ -129,6 +129,17 @@ def kisaltma_bagla(parcalar: list) -> list:
     return parcalar
 
 
+_IZAFET = re.compile(r"(?<=[^\W\d_])-(?=[yY]?[iıuüİIUÜ](?![^\W_]))")
+
+
+def izafet_bagla(parcalar: list) -> list:
+    """Tamlama eki satır başında yalnız kalmasın: "haber-i", "ehl-i", "farz-ı" tireden sonra bölünmez (U+2060)."""
+    for p in parcalar:
+        if p["t"] == "yazi":
+            p["s"] = _IZAFET.sub("-\u2060", p["s"])
+    return parcalar
+
+
 def buyuk_harf(s: str) -> str:
     """Türkçe büyük harf: i → İ, ı → I."""
     return s.replace("i", "İ").replace("ı", "I").upper()

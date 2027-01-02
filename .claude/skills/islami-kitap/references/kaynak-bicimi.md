@@ -157,7 +157,7 @@ Ebû Abdirrahmân Abdullah b. Ömer {rama} şöyle dedi: …
 Buhârî ve Müslim rivayet etmiştir.
 :::
 ```
-PDF'te Türkçe sol (çift) sayfaya, Arapça karşısındaki sağ (tek) sayfaya dizilir; art arda gelen kısa kutular aynı açılımı paylaşır. Bir yüz sayfaya sığmazsa ve iki dilde paragraf sayısı eşitse kutu paragraf çiftlerinden bölünür; eşit değilse `not:` satırı uyarır. İki noktayla biten paragraf ("Buna cevap iki yöndendir:") açılımın sonunda tek kalmaz, ardından gelenle birlikte geçer. `---` yoksa Arapça ve Türkçe paragraflar harflerine göre ayrılır. Eşanlamlar: `iki_dilli`, `tercume`, `metin_tercume`. Kaynak dipnota düşer ve `kaynaklar` raporuna girer. Word'de iki sütunlu tablo (Türkçe solda), EPUB ve TXT'de önce Arapça sonra Türkçe.
+PDF'te Türkçe sol (çift) sayfaya, Arapça karşısındaki sağ (tek) sayfaya dizilir; art arda gelen kısa kutular aynı açılımı paylaşır. Bir yüz sayfaya sığmazsa ve iki dilde paragraf sayısı eşitse kutu paragraf çiftlerinden bölünür (sayfaya kıl payı sığan kutu önce bölünmeden dizilir, basılan sayfada taşarsa bölünür); eşit değilse `not:` satırı uyarır. İki noktayla biten paragraf ("Buna cevap iki yöndendir:") açılımın sonunda tek kalmaz, ardından gelenle birlikte geçer. `---` yoksa Arapça ve Türkçe paragraflar harflerine göre ayrılır. Eşanlamlar: `iki_dilli`, `tercume`, `metin_tercume`. Kaynak dipnota düşer ve `kaynaklar` raporuna girer. Word'de iki sütunlu tablo (Türkçe solda), EPUB ve TXT'de önce Arapça sonra Türkçe.
 
 **İzah** (başlık). Bir kutu değil, **bölge** işaretidir. Açılış `::: izah Başlık`, kapanış tek başına `:::` satırıdır. Aradaki her şey olağan biçimde dizilir: `###` alt başlık, paragraf, liste, tablo, resim ve iç kutular (`::: not …` gibi):
 ```
@@ -215,7 +215,7 @@ Tek sütunda, sol kenarı çizgili ve küçük puntoyla dizilir. Başında "İZA
 | `{tereddut:not}` | Tercümanın şüphe notu: baskıda, e-kitapta ve seste **görünmez**; `tahlil` raporunda satır numarasıyla listelenir ve `denetle` sayısını söyler. Emin olunmayan her okumaya konur; uzman bakmadan kitap yayımlanmaz |
 | `\*`, `\{`, `\[`, `\|` | İşaretin kendisi |
 
-Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –. Ara söz uzun tireyle, kelimeye bitişik yazılır (`Cevap —başarı Allah'tandır— şudur`). PDF'te tire bitişik olduğu kelimeden, Arapçada da iki çizgi arasındaki dua ya da kısa söz (`- عليه السلام -`) çizgisinden ayrılmaz; çizgi satır sonunda ya da başında yalnız kalmaz. Kısaltma da ardındaki sayıdan ayrılmaz (`s. 122`, `no. 2154`, `ö. 43/663`).
+Düz tırnak ve kesme işareti (`"…"`, `Allah'ın`) kendiliğinden tipografik olur (“…”, Allah’ın); `...` → …, sayılar arası `-` → –. Ara söz uzun tireyle, kelimeye bitişik yazılır (`Cevap —başarı Allah'tandır— şudur`). PDF'te tire bitişik olduğu kelimeden, Arapçada da iki çizgi arasındaki dua ya da kısa söz (`- عليه السلام -`) çizgisinden ayrılmaz; çizgi satır sonunda ya da başında yalnız kalmaz. Kısaltma da ardındaki sayıdan ayrılmaz (`s. 122`, `no. 2154`, `ö. 43/663`), tamlama eki de kelimesinden (`haber-i`, `farz-ı`).
 
 ## 7. Liste, tablo, resim, alıntı
 

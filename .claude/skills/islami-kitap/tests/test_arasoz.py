@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Ara sözün çizgisi satır başında ya da sonunda yalnız kalmıyor mu; iç tırnak doğru yana bakıyor mu; kısaltma sayısından ayrılmıyor mu?"""
+"""Ara sözün çizgisi satır başında ya da sonunda yalnız kalmıyor mu; iç tırnak doğru yana bakıyor mu; kısaltma sayısından, tamlama eki kelimesinden ayrılmıyor mu?"""
 import re
 import sys
 from pathlib import Path
@@ -8,7 +8,7 @@ import pytest
 
 SKILL = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SKILL / "scripts"))
-from ik.satir import arasoz_bagla, cozumle, kisaltma_bagla, tipografi, tire_bagla  # noqa: E402
+from ik.satir import arasoz_bagla, cozumle, izafet_bagla, kisaltma_bagla, tipografi, tire_bagla  # noqa: E402
 
 B, K = "\u00a0", "\u2060"  # bölünmez boşluk, kelime birleştirici
 AR = ("وَلَمْ يَكُنْ النَّبِيُّ - عَلَيْهِ السَّلَامُ - يُكَلِّفُهُنَّ الْحُضُورَ لِذَلِكَ، وَقَدْ كَانَ أَزْوَاجُ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - "
@@ -107,3 +107,27 @@ def test_dizilince_kisaltma_satir_sonunda_kalmaz():
 
     assert acikta(_satirlar(AR, _kisa(KISALTMA, bagla=False))) > 0  # kural olmasa ayrılırdı
     assert acikta(_satirlar(AR, _kisa(KISALTMA))) == 0
+
+
+IZAFET = ("Ömer onun haberini haber-i vâhid olduğu için değil, farz-ı kifâye ve ehl-i kitap hakkındaki *haber-i meşhur* ile "
+          "Hasan-ı Basrî'nin sözüne göre, sebeb-i nüzûl ve umûm-ı belvâ sebebiyle reddetmiştir.")
+
+
+def _izafet(metin, bagla=True):
+    parcalar = cozumle(metin)
+    return "".join(p.get("s", "") for p in (izafet_bagla(parcalar) if bagla else parcalar))
+
+
+def test_tamlama_eki_kelimesine_baglanir():
+    assert _izafet("haber-i vâhid, *farz-ı kifâye*, Kāmûsü'l-muhît") == f"haber-{K}i vâhid, farz-{K}ı kifâye, Kāmûsü’l-muhît"
+    assert _izafet("mânâ-yı Arabî, HABER-İ VÂHİD, hüsn-ü zan") == f"mânâ-{K}yı Arabî, HABER-{K}İ VÂHİD, hüsn-{K}ü zan"
+    for ayri in ("el-İhkâm", "fi'l-usûl", "Ebû Bekir el-Cessâs", "er-Risâle", "1-i", f"haber-{K}i vâhid"):  # belirleme takısı, sayı
+        assert _izafet(ayri) == ayri.replace("'", "’")
+
+
+def test_dizilince_tamlama_eki_satir_basinda_kalmaz():
+    def acikta(satirlar):
+        return sum(bool(re.search(r"\w-$", s) and re.match(r"y?[iıuü]\b", sonraki)) for s, sonraki in zip(satirlar, satirlar[1:]))
+
+    assert acikta(_satirlar(AR, _izafet(IZAFET, bagla=False))) > 0  # kural olmasa ayrılırdı
+    assert acikta(_satirlar(AR, _izafet(IZAFET))) == 0
