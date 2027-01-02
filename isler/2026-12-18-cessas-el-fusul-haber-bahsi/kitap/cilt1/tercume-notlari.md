@@ -374,7 +374,7 @@ Kural: Şâmile basılı neşirden ayrılıyorsa Arapça baskıya göre düzelti
 | III, 105 | "وَإِنَّمَا كَأَنْ يَكُونَ" | "وإنما كان يكون" | "delâlet ederdi" (okuma136) |
 | III, 106 | "إنْ تَأْتِنِي بِمَنْ يَشْهَدُ" | "أن تأتني بمن يشهد" | "bana getir" (okuma139) |
 
-III, 96'da baskı "دليل على لزوم", Şâmile "دَلِيلًا عَلَى لُزُومِ" yazar; III, 103'te baskı "فحكم لها السدس", Şâmile "فَحَكَمَ لَهَا بِالسُّدُسِ" yazar. İkisinde de Şâmile'deki dil kuralına uygun olduğu için bırakıldı.
+III, 96'da baskı "دليل على لزوم", Şâmile "دَلِيلًا عَلَى لُزُومِ" yazar; III, 103'te baskı "فحكم لها السدس", Şâmile "فَحَكَمَ لَهَا بِالسُّدُسِ" yazar. İkisinde de Şâmile'deki dil kuralına uygun olduğu için bırakıldı. III, 107'de baskı "محمد (ابن) مسلمة" ve "أمرأ", Şâmile "مُحَمَّدُ (بْنُ) مَسْلَمَةَ" ve "امْرَأً" yazar; ikisi de yazım farkıdır, Şâmile'deki bırakıldı. Aynı sayfadaki "ذكر الله" ise baskıya göre düzeltildi (Şâmile "أُذَكِّرْ اللَّهَ"); gerekçesi § "III, 107 (blok 40)"da.
 
 Noktalama ve paragraf (2026-12-29): Şâmile bazı sayfaların sonundaki noktayı düşürmüştür; blok kuran betik bu yüzden sonraki sayfanın ilk paragrafını öncekine eklemişti. Sonunda noktalama olmayan 53 sayfa geçişinin metnine bakıldı, cümlenin yarıda kalmadığı sekizi baskı görüntüsünden kontrol edildi. Altısı (III, 75/76, 78/79, 80/81, 82/83, 85/86, 91/92) baskıya göre iki dilde de ayrı paragraf yapıldı, III, 102 ve 107'nin sonuna nokta kondu. III, 77/78 baskıda yeni paragraftır; âyet listesi tek cümle olarak sürdüğü için bitişik bırakıldı. Betik artık birleştirdiği her yeri ekrana yazar.
 
@@ -390,7 +390,8 @@ Paragraf başları (2026-12-30): Arapçanın paragraf başları, baskının maki
 - **III, 103–105 (blok 37):** baskı "ولم يقبل خبر فاطمة"den yeni paragraf açar, "ولم يقبل علي بن أبي طالب"ı bitişik yazar; ikisi de iki dilde baskıya göre yapıldı. Noktalamada beş yer baskıdan alındı: "الأشجعي،", "الأشجعية، (و) ذكر", "ردوها لأنها" (Şâmile'de noktalı virgül), "وأن عمر" (Şâmile'de fazladan «), "وسلم، فقال … لعمر: «اقرأ". Baskının "أئتني" yazımı Şâmile'deki gibi "ائْتِنِي" kaldı.
 - **III, 105–106 (blok 38):** baskı "ونحن نبين مع ذلك وجه كل خبر"den yeni paragraf açar, "ويدل على أنها لو تعرت"i bitişik yazar; ikisi de iki dilde baskıya göre yapıldı. "أن يكون لأنها"da Şâmile'nin noktalı virgülü baskıda yoktur, kaldırıldı.
 - **III, 106–107 (blok 39):** baskı "إما: لعلة لم يعرفها"yı ayrı satırdan başlatır; cümle sürdüğü için bitişik bırakıldı (III, 77/78 ve III, 95'teki gibi). "فقال بلال" ve "فقد قضى أبو بكر" baskıda bitişiktir, Şâmile'nin açtığı iki paragraf birleştirildi. Blok iki dilde ikişer paragraftır.
-- **Sıradaki bloklar:** baskı III, 107'de "وفي بعض الأخبار لو لم نسمع" ve "فإن كان الصحيح خبر حمل" ile yeni paragraf açar; "وأما رد عمر لخبر المغيرة في الجد" ile "على (أن) ما روي"den önce de yeni paragraf vardır. III, 109 "فإن من أصلنا" baskıda bitişiktir.
+- **III, 107 (blok 40):** baskı "وفي بعض الأخبار لو لم نسمع" ve "فإن كان الصحيح خبر حمل" ile yeni paragraf açar, Şâmile ikisini de bitişik yazmıştı; iki dilde de baskıya göre ayrıldı. Blok beşer paragraftır. Baskıda açılış tırnağı "أنه قال"dan sonradır, Şâmile onu "عمر"den önce koymuştu; baskıdaki yerine alındı.
+- **Sıradaki bloklar:** III, 109 "فإن من أصلنا" baskıda bitişiktir.
 - **2. cilt:** Makine, baskının ayrı açtığı 43 paragraf başı adayı gösteriyor; görüntüden bakılmadı, bloklar kurulurken bakılacak.
 
 Tırnak (2026-12-29): Baskı Arapça metinde « » kullanır, Şâmile bunların bir kısmını düz tırnağa çevirmiştir. III, 84 ve 86'da (blok 21, 22), sıradaki bloklar için de III, 103, 107 ve 108'de baskıdaki işaretler kondu. III, 84'te baskı ikinci sözün ("وأن الملائكة غسلت حنظلة") açılış işaretini düşürmüştür, tamamlandı. 2. ciltin Arapçasında aynı kusur 55 satırdadır; bloklar kurulurken baskıya bakılarak düzeltilir.
@@ -970,6 +971,60 @@ Baskının 106. sayfası ile 107. sayfasının başı, sayfa altı notlarıyla b
 | İki türlü anlaşılan sözler | "böyle kalkar", "ondan başka görüş", "onun kızın annesine", "annesine hükmeder", "İkisini de", "Yalnız III, 68'deki" açıklaştırıldı; "töhmet" yerine "kuşku" denildi; "tek başına" (وحده) vurgusu geri kondu. |
 | Alınmayan öneriler | "III, 117–118" yerine "III, 117" (söz ilk sayfadadır, aralık listenin tamamını gösterir); "بخبر مثله"nin tamlama okunuşu (yukarıdaki tablo). |
 
+### III, 107 (blok 40)
+
+Baskının 107. sayfası, sayfa altı notlarıyla birlikte görüntüden okundu. Cessâs burada Ömer'in iki olayını açıklar. İlkinde haber herkesi ilgilendiren bir iş hakkındadır, tek kişiden gelmesi yadırganmıştır. İkincisinde haber önce sabit sayılıp Ebû Bekir'in olayı gibi açıklanır, sonra sabit olmadığı söylenir.
+
+| Yer | Neşir | Karar |
+|---|---|---|
+| III, 107 | "فإن وجهه" | "bunun açıklaması (vech)". 38. blokta "وجه كل خبر" "her birinin nasıl anlaşılacağı (vech)" diye çevrilmişti; burada tek bir olayın sebebi söylendiği için "açıklaması" dendi, terim ikisinde de ayraçta. |
+| III, 107 | "أن ذلك مما بالناس إلى معرفته حاجة عامة" | "[İzin isteme], … insanların bilmeye genel ihtiyaç duyduğu şeylerdendir". "ذلك" izin istemenin hükmüdür. "حاجة عامة" III, 66'da da "genel ihtiyaç" diye çevrildi. |
+| III, 107 | "لعموم البلوى به" | "herkesin karşılaştığı bir iş olduğu için (umûmü'l-belvâ)". Tarif Isfahânî'den: "فيما يحتاج إليه عموم الناس من غير أن يكون مخصوصا بواحد دون آخر" (*Beyânü'l-Muhtasar*, I, 746 [8156/730]); müellifin gerekçesi III, 113–115'te. |
+| III, 107 | "على نحو ما ذكرنا في رواية الهلال" | "رؤية" diye okundu: "hilâlin görülmesi" (okuma141). Baskıda da "رواية"dir (görüntüden). Müellifin gönderdiği yer III, 102'dir ve orada "وكما نقول في رؤية الهلال" der [676/728]; III, 82 ile 148'de ve *Ahkâm*, I, 253'te de "رؤية الهلال" vardır [23579/251]. Üç eserinde "رواية الهلال" arandı, yalnız burada çıktı. "Hilâl rivayeti" demek, okura kabul edilen bedevî haberini (III, 82) düşündürürdü. |
+| III, 107 | "وخبر من أخبر عن فتنة وقعت في الجامع، أو في عرفات … فلا يخبر أحد بمثل خبره" | "zikrettiğimiz" sözü bu örneği de kapsar. Arafat örneği III, 37'de geçer ("ورأيت الناس تفانوا بالقتل يوم عرفة بعرفات … ثم لا يخبر أحد ممن جاء من مكة بمثل خبره" [676/669]); camideki kargaşa 1. ciltte yalnız burada anılır, asıl anlatımı III, 115'tedir [676/738] ("لم يجز قبول خبره دون نقل الكافة"). "فلا يخبر أحد" örneğin parçasıdır, bu yüzden "haber vermeyince" diye bağlandı; III, 37'de de "haber vermiyorsa" denmişti. |
+| III, 107 | "لخبر المغيرة في الجد" | "الجنين" diye okundu (okuma142). Ömer'in Muğîre'den şahit istediği olay cenin diyetidir (Müslim, no. 1683 [1727/4337]); hemen ardından "خبر حكم الجنين" gelir. III, 103'teki "الحبس" (okuma132) ile aynı olaydır. Orası da bizim okuyuşumuz olduğu için dipnotta kesin söylenmedi. |
+| III, 107 | "محمد (ابن) مسلمة" | Baskı "(ابن)", Şâmile "(بْنُ)" yazar. İki ad arasında elif yazılmaz; Şâmile'nin biçimi bırakıldı. Kelime muhakkikin ekidir (dn. 1). |
+| III, 107 | "على (أن) ما روي" | "(أن)" muhakkikin ekidir (dn. 2); cümlede düşme olabileceğini o da söyler. Türkçede cümle iki köşeli ekle tamamlandı: "[Muğîre'nin] … getirmesi [istendiği] yolunda" (okuma143). |
+| III, 107 | "محمد بن مسلمة" | Asıl nüshada "سملة" yazılıdır (dn. 3); anlamı etkilemez, dipnota alınmadı. |
+| III, 107 | "ولا كان موجودا في ذلك الوقت" | "o vakit dünyada da yoktu". Urve Osman'ın halifeliğinin başlarında doğdu: "ومولده في أوائل خلافة عثمان" (İbn Hacer, *Takrîbü't-Tehzîb*, s. 389, no. 4561 [8609/315]). Vefatı aynı yerde "سنة أربع وتسعين على الصحيح" → (ö. 94/713). |
+| III, 107 | "ذكر الله أمرأ سمع" | Baskı böyledir; Şâmile "أُذَكِّرْ اللَّهَ امْرَأً" yazar. Fiilin şahsı değiştiği için soldaki metne baskıdaki "ذكر" kondu; baskı harekesizdir, kelime harekesiz bırakıldı. Tercüme "أُذَكِّرُ" okuyuşuna göredir (okuma144): Hadisin açılan bütün kaynaklarında "أُذَكِّرُ اللهَ امرأً" vardır (*er-Risâle*, s. 427 [8180/513]; Beyhakî, no. 16490 [148486/9336]). "أمرأ"daki hemze yalnız yazım yanlışıdır, "امْرَأً" kaldı. |
+| III, 107 | "كنت بين جارتين لي" | "İki hanımım (câre) vardı". Tarifi bu hadis üzerinden *Tâcü'l-arûs* verir: "أي امرأتين ضرتين" (X, 488 [7030/5408]). Cessâs da kadının kocasına yakınlığından ötürü "câre" diye anıldığını söyler: "فسميت جارة، لقربها منه ببدنها" (*Şerh*, III, 347 [16546/1464]); aynı sayfadaki "يعني امرأتين" sözü ise onun değil, cevap verdiği muhatabındır. |
+| III, 107 | "بمسطح" | "çadır direğiyle (mistah)": Ebû Ubeyd'den "عود من أعواد الخباء" (Ebû Dâvûd, no. 4572 [1726/6277]). Aynı yerde Nadr b. Şümeyl "الصوبج" der (yufka açılan oklava). Müellif olayı *Şerh*, III, 347'de ve *Ahkâm*, III, 201'de "بعمود فسطاط" diye anar, çadır direği buna uyar. |
+| III, 107 | "بغرة" | "gurre [bir köle ya da bir câriye]": "بغرة: عبد أو أمة" (Müslim, no. 1683 [1727/4337]). |
+| III, 107 | "كدنا أن نقضي في مثل هذا برأينا"; "لو لم نسمع هذا لقضينا فيه بغير هذا" | İki söz de Beyhakî'de metnimizdeki lafızla geçer (no. 16490 [148486/9336]). Birincinin kaynağı olarak olayı bütünüyle veren *er-Risâle*, s. 426–427 gösterildi. |
+| III, 107 | "عن قضية النبي عليه السلام في الخبر" | "الجنين" diye okundu (okuma145). Müellif aynı soruyu *Ahkâm*, III, 201'de "نشد الناس قضاء رسول الله … في الجنين" diye aktarır [23579/971]; Ebû Dâvûd'daki lafız da bu cümleye yakındır: "سأل عن قضية النبي صلى الله عليه وسلم في ذلك" (no. 4572 [1726/6277]). III, 97'deki "الخبر" için okuma128. |
+| III, 107 | "سؤال عن المغيرة من يشهد معه" | "Muğîre'ye … kimin şahitlik edeceğinin sorulduğu". "عن" kelimesi "عمر"in bozulmuş hâli olabilir ("سؤال عمر المغيرة"); anlam değişmez. |
+
+**Bağımsız denetim (2026-12-31, `opus-danisman`).** Atlanan söz yok. 8 bulgu: 1 hata (soldaki Arapçada), 3 düzeltme, 4 öneri. Dayanakları asıl sayfalarda açıldı, doğru çıktı; sekizi de işlendi, bir kısmının sözü değiştirildi.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| "أُذَكِّرْ اللَّهَ" (hata) | Baskıda "ذكر"dir; Şâmile'nin biçimi dipnotsuz duruyordu. III, 96 ve 103'teki istisna (anlam aynıysa Şâmile'nin yazımı kalır) burada işlemez, çünkü fiilin şahsı değişir. Metne "ذكر" kondu, okuma144 yazıldı. |
+| Hilâl cümlesi | "رواية" yerine "رؤية" okundu (okuma141). "Onun haberinin benzerini başka hiç kimse haber vermez" genel hüküm gibi okunuyordu, "haber vermeyince" oldu. |
+| Son paragraf | "ve bu, [Ömer'in] nezdinde" sözünde "bu", haberin önce oluşu sanılıyordu; "bu hüküm nezdinde" iki türlü okunuyordu; son cümlede "Muğîre'ye" fiilinden kopmuştu. Üçü de düzeltildi. |
+| "الجد" dipnotu (okuma142) | "Haber III, 103'te vardır" kesin söylenmişti, oysa oradaki "cenin" de bizim okuyuşumuzdur. "Bize göre" ile verildi, en güçlü delil (Müslim, no. 1683) eklendi. |
+| "الخبر" dipnotu (okuma145) | III, 97 ile III, 107'nin dipnotları birbirine dayanıyordu. Bunlardan bağımsız delil eklendi: *Ahkâm*, III, 201. |
+| İkinci paragraf | "ninenin mirası hakkında" sözü "araştırması"na bağlanıyordu; "Muğîre'nin ninenin mirası hakkındaki haberini araştırmasına dair" oldu. |
+| İlk paragraf | Art arda gelen "bu"lar ayrı şeyleri gösteriyordu; ilki "[İzin isteme]" oldu. "Bütün insanların bilmeye ihtiyaç duyduğu" önerisi alınmadı, "genel ihtiyaç" III, 66 ile aynı kaldı. |
+| Dördüncü paragraf | "onun hakkında" → "bu konuda"; zamirin dönebileceği bir söz paragrafta yoktu. |
+
+Kendi yeniden okumamızda ayrıca üç yer düzeldi: üçüncü paragrafın ilk cümlesi, Buhârî ile Müslim kaynağının yeri ("Bunu ancak Urve … rivayet eder" sözünün ardı) ve son paragraftaki "[Ömer'in] Muğîre'ye".
+
+**İkinci bakış (aynı danışman).** Değişen cümlelerde Arapçaya aykırı ya da iki türlü anlaşılan yer bulunmadı; alınmayan önerilerdeki kararlar yerinde görüldü. Dört küçük düzeltme işlendi: okuma142 ile okuma132'de olayın başına "Rivayette" kondu (metin bu rivayeti sahih saymıyor, dipnot kesinleşmiş gibi göstermesin); okuma142'de "فِي الْحَبْسِ" sözüne Türkçe karşılığı eklendi; okuma144'te dayanak rivayetin kaynaklarına verildi (Şâmile kelimeyi "أُذَكِّرْ" diye sükûnla yazar); bu notlardaki "genel ihtiyaç" örneğinin yeri III, 66 olarak düzeltildi. Danışman bu bakışta baskının görüntülerini yeniden açmadı. III, 97'nin dördüncü notu bizce görüntüden yeniden okundu, doğrudur: "في الأصل زيادة «وفي الخبر وغيرهما»".
+
+#### İzah için kayıt (blok 40)
+
+| Konu | Kaynak ve söz |
+|---|---|
+| İzin isteme: Ömer'in kendi gerekçesi | Tahâvî, *Şerhu Müşkili'l-âsâr*, XV, 311–317 [22547/6295–6299]; Gazâlî, s. 122–123 [5459/120–121] ("إني لم أتهمك"); Basrî, II, 138–139 [6319/557–558] ("ما اتهمتك ولكني خفت أن يتقول الناس"); Şâfiî, *er-Risâle*, s. 432–435 [8180/518–521]. Müslim 2153 [1727/5559–5563], 2154 [5564–5565]; Buhârî 6245 [1681/9351]. 22., 37. ve 38. izahlarda işlenen kısım tekrarlanmaz. |
+| Umûm-ı belvâ | Müellifin gerekçesi: III, 113–117 [676/736–740]; olay hakkında Îsâ b. Ebân: III, 117 [676/740]. Serahsî, *Usûl*, I, 332 [6301/324] ("لأنه أخبر بما تعم به البلوى"). İkinci râvi bu illeti gidermez (III, 117 "خبر الاثنين والواحد سواء"); o hâlde Ömer iki kişiyle niçin yetindi? III, 117–118'deki cevap: Haber Ensâr'dan yaygın olarak geldi ("إن عمر لم يقتصر على خبر أبي سعيد"). Kuralın sınırı: *Ahkâm*, I, 251 ("ما كان من أحكام الشريعة بالناس حاجة إلى معرفته") ve I, 253 [23579/249, 251]: Kural, herkesin farz olarak yükümlü olduğu işler içindir ("فيما يلزم الكافة ويكونون متعبدين فيه بفرض"); ezan, kamet ve bayram tekbiri gibi serbest bırakılan işlerde âhâd haber gelebilir. Aynı sayfaların hilâl kısmı 35. izahta kullanıldı. 14. izahta anlatılanlar tekrarlanmaz. |
+| Urve itirazına karşılık | Buhârî, no. 6908 (tekrar) [1681/10315]: Urve "Muğîre'den işitti"; Müslim, no. 1683: Urve, Misver b. Mahreme'den nakleder. Cessâs'ın "وإنما يرويه عروة … ولا كان موجودا" itirazı bu iki yolla karşılaştırılır. |
+| Tercih edilen haberin isnadı | *er-Risâle*, s. 426–427'deki isnadda Tâvûs, Ömer'e yetişmemiştir (A. M. Şâkir'in notu, aynı sayfa). Kesintisiz yol İbn Abbâs üzerindendir (Ebû Dâvûd, no. 4572 [1726/6277]); orada "وأن تقتل" fazlalığı vardır. |
+| Müellifin öteki yerleri | *Ahkâm*, III, 201–202 [23579/971–972]: kısas bakımından Hamel rivayetleri "متضادا" ve düşmüştür, Muğîre ile Ebû Hüreyre'nin haberi kalır; *Şerh*, V, 420–421 [16546/2442–2443]: iki haberi uzlaştırır; *el-Fusûl*, III, 346 [676/909]: Ömer'in cenin hakkında içtihada izin vermesi. Oradaki mesele kısas, buradaki ikinci şahit istemesidir; fark açıkça söylenir. |
+| III, 86 ile fark | Îsâ b. Ebân'ın listesinde Ömer'in Hamel ile Muğîre'nin haberini kabul ettiği söylenir (III, 86 [676/712]); burada Muğîre'den şahit istediği rivayet reddedilir. |
+| Usulcüler | Hatîb, *el-Fakīh ve'l-mütefakkih*, I, 355–357 [13048/431]; Safiyyüddin el-Hindî, VII, 2965 [16562/2730]; Üsmendî, s. 443–444 [133362/437–438]. |
+| "Muztarib" | İbnü's-Salâh, *Ulûmü'l-hadîs*, s. 93–94 [22870/90–91]: iki rivayet denk değilse muztarib denmez ("إذا تساوت الروايتان"). Cessâs'ın kullanımı bu tariften geniş mi, izahta sorulur. |
+
 ### Mukabele: alıntıların sayfalarıyla karşılaştırılması (2026-12-30)
 
 Ana daldan gelen `kitap.py mukabele` komutu defterdeki her Arapça alıntıyı, bağlantısındaki Şâmile sayfasıyla harf harf karşılaştırır. İlk çalıştırmada 508 kaydın 464'ü sayfasında aynen vardı, 2'si uymuyordu, 42'si bakılacaktı. 44'ünün de sayfası okundu ve kitaptaki cümleyle karşılaştırıldı. Son çalıştırmada 511 kaydın hepsi uyuyor (10 kaydın farkı defterde `denetim` ya da `dizgi_hatasi` ile açıklanmıştır).
@@ -1006,7 +1061,7 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 
 | Blok | Kaynak | Ne için |
 |---|---|---|
-| 40 | Basılı neşir, III, 107, dipnotlar (2026-12-29'da görüntüden okundu) | "(ابن)" ve "(أن)" asıl nüshada yoktur, muhakkik eklemiştir (dn. 1–2); muhakkike göre Cessâs cenin haberini daha önce muhatabın ağzından anmamıştır (dn. 2); asılda "سملة" (dn. 3); Hamel b. Mâlik rivayetlerinin karışıklığı için *Ahkâmü'l-Kur'ân*, II, 279 (dn. 4). Metinde baskı "ذكر الله أمرأ" yazar, Şâmile "أُذَكِّرْ اللَّهَ امْرَأً" yapmıştır; "في الخبر" baskıda da böyledir |
+| 40 | Bu dosya, § "III, 107 (blok 40)", "İzah için kayıt" | Umûm-ı belvâ, Ömer'in şahit istemesi, cenin haberinin iki rivayeti ve müellifin öteki yerleri |
 | 41 | Basılı neşir, III, 108, dipnotlar (2026-12-29'da görüntüden okundu) | Hammâd b. Seleme (ö. 167); asılda "حماد بن سلمان" yazılıdır, "ابن أبي سليمان" muhakkikin düzeltmesidir (dn. 3); İbrâhîm en-Nehaî, Ömer'in vefatından iki yıl sonra doğmuştur, rivayeti mürseldir (dn. 4, *Tuhfetü'l-ahvezî*, IV, 353'ten) |
 | 40 | Ebü'l-Hüseyin el-Basrî, *el-Mu'temed*, II, 138–139 [6319/557–558] | Cübbâî'nin delilleri (Zülyedeyn; Ebû Bekir, Muğîre ve Muhammed b. Mesleme; Ömer ve Ebû Mûsâ) ve sahâbe uygulamasıyla cevap |
 | 40 | Kelvezânî, *et-Temhîd*, III, 76–77 [14103/860–861]; Şîrâzî, *et-Tebsıra*, s. 312–313 [25787/296–297] | Zülyedeyn, nine ve izin isteme delillerine cevap |

@@ -3978,7 +3978,7 @@ Cevap başlıyor: Muhatabın, tek kişinin haberine karşı dayandığı bu habe
 :::
 :::
 
-[^okuma132]: Neşirde "فِي الْحَبْسِ" (hapis hakkında) yazılıdır. *Bize göre* kelime "الْجَنِينِ" (cenin) olmalıdır: Ömer'in Muğîre'den şahit istediği olay cenin diyetidir [Müslim, no. 1683]. Cessâs cevabında bu olayı "خَبَرِ حُكْمِ الْجَنِينِ" (ceninin hükmüne dair haber) diye anar; neşirde onun hemen öncesinde "فِي الْجَدِّ" (dede hakkında) yazılıdır (III, 107). Tercüme "cenin" okumasına göre yapıldı.
+[^okuma132]: Neşirde "فِي الْحَبْسِ" (hapis hakkında) yazılıdır. *Bize göre* kelime "الْجَنِينِ" (cenin) olmalıdır: Rivayette Ömer'in Muğîre'den şahit istediği olay cenin diyetidir [Müslim, no. 1683]. Cessâs cevabında bu olayı "خَبَرِ حُكْمِ الْجَنِينِ" (ceninin hükmüne dair haber) diye anar; neşirde onun hemen öncesinde "فِي الْجَدِّ" (dede hakkında) yazılıdır (III, 107). Tercüme "cenin" okumasına göre yapıldı.
 
 [^sadakat]: Müslim'in rivayetinde söz "bilmiyoruz, belki bellemiş ya da unutmuştur" diye geçer. "Doğru mu söyledi, yalan mı söyledi" lafzı hadisin Müslim (no. 1480), Ebû Dâvûd (no. 2291) ve Tirmizî'deki (no. 1180) rivayetlerinde yoktur; Ebû Hanîfe'nin *Müsned*'inin talâk bölümünde (no. 10) vardır.
 
@@ -4208,11 +4208,11 @@ Sahih olan, Ömer'in kabul edip amel ettiği Hamel b. Mâlik haberi ise, [Ömer'
 
 [^okuma141]: Neşirde "رِوَايَةِ" (rivayet) yazılıdır (III, 107). *Bize göre* "رُؤْيَةِ" (görülme) olmalıdır: Cessâs'ın gönderdiği yerde "وَكَمَا نَقُولُ فِي رُؤْيَةِ الْهِلَالِ" (hilâlin görülmesi hakkında da böyle deriz) denir (III, 102).
 
-[^okuma142]: Neşirde "فِي الْجَدِّ" (dede hakkında) yazılıdır (III, 107). *Bize göre* "الْجَنِينِ" (cenin) olmalıdır: Ömer'in Muğîre'den şahit istediği olay cenin diyetidir [Müslim, no. 1683]; Cessâs da hemen ardından onu "خَبَرِ حُكْمِ الْجَنِينِ" (ceninin hükmüne dair haber) diye anar. Muhakkike göre bu haber daha önce muhatabın ağzından aktarılmamıştır (III, 107, dn. 2); *bize göre* III, 103'te "الْحَبْسِ" diye yazılan haber budur.
+[^okuma142]: Neşirde "فِي الْجَدِّ" (dede hakkında) yazılıdır (III, 107). *Bize göre* "الْجَنِينِ" (cenin) olmalıdır: Rivayette Ömer'in Muğîre'den şahit istediği olay cenin diyetidir [Müslim, no. 1683]; Cessâs da hemen ardından onu "خَبَرِ حُكْمِ الْجَنِينِ" (ceninin hükmüne dair haber) diye anar. Muhakkike göre bu haber daha önce muhatabın ağzından aktarılmamıştır (III, 107, dn. 2); *bize göre* III, 103'te "فِي الْحَبْسِ" (hapis hakkında) diye geçen haber budur.
 
 [^okuma143]: "(بْنُ)" ile "(أَنَّ)" asıl nüshada yoktur, muhakkik eklemiştir. İkincisinin, cümlede düşmüş olabilecek yeri bağladığını söyler (III, 107, dn. 1–2).
 
-[^okuma144]: Neşirde "ذكر" yazılıdır (III, 107). *Bize göre* "أُذَكِّرُ" (hatırlatırım) olmalıdır: Şâmile nüshasında ve rivayetin kaynaklarında böyledir [Şâfiî, *er-Risâle*, s. 426–427; Beyhakî, *es-Sünenü'l-kübrâ*, no. 16490].
+[^okuma144]: Neşirde "ذكر" yazılıdır (III, 107). *Bize göre* "أُذَكِّرُ" (hatırlatırım) olmalıdır: Rivayetin kaynaklarında böyledir [Şâfiî, *er-Risâle*, s. 426–427; Beyhakî, *es-Sünenü'l-kübrâ*, no. 16490]; Şâmile nüshası da kelimeyi baştaki hemzeyle yazar.
 
 [^okuma145]: Neşirde "فِي الْخَبَرِ" (haberde) yazılıdır (III, 107). *Bize göre* kelime "الْجَنِينِ" (cenin) olmalıdır: Ömer'in insanlara sorduğu şey ceninin hükmüdür. Cessâs aynı soruyu "قَضَاءَ رَسُولِ اللَّهِ … فِي الْجَنِينِ" (Resûlullah'ın {sav} cenin hakkındaki hükmü) diye aktarır (Cessâs, *Ahkâmü'l-Kur'ân*, III, 201). Asıl nüshada III, 97'de de cenin kelimesi beklenen yerde "الخبر" yazılıdır (III, 97, dn. 4).
 
