@@ -391,7 +391,8 @@ Paragraf başları (2026-12-30): Arapçanın paragraf başları, baskının maki
 - **III, 105–106 (blok 38):** baskı "ونحن نبين مع ذلك وجه كل خبر"den yeni paragraf açar, "ويدل على أنها لو تعرت"i bitişik yazar; ikisi de iki dilde baskıya göre yapıldı. "أن يكون لأنها"da Şâmile'nin noktalı virgülü baskıda yoktur, kaldırıldı.
 - **III, 106–107 (blok 39):** baskı "إما: لعلة لم يعرفها"yı ayrı satırdan başlatır; cümle sürdüğü için bitişik bırakıldı (III, 77/78 ve III, 95'teki gibi). "فقال بلال" ve "فقد قضى أبو بكر" baskıda bitişiktir, Şâmile'nin açtığı iki paragraf birleştirildi. Blok iki dilde ikişer paragraftır.
 - **III, 107 (blok 40):** baskı "وفي بعض الأخبار لو لم نسمع" ve "فإن كان الصحيح خبر حمل" ile yeni paragraf açar, Şâmile ikisini de bitişik yazmıştı; iki dilde de baskıya göre ayrıldı. Blok beşer paragraftır. Baskıda açılış tırnağı "أنه قال"dan sonradır, Şâmile onu "عمر"den önce koymuştu; baskıdaki yerine alındı.
-- **Sıradaki bloklar:** III, 109 "فإن من أصلنا" baskıda bitişiktir.
+- **III, 108 (blok 41):** baskı ile Şâmile'nin paragraf başları aynıdır, blok beşer paragraftır.
+- **Sıradaki bloklar:** III, 109 "فإن من أصلنا" baskıda bitişiktir; III, 109'da baskı "لأنه اتهم لكثرة وهمهم", Şâmile "اتهمهم" yazar (42. blokta ele alınır).
 - **2. cilt:** Makine, baskının ayrı açtığı 43 paragraf başı adayı gösteriyor; görüntüden bakılmadı, bloklar kurulurken bakılacak.
 
 Tırnak (2026-12-29): Baskı Arapça metinde « » kullanır, Şâmile bunların bir kısmını düz tırnağa çevirmiştir. III, 84 ve 86'da (blok 21, 22), sıradaki bloklar için de III, 103, 107 ve 108'de baskıdaki işaretler kondu. III, 84'te baskı ikinci sözün ("وأن الملائكة غسلت حنظلة") açılış işaretini düşürmüştür, tamamlandı. 2. ciltin Arapçasında aynı kusur 55 satırdadır; bloklar kurulurken baskıya bakılarak düzeltilir.
@@ -1069,6 +1070,58 @@ Kendi yeniden okumamızda ayrıca üç yer düzeldi: üçüncü paragrafın ilk 
 | Hatîb | "Haber karşısında görüşü bırakmada" eki ilk rapordaki öneriden gelmişti, Hatîb'in sözü değildir; "bu sözde icmâ" yapıldı. |
 | Zamir ve işaret | "İbn Abbâs yolunun kimi râvileri"; umûmü'l-belvâ şartına karşı kullanılabileceği yorumuna *Bize göre* kondu. Son okumada dört yerde daha özne açık yazıldı. |
 
+### III, 108 (blok 41)
+
+Baskının 108. sayfası, sayfa altı notlarıyla birlikte görüntüden okundu. Cessâs muhatabın Fâtıma bt. Kays örneğine cevap verir: Ömer haberi tek kişiden geldiği için değil, Kitab'a (ve bir rivayete göre Peygamber'den kendi işittiğine) aykırı düştüğü için almamıştır. Sonunda muhatabın illetini kendisine çevirir: Yalan ihtimali illet olsaydı iki kişinin haberi de şahitlikler de düşerdi.
+
+| Yer | Neşir | Karar |
+|---|---|---|
+| III, 108 | "لأنه كان عنده خلاف الكتاب، في إبطاله السكنى" | "mesken hakkını (süknâ) iptal etmesiyle kendi nezdinde Kitab'a aykırı düştüğü için". Aykırılığın Ömer'in kanaati olduğu ("عنده") ve yalnız mesken hakkı yönünden söylendiği görünür kaldı. |
+| III, 108 | "وهو منصوص علينا في الكتاب" | "bize nasla bildirilmiştir". Baskı da böyledir. Müellifin üç eserinde yapılan aramada "منصوص علينا" yalnız burada çıktı; onun olağan sözü "منصوص عليه في الكتاب في قوله تعالى"dır (*Ahkâm*, III, 120 [23579/890]). Anlam değişmediği için dipnot yazılmadı. |
+| III, 108 | "أوهمت" | "yanılmıştı". *el-Muğrib*, II, 374 [1406/856]: "وهم في الحساب: غلط من باب لبس، وأوهم فيه: مثله"; *Lisânü'l-Arab*, XII, 644 [1687/6557]: "أوهم ووهم ووهم سواء". Aynı kelimenin "atlamak, düşürmek" (أسقط) anlamı buraya uymaz: Ömer Fâtıma'nın bir sözü atladığını değil, yanlış söylediğini düşünür (*Şerh*, V, 294'te "لعلها نسيت أو شبه لها"). |
+| III, 108 | "وسوغ الاجتهاد في رده" | "reddi hususunda içtihadı câiz görmüştür". Müellif aynı kalıbı III, 134'te kullanır: "أجاز رد رواية المجهول بقياس الأصول، وسوغ الاجتهاد في قبولها وردها". |
+| III, 108 | "بعث النبي … يقول" | "سمعت" diye okundu: "Peygamber'i şöyle derken işittim" (okuma146). Baskıda da "بعث"dir (görüntüden). Dayanaklar: *Ahkâm*, V, 357 [23579/1903] ve Tahâvî, *Şerhu Meâni'l-âsâr*, III, 68, no. 4524 [21108/3116–3117], ikisi de Hammâd b. Seleme – Hammâd b. Ebî Süleyman yoluyla "سمعت رسول الله … يقول"; *Şerh*, V, 295 [16546/2317] "وأخبر مع ذلك أنه سمع النبي"; Aynî, *Nuhabü'l-efkâr*, XI, 117 [13667/5461]; ve metnin kendi devamı, "وكذلك ما سمعه من النبي". Soldaki Arapça neşirdeki gibi kaldı. |
+| III, 108 | "حماد بن أبي سليمان" | Asılda "حماد بن سلمان" yazılıdır, düzeltme muhakkikindir (dn. 3). *Ahkâm*, V, 357 ve Aynî, XI, 116 ("وحماد الثاني هو ابن أبي سليمان") düzeltmeyi doğrular. Râvinin kimliğini belirlediği için dipnotla gösterildi (okuma147). |
+| III, 108 | Vefat yılları | Hammâd b. Seleme 167, Hammâd b. Ebî Süleyman "سنة عشرين أو قبلها" (*Takrîb*, s. 178, no. 1499–1500 [8609/104]); İbrâhîm en-Nehaî 96 (*Takrîb*, s. 95, no. 270 [8609/21]). Milâdî karşılıklar DİA'nın madde başlarındaki gibidir (167/784, 120/738, 96/714). |
+| III, 108 | "لا يعترض بها على الكتاب" | "Kitab'a karşı ileri sürülemez". "İtiraz edilemez" denseydi itirazın muhatabı Kitap sanılırdı. Aynı kalıp III, 166, 173 ve 207'de geçer. |
+| III, 108 | "لا يسع الشك فيه" | "onda şüpheye yer yoktur". Müellif I, 178'de "لا يسع الاجتهاد في مخالفة الإجماع" der [676/129]. |
+| III, 108 | "وكانت النفقة بمنزلة السكنى" | "mesken hakkıyla aynı hükümdeydi". Kitabın öteki yerlerinde "بمنزلة" "yerine geçer / yerindedir" diye çevrilir; burada o söz "hak yerli yerindeydi" diye anlaşılırdı. Müellif *Şerh*, V, 295'te "فالنفقة مثلها" der [16546/2317]. |
+| III, 108 | "لهذه العلة" | "bu illetten [kendisinin bunun aksini Peygamber'den {sav} işitmiş olmasından]". İllet "فإن صح هذا" şartına bağlandığı için ilk paragraftaki Kitab'a aykırılık değil, bu rivayetteki işitmedir; açıklama mütercimin ekidir. |
+| III, 108 | "لا ندع كتاب ربنا … في خبره" | Ömer'in sözü "في خبره"de biter: "لخبر من يجوز" "لا ندع"ya bağlıdır. "وما ورد به الكتاب" Cessâs'ın açıklamasıdır, ardından gelen "ما سمعه" da üçüncü şahıstır. Söz III, 104'tekinin mânayla naklidir; lafız farkı orada dipnotla açıklanmıştır. |
+| III, 108 | "على المخبر بانفراده" | "tek başına haber verenin". Müellif aynı fikri III, 46'da "جوزنا الكذب على كل واحد منهم، إذا انفرد بخبر" diye söyler [676/678]; cevap da "خبر الاثنين" ile gelir. "Bu ihtimal tek başına illet olsaydı" okuyuşu imkânsız değildir, zayıf bulundu; dipnot yazılmadı. |
+
+**Bağımsız denetim (2027-01-02, `opus-danisman`).** Arapçaya aykırı, atlanan ya da eklenen söz yok; soldaki Arapça baskıyla aynı. 11 bulgu: 1 hata (Türkçesi yanlış anlatan söz), 3 önemli düzeltme, 7 iyileştirme ve tercih; başlık için de bir öneri. Dayanakları kaynak sayfalarında açıldı, doğru çıktı; hepsi işlendi, bir kısmının sözü değiştirildi.
+
+| Yer | Bulgu ve karar |
+|---|---|
+| "mesken hakkını iptal ettiğine dair haberinde" (hata) | Okur hakkı Fâtıma'nın iptal ettiğini sanıyordu. "mesken hakkının iptaline dair haberinde" oldu. |
+| "nafaka da mesken hakkı yerindeydi" | "Hak yerli yerindeydi" diye anlaşılıyordu; "aynı hükümdeydi" oldu. |
+| "Peygamber'den işittiği de böyledir" | Özne düşmüştü; "[Ömer'in]" eklendi. |
+| Hammâd b. Ebî Süleyman | Muhakkikin isim düzeltmesi dipnotsuzdu; okuma147 yazıldı. |
+| "bu illetten dolayı" | Hangi illet olduğu anlaşılmıyordu; köşeli ekle açıklandı. |
+| "doğru da yalan da söyleyebilmesi, onu reddetmek için" | Güç yetirme ve kişiyi reddetme anlamı veriyordu; "mümkün olması, [haberinin] reddi için" oldu. |
+| "illetini … bilmemesi saymıştır"; "onu reddederken" | Ağırdı; "reddetmesine illet olarak … göstermiştir", "bu reddine illet gösterirken" oldu. |
+| "Onun mesken hakkı" | Kim olduğu belirsizdi; "[bâin talâkla boşanmış kadının]" eklendi. |
+| "ileri sürülemez; … de ileri sürülemez" | "ne … ne de … ileri sürülebilir" diye birleşti. |
+| Başlık | "Kitab'a Aykırılık" yerine "Kitab'a ve Sünnete Aykırılık": Metin ikisini de işler. |
+
+**İkinci bakış (aynı danışman).** Değişen cümlelerde Arapçaya aykırı ya da eksik yer bulunmadı, başlığa itiraz edilmedi. Üç küçük düzeltme işlendi: Son cümle ayraçsız okununca bozuluyordu, "[haberinin] reddi için illet olsaydı" oldu; "bu illetten" sözünün ekinde işitenin Fâtıma sanılmaması için "[kendisinin bunun aksini Peygamber'den {sav} işitmiş olmasından]" yazıldı; okuma147'de Cessâs'ın tefsirindeki ad açıkça verildi (sayfa düzeni için bu destek sonra dipnottan çıkarıldı, yukarıdaki tabloda duruyor). Danışman *Takrîb* ile *Tuhfetü'l-ahvezî*'yi açmadı; o iki yere biz baktık.
+
+**Sayfa düzeni.** İlk dizgide son paragraf tek başına ikinci açılıma taştı, iki sayfanın çoğu boş kaldı. İki dipnot kısaltıldı: okuma146'dan rivayetin tam lafzı ile "iki paragraf sonra" delili, okuma147'den *Ahkâm* desteği çıktı; gövdenin sözüne dokunulmadı. Dizgi aracı da düzeltildi: sayfaya kıl payı sığan blok artık önce bölünmeden dizilir. Blok iki sayfadır.
+
+#### İzah için kayıt (blok 41)
+
+| Konu | Kaynak ve söz |
+|---|---|
+| "سمعت رسول الله" rivayetinin isnadı | Nehaî Ömer'e yetişmemiştir. Beyhakî, *es-Sünenü'l-kübrâ*, Türkî neşri, XVI, 73 [148486/8984]: "حديث إبراهيم عن عمر منقطع" (sözü "لها السكنى والنفقة"dir, "سمعت" lafzı orada yok). Ebû Hâtim: "الحديث ليس بمتصل" (İbn Abdülhâdî, *Tenkīhu't-Tahkīk*, IV, 449 [10657/2343]). Mübârekfûrî, *Tuhfetü'l-ahvezî*, IV, 297 [21662/1925]: "سمعت" rivayeti için Ahmed'den "لا يصح ذلك عن عمر". |
+| **Uyarı: Nehaî'nin doğumu** | Muhakkikin Mübârekfûrî'den naklettiği "ومولده بعد موت عمر بسنتين" sözü (III, 108, dn. 4; aslında da böyledir, [21662/1925]) *Takrîb* ile uyuşmaz: 96'da elli yaş dolayında öldüyse ("وهو ابن خمسين أو نحوها", s. 95 [8609/21]) doğumu 46 dolayıdır, Ömer'in vefatından yirmi yılı aşkın sonra. İzaha yalnız "Ömer'e yetişmemiştir" yazılır. |
+| "وسنة نبينا" sözü | Ahmed ve Dârakutnî sabit saymaz: İbn Kayyim, *Tehzîb*, I, 577 [201/628]; Ebû Dâvûd'un Ahmed'e sorusu: İbn Abdülhâdî, aynı yer. Müslim rivayet etmiştir (no. 1480 [1727/3632]). Îsâ b. Ebân'a göre bu, sünnet üzerine kıyastır (*el-Fusûl*, III, 141–142 [676/761–762]); Cessâs'ın *Ahkâm*, V, 357'deki açıklaması ise Peygamber'den bir nas olduğudur. Fark gizlenmez. |
+| Kādî İsmâil'in yorumu | İbn Abdülber, *et-Temhîd*, XIX, 142 [1719/6393]: Kitap'ta olan yalnız mesken hakkıdır, nafaka gebe kadınlar içindir; "نحسب أن الحديث إنما هو … لقول امرأة لها السكنى". Cessâs'ın "nafaka aynı hükümdedir" sözüne karşıttır. |
+| Selefin itirazları | Âişe, İbnü'l-Müseyyeb, Ebû Seleme, Üsâme, Mervân: *Ahkâm*, V, 357–359 [23579/1903–1905]; Müslim, no. 1480 [1727/3632, 3638]; Buhârî, no. 5321–5322 [1681/7951]. |
+| Haberin Cessâs'a göre doğru yorumu | *Ahkâm*, V, 358–359; *Şerh*, V, 295–296 [16546/2317–2318]: Evden çıkma sebebi kendisindendir, nâşize hükmündedir. |
+| Son delil | "Tek kişinin yalan söyleyebilmesi illet olsaydı iki kişinin haberi ve bütün şahitlikler de düşerdi": *el-Fusûl*, III, 46 [676/678]; 38. izahta "ikinci râvi hangi illeti giderir" kısmıyla birleştirilmez, oradaki tekrarlanmaz. |
+| Ömer'in sözünün bilinen lafzı | "حفظت أو نسيت" (Müslim); "لعلها أوهمت" (*Ahkâm*, Tahâvî); "لعلها كذبت" (*Ahkâm*, V, 358; Tahâvî, no. 4521 [21108/3112]). 37. izahta lafız farkı anlatıldı, tekrarlanmaz. |
+
 ### Mukabele: alıntıların sayfalarıyla karşılaştırılması (2026-12-30)
 
 Ana daldan gelen `kitap.py mukabele` komutu defterdeki her Arapça alıntıyı, bağlantısındaki Şâmile sayfasıyla harf harf karşılaştırır. İlk çalıştırmada 508 kaydın 464'ü sayfasında aynen vardı, 2'si uymuyordu, 42'si bakılacaktı. 44'ünün de sayfası okundu ve kitaptaki cümleyle karşılaştırıldı. Son çalıştırmada 511 kaydın hepsi uyuyor (10 kaydın farkı defterde `denetim` ya da `dizgi_hatasi` ile açıklanmıştır).
@@ -1105,7 +1158,7 @@ Bu yerler önceki izahlar yazılırken görüldü; köşeli ayraçtaki sayı Ş�
 
 | Blok | Kaynak | Ne için |
 |---|---|---|
-| 41 | Basılı neşir, III, 108, dipnotlar (2026-12-29'da görüntüden okundu) | Hammâd b. Seleme (ö. 167); asılda "حماد بن سلمان" yazılıdır, "ابن أبي سليمان" muhakkikin düzeltmesidir (dn. 3); İbrâhîm en-Nehaî, Ömer'in vefatından iki yıl sonra doğmuştur, rivayeti mürseldir (dn. 4, *Tuhfetü'l-ahvezî*, IV, 353'ten) |
+| 41 | Basılı neşir, III, 108, dipnotlar (2026-12-29'da görüntüden okundu) | Hammâd b. Seleme (ö. 167); asılda "حماد بن سلمان" yazılıdır, "ابن أبي سليمان" muhakkikin düzeltmesidir (dn. 3); İbrâhîm en-Nehaî'nin Ömer'den rivayeti mürseldir (dn. 4, *Tuhfetü'l-ahvezî*, IV, 353'ten); oradaki "Ömer'in vefatından iki yıl sonra doğdu" sözü *Takrîb* ile uyuşmaz, bkz. § "III, 108 (blok 41)" |
 | 41 | Cessâs, *Ahkâmü'l-Kur'ân*, V, 355–359 [23579/1901–1905]; İbn Kayyim el-Cevziyye, *Tehzîbü Süneni Ebî Dâvûd*, I, 577 [201/628]; Müslim, no. 1480 [1727/3632] | Fâtıma'nın haberine Âişe, İbnü'l-Müseyyeb, Ebû Seleme, Üsâme ve Mervân'ın itirazları (Mervân: "لم نسمع هذا الحديث إلا من امرأة"); haberin Cessâs'a göre sahih bir yorumu; "وسنة نبينا" sözünün sübutu |
 | 41 | Cessâs, *Şerhu Muhtasari't-Tahâvî*, V, 295 [16546/2317] | Fâtıma'nın haberinin Cessâs'a göre yorumu: "خبرها … صحيح، وإنما أخطأت في معنى الخبر، وهو الذي أنكره عمر"; evden çıkarılmasının sebebi kendisinden doğmuştur, bu yüzden nâşize hükmündedir |
 | 42 | İbnü'l-Arabî, *el-Avâsım mine'l-kavâsım*, s. 286 [96180/284] | Hakem için şahit istenmesi (isnadsız) ve Osman'ın kendi bilgisiyle hükmettiği cevabı |
