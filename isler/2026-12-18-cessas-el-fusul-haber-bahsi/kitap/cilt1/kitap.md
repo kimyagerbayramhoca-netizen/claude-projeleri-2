@@ -2200,7 +2200,7 @@ Cessâs âyetlerden sonra sünnete geçer. Delilleri iki türdür: Peygamber'in 
 8. **İtiraz: Tevhid ve risâlet haberle bilinmez.** Cevap: Tevhide inanmak, davetten önce, delilleriyle gerekir. Peygamber'in {sav} daveti ve mûcizeleri ise hükümdarlara tevâtürle ulaşmıştı. Elçiler bundan sonra, mektuplardaki hükümler için gönderilmiştir.
 
 ### Kilit kavramlar
-- **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den aktardığı haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Cessâs, mezhebinin sahâbe ve tâbiîn mürsellerini kabul ettiğini söyler. Îsâ b. Ebân'ın "Mürsel bence müsnedden daha kuvvetlidir" sözünü de nakleder (Cessâs, *el-Fusûl fi'l-usûl*, III, 145–146).
+- **{lugat:Mürsel|kimden alındığı söylenmeden doğrudan Peygamber'den aktarılan haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Cessâs, mezhebinin sahâbe ve tâbiîn mürsellerini kabul ettiğini söyler. Îsâ b. Ebân'ın "Mürsel bence müsnedden daha kuvvetlidir" sözünü de nakleder (Cessâs, *el-Fusûl fi'l-usûl*, III, 145–146).
 - **{lugat:Kabulle karşılama|bir haberin ümmetçe benimsenip onunla amel edilmesi}:** Ümmetin bir haberi benimseyip onunla amel etmesidir. Cessâs'a göre insanlar haber-i vâhidi kabulle karşılayınca o, tevâtür gibi olur; Kur'ân'ın zâhiri onunla tahsis edilebilir (Cessâs, *el-Fusûl fi'l-usûl*, I, 183).
 - **{lugat:Nidâ|bir hükmün münâdî eliyle halka yüksek sesle duyurulması}:** Bir hükmün münâdî eliyle halka yüksek sesle duyurulmasıdır. Onu delil yapan, münâdînin tek kişi olmasıdır.
 
@@ -3190,7 +3190,7 @@ Aynı muhatap bu defa sünnetten getirilen bir delile itiraz eder. Peygamber {sa
 - **{lugat:Fâsık|büyük günah işleyen ya da küçük günahta ısrar eden kimse}:** Büyük günah işleyen ya da küçük günahta ısrar eden kimsedir. Edâ ile o da emrolunmuştur, ama haberi araştırılır (metin).
 - **{lugat:Tesebbüt|bir haberi kabulde acele etmeyip doğruluğunu araştırma}:** Bir haberi kabulde acele etmeyip doğruluğunu araştırmaktır. Metinde fâsığın hem haberi hem şahitliği için bu kelime kullanılır (metin).
 - **{lugat:Umûm|bir lafzın, anlamına giren her şeyi birden kapsaması}:** Bir lafzın, anlamına giren her şeyi birden kapsamasıdır. Hükmü de içine aldığı şeylerin hepsinde gerektirir (metin).
-- **{lugat:Tahsis|umûm bir lafzın kapsadığı şeylerin bir kısmını, bir delille hükmün dışında bırakma}:** Umûm bir lafzın kapsadığı şeylerin bir kısmını, bir delille hükmün dışında bırakmaktır. Burada fâsığın durumu buna benzetilir (metin).
+- **{lugat:Tahsis|umûm bir lafzın kapsadığı şeylerin bir kısmını bir delille hükümden çıkarma}:** Umûm bir lafzın kapsadığı şeylerin bir kısmını, bir delille hükmün dışında bırakmaktır. Burada fâsığın durumu buna benzetilir (metin).
 
 ### Emir ve kabul
 | Kim? | Emrolundu mu? | Sözü ne olur? |
@@ -4123,7 +4123,7 @@ Cessâs toplu cevabın ardından haberlere tek tek bakar. İlk sırada, Ebû Bek
 - **{lugat:Haberin zayıf düşmesi|haberin, işitende galip zan uyandıracak kuvvette olmaması}:** Buradaki anlamıyla, haberin işitende galip zan uyandıracak kuvvette olmamasıdır. Hadis ilmindeki "zayıf hadis" kastedilmez; metin "kendi nezdinde" der.
 - **{lugat:Reddi gerektiren illet|haberin ya da şahitliğin kabulüne engel olan durum}:** Haberin ya da şahitliğin kabulüne engel olan durumdur. Cessâs'a göre Muğîre'nin haberini Bilâl'inkinden ayıran budur (metin).
 - **{lugat:Hâkimin hükmü (kazâ)|hâkimin, önüne gelen davayı bağlayıcı bir kararla sonuçlandırması}:** Hâkimin, önüne gelen davayı bağlayıcı bir kararla sonuçlandırmasıdır. Ebû Bekir, daha önce verdiği bir hükmü Bilâl'in haberiyle bozmuştur (metin).
-- **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den aktardığı haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Bilâl olayının aşağıda anacağımız rivayeti böyledir.
+- **{lugat:Mürsel|kimden alındığı söylenmeden doğrudan Peygamber'den aktarılan haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Bilâl olayının aşağıda anacağımız rivayeti böyledir.
 
 ### İki haber yan yana
 | Bakılan yön | Muğîre'nin haberi | Bilâl'in haberi |
@@ -4206,6 +4206,74 @@ Bazı rivayetlerde ise [Ömer'in sözü şöyledir]: "Bunu işitmeseydik bu konu
 Sahih olan, Ömer'in kabul edip amel ettiği Hamel b. Mâlik haberi ise, [Ömer'in] Muğîre'ye bu hususta kendisiyle birlikte kimin şahitlik edeceğini sorduğunu bildiren haber sahih değildir. Muğîre ile Muhammed b. Mesleme'nin haberi Hamel b. Mâlik'in haberinden önce ise ve [Ömer'in] nezdinde sabit olmuşsa, [Ömer] bundan sonra insanlara Peygamber'in {sav} cenin hakkındaki hükmünü[^okuma145] nasıl sormuş olabilir? Hâlbuki bu hükmü daha önce işitmiş, hüküm onun nezdinde iki kişinin haberiyle sabit olmuştu. Bu da, Muğîre'ye kendisiyle birlikte kimin şahitlik edeceğinin sorulduğunu zikreden haberin bozuk olduğuna delâlet eder.
 :::
 
+::: izah Herkesi İlgilendiren Haber ve Cenin Haberinin İki Rivayeti
+
+### Ne yapıyor?
+Cessâs Ebû Bekir'den sonra Ömer'e geçer. Muhatap, Ömer'in izin isteme haberinde Ebû Mûsâ'dan, cenin haberinde Muğîre'den ikinci bir kişi istemesini iki kişi şartına delil saymıştı. Cessâs birincisini haberin konusuyla açıklar: Herkesi ilgilendiren bir işte haberin âhâd yoldan gelmesi yadırganır. İkincisine iki basamakta cevap verir: Rivayet sabitse, açıklaması Ebû Bekir hakkında söylenenlerden biridir. Ama ona göre bu rivayet tutarsızdır; meşhur olan, Ömer'in hükmü Hamel b. Mâlik'ten öğrenmesidir.
+
+### Akış
+1. **İzin isteme haberi:** Konusu herkesin karşılaştığı bir iştir; Ömer, haberin âhâd yoldan gelmesini yadırgar.
+2. **Kural:** Bu, âhâd haberlerin reddedilmesine sebep olan illetlerden biridir. Örnekleri, hilâlin görülmesi ve camide ya da Arafat'ta çıkan kargaşadır.
+3. **Cenin haberi, rivayet sabitse:** Açıklaması, Ebû Bekir'in nine haberini araştırması hakkında zikredilenlerden biridir.
+4. **Rivayete itiraz:** Muğîre'den şahit istendiğini ancak Urve b. ez-Zübeyr rivayet eder; o ise olayda bulunmamıştır, o vakit dünyada da yoktu.
+5. **Meşhur rivayet:** Ömer, cenin hakkında bir şey işiteni sorar; Hamel b. Mâlik gurre hükmünü bildirir. Ömer, az kalsın kendi görüşüyle hükmedeceğini söyler.
+6. **Seçim:** Sahih olan Hamel'in haberiyse, Muğîre'ye şahit sorulduğunu bildiren haber sahih değildir.
+7. **Sıra ihtimali:** Muğîre'nin haberi önce gelip iki kişiyle sabit olmuşsa, Ömer'in aynı hükmü sonradan insanlara sorması açıklanamaz. Bu da şahit sorulduğunu bildiren haberin bozuk olduğunu gösterir.
+
+### Kilit kavramlar
+- **{lugat:Umûmü'l-belvâ|bir işle belirli kimselerin değil, herkesin karşılaşması}:** Bir işle belirli kimselerin değil, herkesin karşılaşmasıdır. İnsanlar bu yüzden onun hükmünü bilmeye genel ihtiyaç duyar; izin isteme böyledir (metin).
+- **{lugat:Reddi gerektiren illet|haberin ya da şahitliğin kabulüne engel olan durum}:** Haberin ya da şahitliğin kabulüne engel olan durumdur. Cessâs burada birini adıyla anar: herkesi ilgilendiren bir haberin âhâd yoldan gelmesi (metin).
+- **{lugat:Tesebbüt|bir haberi kabulde acele etmeyip doğruluğunu araştırma}:** Bir haberi kabulde acele etmeyip doğruluğunu araştırmadır. Muğîre'den şahit istendiği sabitse Cessâs bunu Ebû Bekir'in tesebbütüne benzetir (metin).
+- **{lugat:Cenin diyeti|ana karnındaki çocuğun ölümüne sebep olununca ödenen bedel}:** Ana karnındaki çocuğun ölümüne sebep olununca ödenen bedeldir. Hamel'in haberinde bu bedel gurredir (metin).
+- **{lugat:Muztarib|râvilerin birbirine aykırı biçimlerde naklettiği haber}:** Râvilerin birbirine aykırı biçimlerde naklettiği haberdir (İbnü's-Salâh, *Ulûmü'l-hadîs*, s. 93–94). Tercümede "tutarsız" diye karşıladık.
+
+### Cenin haberinin iki rivayeti
+| Bakılan yön | Muğîre'den şahit istenen rivayet | Hamel'in konuştuğu rivayet |
+|---|---|---|
+| Ömer nasıl sorar? | Peygamber'in {sav} hükmünü işiten var mı diye insanlara [Buhârî, no. 6907] | Peygamber'den {sav} cenin hakkında bir şey işiten var mı diye (metin) |
+| Kim cevap verir? | Muğîre; sonra Muhammed b. Mesleme [Buhârî, no. 6908] | Hamel b. Mâlik |
+| Ömer ne der? | "Buna seninle birlikte şahitlik edecek birini getir" [Buhârî, no. 6908] | "Az kalsın böyle bir meselede kendi görüşümüzle hükmedecektik" (metin) |
+| Kim nakleder? | Urve; kimi yolda Muğîre'den, birinde Misver b. Mahrame'den | Tâvûs; kimi yolda İbn Abbâs'tan [Ebû Dâvûd, no. 4572] |
+| Cessâs'ın hükmü | Tutarsız (metin) | Meşhur (metin) |
+
+### Neden önemli?
+**Ömer neyi yadırgadı?** Başkasının evine izinsiz girmemek Kur'ân'ın emridir [Nûr 24/27]; Ebû Mûsâ'nın haberi buna bir sınır ekler: Üç kez izin isteyip de kendisine izin verilmeyen döner [Buhârî, no. 6245]. Cessâs *Ahkâmü'l-Kur'ân*'da Ömer'in neyi yadırgadığını açıkça söyler: İzin istemeye duyulan ihtiyaç genel iken, Ömer üç kez sınırını yalnız tek tek kişilerin nakletmesini yadırgamış, haberi ancak nezdinde yayılınca kabul etmiştir. Cessâs bunu, genel ihtiyaç duyulan konuda yalnız yaygın haberin kabul edileceğine dair bir asıl sayar (Cessâs, *Ahkâmü'l-Kur'ân*, V, 166). Îsâ b. Ebân'dan aktardığı açıklama da böyledir (Cessâs, *el-Fusûl fi'l-usûl*, III, 117–118). Cessâs *Ahkâmü'l-Kur'ân*'da bu aslı, herkese farz olan işlerle sınırlar; ezan ve kamet gibi, insanların serbest bırakıldığı işlerde âhâd haber gelebilir (Cessâs, *Ahkâmü'l-Kur'ân*, I, 253). Bir işin müstehap olduğunu bildiren haberi de bu ölçünün dışında tutar (Cessâs, *el-Fusûl fi'l-usûl*, III, 122). *Bize göre* üç kez sınırını bağlayıcı bir hüküm saymış olmalıdır; bunu açıkça söylemez.
+
+**Ömer'in kendi gerekçesi ne?** Cessâs'ın aynı yerde naklettiği rivayetlerde Ömer, isteğinin sebebini Ebû Mûsâ'ya kendisi söyler: Bir rivayette onu itham etmediğini, ama Resûlullah'tan {sav} hadis aktarmanın ağır bir iş olduğunu; başka bir rivayette insanların Resûlullah {sav} adına söz uydurmasından korktuğunu. Cessâs ise hemen ardından sebebi yalnız haberin konusuna bağlar (Cessâs, *Ahkâmü'l-Kur'ân*, V, 166). *Bize göre* iki sebep bir arada bulunabilir, ama aynı şey değildir: Ömer'in bu sözleri ihtiyatı anlatır, işin herkesi ilgilendirdiğinden söz etmez. Umûmü'l-belvâ açıklaması, haberin konusundan yapılan bir çıkarımdır. İkisi de iki kişilik bir sayı şartını göstermez.
+
+**İkinci kişi bu illeti nasıl giderdi?** İkinci bir râvinin bu illeti gidermediğini görmüştük; Ömer ise Ebû Saîd konuşunca haberi kabul etmiştir. Sonraki babda Cessâs, Îsâ b. Ebân'dan bu olayı aktarınca aynı itiraz sorulup cevaplanır; cevabın sahibi açık değildir. Cevaba göre Ömer yalnız Ebû Saîd'in sözüyle yetinmemiştir: Ebû Saîd hem kendisinden hem Ensâr'dan haber vermiş, Ömer de onu, Ensâr'ın bu haberin doğruluğunu bildiği hususunda tasdik etmiştir. Sanki Ensâr da birlikte şahitlik etmiş, haber yaygın ve mütevâtir haberlerden olmuştur (Cessâs, *el-Fusûl fi'l-usûl*, III, 117–118). İbn Hacer'e göre mütevâtir olmayan haber, râvisi birden çok olsa da haber-i vâhiddir; Ebû Saîd ve başkalarının şahitliği bunu değiştirmez, Ömer delili ihtiyaten istemiştir (İbn Hacer, *Fethu'l-bârî*, XIII, 322). *Bize göre* ayrılık, Ebû Saîd'in sözünün Ensâr'ın haberi yerine geçip geçmediğindedir.
+
+**Ömer'in bilmemesi şarta aykırı mı?** Bir rivayette Ömer sonunda şöyle der: "Peygamber'in {sav} bu emri bana gizli kalmış; çarşılardaki alışveriş beni oyalamış" [Buhârî, no. 7353]. Buhârî bu haberi, Peygamber'in {sav} hükümlerinin açık olduğunu söyleyene karşı delil başlığı altında verir. İbn Hacer'e göre başlık, sahâbenin büyüklerinden birçoğunun Peygamber'in {sav} bazı sözlerini bilmediğini göstermek için konmuştur (İbn Hacer, *Fethu'l-bârî*, XIII, 321). *Bize göre* bu, umûmü'l-belvâ şartına karşı kullanılabilir: Herkesi ilgilendiren bir hükmü Ömer bile duymamıştır. Cessâs'ın yolundan giden ise şöyle cevap verebilir: Aranan, tek tek herkesin bilmesi değil, topluluğun bilip nakletmesidir; Ömer'in bilmediğini Ensâr topluluğu biliyordu. Cessâs'ın ileride verdiği bir cevap buna yakındır: Hükmün yalnız fakih sahâbîlere bildirildiği kabul edilse bile onlar bunu topluma aktarır, haber yine yayılır (Cessâs, *el-Fusûl fi'l-usûl*, III, 116).
+
+**Aynı sebep, başka sonuç.** Serahsî de Ömer'in isteğini haberin konusuna bağlar: Ebû Mûsâ herkesin bilmeye muhtaç olduğu bir işi bildirmiş, Ömer de emin olmak istemiştir. Ama ekler: Ebû Mûsâ başka şahit getirmeseydi de hadisi kabul edilirdi; İmam Muhammed de böyle der (Serahsî, *Usûl*, I, 332). İleride ise böyle bir işte tek kalan haberi geçersiz sayar; gökte engel yokken şehir halkından tek kişinin Ramazan hilâline şahitliğinin alınmamasını buna bağlar (Serahsî, *Usûl*, I, 368). *Bize göre* iki söz ilk bakışta bağdaşmaz. Belki ilki haberin ilk işitildiği ânı, ikincisi ilk nesilde yayılmamış haberi anlatır; ama Serahsî iki yerde de bunu söylemez.
+
+**Başkalarının susması nasıl delil olur?** Metinde kargaşa haberinin bâtıl olduğuna, başka hiç kimsenin ona benzer bir haber vermemesiyle istidlâl edilir. *Bize göre* delil, haberin içindeki bir kusur değil, gelmesi beklenen öteki haberlerin gelmemesidir. Bu yüzden kural, ancak başkalarının da bilip haber vermesinin beklendiği yerde işler. Cenin olayı ise belirli kimselerin başına gelmiştir; Cessâs'a göre böyle olayların hükmünü bilmek, herkesten değil, başına gelenlerden beklenir (Cessâs, *el-Fusûl fi'l-usûl*, III, 85). Ama hüküm bir topluluk önünde verilmişse, *bize göre* orada da başkalarının bilmesi beklenir.
+
+**Kargaşa örneği ile hüküm haberi aynı mı?** Gazâlî ikisini ayırır. Camide insanları cumadan alıkoyan bir saldırının yayılmaması âdeten imkânsızdır. Herkesin karşılaştığı hükümde ise tek kişinin haberinin yalan olduğuna kesin hükmedilmez; çünkü Allah Resûlü'nü {sav} hükümlerin hepsini yaymakla yükümlü tutmamış, bir kısmında insanları haber-i vâhide bırakmasını câiz kılmıştır (Gazâlî, *el-Mustasfâ*, s. 135–136). *Bize göre* bu örnek, iki tarafın birleştiği yeri gösterir; tartışma, herkesi ilgilendiren hükümlerin de böyle olup olmadığındadır.
+
+**Vitir itirazı ve cevabı.** Gazâlî, umûmü'l-belvâ şartını koşanlara vitri hatırlatır: Herkesin karşılaştığı bu konuda onlar da haber-i vâhide dayanmıştır (Gazâlî, *el-Mustasfâ*, s. 136). Cessâs ileride bu itirazı kendisi anar ve cevaplar: Peygamber'in {sav} vitri kıldığı mütevâtir nakille gelmiştir, bunda ihtilaf yoktur; ihtilaf vâcip olup olmadığındadır. Cessâs'ın şartı ise nakil hakkındadır (Cessâs, *el-Fusûl fi'l-usûl*, III, 116). Serahsî de fiil ile hükmünü ayırır ve şunu ekler: Vitrin vâcip oluşunu Peygamber'in {sav}, başkalarına aktarsınlar diye bazı seçkin kimselere bildirmiş olması câizdir (Serahsî, *Usûl*, I, 369). *Bize göre* üç kez sınırı vitre benzemez: Bilinen bir fiilin hükmü değil, ayrıca nakledilmesi gereken bir bilgidir.
+
+**"Sabitse" sözü ne işe yarar?** *Bize göre* cevabı sağlamlaştırır: Rivayete yöneltilen itiraz düşse bile ilk basamak ayakta kalır. Cessâs ilk basamakta umûmü'l-belvâyı anmaz; Ebû Bekir hakkında zikredilenlerden hangisini kastettiğini de söylemez. İbn Dakīkul'îd'in sözü buna yakındır: Tek bir olayda ikinci kişinin istenmesi, sayının her haberde şart olduğunu göstermez; o olaya özgü bir engelden ya da araştırmayı gerektiren bir sebepten doğmuş olabilir. Ona göre Ömer belki de kendisinin böyle bir hükmü bilmemesini uzak görmüştür; bu, izin isteme haberinde daha kuvvetlidir (İbn Dakīkul'îd, *İhkâmü'l-ahkâm*, II, 229).
+
+**Urve itirazı ne kadar güçlü?** Urve, Osman'ın halifeliğinin başlarında doğmuştur (İbn Hacer, *Takrîbü't-Tehzîb*, s. 389); olayı görmüş olamaz. Ama haberi kimden aldığı bazı yollarda geçer: Buhârî'nin bir yolunda onu Muğîre'den işitmiştir [Buhârî, no. 6908], Müslim'de Misver b. Mahrame'den nakleder [Müslim, no. 1683]. Nevevî'nin nakline göre Dârakutnî, Misver'in adını râvi Vekî'in yanılması sayar; Nevevî'ye göre isnad kopmasın diye bu ad anılmalıdır (Nevevî, *Şerhu Sahîhi Müslim*, XI, 180). İbn Hacer'e göre Urve haberi Muğîre'den almıştır (İbn Hacer, *Fethu'l-bârî*, XII, 251). Cessâs bu yolları anmaz. *Bize göre* asıl dayanağı da kopukluk değildir: O, tâbiînin mürselini belli şartla kabul eder (Cessâs, *el-Fusûl fi'l-usûl*, III, 146); tutarsızlığın delili olarak da Hamel'in haberini gösterir (metin).
+
+**Hamel'in rivayeti ne kadar sağlam?** Şâfiî'nin rivayetinde Tâvûs olayı, arada kimseyi anmadan Ömer'den anlatır (Şâfiî, *er-Risâle*, s. 426–427); Ebû Zür'a, Tâvûs'un Ömer'den rivayetini mürsel sayar (İbn Ebî Hâtim, *el-Merâsîl*, s. 100). Başka bir yolda arada İbn Abbâs vardır. Tirmizî bu yolu Buhârî'ye sormuş, "Sahih bir hadistir" cevabını almıştır. Başka iki râvi İbn Abbâs'ı anmaz; Buhârî, onu anan İbn Cüreyc'in hâfız olduğunu söyler (Tirmizî, *el-İlelü'l-kebîr*, s. 221–222). İbn Abbâs yolunun kimi râvileri Peygamber'in {sav}, öldüren kadının öldürülmesini emrettiğini de nakleder, kimileri nakletmez. Cessâs bu yüzden İbn Abbâs hadisini de bu kıssada muztarib bulur (Cessâs, *Ahkâmü'l-Kur'ân*, III, 201).
+
+**Cessâs bu haberler hakkında başka yerde ne der?** Îsâ b. Ebân'dan aktardığı örneklerde Ömer, cenin diyetinde Hamel ile Muğîre'nin haberini kabul etmiştir (Cessâs, *el-Fusûl fi'l-usûl*, III, 86). *Ahkâmü'l-Kur'ân*'da, öldüren kadına kısas gerekip gerekmediğini işlerken Hamel kıssasındaki haberlerin çatışıp düştüğünü, Muğîre ile Ebû Hüreyre'nin haberinin kaldığını söyler (Cessâs, *Ahkâmü'l-Kur'ân*, III, 202). *Şerhu Muhtasari't-Tahâvî*'de ise bu haberleri birlikte sahih sayar: İki ayrı kadın hakkında olabilirler; olay birse, iki ayrı soruya iki ayrı cevap verilmiş olabilir (Cessâs, *Şerhu Muhtasari't-Tahâvî*, V, 420–421). *Bize göre* metinde bozuk sayılan, Muğîre'nin cenin haberinin kendisi değil, ondan şahit istendiğini anlatan rivayettir. Öteki eserlerdeki çatışma da gurrede değil, kısastadır.
+
+**İki rivayet birleşebilir mi?** Cessâs yalnız bir sırayı yoklar: Muğîre'nin haberi önce gelip iki kişiyle sabit olmuşsa, Ömer'in aynı hükmü yeniden sorması açıklanamaz (metin). Ama Muğîre rivayetinde de Ömer sorarak başlar: "Hanginiz Peygamber'den {sav} bu konuda bir şey işitti?" [Buhârî, no. 7317]. *Bize göre* iki rivayet, aynı sorunun ayrı cevaplarını anlatıyor olabilir. Buhârî'nin bu yolunda Muğîre, Muhammed b. Mesleme'yi dışarı çıkıp bulur [Buhârî, no. 7318]; başka bir yolda ise Muhammed kalkıp şahitlik eder (İbn Hacer, *Fethu'l-bârî*, XII, 251). Muğîre'nin oğlu Akkâr'dan gelen bir rivayette Ömer, Muğîre'nin cevabından sonra aynı mecliste yine sorar, davanın iki tarafı da kalkıp hükmü bildirir [Dârimî, no. 668]; ancak isnadındaki Muhammed b. Humeyd'i İbn Hacer zayıf sayar, İbn Maîn'in iyi kanaatini de ekler (İbn Hacer, *Takrîbü't-Tehzîb*, s. 475). *Bize göre* iki rivayet birleşirse Hamel de tek kalmaz; muhatap bunu lehine çevirebilir. Söz yine ilk basamağa döner: İkinci kişi şart olarak mı istenmiştir, emin olmak için mi? Rivayetleri böyle birleştiren bir âlime baktığımız yerlerde rastlamadık.
+
+**"Muztarib" sözünün ölçüsü.** Daha sonra yaşayan İbnü's-Salâh'a göre bir hadise, iki rivayet denk olduğunda muztarib denir; biri ağır basarsa hüküm onundur, bu ad da kullanılmaz (İbnü's-Salâh, *Ulûmü'l-hadîs*, s. 93–94). Cessâs ise Hamel'in rivayetini üstün tuttuğu hâlde ötekine muztarib der. *Bize göre* kullanımı daha geniştir: Kabul ettiği tarihlere uymayan bir rivayete de bu adı verir (Cessâs, *Ahkâmü'l-Kur'ân*, V, 193); burada da "meşhur olanla bağdaşmayan" demektir.
+
+**Nas gelince görüş bırakılır.** Cessâs "Az kalsın" sözünü ileride de delil alır: Ömer cenin meselesinde içtihadı câiz görüyordu; Hamel ona sünnetin nassını bildirince bu sözü söyledi. İçtihad, nas ya da icmâ bulunmadıkça câizdir (Cessâs, *el-Fusûl fi'l-usûl*, III, 346). Hatîb el-Bağdâdî bu sözden bir sonuç daha çıkarır: Ömer onu sahâbenin huzurunda söylemiş, kimse karşı çıkmamıştır; bu, onların bu sözde icmâ ettiğini gösterir (Hatîb el-Bağdâdî, *el-Fakīh ve'l-mütefakkih*, I, 357). Cessâs aynı olayı, sahâbenin kıyasla vardığı görüşü tek kişinin haberiyle bırakmasına da örnek verir (Cessâs, *el-Fusûl fi'l-usûl*, III, 140).
+
+**Bu cevabın sınırı.** Muğîre'den şahit istendiğini Buhârî ile Müslim de rivayet eder [Buhârî, no. 6908; Müslim, no. 1683]; bunu sahih saymamak Cessâs'ın tercihidir. İzin isteme haberindeki açıklaması da tartışmalı bir şarta dayanır. *Bize göre* bu iki cevap kabul edilmese de muhatabın delili tamam olmaz: İki olayda ikinci kişinin istenmesi, bunun her haberde şart olduğunu göstermez.
+
+::: not Sıradaki kısım
+Sıra Fâtıma bt. Kays'ın haberinde: Ömer, onun nafaka ve mesken hakkındaki haberini niçin almadı?
+:::
+:::
+
 [^okuma141]: Neşirde "رِوَايَةِ" (rivayet) yazılıdır (III, 107). *Bize göre* "رُؤْيَةِ" (görülme) olmalıdır: Cessâs'ın gönderdiği yerde "وَكَمَا نَقُولُ فِي رُؤْيَةِ الْهِلَالِ" (hilâlin görülmesi hakkında da böyle deriz) denir (III, 102).
 
 [^okuma142]: Neşirde "فِي الْجَدِّ" (dede hakkında) yazılıdır (III, 107). *Bize göre* "الْجَنِينِ" (cenin) olmalıdır: Rivayette Ömer'in Muğîre'den şahit istediği olay cenin diyetidir [Müslim, no. 1683]; Cessâs da hemen ardından onu "خَبَرِ حُكْمِ الْجَنِينِ" (ceninin hükmüne dair haber) diye anar. Muhakkike göre bu haber daha önce muhatabın ağzından aktarılmamıştır (III, 107, dn. 2); *bize göre* III, 103'te "فِي الْحَبْسِ" (hapis hakkında) diye geçen haber budur.
@@ -4252,6 +4320,7 @@ Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parant
 - Fahreddin er-Râzî, *Mefâtîhu'l-gayb* (23635).
 - Fenârî, *Fusûlü'l-bedâyi' fî usûli'ş-şerâi'* (98083).
 - Gazâlî, *el-Mustasfâ* (5459).
+- Hatîb el-Bağdâdî, *el-Fakīh ve'l-mütefakkih*, Garâzî neşri (13048).
 - Hatîb el-Bağdâdî, *el-Kifâye fî ilmi'r-rivâye* (13055).
 - İbn Fâris, *Mekâyîsü'l-luga* (21710).
 - İbn Fâris, *es-Sâhibî fî fıkhi'l-luga* (9977).
@@ -4302,12 +4371,15 @@ Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parant
 - Beyhakî, *es-Sünenü'l-kübrâ*, Türkî neşri (148486).
 - Buhârî, *el-Câmiu's-sahîh*; hadis numaraları yaygın numaralandırmaya göredir.
 - Buhârî, *et-Târîhu'l-kebîr*, Mahmûd Halîl hâşiyeli neşir (12823).
+- Dârimî, *es-Sünen*, Hüseyin Selîm Esed neşri (21795).
 - Ebû Dâvûd, *es-Sünen*, Muhammed Muhyiddîn Abdülhamîd neşri (1726).
 - Ebû Hanîfe, *el-Müsned*, Haskefî rivayeti (29120).
 - Ebû Ya'lâ el-Mevsılî, *el-Müsned* (181).
 - Hâkim en-Nîsâbûrî, *el-Müstedrek ale's-Sahîhayn*, İlmiyye neşri (2266).
 - İbn Abdülber, *et-Temhîd li-mâ fi'l-Muvatta' mine'l-me'ânî ve'l-esânîd*, Mağrib neşri (1719).
 - İbn Adî, *el-Kâmil fî duafâi'r-ricâl* (12579).
+- İbn Dakīkul'îd, *İhkâmü'l-ahkâm şerhu Umdeti'l-ahkâm* (1665).
+- İbn Ebî Hâtim, *el-Merâsîl* (6046).
 - İbn Ebî Şeybe, *el-Musannef*, Hût neşri (9944).
 - İbn Hacer el-Askalânî, *Fethu'l-bârî bi-şerhi'l-Buhârî*, Selefiyye neşri (1673).
 - İbn Hacer el-Askalânî, *el-Metâlibü'l-âliye bi-zevâidi'l-mesânîdi's-semâniye*, Dârü'l-Âsıme neşri (37618).
@@ -4316,12 +4388,14 @@ Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parant
 - İbn Hibbân, *es-Sahîh*, *el-İhsân* tertibiyle (1729).
 - İbn Kayyim el-Cevziyye, *Tehzîbü Süneni Ebî Dâvûd*, Atâ'âtü'l-ilm neşri (201).
 - İbn Mâce, *es-Sünen*, Muhammed Fuâd Abdülbâkī neşri (1198).
+- İbnü's-Salâh, *Ulûmü'l-hadîs* (*Mukaddime*), Itr neşri (22870).
 - Mâlik b. Enes, *el-Muvatta'*, Yahyâ rivayeti, A'zamî neşri (28107).
 - Müslim, *el-Câmiu's-sahîh* (711; mukaddimesi Muhammed Fuâd Abdülbâkī neşrinden, 1727); hadis numaraları yaygın numaralandırmaya göredir.
 - Nesâî, *es-Sünenü'l-kübrâ*, Risâle neşri (8361).
 - Nevevî, *Şerhu Sahîhi Müslim* (*el-Minhâc*) (1711).
 - Taberânî, *el-Mu'cemü'l-kebîr*, Silefî neşri (1733).
 - Tahâvî, *Şerhu Müşkili'l-âsâr*, Arnaût neşri (22547).
+- Tirmizî, *el-İlelü'l-kebîr*, Ebû Tâlib el-Kādî'nin tertibiyle (13131).
 - Tirmizî, *es-Sünen*, Ahmed Muhammed Şâkir neşri (1435).
 
 ## Tabakat ve tarih kaynakları {-}

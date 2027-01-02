@@ -16,7 +16,7 @@ Aynı muhatap bu defa sünnetten getirilen bir delile itiraz eder. Peygamber {sa
 - **{lugat:Fâsık|büyük günah işleyen ya da küçük günahta ısrar eden kimse}:** Büyük günah işleyen ya da küçük günahta ısrar eden kimsedir. Edâ ile o da emrolunmuştur, ama haberi araştırılır (metin).
 - **{lugat:Tesebbüt|bir haberi kabulde acele etmeyip doğruluğunu araştırma}:** Bir haberi kabulde acele etmeyip doğruluğunu araştırmaktır. Metinde fâsığın hem haberi hem şahitliği için bu kelime kullanılır (metin).
 - **{lugat:Umûm|bir lafzın, anlamına giren her şeyi birden kapsaması}:** Bir lafzın, anlamına giren her şeyi birden kapsamasıdır. Hükmü de içine aldığı şeylerin hepsinde gerektirir (metin).
-- **{lugat:Tahsis|umûm bir lafzın kapsadığı şeylerin bir kısmını, bir delille hükmün dışında bırakma}:** Umûm bir lafzın kapsadığı şeylerin bir kısmını, bir delille hükmün dışında bırakmaktır. Burada fâsığın durumu buna benzetilir (metin).
+- **{lugat:Tahsis|umûm bir lafzın kapsadığı şeylerin bir kısmını bir delille hükümden çıkarma}:** Umûm bir lafzın kapsadığı şeylerin bir kısmını, bir delille hükmün dışında bırakmaktır. Burada fâsığın durumu buna benzetilir (metin).
 
 ### Emir ve kabul
 | Kim? | Emrolundu mu? | Sözü ne olur? |

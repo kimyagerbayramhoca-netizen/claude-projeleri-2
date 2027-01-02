@@ -17,7 +17,7 @@ Cessâs toplu cevabın ardından haberlere tek tek bakar. İlk sırada, Ebû Bek
 - **{lugat:Haberin zayıf düşmesi|haberin, işitende galip zan uyandıracak kuvvette olmaması}:** Buradaki anlamıyla, haberin işitende galip zan uyandıracak kuvvette olmamasıdır. Hadis ilmindeki "zayıf hadis" kastedilmez; metin "kendi nezdinde" der.
 - **{lugat:Reddi gerektiren illet|haberin ya da şahitliğin kabulüne engel olan durum}:** Haberin ya da şahitliğin kabulüne engel olan durumdur. Cessâs'a göre Muğîre'nin haberini Bilâl'inkinden ayıran budur (metin).
 - **{lugat:Hâkimin hükmü (kazâ)|hâkimin, önüne gelen davayı bağlayıcı bir kararla sonuçlandırması}:** Hâkimin, önüne gelen davayı bağlayıcı bir kararla sonuçlandırmasıdır. Ebû Bekir, daha önce verdiği bir hükmü Bilâl'in haberiyle bozmuştur (metin).
-- **{lugat:Mürsel|nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den aktardığı haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Bilâl olayının aşağıda anacağımız rivayeti böyledir.
+- **{lugat:Mürsel|kimden alındığı söylenmeden doğrudan Peygamber'den aktarılan haber}:** Nakledenin, kimden aldığını söylemeden doğrudan Peygamber'den {sav} aktardığı haberdir. Bilâl olayının aşağıda anacağımız rivayeti böyledir.
 
 ### İki haber yan yana
 | Bakılan yön | Muğîre'nin haberi | Bilâl'in haberi |
