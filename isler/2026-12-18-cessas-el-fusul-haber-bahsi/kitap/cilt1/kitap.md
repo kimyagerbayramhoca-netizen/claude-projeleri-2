@@ -4284,6 +4284,32 @@ Sıra Fâtıma bt. Kays'ın haberinde: Ömer, onun nafaka ve mesken hakkındaki 
 
 [^okuma145]: Neşirde "فِي الْخَبَرِ" (haberde) yazılıdır (III, 107). *Bize göre* kelime "الْجَنِينِ" (cenin) olmalıdır: Ömer'in insanlara sorduğu şey ceninin hükmüdür. Cessâs aynı soruyu "قَضَاءَ رَسُولِ اللَّهِ … فِي الْجَنِينِ" (Resûlullah'ın {sav} cenin hakkındaki hükmü) diye aktarır (Cessâs, *Ahkâmü'l-Kur'ân*, III, 201). Asıl nüshada III, 97'de de cenin kelimesi beklenen yerde "الخبر" yazılıdır (III, 97, dn. 4).
 
+::: paralel Fâtıma bt. Kays'ın Haberi: Kitab'a ve Sünnete Aykırılık | باب الكلام في قول أخبار الآحاد في أمور الديانات | Cessâs, *el-Fusûl fi'l-usûl*, III, 108 (Şâmile neşri, kitap nr. 676)
+وَأَمَّا خَبَرُ فَاطِمَةَ بِنْتِ قَيْسٍ فَإِنَّمَا رَدَّهُ عُمَرُ، لِأَنَّهُ كَانَ عِنْدَهُ خِلَافَ الْكِتَابِ، فِي إبْطَالِهِ السُّكْنَى، وَهُوَ مَنْصُوصٌ عَلَيْنَا فِي الْكِتَابِ فِي قَوْله تَعَالَى: {ayet:65:6@1-4}.
+
+فَلَمَّا كَانَ عِنْدَهُ: أَنَّهَا قَدْ أَوْهَمَتْ فِي خَبَرِهَا فِي إبْطَالِ السُّكْنَى، وَكَانَتْ النَّفَقَةُ بِمَنْزِلَةِ السُّكْنَى - لَمْ يَقْبَلْ خَبَرَهَا، وَسَوَّغَ الِاجْتِهَادَ فِي رَدِّهِ.
+
+وَعَلَى أَنَّهُ: قَدْ رُوِيَ فِي بَعْضِ الْأَخْبَارِ «أَنَّ عُمَرَ - رَضِيَ اللَّهُ عَنْهُ - قَالَ: بَعَثَ النَّبِيُّ - عَلَيْهِ السَّلَامُ - يَقُولُ: لَهَا السُّكْنَى وَالنَّفَقَةُ» رَوَاهُ حَمَّادُ بْنُ سَلَمَةَ عَنْ حَمَّادِ بْنِ أَبِي سُلَيْمَانَ عَنْ إبْرَاهِيمَ عَنْ عُمَرَ، فَإِنْ صَحَّ هَذَا فَإِنَّمَا رَدَّ خَبَرَهَا لِهَذِهِ الْعِلَّةِ، لَا لِأَنَّهُ خَبَرٌ وَاحِدٌ.
+
+وَأَمَّا قَوْلُهُ: إنَّ عُمَرَ جَعَلَ الْعِلَّةَ فِي رَدِّ خَبَرِهَا: أَنَّهُ لَا يَدْرِي صَدَقَتْهُ أَمْ كَذَبَتْ. فَإِنَّهُ لَمْ يَقْتَصِرْ فِي الِاعْتِلَالِ لِرَدِّهِ عَلَى ذَلِكَ، لِأَنَّهُ قَالَ مَعَ ذَلِكَ: لَا نَدَعُ كِتَابَ رَبِّنَا، وَلَا سُنَّةَ نَبِيِّنَا، لِخَبَرِ مَنْ يَجُوزُ الصِّدْقُ وَالْكَذِبُ فِي خَبَرِهِ، وَمَا وَرَدَ بِهِ الْكِتَابُ فَهُوَ حَقٌّ وَصِدْقٌ، لَا يَسَعُ الشَّكُّ فِيهِ.
+
+وَكَذَلِكَ مَا سَمِعَهُ مِنْ النَّبِيِّ - عَلَيْهِ السَّلَامُ -، وَكَذَلِكَ نَقُولُ: إنَّ أَخْبَارَ الْآحَادِ لَا يُعْتَرَضُ بِهَا عَلَى الْكِتَابِ، وَلَا عَلَى السُّنَنِ الثَّابِتَةِ مِنْ طَرِيقِ الْيَقِينِ، وَعَلَى أَنَّ جَوَازَ الصِّدْقِ وَالْكَذِبِ عَلَى الْمُخْبِرِ بِانْفِرَادِهِ لَوْ كَانَ عِلَّةً لِرَدِّهِ - لَوَجَبَ رَدُّ خَبَرِ الِاثْنَيْنِ أَيْضًا لِهَذِهِ الْعِلَّةِ، وَلَوَجَبَ رَدُّ الشَّهَادَاتِ كُلِّهَا أَيْضًا لِذَلِكَ.
+---
+Fâtıma bt. Kays'ın haberine gelince: Ömer onu ancak, mesken hakkını (süknâ) iptal etmesiyle kendi nezdinde Kitab'a aykırı düştüğü için reddetmiştir. Bu hak ise Kitap'ta, Allah Teâlâ'nın "Onları oturduğunuz yerde oturtun" [Talâk 65/6] sözünde bize nasla bildirilmiştir.
+
+[Ömer'e] göre [Fâtıma], mesken hakkının iptaline dair haberinde yanılmıştı; nafaka da mesken hakkıyla aynı hükümdeydi. Bu yüzden [Ömer] onun haberini kabul etmemiş, bu haberin reddi hususunda içtihadı câiz görmüştür.
+
+Kaldı ki bazı haberlerde Ömer'in {ra} şöyle dediği rivayet edilmiştir: "Peygamber'i {sav} şöyle derken işittim[^okuma146]: Onun [bâin talâkla boşanmış kadının] mesken hakkı da nafakası da vardır." Bunu Hammâd b. Seleme (ö. 167/784), Hammâd b. Ebî Süleyman'dan[^okuma147] (ö. 120/738 ya da öncesi), o İbrâhîm [en-Nehaî]'den (ö. 96/714), o da Ömer'den rivayet etmiştir [Tahâvî, *Şerhu Meâni'l-âsâr*, no. 4524; lafız farkıyla]. Bu [rivayet] sahihse, [Ömer] onun haberini haber-i vâhid olduğu için değil, ancak bu illetten [kendisinin bunun aksini Peygamber'den {sav} işitmiş olmasından] dolayı reddetmiştir.
+
+[Bu kimsenin] "Ömer, onun haberini reddetmesine illet olarak, kendisine doğru mu, yalan mı söylediğini bilmemesini göstermiştir" sözüne gelince: [Ömer] bu reddine illet gösterirken bununla yetinmemiştir. Çünkü bununla birlikte şöyle demiştir: "Rabbimizin Kitab'ını da Peygamberimizin sünnetini de, haberinde doğruluk da yalan da mümkün olan birinin haberi için bırakmayız" [Müslim, no. 1480; lafız farkıyla]. Kitab'ın getirdiği ise hak ve doğrudur; onda şüpheye yer yoktur.
+
+[Ömer'in] Peygamber'den {sav} işittiği de böyledir. Biz de böyle deriz: Âhâd haberler ne Kitab'a ne de yakîn yoluyla sabit olan sünnetlere karşı ileri sürülebilir. Kaldı ki tek başına haber verenin doğru söylemesinin de yalan söylemesinin de mümkün olması, [haberinin] reddi için illet olsaydı, bu illetten dolayı iki kişinin haberini de reddetmek gerekirdi; yine bundan dolayı bütün şahitlikleri de reddetmek gerekirdi.
+:::
+
+[^okuma146]: Neşirde "بعث" (gönderdi) yazılıdır (III, 108). *Bize göre* "سَمِعْتُ" (işittim) olmalıdır: Hammâd b. Seleme'nin aynı yolla gelen rivayetinde Ömer "سَمِعْتُ رَسُولَ اللَّهِ … يَقُولُ" (Resûlullah'ı {sav} şöyle derken işittim) der [Tahâvî, *Şerhu Meâni'l-âsâr*, no. 4524]. Cessâs başka bir eserinde sözü aynen böyle aktarır (Cessâs, *Ahkâmü'l-Kur'ân*, V, 357); burada da iki paragraf sonra Ömer'in "Peygamber'den işittiği"nden söz eder.
+
+[^okuma147]: Asıl nüshada "حماد بن سلمان" yazılıdır; "أبي سليمان" muhakkikin düzeltmesidir (III, 108, dn. 3). Cessâs'ın tefsirindeki isnadda da ad "حماد بن أبي سليمان" diye geçer (Cessâs, *Ahkâmü'l-Kur'ân*, V, 357).
+
 == SON KISIM ==
 
 # Kaynakça
@@ -4394,6 +4420,7 @@ Eserlere el-Mektebetü'ş-Şâmile'deki nüshalarından başvurulmuştur; parant
 - Nesâî, *es-Sünenü'l-kübrâ*, Risâle neşri (8361).
 - Nevevî, *Şerhu Sahîhi Müslim* (*el-Minhâc*) (1711).
 - Taberânî, *el-Mu'cemü'l-kebîr*, Silefî neşri (1733).
+- Tahâvî, *Şerhu Meâni'l-âsâr*, Âlemü'l-Kütüb neşri (21108).
 - Tahâvî, *Şerhu Müşkili'l-âsâr*, Arnaût neşri (22547).
 - Tirmizî, *el-İlelü'l-kebîr*, Ebû Tâlib el-Kādî'nin tertibiyle (13131).
 - Tirmizî, *es-Sünen*, Ahmed Muhammed Şâkir neşri (1435).

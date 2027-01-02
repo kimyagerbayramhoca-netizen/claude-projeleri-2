@@ -117,6 +117,11 @@ terimler:
     tanim: Çadırı ayakta tutan direk.
     kaynak: "Ebû Dâvûd, no. 4572 (1726/6277), Ebû Ubeyd'den: عود من أعواد الخباء; Kâmûs Tercümesi, II, 1148; Cessâs, Şerhu Muhtasari't-Tahâvî, III, 347: بعمود فسطاط"
     tur: terim
+  - ar: [أوهمت]
+    tr: [yanılmış, yanılmak]
+    tanim: 'Farkında olmadan yanlış söylemek ya da hatırlamak.'
+    kaynak: "Mutarrizî, el-Muğrib, II, 374 (1406/856): وهم في الحساب: غلط من باب لبس، وأوهم فيه: مثله … قال الشاهدان: أوهمنا أنما السارق هذا; Lisânü'l-Arab, XII, 644 (1687/6557); Kâmûs Tercümesi, VI, 5243 (bazılarına göre iki fiil aynı anlamdadır)"
+    tur: terim
 # Mekanik karşılaştırmanın (tahlil) bakılıp doğru bulunan ipuçları (2026-12-24). Kelimeler metinde durdukça yeniden sorulmaz.
 izah_bicimleri:   # aynı kelimenin metinde geçen öteki biçimleri; yalnız izah sınamasında sayılır
   باطل: [بطلان]
@@ -171,3 +176,4 @@ karsilastirma_tamam:
   - zamir: "Dahhâk Ömer'e bunun meşhur bir kıssada"
   - istisna: "bunu Muğîre'den ancak ihtiyat için ve haber kendi"     # iki إلا tek "ancak … için ve … için" ile (okuma137)
   - zamir: "Şahitlik ederim ki bunlar davalarını Resûlullah'a"      # Bilâl'in sözü; bunlar: davanın tarafları (أنهم)
+  - zamir: "Bunu Hammâd b Seleme, Hammâd b Ebî Süleyman'dan"            # rivayet zinciri; her "o" bir önceki râvidir
