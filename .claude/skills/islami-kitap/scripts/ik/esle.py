@@ -247,11 +247,14 @@ class Yer(NamedTuple):
 
 
 def _adaylar(soz, m):
-    """Sözün sayfada geçtiği bütün yerler: harf harf ve (aynı yerler yeniden) yazım farkı sayılmadan."""
+    """Sözün sayfada geçtiği bütün yerler: harf harf ve (aynı yerler yeniden) yazım farkı sayılmadan. Tek işaret (ﷺ) birkaç harfe
+    açılır; açılımın ortasından başlayan ya da orada biten yer söz değildir («ﷺ كانت» içinde «لم كانت» yoktur)."""
     for harf, yer, aranan, gev in ((m.harf, m.yer, sade(soz), False), (m.gevsek, m.gyer, gevsek(soz), True)):
         i = -1
         while (i := harf.find(aranan, i + 1)) >= 0:
-            yield Yer(yer[i], yer[i + len(aranan) - 1], gev)
+            son = i + len(aranan)
+            if not (i and yer[i - 1] == yer[i] or son < len(yer) and yer[son - 1] == yer[son]):
+                yield Yer(yer[i], yer[son - 1], gev)
 
 
 def bul(soz, m, tercih=None):

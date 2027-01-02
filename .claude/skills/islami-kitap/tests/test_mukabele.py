@@ -1020,6 +1020,16 @@ def test_defterdeki_not_kutudaki_farki_da_anarsa_aciklar(tmp_path, site, monkeyp
     assert "✓ defter: 1 kayıt sayfasında aynen var (1 tanesinin farkı defterde açıklanmış), 0 uymuyor" in calistir(monkeypatch, capsys, "mukabele", yol)[1]
 
 
+def test_tek_isaretin_acilimindan_kirpilan_harfler_soz_sayilmaz():
+    """ﷺ on altı harfe açılır, sonuncusu م'dir: «ﷺ كانت» içinde «لم كانت» aranırsa eskiden boş eşleşme döner, komut çökerdi."""
+    m = esle.Metin([samile.Sayfa(1, 1, govde="إن أحكام النبي ﷺ كانت ظاهرة")])
+    assert esle.bul("لم كانت", m) is None and esle.bul("النبي صلى", m) is None
+    for soz in ("النبي ﷺ كانت", "ﷺ كانت ظاهرة", "النبي صلى الله عليه وسلم كانت"):
+        y = esle.bul(soz, m)
+        assert y and esle.esler(soz, m, y) and esle.sayi_farki(soz, m, esle.esler(soz, m, y)) == ([], []), soz
+    assert esle.bul("ﷺ", esle.Metin([samile.Sayfa(1, 1, govde="ﷺ")])) == (0, 0, False)
+
+
 # ---------------------------------------------------------------- kutunun kaynağı ve ibareler, komutsuz
 
 def kayit(alinti, yer="I, 12", link="7/10", eser="el-Milel", yazar="Şehristânî", **alan):
